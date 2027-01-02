@@ -27,7 +27,7 @@ const level = () => { const k = keep('kk-ride-level'), mine = setting('level'); 
 // What the app itself says.
 const SAY = {
   start: ['始[はじ]める', 'Start'], next: ['次[つぎ]へ', 'Next'], go: ['続[つづ]ける', 'Continue'], again: ['もう 一度[いちど]', 'Play again'], done: ['できました', 'Done'],
-  near: ['おしい ！', 'Not quite.'], good: ['ばっちり ！', 'Spot on!'], fine: ['それでも いい です 。', 'That works.'], more: ['もう 一度[いちど] 、 考[かんが]えて みましょう 。', 'Have another go.'],
+  near: ['おしい ！', 'Not quite.'], good: ['ばっちり ！', 'Exactly!'], fine: ['それでも いい です 。', 'That works.'], more: ['もう 一度[いちど] 、 考[かんが]えて みましょう 。', 'Give it another try.'],
   what: ['何[なん]と 言[い]いますか 。', 'What will you say?'], play: ['聞[き]く', 'Play audio'], earned: ['新[あたら]しい スタンプ ！', 'New stamp!'], had: ['この スタンプは もう あります 。', 'You have this stamp already'],
   how: ['もらった 理由[りゆう]', 'How you earned it'], source: ['確認[かくにん]した 日[ひ]', 'Checked'], only: ['日本語[にほんご]だけ', 'Japanese only'], level: ['レベル', 'Level'], rules: ['ルールと 出典[しゅってん]', 'The rules, and where they come from'], quests: ['サイドクエスト', 'Side quests'],
   karaoke: ['カラオケ', 'The karaoke place'], drugstore: ['ドラッグストアと 薬局[やっきょく]', 'The drugstore and pharmacy'], stamps: ['スタンプ', 'stamps'], talk: ['声[こえ]に 出[だ]して 、 一緒[いっしょ]に 言[い]って みましょう 。', 'Say the lines aloud as you go. Nobody is listening.'],
@@ -49,7 +49,8 @@ function table(q) {
   const ja = onlyJa(), lv = level(), g = arena(ja ? plain(q.title) : q.en, '#/' + q.place); let en = lv === 'NEW', slips = 0;
   const pic = h('div.otpic', { 'aria-hidden': 'true' }), panel = h('div.panel.talkbox.otsay'); fill(g.stage, h('div.scene.ot', { 'data-place': q.place, 'data-ja': ja }, pic, panel)); g.stage.classList.add('sceneplay'); if (ja) g.stage.parentNode.querySelector('.x').setAttribute('aria-label', '閉じる'); g.off(() => ambience(null));
   const word = info => sheet(info.word, h('div.big', { lang: 'ja' }, info.word, info.kana !== info.word && h('span.reading', info.kana)), !ja && h('p.cue', info.en), sayBtn(info.word));
-  const J = (src, tap = true) => jp(src, tap ? { tap: word, more: k => { const e = wordHelp(k.surface); return e && { word: k.surface, kana: k.kana, en: e }; } } : {});
+  // In kana, あと is "ten minutes left" here. The course only knows 後, "after".
+  const J = (src, tap = true) => jp(src, tap ? { tap: (info, k) => word(k.surface === 'あと' ? { ...info, en: wordHelp('あと') } : info), more: k => { const e = wordHelp(k.surface); return e && { word: k.surface, kana: k.kana, en: e }; } } : {});
   const t = (x, o) => text(x, ja, o), s = x => str(x, ja);
   const enBtn = h('button.btn.quiet', { 'aria-pressed': String(en), onclick: () => { en = !en; enBtn.setAttribute('aria-pressed', String(en)); g.stage.querySelectorAll('.tr').forEach(x => (x.hidden = !en)); } }, 'English');
   g.stage.parentNode.querySelector('.score').replaceWith(h('div.row.tools', !ja && enBtn));

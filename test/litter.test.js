@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { SETS, PSAS, STORIES, FACTS, WHO, VOICES, psaById, pickPsa, mayShow, CARE, OPEN } from '../client/psa-sets.js';
+import { SETS, PSAS, STORIES, FACTS, WHO, VOICES, psaById, pickPsa, mayShow, topicsOf, CARE, OPEN } from '../client/psa-sets.js';
 import { picture, frames, scene, hasScene, missing, PICTURES } from '../client/psa-pictures.js';
 import { MOMENTS, momentLines, momentAnswers } from '../client/litter-moments.js';
 import { KINDS, ADVICE } from '../client/psa-facts.js';
@@ -25,9 +25,16 @@ test('litter: every fact names its place, its official page and the day it was r
 test('litter: an administrative fine is never called a criminal one', () => { for (const f of Object.values(FACTS)) if (/過料/.test(f.phrase)) assert.ok(/過料/.test(f.full) && !/罰金/.test(f.full + f.ja) && !/crim/i.test(f.en)); });
 test('litter: every notice has all six levels, a question with one right answer, and its picture', () => {
   assert.equal(new Set(PSAS.map(x => x.id)).size, PSAS.length);
-  for (const x of PSAS) { both(x.title, x.id); both(x.alt, x.id); assert.ok(x.where.length && Array.isArray(x.facts), x.id); assert.ok(x.topic && (OPEN.includes(x.topic) || CARE[x.topic]), `${x.id}: ${x.topic}`); assert.equal(psaById(x.id), x); assert.deepEqual(Object.keys(x.levels), LEVELS);
+  for (const x of PSAS) { both(x.title, x.id); both(x.alt, x.id); assert.ok(x.where.length && Array.isArray(x.facts), x.id); assert.ok(topicsOf(x).length && topicsOf(x).every(t => OPEN.includes(t) || CARE[t]), `${x.id}: ${x.topic}`); assert.equal(psaById(x.id), x); assert.deepEqual(Object.keys(x.levels), LEVELS);
     for (const lv of LEVELS) { const v = x.levels[lv], at = `${x.id} ${lv}`; v.lines.forEach(l => line(l, at)); if (x.form === 'ad') assert.equal(v.lines.length, frames(x), at); both(v.ask.q, at); both(v.ask.why, at); assert.match(v.ask.q.en, /[a-z]{2}/i, `${at}: the question needs English too`); assert.ok(v.ask.o.length >= 3); v.ask.o.forEach(o => pair(o, at)); assert.equal(new Set(v.ask.o.map(o => o[0])).size, v.ask.o.length, at); }
     for (const svg of (x.form === 'ad' ? Array.from({ length: frames(x) }, (_, i) => picture(x, i)) : [picture(x)])) { assert.match(svg, /^<svg/); assert.ok(!/NaN|undefined/.test(svg), x.id); } } });
+test('litter: every wrong answer has a reason of its own, in both languages', () => { for (const x of PSAS) for (const lv of LEVELS) { const o = x.levels[lv].ask.o, at = `${x.id} ${lv}`; assert.equal(o[0].length, 2, at); const why = new Set(); for (const w of o.slice(1)) { assert.equal(w.length, 4, `${at}: ${w[1]}`); assert.match(w[2], /[.!?]$/, at); assert.ok(!hasKanji(w[2].replace(/[一-龯々]+\[[ぁ-んァ-ヶー]+\]/g, '')), `${at}: no reading in "${w[2]}"`); read(w[3], at); why.add(w[2]); } assert.equal(why.size, o.length - 1, at); } });
+// あ isn't a form of ある. Only these exact words are looked at, so あの, うんと or はいる can't set it off. A plain gloss, as in うん=:yeah, is fine.
+test('litter and trash: an interjection is never tagged as a form of some other word', () => { const bad = [], CRY = /^(?:あ|あっ|あら|あれ|ああ|わあ|わっ|うわ|おや|おっ|えっ|ええ|ねえ|さあ|まあ|ほら|うん|ううん|はい|いいえ|いや|いやいや|いえいえ|やあ|よし)$/;
+  const see = (v, at) => { if (typeof v === 'string') { for (const t of hasJapanese(v) ? parseTokens(v) : []) if (CRY.test(t.surface) && t.lemma && t.lemma !== t.surface) bad.push(`${at}: ${t.surface}=${t.lemma}`); } else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) see(x, `${at}.${k}`); };
+  see(PSAS, 'notices'); STORIES.forEach(q => see(q.story.nodes, q.id)); see(MOMENTS, 'moments'); for (const [, w, l] of code('daily-trash.js').matchAll(/[ '「]([ぁ-んー]+)=([ぁ-ん一-龯]+)/g)) if (CRY.test(w) && w !== l) bad.push(`daily-trash: ${w}=${l}`); assert.deepEqual(bad, []); });
+test('litter: the cigarette butt notice is hidden along with smoking', () => { const x = psaById('sprout'); assert.deepEqual(x.topic, ['litter', 'smoking']); assert.ok(!mayShow(x, undefined) && !mayShow(x, { on: true, topics: [] })); assert.ok(mayShow(x, { on: false }) && mayShow(x, { on: true, topics: ['smoking-alcohol'] }));
+  for (const y of PSAS) if (/たばこ|吸\[す\]い殻/.test(JSON.stringify(y))) assert.ok([y.topic].flat().some(t => CARE[t]), y.id); });
 test('litter: every story works at every level, and every ending is explained', () => {
   for (const q of STORIES) { const nodes = q.story.nodes; assert.ok(OPEN.includes(q.topic) || CARE[q.topic], q.id); assert.ok(q.page === '#/psa/story/' + q.id); assert.ok(QUESTS.includes(q)); read(q.title, q.id); both(q.about, q.id);
     for (const [k, n] of Object.entries(nodes)) { const at = `${q.id} ${k}`; assert.ok(hasScene(q, n.art), at); assert.deepEqual(Object.keys(n.lines), LEVELS, at); for (const lv of LEVELS) { assert.ok(n.lines[lv].length, at); n.lines[lv].forEach(l => line(l, `${at} ${lv}`)); }

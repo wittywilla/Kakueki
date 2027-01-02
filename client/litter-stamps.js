@@ -14,8 +14,8 @@ export const litterArt = ({ D, C, E, R, L, T, at, tilt, who, heart, tick, burst,
   }, 'g-bottle': {
     pocket: ['Put the bottle in the right box, and took the rest home', at(50, 52, 1.5, pack) + at(74, 66, .5, heart())],
     splash: ['Left a bottle by the river, and it was caught', rod + at(60, 54, 1, pet)],
-    tumble: ['Put one more on top of a full bin', at(44, 58, 1.25, can) + D('M66 72l12-4l3 8l-12 4z', 'wash') + C(28, 76, 4, 'ink') + D('M56 26l10 3l-3 11l-10-3z', 'wash') + C(70, 48, 4, 'ink') + L('M50 20l-3-6M76 36l6-3', 2)],
-    stuck: ['Pushed a lunch box into the recycling box', R(32, 24, 36, 54, 3, 'wash') + C(42, 42, 6, 'ink') + C(58, 42, 6, 'ink') + tilt(50, 41, 1, -14, R(-17, -7, 34, 14, 2, 'ink'), R(-13, -3, 26, 3, 1, 'cut')) + L('M40 52v8M48 50v12', 3)],
+    tumble: ['Put one more on top of a full trash can', at(44, 58, 1.25, can) + D('M66 72l12-4l3 8l-12 4z', 'wash') + C(28, 76, 4, 'ink') + D('M56 26l10 3l-3 11l-10-3z', 'wash') + C(70, 48, 4, 'ink') + L('M50 20l-3-6M76 36l6-3', 2)],
+    stuck: ['Pushed a bento container into the recycling box', R(32, 24, 36, 54, 3, 'wash') + C(42, 42, 6, 'ink') + C(58, 42, 6, 'ink') + tilt(50, 41, 1, -14, R(-17, -7, 34, 14, 2, 'ink'), R(-13, -3, 26, 3, 1, 'cut')) + L('M40 52v8M48 50v12', 3)],
   }, 'g-picnic': {
     tidy: ['Held out a bag instead of a lecture', at(50, 62, 1.25, sack) + flower(50, 29, 1.1)],
     flyer: ['Let a wrapper fly into the stationmaster', at(50, 52, 1.5, wrap) + L('M20 36q8-5 14 0M18 46q7-4 12 0', 2.2)],

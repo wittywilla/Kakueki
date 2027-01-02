@@ -39,7 +39,7 @@ makeMachine({ slots, pay: { coins: false, bills: '', ways: ['tap', 'qr'] } }) //
 ```
 
 - `bills` is `'both'`, `'old'` (not the 2024 ones) or `''` (no slot). `down: true` is a reader that's switched off, with a note on it.
-- `ways`: `ic` transit cards, `emoney` other e-money, `tap` contactless credit cards, `chip` cards you insert, `qr` show your code, `scan` scan the sticker, `app` the maker's own app.
+- `ways`: `ic` transit cards, `emoney` other e-money, `tap` contactless credit cards, `chip` cards you insert (only on ticket machines; drink machines read cards by touch), `qr` show your code, `scan` scan the sticker, `app` the maker's own app.
 - Common mixes have names: `mix('coins')` and so on, from `MIX` in `client/vending-pay.js`. `signsOf()` there gives the signs in words. `payItem('credit')` in `client/vending-card.js` makes something to pay with.
 - All the marks are our own. Never draw or name a real company's.
 

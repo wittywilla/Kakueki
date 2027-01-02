@@ -9,7 +9,7 @@ import { draw, heads, settle } from './manga-art.js';
 import { mike } from './mascot.js';
 import { everyone } from './react.js';
 import { sfx } from './sound.js';
-const NAMES = { ハル: 'Haru', ペン田: 'Section Chief Penda', ポンコツ3号: 'Ponkotsu No. 3', マイマイ: 'Maimai', ミミ: 'Mimi', くまだ: 'Kumada', ミケ: 'Mike', メイ: 'Mei', 店員: 'the clerk', 部長: 'the boss', 編集者: 'the editor', 電話: 'the voice on the phone', おばあさん: 'the old lady', 子供: 'the child', 駅長: 'the stationmaster', アナウンス: 'the announcement', 先生: 'the teacher', 店主: 'the owner', 担当者: 'the official', 作業員: 'the worker', 冷蔵庫: 'the fridge', 男: 'the man', 金貸し: 'the moneylender', ケン: 'Ken', 旅行者: 'the traveller', おじいさん: 'the old man', 医者: 'the doctor', 美容師: 'the hairdresser', 司書: 'the librarian', 運転手: 'the driver', お巡りさん: 'the police officer', 係の人: 'the staff member', 係員: 'the attendant', ロボット: 'the robot', レジ: 'the till', 悪魔: 'the devil', 声: 'the voice', 石像: 'the statue' };
+const NAMES = { ハル: 'Haru', ペン田: 'Section Chief Penda', ポンコツ3号: 'Ponkotsu No. 3', マイマイ: 'Maimai', ミミ: 'Mimi', くまだ: 'Kumada', ミケ: 'Mike', メイ: 'Mei', 店員: 'the clerk', 配達員: 'the delivery driver', 天気予報: 'the weather forecast', 部長: 'the boss', 編集者: 'the editor', 編集長: 'the chief editor', 獣医: 'the vet', 新人: 'the new hire', 電話: 'the voice on the phone', おばあさん: 'the old lady', 子供: 'the child', 駅長: 'the stationmaster', アナウンス: 'the announcement', 先生: 'the teacher', 店主: 'the owner', 担当者: 'the official', 作業員: 'the worker', 冷蔵庫: 'the fridge', 男: 'the man', 金貸し: 'the moneylender', ケン: 'Ken', 旅行者: 'the traveler', おじいさん: 'the old man', 医者: 'the doctor', 美容師: 'the hairdresser', 司書: 'the librarian', 運転手: 'the driver', お巡りさん: 'the police officer', 係の人: 'the staff member', 係員: 'the attendant', ロボット: 'the robot', レジ: 'the self-checkout', 悪魔: 'the devil', 声: 'the voice', 石像: 'the statue' };
 const isRead = m => !!S.data.scenes?.[m.id];
 // The strips by length, so there's something for a two-minute wait and something for a long ride.
 const SIZES = [['Any length', () => true], ['Quick, 2 or 3 panels', m => m.panels.length < 4], ['Four or five panels', m => m.panels.length === 4 || m.panels.length === 5], ['Stories, 6 or more', m => m.panels.length > 5], ['You choose the ending', m => m.pick]];
@@ -75,7 +75,7 @@ export function readManga(id) {
   function branch() {
     const box = h('section.panel.mpick'), tail = h('div'), start = queue.length;
     undo = () => { stop(); queue.length = start; fill(tail); fill(after); ask(); box.scrollIntoView({ block: 'center' }); };
-    const ask = () => fill(box, h('h2', m.pick.q), h('div.opts', m.pick.options.map(o => { const b = h('button.opt', { onclick: () => {
+    const ask = () => fill(box, h('h2', /[\u3040-\u30FF]/.test(m.pick.q) ? jp(m.pick.q) : m.pick.q), h('div.opts', m.pick.options.map(o => { const b = h('button.opt', { onclick: () => {
       stop(); box.querySelectorAll('.opt').forEach(x => (x.disabled = true)); b.classList.add('ok'); fill(tail, o.panels.map((x, i) => panel(x, m.panels.length + i))); place();
       requestAnimationFrame(() => tail.scrollIntoView({ block: 'start', behavior: 'smooth' })); done(true, o.end, o.note); if (!muted()) speak(plain(o.jp), { el: b, mode }).then(ok => ok && b.isConnected && !run && queue.length > start && play(start));
     } }, h('span', jp(o.jp), h('span.mtr', { hidden: !en }, o.en))); return b; })));

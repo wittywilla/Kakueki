@@ -1,6 +1,6 @@
 # Changelog
 
-## Next
+## 0.2.0-alpha
 
 - **A stamp for every anime episode**, whichever way it ends. It lands on the end screen, and episodes you finished before are already in your book. Finish a whole season for a gold stamp, and a whole series for a big one in rainbow foil. They wait until the last planned episode is out, and the book shows how far along you are.
 - **The stamp book looks and feels like a real one**, with stitched paper pages that turn, colored tabs, washi tape, and ink that's pressed a little unevenly. Every empty place says how to fill it, and the whole book can be read in Japanese only.
@@ -8,6 +8,11 @@
 - **Special stamps** in silver, gold and shimmering ink, for whole lines, long runs of study days, and a few surprises. They come from what you do, never from luck.
 - **Server owners can make their own stamps**, with pictures, shapes, inks and words, or a picture of their own. [How to make one](docs/SERVER.md#your-own-stamps).
 - A side quest, manga or conversation you finish without a connection is now saved, and sent when you're back online.
+- **Anime.** Short animated series for every level, from complete beginner to N1, with voices, sound effects, subtitles that suit your level, a quiz, and endings that depend on what you choose. They're made with the same characters as the manga.
+- **A careful second look at everything.** An AI playing a very strict Japanese tutor read the lessons, practice tests, manga, anime and most of the games. Hundreds of lines are now more natural, answers that could be argued with are gone, and stories no longer contradict themselves. It isn't a check by a native speaker, and those are still very welcome.
+- **Life in Japan:** your first IC card, road signs, bicycles, a day at school, clubs, university, shrines and temples, holidays, gifts, a neighborhood disaster drill, the public bath and more. Visiting or moving? Pick a path, or wander.
+- **Words on signs, books and labels follow their shape** in the drawings, and nobody's hand floats beside what they're holding.
+- Fixed: a story could stop if the browser never said that a voice clip had finished.
 - **New logos for Studio Norikoshi**, the made-up studio behind Kakueki's anime, and **end credits** that list the characters as if they were the real cast. They play after the story, and you can skip them.
 - **See how the sentence fits together:** in an anime with English subtitles, the part of the English that goes with what's being said lights up with the Japanese. *Hello, Mike* and *My First Local Train* have it so far.
 - In an anime's quiz, the answer you tap is read out loud.
@@ -15,8 +20,12 @@
 - **Whose voices these are:** wherever you can get the voice, and in Settings, Kakueki now says who the recordings belong to, and links to every voice's terms in English and easy Japanese. You can read it offline.
 - **A much bigger cast for the stories:** 40 new people, 10 new animals, a small household robot and a talking sneaker, and a way to build more people and animals in a story's script, with all kinds of hair, skin, ages and bodies, glasses, hearing aids, canes, wheelchairs and headscarves. There are 18 new voices too. [People for stories](docs/PEOPLE.md).
 - **Anime is easier to pick.** One big button starts or continues the right episode, and every series has its own page, from easiest to hardest. You can search, mark an episode or a whole series as watched or not watched, and undo it. Your marks and your place follow your account to your other devices.
+- **See which order to watch an anime in.** A series that tells one story shows its episodes as numbered stops on a line, with “Start here” or “Watch next” on the right one. Series you can watch in any order say so, and so does a series that comes after another one. If you jump ahead, the television tells you and lets you play it anyway.
 - When an episode ends, the main button is the next episode. Everything else says what it does.
 - Fixed: Japanese only mode in the anime player was laid out wrong, and the television could stay black after you pressed Next or Pause between two scenes.
+- **Visiting and living in Japan:** 41 topics, from check-in desks, allergies and earthquakes to leases, pay slips and My Number. Each has phrases to learn, scenes to practise, and facts from official sources with the day they were checked. Every topic has a scene at every level, from newcomers to N1, and a switch for Japanese only. There are 271 new stamps.
+- **What brings you to Japanese?** Say if you're visiting, moving, already living there, or here for the joy of it, and Kakueki suggests what to try next. You can skip it and change it in **Settings**. Nothing is ever hidden or locked.
+- Japan's emergency numbers, 119 and 110, are at the top of every page about visiting or living there.
 - In side quests you pay with a story card that holds pretend yen. Your own card and points are never used.
 - The daily places have six levels, from new to Japanese to N1, each with its own last question, and a Japanese-only switch.
 - Trash day follows Fukuoka's new plastic rule from February 1, 2027. Nobody buys alcohol at the konbini any more, and staff never promise that food is safe for an allergy.

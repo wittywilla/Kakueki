@@ -124,9 +124,10 @@ Open **Read** for:
 - **Ekimae Radio**, short programmes from a tiny studio by the station. Listen, answer two or three questions, then read the script if you like.
 - **Ekimae Shimbun**, a newspaper with articles on eight topics at every level. Read one or have it read to you, answer a few questions, then say what you think. **In brief** has short items for every stop from N3 up, made from that stop's own words.
 - **Manga** from two panels to sixteen. Choose a length to suit the time you have. **Vertical** switches to traditional top-to-bottom text.
-- **Anime**, short cartoons where you answer for the characters. Press the big button at the top to start, or to go on from where you stopped. Each series has its own page, where you can mark an episode as watched or not watched. Marking never changes your points or stamps.
+- **Anime**, short cartoons where you answer for the characters. Press the big button at the top to start, or to go on from where you stopped. Each series has its own page, where you can mark an episode as watched or not watched. Marking never changes your points or stamps. A series that tells one story shows its episodes as stops on a line, with the next one marked. If you can watch a series in any order, it says so. Nothing is locked, so you can always jump around.
 - **Side quests**, where you get something done in Japanese, such as buying lunch, catching a train, reporting a lost umbrella or talking to your boss. Fourteen are animated, with more than one ending.
 - **Your stamp book**, with a stamp for every stop, line, story, conversation, manga, article and side quest ending, and for days of study. See below.
+- **Visiting and living in Japan**, 41 topics for a trip, a move or everyday life, such as hotels, clinics, finding a home and work contracts. Search, or choose a level. Each topic has phrases, scenes to practise with made-up details, and facts with a link to check the latest. Every topic has a scene for newcomers and for each level from N5 to N1, and a **日本語だけ** switch that puts the explanations in Japanese too. It teaches the language and what to expect. It isn't legal, tax, immigration or medical advice.
 
 **Tap any word** to see its reading and meaning, hear it, or add it to your reviews. **English** shows the translation.
 
@@ -154,7 +155,7 @@ If you use a server, its owner can make stamps too. They have a part of the book
 
 | Game | What you practise |
 |---|---|
-| 色 **Colour trains** | Catching the train in the colour you hear |
+| 色 **Color trains** | Catching the train in the colour you hear |
 | は **Switch the track** | Picking the right particle |
 | 連 **Couple the cars** | Putting a sentence in order |
 | あ **Kana rush** | Reading kana quickly |

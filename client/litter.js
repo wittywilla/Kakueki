@@ -70,6 +70,7 @@ export function playStory(id) {
     fill(document.getElementById('app'), h('main.page.finish.ending.ltend', h('div.stamped', mike(face, 130), h('div.slam', { 'data-stamp-shown': `s:${q.id}:${end}` }, stampPic(q.id, end))), h('p.kicker', k.t(first ? 'got' : 'had')), h('h1', { tabindex: -1 }, jp(q.names[end])), !k.ja && h('p.lead', en), !k.ja && h('p', text), h('div.stack', h('button.btn.main.wide', { onclick: () => playStory(id) }, k.t('once')), h('a.btn.wide', { href: '#/psa' }, k.t('back'))),
       h('section', h('h2', k.t('rest')), h('ul.endings', Object.entries(q.endings).map(([e, v]) => h('li', { class: got[e] ? 'got' : '' }, stampPic(q.id, e, !!got[e]), got[e] ? [h('strong', jp(q.names[e])), !k.ja && h('small', howEarned(q.id, e))] : [h('strong', '？？？'), h('small', k.t('unknown'))])))))); scrollTo(0, 0); document.querySelector('.ltend h1').focus({ preventScroll: true });
   }
-  const front = () => { open(); draw(q.cover); const box = picker(front); show(h('div.lthead', h('div.ltmike', mike('wave', 64)), h('div', h('h2.qtitle', { tabindex: -1 }, k.J(q.title, { tap: false })), !k.ja && h('p', q.en))), h('p', k.t(q.about)), h('p.pnsoft', k.t('storiesAbout')), box); press([1, 'start', true]).then(() => run(q.story.start)); };
+  // The levels come before the small print, so the "More" button doesn't lie on them.
+  const front = () => { open(); draw(q.cover); const box = picker(front); show(h('div.lthead', h('div.ltmike', mike('wave', 64)), h('div', h('h2.qtitle', { tabindex: -1 }, k.J(q.title, { tap: false })), !k.ja && h('p', q.en))), h('p', k.t(q.about)), box, h('p.pnsoft', k.t('storiesAbout'))); press([1, 'start', true]).then(() => run(q.story.start)); };
   front();
 }
