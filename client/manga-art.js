@@ -345,12 +345,16 @@ const WEAR = {
 const KIT = peopleKit({ crossed, p, o, b, inked, lw: () => LW, color: () => !!paint, part, rest: r1 }), sized = n => SIZE[n] || sizeOf(n) || 1; Object.assign(WEAR, KIT.WEAR);
 const SIZE = { kid: .74, jii: .95, kumada: 1.06, mimi: .9 };
 // Things worn on the head, so they move with it. A newspaper counts, when it's raining.
+// A warm hat with flaps over the ears: the cap, and one flap with its string. -1 is the side away from where the face is turned.
+const EARCAP = () => inked('M-25-27q25-13 50 0l-1 14q-24-11-48 0z', DOTS), earflap = s => inked(`M${s * 17}-20L${s * 29}-19L${s * 31} 6Q${s * 26} 11 ${s * 21} 7z`, DOTS, LW * .9) + p(`M${s * 26} 9q${s * 2} 5 ${s * -1} 10`, 'none', LW * .7);
 const HAT = {
   sun: () => o(0, -17, 33, 6.5, W, LW) + p('M-18-18q0-21 18-21t18 21q-18 5-36 0z', W) + p('M-18.500-21q18.500 5 37 0v5q-18.500 5-37 0z', G, LW * .6),
   flat: () => inked('M-27-7q-2-21 25-22q24-1 29 17q-1 3-6 3q-22-6-48 2z', DOTS) + p('M0-29q12 3 21 20', 'none', LW * .6),
   rail: () => inked('M-26-13q-3-20 26-20t26 20z', DENSE) + p('M-26-13q26-6 52 0v6q-26-6-52 0z', W, LW * .8) + p('M-27-7q27-9 54 0q-10 6-27 4t-27-4z', K, LW * .5) + o(0, -22, 4, 4, W, LW * .7),
   news: () => p('M-44-10L0-42L44-10L37-3L0-30L-37-3z', W) + p('M-31-14L-5-33M-25-13L-4-28M31-14L5-33M25-13L4-28', 'none', LW * .6),
-  ears: (back, side) => { const flap = s => inked(`M${s * 17}-20L${s * 29}-19L${s * 31} 6Q${s * 26} 11 ${s * 21} 7z`, DOTS, LW * .9) + p(`M${s * 26} 9q${s * 2} 5 ${s * -1} 10`, 'none', LW * .7); return flap(-1) + (side ? '' : flap(1)) + inked('M-25-27q25-13 50 0l-1 14q-24-11-48 0z', DOTS); },
+  ears: (back, side) => earflap(-1) + (side ? '' : earflap(1)) + EARCAP(),
+  // Not finished yet: only the flap on the wearer's own left. It stays on that side whichever way they turn, so it's out of sight when that side faces away.
+  oneear: (back, side, mirror) => (side && !back ? (mirror < 0 ? earflap(-1) : '') : earflap((back ? -1 : 1) * mirror)) + EARCAP(),
 };
 Object.assign(HAT, KIT.HAT);
 // Somebody seen from behind: all hair, and a plain back.
@@ -396,7 +400,7 @@ function person(name, mood, q, mirror) {
   const own = mk?.animal ? dx => KIT.animalHead(mk, dx, q.back) : HEAD[name], [look1, say1, marks1 = ''] = P.face ? P.face() : face(), look0 = own ? SNOUT.eyes(look1) : look1, say0 = own ? SNOUT.mouth(say1) : say1, marks = own ? SNOUT.marks(marks1 === blush() ? cheeks() : marks1, mood) : marks1, features = dye(mood === 'tired' ? 'weary' : 'face', part('f-eyes', look0) + part('f-mouth', say0) + marks), lids = paint && !P.face ? `<g class="f-lids" display="none">${own ? SNOUT.eyes(p('M-13-1q4 2.500 8 0M5-1q4 2.500 8 0')) : p('M-13-1q4 2.500 8 0M5-1q4 2.500 8 0')}</g>` + part('f-talk', speech(own ? 1 : 0)) : '';
   const madeHead = () => { const [back, front, top] = KIT.hair(mk, !!HAT[q.hat]), scarf = mk.hair[0] === 'scarf'; return (capped ? '' : dye('hair', back)) + (scarf ? '' : part('f-ears', dye('skin', fur(ear(-25) + (side ? '' : ear(25)))))) + dye('skin', fur(o(0, 0, 25, 25))) + dye('hair', KIT.beard(mk, skin, look * 4.5) + (capped && !scarf ? '' : top + front)) + KIT.aid(mk, side); };
   const skull = own ? own(look * 4.5, q) : mk ? madeHead() : part('f-ears', dye('skin', ear(-25) + (side ? '' : ear(25)))) + dye('skin', o(0, 0, 25, 25)) + (capped ? '' : dye('hair', HAIR[HAT[q.hat] && HAIR[name + 'bare'] ? name + 'bare' : name]()));
-  const hat = HAT[q.hat] ? tint({ k: 'hat', name: q.hat }, HAT[q.hat](q.back, side)) : '';
+  const hat = HAT[q.hat] ? tint({ k: 'hat', name: q.hat }, HAT[q.hat](q.back, side, mirror)) : '';
   const head = q.back && !own ? `<g transform="translate(0 -124)">${part('f-head', dye('skin', mk?.hair[0] === 'scarf' ? '' : fur(ear(-25) + ear(25) + o(0, 0, 25, 25))) + (capped && mk?.hair[0] !== 'scarf' ? '' : dye('hair', mk ? KIT.backHair(mk) : backHead(name, hat))) + (mk ? KIT.aid(mk) : '') + hat)}</g>` : `<g transform="translate(0 -124) rotate(${q.tilt ?? P.tilt ?? 0})">${part('f-head', `${skull}<g transform="translate(${look * (name === 'mei' ? 2 : 4.5)} 4)">${own && q.back ? '' : `${mk && !own ? KIT.marks(mk) : ''}${P.face ? '' : specs + (dark ? '' : lens)}${features}${lids}${dark ? lens : ''}${mk && !own ? KIT.overMouth(mk) : EXTRA[name]?.() || ''}`}</g>${hat}`)}</g>`;
   const coat = dye('top', q.back ? inked(TORSO, fit.main || fit.sleeve || W) + p('M-8-95q8 4 16 0M0-62v14', 'none', LW * .7) : fit.top()).replace(VEE, () => dye('skin', fur(p('M-5-97h10L-.500-88.500z', W, 0)))), slim = (P.tuck ? .6 : side ? .82 : 1) * broad, dress = slim === 1 ? coat : `<g transform="scale(${r1(slim * 100) / 100} 1)">${coat}</g>`, tail = mk && !P.tuck ? KIT.tail(mk) : '';
   const inChair = q.pose === 'chair' && KIT.chair(q.step), stick = mk && !both ? KIT.stick(mk, { ...R, pose: q.pose || 'stand' }, q.step) : '', wheel = inChair ? `<g transform="rotate(${r1(-lean)} 0 -50) translate(${-hx} ${-hy})">${inChair[1]}</g>` : '';

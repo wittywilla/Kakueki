@@ -4,6 +4,11 @@ globalThis.document ??= {};
 const { placed, figure, holding } = await import('../client/manga-art.js'), { placeNoise, footstep } = await import('../client/anime-sound.js'), { SET_SOUND, SET_PLACES } = await import('../client/anime-sets.js'), { made } = await import('../client/anime-people.js');
 const fig = (name, q) => placed({ cam: 'wide', who: [[name, 100, 'plain', q]] })[0], draw = (name, q) => figure(fig(name, q)), flaps = s => new Set(s.match(/M-?17-20L-?29-19L/g)).size;
 test('the hat with ears has one on each side, and only the near one when seen half from the side', () => { for (const n of ['kid', 'jii', 'mimi', 'haru']) { assert.equal(flaps(draw(n, { hat: 'ears' })), 2, n); assert.equal(flaps(draw(n, { hat: 'ears', face: -1 })), 2, n); assert.equal(flaps(draw(n, { hat: 'ears', pose: 'crouch' })), 1, n); } });
+test('the half-made hat keeps its one flap on the left of whoever wears it', () => { // on the right of the picture from the front, and on the left from behind. Turned to the left of the picture, the ear we see is that one
+  const where = q => { const f = fig('kid', { hat: 'oneear', ...q }), m = [...new Set(figure(f).match(/M-?17-20L-?29-19L/g))]; return m.length ? m.map(x => (x.startsWith('M-') ? -1 : 1) * f.mirror) : []; };
+  for (const face of [undefined, 1, -1]) { assert.deepEqual(where({ face }), [1], 'front ' + face); assert.deepEqual(where({ face, back: 1 }), [-1], 'back ' + face); }
+  for (const pose of ['sit', 'crouch', 'walk', 'run', 'bow']) { assert.deepEqual(where({ pose, face: 1 }), [], pose + ', turned away'); assert.deepEqual(where({ pose, face: -1 }), [1], pose + ', that side to us'); }
+});
 test('a microphone is at the mouth when somebody talks into it, and never over the eyes', () => {
   for (const n of ['mic', 'n4mic']) for (const arm of ['hold', 'front', 'chin', 'mouth']) for (const side of ['l', 'r']) for (const face of [undefined, 1, -1]) for (const pose of [undefined, 'sit', 'walk']) {
     const [v] = holding(fig('ken', { hold: [n, side], a: side === 'l' ? `${arm} down` : `down ${arm}`, face, pose })), at = [n, arm, side, face, pose].join(' '), [x, y] = v.hand; assert.ok(Math.hypot(x, y + 96) < 46, 'within reach of the mouth: ' + at); assert.ok(y > -92 && y < -50, 'the hand is below the chin: ' + at);
