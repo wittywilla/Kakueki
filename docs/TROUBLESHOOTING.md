@@ -29,7 +29,7 @@ Find what you see, and try the first thing it says. Your progress is saved as yo
 
 **There's no sound at all.** Check that **Settings > Voice > Sound** is on, and that your device isn't on silent.
 
-**There's a button called Get the voice.** Press it. Kakueki's voice is a separate download of 380 MB, in the desktop app and on servers. You only do it once.
+**There's a button called Get the voice.** Press it. Kakueki's voice is a separate download of 840 MB, in the desktop app and on servers. You only do it once.
 
 **"The voice isn't on this server yet."** Only the server's owner can add it. Ask them to open the map and press **Get the voice**.
 

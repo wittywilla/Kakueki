@@ -10,7 +10,7 @@ Attach `VOICEVOX-TERMS.txt` to every release that has a voice file or links to o
 
 ## Download
 
-*A table of the files for each system. Then:* press **Get the voice** on the map. That's one download of about *380* MB.
+*A table of the files for each system. Then:* press **Get the voice** on the map. That's one download of about *840* MB.
 
 ## What's new
 

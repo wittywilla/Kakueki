@@ -26,7 +26,7 @@ Each system has two versions. The **installed** one is best for most people. The
 | Linux, most computers | `linux-x64.deb` | `linux-x64-portable.AppImage` |
 | Linux on ARM | `linux-arm64.deb` | `linux-arm64-portable.AppImage` |
 
-The Mac version needs macOS 13 or later. Every download is about 100 to 130 MB. The voice is a separate download of 380 MB, which the app fetches when you press **Get the voice**. The recordings belong to the makers of each voice, and anybody who gets the file has to follow [their terms](VOICES.md#what-the-voices-terms-say).
+The Mac version needs macOS 13 or later. Every download is about 100 to 130 MB. The voice is a separate download of 840 MB, which the app fetches when you press **Get the voice**. The recordings belong to the makers of each voice, and anybody who gets the file has to follow [their terms](VOICES.md#what-the-voices-terms-say).
 
 ### Kakueki Lite for computers
 
