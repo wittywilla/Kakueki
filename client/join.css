@@ -1,0 +1,9 @@
+/* Joining a server, and leaving one again. */
+.auth.join{max-width:480px}.join .panel{text-align:left}.join h1{margin:12px 0 8px}.join .lead{text-wrap:balance}.join:focus{outline:none}
+.jn-at{overflow-wrap:break-word;overflow-wrap:anywhere}.jn-who{display:flex;gap:14px;align-items:center;margin:0 0 14px}.jn-who>div{display:grid;min-width:0}.jn-who strong{font-size:1.15rem;overflow-wrap:break-word;overflow-wrap:anywhere}.jn-who img{flex:none}
+.jn-pick{margin:0}.jn-pick>legend{margin-bottom:10px}.jn-pick>label{display:flex;gap:12px;align-items:flex-start;padding:14px;min-height:52px;border:2px solid var(--edge);border-radius:16px;cursor:pointer}.jn-pick>label+label{margin-top:10px}
+.jn-pick input{flex:none;width:24px;height:24px;margin:1px 0 0;accent-color:var(--go)}.jn-pick>label.on{border-color:var(--go);background:var(--fill)}.jn-pick span{display:grid;gap:2px;min-width:0}.jn-pick label:focus-within{outline:3px solid var(--go);outline-offset:2px}.jn-pick input:focus{outline:none}
+.jn-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0}.jn-two>div{background:var(--fill);border-radius:14px;padding:12px}.jn-two dt{font-weight:700}.jn-two dd{margin:0}
+.jn-list{margin:0;padding-left:1.2em}.jn-list li{margin:2px 0;overflow-wrap:break-word;overflow-wrap:anywhere}.jn-copies{display:grid;gap:10px;margin:0;padding:0;list-style:none}.jn-copies li{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between}
+@media(max-width:340px){.jn-two{grid-template-columns:minmax(0,1fr)}}@media(max-height:560px){.join .mike{width:64px;height:auto}}
+@media(min-width:900px){.auth.join{max-width:560px}}

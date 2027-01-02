@@ -109,6 +109,13 @@
 @ season 1 8 | だれ の 昼[ひる]ごはん ？ | Whose Lunch?
 @ about Every day at noon, Mike buys one fish with one coin. And every day, Mike's stomach growls all the way home. So who's eating the fish?
 
+## the-quiet-drum | N5 | 静[しず]か な 太鼓[たいこ] | The Quiet Drum
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-quiet-drum
+@ watch in order
+@ season 1 8 | 聞[き]く 人[ひと] | The One Who Listens
+@ about The biggest drum in the festival goes to the quietest child in town. Hibiki is scared of everybody looking. But Hibiki can hear things that nobody else can.
+
 ## the-landlords-handbook | N2 | 大家[おおや]さん の 心得[こころえ] | The Landlord's Handbook
 @ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
 @ theme the-landlords-handbook

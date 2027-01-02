@@ -81,7 +81,7 @@ aisha 150 sweat wear=uniform
 サラ> はい 。 … 松本[まつもと] さん 、 すみません でした=です 。 | {はい Yes}. ...{松本+さん Mr. Matsumoto}, (I'm) {すみません+でした sorry}.
 サラ> バス は 、 耳[みみ] が いい ん です ね 。 | {バス Bus} {ん+です has} {いい good} {耳 ears}, doesn't she?
 * react genzo surprised
-[xn5ksea wide] 10:20. The other Number 3 stops across the road. Sota is the first one out of the door. Matsumoto stands on the far side.
+[xn5ksea wide] 10:20. The other Number 3 comes, and stops. Sota is the first one out of the door. Matsumoto stands at the stop.
 + xn5kbus3 262 168 84 back
 genzo 56 puzzled
 minato 196 shock from=right by=run in=.6
@@ -94,9 +94,9 @@ minato 196 shock from=right by=run in=.6
 &= before
 [xn5kmap2 close] The old man asked, "Where's Bus?" It was the name of his cat. He goes around to the left, and she goes around to the right.
 そうた> … だから 、 会[あ]えない=会う ん です 。 | ...{だから So} (they) {会えない+ん+です can't meet}. | off
-&= good | ここ です ！ | Here! | ここ is where you are. Sota had never shouted across a street before. It was the right word, and the right moment.
+&= good | ここ です ！ | Here! | ここ is where you are. Sota had never shouted in the street before. It was the right word, and the right moment.
 ^ 「 ここ 」 は 、 話[はな]す 人[ひと] の 近[ちか]く です 。
-[xn5ksea wide] Everybody at the stop looks at Sota. He holds the basket up as high as he can.
+[xn5ksea wide] Everybody at the stop looks at Sota. He holds the basket out, so that the whole street can see it.
 + xn5kbus3 262 168 84 back
 minato 170 proud up,hold hold=xn5kcatbasket,r,100
 * sound cat-meow

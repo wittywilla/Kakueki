@@ -46,9 +46,9 @@ aisha 238 happy wear=uniform
 松本> いいえ 。 この バス じゃない ん です 。 | {いいえ No}. (It) {じゃない+ん+です isn't} {この this} {バス bus}.
 aisha puzzled
 サラ> … どの バス です か ？ | ...{どの Which} {バス bus} {です+か is} (it)?
-[xn5kbus mid] The old man holds one hand low above the floor, to show how big it is.
-genzo 96 gentle
-aisha 240 puzzled wear=uniform
+[xn5kbus wide] The old man holds one hand low above the floor, to show how big it is.
+genzo 124 gentle down,low
+aisha 238 puzzled wear=uniform
 松本> 小[ちい]さい です 。 このくらい 。 | (It) {です is} {小さい small}. {このくらい About this big}.
 サラ> … 小[ちい]さい 、 バス … 。 | ...A {小さい small} {バス bus}...
 ?> サラ | どんな バス です か 。 | {どんな What kind of} {バス bus} {です+か is} (it)? | 松本
@@ -114,7 +114,7 @@ minato shock
 ^ 「 … と 書[か]いて あります 」 の 前[まえ] は 、 本当[ほんとう] に ある 字[じ] だけ です 。
 [xn5kbus mid] Kiku holds a toy bus in front of the cat. The cat looks past it, at Sota.
 + xn5kcatbasket 124 168 140
-tomoe 246 love hold,down hold=xn5ktoybus,l,110
+tomoe 262 love out,down hold=xn5ktoybus,l,130
 きく> ほら 、 好[す]き な バス だ よ 。 | {ほら Look}, (it) {だ is} a {バス bus}, (which you) {好き+な like}.
 * sound cat-meow
 * wait .3
