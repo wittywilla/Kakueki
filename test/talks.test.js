@@ -1,6 +1,6 @@
 // Conversations at stops and Ekimae Radio: the files, the parser, and what the screens ask of a learner.
 import { test } from 'node:test'; import assert from 'node:assert/strict';
-import { loadContent } from '../server/content.js'; import { parseTalks, parsePeople, parseWords, dictionaryForm } from '../server/talks.js'; import { spokenIds } from '../server/course.js';
+import { readFileSync } from 'node:fs'; import { loadContent } from '../server/content.js'; import { parseTalks, parsePeople, parseWords, dictionaryForm } from '../server/talks.js'; import { spokenIds } from '../server/course.js';
 import { CAST } from '../client/cast.js'; import { parseTokens, plain, hasJapanese } from '../client/text.js'; import { FRAMES, frame } from '../client/art.js'; import { voiceKey } from '../server/recordings.js';
 globalThis.document ??= { createElement: () => ({}), body: {}, addEventListener() {}, documentElement: { dataset: {} }, querySelector: () => null }; globalThis.addEventListener ??= () => {}; globalThis.Audio ??= class {}; globalThis.localStorage ??= { getItem: () => null, setItem() {} }; globalThis.matchMedia ??= () => ({ matches: false, addEventListener() {} }); globalThis.MutationObserver ??= class { observe() {} takeRecords() {} }; globalThis.ResizeObserver ??= class { observe() {} };
 const { tiles, fine, keysIn, taskFor } = await import('../client/talks.js');
@@ -43,8 +43,14 @@ test('programmes are a comfortable length', () => {
   const secs = t => Math.round(t.lines.reduce((a, l) => a + parseTokens(l.jp).filter(k => !k.punct).reduce((n, k) => n + k.kana.replace(/[ゃゅょャュョァィゥェォ]/g, '').length, 0) / 7 + (l.jp.match(/[。、！？…]/g)?.length || 0) * .25 + .35, 0));
   assert.deepEqual(radio.map(t => [t.id, secs(t)]).filter(([, s]) => s < 40 || s > 92), []);
 });
+let list; const recordingList = async () => (list ||= await (await import('../scripts/voice-lines.js')).voiceLines(c)); // slow to build, so it's built once
+test('every anime quiz answer is on the recording list, in the voice of the host', async () => {
+  const { ANIME } = await import('../client/anime-list.js'), { parseStories } = await import('../client/story-text.js'), lines = await recordingList(), missing = []; let n = 0;
+  for (const a of ANIME) for (const q of parseStories(readFileSync(new URL('../client/anime/' + a.file, import.meta.url), 'utf8')).stories[0].asks) for (const o of q.o) { n++; if (!lines.has(voiceKey(plain(o), 'P'))) missing.push(`${a.id}: ${plain(o)}`); }
+  assert.ok(n > 100); assert.deepEqual(missing, []);
+});
 test('every spoken line is on the recording list, in its own voice', async () => {
-  const { voiceLines } = await import('../scripts/voice-lines.js'), lines = await voiceLines(c), missing = [];
+  const lines = await recordingList(), missing = [];
   for (const t of all) for (const [who, jp] of [...t.lines.map(l => [l.who, l.jp]), ...(t.also || []).map(a => ['ミケ', a.jp])]) if (!lines.has(voiceKey(plain(jp), people[who].voice))) missing.push(`${t.id} ${who}: ${plain(jp)}`);
   for (const t of all) for (const s of texts(t)) for (const k of parseTokens(s)) if (!k.punct && hasJapanese(k.surface) && words[k.surface] && !lines.has(voiceKey(k.surface, 'n')) && t.lines.some(l => l.jp.includes(s))) missing.push(k.surface);
   assert.deepEqual(missing, []);

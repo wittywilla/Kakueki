@@ -49,3 +49,11 @@ test('a character has the same voice everywhere, and one that suits how they loo
   for (const [ja, en] of Object.entries({ ミケ: 'Mike', ハル: 'Haru', メイ: 'Mei', ケン: 'Ken', おばあさん: 'Grandma', ミミ: 'Mimi', マイマイ: 'Maimai', くまだ: 'Kumada', ペン田: 'Penda', ポンコツ3号: 'Ponkotsu No. 3' })) assert.equal(ROLE[ja] || 'n', ALWAYS[en], ja);
   for (const [who, fig] of Object.entries(WHO)) if (SUITS[fig] && who in ROLE) assert.ok(SUITS[fig].includes(ROLE[who] || 'n'), `${who} is drawn as ${fig} but has voice ${ROLE[who]}`);
 });
+test('English can be marked to light up with the Japanese, and a mistake is explained', () => {
+  const src = en => `# t-1 | N5 | 猫[ねこ] | Cat\n@ kind anime\n@ cast ミケ mike n Mike\n[park wide] Mike sits.\nmike C happy\nミケ> 駅[えき] の 猫[ねこ] です=だ 。 駅[えき] ！ | ${en}`, said = en => parseStories(src(en)), line = r => r.stories[0]?.scenes[0].steps.find(t => t.t === 'say'), why = en => said(en).problems.map(p => p.message).join(' ');
+  const t = line(said("{です I'm} the {駅 station} {猫 cat}. {駅#2 Station}!")); assert.equal(t.en, "I'm the station cat. Station!"); assert.deepEqual(t.at, [["I'm", [3]], [' the '], ['station', [0]], [' '], ['cat', [2]], ['. '], ['Station', [5]], ['!']]);
+  assert.equal(line(said("I'm the station cat.")).at, undefined); assert.deepEqual(line(said('{猫+です A cat}.')).at[0], ['A cat', [2, 3]]);
+  assert.match(why('{犬 A dog}.'), /isn't a word in this line/); assert.match(why('{猫#2 A cat}.'), /isn't a word/); assert.match(why('{猫 A cat.'), /needs its own/); assert.match(why('{猫} A cat.'), /needs a Japanese word/);
+  const WAITING = ['snow-day', 'little-zoo', 'one-photo']; // finished before marks existed. Take a series off this list once its English is marked.
+  for (const a of ANIME.filter(a => ['NEW', 'N5'].includes(a.level) && !WAITING.some(w => a.id.startsWith(`a-${w}-`)))) { const all = lines(load(a).stories[0]), marked = all.filter(t => t.at); assert.ok(marked.length > all.length * .6, `${a.id}: ${marked.length} of ${all.length} lines are marked`); for (const t of marked) assert.equal(t.at.map(x => x[0]).join(''), t.en, a.id); }
+});
