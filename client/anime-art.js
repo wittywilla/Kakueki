@@ -1,6 +1,7 @@
 // Anime in colour: the same figures, props and places as the manga (manga-art.js), painted, and with scenery that moves by itself.
 // The drawing is ink on paper; this file only decides which paint goes on which part. All original.
 import { painted, figure, propArt, backdrop, TONES } from './manga-art.js';
+import { SET_PROPS, SET_PLACES } from './anime-sets.js';
 const K = '#1B1B1F', W = '#FFFEFA', G = '#C9C8CC', M = '#8C8B92', DOTS = 'url(#dots)', DENSE = 'url(#dense)', CHECK = 'url(#check)', NIGHT = '#33323A';
 const LINE = '#2A2433', SKIN = '#FFE6D2';
 // A paint pot: what paper, light grey, mid grey, dots, dense dots, check and solid black turn into. Lines stay ink unless `M` is given.
@@ -22,7 +23,8 @@ const LOOK = {
   maimai: { skin: pot('#BFE08A'), shell: pot('#F29A55', G, '#F29A55', G, '#B8622A'), cap: pot('#FFD15C', G, G, '#26406E', '#D2485A'), sign: pot(W, W, W, W, '#D2485A') },
   mike: { fleece: { ...pot('#FFFBF5', G, '#FBB35F', G, '#5B4650', '#F39CA6') }, cap: pot('#FFD15C', G, G, '#2C4E86', '#D2485A') },
 };
-const WEAR = { work: { top: pot('#FFFFFF', G, G, G, '#3F6EA8'), sleeve: pot('#FFFFFF') }, coat: { top: pot('#FFFFFF', '#9CC9E8', G, G, '#3F6EA8'), sleeve: pot('#FFFFFF'), fall: pot('#FFFFFF') }, apron: { top: null, fall: pot('#F0806C', '#F0806C') }, yukata: { top: pot('#FFF6EC', G, '#5B7CC0', G, '#E8604C'), sleeve: pot('#5B7CC0', G, '#5B7CC0'), fall: pot('#5B7CC0', G, '#5B7CC0') }, scarf: { top: pot('#FFF6EC', '#C98A5A', '#E8604C'), sleeve: pot('#C98A5A', '#C98A5A'), fall: pot('#C98A5A', '#C98A5A') }, blanket: { top: pot(W, G, G, 'url(#ck2)'), sleeve: pot(W, G, G, 'url(#ck2)'), fall: pot(W, G, G, 'url(#ck2)') } };
+const HATS = { sun: pot('#F6E0B0', '#3B3346'), flat: pot('#8C7A5A', G, '#8C7A5A'), rail: pot('#F4C24D', G, G, '#26324F'), news: pot('#F4F1EA'), ears: pot(W, G, '#E8604C') };
+const WEAR = { overcoat: { top: pot('#FFF6EC', '#6C8FBF'), sleeve: pot('#6C8FBF', '#6C8FBF'), fall: pot('#6C8FBF', '#6C8FBF') }, uniform: { top: pot('#F4C24D', G, G, '#33415F'), sleeve: pot('#33415F', G, G, '#33415F'), leg: pot('#33415F', G, G, '#33415F') }, work: { top: pot('#FFFFFF', G, G, G, '#3F6EA8'), sleeve: pot('#FFFFFF') }, coat: { top: pot('#FFFFFF', '#9CC9E8', G, G, '#3F6EA8'), sleeve: pot('#FFFFFF'), fall: pot('#FFFFFF') }, apron: { top: null, fall: pot('#F0806C', '#F0806C') }, yukata: { top: pot('#FFF6EC', G, '#5B7CC0', G, '#E8604C'), sleeve: pot('#5B7CC0', G, '#5B7CC0'), fall: pot('#5B7CC0', G, '#5B7CC0') }, scarf: { top: pot('#FFF6EC', '#C98A5A', '#E8604C'), sleeve: pot('#C98A5A', '#C98A5A'), fall: pot('#C98A5A', '#C98A5A') }, blanket: { top: pot(W, G, G, 'url(#ck2)'), sleeve: pot(W, G, G, 'url(#ck2)'), fall: pot(W, G, G, 'url(#ck2)') } };
 // Props: each has its own colours, and anything without an entry gets a warm, neutral set.
 const THINGS = {
   umbrella: pot('#FF8F7A', G, G, '#F0604E'), phone: pot('#3B4A66', '#A6DDF0', G, G), table: pot('#E2B07A'), desk: pot('#D9A873'), counter: pot('#F3D6A6', '#F6F1E4', '#E39A63'), chair: pot('#D08F5C'), bench: pot('#6FA8C9', '#5E93B5', '#6FA8C9', '#4F7F9E'), fridge: pot('#DDF0F2'), fridgeopen: pot('#EAF7F8', '#FFF3C9'), cake: pot('#FFF6EC', '#FFD9B8', '#F5A3A0', G, '#E4455A'), onigiri: pot('#FFFFFF', G, G, G, '#2F4A3B'), ticket: pot('#FFD3C0', '#F6A98D', '#F6A98D'), train: pot('#F4F6F8', '#9ED3E6', '#E8604C', '#E8604C', '#E8604C'),
@@ -32,7 +34,9 @@ const PLAIN = pot('#FFF3DF', '#E3C79F', '#F0CFA0', '#C98F5A'), clean = { ...pot(
 export const brush = (part, s) => {
   if (part.k === 'weary') return s.replaceAll(`"${M}"`, '"#9A8CA8"').replaceAll(`"${K}"`, `"${LINE}"`);
   if (part.k === 'face') return s.replaceAll(`fill="${M}"`, 'fill="#D9606C"').replaceAll(`stroke="${M}"`, 'stroke="#F2938F"').replaceAll(`"${K}"`, `"${LINE}"`);
-  if (part.k === 'prop') return dip(s, THINGS[part.name] || PLAIN); const own = LOOK[part.name] || LOOK.haru, c = (part.wear && WEAR[part.wear]?.[part.k]) || own[part.k]; return c ? dip(s, c) : s;
+  if (part.k === 'hat') return dip(s, HATS[part.name]); if (part.k === 'glove') return s;
+  if (part.k === 'prop' && SET_PROPS[part.name]) return s.replaceAll(`stroke="${K}"`, `stroke="${LINE}"`);
+  if (part.k === 'prop') return dip(s, THINGS[part.name] || PLAIN); const own = LOOK[part.name] || LOOK.haru, c = (part.wear && WEAR[part.name === 'mimi' && part.wear === 'overcoat' ? 'scarf' : part.wear]?.[part.k]) || own[part.k]; return c ? dip(s, c) : s;
 };
 // One figure by itself, feet at the origin, in parts that CSS and the player can move.
 const cache = new Map();
@@ -52,5 +56,5 @@ const WALL = {
 const DARK = { nightroom: '#3A3F78', night: '#2E3468', pane: '#2E3468', snow: '#4A5590', nightsea: '#28305C' };
 export const BARE = new Set(['tone', 'focus', 'flash', 'shock', 'speed']);
 // With `night`, a daytime place keeps its own colours and the player lays the dark over it.
-export const place = (name, wide) => { const c = WALL[name] || PLAIN, art = dip(backdrop(name, wide), BARE.has(name) ? c : { ...c, [K]: c[K] }); return (DARK[name] ? art.replaceAll(NIGHT, DARK[name]) : art).replaceAll(`stroke="${K}"`, `stroke="${LINE}"`); };
+export const place = (name, wide) => { if (SET_PLACES[name]) return backdrop(name, wide).replaceAll(`stroke="${K}"`, `stroke="${LINE}"`); const c = WALL[name] || PLAIN, art = dip(backdrop(name, wide), BARE.has(name) ? c : { ...c, [K]: c[K] }); return (DARK[name] ? art.replaceAll(NIGHT, DARK[name]) : art).replaceAll(`stroke="${K}"`, `stroke="${LINE}"`); };
 export const wallOf = name => (DARK[name] || (WALL[name] || PLAIN)[W]);

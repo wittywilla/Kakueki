@@ -1,0 +1,28 @@
+// What a scene's description says is there has to be in its picture: the description is read aloud to people who can't see it, and the story leans on it.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { parseStories } from '../client/story-text.js';
+const DIR = new URL('../client/anime/', import.meta.url);
+// A thing that a description can name, and everything that draws it: a prop, something held or worn, a figure, a pose or a place that has one in it.
+const SHOWN = {
+  'armchair': 'armchair', 'low table': 'lowtable', 'desk': 'desk stampdesk tabletop', 'bench': 'bench', 'counter|drinks stand': 'stall stand counter tabletop', 'drinks machine': 'vending', 'ink pad': 'inkpad stampdesk',
+  'book(?!s|case)': 'stampbook openbook pawold pawpage lastpage book sketchbook', 'sketchbook': 'sketchbook', 'paw prints?': 'pawold pawpage', 'page': 'openbook pawold pawpage lastpage', 'ledgers': 'ledgers', 'photo(graph)?': 'classphoto',
+  'envelope': 'resignation resignback envelope', 'letter, unfolded': 'rejected', 'red pen(?!cil)': 'rejected', 'tray': 'tray', 'mailbag': 'mailbag envelopebag', 'form': 'form formflat formblankflat formsealedflat formsealed', 'seal': 'hanko form', 'list': 'slip namelist', 'floor plan': 'trainplan',
+  'diagram|slanting lines|huge sheet': 'diagram', 'ruler': 'ruler', 'red pencil': 'redpencil', 'map': 'lakemap map', 'finger': 'finger finger2', 'ticket(?! gate)': 'ticket oldticket', 'lamps?(?!s)': 'lamp oldcarriage', 'cardboard boxes': 'box',
+  'cups?': 'papercup papercuphot tea', 'bowl of tea': 'teabowl', 'tea': 'tea teabowl', 'fish-shaped cake': 'taiyaki', 'suitcase': 'suitcase', 'briefcase|bag': 'bag taiyakibag mailbag', 'phone': 'phone', 'umbrellas?': 'umbrella lostoffice', 'newspaper': 'news', 'piece of paper|sign': 'memo sketchbook', 'watch(?!es)': 'stopwatch', 'clock': 'clockfive clockeight',
+  'hat': 'sun hat', 'scarf': 'scarf ears', 'flat cap': 'flat', 'station(master\'s)? cap': 'mike', 'coat': 'overcoat coat', 'apron': 'apron', 'uniform': 'uniform', 'suit(?!case)': 'boss', 'tie': 'penda', 'gloves?': 'gloves finger2 oldticket', 'slippers': 'slippers', 'glass(?!es)': 'lasttrainwindow',
+  'train(?! to| has gone|\'s train)': 'train trainopen trainshut lasttrain lasttrainopen lasttrainwindow carriage trainplan cab', 'doorway': 'doorway', 'door(?!way|s)': 'doorway shutdoor lostoffice', 'doors': 'trainopen trainshut lasttrain lasttrainopen lasttrainwindow', 'window': 'library oldline oldlineopen carriage window', 'shelves': 'lostoffice library', 'track(?!s)|rails': 'track oldline oldlineopen', 'gate': 'gate', 'lake': 'lake', 'beach|sea': 'beach', 'park': 'park carriage', 'platform': 'station platform trainopen lasttrain cab', 'corridor': 'corridor', 'library': 'library', 'carriage': 'carriage oldcarriage',
+  'rain(y)?': 'rain', 'petals': 'petals', 'gust': 'wind', 'snail|Maimai': 'maimai', 'robot|Ponkotsu': 'ponkotsu', 'Mike|cat': 'mike', 'Penda': 'penda', 'Kumada|bear': 'kumada', 'Mimi|rabbit(?! on)': 'mimi', 'Haru(?!\'s feet)': 'haru', 'Grandma': 'gran', 'Mei(?!\'s side)': 'mei', 'Gen': 'jii', 'Sasaki|Ōgami': 'boss', 'Tadokoro': 'clerk', 'Tsukishima': 'mei', 'Aoki|Ken': 'ken',
+};
+// Named in the words on purpose, but not in the picture: who somebody is pointing at, or what has just gone.
+const UNSEEN = { 'n4-01.txt': [/The train has gone/] };
+const drawn = x => { const all = new Set([x.bg, x.weather]), q = o => { if (!o) return; for (const v of [].concat(o.hold || [])) all.add(Array.isArray(v) ? v[0] : v); for (const k of ['wear', 'hat', 'feet', 'pose']) if (o[k]) all.add(o[k]); if (o.gloves) all.add('gloves'); };
+  for (const p of x.prop || []) all.add(p[0]); for (const w of x.who || []) { all.add(w[0]); q(w[3]); } for (const t of x.steps) { if (t.t === 'prop') all.add(t.prop[0]); if (t.t === 'fig') { all.add(t.name); q(t.q); } if (t.t === 'weather') all.add(t.name); } return all; };
+export function missing(x) { const all = drawn(x), out = []; for (const [word, by] of Object.entries(SHOWN)) { const m = x.alt.match(new RegExp(`(?<![\\w-])(?:${word})(?![\\w-])`)); if (m && !by.split(' ').some(n => all.has(n))) out.push(m[0]); } return out; }
+
+for (const f of fs.readdirSync(DIR).filter(f => /^n\d.*\.txt$/.test(f))) test(`${f}: everything a scene's description names is in its picture`, () => {
+  const m = parseStories(fs.readFileSync(new URL(f, DIR), 'utf8')).stories[0], scenes = [...m.scenes, ...(m.endings || []).flatMap(e => e.scenes), ...(m.always?.scenes || []), ...(m.next?.scenes || [])]; assert.ok(scenes.length > 10);
+  assert.deepEqual(scenes.filter(x => !(UNSEEN[f] || []).some(r => r.test(x.alt))).map(x => [x.alt, missing(x)]).filter(([, l]) => l.length), []);
+});
+test('the check notices a thing that was left out', () => assert.deepEqual(missing({ alt: 'Haru sits at a low table.', bg: 'room', who: [['haru', 170, 'plain', {}]], steps: [] }), ['low table']));

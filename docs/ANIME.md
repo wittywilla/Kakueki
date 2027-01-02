@@ -12,6 +12,8 @@ For anyone writing an episode. **This page gives away every ending.** The script
 | N2 | Section Chief Penda Works Late | 26 | 2 of 13 | 6 to 10 min |
 | N1 | The Moonlit Timetable | 26 | 2 of 13 | 8 to 12 min, or more |
 
+My First Local Train also has an **episode 0**, for somebody who knows no Japanese yet. It tells the opening again in its own few words, with the sounds in English letters, and isn't counted in the 36.
+
 ## Rules for every episode
 
 1. **Write the story first.** Would somebody who already speaks Japanese keep watching? If not, change the story, then fit the language to the level.

@@ -342,7 +342,7 @@ maimai R proud; mimi L puzzled
 ミミ> … 今[いま] 、 十時[じゅうじ] です よ 。|...It's ten now.
 [shock close] Maimai's eyestalks shoot up.
 maimai C! shock
-! ガーン
+! ガーン | left
 マイマイ> えっ 。|What?
 [carriage wide] On a local train, Maimai cries. Mimi holds out a packed lunch.
 maimai R cry; mimi L happy hold,hold hold=bento,both,60

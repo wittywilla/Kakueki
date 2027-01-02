@@ -4,6 +4,7 @@
 // feet at the origin and placed by a camera: "wide" shows the floor, "mid" crops at the hips, "close" is a face.
 import { PROPS, GRIPS, DIMS, BGS } from './manga-props.js';
 import { STAFF, STAFF_HEAD } from './manga-staff.js';
+import { SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES } from './anime-sets.js';
 const K = '#1B1B1F', W = '#FFFEFA', G = '#C9C8CC', M = '#8C8B92', DOTS = 'url(#dots)', DENSE = 'url(#dense)';
 // Anime draws these same people in colour, in parts that can move on their own. For manga `paint` is null, and every drawing is plain ink.
 let paint = null;
@@ -62,6 +63,7 @@ const HAIR = {
   clerk: () => p('M-25-6q0-25 25-25t25 25z', K, LW * .8) + p('M-29-7h58', 'none', LW * 1.7) + o(0, -19, 4, 4, W, LW * .7),
   gran: () => o(0, -29, 11, 9, G, LW * .8) + p('M-26 1q-3-28 26-28t26 28q-5-5-8-13q-9-7-18-7t-18 7q-3 8-8 13z', G, LW * .8) + p('M-14-22q5 4 6 9M14-22q-5 4-6 9', 'none', LW * .5),
   // Ken wears a cap with the peak pulled round to the front; Jii is bald on top with a tuft over each ear.
+  kenbare: () => p('M-26-5q-1 10 3 15q3-6 2-15zM26-5q1 8-2 13q-2-6-1-13z', K, LW * .6),
   ken: () => p('M-26-5q-1 10 3 15q3-6 2-15zM26-5q1 8-2 13q-2-6-1-13z', K, LW * .6) + p('M-26-6q-2-28 26-28t26 28q-26-8-52 0z', W) + p('M0-34v22M-15-30q-3 10-2 21M15-30q3 10 2 21', 'none', LW * .55) + p('M-6-12q22-8 38 4q1 4-3 5q-15-8-35-3z', K, LW * .6) + o(0, -34, 2.6, 2, K, 0),
   jii: () => o(-23.5, -8, 4.6, 8.5, G, LW * .7) + o(23.5, -8, 4.6, 8.5, G, LW * .7) + p('M-5-26q2-5 7-5M4-26.500q2-4 6-3', 'none', LW * .5),
   kid: () => p('M-26-1q-3-27 26-27t26 27q-4-4-6-9l-7 4l-5-6l-8 6l-7-6l-6 6l-6-4q-3 5-7 9z', DENSE, LW * .8) + p('M-2-27q0-8 7-10', 'none', LW),
@@ -73,7 +75,7 @@ const cheeks = () => p('M-20 3l-2 4M-16.500 3l-2 4M16.500 3l-2 4M20 3l-2 4', 'no
 // Kumada the bear and Mimi the rabbit have people's bodies and their own heads. Their features are the usual ones, lower down on a muzzle.
 const HEAD = {
   kumada: dx => part('f-ears', tint({ k: 'pelt', name: 'kumada' }, [-20, 20].map(x => o(x, -20, 9.5, 9.5, G) + o(x, -19, 4.6, 4.6, M, 0)).join(''))) + tint({ k: 'pelt', name: 'kumada' }, o(0, 0, 29, 25.5, G)) + `<g transform="translate(${dx} 0)">${tint({ k: 'muzzle', name: 'kumada' }, o(0, 13, 13.500, 9.500, W, LW * .7) + o(0, 6.800, 4, 2.800, K, 0))}</g>`,
-  mimi: dx => part('f-ears', tint({ k: 'pelt', name: 'mimi' }, [-1, 1].map(s => `<g transform="rotate(${s * 9} ${s * 11} -18)">${o(s * 11, -40, 7.500, 23, W) + o(s * 11, -38, 3.400, 15, DOTS, 0)}</g>`).join(''))) + tint({ k: 'pelt', name: 'mimi' }, o(0, 0, 28, 24.500)) + `<g transform="translate(${dx} 0)">${tint({ k: 'muzzle', name: 'mimi' }, o(0, 12.500, 11.500, 8.500, W, 0) + p('M-2.800 5.500h5.600l-2.800 3.200z', K, LW * .4))}</g>`,
+  mimi: (dx, q = {}) => part('f-ears', tint({ k: 'pelt', name: 'mimi' }, [-1, 1].map(s => `<g transform="rotate(${s * (q.ears === 'down' ? 112 : 9)} ${s * 11} -18)">${o(s * 11, -40, 7.500, 23, W) + o(s * 11, -38, 3.400, 15, DOTS, 0)}</g>`).join(''))) + tint({ k: 'pelt', name: 'mimi' }, o(0, 0, 28, 24.500)) + `<g transform="translate(${dx} 0)">${tint({ k: 'muzzle', name: 'mimi' }, o(0, 12.500, 11.500, 8.500, W, 0) + p('M-2.800 5.500h5.600l-2.800 3.200z', K, LW * .4))}</g>`,
 };
 // Where a hand goes, for the arm on the right of the figure (mirrored for the left). Shoulder is at 16,-90.
 // In a panel, `a: 'down wave'` names the arm on the left of the picture, then the one on the right; `46,-60` gives a spot instead.
@@ -221,15 +223,29 @@ const WEAR = {
   yukata: (base, m) => ({ sleeve: DOTS, sleevew: 12, top: () => inked(TORSO, DOTS) + `<g transform="scale(${m} 1)">${p('M9-96L-9-66L-13-66L4-96z', W, LW * .7) + p('M-8-96L2-79', 'none', LW * 2.6) + p('M-8-96L2-79', 'none', LW, W)}</g>` + p('M-18-64h36v11q-18 4-36 0z', K, LW * .6) + `<g transform="scale(${m} 1)">${p('M-13-59h26', 'none', LW * .6, W)}</g>`, fall: [.86, 17.5, 20, DOTS], seam: -m * 3 }),
   // A winter coat and a scarf.
   scarf: () => ({ sleeve: G, sleevew: 10.5, top: () => p('M-18-86q0-10 10-10h16q10 0 10 10l1 38q-19 5-38 0z', G) + p('M0-90v42', 'none', LW * .8) + [-80, -68, -56].map(y => o(4, y, 1.4, 1.4, W, LW * .5)).join('') + p('M-16-62h8M8-62h8', 'none', LW * .7), neck: () => inked('M-14-103q14 6 28 0q3 6 0 12q-14 6-28 0q-3-6 0-12z', DOTS, LW * .8) + inked('M5-92l10-1l3 24l-10 1z', DOTS, LW * .8) + p('M9-68v4M13-68.500v4M16.500-69v4', 'none', LW * .6), fall: [.3, 19, 20, G], seam: 1 }),
+  // The same winter coat without the scarf, and an old railway uniform buttoned to the top.
+  overcoat: () => ({ sleeve: G, sleevew: 10.5, top: () => p('M-18-86q0-10 10-10h16q10 0 10 10l1 38q-19 5-38 0z', G) + p('M-9-96L0-80L9-96', W, LW * .8) + p('M-9-96l-5 7l8 9l6-5M9-96l5 7l-8 9l-6-5M0-80v32', 'none', LW * .8) + [-72, -61].map(y => o(4, y, 1.4, 1.4, W, LW * .5)).join('') + p('M-16-62h8M8-62h8', 'none', LW * .7), fall: [.3, 19, 20, G], seam: 1 }),
+  uniform: () => ({ sleeve: DENSE, leg: DENSE, top: () => inked('M-18-86q0-10 10-10h16q10 0 10 10l1 38q-19 5-38 0z', DENSE) + p('M-8-98h16v6h-16z', DENSE, LW * .8) + p('M0-92v44', 'none', LW * .8) + [-87, -78, -69, -60, -52].map(y => o(3.5, y, 1.9, 1.9, W, LW * .5)).join('') + p('M-15-76h8M-15-60h7M8-60h7', 'none', LW * .8) }),
   // A blanket round the shoulders, wrapped across the front and hanging to the knees.
   blanket: () => ({ sleeve: CHECK, sleevew: 13, top: () => inked('M-21-85q0-12 12-12h18q12 0 12 12l2 38q-23 6-46 0z', CHECK) + p('M7-97L-9-47', 'none', LW * 1.1), neck: () => inked('M-15-102q15 7 30 0q4 6 1 11q-16 7-32 0q-3-5 1-11z', CHECK, LW * .8), fall: [.5, 21, 24, CHECK] }),
 };
 const SIZE = { kid: .74, jii: .95, kumada: 1.06, mimi: .9 };
+// Things worn on the head, so they move with it. A newspaper counts, when it's raining.
+const HAT = {
+  sun: () => o(0, -17, 33, 6.5, W, LW) + p('M-18-18q0-21 18-21t18 21q-18 5-36 0z', W) + p('M-18.500-21q18.500 5 37 0v5q-18.500 5-37 0z', G, LW * .6),
+  flat: () => p('M-27-7q-2-21 25-22q24-1 29 17q-1 3-6 3q-22-6-48 2z', DOTS) + p('M0-29q12 3 21 20', 'none', LW * .6),
+  rail: () => inked('M-26-13q-3-20 26-20t26 20z', DENSE) + p('M-26-13q26-6 52 0v6q-26-6-52 0z', W, LW * .8) + p('M-27-7q27-9 54 0q-10 6-27 4t-27-4z', K, LW * .5) + o(0, -22, 4, 4, W, LW * .7),
+  news: () => p('M-44-10L0-42L44-10L37-3L0-30L-37-3z', W) + p('M-31-14L-5-33M-25-13L-4-28M31-14L5-33M25-13L4-28', 'none', LW * .6),
+  ears: () => inked('M-25-27q25-13 50 0l-1 14q-24-11-48 0z', DOTS) + inked('M17-22l12 1l4 22l-10 2z', DOTS, LW * .9) + p('M25 1v4M29 0v4', 'none', LW * .6),
+};
+// Somebody seen from behind: all hair, and a plain back.
+const NAPE = { haru: K, mei: DENSE, ken: W, boss: G, clerk: K, gran: G, jii: null, kid: DENSE };
+const backHead = name => (NAPE[name] ? p('M-25.500 4q-5-32 25.500-32t25.500 32q-3 15-10 18q-15 5-31 0q-7-3-10-18z', W) + p('M-25.500 4q-5-32 25.500-32t25.500 32q-3 15-10 18q-15 5-31 0q-7-3-10-18z', NAPE[name]) + p('M-10 18v5M0 19v5M10 18v5', 'none', LW * .6) : '');
 function person(name, mood, q, mirror) {
   const R = rig(q, mirror), { P, side, hx, hy, lean, arms, legs, holds } = R, base = CAST[name] || CAST.haru, adult = name !== 'kid', fit = { ...base, ...(adult && WEAR[q.wear] ? WEAR[q.wear](base, mirror) : {}) };
-  const held = holds.map(v => { const at = v.i === 2 ? R.two.at : [arms[v.i].x, arms[v.i].y], flip = v.i === 0 ? -1 : 1; return [v.i, `<g data-big="${v.w >= 12 && v.h >= 12 ? 1 : 0}" transform="translate(${r1(at[0])} ${r1(at[1])}) scale(${flip} 1) rotate(${v.rot}) scale(${v.k}) translate(${-v.ax} ${-v.ay})">${tint({ k: 'prop', name: v.n }, PROP[v.n])}</g>`, v.n === 'umbrella' && v.i !== 2]; });
+  const held = holds.map(v => { const at = v.i === 2 ? R.two.at : [arms[v.i].x, arms[v.i].y], text = PROP[v.n].includes('<text'), flip = text ? (mirror < 0 ? -1 : 1) : v.i === 0 ? -1 : 1, back = text && flip !== (v.i === 0 ? -1 : 1) ? -1 : 1; return [v.i, `<g data-big="${v.w >= 12 && v.h >= 12 ? 1 : 0}" transform="translate(${r1(at[0])} ${r1(at[1])}) scale(${flip} 1) rotate(${v.rot * back}) scale(${v.k}) translate(${-v.ax * back} ${-v.ay})">${tint({ k: 'prop', name: v.n }, PROP[v.n])}</g>`, v.n === 'umbrella' && v.i !== 2]; });
   const wearing = { name, wear: adult && WEAR[q.wear] ? q.wear : '' }, dye = (k, s) => tint({ k, ...wearing }, s), fur = s => base.fur ? s.replaceAll(W, base.fur) : s;
-  const arm = i => { const { sx, sy, ex, ey, x, y, dir, fore, s, n } = arms[i], wx = r1(x - fore[0] * 3), wy = r1(y - fore[1] * 3), bent = Math.hypot(x - ex, y - ey) > 4; return [dye('sleeve', tube(`M${sx} ${sy}L${ex} ${ey}` + (bent ? `L${wx} ${wy}` : ''), fit.sleevew || 9, fit.sleeve || W)) + (i === spill ? splash((ex + wx) / 2, (ey + wy) / 2, Math.atan2(wy - ey, wx - ex) * 57.3) : ''), held.filter(v => v[0] === i && !v[2]).map(v => v[1]).join(''), dye('skin', fur(hand(x, y, dir, s, n === 'point' && q.a, n === 'pray' && q.a)))]; };
+  const arm = i => { const { sx, sy, ex, ey, x, y, dir, fore, s, n } = arms[i], wx = r1(x - fore[0] * 3), wy = r1(y - fore[1] * 3), bent = Math.hypot(x - ex, y - ey) > 4; return [dye('sleeve', tube(`M${sx} ${sy}L${ex} ${ey}` + (bent ? `L${wx} ${wy}` : ''), fit.sleevew || 9, fit.sleeve || W)) + (i === spill ? splash((ex + wx) / 2, (ey + wy) / 2, Math.atan2(wy - ey, wx - ex) * 57.3) : ''), held.filter(v => v[0] === i && !v[2]).map(v => v[1]).join(''), dye(q.gloves === 1 || q.gloves === (i ? 'r' : 'l') ? 'glove' : 'skin', fur(hand(x, y, dir, s, n === 'point' && q.a, n === 'pray' && q.a)))]; };
   // A spill on a sleeve (`stain=1`) goes on the arm that is raised higher.
   const spill = q.stain ? (arms[0].y < arms[1].y ? 0 : 1) : -1, splash = (x, y, a) => `<g transform="translate(${r1(x)} ${r1(y)}) rotate(${r1(a)})">${p('M-6-2.500q1-3 4-2q2-2.500 4-.5q3-1 3.500 2q2.500 1 .5 3q-.5 2.500-3 1.500q-1 3.500-2.500 4.500q-1.500-1-1-4q-3 1.500-3.500-1q-3.500 0-2-3.500z', K, LW * .4)}${o(8.5, -3.5, 1.1, 1.1, K, 0)}${o(-8, 3.5, .9, .9, K, 0)}</g>`;
   // A big thing is cradled, so the arm comes across in front of it; a small one sticks out of the fist.
@@ -237,17 +253,18 @@ function person(name, mood, q, mirror) {
   const inHands = side && q.a && /^(cheek|head)$/.test(arms[0].n) && arms[0].n === arms[1].n;
   const behind = side ? [0, 1].filter(i => i === 1 || q.a && !inHands && /^(ear|head)$/.test(arms[i].n)) : [0, 1].filter(i => q.a && arms[i].n === 'back'), front = P.tuck ? [] : [0, 1].filter(i => !behind.includes(i));
   const under = held.filter(v => v[2]).map(v => v[1]).join(''), both = held.filter(v => v[0] === 2).map(v => v[1]).join('');
-  const leg = i => { const [ax, ay, kx, ky, x, y] = legs[i]; return dye('leg', tube(`M${r1(ax)} ${r1(ay)}L${kx} ${ky}L${x} ${y}`, fit.legw || 11, fit.leg || W)) + dye('shoe', shoe(x, y, side, P.toes?.[i], i ? 1 : -1)); };
+  const leg = i => { const [ax, ay, kx, ky, x, y] = legs[i]; return dye('leg', tube(`M${r1(ax)} ${r1(ay)}L${kx} ${ky}L${x} ${y}`, fit.legw || 11, fit.leg || W)) + (q.feet === 'slippers' ? p(side ? `M${r1(x - 8)} ${r1(y + 2)}q-2-11 7-11q13 1 14 11z` : `M${r1(x - 9)} ${r1(y + 2)}q-1-12 9-12t9 12z`, '#F5A3B8', LW * .8) + o(x + (side ? 3 : 0), y - 4, 3, 2.400, W, LW * .5) : dye('shoe', shoe(x, y, side, P.toes?.[i], i ? 1 : -1))); };
   // Cloth below the hips follows the legs, so a skirt swings with a stride and covers the lap of someone sitting.
   const cloth = ([reach, top, hem, tone], seam) => { const waist = [R.world(-top, -53), R.world(top, -53)], k = side ? .8 : 1, pts = [...waist.flatMap(w => ring(w[0], w[1], 1)), ...legs.flatMap(l => [0, .2, .4, .5, .6, .8, 1].flatMap(t => { const c = along(l, t * reach), r = ((top - 8) * (1 - t) + (hem - 9) * t) * k + 1; if (t < 1) return ring(c[0], c[1], r); const e = along(l, reach - .04), d = Math.hypot(c[0] - e[0], c[1] - e[1]) || 1, ux = (c[0] - e[0]) / d, uy = (c[1] - e[1]) / d; return ring(0, 0, 1).map(([a, b2]) => [c[0] - uy * a * r + ux * b2 * 1.5, c[1] + ux * a * r + uy * b2 * 1.5]); }))], d = hull(pts), a = along(legs[0], reach), b2 = along(legs[1], reach); return inked(d, tone) + (seam ? p(`M${r1(hx + seam)} ${r1(hy - 50)}L${r1((a[0] + b2[0]) / 2 + seam)} ${r1(Math.max(a[1], b2[1]) + 6)}`, 'none', LW * .7) : ''); };
   const lower = dye('fall', (fit.fall ? cloth(fit.fall, fit.seam) : '') + (fit.over ? cloth(fit.over) : ''));
   const look = q.face ? (side ? 1.6 : 1) : 0, ear = x => o(x, 2, 4, 6);
-  const specs = name === 'boss' ? `<g fill="${W}" fill-opacity=".6" stroke="${K}" stroke-width="${r1(LW * .8)}"><circle cx="-10" cy="-3" r="7.6"/><circle cx="10" cy="-3" r="7.6"/><path d="M-2.400-3h4.800" fill="none"/></g>` : '';
-  const face = P.face || name === 'boss' && SPECS[mood] || FACE[mood] || FACE[{ yawn: 'sleepy', cream: 'eat' }[mood]] || FACE.happy;
+  const specs = name === 'boss' ? `<g ${q.specs ? 'transform="translate(0 -19)" ' : ''}fill="${W}" fill-opacity=".6" stroke="${K}" stroke-width="${r1(LW * .8)}"><circle cx="-10" cy="-3" r="7.6"/><circle cx="10" cy="-3" r="7.6"/><path d="M-2.400-3h4.800" fill="none"/></g>` : '';
+  const face = P.face || name === 'boss' && !q.specs && SPECS[mood] || FACE[mood] || FACE[{ yawn: 'sleepy', cream: 'eat' }[mood]] || FACE.happy;
   const own = HEAD[name], [look1, say1, marks1 = ''] = P.face ? P.face() : face(), look0 = own ? SNOUT.eyes(look1) : look1, say0 = own ? SNOUT.mouth(say1) : say1, marks = own ? SNOUT.marks(marks1 === blush() ? cheeks() : marks1, mood) : marks1, features = dye(mood === 'tired' ? 'weary' : 'face', part('f-eyes', look0) + part('f-mouth', say0) + marks), lids = paint && !P.face ? `<g class="f-lids" display="none">${own ? SNOUT.eyes(p('M-13-1q4 2.500 8 0M5-1q4 2.500 8 0')) : p('M-13-1q4 2.500 8 0M5-1q4 2.500 8 0')}</g>` + part('f-talk', speech(own ? 1 : 0)) : '';
-  const skull = own ? own(look * 4.5) : part('f-ears', dye('skin', ear(-25) + (side ? '' : ear(25)))) + dye('skin', o(0, 0, 25, 25)) + dye('hair', HAIR[name]());
-  const head = `<g transform="translate(0 -124) rotate(${q.tilt ?? P.tilt ?? 0})">${part('f-head', `${skull}<g transform="translate(${look * 4.5} 4)">${P.face ? "" : specs}${features}${lids}${EXTRA[name]?.() || ''}</g>`)}</g>`;
-  const coat = dye('top', fit.top()), dress = side || P.tuck ? `<g transform="scale(${P.tuck ? .6 : .82} 1)">${coat}</g>` : coat;
+  const skull = own ? own(look * 4.5, q) : part('f-ears', dye('skin', ear(-25) + (side ? '' : ear(25)))) + dye('skin', o(0, 0, 25, 25)) + dye('hair', HAIR[q.hat && name === 'ken' ? 'kenbare' : name]());
+  const hat = HAT[q.hat] ? tint({ k: 'hat', name: q.hat }, HAT[q.hat]()) : '';
+  const head = q.back && !own ? `<g transform="translate(0 -124)">${part('f-head', dye('skin', ear(-25) + ear(25) + o(0, 0, 25, 25)) + dye('hair', backHead(name)) + hat)}</g>` : `<g transform="translate(0 -124) rotate(${q.tilt ?? P.tilt ?? 0})">${part('f-head', `${skull}<g transform="translate(${look * 4.5} 4)">${P.face ? "" : specs}${features}${lids}${EXTRA[name]?.() || ''}</g>${hat}`)}</g>`;
+  const coat = dye('top', q.back ? inked(TORSO, fit.sleeve || W) + p('M-8-95q8 4 16 0M0-62v14', 'none', LW * .7) : fit.top()), dress = side || P.tuck ? `<g transform="scale(${P.tuck ? .6 : .82} 1)">${coat}</g>` : coat;
   const upper = `<g transform="translate(${hx} ${hy}) rotate(${lean} 0 -50)">${paint ? '<g class="f-body">' : ''}${behind.map(i => inFront(arm(i))).join('')}${dye('skin', fur(b(-5, -102, 10, 9)))}${dress}${dye('top', fit.neck?.() || '')}${under}${head}${front.filter(i => arm(i)[1]).map(i => inFront(arm(i))).join('')}${front.filter(i => !arm(i)[1]).map(i => arm(i)[0]).join('')}${both}${front.filter(i => !arm(i)[1]).map(i => arm(i)[2]).join('')}${inHands ? arm(1)[2] : ''}${paint ? '</g>' : ''}</g>`;
   return `<g transform="${P.flat ? 'translate(-61 -17) rotate(90) ' : ''}">${side ? leg(1) + leg(0) : leg(0) + leg(1)}${lower}${upper}</g>`;
 }
@@ -313,7 +330,7 @@ function cat(mood, q, mirror = 1) {
 
 // ---------- Station staff with bodies of their own: Penda, Ponkotsu No. 3 and Maimai. manga-staff.js draws them. ----------
 const OWN = { penda: 1, ponkotsu: 1, maimai: 1 }, LOOSE = n => n === 'mike' || OWN[n];
-const staff = (f, mirror) => STAFF[f.n](f.mood, f.q, mirror, { LW, near: f.k > 1.3, tint, part, live: (cls, s) => (paint ? part(cls, s).replace('<g ', cls === 'f-lids' ? '<g display="none" ' : '<g ') : ''), prop: (n, size, flip, rot) => { const [ax, ay, ds, dr] = GRIP[n] || [0, 0, 100, 0]; return `<g transform="scale(${flip} 1) rotate(${rot ?? dr}) scale(${(size || ds) / 100}) translate(${-ax} ${-ay})">${tint({ k: 'prop', name: n }, PROP[n])}</g>`; } });
+const staff = (f, mirror) => STAFF[f.n](f.mood, f.q, mirror, { LW, near: f.k > 1.3, tint, part, live: (cls, s) => (paint ? part(cls, s).replace('<g ', cls === 'f-lids' ? '<g display="none" ' : '<g ') : ''), prop: (n, size, side, rot) => { const [ax, ay, ds, dr] = GRIP[n] || [0, 0, 100, 0], flip = PROP[n].includes('<text') ? (mirror < 0 ? -1 : 1) : side, back = flip === side ? 1 : -1; return `<g transform="scale(${flip} 1) rotate(${(rot ?? dr) * back}) scale(${(size || ds) / 100}) translate(${-ax * back} ${-ay})">${tint({ k: 'prop', name: n }, PROP[n])}</g>`; } });
 
 // ---------- Props. Drawn around their own middle; GRIP is where a hand takes hold: [x, y, usual size, usual tilt]. ----------
 const star = (x, y, s) => `<path transform="translate(${x} ${y}) scale(${s})" d="M0-8l2.2 5.2l5.6.4l-4.300 3.600l1.400 5.500l-4.900-3l-4.900 3l1.400-5.500l-4.300-3.600l5.600-.4z" fill="${W}" stroke="${K}" stroke-width="${r1(1.8 / s)}" stroke-linejoin="round"/>`;
@@ -378,7 +395,7 @@ const PROP = {
 const GRIP = { box: [0, 30, 50, 0], key: [0, 24, 100, 14], mop: [0, -10, 80, 6], phone: [0, 22, 38, 6], umbrella: [0, 58, 100, -9], cake: [0, 44, 42, 0], camera: [0, 4, 46, 0], clock: [0, 0, 34, 0], photo: [-38, 34, 60, 0], pudding: [0, 16, 100, 0], onigiri: [0, 12, 100, 0], jug: [16, 2, 100, 0], bill: [0, 14, 100, 0], paper: [0, 20, 64, 8], blank: [0, 20, 64, 8], book: [0, 20, 100, 0], club: [1, 30, 100, 24], fork: [0, 10, 100, -20], spoon: [0, 10, 100, -20] };
 // Half the width and height of each prop at size 100, and where its middle is when that is not the origin.
 const DIM = { house: [86, 80], cupboard: [64, 80, 0, -2], flowers: [61, 63, 1, -17], dandelion: [14, 39, 2, -13], pot: [45, 44, 0, -16], box: [46, 30, 0, 2], chair: [29, 55, -1, -2], key: [12, 27], mop: [23, 60, 0, -2], clock: [42, 42], fridge: [30, 54, 0, 4], fridgeopen: [43, 57, 13, 7], umbrella: [50, 61, 0, 10], broken: [44, 48, -4, 4], cake: [54, 38, 0, 10], camera: [43, 34, 0, 1], tail: [86, 34, -36, 16], photo: [48, 40, 0, 2], train: [153, 48, 0, 2], calendar: [42, 44, 0, 2], laptop: [60, 28], phone: [17, 36, 0, -3], pudding: [19, 15, 0, 4], cup: [26, 25, 1, -11], onigiri: [17, 15, 0, -1], table: [104, 67, 0, 55], desk: [104, 71, 0, 59], counter: [108, 90, 2, 42], futon: [112, 25, 0, -17], book: [18, 25], jug: [21, 21, 2, -1], glass: [9, 12], bill: [13, 18, 0, -1], paper: [22, 26, 1, 1], blank: [22, 26, 1, 1], club: [17, 51, 13, -7], cushion: [48, 13], puff: [32, 11, 0, -2], fork: [4, 14, 0, -1], spoon: [5, 14, 0, -1] };
-Object.assign(PROP, PROPS); Object.assign(GRIP, GRIPS); Object.assign(DIM, DIMS);
+Object.assign(PROP, PROPS, SET_PROPS); Object.assign(GRIP, GRIPS, SET_GRIPS); Object.assign(DIM, DIMS, SET_DIMS);
 // An old family photograph, a little faded: a young woman in a kimono, her father in a suit, and a cat very like Mike in the corner.
 {
   const dark = s => s.replaceAll(`fill="${G}"`, `fill="${K}"`), small = (x, k, s) => `<g transform="translate(${x} 39) scale(${k})">${s}</g>`;
@@ -403,7 +420,7 @@ Object.assign(PROP, PROPS); Object.assign(GRIP, GRIPS); Object.assign(DIM, DIMS)
   const face = (h, m) => o(0, 0, 40, 40, W, 3.4) + Array.from({ length: 12 }, (_, i) => `<g transform="rotate(${i * 30})">${p(i % 3 ? 'M0-35v4' : 'M0-35v7', 'none', i % 3 ? 1.6 : 2.6)}</g>`).join('') + `<g transform="rotate(${h * 30 + m / 2})">${p('M0 4v-22', 'none', 4)}</g><g transform="rotate(${m * 6})">${p('M0 6v-34', 'none', 2.8)}</g>` + o(0, 0, 2.6, 2.6, K, 0);
   PROP.clockfive = face(5, 29); PROP.clockeight = face(8, 0);
   // A thick card ticket from long ago, with a punched hole and the name of a station that isn't there any more.
-  PROP.oldticket = b(-46, -28, 92, 56, W, 2, 2.6) + `<rect x="-46" y="-28" width="92" height="56" rx="2" fill="${DOTS}" opacity=".35"/>` + b(-41, -23, 82, 46, 'none', 1, 1) + word(0, 2, 19, '月見沢') + word(0, 15, 7, 'ゆき') + p('M-34-14h30', 'none', 1.4) + o(37, -19, 4, 4, K, 0);
+  PROP.oldticket = b(-46, -28, 92, 56, W, 2, 2.6) + `<rect x="-46" y="-28" width="92" height="56" rx="2" fill="${DOTS}" opacity=".35"/>` + b(-41, -23, 82, 46, 'none', 1, 1) + word(0, 2, 19, '月見沢') + word(0, 15, 7, 'ゆき') + o(37, -19, 4, 4, K, 0);
   Object.assign(DIM, { clockfive: [40, 40], clockeight: [40, 40], oldticket: [46, 28], diagram: [84, 52], classphoto: [75, 55], resignation: [26, 46], track: [180, 16] }); Object.assign(GRIP, { oldticket: [-36, 20, 30, 0], classphoto: [-60, 50, 40, 0], resignation: [0, 40, 44, 0] });
   // A grand portrait in a heavy frame: a cat very like Mike, crowned, on a cushion.
   PROP.kingcat = b(-50, -62, 100, 124, G, 2, 3.4) + b(-44, -56, 88, 112, W, 0, 1.4) + b(-39, -51, 78, 102, W, 0, 2.4) + `<rect x="-39" y="-51" width="78" height="102" fill="${DOTS}" opacity=".5"/>`
@@ -447,7 +464,7 @@ const BG = {
   pane: () => full('#33323A') + [[40, 30], [120, 60], [300, 44], [250, -30], [80, -90], [200, -140]].map(([x, q]) => `<circle cx="${x}" cy="${q}" r="1.8" fill="${W}"/>`).join('') + p('M40-260L10 205M56-260L26 205M300-260L270 205', 'none', 5, '#55545E'),
   nightroom: fl => full(DOTS, 'opacity=".75"') + b(212, 18, 100, 82, '#33323A', 0, 2.4) + `<circle cx="284" cy="44" r="12" fill="${W}"/>` + [[230, 36], [250, 70], [296, 82]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.6" fill="${W}"/>`).join('') + p('M262 18v82M212 59h100', 'none', 2.4, W) + p('M204 100h116', 'none', 4) + (fl ? `<rect x="-5" y="152" width="440" height="53" fill="${W}"/>` + p('M-10 152H440', 'none', 2.4) + p('M90 152l-24 53M250 152l24 53', 'none', 1.4) : ''),
 };
-Object.assign(BG, BGS);
+Object.assign(BG, BGS, SET_PLACES);
 
 // ---------- Putting a panel together ----------
 const CAM = { wide: [1.1, 190], mid: [1.5, 278], close: [2.3, 391] }, CATCAM = { wide: [1.1, 190], mid: [1.5, 178], close: [2.6, 214] };
@@ -458,14 +475,14 @@ const figs = (x, film) => (x.who || []).map(([n, at, mood, q = {}]) => { const c
 const boned = f => !LOOSE(f.n);
 // Where a point of a figure's upper body lands on the stage.
 const stage = (f, x, y, R = rig(f.q, f.mirror)) => { [x, y] = R.world(x, y); if (R.P.flat) [x, y] = [-y - 61, x - 17]; return [f.at + f.k * x * f.mirror, f.g + f.k * y]; };
-const headBox = f => { if (OWN[f.n]) { const [l, t, r, b] = STAFF_HEAD[f.n](f.q); return { left: f.at + (f.mirror < 0 ? -r : l) * f.k, right: f.at + (f.mirror < 0 ? -l : r) * f.k, top: f.g + t * f.k, bottom: f.g + b * f.k }; } if (f.n === 'mike') { const [x, y, k] = cpose(f.q)?.head || [100, 100, 1], cx = f.at + (x - 100) * CS * f.k * f.mirror, u = CS * f.k; return { left: cx - 65 * k * u, right: cx + 65 * k * u, top: f.g + (y - 82 * k - 195) * u, bottom: f.g + (y + 50 * k - 195) * u }; } const [x, y] = stage(f, 0, -124); return { left: x - 27 * f.k, right: x + 27 * f.k, top: y - (f.n === 'mimi' ? 64 : 33) * f.k, bottom: y + 26 * f.k }; };
+const headBox = f => { if (OWN[f.n]) { const [l, t, r, b] = STAFF_HEAD[f.n](f.q); return { left: f.at + (f.mirror < 0 ? -r : l) * f.k, right: f.at + (f.mirror < 0 ? -l : r) * f.k, top: f.g + t * f.k, bottom: f.g + b * f.k }; } if (f.n === 'mike') { const [x, y, k] = cpose(f.q)?.head || [100, 100, 1], cx = f.at + (x - 100) * CS * f.k * f.mirror, u = CS * f.k; return { left: cx - 65 * k * u, right: cx + 65 * k * u, top: f.g + (y - 82 * k - 195) * u, bottom: f.g + (y + 50 * k - 195) * u }; } const [x, y] = stage(f, 0, -124); return { left: x - 27 * f.k, right: x + 27 * f.k, top: y - (f.n === 'mimi' ? 64 : f.q.hat === 'news' || f.q.hat === 'sun' ? 42 : 33) * f.k, bottom: y + 26 * f.k }; };
 const draft = f => { LW = 2.4 / Math.sqrt(f.k); const s = OWN[f.n] ? staff(f, f.mirror) : f.n === 'mike' ? cat(f.mood, f.k > 2 ? { ...f.q, close: 1 } : f.q, f.mirror) : person(f.n, f.mood, f.q, f.mirror); LW = 2.4; return `<g transform="translate(${f.at} ${f.g}) scale(${r1(f.k * f.mirror)} ${f.k})">${s}</g>`; };
 const item = ([n, at, y, size = 100, q = {}]) => `<g transform="translate(${at} ${y}) rotate(${q.turn || 0}) scale(${size / 100})">${PROP[n]}</g>`;
 export const draw = (x, thumb) => {
   const fl = x.cam === 'wide', fs = figs(x), props = x.prop || [], c = fs.length ? headBox(fs[x.focus || 0]) : { left: 170, right: 170, top: 100, bottom: 100 };
   const shade = fl ? fs.filter(f => !f.q.top && f.g > 180).map(f => `<ellipse cx="${f.at}" cy="${f.g + 2}" rx="${r1((pose(f.q).flat ? 70 : 25) * f.k)}" ry="4.500" fill="${M}" opacity=".45"/>`).join('') : '';
   return `<svg viewBox="${thumb ? '0 0 340 200' : '0 -260 340 460'}" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${DEFS}${full(W)}${BG[x.bg](fl, (c.left + c.right) / 2, (c.top + c.bottom) / 2 + 4)}`
-    + props.filter(v => v[4]?.back).map(item).join('') + shade + fs.filter(f => !f.q.top).map(draft).join('') + props.filter(v => !v[4]?.back).map(item).join('') + fs.filter(f => f.q.top).map(draft).join('') + '</svg>';
+    + props.filter(v => v[4]?.back).map(item).join('') + shade + fs.filter(f => !f.q.top).map(draft).join('').replaceAll(IN, K) /* ink only: no red mouths on a printed page */ + props.filter(v => !v[4]?.back).map(item).join('') + fs.filter(f => f.q.top).map(draft).join('').replaceAll(IN, K) + '</svg>';
 };
 // Where each head is, in stage units. An umbrella held up counts too, so the frame leaves room for it.
 export const heads = x => {

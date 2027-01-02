@@ -10,7 +10,7 @@ test('the series file has one series for each level, each with a studio and a so
 });
 test('the list and the episode files agree', () => {
   assert.deepEqual(ANIME.map(a => a.file).sort(), readdirSync(new URL('../client/anime/', import.meta.url)).filter(f => f.endsWith('.txt') && f !== 'series.txt').sort()); assert.equal(new Set(ANIME.map(a => a.id)).size, ANIME.length);
-  for (const a of ANIME) { const r = load(a); assert.deepEqual(r.problems, [], a.file); const [m] = r.stories; assert.deepEqual([m.id, m.level, m.series, m.number, m.title, m.en, m.kind], [a.id, a.level, a.series, a.n, a.title, a.en, 'anime']); assert.ok(series.some(s => s.id === m.series && s.level === m.level), a.id); assert.ok(a.star.length <= 2); }
+  for (const a of ANIME) { const r = load(a); assert.deepEqual(r.problems, [], a.file); const [m] = r.stories; assert.deepEqual([m.id, m.level, m.series, m.number, m.title, m.en, m.kind], [a.id, a.level, a.series, a.n, a.title, a.en, 'anime']); assert.ok(series.some(s => s.id === m.series && s.level === (m.level === 'NEW' ? 'N5' : m.level)), a.id); assert.ok(a.star.length <= 2); }
 });
 test('every episode has questions to answer, two endings, and a quiz with explanations', () => {
   for (const a of ANIME) { const [m] = load(a).stories, talks = lines(m).filter(t => t.t === 'talk'); assert.ok(talks.length >= 2, a.id); assert.ok(talks.every(t => t.as && t.figure), a.id); assert.ok(talks.some(t => t.options.some(o => o.kind === 'wrong')) && talks.some(t => t.options.some(o => o.kind === 'near')), a.id); assert.deepEqual(m.endings.map(e => e.end), ['good', 'oops']); assert.ok(m.asks.length >= 3 && m.asks.every(q => q.why && q.en && q.o.length === 3), a.id); }
@@ -24,6 +24,15 @@ test('every kanji in the anime has a reading, and every word can be tapped', asy
   const { MANGA_WORDS } = await import('../client/manga-words.js'), { loadContent } = await import('../server/content.js'), c = loadContent('/nonexistent'), known = new Set(c.items.flatMap(i => (i.word ? [i.word] : i.kind === 'grammar' ? i.title.split('・') : []))), missing = new Set();
   for (const a of ANIME) { const [m] = load(a).stories, cast = new Set(Object.keys(m.cast)); for (const src of japanese(m)) for (const t of parseTokens(src)) { for (const g of t.segs) if (!g.r) assert.ok(!hasKanji(g.t), `${a.id}: ${g.t}`); if (!t.punct && !known.has(t.lemma) && !known.has(t.surface) && !MANGA_WORDS[t.surface] && !c.spoken.words[t.surface] && !m.words?.[t.surface] && !cast.has(t.surface)) missing.add(`${a.id}: ${t.surface}`); } }
   assert.deepEqual([...missing], []);
+});
+test('everything the player says can be in Japanese only, with readings', async () => {
+  const { SAY, pair, romaji } = await import('../client/anime-ja.js'), ok = (s, where) => { assert.ok(s, where); for (const t of parseTokens(s)) for (const g of t.segs) if (!g.r) assert.ok(!hasKanji(g.t), `${where}: ${g.t}`); };
+  for (const k of Object.keys(SAY)) { const [en, ja] = pair(k, 'テスト', 'テスト'); if (['other', 'keep'].includes(k)) assert.ok(en && ja === ''); else { ok(ja, k); assert.ok(en || k === 'meaning', k); } }
+  for (const a of ANIME) { const [m] = load(a).stories; ok(a.showJa, a.id); ok(m.noteJa, a.id); for (const e of m.endings) ok(e.noteJa, `${a.id} ${e.end}`); for (const q of m.asks) ok(q.whyJa, `${a.id}: ${q.en}`); }
+  assert.equal(romaji('これ は 、 駅[えき] です 。 はい ！'), 'Kore wa, eki desu. Hai!');
+});
+test('the newcomer episode stays short, and its answers are in English too', () => {
+  const m = load(ANIME.find(a => a.level === 'NEW')).stories[0]; for (const t of lines(m)) assert.ok(parseTokens(t.jp).filter(x => !x.punct).length <= 8, t.en); assert.ok(m.subtitles === 'on' && m.asks.every(q => q.oEn));
 });
 test('every episode is part of a serial: chapters, a cliffhanger after both endings, a preview and a stamp', async () => {
   const { ANIME_STAMPS } = await import('../client/stamp-anime.js'), { stampsFrom } = await import('../scripts/anime-stamps.js'); assert.deepEqual(ANIME_STAMPS, stampsFrom(), 'run: node scripts/anime-stamps.js');

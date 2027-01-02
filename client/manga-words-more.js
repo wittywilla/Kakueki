@@ -371,7 +371,7 @@ export const MORE_WORDS = {
   支配者: 'ruler',
   王様: 'king',
   マイマイ: 'Maimai the snail',
-  クマダ: 'Kumada the bear',
+  くまだ: 'Kumada the bear',
   ペン田: 'Penda the penguin',
   冬眠: 'hibernation',
   枕: 'a pillow',

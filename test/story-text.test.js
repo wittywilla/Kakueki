@@ -5,7 +5,7 @@ const EPISODE = `# rainy-day | N5 | 雨[あめ]の 日[ひ] | A Rainy Day
 @ kind anime
 @ series my-first-local-train 2
 @ cast ハル haru B Haru
-@ cast クマダ kumada C Kumada
+@ cast くまだ kumada C Kumada
 @ word 傘[かさ] | umbrella
 @ subtitles on
 [station wide time=evening weather=rain] Haru stands on a platform in the rain.

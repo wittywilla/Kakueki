@@ -401,23 +401,23 @@ mike 210 shock; + fridgeopen 90 118 190 back
 # m-n3-toumin | N3 | 冬眠[とうみん] する つもり だった=です のに | I was supposed to hibernate
 [nightroom wide] Kumada the bear sits up in bed behind a thick quilt, eyes already closed. Snow falls outside the window.
 kumada 190 sleepy pose=seiza g=172; + futon 170 186 120
-クマダ> よし 。 春[はる] まで 起[お]きない=起きる ぞ 。|Right. I'm not getting up till spring.
+くまだ> よし 。 春[はる] まで 起[お]きない=起きる ぞ 。|Right. I'm not getting up till spring.
 [room mid] Haru stands in the doorway with a parcel. Kumada sits up, half asleep.
 haru R happy hold,hold hold=box,both; kumada L tired
-ハル> クマダ さん 、 荷物[にもつ] が 届[とど]きました=届く よ 。|Kumada, a parcel came for you.
-クマダ> … 今[いま] 、 寝[ね]た=寝る ところ な ん だ けど 。|...I'd only just fallen asleep.
+ハル> くまだ さん 、 荷物[にもつ] が 届[とど]きました=届く よ 。|Kumada, a parcel came for you.
+くまだ> … 今[いま] 、 寝[ね]た=寝る ところ な ん だ けど 。|...I'd only just fallen asleep.
 [focus close] Kumada stares at the parcel with wide eyes.
 kumada C! shock hold=box,both
-クマダ> これ 、 去年[きょねん] の 冬[ふゆ] に 頼[たの]んだ=頼む 枕[まくら] だ 。|This is the pillow I ordered last winter.
+くまだ> これ 、 去年[きょねん] の 冬[ふゆ] に 頼[たの]んだ=頼む 枕[まくら] だ 。|This is the pillow I ordered last winter.
 [room wide] Kumada is wide awake, with hearts in his eyes. Haru looks worried.
 kumada R love up,up; haru L sweat
-クマダ> うれしくて=うれしい 、 眠[ねむ]れなく なった=なる 。|I'm so happy that now I can't sleep.
+くまだ> うれしくて=うれしい 、 眠[ねむ]れなく なった=なる 。|I'm so happy that now I can't sleep.
 ハル> え 、 春[はる] まで … ？|What, until spring...?
 [stage wide] The next morning. Kumada, in an apron, serves coffee at a drinks stand with dark circles under his eyes.
 kumada R smug wear=apron hold=cup,r; haru L laugh
-クマダ> 眠[ねむ]れない 人[ひと] の ため の コーヒー 、 始[はじ]めました=始める 。|Now serving: coffee for people who can't sleep.
+くまだ> 眠[ねむ]れない 人[ひと] の ため の コーヒー 、 始[はじ]めました=始める 。|Now serving: coffee for people who can't sleep.
 ハル> それ 、 逆[ぎゃく] じゃない です か 。|Isn't that the wrong way round?
-? クマダ は 、 どうして 眠[ねむ]れなく なりました=なる か 。 | 枕[まくら] が 届[とど]いて=届く 、 うれしかった=うれしい から です 。 | コーヒー を 飲[の]んだ=飲む から です 。 | 外[そと] が 寒[さむ]かった=寒い から です 。
+? くまだ は 、 どうして 眠[ねむ]れなく なりました=なる か 。 | 枕[まくら] が 届[とど]いて=届く 、 うれしかった=うれしい から です 。 | コーヒー を 飲[の]んだ=飲む から です 。 | 外[そと] が 寒[さむ]かった=寒い から です 。
 ? 枕[まくら] を 頼[たの]んだ=頼む の は 、 いつ です か 。 | 去年[きょねん] の 冬[ふゆ] です 。 | 昨日[きのう] です 。 | 春[はる] です 。
 ~ 〜たところ means something has only just happened: 寝たところ, "I'd just fallen asleep". 〜なくなる is "to stop being able to".
 `;

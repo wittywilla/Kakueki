@@ -46,7 +46,7 @@ Blank lines are skipped, and so are lines that start with `//`. Parts of a line 
 | `+` | Adds a thing: `+ umbrella 250 150 60`. That's across (0 to 340), down (0 to 200) and its size in percent. |
 | `Name>` | Somebody speaks: `ハル> 雨[あめ] です 。 \| It's raining. \| how`. How is talk, think, shout, whisper, off, phone or write. A `write` line is shown as a note on the screen, with no voice. |
 | `box>` | A caption or an announcement. |
-| `!` | A sound word, drawn big: `! ザー` |
+| `!` | A sound word, drawn big: `! ザー`. In a manga, `! ザー \| left` or `right` keeps it clear of a speech bubble. |
 | `*` | Something happens (anime). See below. |
 | `?>` and `-` | Somebody asks, and the learner answers for a character (anime). |
 | `&=` | An ending, good or oops. Its scenes come after it (anime). `&= always` plays after both endings, `&= before` is a recap of the last episode, and `&= next \| Japanese title \| English title` is a preview. |
@@ -54,10 +54,13 @@ Blank lines are skipped, and so are lines that start with `//`. Parts of a line 
 | `??` | A question for a quick break in the middle. Otherwise like `?` (anime). |
 | `&?` and `&` | A choice, and each of its answers. The scenes for an answer come after it. |
 | `?` | A question at the end. The right answer comes first, and they're shuffled when shown. |
-| `=` | Goes under a question: `mark \| why \| the question in English` (anime). |
+| `=` | Goes under a question: `mark \| why \| the question in English` (anime). For newcomers, add each answer in English too, in the same order as above. |
+| `^` | Goes under a `=`, `&=` or `~` line, and says its note in Japanese, for people who've turned English off. Write it at the level of the story. |
 | `~` | A note about the language. |
 
 ### Japanese
+
+The level is NEW (for somebody just starting), N5, N4, N3, N2 or N1. In a NEW anime, people also see how each line sounds in English letters, so keep lines to a few words.
 
 Put a reading after every kanji: `駅[えき]`. Put spaces between words, so that each one can be tapped. When a word isn't in its dictionary form, add it after `=`: `行[い]きます=行く`.
 
@@ -67,13 +70,15 @@ Put a reading after every kanji: `駅[えき]`. Put spaces between words, so tha
 
 Voices are n, B, T, U, C, G and P, or `-` for nobody. Two people in an episode shouldn't share one. A series also has `@ studio Japanese | English`, `@ theme name`, and `@ season number episodes | Japanese | English` for each season.
 
-`@ stamp round rails #B3352B #0B6291 | 公園前 | KOENMAE | mike 50 47 92 mood=love; rails 50 84 90 ink=2` is the stamp people earn by finishing the episode: shape, border and two inks, then the words at the top and bottom, then up to 12 pictures with their place and size. After changing one of ours, run `node scripts/anime-stamps.js`.
+`@ stamp wavy double #0B6291 #A33A6B | 欠番 | 0:13 | train 50 52 140; cloud 74 28 44 ink=2` is the stamp people earn by finishing the episode: shape, border and two inks, then the words at the top and bottom, then up to 12 pictures with their place and size. After changing one of ours, run `node scripts/anime-stamps.js`.
 
 ### People
 
 `haru L happy down,wave pose=walk hold=ticket,r`
 
 Place is L, C, R or a number. `C!` is a close-up. After the mood come the arms, left then right, and then any of these: `pose=` `wear=` `hold=thing,hand,size,turn` `face=1` (right) or `-1` (left) `lean=` `tilt=` `sign=` `lcd=`.
+
+For the people with arms and legs there's also `hat=` (sun, flat, rail, news or ears), `gloves=1` (or `l` or `r` for one hand), `feet=slippers`, `specs=up` and `back=1`, which shows them from behind. Mimi's ears move with `ears=up` or `down`. `g=` is where the feet are, from 0 to 200, and `k=` is the size. `under=1` puts somebody behind the things marked `back`, such as inside a train.
 
 In an anime, people stay until the scene ends, so you only write what changes: `haru happy`. To bring somebody in, add `from=left` or `from=right`. To send them off, write `offL` or `offR` in place of the place. `by=` is walk, run, hop or slide, `in=2` takes two seconds, and `wait=no` lets the next line start at once. `hold=none`, `pose=none` and `wear=none` take something away.
 
@@ -93,6 +98,10 @@ After the view: `time=` day, dawn, evening or night · `weather=` none, rain, sn
 - A camera move with `in=0` is a cut: `* camera in to=haru zoom=2.2 in=0`
 - `* move lost 200 150 in=1 by=arc` moves a thing that was given `id=lost`, and `* hide lost` removes it.
 - `* mark hat` names a moment, so that a question can play it again.
+
+### What the description says
+
+Everything a scene's description names has to be in its picture. `test/anime-scenes.test.js` checks this for our own episodes. Somebody who talks while they're out of the picture needs `| off` after the line.
 
 ### Answers and endings
 
