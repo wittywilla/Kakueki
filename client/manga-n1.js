@@ -394,7 +394,7 @@ haru 250 cry hold,down hold=paper,l,45; mike 100 love; + cushion 102 188 95 back
 
 # m-n1-hakubutsukan | N1 | 用途[ようと] 不明[ふめい] | Purpose unknown
 [museum wide] In a museum of the future, a guide points at a glass case with a remote control in it. A child looks on.
-clerk 285 proud point,down; kid 60 happy; + showcase 170 139 100 back; remote 170 122 24 back
+attendant 285 proud point,down; kid 60 happy; + showcase 170 139 100 back; remote 170 122 24 back
 係員> こちら は 、 二十一[にじゅういち]世紀[せいき] の 遺物[いぶつ] で ございます 。|This is a relic of the twenty-first century.
 [focus wide] A close view of the battered remote control, lying on a cushion.
 + cushion 170 105 300 back; remote 170 100 150
@@ -410,7 +410,7 @@ haru R angry reach,down; mei L angry down,reach; + remote 170 120 60
 mike 170 proud pose=loaf g=166; haru 300 shock; mei 40 shock; + sofa 170 158 100 back
 ミケ> 支配者[しはいしゃ] は 、 わたし です 。|I am the ruler here.
 [museum wide] Back in the museum, the child points up at the painting above the case: a cat in a crown, just like Mike. The guide is startled.
-kid 60 happy down,reach; clerk 285 shock; + showcase 170 139 100 back; remote 170 122 24 back; kingcat 170 44 70 back
+kid 60 happy down,reach; attendant 285 shock; + showcase 170 139 100 back; remote 170 122 24 back; kingcat 170 44 70 back
 ! ギクッ
 子供> 王様[おうさま] って 、 猫[ねこ] だった の ？|So was the king a cat?
 ? 学者[がくしゃ] は 、 この 物[もの] を 何[なん] だ と 考[かんが]えて=考える います=いる か 。 | 権力[けんりょく] の 象徴[しょうちょう] 。 | 通信[つうしん] の 道具[どうぐ] 。 | 子供[こども] の おもちゃ 。

@@ -20,7 +20,7 @@ export const CREDITS = [...new Set(Object.values(CAST).map(([, name]) => 'VOICEV
 export const ALWAYS = { Mike: 'n', Haru: 'B', Mei: 'T', Ken: 'U', Grandma: 'G', Mimi: 'G', Maimai: 'T', Kumada: 'C', Penda: 'C', 'Ponkotsu No. 3': 'P' };
 // The voices that suit each figure, by how it looks. A figure that isn't here can have any.
 const HIGH = Object.keys(VOICES).filter(k => VOICES[k].suits === 'feminine'), LOW = Object.keys(VOICES).filter(k => VOICES[k].suits === 'masculine');
-export const SUITS = { mei: HIGH, gran: voicesFor('feminine', 'older'), mimi: HIGH, haru: LOW, ken: LOW, jii: voicesFor('masculine', 'older'), boss: LOW, kumada: LOW, penda: LOW, kid: [...voicesFor('either', 'child'), 'P'] };
+export const SUITS = { mei: HIGH, gran: voicesFor('feminine', 'older'), mimi: HIGH, attendant: HIGH, clerk: LOW, haru: LOW, ken: LOW, jii: voicesFor('masculine', 'older'), boss: LOW, kumada: LOW, penda: LOW, kid: [...voicesFor('either', 'child'), 'P'] };
 // A ready-made person or animal (anime-people.js) has one voice, which comes with the look. Somebody built in a script can have any voice that suits them.
 import { PEOPLE, ANIMALS, made } from './anime-people.js';
 for (const [name, x] of Object.entries({ ...PEOPLE, ...ANIMALS })) SUITS[name] = [x.voice];

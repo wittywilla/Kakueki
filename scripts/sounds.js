@@ -1,9 +1,10 @@
 // Makes every file in client/sounds/library/ and the list in client/sound-list.js, and measures them. It never plays anything.
 //   node scripts/sounds.js ORIGINALS [REPORT.json]
+//   node scripts/sounds.js --only NAME,NAME   makes just these, which must be from sound-kit.js, and leaves the rest as they are. No recordings needed.
 // ORIGINALS is a folder with the recordings as they were downloaded, and records.json, which says where each came from. Needs ffmpeg.
 import { execFileSync, spawn } from 'node:child_process'; import { fileURLToPath } from 'node:url'; import { mkdirSync, readFileSync, writeFileSync, rmSync, statSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path';
 import { KIT, FESTIVAL, RATE } from './sound-kit.js'; import { CUTS, GROUPS, QUIET, VARY } from './sound-cuts.js'; import { level, peakOf, crest, silence } from './sound-measure.js';
-const [from, report, part] = process.argv.slice(2), TEAM = 8, root = new URL('..', import.meta.url).pathname.replaceAll('%20', ' '), out = join(root, 'client/sounds/library'), tmp = join(tmpdir(), 'kk-sounds-' + process.pid), records = JSON.parse(readFileSync(join(from, 'records.json'), 'utf8'));
+const [from, report, part] = process.argv.slice(2), TEAM = 8, root = new URL('..', import.meta.url).pathname.replaceAll('%20', ' '), out = join(root, 'client/sounds/library'), tmp = join(tmpdir(), 'kk-sounds-' + process.pid), only = from === '--only' ? report.split(',') : null, records = only ? {} : JSON.parse(readFileSync(join(from, 'records.json'), 'utf8'));
 mkdirSync(out, { recursive: true }); mkdirSync(tmp, { recursive: true });
 const CHUO = { title: 'Train on the Chūō line', by: 'Toshinori baba', license: 'Public domain', page: 'https://commons.wikimedia.org/wiki/File:Sound_of_a_MoHa_201_series_electric_multiple_unit_train_on_the_Ch%C5%AB%C5%8D_Main_Line_(Ochanomizu%E2%80%93Yotsuya),_Tokyo,_Japan_-_20101010.ogg', checked: '2027-01-01' };
 const ff = (args, input) => execFileSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', ...args], { input, maxBuffer: 1 << 29 }), floats = b => new Float32Array(b.buffer.slice(b.byteOffset, b.byteOffset + (b.length & ~3)));
@@ -18,11 +19,12 @@ function round(d, secs = 1.2) { const n = secs * RATE | 0, len = d.length - n; r
 function hold(d, top) { const g = new Float32Array(d.length).fill(1), look = .003 * RATE | 0; for (let i = 0; i < d.length; i++) { const a = Math.abs(d[i]); if (a > top) { const want = top / a; for (let j = Math.max(0, i - look); j <= i; j++) g[j] = Math.min(g[j], want); } } let now = 1; return d.map((v, i) => { now = g[i] < now ? g[i] : now + (g[i] - now) * .0006; return v * now; }); }
 const groupOf = Object.fromEntries(Object.entries(GROUPS).flatMap(([g, ns]) => ns.split(' ').map(n => [n, g]))), rows = [], stats = [];
 // A team of eight shares the work, and each hands its part back.
-const all = Object.keys(groupOf); if (part === undefined) {
+const all = Object.keys(groupOf); if (only) for (const n of only) if (!KIT[n] || !groupOf[n]) throw Error(n + " isn't in both sound-kit.js and GROUPS");
+if (part === undefined && !only) {
   const parts = await Promise.all(Array.from({ length: TEAM }, (_, k) => new Promise((ok, no) => { const p = spawn(process.execPath, [fileURLToPath(import.meta.url), from, '', String(k)], { stdio: ['ignore', 'pipe', 'inherit'] }); let t = ''; p.stdout.on('data', d => (t += d)); p.on('close', c => (c ? no(Error('part ' + k + ' failed')) : ok(JSON.parse(t)))); })));
   const done = new Map(parts.flat().map(x => [x.row.name, x])); for (const n of all) if (done.has(n)) { rows.push(done.get(n).row); stats.push(done.get(n).stat); } else { console.log('nothing makes ' + n); process.exitCode = 1; }
 }
-for (const [i, name] of all.entries()) { if (part === undefined || i % TEAM !== +part) continue;
+for (const [i, name] of all.entries()) { if (only ? !only.includes(name) : part === undefined || i % TEAM !== +part) continue;
   const cut = CUTS[name], loop = groupOf[name] === 'Background'; let d;
   if (!cut && !KIT[name]) continue;
   if (!cut) { d = biquad(KIT[name](), 'low', 6500); }
@@ -42,7 +44,8 @@ for (const [i, name] of all.entries()) { if (part === undefined || i % TEAM !== 
   const r = cut && (cut.own ? CHUO : records[cut.as || name]); rows.push({ name, group: groupOf[name], secs, ...(VARY.has(name) && { vary: 1 }), ...(r && { title: r.title.replace(/\.[a-z0-9]+$/i, ''), by: r.by || r.author, license: r.license === 'CC0' ? 'CC0 1.0' : r.license, from: r.page, checked: r.checked }) });
 }
 rmSync(tmp, { recursive: true }); if (part !== undefined) { process.stdout.write(JSON.stringify(rows.map((row, i) => ({ row, stat: stats[i] })))); process.exit(); }
+if (only) { const { SOUNDS } = await import('../client/sound-list.js'), made = new Map(rows.map(r => [r.name, r])), had = new Map(SOUNDS.map(r => [r.name, r])); rows.splice(0, rows.length, ...all.map(n => made.get(n) || had.get(n)).filter(Boolean)); console.log(stats); }
 writeFileSync(join(root, 'client/sound-list.js'), `// Every sound in client/sounds/library/. Made by scripts/sounds.js: change scripts/sound-cuts.js or scripts/sound-kit.js, not this.\n// Ones with no "from" were made by the Kakueki contributors, with the tones in scripts/sound-kit.js, and are CC BY-SA 4.0. The credits in the app and in CREDITS.md come from here.\nexport const SOUNDS = [\n${rows.map(r => '  ' + JSON.stringify(r).replace(/"(\w+)":/g, '$1: ').replace(/,(?=\w+: )/g, ', ') + ',').join('\n')}\n];\n`);
 const sw = join(root, 'client/sw.js'), shell = readFileSync(sw, 'utf8').replace(/ '\/sounds\/library\/[\w-]+\.mp3',/g, '').replace("'/sounds/depart.mp3',", m => m + rows.map(r => ` '/sounds/library/${r.name}.mp3',`).join('')); writeFileSync(sw, shell);
-if (report) writeFileSync(report, JSON.stringify(stats, null, 1));
+if (report && !only) writeFileSync(report, JSON.stringify(stats, null, 1));
 console.log(`${stats.length} sounds, ${(stats.reduce((s, x) => s + x.bytes, 0) / 1024).toFixed(0)} KB`);
