@@ -15,4 +15,6 @@ export const ANIME = [
   { id: 'a-n1-8', level: 'N1', series: 'the-moonlit-timetable', showJa: '月下[げっか] の 時刻表[じこくひょう]', show: 'The Moonlit Timetable', n: 8, title: 'たい焼[や]き 三[みっ]つ', en: 'Taiyaki for Three', mins: 10, file: 'n1-08.txt', star: ['gran', 'mei'], bg: 'street' },
   { id: 'a-n1-9', level: 'N1', series: 'the-moonlit-timetable', showJa: '月下[げっか] の 時刻表[じこくひょう]', show: 'The Moonlit Timetable', n: 9, title: '電話[でんわ] を 切[き]った=切る 母[はは]', en: 'The Mother Who Hung Up', mins: 10, file: 'n1-09.txt', star: ['mei', 'gran'], bg: 'n1front' },
   { id: 'a-n1-10', level: 'N1', series: 'the-moonlit-timetable', showJa: '月下[げっか] の 時刻表[じこくひょう]', show: 'The Moonlit Timetable', n: 10, title: '源[げん] さん が 二度[にど] 言[い]った=言う こと', en: 'What Gen Said Twice', mins: 10, file: 'n1-10.txt', star: ['jii', 'mei'], bg: 'n1linewane' },
+  { id: 'a-n1-11', level: 'N1', series: 'the-moonlit-timetable', showJa: '月下[げっか] の 時刻表[じこくひょう]', show: 'The Moonlit Timetable', n: 11, title: '水[みず] が 引[ひ]いた=引く 日[ひ]', en: 'Low Water', mins: 10, file: 'n1-11.txt', star: ['mei', 'boss'], bg: 'n1lowstation' },
+  { id: 'a-n1-12', level: 'N1', series: 'the-moonlit-timetable', showJa: '月下[げっか] の 時刻表[じこくひょう]', show: 'The Moonlit Timetable', n: 12, title: '学校[がっこう] の 鐘[かね]', en: 'The School Bell', mins: 10, file: 'n1-12.txt', star: ['mei', 'jii'], bg: 'n1bankmoon' },
 ];
