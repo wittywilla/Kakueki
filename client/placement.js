@@ -1,7 +1,7 @@
 // Finds where someone belongs in the course. It assumes knowledge fades along the line: solid up to some stop, shaky around it, new after it.
 // It starts from what the learner's own memory cards predict, then asks whichever question would settle the matter fastest.
 export const LINE_ORDER = ['KANA', 'N5', 'N4', 'N3', 'N2', 'N1'];
-export const stopsOf = content => LINE_ORDER.flatMap(l => content.stations.filter(s => s.line === l));
+export const stopsOf = content => LINE_ORDER.flatMap(l => content.stations.filter(s => s.line === l && !s.own)); // an owner's own stop says nothing about someone's level
 const know = (stop, at) => .03 + .92 / (1 + Math.exp((stop - at + .5) / 1.6)); // chance of knowing something at `stop` when your edge is `at`
 const recall = (s, days) => Math.pow(1 + 19 / 81 * Math.max(0, days) / s, -.5);
 const norm = a => { const m = Math.max(...a), p = a.map(x => Math.exp(x - m)), t = p.reduce((x, y) => x + y, 0); return p.map(x => x / t); };

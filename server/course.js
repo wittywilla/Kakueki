@@ -6,7 +6,7 @@ import { QUESTS } from '../client/quests.js';
 import { MANGA } from '../client/manga-data.js';
 
 // Everything progress can be attached to: items, plus j: for stories and quests, s: for manga and animated quests.
-export const allIds = c => [...c.items.map(i => i.id), ...c.journeys.map(j => 'j:' + j.id), ...QUESTS.map(q => 's:' + q.id), ...MANGA.map(m => 's:' + m.id), ...spokenIds(c).map(id => 's:' + id)];
+export const allIds = c => [...c.items.map(i => i.id), ...c.journeys.map(j => 'j:' + j.id), ...QUESTS.map(q => 's:' + q.id), ...MANGA.map(m => 's:' + m.id), ...spokenIds(c).map(id => 's:' + id), ...(c.away || [])];
 // Conversations, radio episodes and newspaper articles. A copy of the course kept from an older version has none.
 // The little that saving progress needs to know about a course.
 export const slim = (c, moves) => ({

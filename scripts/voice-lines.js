@@ -4,7 +4,7 @@ import { letter, parseTokens, plain } from '../client/text.js'; import { QUESTS,
 import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/cast.js'; import { questLines } from './quest-lines.js';
 import { voiceKey } from '../server/recordings.js';
 const ja = s => /[ぁ-ヶ一-龠]/.test(s || '');
-export const toKata = s => s.replace(/[ぁ-ゖ]/g, x => String.fromCharCode(x.charCodeAt(0) + 96));
+export { toKata } from '../server/say.js'; import { toKata } from '../server/say.js';
 export async function voiceLines(c) {
   const lines = new Map(), exams = Object.values(c.exams).flat(), byWord = new Map(c.items.filter(i => i.word).map(i => [i.word, i]));
   // what: the text as spoken. read: how it should sound, where the course says. src: the same with readings marked.

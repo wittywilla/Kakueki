@@ -34,10 +34,11 @@ export function createRecordings({ dirs, file }) {
     } catch (e) { state.error = e.code === 'ENOSPC' ? 'There isn\'t enough free space on the server.' : /[a-z]\./.test(e.message) ? e.message : 'The download stopped. Try again.'; console.error('The voice download failed: ' + e.message); } finally { await out?.close().catch(() => {}); rmSync(part, { force: true }); }
   }
   return {
-    ready: () => !!pack, has: (text, kana, who) => !!find(text, kana, who),
+    ready: () => !!pack, has: (text, kana, who, exact) => !!find(text, kana, who, exact), // exact: in that very voice, not only the main one
+
     status: () => ({ ready: !!pack, current: !!pack && (!file || pack.path.endsWith(file.file)), clips: pack?.at.size || 0, bytes: file?.bytes || 0, available: !!file, busy: !!job, ...state }),
     download() { if (!file) return null; return job ??= (Object.assign(state, { done: 0, error: null }), fetchFile().finally(() => { job = null; })); },
     async read(text, kana, who) { const at = find(text, kana, who); if (!at) return null; const f = await open(pack.path, 'r'); try { const b = Buffer.alloc(at[1]); await f.read(b, 0, at[1], at[0]); return b; } finally { await f.close(); } },
   };
-  function find(text, kana, who) { const t = text + (kana ? '|' + kana : ''); return pack && ((Object.hasOwn(CAST, who || '') && pack.at.get(voiceKey(t, who))) || pack.at.get(voiceKey(t))); }
+  function find(text, kana, who, exact) { const t = text + (kana ? '|' + kana : ''); return pack && ((Object.hasOwn(CAST, who || '') && pack.at.get(voiceKey(t, who))) || (!(exact && who && who !== 'n') && pack.at.get(voiceKey(t)))); }
 }

@@ -16,7 +16,9 @@ const inside = () => !!S.user.inside,
 // What this browser keeps for one person. Everything else it remembers is about the device, such as sound being off.
 const MINE = ['kk-state', 'kk-content', 'kk-deck'], drop = k => { try { localStorage.removeItem(k); } catch {} };
 // Pictures on stamps go too: they can be a present with somebody's name on it.
-const forget = name => { try { indexedDB.deleteDatabase('kakueki-stamps'); } catch {} for (const k of [...MINE, ...['queue', 'writing', 'today', 'later', 'express', 'ghosts'].map(x => `kk-${x}-${name.toLowerCase()}`)]) drop(k); };
+const forget = name => { try { indexedDB.deleteDatabase('kakueki-stamps'); } catch {} for (const k of [...MINE, ...['queue', 'writing', 'today', 'later', 'express', 'ghosts', 'lesson-notes'].map(x => `kk-${x}-${name.toLowerCase()}`)]) drop(k); };
+// Lessons someone was writing and hadn't published. They aren't progress, so a reset leaves them, and only deleting the account takes them.
+const dropDrafts = name => { try { for (const k of Object.keys(localStorage)) if (k.startsWith(`kk-draft:${name.toLowerCase()}:`)) drop(k); } catch {} };
 // Nobody is signed in here any more, so the copy kept for studying offline goes. Answers that are still waiting stay, for when they sign in again.
 export const tidyUp = () => drop('kk-state');
 
@@ -67,7 +69,7 @@ function box(what, d, how, { redraw, boot, l }) {
     yes.disabled = true; yes.textContent = 'Just a moment…'; await new Promise(r => setTimeout(r, 30));
     try {
       const key = await sure.key(); if (!key) return; const other = dev && del && server(), r = await (l ? askServer : api)('erase', { what, mode: d[what].mode, ...key });
-      if (r.waiting) { close(); toast('Your request was sent to the owner.'); return redraw(); } if (l) return await after(what, l, close, redraw); if (other) askServer('logout', {}, true).catch(() => {}); const name = S.user.name || ''; forget(name); close(); if (del) return bye(dev, boot);
+      if (r.waiting) { close(); toast('Your request was sent to the owner.'); return redraw(); } if (l) return await after(what, l, close, redraw); if (other) askServer('logout', {}, true).catch(() => {}); const name = S.user.name || ''; forget(name); close(); if (del) { dropDrafts(name); return bye(dev, boot); }
       await loadAll(); dispatchEvent(new Event('kk-line')); go('#/'); toast('Your progress was reset. Welcome back to the first stop.');
     } catch (x) {
       if (x.status === 401) { close(); if (!l) return boot(); toast(`You need to sign in to ${called(l)} again.`); return go('#/connect/signin'); } if (x.data?.changed) { close(); toast(x.message); return redraw(); }

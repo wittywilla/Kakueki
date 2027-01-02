@@ -140,12 +140,12 @@ sudo -u kakueki env DATA_DIR=/var/lib/kakueki node /opt/kakueki/scripts/reset-co
 
 <img src="images/server-backups.webp" width="820" alt="The backups screen, with a daily backup switch and buttons to download, restore or delete">
 
-Each backup holds every account and everyone's progress. Kakueki makes one a day and keeps the last seven. It also makes one before each update, before restoring, and before removing someone.
+Each backup holds every account, everyone's progress, and the lessons you've made or changed, with their recordings. Kakueki makes one a day and keeps the last seven. It also makes one before each update, before restoring, and before removing someone.
 
 - **Download** one now and then, and keep it on another device. The backups are on the same disk as the server, so they won't help if that disk fails.
 - **Restore** first saves how things are now, then goes back and restarts.
 
-Lesson changes aren't in these backups. To copy everything, [copy the data folder](INSTALL.md#5-back-up-and-restore).
+Backups made before Kakueki kept lessons in them leave your lessons as they are when you restore one. To copy everything, [copy the data folder](INSTALL.md#5-back-up-and-restore).
 
 ## Reports
 
