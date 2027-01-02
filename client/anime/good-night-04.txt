@@ -95,12 +95,13 @@ haru pose=none wear=none
 * sound cloth
 * mark whisper
 * wait .5
-[platform wide] Mike is asleep under the blanket, and there are presents all around: an orange, an apple, a fish and a cup of tea.
+[platform wide] Mimi looks at Mike, asleep under the blanket. There are presents all around: an orange, an apple, a fish and a cup of tea.
 * noise platform
 mike 170 sleepy pose=loaf g=184
 + x0blanket 176 192 110
-+ x0mikan 76 192 90
-+ x0apple 110 192 90
++ x0mikan 84 192 80
++ x0apple 114 192 80
+mimi 36 happy
 + x0fishplate 262 192 90
 + x0teacup 306 192 90
 * sound purr
