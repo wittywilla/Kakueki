@@ -216,7 +216,7 @@ SET_PLACES.n5hilltrain = wide => backdrop('carriage', wide).replace(/fill="([^"]
 memo(11, fresh(-43, -14, 'ちよさんは、', 12) + fresh(-43, 8, '元気ですか。', 12));
 // A field of snow: white hills, bare trees, a shelter, and a stamp desk somewhere under one of the heaps.
 const ELEVENTH = neat(-44, -20, 'もう、', 12.5) + neat(-44, -4, '帰ります。', 12.5) + rough(-44, 20, 'どうぞ！', 14);
-const rubbed = say(-26, 40, 6.5, 'ごめん', '#CDB894');
+const rubbed = onPage(-26, 39, 6.5, 'ごめん', '#CDB894');
 page('11old', '雪の原', 'snow', ELEVENTH + rubbed, false); page(11, '雪の原', 'snow', ELEVENTH + rubbed);
 add('n5erased', p('M-130-62h260v124h-260z', '#F6E7C8', 2.8) + L('M-120 44q120-8 240 0', 1.4, '#C9AE82') + [[-44, 0], [0, 4], [44, -2]].map(([x, y], i) => say(x, y + 14, 44, 'ごめん'[i], '#D9C6A2')).join('') + many(9, i => L(`M${-80 + i * 20} ${-24 + (i * 13) % 30}l16 10`, 3, '#F9EFD8')), [132, 64]);
 memo('11b', fresh(-43, -28, 'ちよさんは、', 9.5) + fresh(-43, -14, '元気ですか。', 9.5) + haru(-43, 10, 'はい。', 12) + haru(-43, 28, '元気です。', 12));
