@@ -32,3 +32,50 @@ test('daily: everything on a menu can be opened by its link and comes to an end'
   for (const q of DAILY) { let list; await q.play(new Proxy({}, { get: (o, n) => (n === 'menu' ? async x => { list = x.list; throw 0; } : () => {}) })).catch(e => { if (e !== 0) throw e; }); assert.ok(list?.length, q.id); assert.ok(list.length < 3 || new Set(list.map(x => x.level)).size > 1, `${q.id} is all at one level`); }
 });
 test('daily: no drawing has a hole in it', () => { for (const k of PIC_KEYS) for (const o of [undefined, new Set(['cap', 'label', 'rinse', 'crush', 'empty', 'open', 'tie', 'flat', 'set'])]) assert.ok(!/NaN|undefined/.test(picture(k, o)), k); });
+test('daily: nothing is opened, filled or eaten before it has been paid for', async () => {
+  const seen = [], said = [], s = new Proxy({ menu: async () => 'first', vary: (k, l) => l[said.length % l.length], pick: l => l[0], shuffle: l => l, chance: () => true, choose: async () => 0, blank: async () => true, putin: async o => { said.push(o); return 0; }, bench: async o => { seen.push(o); return 0; } }, { get: (o, k) => (k in o ? o[k] : k === 'then' ? undefined : async () => true) });
+  for (const id of ['d-konbini', 'd-konbini', 'd-konbini', 'd-supa']) await DAILY.find(q => q.id === id).play(s);
+  assert.ok(seen.length >= 4); for (const { jobs } of seen) { assert.ok(jobs.some(j => j.v === 'pay')); for (const j of jobs.filter(j => ['lid', 'mix', 'eat'].includes(j.v))) assert.ok([j.after].flat().includes('pay'), j.en); }
+  for (const { items } of said) { assert.ok(items.some(x => x.to === 'now') && items.some(x => x.to === 'after')); for (const x of items) if (/drinking|biting|opening|making|heating/.test(x.en)) assert.equal(x.to, 'after', x.en); }
+});
+test('daily: a yukata goes on left over right', async () => {
+  let b; const s = new Proxy({ menu: async () => 'yukata', pick: l => l[0], shuffle: l => l, choose: async () => 0, blank: async () => true, bench: async o => { b = o; return 0; } }, { get: (o, k) => (k in o ? o[k] : k === 'then' ? undefined : async () => true) });
+  await DAILY.find(q => q.id === 'd-matsuri').play(s); const at = v => b.jobs.find(j => j.v === v); assert.ok(at('left').after.includes('right')); assert.ok(!at('right').after.includes('left')); assert.ok(at('obi').after.includes('left'));
+});
+test('daily: at least eight places besides the konbini and the supa, each with something for beginners and for later', () => {
+  const towns = DAILY.filter(q => !/^d-(konbini|supa|gomi)/.test(q.id)); assert.ok(towns.length >= 8); for (const q of towns) assert.ok(Object.keys(q.endings).length >= 6, q.id);
+});
+
+test('every daily place has a question for every level, with three different answers and a reading for every kanji', async () => {
+  const { QUESTIONS, LEVELS, helpOf } = await import('../client/daily-levels.js'), { parseTokens, hasKanji } = await import('../client/text.js');
+  const read = src => { for (const t of parseTokens(src)) for (const g of t.segs) assert.ok(g.r || !hasKanji(g.t), `no reading: ${g.t} in ${src}`); };
+  // Karaoke and the drugstore are being rebuilt in their own files.
+  for (const q of DAILY) { if (['d-karaoke', 'd-drug'].includes(q.id)) continue; for (const l of LEVELS) { const list = QUESTIONS[q.id]?.[l]; assert.ok(list?.length >= 2, `${q.id} ${l}`); for (const x of list) { assert.equal(new Set(x.o).size, 3, x.x); assert.equal(x.x.split('＿＿').length, 2, x.x); assert.ok(x.en && x.why, x.x); x.o.forEach(o => read(x.x.replace('＿＿', o))); } } }
+  assert.ok(helpOf('NEW').few && helpOf('NEW').english); assert.ok(!helpOf('N5').few); assert.ok(helpOf('N1').bare && helpOf('N2').prompts && !helpOf('N3').prompts);
+});
+
+test('Japanese only has Japanese for every prompt in the daily places', async () => {
+  const { inJa, PROMPTS, lost } = await import('../client/daily-only.js'), { hasKanji } = await import('../client/text.js'); const miss = new Set(), want = x => { if (typeof x === 'string' && /[A-Za-z]{3}/.test(x) && !inJa(x)) miss.add(x); };
+  for (const p of PROMPTS) assert.ok(!hasKanji(p.replace(/[一-龯々]+\[[ぁ-ゖー]+\]/g, '')), `no reading: ${p}`);
+  const pick = a => a[Math.random() * a.length | 0], asked = async (...a) => { const o = a.find(x => x && typeof x === 'object' && !Array.isArray(x)) || {}; want(o.prompt); want(o.goal); want(o.text); want(o.hint); for (const x of o.facts || []) want(x); return Math.random() < .6; };
+  for (const q of DAILY) { if (['d-karaoke', 'd-drug'].includes(q.id)) continue; for (let i = 0; i < 400; i++) {
+    const s = { level: pick(['NEW', 'N5', 'N1']), pick, shuffle: a => [...a].sort(() => Math.random() - .5), chance: x => Math.random() < x, vary: (k, l) => pick(l), menu: async o => pick(o.list).v, brief: async t => want(t), choose: async (t, o) => { want(t); return pick(o).v; }, blank: async t => { want(t); return Math.random() < .6; }, coins: async (n, t, o = {}) => { want(t); want(o.label); }, putin: async o => { await asked(o); return pick([0, 1, 2]); }, bench: async o => { await asked(o); return pick([0, 1, 2]); } };
+    await q.play(new Proxy(s, { get: (o, n) => n in o ? o[n] : ['then', 'theme', 'told'].includes(n) ? undefined : asked, set: (o, n, v) => { o[n] = v; return true; } })); } }
+  assert.deepEqual([...miss], []); assert.deepEqual([...lost], [], 'nothing the learner needs to know gets lost');
+});
+
+test('Fukuoka follows the day: plastic is burnable until January 31, 2027 and has its own bag from February 1', async () => {
+  const { rulesOn, CHANGES, today } = await import('../client/trash-rules.js'), before = rulesOn('fukuoka', '2027-01-31'), after = rulesOn('fukuoka', '2027-02-01');
+  for (const k of ['tray', 'hanger', 'cap']) { assert.equal(before.items[k][0], 'burn'); assert.equal(after.items[k][0], 'pla'); } assert.ok(after.kinds.pla && after.kinds.burn); assert.match(CHANGES.fukuoka.read, /^2027-01-/);
+  assert.equal(today(new Date('2027-01-31T15:30:00Z')), '2027-02-01', 'the day in Japan');
+});
+
+test('nobody buys alcohol, and nobody says that food is safe for an allergy', async () => {
+  const { readFileSync, readdirSync } = await import('node:fs'); const all = readdirSync('client').filter(f => /^daily-.*\.js$/.test(f)).map(f => readFileSync('client/' + f, 'utf8')).join('\n');
+  assert.ok(!/20歳\[さい\] 以上/.test(all)); assert.ok(!/can trust|everybody at the table can eat/.test(all));
+});
+test('the konbini age check disappears, with its stamps, when a parent hides the topic', async () => {
+  const { topics } = await import('../client/daily-talk.js'), q = DAILY.find(x => x.id === 'd-konbini'), ask = async () => { let list; await q.play({ menu: async o => { list = o.list.map(x => x.v); throw new Error('stop'); } }).catch(() => {}); return list; };
+  const all = Object.keys(q.endings).length; assert.ok((await ask()).includes('age') && q.endings.age);
+  topics.shown = t => t !== 'smoking-alcohol'; try { assert.ok(!(await ask()).includes('age')); assert.ok(!q.endings.age && !q.endings.juicy); assert.equal(Object.keys(q.endings).length, all - 3); } finally { topics.shown = () => true; }
+});

@@ -117,7 +117,7 @@ const GATES = {
     return { ticket: true, kept, short: Math.max(0, to.fare - paid) };
   },
   low: async s => {
-    await s.act('stop'); await s.say('アナウンス', '残高[ざんだか]=:balance が 足[た]りません=足りる 。', "There isn't enough on your card.");
+    s.balance(80); await s.act('stop'); await s.say('アナウンス', '残高[ざんだか]=:balance が 足[た]りません=足りる 。', "There isn't enough on your card.");
     const r = await s.choose('The gate closed in front of you. What now?', s.shuffle([{ jp: 'カード に チャージ します=する 。', en: "I'll top up my card.", v: 'charge', tone: 'good' }, { jp: '駅員[えきいん]さん に 聞[き]きます=聞く 。', en: "I'll ask the staff.", v: 'ask', tone: 'good' }, { jp: 'もう一度[いちど] タッチ します=する 。', en: "I'll tap again.", v: 'again', tone: 'oops', note: "Pin-pon! It closes again. The card still doesn't have enough on it." }]));
     if (r !== 'charge') { await s.say('ミケ', 'すみません 、 通[とお]れません=通る 。', "Excuse me, I can't get through."); await s.say('駅員', 'チャージ は あちら の 機械[きかい] で できます=できる よ 。', 'You can top up at the machine over there.'); }
     await s.charge(); await s.act('gate'); return {};
@@ -350,7 +350,7 @@ export const QUESTS = [
         await s.act('exit');
         if (!pass.kept) { await s.say('駅員', '切符[きっぷ] は あります=ある か 。', 'Do you have your ticket?'); await s.blank('Explain what happened.', '切符[きっぷ] を ＿＿ 。', ['なくしました', '食[た]べました', '買[か]いません'], 'なくしました', 'I lost my ticket.|なくす is to lose something.'); await s.say('駅員', 'では 、 もう一度[いちど] お金[かね] を 払[はら]ってください=払う 。', "Then please pay the fare again."); await s.pay(to.fare, { who: '駅員' }); return 'noticket'; }
         if (pass.short) { await s.say('駅員', `あと ${pass.short}円[えん] です 。 精算[せいさん]=:fare adjustment を お願[ねが]いします 。`, `That's ${pass.short} yen more. Please pay the difference.`); await s.pay(pass.short, { who: '駅員', quiet: true }); }
-      }
+      } else await s.out(to.fare);
       await s.say('ミケ', '着[つ]きました=着く ！', 'We made it!');
       return kind ? 'kind' : lunch ? 'lunch' : to.v;
     },

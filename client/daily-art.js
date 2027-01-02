@@ -1,10 +1,12 @@
+import { MORE } from './daily-pics.js';
 // Drawings for the "daily" side quests: things you can pick up, and the places you go. All original, in the same flat style as art.js.
-import { FRAMES, brush, icon } from './art.js';
+import { FRAMES, MORE_FACES, brush, icon } from './art.js';
 const { r, c, e, p, ln, t, sky, town, windowAt, animal } = brush;
 const K = '#3A2B2B', edge = (q = '#7A878F', w = 1.5) => `stroke="${q}" stroke-width="${w}" stroke-linejoin="round"`;
 // ---- things, each in a 48 x 48 square. Some change as you work on them: o is a set of what's been done. ----
 const has = (o, k) => !!o?.has?.(k);
 const PICS = {
+  ...MORE,
   // trash
   pet: o => (has(o, 'crush') ? p('M12 24l4-3l3 3l5-4l4 4l5-3l4 4v11q-12 4-25 0z', '#CDE9F4', edge('#6A9DB3')) + (has(o, 'cap') ? '' : r(21, 15, 7, 5, '#3D8FC4', 1)) : p('M19 11h10l4 8v21q0 4-4 4H19q-4 0-4-4V19z', '#CDE9F4', edge('#6A9DB3')) + r(20, 7, 8, 4, '#CDE9F4', 1, edge('#6A9DB3', 1)) + (has(o, 'cap') ? '' : r(18.5, 3, 11, 6, '#3D8FC4', 2)) + (has(o, 'label') ? '' : r(15, 22, 18, 12, '#4FA05A') + r(18, 26, 12, 3, '#FFFFFF', 1))) + (has(o, 'rinse') ? ln('M38 14l3-3M40 20h4M8 20h-4M10 14l-3-3', '#3D8FC4', 2) : has(o, 'crush') ? '' : r(17, 37, 14, 4, '#C98A3C', 1, 'opacity=".7"')),
   cap: () => r(13, 17, 22, 14, '#3D8FC4', 3) + e(24, 17, 11, 4, '#7CBDE2') + ln('M17 22v7M21 23v7M26 23v7M31 22v7', '#2A6E9C', 1.5), petlabel: () => p('M9 14h30v20H9z', '#4FA05A', edge('#2F6F3B')) + r(15, 20, 18, 8, '#FFFFFF', 1) + t(24, 27, 'お茶', '#2F6F3B', 7),
@@ -31,7 +33,7 @@ export const picture = (k, o) => (PICS[k] ? `<svg viewBox="0 0 48 48" aria-hidde
 
 // ---- places ----
 // Where a street puts its trash out. o.town says what it looks like, o.night makes it dark, and o.bags is how many are there already.
-const wide = s => [-400, 0, 400].map(x => `<g transform="translate(${x} 0)">${s}</g>`).join('');
+export const wide = s => [-400, 0, 400].map(x => `<g transform="translate(${x} 0)">${s}</g>`).join('');
 const firs = (y, q, top) => [[22, 1], [44, .7], [276, .8], [378, .9]].map(([x, k]) => `<g transform="translate(${x} ${y}) scale(${k})">${r(-2, -8, 4, 8, '#7D5437') + p('M0-44l12 20h-6l9 16h-30l9-16h-6z', q) + (top ? p('M0-44l7 12q-4 2-7 0q-4 3-7 0zM-13-11q6-3 13 0t13 0l2 3h-30z', '#FFFFFF') : '')}</g>`).join('');
 const LOOK = {
   city: y => town(y), sea: y => wide(r(0, y - 34, 400, 34, '#5BA7C9') + p(`M190 ${y - 34}q16-17 40-13q22-9 34 13z`, '#8DB08A') + ln(`M20 ${y - 24}h34M96 ${y - 14}h44M292 ${y - 25}h30M350 ${y - 12}h34`, '#CDE9F3', 2)),
@@ -46,7 +48,7 @@ const nightSky = r(0, 0, 400, 240, '#232B52') + [[40, 50], [90, 42], [150, 58], 
 const HAT = p('M-20-20q20-20 40 0l-2 5q-18-7-36 0z', '#1F3350') + r(-20, -19, 40, 5, '#C4402F', 2) + c(0, -23, 3, '#F2C14E'), FEET = { bear: '#7A5238', shiba: '#B87B34', rabbit: '#CFC4BE', tanuki: '#8A6A4C', penguin: '#F2A33A', redpanda: '#5A2C1E', cat: '#7C868E', sheep: '#5B4A42', frog: '#5E9A4E', owl: '#D9A441', elephant: '#7F8EA3', fox: '#4A2C22', otter: '#5E4333', hedgehog: '#B58A66' };
 const NEW = {
   cat: ['#9AA5AD', '#FFFFFF', '#3D6EA5', s => p(`M${s * 24}-13l${-s}-20l${s * -15} 10z`, '#9AA5AD') + p(`M${s * 21}-17l0-9l${s * -7} 5z`, '#F2B7BE'), ln('M-5-27v7M0-28v7M5-27v7', '#6E7A83', 2.4) + ln('M-27 3h-9M-26 8l-8 3M27 3h9M26 8l8 3', '#6E7A83', 1.2)],
-  sheep: ['#F7F1E6', '#5B4A42', '#8C5A7A', s => e(s * 27, -4, 9, 5, '#5B4A42', `transform="rotate(${s * 22} ${s * 27} -4)"`), [[-22, -12], [-16, -24], [-4, -29], [8, -28], [19, -20], [24, -9]].map(([x, y]) => c(x, y, 9, '#FFFDF6', edge('#E3DAC8', 1))).join('')],
+  sheep: ['#E6D6BE', '#5B4A42', '#8C5A7A', s => e(s * 27, -4, 9, 5, '#5B4A42', `transform="rotate(${s * 22} ${s * 27} -4)"`), [[-22, -12], [-16, -24], [-4, -29], [8, -28], [19, -20], [24, -9]].map(([x, y]) => c(x, y, 9, '#FFFDF6', edge('#E3DAC8', 1))).join('')],
   frog: ['#8CC084', '#DDF0CF', '#C4703F', s => c(s * 14, -25, 9, '#8CC084') + c(s * 14, -25, 5.5, '#FFFFFF') + c(s * 14, -25, 3, K), ''], owl: ['#8C6B4F', '#F2E3CF', '#4F6B57', s => p(`M${s * 24}-12l${s * 2}-19l${s * -18} 10z`, '#8C6B4F'), c(-10, -5, 10, '#F7EEDD') + c(10, -5, 10, '#F7EEDD')],
   elephant: ['#A3B3C7', '#C4D0DE', '#3A9560', s => e(s * 32, -4, 13, 17, '#8FA1B8') + e(s * 31, -3, 8, 12, '#F2C9CE'), ''], fox: ['#E2803F', '#FFF4E8', '#3F6E8C', s => p(`M${s * 26}-10l${s}-26l${s * -19} 14z`, '#E2803F') + p(`M${s * 25}-22l${s}-12l${s * -9} 7z`, '#4A2C22'), ''],
   otter: ['#8A6450', '#F2E0CC', '#2F7F8C', s => c(s * 22, -18, 6, '#6E4D3C'), ln('M-16 8l-10-2M-16 11l-9 3M16 8l10-2M16 11l9 3', '#6E4D3C', 1.2)], hedgehog: ['#F0D9BE', '#FFF4E8', '#B0563F', s => c(s * 21, -15, 6, '#E3BF9B'), p('M-27 0l-8-7l7-4l-5-8l9-1l-2-9l9 3l3-9l7 6l7-8l7 8l7-6l3 9l9-3l-2 9l9 1l-5 8l7 4l-8 7q-4-17-20-15q-7-4-14 0q-16-2-20 15z', '#7D5B44')],
@@ -71,11 +73,14 @@ export function folk(kind, x, y, k = 1.02, o = {}) {
   if (front) s = s.slice(0, -12) + (NEW[kind] ? front.replaceAll('#9B6B48', NEW[kind][0]) : front) + s.slice(-12);
   return (o.sit ? '' : e(x, y + 60 * k, 25, 4, '#00000022')) + s;
 }
+for (const kind of Object.keys(NEW)) MORE_FACES[kind] = (x, y, k) => folk(kind, x, y, k, { sit: true });
 Object.assign(FRAMES, {
-  'gomi-room': o => { const n = o.bags ?? 2, snow = o.town === 'snow', dark = o.night; return (dark ? nightSky + town(150, '#3A4675', '#323D69') : sky(o.weather || 'sun', 150) + (LOOK[o.town] || LOOK.city)(150)) + r(0, 148, 400, 92, dark ? '#4A5170' : snow ? '#E9F0F4' : '#B9BEC2') + r(0, 145, 400, 6, dark ? '#69718F' : snow ? '#F8FBFC' : '#D9DDDF') + wide(ln('M10 226h46M90 226h46M170 226h46M250 226h46M330 226h46', dark ? '#8A92B0' : snow ? '#D3DFE6' : '#E9ECEE', 4))
-    + r(122, 80, 136, 68, dark ? '#6E7596' : '#E4DCCB', 2) + [0, 1, 2].map(i => ln(`M123 ${98 + i * 16}h134`, dark ? '#626A8C' : '#D3C8B2', 1)).join('') + r(118, 75, 144, 7, dark ? '#555D7E' : '#A59880', 2) + (snow ? p('M117 76q6-9 22-7t40-1t44 0t40 8z', '#FFFFFF') : '') + r(204, 94, 46, 36, '#FFFFFF', 2, edge('#5A7F5E', 2)) + t(227, 107, 'ごみ', '#2E6B44', 11) + ln('M210 114h34M210 121h24', '#9CC7AE', 2)
-    + (dark ? e(284, 200, 52, 9, '#FFE9A8', 'opacity=".22"') + r(262, 58, 5, 140, '#8C98A0', 1) + ln('M264 60q0-12 14-12h6', '#8C98A0', 4) + p('M278 48h20l5 10h-30z', '#5A6670') + e(288, 59, 13, 4, '#FFF3C4') : '') + Array.from({ length: n }, (_, i) => sack(158 + i * 27, 184 + i % 2 * 3)).join('') + (o.chair ? `<g transform="translate(150 128) scale(1.35)">${PICS.chair()}${r(18, 15, 12, 8, '#F2C14E', 1, edge('#A08423', .8))}</g>` : o.net === false ? '' : n ? net(n) : folded)
-    + (snow ? [[30, 30], [92, 62], [150, 24], [212, 58], [262, 20], [330, 52], [380, 84], [60, 104], [296, 92]].map(([x, y]) => c(x, y, 2.4, '#FFFFFF', edge('#C9D9E3', .6))).join('') : '') + (o.npc ? folk(o.npc, 326, 138) : ''); },
+  // The bags and the net stand against the wall, people stay on the pavement, and the road starts behind the curb.
+  'gomi-room': o => { const n = o.bags ?? 2, snow = o.town === 'snow', dark = o.night, seam = dark ? '#424968' : snow ? '#D9E4EA' : '#A8AEB2'; return (dark ? nightSky + town(150, '#3A4675', '#323D69') : sky(o.weather || 'sun', 150) + (LOOK[o.town] || LOOK.city)(150)) + r(0, 148, 400, 92, dark ? '#4A5170' : snow ? '#E9F0F4' : '#B9BEC2') + r(0, 145, 400, 6, dark ? '#69718F' : snow ? '#F8FBFC' : '#D9DDDF')
+    + wide(ln('M0 176h400M0 206h400' + [0, 1, 2, 3, 4].map(i => `M${40 + i * 80} 151v25M${i * 80} 176v30M${40 + i * 80} 206v22`).join(''), seam, 1)) + wide(r(0, 228, 400, 5, dark ? '#7C84A3' : '#E4E7E8')) + wide(r(0, 233, 400, 30, dark ? '#333A56' : snow ? '#C9D3D9' : '#7F868B'))
+    + r(136, 80, 168, 68, dark ? '#6E7596' : '#E4DCCB', 2) + [0, 1, 2].map(i => ln(`M137 ${98 + i * 16}h166`, dark ? '#626A8C' : '#D3C8B2', 1)).join('') + r(132, 75, 176, 7, dark ? '#555D7E' : '#A59880', 2) + (snow ? p('M130 77q2-10 20-9q70-5 140 0q18-1 20 9z', '#FFFFFF') : '') + r(142, 92, 42, 36, dark ? '#A9B2CC' : '#FFFFFF', 2, edge(dark ? '#3F5A58' : '#5A7F5E', 2)) + t(163, 105, 'ごみ', dark ? '#173A26' : '#2E6B44', 11) + ln('M147 112h32M147 119h22', dark ? '#6F8C88' : '#9CC7AE', 2)
+    + (dark ? e(98, 206, 46, 9, '#FFE9A8', 'opacity=".3"') + p('M88 62h20l36 144h-92z', '#FFE9A8', 'opacity=".09"') + r(121, 58, 5, 98, '#8C98A0', 1) + ln('M123 60q0-12-14-12h-6', '#8C98A0', 4) + p('M88 48h20l5 10h-30z', '#5A6670') + e(98, 59, 13, 4, '#FFF3C4') : '') + `<g transform="translate(44 -24)">${Array.from({ length: n }, (_, i) => sack(158 + i * 27, 184 + i % 2 * 3)).join('')}${o.chair ? `<g transform="translate(150 128) scale(1.35)">${PICS.chair()}${r(18, 15, 12, 8, '#F2C14E', 1, edge('#A08423', .8))}</g>` : o.net === false ? '' : n ? net(n) : folded}</g>`
+    + (snow ? [[30, 30], [92, 62], [150, 24], [212, 58], [262, 20], [330, 52], [380, 84], [60, 104], [296, 92]].map(([x, y]) => c(x, y, 2.4, '#FFFFFF', edge('#C9D9E3', .6))).join('') : '') + (o.npc ? folk(o.npc, 336, 138) : ''); },
   'kitchen-room': o => r(0, 0, 400, 176, '#F3E9DA') + r(112, 62, 196, 50, '#E4EEF0') + [0, 1].map(k => ln(`M112 ${79 + k * 17}h196`, '#CFDEE2', 1)).join('') + [0, 1, 2, 3, 4, 5, 6, 7, 8].map(i => ln(`M${132 + i * 20} 62v50`, '#CFDEE2', 1)).join('') + r(0, 172, 400, 68, '#C9A878') + r(0, 170, 400, 4, '#00000018') + (o.night ? windowAt(20, 40, 76, 54).replace('#BDE4F4', '#2C3768') + c(78, 54, 5, '#FFF0B8') : windowAt(20, 40, 76, 54)) + r(112, 24, 196, 32, '#8FB0A2', 2) + ln('M161 26v28M210 26v28M259 26v28', '#6F9183', 2) + r(106, 112, 208, 9, '#F7F3E8', 2) + r(112, 121, 196, 54, '#8FB0A2', 2) + ln('M161 123v50M210 123v50M259 123v50', '#6F9183', 2) + [154, 168, 252, 266].map(x => r(x, 130, 2.5, 12, '#F7F3E8', 1)).join('')
     + r(126, 108, 52, 7, '#AEB9BE', 2) + ln('M152 108v-16q0-8 9-8t9 9', '#7A878F', 4) + r(228, 107, 54, 6, '#3B4A54', 2) + e(255, 106, 15, 2.5, '#5A6670') + p('M240 90h30v12q0 4-4 4h-22q-4 0-4-4z', '#C4402F') + r(238, 87, 34, 4, '#E8776A', 2) + c(255, 85, 2.5, '#2E3A43') + ln('M236 95h-5M274 95h5', '#2E3A43', 3) + r(326, 44, 58, 131, '#E9EEF0', 4, edge('#B4C0C6')) + ln('M326 88h58', '#B4C0C6', 2) + r(332, 66, 3.5, 16, '#8C98A0', 1) + r(332, 96, 3.5, 24, '#8C98A0', 1) + r(352, 54, 14, 16, '#FFF3A8', 1) + c(359, 54, 2, '#D9483B') + (o.npc ? folk(o.npc, 296, 138) : ''),
 });

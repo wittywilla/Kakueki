@@ -41,7 +41,10 @@ let born = 0;
 export const pace = () => { const at = k => (born * k + .17) % 1; born++; return `--tb:${(3.7 + at(.7548777) * 3.6).toFixed(2)}s;--tm:${(8.5 + at(.5698403) * 6).toFixed(2)}s;--ts:-${(at(.6180340) * 40 + 1).toFixed(2)}s`; };
 // Each kind has a habit of its own (is-rabbit and so on in mascot.css). data-face tells react.js where the eyes, mouth and paws are.
 const alive = (kids, kind, face) => `<g class="alive is-${kind}" style="${pace()}" data-face="${face}">${kids}</g>`, eyes = kids => `<g class="a-eyes"><g class="blink">${kids}</g></g>`;
+// More faces, added by other files: { kind: (x, y, size) => drawing }.
+export const MORE_FACES = {};
 export function animal(kind, x, y, k = 1, id = '', feet = '', worn = '', arms = '') { // worn: anything that sits on the head and moves with it. arms: how they're held (arms.js), or none
+  if (MORE_FACES[kind]) return MORE_FACES[kind](x, y, k);
   const o = { shiba: ['#E0A050', '#FFF4E2', '#2F9A63'], penguin: ['#33475B', '#FFFFFF', '#FFFFFF'], rabbit: ['#F3EDEA', '#FFFFFF', '#9A78B5'], bear: ['#9B6B48', '#F0D9BE', '#C4402F'], tanuki: ['#A98A6B', '#F2E3CF', '#28405E'], redpanda: ['#B9562F', '#FFF4E8', '#28405E'] }[kind];
   const [back, front] = bothArms(kind, arms, o[0]);
   const ear = s => (kind === 'rabbit' ? e(s * 11, -43, 6, 23, o[0]) + e(s * 11, -44, 3, 15, '#F2B7BE') : kind === 'shiba' ? p(`M${s * 24}-14l${-s}-20l${s * -15} 9z`, o[0]) : kind === 'redpanda' ? p(`M${s * 8}-22Q${s * 13}-35 ${s * 22}-35.500Q${s * 31}-34 ${s * 26}-10z`, '#F6DFC6') + p(`M${s * 12}-22Q${s * 15}-30 ${s * 21}-30Q${s * 26}-28 ${s * 23}-14z`, '#5A2C1E') : c(s * 18, -24, 8, o[0]));

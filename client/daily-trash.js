@@ -1,5 +1,6 @@
 // Sort it out: taking out the trash in real places. What goes where comes from trash-rules.js. Street names, collection days and neighbors are made up.
-import { TOWNS, ITEMS, CHECKED } from './trash-rules.js';
+import { lastQuestion } from './daily-levels.js';
+import { TOWNS, ITEMS, CHECKED, CHANGES, today } from './trash-rules.js';
 import { picture } from './daily-art.js';
 import { G, K, X, run } from './daily-talk.js';
 export const thing = (town, k) => { const [pic, ja, en, many] = ITEMS[k], [to, why] = TOWNS[town].items[k]; return { k: pic, ja, en, many, to, why }; };
@@ -10,7 +11,7 @@ const some = (s, town, n, from) => s.shuffle((from || Object.keys(TOWNS[town].it
 const mixed = (s, town, n, from) => { const all = some(s, town, 99, from), seen = new Set(), a = all.filter(k => { const t = TOWNS[town].items[k][0]; return !seen.has(t) && seen.add(t); }); return s.shuffle([...a, ...all.filter(k => !a.includes(k))].slice(0, n)); };
 const sort = (s, town, keys, prompt, least) => s.putin({ prompt: prompt || `Sort it the way they do in ${TOWNS[town].en}.`, items: keys.map(k => thing(town, k)), boxes: boxes(s, town, keys, least) });
 // The snow is only there when the calendar says so. o.m is the month, where there is one.
-const arrive = (s, id, { m, ...o } = {}) => { const t = TOWNS[id]; return s.spot('gomi-room', { town: t.look === 'snow' && m > 3 ? 'hill' : t.look, npc: t.npc, bags: 2, night: false, net: true, chair: false, text: `This is ${t.en}, in ${t.pref}.`.replace(', in ' + t.en + '.', '.'), bed: 'evening', ...o }); };
+const arrive = async (s, id, { m, ...o } = {}) => { const t = TOWNS[id], ch = CHANGES[id]; if (ch && !s.told) { s.told = true; await s.brief(`${today() < ch.on ? ch.before + ' ' + ch.en : ch.after} (Read on the city's page on ${ch.read}.)`, t.npc); } return s.spot('gomi-room', { town: t.look === 'snow' && m > 3 ? 'hill' : t.look, npc: t.npc, bags: 2, night: false, net: true, chair: false, text: `This is ${t.en}, in ${t.pref}.`.replace(', in ' + t.en + '.', '.'), bed: 'evening', ...o }); };
 const TIME = { '8,0': ['八時[はちじ]', 'eight'], '8,30': ['八時半[はちじはん]', 'half past eight'] };
 const nth = n => n + (n > 10 && n < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
 const DAY = Object.keys(TOWNS).filter(k => TOWNS[k].by), guide = s => s.say('ミケ', '自分[じぶん] の 町[まち] の ルール も 見[み]て=見る ください 。', 'Check the rules of your own town too.');
@@ -156,6 +157,6 @@ export const TRASH = [{
     zero: ['ごみゼロの町', 'Almost no trash', 'love', 'One small bag is all that\'s left. And you have a teapot now.'], rules: ['分かりやすく言うと', 'In plain words', 'proud', 'Mrs. Usagi tells the whole street by lunchtime.'],
   },
   async play(s) {
-    return JOBS[await s.menu({ key: 'dt-menu', list: LIST, note: `Rules belong to each city or ward, and they change. These were read on the official pages on ${CHECKED}. Wherever you live, follow your own area's guide. Collection days in the game are made up.`, links: Object.values(TOWNS).map(t => [`${t.en}, ${t.pref}`, t.from]) })](s);
+    const end = await JOBS[await s.menu({ key: 'dt-menu', list: LIST, note: `Rules belong to each city or ward, and they change. These were read on the official pages on ${CHECKED}. Wherever you live, follow your own area's guide. Collection days in the game are made up.`, links: Object.values(TOWNS).map(t => [`${t.en}, ${t.pref}`, t.from]) })](s); await lastQuestion(s, 'd-gomi'); return end;
   },
 }];
