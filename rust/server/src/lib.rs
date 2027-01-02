@@ -13,6 +13,8 @@ pub mod fsrs;
 pub mod http;
 mod learn;
 pub mod log;
+pub mod reporting;
+mod reports;
 mod study;
 pub mod voice;
 
@@ -221,8 +223,8 @@ impl Server {
         for p in path.split('/').filter(|p| !p.is_empty() && *p != ".") { if p == ".." || p.contains(['\\', ':', '\0']) { return Err(no(404, "Not found.")); } file.push(p); last = p; }
         if Path::new(last).extension().is_none() { file = self.conf.client.join("index.html"); }
         let data = fs::read(&file).map_err(|_| no(404, "Not found."))?;
-        let kind = match file.extension().and_then(|e| e.to_str()).unwrap_or("") { "html" => "text/html; charset=utf-8", "js" => "text/javascript; charset=utf-8", "css" => "text/css; charset=utf-8", "svg" => "image/svg+xml", "png" => "image/png", "woff2" => "font/woff2", "txt" => "text/plain; charset=utf-8", "mp3" => "audio/mpeg", "webmanifest" => "application/manifest+json", _ => "application/octet-stream" };
-        Ok(Response::new(200, kind, if r.method == "HEAD" { vec![] } else { data }).with("cache-control", "no-cache").with("content-security-policy", CSP))
+        let kind = match file.extension().and_then(|e| e.to_str()).unwrap_or("") { "html" => "text/html; charset=utf-8", "js" => "text/javascript; charset=utf-8", "css" => "text/css; charset=utf-8", "svg" => "image/svg+xml", "png" => "image/png", "woff2" => "font/woff2", "txt" => "text/plain; charset=utf-8", "mp3" => "audio/mpeg", "json" => "application/json; charset=utf-8", "webmanifest" => "application/manifest+json", _ => "application/octet-stream" };
+        Ok(Response::new(200, kind, if r.method == "HEAD" { vec![] } else { data }).with("cache-control", "no-cache").with("content-security-policy", format!("{CSP}{}", self.beyond())))
     }
 }
 

@@ -23,9 +23,10 @@ pub fn open(dir: &Path) -> Result<Connection, Box<dyn std::error::Error + Send +
     let db = Connection::open(dir.join("kakueki.db"))?;
     db.execute_batch(TABLES)?;
     // Added after the first test builds. Copies of older databases gain them here.
-    for c in ["salt TEXT", "recovery TEXT", "reset TEXT", "reset_until INTEGER"] {
-        if db.query_row("SELECT count(*) FROM pragma_table_info('users') WHERE name=?", [c.split(' ').next()], |r| r.get::<_, i64>(0))? == 0 { db.execute_batch(&format!("ALTER TABLE users ADD COLUMN {c}"))?; }
-    }
+    for (t, all) in [("users", &["salt TEXT", "recovery TEXT", "reset TEXT", "reset_until INTEGER"][..]), ("reports", &["uid TEXT", "detail TEXT", "place TEXT", "tech TEXT", "quotes TEXT", "picture TEXT", "grp TEXT", "reply TEXT", "seen INTEGER", "issue TEXT", "pass INTEGER"])] { for c in all {
+        if db.query_row("SELECT count(*) FROM pragma_table_info(?) WHERE name=?", [Some(t), c.split(' ').next()], |r| r.get::<_, i64>(0))? == 0 { db.execute_batch(&format!("ALTER TABLE {t} ADD COLUMN {c}"))?; }
+    } }
+    db.execute_batch("CREATE UNIQUE INDEX IF NOT EXISTS reports_uid ON reports(user, uid) WHERE uid IS NOT NULL; CREATE INDEX IF NOT EXISTS reports_grp ON reports(grp)")?;
     db.execute_batch("CREATE TABLE IF NOT EXISTS secrets(name TEXT PRIMARY KEY, value TEXT NOT NULL)")?;
     Ok(db)
 }
