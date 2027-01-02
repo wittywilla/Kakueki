@@ -69,8 +69,8 @@ Older reports, which have no place, are never grouped.
 **2. Look for patterns**, in this order: `private`, `ja`, `jaAlone`, `enPhrases`. Each has three groups: before, the words, after. Only the middle one counts. After a match, go on from the end of the middle group.
 
 - `private` is `[why, pattern, rule]`. `phone`: 9 to 15 digits, and it starts with `+`, `0` or `(0`, or is `ddd ddd dddd`. `ip`: every part is under 256.
-- `ja` is `[word, not after, not before]`. Each letter in the last two stands for one of the `sets`, and anything else for itself. So before: `(^|[^…])`, and after: `($|[^…])`.
-- `jaAlone` only counts as a whole sentence: `((?:^|[\n。!?])\s*)((?:a|b)[ーっッ]*)([\s。!]*(?:$|[\n。!?]))`.
+- `ja` is `[word, not after, not before]`. Each letter in the last two stands for one of the `sets`, and anything else for itself. So before: `(^|[^…])`, the word: `((?:word)+)`, because it may be written several times in a row, and after: `($|[^…])`.
+- `jaAlone` only counts as a whole sentence: `((?:^|[\n。!?])\s*)((?:a|b)+[ーっッ]*)([\s。!]*(?:$|[\n。!?]))`.
 - `enPhrases` is a list of choices for each place, joined by one or more spaces: `(^|[^a-z'])((?:a|b) +(?:c|d))($|[^a-z'])`.
 
 **3. Look at each English word**: every longest run of `a-z 0-9 @ $ * !` with at least one that isn't a digit or `!`. Take `!` off its end, and skip it if fewer than 3 characters are left. It's a hit if any of these is true:

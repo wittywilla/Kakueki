@@ -496,6 +496,50 @@
     "area: tests"
    ],
    "markdown": "**My answer should be right** in Test\n\n_No message was written._\n\n### Where\n```text\nArea: Test\nName: N5 practice test\nLevel: N5\nId: n5-1\nNumber: 1\n```\n\n### Device\n```text\nSystem: Linux\nBrowser: Firefox 140\n```\n\n_Sent from Kakueki. Names and addresses are left out._"
+  },
+  {
+   "sent": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "wrong",
+    "detail": "mine",
+    "text": "",
+    "quotes": [],
+    "place": {
+     "area": "constructor",
+     "title": "Food"
+    },
+    "tech": {
+     "browser": "Firefox 140",
+     "system": "Linux"
+    }
+   },
+   "kept": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "wrong",
+    "detail": "mine",
+    "text": "",
+    "quotes": [],
+    "place": {
+     "area": "constructor",
+     "title": "Food"
+    },
+    "tech": {
+     "system": "Linux",
+     "browser": "Firefox 140"
+    }
+   },
+   "group": "wrong|constructor||food",
+   "title": "[Food] Another answer should be right",
+   "labels": [
+    "from the app",
+    "report: accuracy",
+    "area: app"
+   ],
+   "markdown": "**My answer should be right** in Constructor\n\n_No message was written._\n\n### Where\n```text\nArea: Constructor\nName: Food\n```\n\n### Device\n```text\nSystem: Linux\nBrowser: Firefox 140\n```\n\n_Sent from Kakueki. Names and addresses are left out._"
   }
  ],
  "words": [
@@ -746,6 +790,33 @@
   {
    "text": "渋谷区で100円",
    "found": []
+  },
+  {
+   "text": "まんこまんこ",
+   "found": [
+    {
+     "why": "sexual",
+     "text": "まんこまんこ"
+    }
+   ]
+  },
+  {
+   "text": "クソクソ",
+   "found": [
+    {
+     "why": "swear",
+     "text": "クソクソ"
+    }
+   ]
+  },
+  {
+   "text": "死ね死ね",
+   "found": [
+    {
+     "why": "threat",
+     "text": "死ね死ね"
+    }
+   ]
   }
  ],
  "hidden": [

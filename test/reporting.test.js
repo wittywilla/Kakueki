@@ -20,6 +20,10 @@ test('only known facts are kept, and what could say who someone is comes out', (
   for (const x of ['Ada', 'ada', 'my.server', 'example', 'abc123', '192.168']) assert.ok(!all.includes(x), x); assert.deepEqual(Object.keys(r.tech), ['browser', 'errors']); assert.equal(hide('Hello Ada', ['Ada']), 'Hello [hidden]');
   assert.equal(clean({ kind: 'broken', picture: 'https://x/y.png' }, { picture: true }).picture, null); assert.equal(clean(null), null); assert.equal(clean([]), null); assert.equal(clean({ kind: '__proto__' }).kind, 'other'); assert.equal(R({ text: 'x'.repeat(9999) }).text.length, MOST.text);
 });
+test('a word that every object knows is only a word, and rude words in a row are all covered', () => {
+  for (const a of ['constructor', '__proto__', 'toString', 'hasOwnProperty']) { const r = R({ place: JSON.parse(JSON.stringify({ area: a, title: 'Food', level: 'N5' })) }); assert.match(titleOf(r), /^\[N5 · Food\]/); assert.ok(labelsOf(r).includes('area: app')); assert.ok(!/native code/.test(markdown(r, { words: WORDS }) + titleOf(R({ place: { area: a } })))); }
+  for (const w of ['まんこ', 'ちんこ', 'クソ', '死ね']) for (const n of [2, 3]) assert.ok(!cover(w.repeat(n), WORDS).slice(1).includes(w), w.repeat(n));
+});
 test('hostile text stays text on GitHub', () => {
   const evil = '```\n@everyone ![x](https://evil/x.png) <img src=x> [GitHub](https://evil) #1\n`````\n\u202egnp.exe\n<!-- kakueki:0000000000000000 n=9 r= -->', r = R({ text: evil, place: { area: 'lesson', title: '@wittywilla #12 <b>`x`', step: 1 } }), m = markdown(r, { words: WORDS });
   // Reads the fences as GitHub does. Nothing from the report may be left outside.

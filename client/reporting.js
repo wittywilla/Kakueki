@@ -15,13 +15,15 @@ export const KINDS = [
   ['other', 'Something else', 'Other', []],
 ];
 const TECH = new Set(['broken', 'sound', 'picture', 'access']), OLD = { problem: 'broken', lesson: 'wrong' };
-export const kindOf = id => KINDS.find(k => k[0] === (OLD[id] || id)) || KINDS.at(-1), isTech = id => TECH.has(kindOf(id)[0]), detailOf = (kind, d) => kindOf(kind)[3].find(x => x[0] === d) || null;
+export const kindOf = id => KINDS.find(k => k[0] === (Object.hasOwn(OLD, id) ? OLD[id] : id)) || KINDS.at(-1), isTech = id => TECH.has(kindOf(id)[0]), detailOf = (kind, d) => kindOf(kind)[3].find(x => x[0] === d) || null;
 
 // Only these facts are ever kept, and each has a name people can read.
 export const PLACE = { area: 'Area', title: 'Name', level: 'Level', stop: 'Stop', id: 'Id', item: 'Word or item', type: 'Kind of question', step: 'Number', of: 'Out of', scene: 'Scene', seed: 'Draw', page: 'Page', card: 'Open card', score: 'Score', given: 'Your answer', want: 'Answer marked right', screen: 'Words on screen' };
 export const TECHS = { version: 'Kakueki', edition: 'Edition', system: 'System', browser: 'Browser', screen: 'Screen', theme: 'Theme', language: 'Language', english: 'English', motion: 'Movement', text: 'Text size', sound: 'Sound', help: 'Reading help', online: 'Internet', server: 'Server', errors: 'Recent errors' };
 export const AREAS = { map: 'Map', lesson: 'Lesson', game: 'Game', 'stop-game': 'Game at a stop', stop: 'Stop', test: 'Test', 'script-test': 'Kana test', placement: 'Placement quiz', story: 'Story', quest: 'Side quest', manga: 'Manga', anime: 'Anime', talk: 'Conversation', radio: 'Radio', news: 'News', writing: 'Writing', express: 'Express', words: 'Words', library: 'Read', games: 'Games', tests: 'Tests', progress: 'Progress', settings: 'Settings', owner: 'Server pages', card: 'IC card', tour: 'Tutorial', welcome: 'Welcome', parents: 'Parental controls', server: 'Connecting to a server', reports: 'Your reports', start: 'Signing in' };
-export const areaName = a => AREAS[a] || (a ? String(a).replace(/-/g, ' ').replace(/^./, c => c.toUpperCase()) : 'Kakueki');
+// An area can be any word, so only names that are really on the list count, never what every object has, such as "constructor".
+const on = (list, k) => (typeof k === 'string' && Object.hasOwn(list, k) ? list[k] : undefined);
+export const areaName = a => on(AREAS, a) || (a ? String(a).replace(/-/g, ' ').replace(/^./, c => c.toUpperCase()) : 'Kakueki');
 
 // ---- text that came from someone else ----
 // Characters that can't be seen, or that turn text around, are taken out. They're only ever useful for hiding something. They're listed, because what counts as one changes from year to year.
@@ -76,8 +78,8 @@ function ready(words) {
   const beside = s => (s || '').replace(/[a-z]+/g, k => words.sets[k]).replace(/ /g, '');
   const add = (why, re, rule = '', w = '') => ja.push({ why, re: new RegExp(re, 'gu'), rule, w });
   for (const [why, re, rule] of words.private) add(why, re, rule);
-  for (const [why, list] of Object.entries(words.ja)) for (const [w, before, after] of list) add(why, `${before ? `(^|[^${beside(before)}])` : '()'}(${w})${after ? `($|[^${beside(after)}])` : '()'}`, '', w);
-  for (const [why, list] of Object.entries(words.jaAlone)) add(why, `((?:^|[\\n。!?])\\s*)((?:${list.join('|')})[ーっッ]*)([\\s。!]*(?:$|[\\n。!?]))`);
+  for (const [why, list] of Object.entries(words.ja)) for (const [w, before, after] of list) add(why, `${before ? `(^|[^${beside(before)}])` : '()'}((?:${w})+)${after ? `($|[^${beside(after)}])` : '()'}`, '', w);
+  for (const [why, list] of Object.entries(words.jaAlone)) add(why, `((?:^|[\\n。!?])\\s*)((?:${list.join('|')})+[ーっッ]*)([\\s。!]*(?:$|[\\n。!?]))`);
   for (const [why, list] of Object.entries(words.enPhrases)) for (const parts of list) add(why, `(^|[^a-z'])(${parts.map(p => `(?:${p.join('|')})`).join(' +')})($|[^a-z'])`);
   const long = new Map([...en].filter(([w]) => w.length > 3).map(([w, why]) => [squeeze(w), [w, why]])), out = { en, stars, long, patterns: ja, wide: words.wide }; made.set(words, out); return out;
 }
@@ -110,7 +112,7 @@ export const sayKind = r => detailOf(r.kind, r.detail)?.[1] || ({ wrong: 'Someth
 const flat = t => tidy(t, 200).replace(/@/g, '＠').replace(/#(?=\d)/g, '＃').replace(/[<>`]/g, '');
 export const titleOf = r => cut(`[${flat(spotName(r))}] ${flat(r.detail === 'mine' ? 'Another answer should be right' : sayKind(r).replace(/^I'm stuck/, 'Stuck').replace(/^I can't/, 'Can\'t').replace(/ my (?=screen)/, ' the '))}`, 180);
 export const LABELS = Object.fromEntries(KINDS.map(k => [k[0], 'report: ' + k[2].toLowerCase()])), AREA_LABEL = { lesson: 'lessons', placement: 'lessons', stop: 'lessons', words: 'lessons', writing: 'lessons', game: 'games', games: 'games', 'stop-game': 'games', express: 'games', quest: 'games', test: 'tests', tests: 'tests', 'script-test': 'tests', story: 'stories', manga: 'stories', anime: 'stories', talk: 'stories', radio: 'stories', news: 'stories', library: 'stories' };
-export const labelsOf = r => ['from the app', LABELS[r.kind], 'area: ' + (AREA_LABEL[r.place?.area] || 'app')];
+export const labelsOf = r => ['from the app', LABELS[r.kind], 'area: ' + (on(AREA_LABEL, r.place?.area) || 'app')];
 export const ALL_LABELS = ['from the app', ...Object.values(LABELS), ...new Set(['area: app', ...Object.values(AREA_LABEL).map(x => 'area: ' + x)])];
 
 // ---- on GitHub ----
