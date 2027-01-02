@@ -28,7 +28,7 @@ function start(id) {
 }
 
 function run(id, lv, ja) {
-  const game = ROUNDS[id], g = arena(game.en), list = game.make(lv), slow = untimed(), W = k => (ja ? J(WORDS[k][1], false) : WORDS[k][0]), t = x => (ja ? J(x.ja) : x.en), hard = ['N3', 'N2', 'N1'].includes(lv) && !ja, missed = []; let n = 0, right = 0, clock = 0;
+  const game = ROUNDS[id], g = arena(ja ? plain(game.jp) : game.en), list = game.make(lv), slow = untimed(), W = k => (ja ? J(WORDS[k][1], false) : WORDS[k][0]), t = x => (ja ? J(x.ja) : x.en), hard = ['N3', 'N2', 'N1'].includes(lv) && !ja, missed = []; let n = 0, right = 0, clock = 0;
   const set = h('div.set'), panel = h('div.panel.talkbox'), cat = h('div.cat'), art = html('art', ''); fill(set, art, cat); g.stage.classList.add('sceneplay'); fill(g.stage, h('div.scene.ridegame', set, panel)); set.hidden = !list[0].frame;
   const ask = () => {
     const q = list[n++], view = { weather: 'sun', place: q.way ? { ...q.way, to: '' } : {}, gate: q.gate, board: undefined }; let done = false, left = game.secs; g.stop(clock);

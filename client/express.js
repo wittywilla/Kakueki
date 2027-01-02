@@ -12,7 +12,7 @@ import { mike } from './mascot.js';
 import { rideBar, arrivalScene } from './diorama.js';
 import { doors, train } from './train.js';
 import { cue, sfx } from './sound.js';
-import { stampArt, howEarned } from './stamps.js';
+import { stampArt } from './stamps.js';
 
 const opt = (k, d) => S.settings[k] ?? d, still = () => matchMedia('(prefers-reduced-motion: reduce)').matches, touch = () => matchMedia('(pointer: coarse)').matches;
 const SHORT = ['Rapid', 'Express', 'Limited', 'Bullet'], LOOK = { rapid: '#B8540F', express: '#A3271F', limited: '#7A4FB0', bullet: '#0A5FA0' };
@@ -84,7 +84,7 @@ async function begin(scope, { aim = 0, calm = false } = {}) {
   if (!run.ghost && old && bestOf(scope)?.even) run.ghost = old; await doors(() => race(run, { aim, calm })); // the doors close on the old page and open on the race
 }
 const LINES_ON = { meaning: 'What does this mean?', hear: 'What did you hear?', choose: 'Choose the Japanese', read: 'Type the reading', write: 'Type it in Japanese', sound: 'How does this sound?', type: 'Type the sound in romaji', kmean: 'What does this kanji mean?', kpick: 'Choose the kanji', gap: 'Fill in the gap', order: 'Put the words in order' };
-const big = t => h('div.big' + ([...t].length > 7 ? '.long' : ''), { lang: 'ja' }, t), gapSrc = e => /\{([^}]+)\}/.exec(e.jp)[1];
+const big = t => h('div.big' + ([...t].length > 7 ? '.long' : [...t].length > 4 ? '.mid' : ''), { lang: 'ja', style: `--n:${[...t].length}` }, t), gapSrc = e => /\{([^}]+)\}/.exec(e.jp)[1];
 function view(q) {
   const i = S.items.get(q.i), e = i.examples?.[q.e], kb = x => h('span.jp.kbig', { lang: 'ja' }, x.char), label = { meaning: x => x.en, hear: x => x.en, choose: x => h('span', wordFace(x)), sound: x => x.romaji, sign: kb, kmean: x => x.en, kpick: kb }[q.f], v = { title: q.f === 'sign' ? `Which one is "${i.romaji}"?` : LINES_ON[q.f], item: i, grid: ['sound', 'sign', 'kpick'].includes(q.f) };
   if (q.f === 'gap') { const [a, b] = e.jp.split(/\{[^}]+\}/), src = [gapSrc(e), ...e.wrong]; return { ...v, prompt: h('div', h('p.sentence', jp(a), gapThen(b)), h('p.muted', e.en)), options: q.o.map(o => ({ id: o, node: jp(src.find(s => plainOf(s) === o)) })), full: e.jp.replace(/[{}]/g, ''), en: e.en }; }
@@ -179,8 +179,6 @@ export function race(run, { aim = 0, calm = false }) {
 // ---- after a race ----
 const NAMES = { rapid: ['かいそく', 'Rapid'], express: ['きゅうこう', 'Express'], limited: ['とっきゅう', 'Limited Express'], bullet: ['しんかんせん', 'Bullet Train'], clean: ['ノーミス', 'Not one miss'], ghost: ['じこベスト', 'Personal best'], line: ['ぜんせん', 'The whole line'], calm: ['マイペース', 'At my own pace'] };
 const pic = (k, got = true) => { const e = h('div.print' + (got ? '' : '.none')); e.innerHTML = stampArt('express', k, got); return e; }; // only ever our own drawings
-export const expressStamps = () => { const got = S.data.scenes?.express || {}, all = Object.keys(NAMES); return !expressOn() && !Object.keys(got).length ? null : h('section.stampset', h('h2', 'Express ', h('small', `${all.filter(k => got[k]).length} of ${all.length}`)), h('ul.stamps', all.map(k => h('li', h('div.stamp' + (got[k] ? '.got' : ''), pic(k, !!got[k]), got[k] ? [h('b', { lang: 'ja' }, NAMES[k][0]), h('span', NAMES[k][1]), h('small', howEarned('express', k))] : h('span', 'Not found yet')))))); };
-export const expressTotals = () => (expressOn() || S.data.scenes?.express ? [Object.keys(S.data.scenes?.express || {}).length, Object.keys(NAMES).length] : [0, 0]);
 
 function results(run, answers, r, { ghost, saved, prev, calm }) {
   const { questions, scope, pace } = run, n = r.n, s = settle(questions, answers, S.items, run.input), t = r.tier, up = t + 1, title = !r.timed ? 'You made it to the end' : t >= 0 ? `You caught ${name(t)}!` : r.beat ? 'Your best time yet' : 'You made it to the end', tierUp = t > (prev?.tier ?? -1);
@@ -191,7 +189,7 @@ function results(run, answers, r, { ghost, saved, prev, calm }) {
   const short = q => { const i = S.items.get(q.i); return ['gap', 'order'].includes(q.f) ? h('span', i.title ? h('span', { lang: 'ja' }, i.title) : '', h('small', i.en)) : answerOf(q); }, board = h('section.xboard'), row = (a, b, c) => h('div', h('dt', a), h('dd', b, c && [' ', h('small', c)]));
   fill($app(), h('main.page.finish.xfinish', { 'data-line': lineOf(scope) }, h('div.xarrive', arrivalScene(lineOf(scope), mike(t >= 2 ? 'love' : t >= 0 || r.beat ? 'proud' : 'cheer', 104)), t >= 0 && h('div.xplate', { style: `--tier:${LOOK[TIERS[t].id]}` }, ja(TIERS[t].jp, TIERS[t].kana))), h('p.arrive', { lang: 'ja' }, t >= 0 ? ja('到着', 'とうちゃく') : ja('お疲れ様', 'おつかれさま')), h('h1', { tabindex: -1 }, title),
     r.timed && h('p.xtime', h('strong', { 'aria-label': spoken(r.final) }, clockText(r.final, true)), r.beat && h('span.xtag', 'Personal best'), r.first && h('span.xtag', 'First time set')), h('p.lead', `${r.right} of ${n} right`, r.longest > 2 && `, ${r.longest} in a row`, '.'), hint && h('p.xhint', hint),
-    (r.stamps.length > 0 || r.points > 0) && h('div.xwon', r.stamps.length > 0 && h('ul', { 'aria-label': 'New stamps' }, r.stamps.map(k => h('li', h('div.slam', pic(k)), h('span', NAMES[k][1])))), r.points > 0 && h('p', h('b', `+${r.points}`), ' points on your card')), !saved && h('p.note', 'You\'re offline, so this run is waiting on your device. Any points and stamps arrive when you\'re back.'),
+    (r.stamps.length > 0 || r.points > 0) && h('div.xwon', r.stamps.length > 0 && h('ul', { 'aria-label': 'New stamps' }, r.stamps.map(k => h('li', h('div.slam', { 'data-stamp-shown': 's:express:' + k }, pic(k)), h('span', NAMES[k][1])))), r.points > 0 && h('p', h('b', `+${r.points}`), ' points on your card')), !saved && h('p.note', 'You\'re offline, so this run is waiting on your device. Any points and stamps arrive when you\'re back.'),
     h('div.stack', h('button.btn.main.wide', { onclick: () => begin(scope, { aim: Math.min(3, Math.max(t, prev?.tier ?? -1) + 1), calm }) }, calm ? 'Go again' : 'Race again'), h('a.btn.wide', { href: homeOf(scope) }, scope.startsWith('line:') ? 'Back to the map' : 'Back to the stop')),
     missed.length > 0 && h('section.panel', h('h2', 'Worth another look'), h('p.muted', 'These are in your reviews now.'), h('ul.xmissed', missed.map(({ q, g }) => h('li', answerOf(q), givenOf(q, g) ? h('small', TYPED.includes(q.f) ? 'You typed ' : 'You chose ', chosen(q, g)) : h('small', 'You skipped this one'))))),
     r.timed && h('section.panel', h('h2', 'Your time'), h('dl.xsum', row('On the clock', clockText(s.used, true)), s.added > 0 && row('Misses', `+${secs(s.added)} s`), s.bonus > 0 && row('Answers in a row', `−${secs(s.bonus)} s`), row('Total', clockText(s.final, true))),

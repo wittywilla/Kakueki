@@ -1,6 +1,6 @@
 // Food and who can eat it: the front page, the guide, and the players for every activity.
 // Everything the app says is a pair, { en, ja }, so it can all be in Japanese at every level. Nothing is timed, and nothing is ever taken away.
-import { h, fill, go, S, api, setting, jp, speak, silent, sheet, sayBtn, shuffle, unsaved, dayId } from './core.js';
+import { h, fill, go, S, setting, jp, speak, silent, sheet, sayBtn, shuffle, unsaved, dayId, send } from './core.js';
 import { arena } from './games.js';
 import { plain } from './text.js';
 import { mike } from './mascot.js';
@@ -34,7 +34,7 @@ const roleOf = name => ({ role: Object.hasOwn(VOICE, name) ? VOICE[name] : ROLE[
 
 const SAY = {
   start: ['Start', '始[はじ]める'], next: ['Next', '次[つぎ]へ'], again: ['Go again', 'もう 一度[いちど]'], home: ['Back to Food for everyone', '「みんなの 食事[しょくじ]」に 戻[もど]る'], guide: ['The guide, with sources', 'ガイドと 出典[しゅってん]'], earned: ['New stamp!', '新[あたら]しい スタンプ ！'], had: ['You have this stamp already', 'この スタンプは もう あります'],
-  near: ['Not quite. Have another go.', 'もう 一度[いちど] 、 考[かんが]えて みましょう 。'], yes: ['That works.', 'いいですね 。'], listen: ['Listen first. You can see the words whenever you like.', 'まず 聞[き]いて ください 。 文字[もじ]は いつでも 見[み]られます 。'], words: ['Show the words', '文字[もじ]を 見[み]る'], what: ['What will you say?', '何[なん]と 言[い]いますか 。'], source: ['Source', '出典[しゅってん]'],
+  near: ['Not quite. Try again.', 'もう 一度[いちど] 、 考[かんが]えて みましょう 。'], yes: ['That works.', 'いいですね 。'], listen: ['Listen first. You can see the words whenever you like.', 'まず 聞[き]いて ください 。 文字[もじ]は いつでも 見[み]られます 。'], words: ['Show the words', '文字[もじ]を 見[み]る'], what: ['What will you say?', '何[なん]と 言[い]いますか 。'], source: ['Source', '出典[しゅってん]'],
   find: ['Tap every word that makes you stop.', '気[き]に なる 言葉[ことば]を 、 全部[ぜんぶ] 押[お]して ください 。'], check: ['Check', '確[たし]かめる'], missed: ['Worth a second look', 'もう 一度[いちど] 見[み]たい 言葉[ことば]'], found: ['You found', '見[み]つけた 言葉[ことば]'], fine: ['Not the problem this time', '今回[こんかい]は 問題[もんだい]では ない 言葉[ことば]'], allfound: ['You found everything.', '全部[ぜんぶ] 見[み]つけました 。'], some: ['There\'s more to find. Here\'s the whole picture.', 'まだ ありました 。 まとめて 見[み]て みましょう 。'],
   pick: ['Choose the dishes', '料理[りょうり]を 選[えら]んで ください'], serve: ['Go through it together', 'みんなで 確[たし]かめる'], ask: ['Ask about it', '聞[き]いて みる'], add: ['Put it on the table', '食卓[しょくたく]に 出[だ]す'], take: ['Take it off', 'やめる'], change: ['Change the menu', '料理[りょうり]を 変[か]える'], guests: ['Who\'s coming', '来[く]る 人[ひと]'], inside: ['What\'s in it', '入[はい]って いる もの'], close: ['Close', '閉[と]じる'], share: ['Something everyone can share', 'みんなで 食[た]べられる もの'], caught: ['Nobody has eaten yet, so it\'s easy to put right.', 'まだ だれも 食[た]べて いないので 、 変[か]えられます 。'], lovely: ['This table works for everybody.', 'みんなが 食[た]べられる 食卓[しょくたく]です 。'],
   no: ['It doesn\'t fit', '合[あ]わない'], more: ['Ask more', 'もっと 聞[き]く'], fits: ['It fits what they told you', '聞[き]いた 話[はなし]に 合[あ]う'], decide: ['What do you think?', 'どう 思[おも]いますか 。'],
@@ -159,8 +159,8 @@ const COVER = { 'f-say': ['diner', { who: [{ kind: 'snow' }, { kind: 'tanuki', o
 async function finish(k, q, r) {
   const { g, ja, lv, t } = k, end = q.endings[lv], first = !S.data.scenes?.[q.id]?.[lv]; g.quit(); sfx('win');
   S.data.scenes = { ...S.data.scenes, [q.id]: { ...S.data.scenes?.[q.id], [lv]: (S.data.scenes?.[q.id]?.[lv] || 0) + 1 } };
-  try { const a = await api('scenes', { id: q.id, ending: lv, day: dayId() }); S.data.scenes = a.scenes; S.data.wallet = a.wallet; } catch { unsaved(); }
-  fill(document.getElementById('app'), h('main.page.finish.ending.fdend', { tabindex: -1 }, h('div.stamped', quiet(mike(end[2], 130)), h('div.slam', stampPic(q.id, lv))), h('p.kicker', t(first ? 'earned' : 'had')), h('h1', { lang: 'ja' }, jp(READ[end[0]] || end[0])), !ja && h('p.lead', end[1]), !ja && h('p', end[3]), !ja && h('p', h('strong', 'How you earned it: '), howEarned(q.id, lv) + '.'), h('p', t({ en: `You got ${r.right} of ${r.of} first time.`, ja: `${r.of}回[かい]の うち 、 ${r.right}回[かい] 、 一度[いちど]で できました 。` })),
+  try { const a = await send('scenes', { id: q.id, ending: lv, day: dayId() }); S.data.scenes = a.scenes; S.data.wallet = a.wallet; } catch (e) { unsaved(e); }
+  fill(document.getElementById('app'), h('main.page.finish.ending.fdend', { tabindex: -1 }, h('div.stamped', quiet(mike(end[2], 130)), h('div.slam', { 'data-stamp-shown': `s:${q.id}:${lv}` }, stampPic(q.id, lv))), h('p.kicker', t(first ? 'earned' : 'had')), h('h1', { lang: 'ja' }, jp(READ[end[0]] || end[0])), !ja && h('p.lead', end[1]), !ja && h('p', end[3]), !ja && h('p', h('strong', 'How you earned it: '), howEarned(q.id, lv) + '.'), h('p', t({ en: `You got ${r.right} of ${r.of} first time.`, ja: `${r.of}回[かい]の うち 、 ${r.right}回[かい] 、 一度[いちど]で できました 。` })),
     h('p.muted', t(NOTICE)), h('div.stack', h('button.btn.main.wide', { onclick: () => playFood(q.id) }, t('again')), q.id === 'f-help' && h('a.btn.wide', { href: '#/food/guide/help' }, t({ en: 'Calling 119, step by step', ja: '119番[ばん]の かけ方[かた]' })), q.id === 'f-help' && callLink(t), h('a.btn.wide', { href: '#/food/guide' }, t('guide')), h('a.btn.wide', { href: '#/food' }, t('home')))));
   scrollTo(0, 0); document.querySelector('.fdend').focus({ preventScroll: true });
 }

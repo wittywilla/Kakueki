@@ -71,7 +71,7 @@ Once you've done a lesson, **Today** on the map plans a short trip for you: some
 
 1. Choose **5, 10 or 20 minutes**.
 2. Choose **Start today's trip**. It takes you from one part to the next.
-3. **Practise tricky ones** goes over the words you keep missing.
+3. **Practice tricky ones** goes over the words you keep missing.
 
 You can leave at any point, and do things in any order you like. Twenty answers reaches the daily goal. That's about five minutes.
 
@@ -120,14 +120,14 @@ To have fewer or more, change **Settings > Reviews > How much do you want to rem
 Open **Read** for:
 
 - **Stories** you read a line at a time, sometimes choosing what happens. Each one shows how many of its words you know.
-- **Conversations**, from ordering at a café to apologising to a client. Listen first, then read, then take your part. You choose your lines at N5, and say them your own way by N1. Each one ends with how you'd put it to a friend, a coworker or your boss. They're on their stops' pages too, next to other places to **meet these words again**.
-- **Ekimae Radio**, short programmes from a tiny studio by the station. Listen, answer two or three questions, then read the script if you like.
+- **Conversations**, from ordering at a café to apologizing to a client. Listen first, then read, then take your part. You choose your lines at N5, and say them your own way by N1. Each one ends with how you'd put it to a friend, a coworker or your boss. They're on their stops' pages too, next to other places to **meet these words again**.
+- **Ekimae Radio**, short programs from a tiny studio by the station. Listen, answer two or three questions, then read the script if you like.
 - **Ekimae Shimbun**, a newspaper with articles on eight topics at every level. Read one or have it read to you, answer a few questions, then say what you think. **In brief** has short items for every stop from N3 up, made from that stop's own words.
 - **Manga** from two panels to sixteen. Choose a length to suit the time you have. **Vertical** switches to traditional top-to-bottom text.
-- **Anime**, short cartoons where you answer for the characters. Press the big button at the top to start, or to go on from where you stopped. Each series has its own page, where you can mark an episode as watched or not watched. Marking never changes your points or stamps.
+- **Anime**, short cartoons where you answer for the characters. Press the big button at the top to start, or to go on from where you stopped. Each series has its own page, where you can mark an episode as watched or not watched. Marking never changes your points or stamps. A series that tells one story shows its episodes as stops on a line, with the next one marked. If you can watch a series in any order, it says so. Nothing is locked, so you can always jump around.
 - **Side quests**, where you get something done in Japanese, such as buying lunch, catching a train, reporting a lost umbrella or talking to your boss. Fourteen are animated, with more than one ending.
-- **Visiting and living in Japan**, 41 topics for a trip, a move or everyday life, such as hotels, clinics, finding a home and work contracts. Search, or choose a level. Each topic has phrases, scenes to practise with made-up details, and facts with a link to check the latest. Every topic has a scene for newcomers and for each level from N5 to N1, and a **日本語だけ** switch that puts the explanations in Japanese too. It teaches the language and what to expect. It isn't legal, tax, immigration or medical advice.
-- **Stamps**, a different one for every side quest ending and every reading quest. The picture shows how you earned it.
+- **Your stamp book**, with a stamp for every stop, line, story, conversation, manga, article and side quest ending, and for days of study. See below.
+- **Visiting and living in Japan**, 41 topics for a trip, a move or everyday life, such as hotels, clinics, finding a home and work contracts. Search, or choose a level. Each topic has phrases, scenes to practice with made-up details, and facts with a link to check the latest. Every topic has a scene for newcomers and for each level from N5 to N1, and a **日本語だけ** switch that puts the explanations in Japanese too. It teaches the language and what to expect. It isn't legal, tax, immigration or medical advice.
 
 **Tap any word** to see its reading and meaning, hear it, or add it to your reviews. **English** shows the translation.
 
@@ -135,11 +135,27 @@ On easier stories, words light up as they're read aloud. That help fades as the 
 
 <br clear="right">
 
+### Your stamp book
+
+Open it from the map, from your IC card page, or with the **Stamps** tab in Read.
+
+- Each tab is for one kind of stamp: lessons, side quests, conversations and so on. The front page has your newest ones.
+- An empty place shows the outline and how to earn it. A question mark is a surprise.
+- Choose any stamp to see it large, with its story, the words in it, and a link to where it came from.
+- **Silver, gold and shimmering ink** are for the harder ones, such as a whole line or a hundred days of study, and for some surprises. None of them depend on luck. The ones for a date come round again every year.
+- **Every anime episode has a stamp**, whichever way it ends. You have to watch to the end: marking an episode as watched doesn't count. A whole season earns a gold stamp, and a whole series earns a big one in **rainbow foil**. If more episodes are still coming, the book says so, and the stamp waits for the last one.
+- **日本語だけ (Japanese only)** at the top turns the whole book into easy Japanese.
+- You keep a stamp for good once you have it. Stamps for things you did before the book existed are already inside.
+- **Change the cover** to pick a colour and a name.
+- Your stamps go wherever your progress goes: **Export my data**, backups, and a new device.
+
+If you use a server, its owner can make stamps too. They have a part of the book of their own.
+
 ## Games
 
-| Game | What you practise |
+| Game | What you practice |
 |---|---|
-| 色 **Colour trains** | Catching the train in the colour you hear |
+| 色 **Color trains** | Catching the train in the color you hear |
 | は **Switch the track** | Picking the right particle |
 | 連 **Couple the cars** | Putting a sentence in order |
 | あ **Kana rush** | Reading kana quickly |
@@ -280,6 +296,14 @@ Export a copy now and then, in case you lose your device. The phone's backup can
 
 If your progress is on a server, it isn't in your phone's backup, and it doesn't need to be. Sign in on the new device and it's all there.
 
+**If you started in the demo on kakueki.app:**
+
+1. In the demo, open **Settings** and choose **Save my progress**.
+2. In Kakueki, choose **I've used the demo** while you set it up, or **Load progress** in **Settings** at any time. Pick the file.
+3. You see what it adds before anything changes. Nothing you already have is replaced, and **Undo** in **Settings** takes it out again.
+
+The file brings the words, characters, writing and stories you've learned. Your points, study days, stamps and test results stay in the demo, because anyone can edit a file. You can load it into the demo in another browser too, and nothing is uploaded there.
+
 ## Your account
 
 Kakueki on a phone or tablet doesn't have accounts, unless you connect it to a server. This part is for everyone else.
@@ -288,6 +312,7 @@ Kakueki on a phone or tablet doesn't have accounts, unless you connect it to a s
 - **Forgot your password:** on the sign-in page, choose **I forgot my password**. Enter your recovery code and a new password. You'll get a new recovery code, because each one works once.
 - **Lost your recovery code too:** ask the server's owner for a reset code. It works for 24 hours. The owner never sees your password. In the desktop app there's nobody to ask, so keep that code safe.
 - **New recovery code:** Settings > Account > **New recovery code**. The old one stops working.
+- **Progress from a file:** **Load progress** adds what you learned in the demo, or in another Kakueki.
 - **Your data:** **Export my data** saves your progress as a file.
 
 Your progress is kept through all of these. [Accounts and security](SECURITY.md) explains how it works.

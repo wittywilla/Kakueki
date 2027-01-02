@@ -1,5 +1,5 @@
 // Conversations at stops: listen first, then read along, then take your part, then hear how it changes with other people. The radio uses the same listening, question and script screens.
-import { h, add, fill, go, S, $app, api, card, known, record, shuffle, jp, speak, hush, silent, toast, unsaved, dayId, sayBtn, helpAt, setting, engine, PARTICLES, pace } from './core.js';
+import { h, add, fill, go, S, $app, api, send, card, known, record, shuffle, jp, speak, hush, silent, toast, unsaved, dayId, sayBtn, helpAt, setting, engine, PARTICLES, pace } from './core.js';
 import { arena } from './games.js';
 import { parseTokens, plain, hasJapanese } from './text.js';
 import { mike } from './mascot.js';
@@ -26,7 +26,7 @@ export const J = (src, tap = true) => jp(src, { tap: tap ? tapWord : undefined, 
 const either = (s, tap) => (hasJapanese(s) && !/[a-z]{2}/i.test(s) ? J(s, tap) : s);
 const label = (t, who) => h('p.who', h('span', { lang: 'ja' }, who === 'ミケ' && t.goal ? 'あなた' : who), ' ', h('small', who === 'ミケ' && t.goal ? 'You' : nameOf(t, who)));
 export const wordsOf = t => { const m = new Map(); for (const l of t.lines) for (const k of parseTokens(l.jp)) { const v = !k.punct && !PARTICLES.has(k.surface) && S.byWord.get(k.lemma); if (v) m.set(v.id, v); } return [...m.values()]; };
-export async function finished(id) { try { const r = await api('scenes', { id, ending: 'done', day: dayId() }); S.data.scenes = r.scenes; S.data.wallet = r.wallet; } catch { unsaved(); } }
+export async function finished(id) { try { const r = await send('scenes', { id, ending: 'done', day: dayId() }); S.data.scenes = r.scenes; S.data.wallet = r.wallet; } catch (e) { unsaved(e); } }
 
 // ---- shared screens ----
 // The picture on top. It shows whoever is speaking.
@@ -62,7 +62,7 @@ export function choose(g, body, options, { draw, right, again, miss = 'That\'s n
   const mark = (b, s) => b.append(h('span.mark', { 'aria-hidden': 'true' }, s));
   const pick = (o, i) => {
     hush(); if (o.ok) { bs.forEach(b => (b.disabled = true)); bs[i].classList.add('ok'); mark(bs[i], '✓'); g.keys = null; sfx(first ? 'good' : 'tap'); return right(first); }
-    first = false; bs[i].disabled = true; bs[i].classList.add('near'); mark(bs[i], '△'); sfx('tap'); verdict(g, 'near', [ja('おしい！'), ' Have another go'], o.why || miss, again ? [again()] : []); bs.find(b => !b.disabled)?.focus({ preventScroll: true });
+    first = false; bs[i].disabled = true; bs[i].classList.add('near'); mark(bs[i], '△'); sfx('tap'); verdict(g, 'near', [ja('おしい！'), ' Try again'], o.why || miss, again ? [again()] : []); bs.find(b => !b.disabled)?.focus({ preventScroll: true });
   };
   add(body, h('div.opts', bs)); g.keys = n => bs[n - 1]?.click(); g.foot.className = 'foot'; fill(g.foot, again && again()); fill(g.stage, body);
 }
@@ -167,7 +167,7 @@ export function playTalk(id) {
         if (exact) { end('ok'); return good(l, miss ? 'That\'s it' : first(ja('ばっちり！')), sameText(l.jp, raw) ? 'Word for word.' : 'That works. This is another way.', 'ok', !sameText(l.jp, raw)); }
         if (keys.length) { end('ok'); return good(l, first(ja('いいね！')), either(keys[0].tip), 'ok', true); }
         const kana = s => parseTokens(s).filter(k => !k.punct).map(k => k.kana).join(''), near = kind === 2 && closeTo(raw, all.flatMap(s => [plain(s), kana(s)]));
-        if (!miss++) { input.classList.add('near'); verdict(g, 'near', near ? [ja('おしい！'), ' Nearly'] : 'Not quite what I was after', near ? 'Check it once more.' : l.key ? ['Try to use ', J(l.key[0].jp), '.'] : 'Have another go, or see one way to say it.', [h('button.btn.quiet', { onclick: () => { end('near'); show(); } }, 'Show me'), h('button.btn.main', { onclick: check }, 'Check')]); return input.focus(); }
+        if (!miss++) { input.classList.add('near'); verdict(g, 'near', near ? [ja('おしい！'), ' Nearly'] : 'Not quite what I was after', near ? 'Check it once more.' : l.key ? ['Try to use ', J(l.key[0].jp), '.'] : 'Try again, or see one way to say it.', [h('button.btn.quiet', { onclick: () => { end('near'); show(); } }, 'Show me'), h('button.btn.main', { onclick: check }, 'Check')]); return input.focus(); }
         end('near'); good(l, 'Compare yours', 'There\'s more than one way to say this. Here\'s one.', 'near', true);
       };
       input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); e.stopPropagation(); check(); } });

@@ -1,0 +1,419 @@
+# a-n2-9 | N2 | 偽物[にせもの] の 歯[は] 、 本物[ほんもの] の 笑顔[えがお] | A False Tooth, a Real Smile
+@ kind anime
+@ series section-chief-penda-works-late 9
+@ subtitles off
+@ about Somebody lost a false tooth at the party. The department head has lost his voice, he says, in writing. Penda knows how to give a thing back without anybody having to be embarrassed. But there's something about the handwriting on those notes.
+@ stamp round stars #0B6291 #B3352B | 匿名 | NO NAME NEEDED | penguin 33 46 145 mood=joy; tooth 67 46 130 ink=2
+@ cast ペン田 penda C Penda
+@ cast 青木 ken B Aoki
+@ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
+@ cast 大神 boss U Ōgami
+@ word 遺失物[いしつぶつ] | lost property
+@ word 作[つく]り物[もの] | something made, not real
+@ word うむ | hm, yes (older, in charge)
+@ word 差[さ]し歯[ば] | a false tooth set on a pin
+@ word 今[いま]ごろ | about now
+@ word 忘年会[ぼうねんかい] | a year-end party
+@ word いす | a chair
+@ word 急行便[きゅうこうびん] | express delivery
+@ word のど | the throat
+@ word ポンコツ | Ponkotsu (an old, worn-out machine)
+@ word 照合[しょうごう] | checking for a match
+@ word そろって | are all there (with いる)
+@ word ペンギン | a penguin
+@ word 主義[しゅぎ] | a principle
+@ word 餅[もち] | a rice cake
+@ word お豆腐[とうふ] | tofu (polite)
+@ word みて | try (doing)
+@ word お預[あず]かり口[ぐち] | the slot where lost things are handed in
+@ word 一致[いっち] | a match
+@ word 十一年[じゅういちねん] | eleven years
+@ word わからない | not clear, not understood
+@ word わからなかった | didn't know
+@ word 見覚[みおぼ]え | remembering having seen something
+[lostoffice wide] The next morning. A small case with a clear lid stands on the desk, and all three of them have come to look at it.
+* clock 8:50
+* noise office
+ken 40 puzzled
+ponkotsu 308 puzzled
+penda 132 plain hip,hip
++ desk 222 186 62
++ n2toothcase 222 154 100
+* sound robot-beep
+ポンコツ3号> ピッ 。 遺失物[いしつぶつ] 、 歯[は] 。 一本[いっぽん] 。 色[いろ] 、 白[しろ] 。 | {ピッ Beep}. {遺失物 Lost item}: {歯 a tooth}. Quantity: {一本 one}. {色 Color}: {白 white}.
+* wait .6
+青木> … これ 、 作[つく]り物[もの] です よ ね 。 | ...{これ It} isn't a real one, is it?
+ペン田> うむ 。 差[さ]し歯[ば] だ な 。 | No. It's {差し歯 a false tooth}, the kind that's set on a pin.
+* wait .6
+penda sad hip,hip
+ペン田> 落[お]とした=落とす 人[ひと] は 、 困[こま]って=困る いる だろう 。 今[いま]ごろ 、 豆腐[とうふ] しか 食[た]べられない=食べる ぞ 。 | {落とした+人 Whoever lost it} must be {困って+いる having a hard time}. They {食べられない won't be able to eat} {しか anything but} {豆腐 tofu}.
+* sound rimshot
+* wait .8
+* titles
+% 声[こえ] が 出[で]ない=出る | No Voice
+[lostoffice mid] Aoki is holding out some old replies, a little shyly.
+* noise office
+ken 92 sad hold=paper,both
+penda 250 puzzled
+青木> 係長[かかりちょう] 。 それ と 、 これ 、 ゆうべ 届[とど]きました=届く 。 おととし の 忘年会[ぼうねんかい] の 返事[へんじ] です 。 | {係長 Chief}. Also, these {届きました came} {ゆうべ last night}. They're the {返事 replies} for {忘年会 the year-end party} {おととし the year before last}.
+* wait .6
+penda shock
+ペン田> … おととし の 。 | ...{おととし The year before last}.
+* sound paper
+* wait 1
+[tabletop close] One of the old replies, close up. There's a big circle around one word.
+* noise none
+* sound page-turn
++ n2replyyes 170 100 156
+* wait 1.2
+* mark yes
+ペン田> 「 出席[しゅっせき] 」 。 「 出席[しゅっせき] 」 … 。 「 楽[たの]しみ=楽しむ に して=する います=いる 」 … 。 | "I'll be there." "I'll be there"... "I'm {楽しみ+に+して+います looking forward to it}"... | off
+* wait 1.4
+[lostoffice mid] Penda goes on looking at them for a long time.
+ken 92 sad
+penda 250 sad hold=paper,both
+* noise none
+ペン田> … あの 年[とし] 、 私[わたし] は 、 いす を 二十[にじゅう] 、 一人[ひとり] で 片付[かたづ]けた=片付ける 。 | ...{あの That} {年 year}, {私 I} {片付けた put away} {二十 twenty} {いす chairs} {一人+で on my own}.
+* wait 1.2
+青木> みんな 、 来[く]る つもり だった ん です よ 。 | {みんな They all} {つもり meant to} {来る come}.
+* wait 1
+penda plain
+ペン田> … 返事[へんじ] を 、 書[か]かなければ=書く な 。 | ...I'd {返事+を+書かなければ better write back}.
+ken puzzled
+青木> え 、 二年[にねん] 遅[おく]れ=遅れる で ？ | {え What}, {二年 two years} {遅れ late}?
+* wait .5
+penda proud
+ペン田> 急行便[きゅうこうびん] で 、 出[だ]す 。 | I'll {出す send} it {急行便+で express}.
+* sound rimshot
+* react ken laugh
+* wait .8
+* sound knock
+* wait .6
+[lostoffice mid] Ōgami is in the doorway. His mouth is shut very tight, and he's holding up a sheet of paper.
+* noise office
++ doorway 92 250 150 back
+boss 92 sweat hold=paper,both specs=up
+penda 250 puzzled
+ペン田> 部長[ぶちょう] 。 おはよう ございます 。 | {おはよう+ございます Good morning}, {部長 sir}.
+* wait .8
+[tabletop close] The sheet of paper, close up, in neat square writing.
+* noise none
++ n2note1 170 100 150
+* sound paper
+大神> 今日[きょう] は 、 声[こえ] が 出[で]ない=出る 。 | I've {出ない lost} {声 my voice} {今日 today}. | write
+* wait 1
+[lostoffice mid] Ōgami in the doorway again. He's already writing the next one.
+* noise office
++ doorway 92 250 150 back
+boss 92 sweat hold=paper,both specs=up
+ken 250 sad
+青木> え 、 大丈夫[だいじょうぶ] です か 。 風邪[かぜ] です か 。 | Oh no, are you {大丈夫 all right}? Is it {風邪 a cold}?
+* sound paper
+* wait .8
+[tabletop close] The second sheet. This time, one line has been underlined twice.
+* noise none
+* sound paper
++ n2note2 170 100 150
+* mark throat
+大神> のど だ 。 歯[は] で は 、 ない=ある 。 | It's {のど my throat}. It {ない isn't} {歯 my teeth}. | write
+* wait 1.2
+[lostoffice wide] Nobody had said anything about teeth. Slowly, everybody turns to look at the desk.
+* noise office
+boss 34 shock hold=paper,both specs=up
+ken 92 puzzled
+penda 186 puzzled hip,hip
+ponkotsu 330 puzzled
++ desk 262 186 54
++ n2toothcase 262 157 96
+* wait 1.6
+* sound robot-beep
+ポンコツ3号> … ピッ 。 だれ も 、 歯[は] の 話[はなし] は 、 して=する いません=いる 。 | ...{ピッ Beep}. {だれ+も Nobody} mentioned {歯 teeth}.
+* wait .5
+penda angry hip,hip
+ペン田> ポンコツ 。 | {ポンコツ Ponkotsu}.
+ponkotsu sweat
+ポンコツ3号> … 失礼[しつれい] しました=する 。 | ...{失礼+しました My apologies}.
+* wait 1
+% 笑[わら]って=笑う ください=下さる | Smile, Please
+[lostoffice mid] Ponkotsu has put on its most official face, which is the same as the other one.
+* noise office
+ponkotsu 56 proud
+penda 284 plain
+ポンコツ3号> では 、 照合[しょうごう] します=する 。 皆[みな]さん 、 笑[わら]って=笑う ください=下さる 。 | I will {では now} {照合+します check for a match}. {笑って Smile}, {ください please}, {皆さん everybody}.
+* wait .6
+ken 170 happy from=right by=walk
+* sound tap
+* wait .4
+ken laugh
+* wait .6
+ポンコツ3号> 青木[あおき] さん 。 歯[は] 、 そろって=そろう います=いる 。 | {青木 Aoki}. {歯 Teeth}: {そろって+います all present}.
+青木> やった=やる 。 | {やった Yes}!
+* wait .5
+penda proud
+ポンコツ3号> 係長[かかりちょう] 。 … 歯[は] 、 ゼロ 。 | {係長 Chief}. ...{歯 Teeth}: {ゼロ zero}.
+* wait .8
+penda plain
+ペン田> … ペンギン だ から な 。 | ...I'm {ペンギン a penguin}.
+* sound rimshot
+* wait 1
+[lostoffice mid] Ponkotsu turns toward Ōgami. Ōgami takes half a step back.
+ponkotsu 250 happy
+boss 92 sweat specs=up
+ポンコツ3号> では 、 部長[ぶちょう] 。 にっこり 、 どうぞ 。 | And {では now} you, {部長 sir}. {にっこり A big smile}, {どうぞ please}.
+* wait 1
+boss sweat mouth,down
+* wait .6
+* sound paper
+[tabletop close] The third sheet. The writing is as square as ever, but it's gone a little crooked.
+* noise none
+* sound paper
++ n2note3 170 100 150
+大神> 私[わたし] は 、 笑[わら]わない=笑う 主義[しゅぎ] だ 。 | {私 I} {笑わない don't smile}, on {主義 principle}. | write
+* wait 1.2
+[lostoffice mid] Only Penda and Aoki now. Aoki is whispering.
+* noise office
+ken 92 puzzled
+penda 250 plain
+青木> 係長[かかりちょう] 。 … 餅[もち] です よ 。 餅[もち] に 、 歯[は] を 取[と]られた=取る ん です 。 | {係長 Chief}. ...It was {餅 the rice cake}. The rice cake {取られた pulled} his {歯 tooth} out. | whisper
+* wait .6
+ペン田> … だから 、 走[はし]った=走る の か 。 | ...So {だから that's why} he {走った ran}. | whisper
+* wait .5
+青木> 教[おし]えて=教える あげれば=あげる 、 すぐ 済[す]む の に 。 | {教えて+あげれば If we just told him}, it'd be {済む over} {すぐ in a minute}. | whisper
+* wait .8
+penda sad
+* mark hush
+ペン田> … 青木[あおき] くん 。 人[ひと] の 前[まえ] で 返[かえ]されたら=返す 、 恥[は]ずかしい 物[もの] も ある 。 | ...{青木 Aoki}. There are some {物 things} that people would be {恥ずかしい embarrassed} to be {返されたら given back} {人+の+前+で in front of others}.
+* wait 1
+ken sad
+青木> … はい 。 | ...{はい Right}.
+* wait .8
+?? 大神[おおがみ] 部長[ぶちょう] は 、 なぜ 話[はなし] を しない=する で 、 紙[かみ] に 書[か]いて=書く いました=いる か 。 | 歯[は] が ない=ある の を 、 見[み]られたくなかった=見る から です 。 | 風邪[かぜ] を 引[ひ]いて=引く 、 声[こえ] が 出[で]なかった=出る から です 。 | 耳[みみ] が 、 聞[き]こえなかった=聞こえる から です 。
+= throat | "It's my throat. It isn't my teeth." Nobody had asked about teeth. | Why was Ōgami writing on paper instead of speaking?
+^ 「 歯[は] で は 、 ない 」 と 自分[じぶん] から 書[か]いて 、 かえって 、 わかって しまいました 。
+% 昼休[ひるやす]み | Lunch Break
+[lostoffice mid cut=fade] Noon. Ponkotsu is telephoning everybody who was at the party, one after another.
+* clock 12:10
+* noise office
+ponkotsu 92 proud
+ken 250 plain
+* sound beep
+ポンコツ3号> もしもし 。 お客様[きゃくさま] の 歯[は] は 、 今[いま] 、 全部[ぜんぶ] ありますか=ある 。 | {もしもし Hello}. Do you {ありますか have} {全部 all} of {お客様+の your} {歯 teeth} {今 at the moment}?
+* wait .8
+* sound beep
+* wait .4
+ken puzzled
+青木> … 切[き]られた=切る ？ | ...Did they {切られた hang up}?
+ポンコツ3号> ピッ 。 「 けんか なら 、 買[か]う 」 と 、 言[い]われました=言う 。 | {ピッ Beep}. They said, "If it's {けんか a fight} you want, you've got one."
+* sound rimshot
+* react ken laugh
+* wait .8
+[office mid] Ōgami is alone at lunch. In front of him is one white block of tofu, and nothing else.
+* noise office
+boss 92 sad specs=up
++ n2tofu 170 178 120
+ken 250 puzzled from=right by=walk
+* wait .8
+青木> 部長[ぶちょう] 。 今日[きょう] の お昼[ひる] 、 お豆腐[とうふ] だけ です か 。 | {部長 Sir}. Is that {お豆腐 tofu} {だけ all} you're having for {お昼 lunch} {今日 today}?
+* wait .5
+boss shock
+* sound paper
+* wait .6
+[tabletop close] The fourth sheet. It was written very fast.
+* noise none
+* sound paper
++ n2note4 170 100 150
+大神> 好物[こうぶつ] だ 。 | It's my {好物 favorite}. | write
+* wait 1
+[office mid] Ōgami and the tofu look at each other.
+boss 92 tired specs=up
++ n2tofu 170 178 120
+ken 250 sad
+* noise office
+青木> … おいしい です よ ね 、 お豆腐[とうふ] 。 | ...It's {おいしい good}, isn't it, {お豆腐 tofu}. 
+* wait 1.2
+[lostoffice mid time=evening cut=fade] Four in the afternoon. Ōgami holds out another sheet, and looks anywhere except at Aoki.
+* clock 16:00
+* noise office
+boss 92 sweat hold=paper,both specs=up
+ken 250 plain
+* sound paper
+* camera in to=boss zoom=1.4 in=.8
+?> 大神 | 歯[は] の 持[も]ち主[ぬし] は 、 わかった の か 。 | Have you {わかった found out} whose {歯 tooth} it is? | 青木 | write
+- right | いいえ 。 お名前[なまえ]=名前 を 聞[き]く こと なく=ない 、 お返[かえ]し する つもり です 。 | {いいえ No}, sir. We're {つもり going to} {お返し+する return it} {こと+なく without} {聞く asking} for {お名前 a name}.
+- near | いいえ 。 お名前[なまえ]=名前 を 聞[き]く まで も なく=ない 、 わかって います=いる 。 | {いいえ No}, sir. We {わかって+います know} perfectly well {まで+も+なく without having to} {聞く ask} for {お名前 a name}. | … わかって いる の か 。 | ...{わかって+いる You know}? | write
+- wrong | 部長[ぶちょう] 、 口[くち] を 開[あ]けて=開ける みて=みる ください=下さる 。 | {開けて Open} {口 your mouth} for a moment, {部長 sir}. | … 断[ことわ]る 。 | ...I {断る refuse}. | write
+[lostoffice mid time=evening] Penda has been writing something in large letters. Aoki reads it, and begins to smile.
+ken 92 happy
+penda 246 proud hold=paper,both
+青木> 「 お名前[なまえ]=名前 は 、 いりません=いる 」 … 。 | "{いりません No} {お名前 name} needed"...
+* wait .6
+ペン田> お預[あず]かり口[ぐち] は 、 こちら から も 、 物[もの] を 出[だ]せる=出る 。 | {お預かり口 The slot} works {こちら+から from our side} {も as well}, you know.
+* wait .6
+青木> … 係長[かかりちょう] 。 それ 、 規則[きそく] に あります=ある か 。 | ...{係長 Chief}. Is {それ that} in {規則 the rules}?
+* wait .5
+ペン田> ない=ある 。 禁止[きんし] も 、 されて=する いない=いる 。 | {ない No}. It isn't {禁止 forbidden}, {も either}.
+* sound sparkle
+* wait .8
+% 見覚[みおぼ]え の ある 字[じ] | Writing I've Seen Before
+[station wide time=evening cut=wipe] The station, by the outside of the slot. There's something new on the wall beside it. Ōgami looks left, and right, and left again.
+* clock 17:29
+* noise platform
++ n2slotwall 190 92 100 back
++ n2nosign 286 84 96 back
+boss 84 sweat specs=up from=left by=walk
+* wait 1.4
+* sound slide-down
++ n2toothbox 190 120 54
+* wait .8
+boss shock
+* wait .8
+[lostoffice mid time=evening] On the inside, Penda and Ponkotsu wait beside the slot, hardly breathing.
+* noise none
++ mailslot 300 70 100 back
+ponkotsu 92 plain
+penda 226 plain
+ポンコツ3号> 受[う]け取[と]り=受け取る の 方[かた] 。 サイン を 、 お願[ねが]い します=する 。 | To {方 the person} {受け取り collecting}: {お願い+します please} {サイン sign} here.
+* wait .4
+penda shock
+ペン田> ポンコツ 。 名前[なまえ] は 、 いらない=いる と … 。 | {ポンコツ Ponkotsu}! I said {いらない no} {名前 names}... | whisper
+* wait 1
+* sound paper
+* wait .6
+[tabletop close time=evening] A small note, which has just come in from the other side of the wall.
+* noise none
+* sound paper
++ n2notewait 170 100 150
+* mark wait
+大神> 少[すこ]し 、 待[ま]って=待つ ください=下さる 。 | {ください Please} {待って wait} {少し a little}. | write
+* wait 2
+[lostoffice mid time=evening] Penda has picked the paper up, and doesn't move at all.
+* noise none
+penda 170 shock hold=paper,both
+* camera in to=penda zoom=1.5 in=2
+* wait 2
+ペン田> … この 字[じ] 。 | ...{この This} {字 writing}. | whisper
+* sound heartbeat
+* wait 1
+[tabletop close time=night cut=fade] A memory: the red writing at the bottom of the letter. The last stroke has a long, curling tail. So does the last stroke on the note.
+* noise none
++ n2waitred 170 100 150
+* sound heartbeat
+ペン田> 「 もう 少[すこ]し 、 待[ま]って=待つ ください=下さる 」 … 。 | "{ください Please} {待って wait} {もう+少し a little longer}"... | think
+* wait 2
+[lostoffice mid time=evening] The door has opened. Ōgami stands there, and for the first time today he isn't holding any paper.
+* noise office
++ doorway 92 250 150 back
+boss 92 plain specs=up
+penda 250 sad
+* sound door-open
+大神> … 声[こえ] が 、 出[で]る よう に なった=なる 。 | ...{声 My voice} has {出る+よう+に+なった come back}.
+* wait .8
+ペン田> … それ は 、 よかった=いい です 。 | ...I'm very {よかった glad} to hear {それ it}, sir.
+* wait .8
+大神> だれ が 考[かんが]えた=考える か 知[し]らん=知る が … 、 いい 窓口[まどぐち] だ 。 | I {知らん don't know} {だれ whose} {考えた idea} that was... but it's a {いい good} way of doing things.
+* wait 1
+* camera in to=boss zoom=1.5 in=1
+boss happy
+* sound sparkle
+* wait 1.6
+[lostoffice mid time=evening] Ponkotsu has been watching from the corner.
+* sound robot-beep
+ponkotsu 92 love
+ken 250 happy
+ポンコツ3号> ピッ 。 照合[しょうごう] 、 一致[いっち] 。 … 本物[ほんもの] の 笑顔[えがお] です 。 | {ピッ Beep}. It's {照合+一致 a match}. ...That's a {本物 real} {笑顔 smile}.
+* wait .8
+青木> 部長[ぶちょう] が 笑[わら]った=笑う の 、 初[はじ]めて 見[み]ました=見る 。 | That's {初めて the first time} I've ever {見ました seen} {部長 him} {笑った smile}. | whisper
+* wait 1.2
+[lostoffice mid time=evening] Ōgami stops smiling. He looks at the paper in Penda's flippers, and he knows it's his.
+* noise none
+boss 92 sad specs=up
+penda 250 plain hold=paper,both
+* wait 1.4
+* camera in to=boss zoom=1.3 in=1.5
+?> 大神 | … ペン田[だ] 。 もう 少[すこ]し だけ 、 待[ま]って=待つ くれる か 。 | ...{ペン田 Penda}. {待って+くれる Will you wait} for me, {だけ just} {もう+少し a little longer}? | ペン田
+- right | 待[ま]ちます=待つ とも 。 十一年[じゅういちねん] 、 待[ま]った=待つ ん です から 。 | {とも Of course} {待ちます I will}. I've {待った waited} {十一年 eleven years}, after all.
+- near | 待[ま]つ もの です か 。 十一年[じゅういちねん] も 、 待[ま]った=待つ ん です よ 。 | {もの+です+か As if} I'd {待つ wait}. I've been {待った waiting} for {十一年 eleven years}. | … そう だ な 。 当然[とうぜん] だ 。 | ...No. Why should you?
+- wrong | 何[なん] の こと か 、 わかりません 。 | I have {わかりません no idea} {何+の+こと what you mean}. | … そう か 。 わからない=わかる か 。 | ...{そう+か I see}. You {わからない don't}.
+&= before
+[lostoffice mid time=evening] At the party, Ōgami was about to tell Penda something.
+* noise none
+boss 92 sad specs=up
+penda 250 puzzled
+大神> ペン田[だ] 。 実[じつ] は 、 あの 晩[ばん] … 。 | {ペン田 Penda}. {実+は The truth is}, {あの that} {晩 night}...
+* wait 1
+[tabletop close time=night] Something small and white on a paper napkin.
+* noise none
++ n2tooth 170 100 130
+青木> … これ 、 歯[は] … ？ | ...Is {これ this}... {歯 a tooth}? | off
+* wait .8
+&= good | もちろん | Of Course | 〜とも after a verb means "of course I do". 〜ものですか is its opposite: "as if I would!" Both are strong, so it matters which one comes out.
+^ 「 〜 とも 」 は 「 もちろん 〜 する 」 、 「 〜 もの です か 」 は 「 絶対[ぜったい] に 〜 しない 」 と いう 、 強[つよ]い 気持[きも]ち を 表[あらわ]します 。
+[lostoffice mid time=evening] Ōgami bows, very low. His glasses slide down off his head, and land exactly where they should be.
+boss 92 plain
+penda 250 shock
+* sound pop
+大神> … お 、 よく 見[み]える 。 | ...{お Oh}. I {見える can see}.
+* sound rimshot
+* wait .8
+penda happy
+ペン田> … それ は 、 よかった=いい です 。 | ...I'm very {よかった glad} to hear {それ it}, sir.
+&= oops | それでも | All the Same | 〜とも after a verb means "of course I do". 〜ものですか is its opposite: "as if I would!" Penda's mouth said one thing. Penda's feet stayed exactly where they were.
+^ 「 〜 とも 」 は 「 もちろん 〜 する 」 、 「 〜 もの です か 」 は 「 絶対[ぜったい] に 〜 しない 」 と いう 、 強[つよ]い 気持[きも]ち を 表[あらわ]します 。
+[lostoffice mid time=evening] Ōgami has turned to go. Behind him, Penda holds out a bowl of hot tea.
+boss 92 sad specs=up
+penda 250 plain hold=teabowl,both
+* wait .6
+ペン田> … 部長[ぶちょう] 。 お茶[ちゃ] が 、 入[はい]って=入る います=いる 。 | ...{部長 Sir}. There's {お茶 tea}.
+* wait .8
+boss shock
+大神> … 。 いただこう=いただく 。 | ...Thank you. {いただこう I will}.
+&= always
+[lostoffice wide time=night cut=fade] Late at night. Aoki has come back for something they forgot, and stops. Penda is sitting with two pieces of paper side by side.
+* clock 21:30
+* noise none
+* sound clock-tick
+ken 60 puzzled
+penda 236 plain hip,hip
++ desk 236 184 90
++ n2twohands 236 146 32
+* wait 1.2
+青木> … 係長[かかりちょう] 。 まだ 、 いらした ん です か 。 | ...{係長 Chief}. You're {まだ still} here?
+* wait .8
+ペン田> … 青木[あおき] くん 。 待[ま]って=待つ いた=いる の は 、 私[わたし] だけ で は なかった=ない よう だ 。 | ...{青木 Aoki}. It {よう looks as if} {私 I} wasn't {だけ the only one} who's been {待って+いた waiting}.
+* wait 1.2
+[tabletop close time=night] The two pieces of paper, one in black and one in red. The same word, in the same hand.
+* noise none
+* sound paper
++ n2twohands 170 100 156
+* wait 1.6
+青木> … 怒[おこ]らない=怒る ん です か 。 | ...{怒らない Aren't you angry}? | off
+* wait 1
+ペン田> 怒[おこ]って=怒る いる 。 … だから 、 本人[ほんにん] の 口[くち] から 、 聞[き]きたい=聞く 。 | {怒って+いる I am}. ...{だから That's why} I {聞きたい want to hear} it {から from} {本人 him}. | off
+* wait 1.4
+[lostoffice mid time=night] Aoki looks up at the top shelf, and takes a deep breath.
+* noise none
+ken 92 sad
+penda 250 plain
+* mark turn
+青木> … 係長[かかりちょう] 。 私[わたし] も 、 言[い]って=言う いない=いる こと が あります=ある 。 | ...{係長 Chief}. There's {こと something} {私 I} {言って+いない haven't told} you, {も either}.
+* wait 1.4
+penda puzzled
+* wait 1.4
+&= next | 青木[あおき] の 箱[はこ] | Aoki's Box
+[lostoffice mid] Penda is holding an old box, tied with red string. Aoki can't take their eyes off it.
+* noise none
+penda 246 plain hold=n2oldbox,both
+ken 92 shock
+青木> その 箱[はこ] … 。 どうして 、 まだ 、 ある ん です か 。 | {その That} {箱 box}... {どうして Why} do you {まだ still} have it?
+ペン田> … 規則[きそく] 違反[いはん] だ 。 | ...It's {違反 against} {規則 the rules}.
+? ペン田[だ] は 、 なぜ お預[あず]かり口[ぐち] から 歯[は] を 返[かえ]した=返す の です か 。 | 持[も]ち主[ぬし] に 、 恥[は]ずかしい 思[おも]い=思う を させたくなかった=する から です 。 | 持[も]ち主[ぬし] が だれ か 、 わからなかった=わかる から です 。 | 規則[きそく] で 、 そう 決[き]まって=決まる いる から です 。
+= hush | Everybody had worked it out by then. Penda wanted Ōgami to get his tooth back without having to say so. | Why did Penda give the tooth back through the slot?
+^ 持[も]ち主[ぬし] は もう わかって いました が 、 名乗[なの]らなくて も 受[う]け取[と]れる よう に 、 工夫[くふう] した の です 。
+? 「 少[すこ]し 、 待[ま]って=待つ ください=下さる 」 の 紙[かみ] を 見[み]て=見る 、 ペン田[だ] は 何[なに] に 気[き]づきました=気づく か 。 | 手紙[てがみ] の 赤[あか]い 字[じ] と 、 同[おな]じ 人[ひと] の 字[じ] だ と いう こと です 。 | 部長[ぶちょう] の 声[こえ] が 、 もう 治[なお]って=治る いる と いう こと です 。 | 青木[あおき] が 、 代[か]わり に 書[か]いた=書く と いう こと です 。
+= wait | The last stroke had the same long tail as the red writing on the letter. | What did Penda realize when they saw the note that said "Please wait a little"?
+^ 最後[さいご] の 線[せん] が 長[なが]く 曲[ま]がる 書[か]き方[かた] が 、 手紙[てがみ] の 「 待[ま]って ください 」 と 、 そっくり でした 。
+? おととし の 忘年会[ぼうねんかい] に ついて=つく 、 正[ただ]しい の は どれ です か 。 | みんな 来[く]る つもり だった が 、 返事[へんじ] が 届[とど]かなかった=届く 。 | みんな 、 来[こ]ない=来る と 返事[へんじ] を した=する 。 | ペン田[だ] が 、 案内[あんない] を 出[だ]す の を 忘[わす]れた=忘れる 。
+= yes | Everybody had written 出席. The replies took two years to get there, and Penda had put the chairs away alone. | Which is true of the party two years ago?
+^ 全員[ぜんいん] が 「 出席[しゅっせき] 」 と 返事[へんじ] を 書[か]いて いました が 、 急行便[きゅうこうびん] が 届[とど]いた の は 、 二年[にねん] 後[ご] でした 。
+~ 声が出るようになった is a polite fiction, and everybody in the room knows it. Penda's それはよかったです plays along. Letting a person keep face this way is a real office skill.
+^ 相手[あいて] が 困[こま]らない よう に 、 わかって いて も 言[い]わない こと を 、 「 見[み]て 見[み]ぬ ふり を する 」 と 言[い]います 。

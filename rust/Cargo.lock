@@ -1881,7 +1881,7 @@ dependencies = [
 
 [[package]]
 name = "kakueki"
-version = "0.1.1-alpha"
+version = "0.2.0-alpha"
 dependencies = [
  "axum",
  "block2",
@@ -1911,14 +1911,14 @@ dependencies = [
 
 [[package]]
 name = "kakueki-course"
-version = "0.1.1-alpha"
+version = "0.2.0-alpha"
 dependencies = [
  "sha1",
 ]
 
 [[package]]
 name = "kakueki-device"
-version = "0.1.1-alpha"
+version = "0.2.0-alpha"
 dependencies = [
  "block2",
  "libc",
@@ -1934,8 +1934,37 @@ dependencies = [
 ]
 
 [[package]]
+name = "kakueki-lite"
+version = "0.2.0-alpha"
+dependencies = [
+ "axum",
+ "block2",
+ "dirs",
+ "getrandom 0.4.4",
+ "gtk",
+ "kakueki-device",
+ "objc2",
+ "objc2-app-kit",
+ "objc2-foundation",
+ "objc2-web-kit",
+ "open",
+ "rfd",
+ "rustls",
+ "serde_json",
+ "tauri",
+ "tauri-build",
+ "tauri-plugin-single-instance",
+ "tokio",
+ "ureq",
+ "webkit2gtk",
+ "webview2-com",
+ "windows",
+ "windows-core",
+]
+
+[[package]]
 name = "kakueki-pack"
-version = "0.1.1-alpha"
+version = "0.2.0-alpha"
 dependencies = [
  "flate2",
  "sha2",
@@ -1943,7 +1972,7 @@ dependencies = [
 
 [[package]]
 name = "kakueki-program"
-version = "0.1.1-alpha"
+version = "0.2.0-alpha"
 dependencies = [
  "kakueki-pack",
  "kakueki-server",
@@ -1957,7 +1986,7 @@ dependencies = [
 
 [[package]]
 name = "kakueki-server"
-version = "0.1.1-alpha"
+version = "0.2.0-alpha"
 dependencies = [
  "axum",
  "flate2",
@@ -3036,6 +3065,7 @@ dependencies = [
  "aws-lc-rs",
  "log",
  "once_cell",
+ "ring",
  "rustls-pki-types",
  "rustls-webpki",
  "subtle",

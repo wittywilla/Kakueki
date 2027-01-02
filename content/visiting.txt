@@ -60,9 +60,9 @@ AEDを持ってきてください|エーイーディーをもってきてくだ�
 確認してまいります|かくにんしてまいります|確かめてきます|I'll go and check|staff say|They're asking the kitchen, so give them a minute.
 ハラールの料理はありますか|ハラールのりょうりはありますか|ハラールの食べ物はありますか|Do you have any halal food?|you say|Certificates differ from place to place, so look at who issued it.
 # Shopping and tax-free|買い物・免税|kaimono menzei
-免税できますか|めんぜいできますか|免税になりますか|Is this tax-free?|you say|In many shops, look for a 免税 sign first. You pay the tax in the shop, and get it back after customs checks your shopping as you leave Japan.
+免税できますか|めんぜいできますか|免税になりますか|Is this tax-free?|you say|Look for a 免税 sign first. You pay the tax in the shop, and get it back after customs checks your shopping as you leave Japan.
 パスポートをお願いします|パスポートをおねがいします|パスポートを出してください|Your passport, please|staff say|For tax-free shopping it has to be the real one, not a photo.
-試着してもいいですか|しちゃくしてもいいですか|着てみてもいいですか|Can I try this on?|you say|Shoes off before you step into the fitting room.
+試着してもいいですか|しちゃくしてもいいですか|着てみてもいいですか|Can I try this on?|you say|In many shops, shoes come off before you step into the fitting room.
 ほかの色はありますか|ほかのいろはありますか|違う色はありますか|Do you have it in another color?|you say|Swap in サイズ for size.
 もう少し大きいのはありますか|もうすこしおおきいのはありますか|もう少し大きいサイズはありますか|Do you have a slightly bigger one?|you say|For smaller, 小さいの (ちいさいの).
 見ているだけです|みているだけです|ちょっと見ているだけです|I'm just looking|you say|Say it with a smile and a small nod, and staff will leave you to it.
@@ -166,7 +166,7 @@ Wi-Fiはありますか|ワイファイはありますか|Wi-Fiは使えます�
 明日は雨が降りますか|あしたはあめがふりますか|明日は雨ですか|Will it rain tomorrow?|you say|For snow, 雪 (ゆき).
 傘を売っていますか|かさをうっていますか|傘は置いていますか|Do you sell umbrellas?|you say|Every convenience store does, just when you need one.
 熱中症に気をつけてください|ねっちゅうしょうにきをつけてください|熱中症にならないように気をつけてください|Watch out for heatstroke|announcement|Common on loudspeakers from June to September. Drink before you're thirsty.
-気分が悪いです|きぶんがわるいです|具合が悪いです|I feel unwell|you say|In the heat, say this early and sit somewhere cool.
+気分が悪いです|きぶんがわるいです|具合が悪いです|I don't feel well|you say|In the heat, say this early and sit somewhere cool.
 涼しい所で休みたいです|すずしいところでやすみたいです|涼しい場所で休みたいです|I'd like to rest somewhere cool|you say|Shops, stations and libraries are good for this.
 台風のため休業します|たいふうのためきゅうぎょうします|台風なので、お店は休みです|Closed because of the typhoon|on a sign|Shops may say so the day before. For trains, the word is 運休 (うんきゅう).
 滑りやすいので注意|すべりやすいのでちゅうい|滑りやすいので、気をつけてください|Careful, slippery|on a sign|Seen on snow, wet stairs and bath floors.
