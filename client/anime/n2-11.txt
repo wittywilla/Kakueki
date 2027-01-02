@@ -82,6 +82,7 @@ maimai 190 proud
 [lostoffice mid time=night cut=fade] Maimai has arrived at last.
 * clock 21:50
 * noise none
+* sound tap
 maimai 250 happy
 ken 92 puzzled
 青木> マイマイ さん 。 十一年前[じゅういちねんまえ] に 、 係長[かかりちょう] から 、 手紙[てがみ] を 預[あず]かりません=預かる でした か 。 | {マイマイ Maimai}. {十一年前 Eleven years ago}, did {係長 the chief} give you {手紙 a letter} to deliver?
@@ -122,6 +123,7 @@ maimai cry
 * sound paper
 * wait 1.6
 [tabletop close time=night] The letter inside, in square, serious writing.
+* sound paper
 + n2toaoki 170 100 160
 * wait 1
 * mark box
@@ -188,6 +190,7 @@ ponkotsu plain
 * wait 1.2
 [tabletop close time=night] A single sheet, folded once. There isn't much on it.
 * noise none
+* sound paper
 + n2tomorrow 170 100 156
 * wait 1.2
 * mark note
@@ -242,6 +245,7 @@ boss offR by=walk
 % どちら も 、 待[ま]って=待つ いた=いる | Both of Them Waiting
 [lostoffice mid time=night cut=fade] Penda lays the sheet of paper down very gently.
 * noise none
+* sound paper
 penda 250 sad
 ken 92 sad
 ペン田> … 私[わたし] は 、 返[かえ]して=返す もらえない=もらう の だ と 思[おも]って=思う いた=いる 。 | ...{私 I} {思って+いた thought} that {返して+もらえない nobody was ever going to give it back}.

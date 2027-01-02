@@ -63,6 +63,7 @@ penda shock
 * wait 1
 [tabletop close] One of the old replies, close up. There's a big circle around one word.
 * noise none
+* sound page-turn
 + n2replyyes 170 100 156
 * wait 1.2
 * mark yes
@@ -111,6 +112,7 @@ ken 250 sad
 * wait .8
 [tabletop close] The second sheet. This time, one line has been underlined twice.
 * noise none
+* sound paper
 + n2note2 170 100 150
 * mark throat
 大神> のど だ 。 歯[は] で は 、 ない=ある 。 | It's {のど my throat}. It {ない isn't} {歯 my teeth}. | write
@@ -164,6 +166,7 @@ boss sweat mouth,down
 * sound paper
 [tabletop close] The third sheet. The writing is as square as ever, but it's gone a little crooked.
 * noise none
+* sound paper
 + n2note3 170 100 150
 大神> 私[わたし] は 、 笑[わら]わない=笑う 主義[しゅぎ] だ 。 | {私 I} {笑わない don't smile}, on {主義 principle}. | write
 * wait 1.2
@@ -217,6 +220,7 @@ boss shock
 * wait .6
 [tabletop close] The fourth sheet. It was written very fast.
 * noise none
+* sound paper
 + n2note4 170 100 150
 大神> 好物[こうぶつ] だ 。 | It's my {好物 favorite}. | write
 * wait 1
@@ -277,6 +281,7 @@ penda shock
 * wait .6
 [tabletop close time=evening] A small note, which has just come in from the other side of the wall.
 * noise none
+* sound paper
 + n2notewait 170 100 150
 * mark wait
 大神> 少[すこ]し 、 待[ま]って=待つ ください=下さる 。 | {ください Please} {待って wait} {少し a little}. | write
@@ -312,6 +317,7 @@ boss happy
 * sound sparkle
 * wait 1.6
 [lostoffice mid time=evening] Ponkotsu has been watching from the corner.
+* sound robot-beep
 ponkotsu 92 love
 ken 250 happy
 ポンコツ3号> ピッ 。 照合[しょうごう] 、 一致[いっち] 。 … 本物[ほんもの] の 笑顔[えがお] です 。 | {ピッ Beep}. It's {照合+一致 a match}. ...That's a {本物 real} {笑顔 smile}.
@@ -377,6 +383,7 @@ penda 236 plain hip,hip
 * wait 1.2
 [tabletop close time=night] The two pieces of paper, one in black and one in red. The same word, in the same hand.
 * noise none
+* sound paper
 + n2twohands 170 100 156
 * wait 1.6
 青木> … 怒[おこ]らない=怒る ん です か 。 | ...{怒らない Aren't you angry}? | off
