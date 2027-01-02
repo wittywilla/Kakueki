@@ -15,7 +15,7 @@ export function gesturesArt({ C, R, L, T, P, D, at, tilt, who, heart, tick, say 
       N3: ['Found the circle button that means yes', R(18, 36, 64, 32, 14, 'wash') + C(35, 52, 8) + L('M35 46v12M29 52h12', 2.6) + ring(69, 52, 5, 2.4) + ex(58, 60, 3.6, 2.4) + tri(58, 45, 4.4, 2.2)], N2: ['Worked out what 〆 is short for', L('M70 28L30 72Q37 41 51 41Q59 42 66 58', 5)], N1: ['Checked the key before trusting a mark', at(46, 46, 1, C(0, 0, 20, 'wash'), L('M14 14l17 17', 6)) + ring(38, 46, 5, 2.8) + tri(53, 46, 5, 2.6)],
     },
     'g-hands': {
-      NEW: ['Walked over when somebody beckoned', hand('beckon side', 50, 62, 62)], N5: ['Posed with your palm to the camera', hand('peace front', 50, 50, 60)], N4: ['Sealed a promise with your little finger', hand('promise front', 50, 50, 64)],
+      NEW: ['Walked over when somebody beckoned', hand('beckon side', 50, 50, 60, 1)], N5: ['Posed with your palm to the camera', hand('peace front', 50, 50, 60)], N4: ['Sealed a promise with your little finger', hand('promise front', 50, 51, 50)],
       N3: ['Learned to play rock, scissors, paper', hand('fist front', 32, 58, 34) + hand('peace front', 50, 36, 36) + hand('spread front', 69, 58, 36)], N2: ['Learned that a nod isn\'t always a yes', who('bear', 50, 48, 1.3, 'nap') + L('M76 34v22M70 50l6 7l6-7', 3)], N1: ['Learned the three cuts of a sumo winner', hand('cut side', 50, 56, 58) + L('M27 24v12M73 24v12M50 20v12', 3.2)],
     },
     'g-ok': {
