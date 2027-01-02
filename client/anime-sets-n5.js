@@ -19,6 +19,7 @@ const MARKS = { // what's in the middle of each station's stamp, about 24 across
   bell: 'M-8 5q3-3 3-8q0-7 5-7t5 7q0 5 3 8zM-3 8q3 3 6 0M0-10v-2',
   bath: 'M-11 2q11 5 22 0q-1 7-11 7t-11-7zM-6-2q-3-4 0-8M0-2q-3-4 0-8M6-2q-3-4 0-8',
   tunnel: 'M-11 8V0q0-9 11-9t11 9v8zM-6 8V2q0-6 6-6t6 6v6M-4 8l4-8 4 8M-3 5h6',
+  apple: 'M0-5q-4-4-8-2q-5 3-2 9q3 8 7 7q3-1 3-1t3 1q4 1 7-7q3-6-2-9q-4-2-8 2zM0-5q0-4 3-6M3-8q5-3 6 0q-3 3-6 0',
   boat: 'M-11 1h22l-4 6h-14zM0 1v-11l8 8h-8M-12 10q3-3 6 0t6 0t6 0t6 0',
 };
 const mark = (x, y, r, c, kind, turn = 0) => `<g transform="translate(${x} ${y}) rotate(${turn})" stroke="${c}" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle r="${r}" stroke-width="2"/><circle r="${r - 3}" stroke-width=".8"/><path transform="scale(${r / 17})" d="${MARKS[kind]}" stroke-width="1.700"/></g>`;
@@ -153,3 +154,20 @@ SET_PLACES.n5deep = () => flat(-60, -260, 460, 480, '#6B6478') + many(9, r => L(
 // The carriage while the train is inside the tunnel: the same seats and straps, with nothing but dark behind the glass.
 const PAINT = { '#C9C8CC': '#23203A', 'url(#dots)': '#4FA596', 'url(#dense)': '#3C847D', 'url(#check)': '#3C847D', [W]: '#F7F4EC' };
 SET_PLACES.n5tunneltrain = wide => backdrop('carriage', wide).replace(/fill="([^"]+)"/g, (m, c) => `fill="${PAINT[c] || c}"`).replace(/<path d="M64 81V62[^>]*>/, '').replace(/<path d="M70 44h40[^>]*>/, '').replace(/(<rect x="58" y="22" width="224" height="62" rx="7" fill=")[^"]+/, '$1#23203A').replace(/<path d="M61 37h218[^>]*>/, '<path d="M76 74l26-30M190 74l26-30" stroke="#4A4668" stroke-width="2.4" stroke-linecap="round"/>');
+// Episode 8: an orchard in the fall, a bear's notebook, and the box under the biggest tree.
+const EIGHTH = neat(-44, -20, '八つ', 14) + neat(-44, -4, '食べました！', 10.5) + rough(-44, 17, '九つ…', 13) + rough(-44, 34, 'おなか いたい', 9.5);
+page('8old', 'りんご山', 'apple', EIGHTH, false); page(8, 'りんご山', 'apple', EIGHTH);
+last(8, haru(-43, -8, 'りんごは、', 11) + haru(-43, 10, 'おいしいですか。', 9)); last('8b', haru(-43, -30, 'りんごは、', 8.5) + haru(-43, -18, 'おいしいですか。', 8.5) + fresh(-43, 4, 'はい。', 12) + fresh(-43, 21, '一つ、', 12) + fresh(-43, 37, 'どうぞ。', 12));
+const fruit = (x, y, k = 1, c = '#D9473F') => at(x, y, k, p('M0-5q-4-4-9-1q-5 4-2 10q3 7 7 6q4-1 4-1t4 1q4 1 7-6q3-6-2-10q-5-3-9 1z', c, 2) + L('M0-5q0-4 2-6', 1.8) + L('M-6 0q0 3 1 5', 1.6, '#F6B5AC'));
+const appletree = (x, y, k) => at(x, y, k, p('M-7 0q3-26-3-44h20q-6 18-1 44z', '#9A6B48', 2.6) + p('M-46-54q-12-20 8-30q2-22 26-20q16-14 32 0q24-2 24 20q18 12 6 30q-10 14-28 8q-18 10-36 0q-22 6-32-8z', '#7FB069', 2.8) + [[-30, -62], [-12, -84], [10, -64], [28, -82], [32, -58], [-8, -56]].map(([a, c]) => fruit(a, c, .62)).join(''));
+SET_PLACES.n5orchard = wide => { const k = wide ? 0 : 20; return flat(-60, -260, 460, 480, '#E8F2F5') + p('M-60 110q60-62 130-26q50-50 120-14q70-40 210 20v60H-60z', '#C9A66B', 2) + p('M-60 126q110-34 240-10t220-8v30H-60z', '#B9C98A', 2) + flat(-60, 128 + k, 460, 140, '#A9C97E') + [[14, 146], [88, 138], [254, 138], [326, 148]].map(([x, y], i) => appletree(x, y + k, [1.05, .86, .86, 1.1][i])).join('') + L(`M40 ${164 + k}l3-6l3 6M180 ${158 + k}l3-6l3 6M286 ${176 + k}l3-6l3 6`, 1.6, '#7C9A58'); };
+add('n5bigtree', appletree(0, 92, 1.9), [92, 104]);
+add('n5basket', p('M-34-6q0-26 34-26t34 26', 'none', 6) + L('M-34-6q0-26 34-26t34 26', 2.6, '#C9955F') + [[-20, -8], [0, -10], [20, -8], [-10, -16], [10, -16]].map(([x, y]) => fruit(x, y, .9)).join('') + p('M-38-4h76l-8 30h-60z', '#D9AE74', 2.8) + L('M-36 6h72M-33 16h66M-20-4l4 30M0-4v30M20-4l-4 30', 1.6, '#9C7042'), [40, 34]);
+add('n5knote', b(-15, -19, 30, 38, '#4F86C6', 2, 2.6) + b(-9, -13, 18, 10, CREAM, 1, 1.6) + fruit(0, 8, .6) + L('M-15-12h-4M-15-4h-4M-15 4h-4M-15 12h-4', 2), [19, 20], [0, 17, 66, 0]);
+// The notebook lies open and fills the screen. Each page is a day, in a bear's big round letters.
+const noted = rows => b(-96, -56, 192, 112, '#FFFDF2', 4, 2.8) + many(6, i => L(`M-90 ${-36 + i * 17}H90`, 1, '#B9D3DC')) + L('M-78-56v112', 1.2, '#E59A9A') + many(7, i => o(-87, -44 + i * 15, 2.4, 2.4, '#C9A06E', 1.2)) + rows;
+const bear = (y, s, size = 14, c = '#5B3E2C') => say(8, y, size, s, c);
+add('n5notemei', noted(bear(-24, 'メイさん', 17) + bear(4, 'すっぱい りんご', 15) + bear(30, '二つ', 17)), [98, 58]);
+add('n5noteharu', noted(bear(-24, 'ハルさん', 17) + bear(4, 'あまい りんご', 15) + bear(30, '一つ', 17)), [98, 58]);
+add('n5notestamp', noted(bear(-24, 'スタンプの はこ', 15) + bear(4, '大きい 木の 下', 15) + bear(32, '（わすれない！）', 13, '#C4506A')), [98, 58]);
+add('n5notekenzo', noted(bear(-34, 'きのう', 11, '#8C7A6C') + bear(-12, 'けんぞうさん', 17) + bear(12, 'りんご 三つ', 15) + bear(36, 'ねこが きました', 14)), [98, 58]);

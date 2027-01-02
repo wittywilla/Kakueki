@@ -1,0 +1,267 @@
+# a-n5-8 | N5 | くまだ さん の りんご | Apples for a Bear
+@ kind anime
+@ series my-first-local-train 8
+@ subtitles on
+@ about Kumada grows apples, and it's almost winter, so Kumada is very sleepy. Names slip away. But it's all in the notebook, and so is something Haru didn't expect.
+@ stamp round double #B03A2E #5B7F3A | りんご山 | RINGO-YAMA | apple 50 52 140
+@ cast ハル haru B Haru
+@ cast ミケ mike n Mike
+@ cast くまだ kumada C Kumada
+@ cast メイ mei T Mei
+@ word スタンプ | a stamp, the kind you collect
+@ word くまだ | Kumada, a family name
+@ word メイ | Mei, a name
+@ word けんぞう | Kenzō, a man's first name
+@ word りんご山[やま] | Ringo-yama, "Apple Mountain", a station
+@ word ノート | a notebook
+@ word 酸[す]っぱい | sour
+@ word 甘[あま]い | sweet
+@ word 忘[わす]れる | to forget
+@ word 眠[ねむ]い | sleepy
+@ word 昨日[きのう] | yesterday
+@ word 箱[はこ] | a box
+@ word 二回目[にかいめ] | the second time
+@ word 百回目[ひゃっかいめ] | the hundredth time
+@ word よかった | I'm glad
+[n5orchard wide] An apple orchard in the fall. Kumada, a big bear, stands by a basket of apples. Haru and Mike come along the path.
+* noise birds
++ n5basket 306 184 90
+kumada 236 sleepy
+haru 60 happy from=left by=walk in=1.4
+mike 136 happy from=left by=walk in=1.7
+ハル> こんにちは ！ | Hello!
+kumada happy
+くまだ> はじめまして 。 くまだ です 。 | Nice to meet you. I'm Kumada.
+ハル> はじめまして 。 ハル です 。 | Nice to meet you. I'm Haru.
+* wait 1
+kumada yawn
+* wait 1
+kumada happy
+くまだ> はじめまして 。 くまだ です 。 | Nice to meet you. I'm Kumada.
+haru puzzled
+ハル> … はじめまして 。 | ...Nice to meet you.
+mike plain
+ミケ> くまだ さん 。 今[いま] 、 二回目[にかいめ] です 。 | Kumada. That was the second time.
+kumada shock
+* wait .6
+kumada sweat
+くまだ> すみません 。 もう すぐ 、 冬[ふゆ] です ね 。 わたし は 、 とても 眠[ねむ]い です 。 | I'm sorry. It's nearly winter, you see. I'm very sleepy.
+haru happy
+* titles
+% ノート | The Notebook
+[n5orchard wide cut=wipe] Mei comes to the orchard and waves. Kumada tilts their head.
+* noise birds
++ n5basket 306 184 90
+mei 90 happy down,wave
+kumada 232 puzzled
+メイ> くまだ さん ！ いつも の りんご を ください 。 | Kumada! My usual apples, please.
+くまだ> はじめまして 。 くまだ です 。 | Nice to meet you. I'm Kumada.
+mei laugh down,down
+メイ> メイ です 。 毎年[まいとし] 、 来[き]ます=来る よ 。 | I'm Mei. I come every year.
+* wait .6
+kumada plain down,hold hold=n5knote,r
+* sound page-turn
+くまだ> メイ さん … 。 メイ さん … 。 | Mei... Mei...
+[tabletop close cut=cut] A page of the notebook, in big round letters. Sour apples, two.
++ n5notemei 170 100 165
+* mark mei
+くまだ> メイ さん 。 酸[す]っぱい りんご 、 二[ふた]つ ！ | Mei. Sour apples, two! | off
+[n5orchard wide] Mei holds up an apple and smiles. Kumada holds the little blue notebook close.
++ n5basket 306 184 90
+mei 90 happy down,hold hold=apple,r
+kumada 232 happy down,hold hold=n5knote,r
+メイ> 正[ただ]しい です ！ ありがとう ございます 。 | That's right! Thank you.
+くまだ> わたし は 、 忘[わす]れます=忘れる 。 でも 、 ノート は 、 忘[わす]れません=忘れる 。 | I forget. But my notebook doesn't.
+* wait .8
+[n5orchard mid cut=fade] Haru and Mike stand with Kumada, who holds a pen and the notebook.
+haru 70 happy
+mike 158 plain
+kumada 262 happy hold,hold hold=n5knote,l;pen,r
+ハル> すみません 。 スタンプ は 、 どこ です か 。 | Excuse me. Where's the stamp?
+kumada puzzled
+くまだ> スタンプ … 。 | The stamp...
+* wait 1
+くまだ> … どこ です か 。 | ...Where is it?
+haru shock
+mike tired
+* wait .6
+kumada happy
+くまだ> その 前[まえ] に 、 ハル さん の りんご です 。 | Your apple first, Haru.
+?> くまだ | ハル さん は 、 どんな りんご が 好[す]き です か 。 | What kind of apples do you like, Haru? | ハル
+- right | 甘[あま]い りんご が 好[す]き です 。 | I like sweet apples.
+- near | 甘[あま]い りんご に 好[す]き です 。 | I like to sweet apples. | りんご 「 に 」 … ？ りんご 「 が 」 好[す]き 、 です か 。 | "To" apples...? Do you mean you like apples?
+- wrong | りんご は 、 好[す]き じゃない=だ です 。 | I don't like apples. | … 。 … そう です か … 。 | ... ...Oh. I see...
+[n5orchard wide] They look for the stamp. Haru looks into the basket, and Mike looks behind a tree.
++ n5basket 92 180 100
+haru 40 puzzled front,front
+mike 190 puzzled
+kumada 270 sleepy
+* sound thump
+ハル> りんご … 。 りんご … 。 りんご … 。 | Apple... Apple... Apple...
+ミケ> 猫[ねこ] … 。 あ 、 わたし です 。 | A cat... Oh, that's me.
+haru tired
+* wait .8
+kumada sleepy
+* sound snooze
+* wait 1.4
+mike plain
+ミケ> … 寝[ね]ました=寝る 。 立[た]って=立つ 、 寝[ね]ました=寝る 。 | ...Asleep. Asleep on their feet.
+% 昨日[きのう] | Yesterday
+[n5orchard mid cut=fade] Kumada is asleep on their feet. Haru holds the blue notebook, and Mike looks up at it.
+* noise birds
+kumada 262 sleepy
+haru 150 plain front,hold hold=n5knote,r
+mike 54 puzzled
+ミケ> ノート は 、 忘[わす]れません=忘れる 。 | The notebook doesn't forget.
+ハル> … くまだ さん 、 すみません 。 見[み]ます=見る よ 。 | ...Sorry, Kumada. I'm going to look.
+* sound page-turn
+[tabletop close cut=cut] A page of the notebook: the stamp box, under the big tree. In red: don't forget!
++ n5notestamp 170 100 165
+* mark tree
+ハル> 「 スタンプ の 箱[はこ] 。 大[おお]きい 木[き] の 下[した] 。 」 … ありました=ある ！ | "The stamp box. Under the big tree." ...Found it! | off
+* wait .5
+ミケ> 「 忘[わす]れない=忘れる ！ 」 … 。 | "Don't forget!"... | off
+* wait .6
+ハル> 次[つぎ] の ページ … 。 | The next page... | off
+* sound page-turn
+[tabletop close cut=cut] The next page. Yesterday: Kenzō, apples, three. A cat came.
++ n5notekenzo 170 100 165
+* wait 1.6
+* mark kenzo
+ハル> 「 昨日[きのう] 。 けんぞう さん 。 りんご 、 三[みっ]つ 。 」 | "Yesterday. Kenzō. Apples, three." | off
+* sound heartbeat
+* wait 1
+[n5orchard mid] Haru's eyes are wide open. So are Mike's.
+haru 150 shock front,hold hold=n5knote,r
+mike 54 shock
+kumada 262 sleepy
+ハル> 昨日[きのう] ！ ？ | Yesterday?!
+kumada shock
+くまだ> は 、 はじめまして ！ くまだ です ！ | N-nice to meet you! I'm Kumada!
+* wait .6
+haru plain
+ハル> くまだ さん 。 けんぞう さん は 、 どんな 人[ひと] です か 。 | Kumada. What's Kenzō like?
+kumada puzzled
+* wait 1.2
+くまだ> … 分[わ]かりません=分かる 。 いつも 、 猫[ねこ] が 来[き]ます=来る 。 | ...I don't know. It's always a cat that comes.
+haru puzzled
+ハル> 猫[ねこ] … 。 | A cat...
+* camera in to=mike zoom=1.5 in=.8
+mike sweat
+* wait 1.4
+* camera home in=0
+[n5orchard wide cut=fade] Kumada looks at the trees, which are losing their leaves. The notebook is in one hand.
+* noise wind
+haru 76 plain
+mike 150 plain
+kumada 250 sad down,hold hold=n5knote,r
+くまだ> 冬[ふゆ] は 、 ずっと 、 寝[ね]ます=寝る 。 春[はる] に 、 いつも 、 全部[ぜんぶ] 忘[わす]れます=忘れる 。 | I sleep all winter. In the spring, I've always forgotten everything.
+* wait 1
+?> くまだ | ハル さん も 、 わたし を 忘[わす]れますか=忘れる 。 | Will you forget me too, Haru? | ハル
+- right | いいえ 、 忘[わす]れません=忘れる 。 | No, I won't forget.
+- near | いいえ 、 忘[わす]れます=忘れる 。 | No, I'll forget. | いいえ … ？ でも 、 忘[わす]れます=忘れる … ？ | No...? But you'll forget...?
+- wrong | はい 、 忘[わす]れます=忘れる 。 | Yes, I'll forget. | … じゃあ 、 毎年[まいとし] 、 「 はじめまして 」 です ね 。 | ...Then it'll be "nice to meet you" every year.
+[n5orchard wide cut=wipe] Under the biggest tree of all stands a small wooden box. Haru and Mike run to it.
+* noise birds
++ n5bigtree 238 98 100 back
++ n5box 238 192 100
+haru 60 happy from=left by=run in=1
+mike 142 happy from=left by=run in=1.2
+ハル> 木[き] の 下[した] ！ ありました=ある ！ | Under the tree! Here it is!
+* sound sparkle
+* wait .8
+&= before
+[tabletop close] The last page. A question in pink, and an answer in crooked black letters.
+* noise none
++ n5last7b 170 100 155
+box> いいえ 。 みんな の 猫[ねこ] です 。 | No. It's everyone's cat. | write
+* wait .6
+ハル> … けんぞう さん は 、 どこ に いますか=いる 。 | ...Where are you, Kenzō? | off
+* wait .8
+&= good | ハル さん の ページ | Haru's Page | 好き goes with が: 甘いりんごが好きです. And いいえ goes with ません: いいえ、忘れません. Now Haru is in the notebook.
+^ 「 好[す]き 」 の 前[まえ] は 「 が 」 です 。 「 いいえ 」 の 後[あと] は 「 ません 」 です 。 「 いいえ 、 忘[わす]れません=忘れる 」 。
+[tabletop close cut=fade] A new page in the notebook: Haru, sweet apples, one.
+* noise birds
++ n5noteharu 170 100 165
+* sound page-turn
+くまだ> ハル さん 。 甘[あま]い りんご 、 一[ひと]つ 。 | Haru. Sweet apples, one. | off
+[n5orchard mid] Haru holds a red apple. Kumada bows a little, very happy.
+haru 90 happy down,hold hold=apple,r
+kumada 250 happy
+ハル> ありがとう ございます 。 また 、 春[はる] に 来[き]ます=来る 。 | Thank you. I'll come again in the spring.
+くまだ> はい 。 おやすみなさい=おやすみ 。 | Yes. Good night.
+* wait .8
+&= oops | はじめまして 、 もう 一度[いちど] | Nice to Meet You, Again | 好きじゃないです is "I don't like it", and はい、忘れます is "yes, I'll forget". Luckily, Kumada forgives. And forgets.
+^ 「 好[す]き じゃない=だ です 」 は 「 好[す]き 」 の 反対[はんたい] です 。 「 はい 、 忘[わす]れます=忘れる 」 と 言[い]う と 、 少[すこ]し 寂[さび]しい です 。
+[n5orchard mid missed=1 cut=fade] Kumada looks at Haru, who bites into an apple with wide eyes.
+* noise birds
+haru 90 shock down,hold hold=apple,r
+kumada 250 sad
+ハル> … おいしい ！ りんご が 、 好[す]き です ！ | ...It's delicious! I do like apples!
+kumada shock
+* wait .5
+kumada cry
+くまだ> よかった … ！ | I'm so glad...!
+[n5orchard wide missed=2 cut=fade] Haru and Kumada bow to each other, again and again. Mike looks tired.
+* noise birds
+haru 76 happy pose=bow
+kumada 236 happy pose=bow
+mike 156 tired
+くまだ> はじめまして 。 | Nice to meet you.
+ハル> はじめまして 。 | Nice to meet you.
+くまだ> はじめまして 。 | Nice to meet you.
+ミケ> … 百回目[ひゃっかいめ] です 。 | ...That's the hundredth time.
+&= always
+% 一[ひと]つ 、 どうぞ | Have One
+[tabletop close cut=wipe] The page for Ringo-yama. In neat letters: I ate eight! In crooked ones: nine... my stomach hurts.
+* noise birds
++ n5page8 170 100 155
+* sound stamp-thud
+* wait 1.4
+ハル> 「 八[やっ]つ 、 食[た]べました=食べる ！ 」 「 九[ここの]つ … お腹[なか] 、 痛[いた]い … 」 。 | "I ate eight!" "Nine... my stomach hurts..." | off
+ミケ> この 子[こ] は 、 いつも 負[ま]けます=負ける ね 。 | This one always loses, don't they? | off
+[nightroom wide time=night cut=fade] Night. Haru sits on the floor and writes in the old book with a pen.
+* noise crickets
++ n5futon 112 188 104 back
++ openbook 246 186 70
+haru 290 happy pose=seiza down,hold hold=pen,r
+* wait 1.2
+[tabletop close] The last page, with a question in pink.
++ n5last8 170 100 155
+ハル> 「 りんご は 、 おいしい です か 。 」 | "Are the apples good?" | write
+* wait 1
+[tabletop close time=dawn cut=fade] Morning. Under the pink question, an answer in crooked black letters.
+* noise birds
++ n5last8b 170 100 155
+* wait .6
+* mark please
+box> はい 。 一[ひと]つ 、 どうぞ 。 | Yes. Have one. | write
+* wait .6
+ハル> 一[ひと]つ … ？ | One...? | off
+[tabletop wide time=dawn] The old book is open, and right next to it lies a shiny red apple.
++ n5last8b 112 100 105
++ apple 268 118 130
+* sound sparkle
+* wait 1.6
+ハル> … りんご ！ ？ | ...An apple?! | off
+* wait .6
+&= next | もう 一度[いちど] 、 海[うみ] | The Sea, Again
+[beach wide] The sea. Haru stands on the beach and holds out a phone.
+* noise waves
+haru 130 happy down,hold hold=phone,r
+mike 240 happy
+ハル> おばあちゃん 、 海[うみ] です よ ！ 聞[き]いて=聞く ください ！ | Grandma, it's the sea! Listen!
+* wait 1.4
+haru puzzled
+ハル> … おばあちゃん ？ | ...Grandma?
+? メイ は 、 どんな りんご を 買[か]いました=買う か 。 | 酸[す]っぱい りんご を 、 二[ふた]つ です 。 | 甘[あま]い りんご を 、 一[ひと]つ です 。 | 赤[あか]い りんご を 、 三[みっ]つ です 。
+= mei | The notebook says メイさん、すっぱいりんご、二つ. The three apples were for somebody else. | What kind of apples did Mei buy?
+^ くまだ の ノート に 、 「 メイ さん 、 酸[す]っぱい りんご 、 二[ふた]つ 」 と あります=ある 。
+? スタンプ の 箱[はこ] は 、 どこ に ありました=ある か 。 | 大[おお]きい 木[き] の 下[した] です 。 | りんご の 下[した] です 。 | くまだ の 家[いえ] です 。
+= tree | Kumada had written it down: 大きい木の下. The notebook remembered. | Where was the stamp box?
+^ ノート に 、 「 大[おお]きい 木[き] の 下[した] 」 と ありました=ある 。
+? 昨日[きのう] 、 くまだ の 所[ところ] に 、 だれ が 来[き]ました=来る か 。 | 猫[ねこ] です 。 | けんぞう です 。 | メイ です 。
+= kenzo | The apples were for Kenzō, but Kumada has never met him. It's always a cat that comes. | Who came for the apples yesterday?
+^ りんご は 、 けんぞう の です 。 でも 、 いつも 、 猫[ねこ] が 来[き]ます=来る 。
+~ Counting things in general: 一つ, 二つ, 三つ … 八つ, 九つ. And 好き takes が: りんごが好きです.
+^ 物[もの] は 、 一[ひと]つ 、 二[ふた]つ 、 三[みっ]つ … と 言[い]います=言う 。 「 好[す]き 」 の 前[まえ] は 「 が 」 です 。
