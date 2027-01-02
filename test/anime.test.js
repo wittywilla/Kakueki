@@ -38,3 +38,9 @@ test('every episode is part of a serial: chapters, a cliffhanger after both endi
   const { ANIME_STAMPS } = await import('../client/stamp-anime.js'), { stampsFrom } = await import('../scripts/anime-stamps.js'); assert.deepEqual(ANIME_STAMPS, stampsFrom(), 'run: node scripts/anime-stamps.js');
   for (const a of ANIME) { const [m] = load(a).stories; assert.ok(scenes(m).filter(x => x.chapter).length >= 3, a.id); assert.ok(m.always && m.next && m.stamp, a.id); if (a.n > 1) assert.ok(m.before, `${a.id} needs a recap`); }
 });
+test('a character has the same voice everywhere, and one that suits how they look', async () => {
+  const { ALWAYS, ROLE, SUITS } = await import('../client/cast.js'), { WHO } = await import('../client/story-names.js');
+  for (const a of ANIME) for (const [name, c] of Object.entries(load(a).stories[0].cast)) { const v = c.voice === '-' ? 'n' : c.voice, en = c.en ?? c.english ?? c.name; assert.ok(en, `${a.id}: ${name} has no English name`); if (ALWAYS[en]) assert.equal(v, ALWAYS[en], `${a.id}: ${en}`); if (SUITS[c.figure]) assert.ok(SUITS[c.figure].includes(v), `${a.id}: ${name} is drawn as ${c.figure} but has voice ${v}`); }
+  for (const [ja, en] of Object.entries({ ミケ: 'Mike', ハル: 'Haru', メイ: 'Mei', ケン: 'Ken', おばあさん: 'Grandma', ミミ: 'Mimi', マイマイ: 'Maimai', くまだ: 'Kumada', ペン田: 'Penda', ポンコツ3号: 'Ponkotsu No. 3' })) assert.equal(ROLE[ja] || 'n', ALWAYS[en], ja);
+  for (const [who, fig] of Object.entries(WHO)) if (SUITS[fig] && who in ROLE) assert.ok(SUITS[fig].includes(ROLE[who] || 'n'), `${who} is drawn as ${fig} but has voice ${ROLE[who]}`);
+});

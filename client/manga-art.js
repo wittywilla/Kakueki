@@ -196,9 +196,20 @@ function hand(x, y, [dx, dy], s, point, flat, wrap) {
   if (flat) return `<g transform="translate(${r1(x)} ${r1(y)}) rotate(${r1(a)})">${p('M-5-3Q-5.500 0-5 3L2 3.400Q7.500 3.200 7.500 0T2-3.400z', W)}</g>`;
   return `<g transform="translate(${r1(x)} ${r1(y)}) rotate(${r1(a)}) scale(1 ${flip})">${p(thumb, W)}${point ? p('M3-2.200h11.500', 'none', 3.4 + LW * 2) + p('M3-2.200h11.500', 'none', 3.4, W) : ''}${p('M-5-3.800Q-5.500 0-5 3.800L1 4.800Q6.800 4.800 6.800 0T1-4.800z', W)}${point ? p('M2.500-.400q3 .4 3.200 4', 'none', LW * .6) : ''}</g>`;
 }
-const shoe = (x, y, side, tilt, s) => side
-  ? `<g transform="translate(${x} ${y})${tilt === 'back' ? ' scale(-1 1)' : ` rotate(${tilt || 0})`}">${p('M-6.500 2L-7-3Q-6.500-7.500-1.500-7.500Q3.500-7.500 6-4.500Q11.500-3.500 12 0Q12 2 9.500 2z', K, LW * .5)}</g>`
-  : p(`M${r1(x + s * 1.5 - 8.5)} ${r1(y + 2)}q-.5-9 8.500-9t8.500 9z`, K, LW * .5);
+// A shoe, and where the leg ends inside it. The cup turns with the shin and always wraps the whole end of the leg. The toe turns with the foot,
+// and both are one outline, so no leg can show past them at any angle. `w` is the leg's width, and `tilt` is as in POSE.
+export function foot([hx, hy, kx, ky, x, y], w, side, tilt, s, flat) {
+  if (Math.hypot(x - kx, y - ky) < 7) { kx = hx; ky = hy; } // knee and foot pass each other halfway between two poses: go by the thigh
+  const deg = (dx, dy) => Math.atan2(-dx, dy) * 180 / Math.PI, near = v => ((v + 540) % 360) - 180, shin = deg(x - kx, y - ky), R = w / 2 + LW + .4, k = R / 8.3;
+  // Kneeling or flying: the foot lies in line with the shin, sole up, so the shoe carries on where the leg stops.
+  if (side && tilt === 'back') { const t = shin + 90, u = (shin * Math.PI) / 180, ax = x + Math.sin(u) * 5, ay = y - Math.cos(u) * 5; return { ax, ay, R, k, t, a: shin, x: ax - Math.cos(u) * 3.2, y: ay - Math.sin(u) * 3.2, side, s }; }
+  const t = side ? shin + Math.max(-45, Math.min(75, near((tilt || 0) - shin))) : shin * (flat ? 1 : Math.max(0, Math.min(1, -y / 10))), rad = t * Math.PI / 180, up = R - 2;
+  const ax = x + Math.sin(rad) * up, ay = y - Math.cos(rad) * up; return { ax, ay, R, k, t, a: deg(ax - kx, ay - ky), x, y, side, s };
+}
+function shoe(f, fill = K, w = LW) {
+  const cup = `<path transform="translate(${r1(f.ax)} ${r1(f.ay)}) rotate(${r1(f.a)})" d="M${r1(-f.R)}-2V0A${r1(f.R)} ${r1(f.R)} 0 0 0 ${r1(f.R)} 0V-2z"`, toe = `<path transform="translate(${r1(f.x)} ${r1(f.y)}) rotate(${r1(f.t)})${f.k === 1 ? '' : ` scale(${f.k.toFixed(2)} 1)`}" d="${f.side ? 'M-7.500 2Q-8.800-3-7.500-7L3-8.500Q6-5 9.500-4.600Q13-3.800 13 0Q13 2 10.500 2z' : `M${f.s * 1.8 - 7} 2Q${f.s * 1.8 - 10}-5 ${f.s - 6}-7H${f.s + 6}Q${f.s * 1.8 + 10}-5 ${f.s * 1.8 + 7} 2z`}"`;
+  const line = `fill="${fill}" stroke="${K}" stroke-width="${r1(w)}" stroke-linejoin="round"/>`, paper = `fill="${fill}"/>`; return `${cup} ${line}${toe} ${line}${cup} ${paper}${toe} ${paper}`;
+}
 const CHECK = 'url(#check)';
 // What each person wears: sleeve and trouser tone, the top, and any cloth that hangs below the hips
 // (`fall`: how far down the leg it reaches, its half-width at the hips and at the hem, its tone).
@@ -256,7 +267,10 @@ function person(name, mood, q, mirror) {
   const inHands = side && q.a && /^(cheek|head)$/.test(arms[0].n) && arms[0].n === arms[1].n;
   const behind = side ? [0, 1].filter(i => i === 1 || q.a && !inHands && /^(ear|head)$/.test(arms[i].n)) : [0, 1].filter(i => q.a && arms[i].n === 'back'), front = P.tuck ? [] : [0, 1].filter(i => !behind.includes(i));
   const under = held.filter(v => v[2]).map(v => v[1]).join(''), both = held.filter(v => v[0] === 2).map(v => v[1]).join('');
-  const leg = i => { const [ax, ay, kx, ky, x, y] = legs[i]; return dye('leg', tube(`M${r1(ax)} ${r1(ay)}L${kx} ${ky}L${x} ${y}`, fit.legw || 11, fit.leg || W)) + (q.feet === 'slippers' ? p(side ? `M${r1(x - 8)} ${r1(y + 2)}q-2-11 7-11q13 1 14 11z` : `M${r1(x - 9)} ${r1(y + 2)}q-1-12 9-12t9 12z`, '#F5A3B8', LW * .8) + o(x + (side ? 3 : 0), y - 4, 3, 2.400, W, LW * .5) : dye('shoe', shoe(x, y, side, P.toes?.[i], i ? 1 : -1))); };
+  const leg = i => {
+    const [ax, ay, kx, ky] = legs[i], w = fit.legw || 11, f = foot(legs[i], w, side, P.toes?.[i], i ? 1 : -1, P.flat), slip = q.feet === 'slippers';
+    return dye('leg', tube(`M${r1(ax)} ${r1(ay)}L${kx} ${ky}L${r1(f.ax)} ${r1(f.ay)}`, w, fit.leg || W)) + (slip ? shoe(f, '#F5A3B8', LW * 1.4) + `<g transform="translate(${r1(f.x)} ${r1(f.y)}) rotate(${r1(f.t)})">${o(side ? 5 : 0, -3, 3, 2.400, W, LW * .5)}</g>` : dye('shoe', shoe(f)));
+  };
   // Cloth below the hips follows the legs, so a skirt swings with a stride and covers the lap of someone sitting.
   const cloth = ([reach, top, hem, tone], seam) => { const waist = [R.world(-top, -53), R.world(top, -53)], k = side ? .8 : 1, pts = [...waist.flatMap(w => ring(w[0], w[1], 1)), ...legs.flatMap(l => [0, .2, .4, .5, .6, .8, 1].flatMap(t => { const c = along(l, t * reach), r = ((top - 8) * (1 - t) + (hem - 9) * t) * k + 1; if (t < 1) return ring(c[0], c[1], r); const e = along(l, reach - .04), d = Math.hypot(c[0] - e[0], c[1] - e[1]) || 1, ux = (c[0] - e[0]) / d, uy = (c[1] - e[1]) / d; return ring(0, 0, 1).map(([a, b2]) => [c[0] - uy * a * r + ux * b2 * 1.5, c[1] + ux * a * r + uy * b2 * 1.5]); }))], d = hull(pts), a = along(legs[0], reach), b2 = along(legs[1], reach); return inked(d, tone) + (seam ? p(`M${r1(hx + seam)} ${r1(hy - 50)}L${r1((a[0] + b2[0]) / 2 + seam)} ${r1(Math.max(a[1], b2[1]) + 6)}`, 'none', LW * .7) : ''); };
   const lower = dye('fall', (fit.fall ? cloth(fit.fall, fit.seam) : '') + (fit.over ? cloth(fit.over) : ''));
