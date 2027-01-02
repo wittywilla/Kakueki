@@ -646,7 +646,7 @@ export const BGS = {};
   // ----- library -----
   const shelves = (x0, x1, y0, n, seed) => { const bays = Math.round((x1 - x0) / 56), w = (x1 - x0) / bays; let s = R(x0, y0 - n * 27 - 3, x1 - x0, n * 27 + 3, W, 0, 2.4); for (let k = 0; k < n; k++) { const y = y0 - k * 27 - 3; for (let i = 0; i < bays; i++) s += books(x0 + i * w + 2, x0 + (i + 1) * w - 2, y, seed + k * 11 + i * 3.1); s += L(`M${x0} ${y}h${x1 - x0}`, 2.6); } return s + L(Array.from({ length: bays - 1 }, (_, i) => `M${r1(x0 + (i + 1) * w)} ${y0}V${y0 - n * 27 - 3}`).join(''), 3); };
   const library = () => shelves(-12, 124, 152, 9, 1) + shelves(216, 440, 152, 9, 40) + R(-14, -98, 140, 8, W, 0, 2) + R(214, -98, 230, 8, W, 0, 2)
-    + P('M146 112V34q0-24 24-24t24 24v78z', W, 2.4) + L('M170 10v102M146 44h48M146 78h48', 1.6) + L('M140 112h60', 3.4) + cloud(160, 70, .28) + L('M124 126h92', 1.4, M)
+    + P('M146 112V34q0-24 24-24t24 24v78z', W, 2.4) + L('M170 10v102M146 44h48M146 78h48', 1.6) + L('M140 112h60', 3.4) + cloud(168, 62, .24) + L('M124 126h92', 1.4, M)
     + L('M300 152L318-40M326 152L344-40', 2.6) + L(Array.from({ length: 9 }, (_, i) => `M${r1(302 + i * 1.9)} ${134 - i * 20}h26`).join(''), 2);
   // ----- ticket gates -----
   const gateBox = (c, open) => { const f = VX > c ? 1 : -1, bx = x => r1(VX + (x - VX) * .78), by = y => r1(VY + (y - VY) * .78), x1 = c - 10, x2 = c + 10, xs = f > 0 ? x2 : x1;
