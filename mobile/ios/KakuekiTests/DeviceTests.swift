@@ -34,7 +34,7 @@ private final class FakeServer: @unchecked Sendable {
             more(Data())
         }
         listener.start(queue: .main)
-        for _ in 0..<200 where listener.port == nil || listener.port == .any || listener.state != .ready { try await Task.sleep(for: .milliseconds(10)) }
+        for _ in 0..<6000 where listener.port == nil || listener.port == .any || listener.state != .ready { try await Task.sleep(for: .milliseconds(10)) }
     }
     deinit { listener.cancel() }
 }
