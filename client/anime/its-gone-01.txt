@@ -31,32 +31,32 @@
 + lowtable 250 194 110
 + alarmring 250 150 60
 boss 100 shock specs=up feet=slippers
-ヤマダ> あっ ！ ！ | OH NO!! | shout
+ヤマダ> あっ ！ ！ | {あっ OH NO}!! | shout
 * wait .4
 boss puzzled specs=up
-ヤマダ> あれ ？ … めがね … ない ！ | Huh? ...My glasses... they're gone!
+ヤマダ> あれ ？ … めがね … ない ！ | {あれ Huh}? ...{めがね My glasses}... {ない they're gone}!
 * mark gone
 * wait .5
 [room wide time=dawn] Yamada kneels down on the floor, and looks under the table. The glasses stay on top of the head.
 + lowtable 230 194 120
 boss 110 puzzled pose=kneel specs=up feet=slippers
-ヤマダ> した ？ … ない 。 | Under here? ...No.
+ヤマダ> した ？ … ない 。 | {した Under here}? ...{ない No}.
 * wait .4
 boss 110 puzzled pose=stand up,down specs=up feet=slippers
-ヤマダ> うえ ？ … ない 。 | Up here? ...No.
+ヤマダ> うえ ？ … ない 。 | {うえ Up here}? ...{ない No}.
 * mark look
 * wait .4
 % ここ ！ ここ ！ | Here! Here!
 [room wide time=dawn] Mike comes in, and sees it at once. Mike looks up at Yamada's head.
 boss 110 sweat specs=up feet=slippers
 mike 260 happy from=right by=walk in=1.2
-ミケ> おはよう 。 | Good morning.
+ミケ> おはよう 。 | {おはよう Good morning}.
 mike puzzled
 * wait .5
-?> ヤマダ | めがね 、 どこ ？ | Where are my glasses? | ミケ
-- right | ここ ！ うえ ！ | Here! On top!
-- near | した ！ | Underneath! | した ？ … ない 。 めがね 、 どこ ？ | Underneath? ...No. Where are my glasses?
-- wrong | ない 。 | They're gone. | ない … ！ ？ | They're GONE...?!
+?> ヤマダ | めがね 、 どこ ？ | {どこ Where are} {めがね my glasses}? | ミケ
+- right | ここ ！ うえ ！ | {ここ Here}! {うえ On top}!
+- near | した ！ | {した Underneath}! | した ？ … ない 。 めがね 、 どこ ？ | {した Underneath}? ...{ない No}. {どこ Where are} {めがね my glasses}?
+- wrong | ない 。 | {ない They're gone}. | ない … ！ ？ | {ない They're GONE}...?!
 boss shock specs=up
 * wait .5
 [room wide time=dawn] Yamada touches the top of the head. There's something there.
@@ -66,29 +66,29 @@ boss 170 plain head,down specs=up feet=slippers
 * sound slide-down
 boss 170 shock down,down feet=slippers
 * sound sparkle
-ヤマダ> … あった ！ | ...Found them!
+ヤマダ> … あった ！ | ...{あった Found them}!
 boss laugh
 * mark found
 * wait .5
 % いってきます ！ | I'm Off!
 [room wide time=dawn] Yamada picks up a bag, and runs. The bag is strangely heavy. A cat's tail sticks out of it.
 boss 120 happy down,hold hold=x0bagtail,r feet=slippers
-ヤマダ> いってきます ！ | I'm off!
+ヤマダ> いってきます ！ | {いってきます I'm off}!
 * wait .3
 boss plain
-ヤマダ> … おもい ？ | ...Heavy?
+ヤマダ> … おもい ？ | ...{おもい Heavy}?
 * wait .4
-?> ヤマダ | かばん … なに ？ | My bag... What's in it? | ミケ | off
-- right | … 。 … ない 。 | ...Nothing.
-- near | … みず 。 | ...Water. | みず ？ … なに ？ | Water? ...What?
-- near | … めがね 。 | ...Glasses. | めがね は 、 ここ 。 … なに ？ | My glasses are right here. ...What is it?
+?> ヤマダ | かばん … なに ？ | {かばん My bag}... {なに What's} in it? | ミケ | off
+- right | … 。 … ない 。 | ...{ない Nothing}.
+- near | … みず 。 | ...{みず Water}. | みず ？ … なに ？ | {みず Water}? ...{なに What}?
+- near | … めがね 。 | ...{めがね Glasses}. | めがね は 、 ここ 。 … なに ？ | {めがね My glasses} are {ここ right here}. ...{なに What is it}?
 &= good | あった ！ | Found Them! | どこ？ asks "where?" ない means "it isn't there", and あった means "found it!" You'll need all three, most mornings.
 ^ 「 どこ ？ 」 「 ない ！ 」 「 あった ！ 」
 [street wide time=dawn] Yamada runs along the street, with the glasses on straight. The tail waves behind, out of the bag.
 boss 60 happy down,hold hold=x0bagtail,r feet=slippers
 * sound running
 boss 250 happy by=run in=1.6 feet=slippers
-ヤマダ> めがね 、 あった ！ | I found my glasses!
+ヤマダ> めがね 、 あった ！ | {あった I found} {めがね my glasses}!
 * sound cat-meow
 &= oops | ない ！ ？ | Gone?! | Mike said ない, "it isn't there", and Yamada looked everywhere again. Even in the teapot.
 ^ めがね は 、 ずっと あたま の うえ でした 。
@@ -97,10 +97,10 @@ boss 250 happy by=run in=1.6 feet=slippers
 + cushion 290 184 90
 + book 250 186 60
 boss 150 dizzy feet=slippers
-ヤマダ> ない … ない … | Gone... gone...
+ヤマダ> ない … ない … | {ない Gone}... {ない#2 gone}...
 * wait .5
 boss shock
-ヤマダ> … あった 。 | ...Found them.
+ヤマダ> … あった 。 | ...{あった Found them}.
 &= always
 % … くつ … | ...Shoes...
 [street wide time=dawn cut=iris] Yamada stands at the corner and waits for the light. It's a fine morning, and there's nobody about.
@@ -110,19 +110,19 @@ boss 150 proud down,hold hold=x0bagtail,r feet=slippers
 boss plain
 * wait .4
 boss puzzled down,hold
-ヤマダ> … あれ ？ | ...Huh?
+ヤマダ> … あれ ？ | ...{あれ Huh}?
 * mark feet
 * wait .5
 [street wide time=dawn] Seen from above. On one foot is a slipper. On the other is, well, another slipper.
 + slippers 170 176 130
 * sound record-scratch
 * wait .7
-ヤマダ> … くつ … ない 。 | ...My shoes... are gone. | off
+ヤマダ> … くつ … ない 。 | ...{くつ My shoes}... {ない are gone}. | off
 * wait .6
 &= next | でんわ 、 どこ ？ | Where's My Phone?
 [street wide] Yamada stands in the street with a phone at one ear, and searches every pocket for it.
 boss 170 puzzled ear,belly hold=phone,l feet=slippers
-ヤマダ> でんわ … ない ！ | My phone... it's gone!
+ヤマダ> でんわ … ない ！ | {でんわ My phone}... {ない it's gone}!
 ? めがね が ありません=ある 。 何[なん] と 言[い]います=言う か 。 | ない ！ | あった ！ | おいしい ！
 = gone | ない: it isn't there. | Your glasses aren't there. What do you say? | They're gone! | Found them! | Delicious!
 ^ 「 ない ！ めがね 、 どこ ？ 」

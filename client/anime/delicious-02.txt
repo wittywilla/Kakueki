@@ -37,10 +37,10 @@ boss 190 happy under=1 wear=apron k=.72 g=168
 haru 300 love
 ponkotsu 58 happy from=left by=slide in=1.6
 * sound squeak
-ハル> つめたい ！ | It's cold!
+ハル> つめたい ！ | {つめたい It's cold}!
 * wait .4
 haru laugh
-ハル> おいしい ！ | Delicious!
+ハル> おいしい ！ | {おいしい Delicious}!
 * sound record-scratch
 ponkotsu shock lcd=？
 * mark cold
@@ -53,14 +53,14 @@ boss 190 plain under=1 wear=apron k=.72 g=168
 + x0noodles 130 130 80
 + x0ice 236 130 90
 ponkotsu 58 puzzled lcd=90
-ポンコツ3号> あつい … おいしい 。 | Hot... is delicious.
+ポンコツ3号> あつい … おいしい 。 | {あつい Hot}... {おいしい is delicious}.
 ponkotsu 58 dizzy lcd=2
-ポンコツ3号> つめたい … おいしい ？ | Cold... is delicious?
+ポンコツ3号> つめたい … おいしい ？ | {つめたい Cold}... {おいしい is delicious}?
 * sound robot-beep
-?> ポンコツ3号 | これ 、 あつい ？ | Is this hot? | イノウエ
-- right | いいえ 、 つめたい 。 | No, it's cold.
-- near | はい 、 あつい 。 | Yes, it's hot. | エラー ！ … これ 、 あつい ？ | Error! ...Is this hot?
-- near | おいしい 。 | It's delicious. | おいしい … あつい ？ | Delicious... and hot?
+?> ポンコツ3号 | これ 、 あつい ？ | Is {これ this} {あつい hot}? | イノウエ
+- right | いいえ 、 つめたい 。 | {いいえ No}, {つめたい it's cold}.
+- near | はい 、 あつい 。 | {はい Yes}, {あつい it's hot}. | エラー ！ … これ 、 あつい ？ | {エラー Error}! ...Is {これ this} {あつい hot}?
+- near | おいしい 。 | {おいしい It's delicious}. | おいしい … あつい ？ | {おいしい Delicious}... and {あつい hot}?
 ponkotsu dizzy lcd=エラー
 % あかい ！ | It's Red!
 [street wide] Ponkotsu has an idea. The bowl is red. The ice is red. Red must be it!
@@ -71,7 +71,7 @@ ponkotsu 60 proud lcd=！
 + x0emptybowl 184 134 100
 + x0ice 252 134 100
 * sound sparkle
-ポンコツ3号> あかい … おいしい ！ | Red... is delicious!
+ポンコツ3号> あかい … おいしい ！ | {あかい Red}... {おいしい is delicious}!
 * mark red
 * wait .6
 [street wide cut=wipe] Kumada has ordered noodles. Ponkotsu puts one red pepper into them after another. The soup is as red as a stop light.
@@ -82,7 +82,7 @@ boss 190 shock under=1 wear=apron k=.72 g=168
 + x0hotnoodles 246 130 90
 kumada 300 happy
 ponkotsu 58 proud lcd=OK
-ポンコツ3号> どうぞ ！ | Here you are!
+ポンコツ3号> どうぞ ！ | {どうぞ Here you are}!
 * sound slurp
 * wait .7
 kumada shock
@@ -97,16 +97,16 @@ kumada cry
 kumada 220 cry cheek,cheek
 boss 100 sweat wear=apron
 * sound heartbeat
-?> イノウエ | だいじょうぶ ？ | Are you all right? | くまだ
-- right | からい ！ みず ！ | It's spicy! Water!
-- near | つめたい ！ | It's cold! | つめたい ？ … だいじょうぶ ？ | Cold? ...Are you all right?
-- wrong | はい … おいしい … | Yes... it's delicious... | … おいしい ？ | ...Delicious?
+?> イノウエ | だいじょうぶ ？ | {だいじょうぶ Are you all right}? | くまだ
+- right | からい ！ みず ！ | {からい It's spicy}! {みず Water}!
+- near | つめたい ！ | {つめたい It's cold}! | つめたい ？ … だいじょうぶ ？ | {つめたい Cold}? ...{だいじょうぶ Are you all right}?
+- wrong | はい … おいしい … | {はい Yes}... {おいしい it's delicious}... | … おいしい ？ | ...{おいしい Delicious}?
 &= before
 [kitchen wide time=night] The night before. Ponkotsu found a kettle, and made up their mind what "delicious" means.
 + lowtable 220 192 110
 + kettle 220 140 90
 ponkotsu 90 proud lcd=98
-ポンコツ3号> おいしい ！ | Delicious!
+ポンコツ3号> おいしい ！ | {おいしい Delicious}!
 * wait .5
 &= good | みず ！ | Water! | からい is spicy, あつい is hot, つめたい is cold. And みず means help is on the way.
 ^ からい とき は 、 「 みず ！ 」 と 言[い]いましょう=言う 。
@@ -114,28 +114,28 @@ ponkotsu 90 proud lcd=98
 kumada 210 tired down,hold hold=jug,r
 ponkotsu 84 sad front,front hold=x0ice,both
 * sound pour
-ポンコツ3号> つめたい … どうぞ 。 | It's cold... Here you are.
+ポンコツ3号> つめたい … どうぞ 。 | {つめたい It's cold}... {どうぞ Here you are}.
 kumada love
-くまだ> … おいしい ！ | ...Delicious!
+くまだ> … おいしい ！ | ...{おいしい Delicious}!
 &= oops | … おいしい … | ...Delicious... | Kumada didn't want to hurt Ponkotsu's feelings. That was kind. Then came the second bowl.
 ^ くまだ は やさしい です 。 でも 、 からい です 。
 [street wide] Ponkotsu proudly brings a second bowl, redder than the first. Kumada is crying, and giving a thumbs-up.
 kumada 226 cry umb,down
 ponkotsu 90 proud front,front hold=x0hotnoodles,both
-ポンコツ3号> おいしい ！ どうぞ ！ | Delicious! Here you are!
+ポンコツ3号> おいしい ！ どうぞ ！ | {おいしい Delicious}! {どうぞ Here you are}!
 * wait .4
-くまだ> … みず … | ...Water...
+くまだ> … みず … | ...{みず Water}...
 &= always
 % … エラー 。 | ...Error.
 [street wide time=evening cut=iris] Evening. Ponkotsu stands at the curb and thinks it all through again. Nothing fits.
 * noise crickets
 ponkotsu 120 sad lcd=エラー
-ポンコツ3号> あつい … つめたい … からい … | Hot... cold... spicy...
+ポンコツ3号> あつい … つめたい … からい … | {あつい Hot}... {つめたい cold}... {からい spicy}...
 * wait .6
 ponkotsu puzzled lcd=？
 * wait .8
 ponkotsu shock lcd=！
-ポンコツ3号> … ぜんぶ ！ ！ | ...ALL OF THEM!! | shout
+ポンコツ3号> … ぜんぶ ！ ！ | ...{ぜんぶ ALL OF THEM}!! | shout
 * mark all
 * wait .6
 &= next | ポンコツ の ラーメン | Ponkotsu's Ramen
@@ -145,7 +145,7 @@ ponkotsu shock lcd=！
 + x0noren 170 192 100
 + x0strangebowl 170 130 120
 * wait .5
-ポンコツ3号> おいしい ！ ！ | DELICIOUS!! | off
+ポンコツ3号> おいしい ！ ！ | {おいしい DELICIOUS}!! | off
 ? アイス は 、 どう です か 。 | つめたい | あつい | からい
 = cold | つめたい is cold to touch or taste. | What's ice cream like? | Cold | Hot | Spicy
 ^ アイス は つめたい です 。

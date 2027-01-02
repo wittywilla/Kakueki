@@ -38,11 +38,11 @@
 + x0wire 170 110 100
 + x0birda 90 110 110
 + x0birdb 264 110 110
-ピコ> … あつい 、 ね 。 | ...It's hot, isn't it? | off
-チュン> … あつい 、 ね 。 | ...It's hot, isn't it? | off
+ピコ> … あつい 、 ね 。 | ...{あつい It's hot}, {ね isn't it}? | off
+チュン> … あつい 、 ね 。 | ...{あつい It's hot}, {ね isn't it}? | off
 * mark hot
 * wait .8
-チュン> … あの … す … | ...Um... I... | off
+チュン> … あの … す … | ...{あの Um}... I... | off
 * wait .5
 [park wide] Piko looks right at Chun. Chun looks anywhere else. Down in the grass, something is red and green.
 + x0wire 170 96 100
@@ -51,18 +51,18 @@
 + watermelon 170 178 90
 * sound heartbeat
 チュン> … す … す … | ...I... I... | off
-?> ピコ | す … なに ？ | You... what? | チュン | off
-- right | す … すいか ！ | I... Watermelon!
-- near | … すごい ！ | ...Incredible! | すごい … なに ？ | Incredible... what?
-- near | … あつい ！ | ...It's hot! | はい 、 あつい 。 … す … なに ？ | Yes, it's hot. But... you... what?
+?> ピコ | す … なに ？ | You... {なに what}? | チュン | off
+- right | す … すいか ！ | I... {すいか Watermelon}!
+- near | … すごい ！ | ...{すごい Incredible}! | すごい … なに ？ | {すごい Incredible}... {なに what}?
+- near | … あつい ！ | ...{あつい It's hot}! | はい 、 あつい 。 … す … なに ？ | {はい Yes}, {あつい it's hot}. But... you... {なに what}?
 % すいか ！ | Watermelon!
 [park wide] The two sparrows sit on a slice of watermelon, and eat. They've never been this close. It's all very sticky.
 + watermelon 170 170 150
 + x0birdaglad 130 128 90
 + x0birdbglad 214 128 90
 * sound munch
-ピコ> おいしい ！ | Delicious! | off
-チュン> おいしい 、 ね ！ | Delicious, isn't it! | off
+ピコ> おいしい ！ | {おいしい Delicious}! | off
+チュン> おいしい 、 ね ！ | {おいしい Delicious}, {ね isn't it}! | off
 * mark melon
 * wait .6
 [park wide] Piko stops eating. There's a black seed on the end of Chun's beak. Piko looks at it for a long time.
@@ -71,18 +71,18 @@
 + x0seed 142 82 100
 + x0birdb 240 108 150
 * wait .8
-ピコ> … あ … | ...Oh... | off
+ピコ> … あ … | ...{あ Oh}... | off
 * wait .4
-?> チュン | … なに ？ | ...What is it? | ピコ | off
-- right | … すいか 。 | ...Watermelon.
-- near | … きれい 。 | ...Beautiful. | き … きれい ！ ？ … なに ？ | B... beautiful?! ...What is?
-- wrong | … いいえ 。 | ...Nothing. | … はい … | ...All right...
+?> チュン | … なに ？ | ...{なに What is it}? | ピコ | off
+- right | … すいか 。 | ...{すいか Watermelon}.
+- near | … きれい 。 | ...{きれい Beautiful}. | き … きれい ！ ？ … なに ？ | B... {きれい beautiful}?! ...{なに What is}?
+- wrong | … いいえ 。 | ...Nothing. | … はい … | ...{はい All right}...
 &= before
 [park wide weather=petals time=evening] One evening in spring. Chun said it, and nobody was there. Almost nobody.
 + x0wire 170 110 100
 + x0birdashy 90 108 110
 + x0birdb 300 108 110
-チュン> す … すごい さくら ！ | In... incredible cherry blossom! | off
+チュン> す … すごい さくら ！ | In... {すごい incredible} {さくら cherry blossom}! | off
 * wait .5
 &= good | すいか 。 | Watermelon. | すいか is a watermelon. あつい、ね。 "It's hot, isn't it?" is how half of all summer conversations begin.
 ^ なつ は 、 「 あつい 、 ね 。 」 と 言[い]います=言う 。
@@ -95,7 +95,7 @@
 * sound heartbeat
 ピコ> … はい 。 | ...There. | off
 * wait .5
-チュン> … あ … あつい … | ...I... it's hot... | off
+チュン> … あ … あつい … | ...I... {あつい it's hot}... | off
 &= oops | … いいえ 。 | ...Nothing. | いいえ can mean "it's nothing". It was something, though. Chun found out in front of a puddle, that evening.
 ^ チュン は 、 種[たね] と いっしょ に 一日[いちにち] すごしました=すごす 。
 [park wide time=evening] Chun looks into a puddle. The seed is still there. Piko, on the wire, can't stop shaking with laughter.
@@ -105,7 +105,7 @@
 + x0wire 170 90 100
 + x0birdbglad 260 88 110
 * sound char-giggle
-チュン> … す … すいか ！ ？ | ...A... a WATERMELON seed?! | off
+チュン> … す … すいか ！ ？ | ...A... {すいか a WATERMELON} seed?! | off
 &= always
 % … はなび … | ...Fireworks...
 [park wide time=night cut=iris] A summer night. The sparrows sit on the wire under the stars. It's quiet. It's perfect.
@@ -118,7 +118,7 @@
 + x0birda 110 128 110
 + x0birdb 232 128 110
 * wait .9
-チュン> … あの … ピコ … | ...Um... Piko... | off
+チュン> … あの … ピコ … | ...{あの Um}... {ピコ Piko}... | off
 * wait .5
 チュン> … す … き … | ...I... like... | off
 * mark nearly
@@ -132,9 +132,9 @@
 + x0birdaround 110 138 110
 + x0birdbround 232 138 110
 * wait .8
-ピコ> … なに ！ ？ | ...WHAT?! | off
+ピコ> … なに ！ ？ | ...{なに WHAT}?! | off
 * wait .5
-チュン> … は … はなび ！ ！ | ...F... FIREWORKS!! | off
+チュン> … は … はなび ！ ！ | ...F... {はなび FIREWORKS}!! | off
 * wait .5
 &= next | す … すずしい ！ | I... It's Cool!
 [park wide] Fall. The leaves are red. The sparrows sit closer, and a wind ruffles their feathers.

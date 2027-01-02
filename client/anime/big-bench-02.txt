@@ -31,7 +31,7 @@
 + x0mousestick -30 192 90 id=m
 * move e 110 192 in=2.2
 * move m 276 192 in=2.6
-ゾウ> … よいしょ 。 | ...Heave-ho. | off
+ゾウ> … よいしょ 。 | ...{よいしょ Heave-ho}. | off
 ネズミ> よい … しょ ！ ！ | Heave... HO!! | off
 * mark carry
 * wait .5
@@ -40,16 +40,16 @@
 + x0elephant 90 176 90 back
 + x0mousestick 276 192 110
 * wait .5
-?> ゾウ | … おもい ？ | ...Is it heavy? | ネズミ | off
-- right | お … おもい ！ | It's... heavy!
-- near | ちいさい ！ | It's small! | はい 、 ちいさい 。 … おもい ？ | Yes, it's small. ...Is it heavy?
-- wrong | … かるい 。 | ...It's light. | … だいじょうぶ ？ | ...Are you all right?
+?> ゾウ | … おもい ？ | ...{おもい Is it heavy}? | ネズミ | off
+- right | お … おもい ！ | It's... {おもい heavy}!
+- near | ちいさい ！ | {ちいさい It's small}! | はい 、 ちいさい 。 … おもい ？ | {はい Yes}, {ちいさい it's small}. ...{おもい Is it heavy}?
+- wrong | … かるい 。 | ...{かるい It's light}. | … だいじょうぶ ？ | ...{だいじょうぶ Are you all right}?
 * wait .3
 [mountain wide] The elephant picks up the matchstick with the very tip of its trunk. The mouse drops down on the grass, worn out.
 + x0elephantout 120 192 100
 + x0stick 226 104 100
 + x0mousesleep 290 192 80
-ゾウ> … かるい 。 | ...It's light. | off
+ゾウ> … かるい 。 | ...{かるい It's light}. | off
 * mark light
 * wait .7
 % たかい ！ | It's High!
@@ -58,9 +58,9 @@
 * sound wood-tap
 + x0bigbench 190 192 110 back
 + x0mouse 190 192 76 id=m
-ゾウ> どうぞ ！ | Here you are! | off
+ゾウ> どうぞ ！ | {どうぞ Here you are}! | off
 * wait .5
-ネズミ> … たかい … | ...It's high... | off
+ネズミ> … たかい … | ...{たかい It's high}... | off
 * sound boing
 * move m 190 160 in=.3
 * move m 190 192 in=.3
@@ -75,18 +75,18 @@
 + x0elephant 110 192 100
 + x0smallbench 250 192 90
 + x0mouseglad 296 192 76
-ネズミ> どうぞ ！ | Here you are! | off
+ネズミ> どうぞ ！ | {どうぞ Here you are}! | off
 * wait .6
-?> ネズミ | ベンチ 、 いい ？ | Is the bench good? | ゾウ | off
-- right | … ちいさい 。 | ...It's small.
-- near | … おもい 。 | ...It's heavy. | おもい ？ … いいえ 。 いい ？ | Heavy? ...No. Is it good?
-- wrong | いい ！ | It's good! | どうぞ ！ | Then sit down!
+?> ネズミ | ベンチ 、 いい ？ | Is {ベンチ the bench} {いい good}? | ゾウ | off
+- right | … ちいさい 。 | ...{ちいさい It's small}.
+- near | … おもい 。 | ...{おもい It's heavy}. | おもい ？ … いいえ 。 いい ？ | {おもい Heavy}? ...{いいえ No}. {いい Is it good}?
+- wrong | いい ！ | {いい It's good}! | どうぞ ！ | Then sit down!
 &= before
 [mountain wide] Yesterday. The elephant sat down on the mouse's bench, very carefully.
 + x0benchbroken 170 192 100 back
 + x0elephantsad 130 192 92
 + x0mouse 256 192 76
-ゾウ> ごめんなさい … | I'm sorry... | off
+ゾウ> ごめんなさい … | {ごめんなさい I'm sorry}... | off
 * wait .5
 &= good | ちいさい 。 | It's Small. | おもい is heavy and かるい is light. A matchstick is かるい for an elephant, and おもい for a mouse. Both are right.
 ^ ゾウ に は かるい です 。 ネズミ に は おもい です 。
@@ -94,8 +94,8 @@
 + x0elephantout 120 192 100
 + x0smallbench 226 110 70
 + x0mouseglad 292 192 80
-ゾウ> … ちいさい 。 | ...It's small. | off
-ネズミ> ちいさい ！ | It's small! | off
+ゾウ> … ちいさい 。 | ...{ちいさい It's small}. | off
+ネズミ> ちいさい ！ | {ちいさい It's small}! | off
 * sound laugh
 &= oops | いい ！ | It's Good! | The elephant is very polite. Only three toes fit on the bench, but it sat there until evening.
 ^ やさしい ゾウ です 。 でも 、 とても ちいさい です 。
@@ -104,9 +104,9 @@
 + x0elephantsit 130 192 92
 + x0mouse 270 192 80
 * sound squeak
-ネズミ> … ベンチ … ？ | ...The bench...? | off
+ネズミ> … ベンチ … ？ | ...{ベンチ The bench}...? | off
 * wait .5
-ゾウ> … いい ベンチ 。 | ...Good bench. | off
+ゾウ> … いい ベンチ 。 | ...{いい Good} {ベンチ bench}. | off
 &= always
 % ながい … | Long...
 [mountain wide time=evening cut=iris] Evening. The sun is low. The elephant and the mouse sit on the grass, tired out, one on each side of the little bench.
@@ -114,8 +114,8 @@
 + x0elephantsit 96 192 84
 + x0smallbench 236 192 80
 + x0mouse 280 192 76
-ゾウ> … はあ 。 | ...Phew. | off
-ネズミ> … はあ 。 | ...Phew. | off
+ゾウ> … はあ 。 | ...{はあ Phew}. | off
+ネズミ> … はあ 。 | ...{はあ Phew}. | off
 * mark tired
 * wait .6
 [mountain wide time=evening] Two shadows stretch across the hill. One is very big, and one is very small. They're both very long.
@@ -124,8 +124,8 @@
 + x0elephant 70 192 70
 + x0mouse 226 192 70
 * wait .7
-ゾウ> … ながい 。 | ...Long. | off
-ネズミ> … ながい ！ | ...Long! | off
+ゾウ> … ながい 。 | ...{ながい Long}. | off
+ネズミ> … ながい ！ | ...{ながい Long}! | off
 * mark shadow
 * wait .5
 &= next | ちいさい ゾウ | A Small Elephant
@@ -133,7 +133,7 @@
 + x0elephant 250 120 22 back
 + x0mouse 90 192 200
 * wait .5
-ネズミ> … ちいさい ！ ？ | ...It's SMALL?! | off
+ネズミ> … ちいさい ！ ？ | ...{ちいさい It's SMALL}?! | off
 ? 大[おお]きい 木[き] は 、 どう です か 。 | おもい | かるい | みじかい
 = carry | おもい is heavy. よいしょ is what people say when they lift something. | What's a big tree like? | Heavy | Light | Short
 ^ 大[おお]きい 木[き] は おもい です 。 「 よいしょ ！ 」

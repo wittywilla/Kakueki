@@ -35,7 +35,7 @@ haru 110 happy pose=sit hold=none down,down
 haru plain
 * wait .5
 haru shock
-ハル> … あっ … | ...Oh...
+ハル> … あっ … | ...{あっ Oh}...
 [park wide] Haru has stood up. The hat on the bench is completely flat. Mimi stands in front of it, and doesn't say a word.
 * sound sad-sting
 + bench 110 160 100 back
@@ -45,7 +45,7 @@ haru 200 sweat
 mimi 290 shock
 * mark flat
 * wait 1
-ハル> … あ … | ...Um...
+ハル> … あ … | ...{あ Um}...
 mimi angry
 * wait .5
 % ふん ！ | Hmph!
@@ -58,11 +58,11 @@ haru 262 plain
 * sound munch
 mimi eat hold=none down,down
 haru shock
-ハル> プリン ！ ！ | MY PUDDING!! | shout
+ハル> プリン ！ ！ | {プリン MY PUDDING}!! | shout
 mimi angry cross,cross
-ミミ> ふん ！ | Hmph!
+ミミ> ふん ！ | {ふん Hmph}!
 haru angry cross,cross
-ハル> ふん ！ | Hmph!
+ハル> ふん ！ | {ふん Hmph}!
 * mark hmph
 * wait .5
 [park wide cut=wipe] Mimi and Haru stand back to back. Penda comes by, looking at a phone, and walks straight into Haru.
@@ -73,16 +73,16 @@ penda 246 shock by=walk in=.8
 * sound thump
 * camera shake
 haru dizzy down,down
-ペン田> あっ ！ ごめんなさい ！ | Oh! I'm sorry!
+ペン田> あっ ！ ごめんなさい ！ | {あっ Oh}! {ごめんなさい I'm sorry}!
 penda sweat pose=bow hold=none down,down
 * wait .5
-?> ペン田 | ごめんなさい ！ だいじょうぶ ？ | I'm sorry! Are you all right? | ハル
-- right | はい 、 だいじょうぶ 。 | Yes, I'm all right.
-- near | ありがとう 。 | Thank you. | ありがとう ？ … だいじょうぶ ？ | Thank you? ...Are you all right?
-- near | ふん ！ | Hmph! | えっ … だいじょうぶ ？ | Huh... Are you all right?
+?> ペン田 | ごめんなさい ！ だいじょうぶ ？ | {ごめんなさい I'm sorry}! {だいじょうぶ Are you all right}? | ハル
+- right | はい 、 だいじょうぶ 。 | {はい Yes}, {だいじょうぶ I'm all right}.
+- near | ありがとう 。 | {ありがとう Thank you}. | ありがとう ？ … だいじょうぶ ？ | {ありがとう Thank you}? ...{だいじょうぶ Are you all right}?
+- near | ふん ！ | {ふん Hmph}! | えっ … だいじょうぶ ？ | {えっ Huh}... {だいじょうぶ Are you all right}?
 penda happy pose=none
 haru plain
-ペン田> はい 。 ごめんなさい 。 | Good. I'm sorry.
+ペン田> はい 。 ごめんなさい 。 | Good. {ごめんなさい I'm sorry}.
 penda offL by=walk in=1.4
 * wait .5
 % … ご … | ...I'm...
@@ -104,15 +104,15 @@ haru 190 sweat
 * wait .8
 mimi 110 plain face=1
 haru 210 plain face=-1
-?> ハル | … ごめんなさい 。 | ...I'm sorry. | ミミ
-- right | ごめんなさい ！ | I'm sorry, too!
-- near | ありがとう … | Thank you... | … ごめんなさい 。 | ...I'm sorry.
-- wrong | ふん ！ | Hmph! | … ごめんなさい … | ...I'm sorry...
+?> ハル | … ごめんなさい 。 | ...{ごめんなさい I'm sorry}. | ミミ
+- right | ごめんなさい ！ | {ごめんなさい I'm sorry}, too!
+- near | ありがとう … | {ありがとう Thank you}... | … ごめんなさい 。 | ...{ごめんなさい I'm sorry}.
+- wrong | ふん ！ | {ふん Hmph}! | … ごめんなさい … | ...{ごめんなさい I'm sorry}...
 &= before
 [street wide] A few days ago. Haru runs all the way down the street to give back Mimi's hat.
 haru 240 sweat down,front hold=hat,r,70
 haru 120 happy by=run in=.9
-ハル> すみません ！ | Excuse me!
+ハル> すみません ！ | {すみません Excuse me}!
 * wait .5
 &= good | ごめんなさい ！ ごめんなさい ！ | I'm Sorry! I'm Sorry! | ごめんなさい is "I'm sorry". People often bow when they say it. Who stops first? That's the hard part.
 ^ 「 ごめんなさい 。 」 「 ごめんなさい 。 」 … だれ も 止[と]まりません 。
@@ -120,13 +120,13 @@ haru 120 happy by=run in=.9
 mimi 90 sad
 haru 236 sad face=-1
 mimi sad pose=bow
-ミミ> ごめんなさい ！ | I'm sorry!
+ミミ> ごめんなさい ！ | {ごめんなさい I'm sorry}!
 haru sad pose=bow
-ハル> ごめんなさい ！ | I'm sorry!
+ハル> ごめんなさい ！ | {ごめんなさい I'm sorry}!
 mimi sad pose=dogeza
-ミミ> ごめんなさい ！ ！ | I'M SORRY!! | shout
+ミミ> ごめんなさい ！ ！ | {ごめんなさい I'M SORRY}!! | shout
 haru sad pose=dogeza
-ハル> ごめんなさい ！ ！ | I'M SORRY!! | shout
+ハル> ごめんなさい ！ ！ | {ごめんなさい I'M SORRY}!! | shout
 * sound thump
 * wait .7
 mimi laugh pose=none
@@ -142,9 +142,9 @@ mimi 120 angry cross,cross
 * noise crickets
 mimi 120 sad down,down
 haru 250 sad down,front hold=pudding,r from=right by=walk in=1.3
-ハル> … ごめんなさい 。 どうぞ 。 | ...I'm sorry. Here you are.
+ハル> … ごめんなさい 。 どうぞ 。 | ...{ごめんなさい I'm sorry}. {どうぞ Here you are}.
 mimi cry
-ミミ> ごめんなさい ！ ！ | I'm sorry!!
+ミミ> ごめんなさい ！ ！ | {ごめんなさい I'm sorry}!!
 * wait .5
 &= always
 % みず 、 どうぞ 。 | Have Some Water.
@@ -160,7 +160,7 @@ haru offL by=walk in=2.4
 + x0sproutdry 230 192 90 id=dry
 maimai 60 sweat from=left by=slide in=1.8
 + x0can 120 192 80 id=can
-マイマイ> … みず 、 どうぞ 。 | ...Have some water.
+マイマイ> … みず 、 どうぞ 。 | ...{どうぞ Have} {みず some water}.
 * sound water-drops
 * wait .7
 * hide dry

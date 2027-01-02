@@ -32,8 +32,8 @@
 mike 130 happy
 + x0kittencap 210 192 92
 * wait .7
-ミケ> … しー … 。 | ...Shh... | whisper
-ニニ> … しー … 。 | ...Shh... | off
+ミケ> … しー … 。 | ...{しー Shh}... | whisper
+ニニ> … しー … 。 | ...{しー Shh}... | off
 * mark start
 * wait .6
 [platform wide time=night] Kumada has finished work, and comes past with a bag. Kumada waves, very quietly.
@@ -42,12 +42,12 @@ mike 130 happy
 kumada 210 tired wave,hold hold=bag,r from=right by=walk in=1.5
 mike 60 happy
 + x0kittencap 120 192 92
-?> くまだ | また あした 。 | See you tomorrow. | ミケ
-- right | おやすみ 。 | Good night.
-- near | こんにちは ！ | Hello! | しー … ！ … また あした 。 | Shh...! ...See you tomorrow.
-- near | いただきます 。 | Let's eat. | えっ … なに を ？ … また あした 。 | Huh... eat what? ...See you tomorrow.
+?> くまだ | また あした 。 | {また+あした See you tomorrow}. | ミケ
+- right | おやすみ 。 | {おやすみ Good night}.
+- near | こんにちは ！ | {こんにちは Hello}! | しー … ！ … また あした 。 | {しー Shh}...! ...{また+あした See you tomorrow}.
+- near | いただきます 。 | {いただきます Let's eat}. | えっ … なに を ？ … また あした 。 | {えっ Huh}... eat {なに what}? ...{また+あした See you tomorrow}.
 kumada happy
-くまだ> おやすみ 。 | Good night.
+くまだ> おやすみ 。 | {おやすみ Good night}.
 kumada offL by=walk in=2
 * wait .4
 % おやすみ 、 でんき | Good Night, Light
@@ -56,13 +56,13 @@ kumada offL by=walk in=2
 + x0lampon 250 192 110 id=l
 mike 190 happy up,down
 + x0kittencap 90 192 92
-ミケ> おやすみ 、 でんき 。 | Good night, light.
+ミケ> おやすみ 、 でんき 。 | {おやすみ Good night}, {でんき light}.
 * sound switch-off
 * hide l
 + x0dima 170 192 100
 + x0lampoff 250 192 110
 * wait .6
-ニニ> … いち 。 | ...One. | off
+ニニ> … いち 。 | ...{いち One}. | off
 * mark one
 * wait .6
 [platform wide time=night] Next, the clock. Mike waves to it. Then the bench, which gets a small pat.
@@ -71,11 +71,11 @@ mike 190 happy up,down
 + x0clockmidnight 250 66 80 back
 + x0dima 170 192 100
 mike 190 happy wave,down
-ミケ> おやすみ 、 とけい 。 | Good night, clock.
+ミケ> おやすみ 、 とけい 。 | {おやすみ Good night}, {とけい clock}.
 * sound clock-tick
 * wait .4
 mike 176 happy pat,down by=walk in=.5
-ミケ> おやすみ 、 ベンチ 。 | Good night, bench.
+ミケ> おやすみ 、 ベンチ 。 | {おやすみ Good night}, {ベンチ bench}.
 * mark bench
 * wait .6
 % … だれ ？ | ...Who's That?
@@ -85,13 +85,13 @@ mike 176 happy pat,down by=walk in=.5
 + x0vendon 230 192 110
 + x0kittencap 130 192 92
 mike 50 puzzled
-ニニ> … だれ ？ | ...Who's that? | off
+ニニ> … だれ ？ | ...{だれ Who's that}? | off
 * sound vending
 * wait .5
-?> ニニ | だれ ？ おやすみ ？ | Who is it? Good night? | ミケ
-- right | はい 、 おやすみ 。 | Yes, good night.
-- near | さかな ！ | A fish! | さかな ！ ？ … いいえ 。 … おやすみ ？ | A FISH?! ...No. ...Good night?
-- wrong | いいえ 、 こんにちは ！ | No, hello! | こんにちは ！ ！ | HELLO!!
+?> ニニ | だれ ？ おやすみ ？ | {だれ Who is it}? {おやすみ Good night}? | ミケ
+- right | はい 、 おやすみ 。 | {はい Yes}, {おやすみ good night}.
+- near | さかな ！ | {さかな A fish}! | さかな ！ ？ … いいえ 。 … おやすみ ？ | {さかな A FISH}?! ...{いいえ No}. ...{おやすみ Good night}?
+- wrong | いいえ 、 こんにちは ！ | {いいえ No}, {こんにちは hello}! | こんにちは ！ ！ | {こんにちは HELLO}!!
 * wait .3
 &= good | おやすみ 。 | Good Night. | おやすみ is "good night" for family and friends. To everybody else, it's おやすみなさい.
 ^ ていねい に は 、 「 おやすみなさい 」 です 。
@@ -102,7 +102,7 @@ mike 50 puzzled
 + x0kittencap 170 192 92
 mike 80 happy
 * sound switch-off
-ニニ> おやすみ 。 | Good night. | off
+ニニ> おやすみ 。 | {おやすみ Good night}. | off
 * wait .6
 &= oops | こんにちは ！ | Hello! | こんにちは woke everything up again: the lamp, the clock, and a sparrow. They had to start all over.
 ^ よる に 「 こんにちは ！ 」 … みんな 、 起[お]きました=起きる 。
@@ -112,7 +112,7 @@ mike 80 happy
 + x0kittenglad 230 192 92
 mike 130 tired pose=loaf
 * sound switch-on
-ニニ> こんにちは ！ こんにちは ！ | Hello! Hello! | off
+ニニ> こんにちは ！ こんにちは ！ | {こんにちは Hello}! {こんにちは#2 Hello}! | off
 * wait .5
 &= always
 % おやすみ 、 つき | Good Night, Moon Up There
@@ -123,9 +123,9 @@ mike 130 tired pose=loaf
 + x0moon 250 50 80
 mike 110 happy
 + x0kittencap 190 192 92
-ミケ> … おやすみ 、 つき 。 | ...Good night, moon.
+ミケ> … おやすみ 、 つき 。 | ...{おやすみ Good night}, {つき moon}.
 * wait .7
-ニニ> … に … さん … | ...Two... three... | off
+ニニ> … に … さん … | ...{に Two}... {さん three}... | off
 * mark moon
 * wait .6
 [platform wide time=night] They turn to go home. Behind them, all the way at the end of the platform, one light goes on.
@@ -145,7 +145,7 @@ mike shock
 + x0dimb 170 192 100
 + x0lampon 250 192 110
 mike 100 tired
-ミケ> … おやすみ ！ | ...Good NIGHT!
+ミケ> … おやすみ ！ | ...{おやすみ Good NIGHT}!
 ? ねます=寝る 。 何[なん] と 言[い]います=言う か 。 | おやすみ 。 | おはよう 。 | すみません 。
 = start | おやすみ at night, おはよう in the morning. | You're going to sleep. What do you say? | Good night. | Good morning. | Excuse me.
 ^ 「 おやすみ 。 」 と 言[い]います 。

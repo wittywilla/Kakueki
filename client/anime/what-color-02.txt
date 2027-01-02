@@ -30,10 +30,10 @@
 + x0wallwhite 216 192 100 back
 + x0hidewhite 216 140 90 back
 clerk 70 plain hold=x0flashlight,r wear=uniform
-サカイ> … しろ 。 | ...White.
+サカイ> … しろ 。 | ...{しろ White}.
 * wait .4
 clerk puzzled
-サカイ> … しろ ？ | ...White?
+サカイ> … しろ ？ | ...{しろ White}?
 * wait .6
 * sound pop
 + x0chameyes 216 140 90
@@ -48,16 +48,16 @@ clerk 90 cry wear=uniform
 + x0dark 170 192 100
 + x0chameyes 230 140 100
 * wait .7
-サカイ> … くろ 。 | ...Black. | off
+サカイ> … くろ 。 | ...{くろ Black}. | off
 * wait .7
-サカイ> … くろ ！ ！ | ...BLACK!! | off
+サカイ> … くろ ！ ！ | ...{くろ BLACK}!! | off
 * sound heartbeat
 * mark dark
-?> サカイ | … な 、 なにいろ ？ | ...W-what color? | イロ | off
-- right | くろ 。 | Black.
-- near | しろ 。 | White. | しろ ？ … いいえ … なにいろ ？ | White? ...No... What color?
-- near | こんばんは 。 | Good evening. | だ 、 だれ ！ ？ … なにいろ ？ | W-who's that?! ...What color?
-サカイ> だれ か … | Somebody... | off
+?> サカイ | … な 、 なにいろ ？ | ...{なにいろ W-what color}? | イロ | off
+- right | くろ 。 | {くろ Black}.
+- near | しろ 。 | {しろ White}. | しろ ？ … いいえ … なにいろ ？ | {しろ White}? ...{いいえ No}... {なにいろ What color}?
+- near | こんばんは 。 | {こんばんは Good evening}. | だ 、 だれ ！ ？ … なにいろ ？ | {だれ W-who's that}?! ...{なにいろ What color}?
+サカイ> だれ か … | {だれ+か Somebody}... | off
 * wait .5
 [museum wide] Something begins to shine in the dark. The chameleon has turned yellow, and it's glowing. Sakai is sitting on the floor.
 + x0darkglow 170 192 132
@@ -66,7 +66,7 @@ clerk 90 cry wear=uniform
 clerk 112 cry pose=floor wear=uniform
 * wait .6
 clerk plain
-サカイ> … きいろ … | ...Yellow...
+サカイ> … きいろ … | ...{きいろ Yellow}...
 * mark lamp
 * wait .7
 % なまえ 、 なに ？ | What's Your Name?
@@ -76,29 +76,29 @@ clerk plain
 clerk 112 sad pose=floor wear=uniform
 * move cham 190 192 in=1.6
 * wait .5
-イロ> … だいじょうぶ ？ | ...Are you all right? | off
+イロ> … だいじょうぶ ？ | ...{だいじょうぶ Are you all right}? | off
 clerk happy
-サカイ> … はい 。 だいじょうぶ 。 | ...Yes. I'm all right.
+サカイ> … はい 。 だいじょうぶ 。 | ...{はい Yes}. {だいじょうぶ I'm all right}.
 * wait .4
-?> サカイ | なまえ 、 なに ？ | What's your name? | イロ | off
-- right | イロ 。 | Iro.
-- near | きいろ 。 | Yellow. | きいろ ？ … なまえ は ？ | Yellow? ...And your name?
-- wrong | だれ も いない よ 。 | Nobody's here. | … いる よ 。 | ...Yes, you are.
+?> サカイ | なまえ 、 なに ？ | {なに What's} {なまえ your name}? | イロ | off
+- right | イロ 。 | {イロ Iro}.
+- near | きいろ 。 | {きいろ Yellow}. | きいろ ？ … なまえ は ？ | {きいろ Yellow}? ...And {なまえ your name}?
+- wrong | だれ も いない よ 。 | {だれ+も+いない Nobody's here}. | … いる よ 。 | ...Yes, {いる you are}.
 &= before
 [museum wide] The night before. The chameleon sneezes in front of a yellow picture, and turns bright red.
 + x0wallyellow 216 192 100 back
 + x0chamred 216 140 90
 clerk 80 shock wear=uniform
-イロ> はくしょん ！ | Achoo! | off
-サカイ> だれ ！ ？ | Who's there?!
+イロ> はくしょん ！ | {はくしょん Achoo}! | off
+サカイ> だれ ！ ？ | {だれ Who's there}?!
 &= good | イロ ！ | Iro! | いろ means "color", and it's the chameleon's name, too. So きいろ sounds a little like "Yellow Iro"!
 ^ なまえ は イロ です 。 いま は 、 き ・ イロ です 。
 [museum wide] Sakai and the yellow chameleon sit side by side on the floor, in a small circle of light.
 + x0darkglow 170 192 132
 + x0chamyellow 216 192 90
 clerk 112 laugh pose=floor wear=uniform
-サカイ> イロ ！ … きいろ ！ | Iro! ...Ki-iro!
-イロ> はい ！ | Yes! | off
+サカイ> イロ ！ … きいろ ！ | {イロ Iro}! ...{きいろ Ki-iro}!
+イロ> はい ！ | {はい Yes}! | off
 * sound laugh
 &= oops | … いる よ 。 | ...Yes, You Are. | いない is "not here", and いる is "here". Whoever glows in the dark is いる.
 ^ 「 いない 」 の はんたい は 「 いる 」 です 。
@@ -106,9 +106,9 @@ clerk 112 laugh pose=floor wear=uniform
 + x0darkglow 170 192 132
 + x0hideyellow 210 192 90
 clerk 112 laugh pose=floor wear=uniform
-サカイ> … きいろ 。 | ...Yellow.
+サカイ> … きいろ 。 | ...{きいろ Yellow}.
 * wait .6
-イロ> … はい 。 | ...Yes. | off
+イロ> … はい 。 | ...{はい Yes}. | off
 &= always
 % … みどり ？ | ...Green?
 [museum wide cut=iris] The lights come back on. Sakai has gone to fetch something. The chameleon is white again, and very pleased.
@@ -121,8 +121,8 @@ clerk 112 laugh pose=floor wear=uniform
 clerk 90 happy down,hold hold=x0teacup,r wear=uniform
 + x0teacup 176 192 90
 + x0chamgreen 250 192 90
-サカイ> どうぞ 。 | Here you are.
-イロ> … みどり ！ | ...Green! | off
+サカイ> どうぞ 。 | {どうぞ Here you are}.
+イロ> … みどり ！ | ...{みどり Green}! | off
 * mark tea
 * wait .8
 &= next | ピンク ！ ？ | Pink?!

@@ -26,9 +26,9 @@
 + x0undercloth 170 192 120
 jii 60 sweat
 kid 284 puzzled k=.85 from=right by=walk in=1.4
-ユウ> おはよう … | Good morning...
-オオキ> … おはよう 。 | ...Good morning.
-ユウ> これ 、 なに ？ | What's this?
+ユウ> おはよう … | {おはよう Good morning}...
+オオキ> … おはよう 。 | ...{おはよう Good morning}.
+ユウ> これ 、 なに ？ | {なに What's} {これ this}?
 * wait .5
 * sound clock-tick
 * wait .5
@@ -40,15 +40,15 @@ kid 284 shock k=.85
 * sound sparkle
 * mark steps
 * wait .8
-オオキ> はこ … いす … はい 。 | The box... the chair... yes.
+オオキ> はこ … いす … はい 。 | {はこ The box}... {いす the chair}... {はい yes}.
 * camera in to=kid zoom=1.6 in=.8
 kid love
 * wait .8
 * camera home in=.5
-?> オオキ | … どうぞ 。 | ...Here you are. | ユウ
-- right | ありがとう ！ | Thank you!
-- near | おはよう ！ | Good morning! | おはよう ？ … どうぞ 。 | Good morning? ...Here you are.
-- near | みかん です か ？ | Is it an orange? | いいえ 。 … どうぞ 。 | No. ...Here you are.
+?> オオキ | … どうぞ 。 | ...{どうぞ Here you are}. | ユウ
+- right | ありがとう ！ | {ありがとう Thank you}!
+- near | おはよう ！ | {おはよう Good morning}! | おはよう ？ … どうぞ 。 | {おはよう Good morning}? ...{どうぞ Here you are}.
+- near | みかん です か ？ | {です+か Is it} {みかん an orange}? | いいえ 。 … どうぞ 。 | {いいえ No}. ...{どうぞ Here you are}.
 jii happy
 * wait .5
 % いいえ 。 | No.
@@ -57,12 +57,12 @@ jii happy
 jii 70 sweat
 kid 212 angry cross,cross k=.85 g=132 tilt=-7
 * sound squeak
-ユウ> いいえ 。 | No.
+ユウ> いいえ 。 | {いいえ No}.
 jii shock
-ユウ> あぶない 。 | It isn't safe.
+ユウ> あぶない 。 | {あぶない It isn't safe}.
 * wait .5
 jii sad
-オオキ> … はい … | ...Yes...
+オオキ> … はい … | ...{はい Yes}...
 * sound wood-tap
 * wait .4
 * sound wood-tap
@@ -70,10 +70,10 @@ jii sad
 + x0steps 200 192 120 back
 jii 70 happy down,hold hold=hammer,r
 kid 226 puzzled pose=sit k=.85 g=150
-オオキ> だいじょうぶ ？ | Is it all right?
+オオキ> だいじょうぶ ？ | {だいじょうぶ Is it all right}?
 * wait .6
 kid angry
-ユウ> いいえ ！ | No!
+ユウ> いいえ ！ | {いいえ No}!
 jii shock
 * wait .5
 [shop wide cut=wipe] There's a soft pink cushion on the top step. The old man is holding his breath. Yu stands on the step and looks around slowly.
@@ -85,17 +85,17 @@ kid 226 plain down,down k=.85 g=125
 * sound drum-roll
 * camera in to=jii zoom=1.6 in=1
 * wait .6
-?> オオキ | … はい ？ … いいえ ？ | ...Yes? ...No? | ユウ
-- right | はい ！ ありがとう ！ | Yes! Thank you!
-- near | これ 、 なに ？ | What's this? | えっ ？ … はい ？ いいえ ？ | Huh? ...Yes? No?
-- wrong | … いいえ 。 | ...No. | … いいえ … ？ | ...No...?
+?> オオキ | … はい ？ … いいえ ？ | ...{はい Yes}? ...{いいえ No}? | ユウ
+- right | はい ！ ありがとう ！ | {はい Yes}! {ありがとう Thank you}!
+- near | これ 、 なに ？ | {なに What's} {これ this}? | えっ ？ … はい ？ いいえ ？ | {えっ Huh}? ...{はい Yes}? {いいえ No}?
+- wrong | … いいえ 。 | ...{いいえ No}. | … いいえ … ？ | ...{いいえ No}...?
 &= before
 [shop wide] Two days ago. Yu is falling from a tower behind the counter. The old man runs.
 + x0counter 112 192 100
 kid 100 shock up,up k=.85 g=124 tilt=30
 jii 290 shock wear=overcoat hat=flat
 jii 190 shock front,front by=run in=.6
-オオキ> あぶない ！ ！ | LOOK OUT!! | shout
+オオキ> あぶない ！ ！ | {あぶない LOOK OUT}!! | shout
 * wait .4
 &= good | はい ！ ありがとう ！ | Yes! Thank you! | The box and the chair became steps, and every いいえ meant "not good enough yet". Now it's はい！
 ^ はこ と いす で 、 階段[かいだん] を 作[つく]りました=作る 。 「 はい ！ 」
@@ -103,10 +103,10 @@ jii 190 shock front,front by=run in=.6
 + x0stepsquilt 200 192 120 back
 jii 70 cry
 kid 226 laugh up,up k=.85 g=125
-ユウ> はい ！ はい ！ はい ！ | Yes! Yes! YES! | shout
+ユウ> はい ！ はい ！ はい ！ | {はい Yes}! {はい#2 Yes}! {はい#3 YES}! | shout
 * sound applause
 * react kid cheer
-オオキ> … はい 。 | ...Yes.
+オオキ> … はい 。 | ...{はい Yes}.
 &= oops | いいえ 、 いいえ 、 いいえ | No, No, No | いいえ is "no", so he kept on building. はい would have been enough!
 ^ 「 いいえ 」 と 聞[き]いて 、 オオキ さん は また 作[つく]りました 。
 [shop wide] Yu is so high up now that only their shoes can be seen. The steps go up and out of the picture.
@@ -114,9 +114,9 @@ kid 226 laugh up,up k=.85 g=125
 jii 70 proud down,hold hold=hammer,r
 kid 226 shock k=.85 g=22
 * wait .8
-ユウ> … た 、 たかい … | ...I-it's high... | off
-オオキ> はい ？ | Yes?
-ユウ> はい ！ はい ！ はい ！ | Yes! Yes! Yes! | off
+ユウ> … た 、 たかい … | ...{たかい I-it's high}... | off
+オオキ> はい ？ | {はい Yes}?
+ユウ> はい ！ はい ！ はい ！ | {はい Yes}! {はい#2 Yes}! {はい#3 Yes}! | off
 &= always
 % みかん 、 ください 。 | An Orange, Please.
 [shop wide cut=iris] The next day. Yu stands behind the counter, tall enough to look Haru in the eye.
@@ -126,8 +126,8 @@ haru 262 happy
 * sound doorbell
 ハル> こんにち … | Hel...
 haru shock
-ハル> たかい ！ | You're so high up!
-ユウ> はい ！ | Yes!
+ハル> たかい ！ | You're so {たかい high} up!
+ユウ> はい ！ | {はい Yes}!
 haru laugh
 haru offR by=walk in=1.3
 * wait .4
@@ -137,17 +137,17 @@ kid 92 plain k=.85 g=126
 jii 256 plain front,front hold=x0cap,both wear=overcoat
 * sound clock-tick
 * wait .8
-オオキ> みかん 、 ください 。 | An orange, please.
+オオキ> みかん 、 ください 。 | {みかん An orange}, {ください please}.
 kid shock
 * wait .6
 kid love
 * sound sparkle
 + x0mikan 164 87 110
-ユウ> はい ！ どうぞ ！ | Yes! Here you are!
+ユウ> はい ！ どうぞ ！ | {はい Yes}! {どうぞ Here you are}!
 * mark orange
 jii happy
-オオキ> ありがとう 。 オオキ です 。 | Thank you. I'm Oki.
-ユウ> ユウ です ！ | I'm Yu!
+オオキ> ありがとう 。 オオキ です 。 | {ありがとう Thank you}. {です I'm} {オオキ Oki}.
+ユウ> ユウ です ！ | {です I'm} {ユウ Yu}!
 * wait .6
 [nightroom wide time=night cut=iris] Night. Oki sits with the orange in front of him. He's crying, and he's very happy.
 * noise crickets
@@ -155,13 +155,13 @@ jii happy
 + x0mikan 200 173 110
 jii 96 cry pose=seiza feet=slippers
 * wait .8
-オオキ> … おいしい 。 | ...It's good.
+オオキ> … おいしい 。 | ...{おいしい It's good}.
 * sound char-aww
 * wait .8
 &= next | いち 、 に 、 ねこ | One, Two, Cat
 [street wide] Mike stands in the street with one paw up, counting something very carefully.
 mike 120 proud
-ミケ> いち 、 に … | One, two...
+ミケ> いち 、 に … | {いち One}, {に two}...
 ? オオキ さん は 、 何[なに] を 作[つく]りました=作る か 。 | 階段[かいだん] | みかん | みせ
 = steps | He sawed up the box and the chair, and made steps the right size for Yu. | What did the old man make? | Steps | An orange | A shop
 ^ はこ と いす から 、 小[ちい]さい 階段[かいだん] を 作[つく]りました 。

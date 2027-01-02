@@ -40,7 +40,7 @@
 + x0lampon 250 192 110
 mike 60 yawn
 mike 170 sleepy by=walk in=1.5
-ミケ> … おやすみ 、 でんき 。 | ...Good night, lamp.
+ミケ> … おやすみ 、 でんき 。 | ...{おやすみ Good night}, {でんき lamp}.
 * sound switch-off
 * wait .6
 * mark try
@@ -61,7 +61,7 @@ mike 150 plain back=0
 + x0lampoff 250 192 110
 * wait .6
 mike puzzled
-ミケ> … くらい … ？ | ...Dark...?
+ミケ> … くらい … ？ | ...{くらい Dark}...?
 * mark blink
 * wait .5
 % まだ … | Still...
@@ -71,10 +71,10 @@ mike puzzled
 + x0lampon 230 192 120
 + x0kitten 200 192 92
 mike 80 tired
-?> ミケ | でんき … まだ あかるい 。 なに ？ | Lamp... you're still bright. What is it? | でんき | off
-- right | … くらい … こわい 。 | ...The dark... is scary.
-- near | … まだ … | ...Not yet... | まだ ？ … なに ？ | Not yet? ...What is it?
-- wrong | … おはよう ！ | ...Good morning! | おはよう ！ ？ ない ！ | Good MORNING?! No way!
+?> ミケ | でんき … まだ あかるい 。 なに ？ | {でんき Lamp}... you're {まだ still} {あかるい bright}. {なに What is it}? | でんき | off
+- right | … くらい … こわい 。 | ...{くらい The dark}... {こわい is scary}.
+- near | … まだ … | ...{まだ Not yet}... | まだ ？ … なに ？ | {まだ Not yet}? ...{なに What is it}?
+- wrong | … おはよう ！ | ...{おはよう Good morning}! | おはよう ！ ？ ない ！ | {おはよう Good MORNING}?! {ない No way}!
 * wait .4
 [platform wide time=night] Nobody says anything for a while. Mike knows how that feels. Mike sits down next to Nini.
 * noise crickets
@@ -83,7 +83,7 @@ mike 80 tired
 + x0kitten 200 192 92
 mike 120 happy pose=loaf
 * wait .6
-ミケ> … だいじょうぶ 。 ここ 。 | ...It's all right. I'm here.
+ミケ> … だいじょうぶ 。 ここ 。 | ...{だいじょうぶ It's all right}. I'm {ここ here}.
 * sound purr
 * mark here
 * wait .7
@@ -93,12 +93,12 @@ mike 120 happy pose=loaf
 + x0dimc 170 192 100
 + x0lampon 200 192 120
 + x0kittensad 130 192 92
-ニニ> … ほし 、 ない 。 | ...No stars. | off
+ニニ> … ほし 、 ない 。 | ...{ない No} {ほし stars}. | off
 * wait .5
-?> ニニ | でんき … もう いい かい ？ | Lamp... ready? | でんき | off
-- right | … もう いい よ 。 | ...Ready.
-- near | … まあ だ だ よ 。 | ...Not yet. | … いち 、 に 、 さん … もう いい かい ？ | ...One, two, three... Ready?
-- near | … こわい … | ...I'm scared... | だいじょうぶ 。 … もう いい かい ？ | It's all right. ...Ready?
+?> ニニ | でんき … もう いい かい ？ | {でんき Lamp}... {もう+いい+かい ready}? | でんき | off
+- right | … もう いい よ 。 | ...{もう+いい+よ Ready}.
+- near | … まあ だ だ よ 。 | ...{まあ+だ+だ#2+よ Not yet}. | … いち 、 に 、 さん … もう いい かい ？ | ...{いち One}, {に two}, {さん three}... {もう+いい+かい Ready}?
+- near | … こわい … | ...{こわい I'm scared}... | だいじょうぶ 。 … もう いい かい ？ | {だいじょうぶ It's all right}. ...{もう+いい+かい Ready}?
 * wait .3
 &= before
 [platform wide time=night] A few minutes ago. The station was asleep. One light wasn't.
@@ -124,7 +124,7 @@ mike 90 shock
 + x0star 262 44 100
 + x0star 306 84 60
 + x0star 240 92 50
-ニニ> … ほし ！ ！ | ...STARS!! | off
+ニニ> … ほし ！ ！ | ...{ほし STARS}!! | off
 * wait .6
 &= oops | おはよう … ？ | Good Morning...? | It wasn't morning at all. But the lamp only said it because it didn't dare to say こわい, "I'm scared".
 ^ 「 こわい 」 と 言[い]う の は 、 だいじょうぶ です 。
@@ -134,8 +134,8 @@ mike 90 shock
 + x0lampon 230 192 120
 mike 190 sleepy pose=loaf
 + x0kittensleep 130 192 92
-でんき> … こわい … | ...I'm scared... | off
-ミケ> … いっしょ 。 | ...Together.
+でんき> … こわい … | ...{こわい I'm scared}... | off
+ミケ> … いっしょ 。 | ...{いっしょ Together}.
 * sound purr
 &= always
 % … おやすみ … | ...Good Night...
@@ -149,7 +149,7 @@ mike 176 sleepy pose=loaf
 * hide l
 * sound switch-off
 + x0lampoff 230 192 120
-でんき> … おやすみ 。 | ...Good night. | off
+でんき> … おやすみ 。 | ...{おやすみ Good night}. | off
 * mark off
 * wait .8
 [platform wide time=night] It's quiet. Then there's a snore. It isn't Mike, and it isn't Nini. Somebody is still on the platform.
@@ -159,7 +159,7 @@ mike 120 shock
 + x0kitten 200 192 92
 ! グー
 * wait .6
-ニニ> … だれ ？ | ...Who's that? | off
+ニニ> … だれ ？ | ...{だれ Who's that}? | off
 * mark snore
 * wait .6
 &= next | おつかれさま | You Worked Hard
@@ -168,7 +168,7 @@ mike 120 shock
 + bench 200 160 110 back
 haru 200 sleepy pose=sit
 mike 70 puzzled
-ミケ> … ハル ？ | ...Haru?
+ミケ> … ハル ？ | ...{ハル Haru}?
 ? よる です 。 でんき が ない です 。 どう です か 。 | くらい | あかるい | あつい
 = blink | くらい is dark. Mike tried it three times. | It's night, and there are no lights. What's it like? | Dark | Bright | Hot
 ^ よる は くらい です 。

@@ -32,14 +32,14 @@ boss 170 happy under=1 wear=apron k=.72 g=168
 + x0noren 170 192 100
 + x0noodles 104 130 80
 mike 44 love
-イノウエ> はい 、 どうぞ 。 | Here you are.
-ミケ> いただきます ！ | Let's eat!
+イノウエ> はい 、 どうぞ 。 | {どうぞ Here you are}.
+ミケ> いただきます ！ | {いただきます Let's eat}!
 * sound slurp
 * wait .7
-?> イノウエ | おいしい ？ | Is it good? | ミケ
-- right | おいしい ！ | Delicious!
-- near | あつい ！ | It's hot! | はい 、 あつい 。 … おいしい ？ | Yes, it's hot. ...Is it good?
-- wrong | いいえ 。 | No. | えっ … | Huh...
+?> イノウエ | おいしい ？ | {おいしい Is it good}? | ミケ
+- right | おいしい ！ | {おいしい Delicious}!
+- near | あつい ！ | {あつい It's hot}! | はい 、 あつい 。 … おいしい ？ | {はい Yes}, {あつい it's hot}. ...{おいしい Is it good}?
+- wrong | いいえ 。 | {いいえ No}. | えっ … | {えっ Huh}...
 mike laugh
 * mark yum
 % おいしい … なに ？ | "Delicious"... What's That?
@@ -52,11 +52,11 @@ boss 190 happy under=1 wear=apron k=.72 g=168
 mimi 306 love
 ponkotsu 58 happy from=left by=slide in=2
 * sound squeak
-ミミ> おいしい ！ | Delicious!
+ミミ> おいしい ！ | {おいしい Delicious}!
 * wait .4
 ponkotsu puzzled lcd=？
 * sound robot-beep
-ポンコツ3号> おいしい … なに ？ | "Delicious"... What's that?
+ポンコツ3号> おいしい … なに ？ | "{おいしい Delicious}"... {なに What's} that?
 mimi plain
 * mark what
 * wait .6
@@ -67,18 +67,18 @@ boss 190 puzzled under=1 wear=apron k=.72 g=168
 + x0noren 190 192 100
 + x0noodles 124 130 80
 ponkotsu 58 plain lcd=…
-イノウエ> どうぞ 。 | Here you are.
+イノウエ> どうぞ 。 | {どうぞ Here you are}.
 * sound scan
 * wait .5
 ponkotsu shock lcd=90
 * sound robot-beep
-ポンコツ3号> … あつい ！ | ...Hot!
+ポンコツ3号> … あつい ！ | ...{あつい Hot}!
 * wait .4
 ponkotsu proud
-?> ポンコツ3号 | おいしい … あつい ？ | "Delicious"... is "hot"? | イノウエ
-- right | いいえ … おいしい 。 | No... It's delicious.
-- near | はい 、 あつい 。 | Yes, it's hot. | おいしい … あつい ？ | "Delicious"... is "hot"?
-- near | りんご です 。 | It's an apple. | りんご ！ ？ エラー ！ … あつい ？ | An APPLE?! Error! ...Is it "hot"?
+?> ポンコツ3号 | おいしい … あつい ？ | "{おいしい Delicious}"... is "{あつい hot}"? | イノウエ
+- right | いいえ … おいしい 。 | {いいえ No}... {おいしい It's delicious}.
+- near | はい 、 あつい 。 | {はい Yes}, {あつい it's hot}. | おいしい … あつい ？ | "{おいしい Delicious}"... is "{あつい hot}"?
+- near | りんご です 。 | {です It's} {りんご an apple}. | りんご ！ ？ エラー ！ … あつい ？ | {りんご An APPLE}?! {エラー Error}! ...Is it "{あつい hot}"?
 ponkotsu puzzled lcd=？
 * wait .5
 &= good | おいしい ！ | Delicious! | おいしい is the best word to know in Japan. Say it with a smile, and the cook will smile, too.
@@ -92,8 +92,8 @@ boss 170 laugh under=1 wear=apron k=.72 g=168
 + x0noodles 234 130 80
 mike 44 laugh point,down
 mimi 298 laugh point,down
-ミケ> おいしい ！ | Delicious!
-ミミ> おいしい ！ | Delicious!
+ミケ> おいしい ！ | {おいしい Delicious}!
+ミミ> おいしい ！ | {おいしい Delicious}!
 &= oops | いいえ ？ | No? | いいえ is a clear "no". Inoue tasted the soup again. Twice. Then Mike asked for more.
 ^ 「 いいえ 」 と 言[い]いました 。 でも 、 ミケ は ぜんぶ 食[た]べました=食べる 。
 [street wide time=night] Inoue looks sadly at an empty bowl. Mike pushes a second one forward, just as empty.
@@ -105,7 +105,7 @@ boss 170 sad under=1 wear=apron k=.72 g=168
 + x0emptybowl 156 130 80
 mike 44 happy
 * wait .6
-ミケ> … おいしい 。 どうぞ ！ | ...Delicious. Here you are!
+ミケ> … おいしい 。 どうぞ ！ | ...{おいしい Delicious}. {どうぞ Here you are}!
 boss laugh
 &= always
 % おいしい … ！ | Delicious...!
@@ -118,13 +118,13 @@ ponkotsu 90 plain lcd=…
 * wait .5
 ponkotsu proud lcd=98
 * wait .4
-ポンコツ3号> … おいしい ！ | ...DELICIOUS!
+ポンコツ3号> … おいしい ！ | ...{おいしい DELICIOUS}!
 * mark kettle
 * wait .6
 [onsen wide time=night] A hot spring. Ponkotsu is standing beside the water, and beeping with joy.
 ponkotsu 100 love lcd=42
 * sound robot-beep
-ポンコツ3号> おいしい ！ ！ | DELICIOUS!! | shout
+ポンコツ3号> おいしい ！ ！ | {おいしい DELICIOUS}!! | shout
 * wait .8
 &= next | つめたい ！ | It's Cold!
 [street wide] A hot day. A dish of red shaved ice stands ready. Ponkotsu stares at it.
@@ -133,7 +133,7 @@ ponkotsu 100 love lcd=42
 + x0noren 190 192 100
 + x0ice 130 130 90
 ponkotsu 58 shock lcd=2
-ポンコツ3号> … おいしい ？ | ...Delicious?
+ポンコツ3号> … おいしい ？ | ...{おいしい Delicious}?
 ? ラーメン を 食[た]べました=食べる 。 とても いい です 。 何[なん] と 言[い]います=言う か 。 | おいしい ！ | だれ ？ | おはよう 。
 = yum | おいしい！ Say it out loud. Cooks love to hear it. | You've eaten some ramen, and it's wonderful. What do you say? | Delicious! | Who? | Good morning.
 ^ 「 おいしい ！ 」 と 言[い]いましょう 。

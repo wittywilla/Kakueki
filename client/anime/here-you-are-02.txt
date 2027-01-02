@@ -35,9 +35,9 @@ kumada offL by=walk in=1.4
 mimi 124 sweat by=run in=.8
 * hide glove
 mimi 124 puzzled down,front hold=x0glove,r
-ミミ> あ ！ すみません ！ | Oh! Excuse me!
+ミミ> あ ！ すみません ！ | {あ Oh}! {すみません Excuse me}!
 * wait .6
-ミミ> すみません ！ ！ | EXCUSE ME!! | shout
+ミミ> すみません ！ ！ | {すみません EXCUSE ME}!! | shout
 mimi offL by=run in=.9
 * sound put-down
 + hat 160 180 70
@@ -46,7 +46,7 @@ mimi offL by=run in=.9
 [street wide cut=wipe] A hat is lying in the street. Haru picks it up, and looks down the road.
 haru 190 puzzled down,front hold=hat,r,70
 haru shock
-ハル> すみません ！ | Excuse me!
+ハル> すみません ！ | {すみません Excuse me}!
 haru offL by=run in=.9
 * sound coin-drop
 + wallet 170 182 70 id=w
@@ -57,7 +57,7 @@ ponkotsu 200 puzzled by=slide in=.5
 ! ピー
 * hide w
 ponkotsu angry down,front hold=wallet,r,60
-ポンコツ3号> すみません ！ ！ ！ | EXCUSE ME!!! | shout
+ポンコツ3号> すみません ！ ！ ！ | {すみません EXCUSE ME}!!! | shout
 ponkotsu offL by=slide in=.7
 % だれ ！ ？ | Who's There?!
 [street wide cut=wipe] Kumada has heard something. Far behind, three people are running and shouting, one after another.
@@ -67,10 +67,10 @@ mimi 180 angry down,front hold=x0glove,r k=.7 g=170
 haru 238 angry down,front hold=hat,r,70 k=.66 g=168
 ponkotsu 300 angry down,front hold=wallet,r,60 k=.62 g=166
 * camera shake
-ミミ> すみません ！ ！ | EXCUSE ME!! | shout
-ハル> すみません ！ ！ | EXCUSE ME!! | shout
+ミミ> すみません ！ ！ | {すみません EXCUSE ME}!! | shout
+ハル> すみません ！ ！ | {すみません EXCUSE ME}!! | shout
 kumada shock
-くまだ> だ 、 だれ ！ ？ | W-who's there?!
+くまだ> だ 、 だれ ！ ？ | {だれ W-who's there}?!
 * sound running
 kumada offL by=run in=.7
 * mark chase
@@ -79,34 +79,34 @@ kumada offL by=run in=.7
 * noise wind
 kumada 80 sweat up,up wear=overcoat
 mimi 240 sweat down,front hold=x0glove,r from=right by=run in=.9
-ミミ> … はあ … はあ … | ...Phew... phew...
-くまだ> … な 、 なに ？ | ...W-what?
-?> くまだ | … なに です か ？ | ...What is it? | ミミ
-- right | すみません 。 これ 、 どうぞ 。 | Excuse me. Here, this is yours.
-- near | ありがとう ！ | Thank you! | ありがとう ？ … なに です か ？ | Thank you? ...What is it?
-- near | りんご です か ？ | Is it an apple? | りんご ？ いいえ … なに です か ？ | An apple? No... what is it?
+ミミ> … はあ … はあ … | ...{はあ Phew}... {はあ#2 phew}...
+くまだ> … な 、 なに ？ | ...{なに W-what}?
+?> くまだ | … なに です か ？ | ...{なに What is it}? | ミミ
+- right | すみません 。 これ 、 どうぞ 。 | {すみません Excuse me}. Here, {これ this} is yours.
+- near | ありがとう ！ | {ありがとう Thank you}! | ありがとう ？ … なに です か ？ | {ありがとう Thank you}? ...{なに What is it}?
+- near | りんご です か ？ | {です+か Is it} {りんご an apple}? | りんご ？ いいえ … なに です か ？ | {りんご An apple}? {いいえ No}... {なに what is it}?
 % あ ！ | Oh!
 [paving wide cut=wipe] Kumada looks at the glove, and then at one bare hand. Haru has arrived with a hat, and Ponkotsu is close behind.
 kumada 46 shock wear=overcoat down,front hold=x0glove,r
 mimi 130 happy
 haru 206 sweat down,front hold=hat,r,70
 ponkotsu 290 happy down,front hold=wallet,r,60 from=right by=slide in=.9
-くまだ> あ … ！ ありがとう ！ | Oh...! Thank you!
+くまだ> あ … ！ ありがとう ！ | {あ Oh}...! {ありがとう Thank you}!
 * sound sparkle
 kumada love
 haru happy
-ハル> ミミ さん 、 これ ！ | Mimi, this is yours!
+ハル> ミミ さん 、 これ ！ | {ミミ Mimi}, {これ this} is yours!
 mimi shock
 * wait .5
-?> ハル | これ 、 どうぞ ！ | Here you are! | ミミ
-- right | あ ！ ありがとう ！ | Oh! Thank you!
-- near | すみません ！ | Excuse me! | はい 。 … これ 、 どうぞ ！ | Yes? ...Here you are!
-- wrong | だれ ！ ？ | Who are you?! | えっ … ハル です … | Huh? ...I'm Haru...
+?> ハル | これ 、 どうぞ ！ | {どうぞ Here you are}! | ミミ
+- right | あ ！ ありがとう ！ | {あ Oh}! {ありがとう Thank you}!
+- near | すみません ！ | {すみません Excuse me}! | はい 。 … これ 、 どうぞ ！ | {はい Yes}? ...{どうぞ Here you are}!
+- wrong | だれ ！ ？ | {だれ Who are you}?! | えっ … ハル です … | {えっ Huh}? ...{です I'm} {ハル Haru}...
 &= before
 [park wide time=evening] The evening before. Maimai has come too late for the apple, and plants the last seed.
 + x0mound 220 192 90
 maimai 130 plain
-マイマイ> … どうぞ 。 | ...Here you are.
+マイマイ> … どうぞ 。 | ...{どうぞ Here you are}.
 * wait .6
 &= good | ありがとう ！ ありがとう ！ | Thank You! Thank You! | すみません calls somebody you don't know: "excuse me!" It can also mean "sorry", and even "thank you".
 ^ 「 すみません ！ 」 知[し]らない 人[ひと] を 呼[よ]ぶ とき の 言葉[ことば] です 。
@@ -115,19 +115,19 @@ kumada 46 happy wear=overcoat down,front hold=x0glove,r
 mimi 128 laugh down,front hold=hat,r,70
 haru 206 shock belly,down
 ponkotsu 290 happy down,front hold=wallet,r,60 lcd=どうぞ
-ハル> あ ！ | Oh!
-ポンコツ3号> すみません 。 どうぞ 。 | Excuse me. Here you are.
+ハル> あ ！ | {あ Oh}!
+ポンコツ3号> すみません 。 どうぞ 。 | {すみません Excuse me}. {どうぞ Here you are}.
 haru love
-ハル> ありがとう ！ | Thank you!
+ハル> ありがとう ！ | {ありがとう Thank you}!
 &= oops | だれ ！ ？ | Who Are You?! | だれ is "who". It's a strange thing to say to a friend who has run all this way with your hat. ありがとう would be nice.
 ^ 「 だれ ！ ？ 」 … ハル は 、 悲[かな]しい です 。 「 ありがとう 」 と 言[い]いましょう=言う 。
 [paving wide] Haru puts on Mimi's sun hat and gives a small, sad wave. Mimi looks closer, and jumps.
 haru 200 sad wave,down hat=sun
 mimi 100 puzzled
-ハル> ハル です … ハル … | I'm Haru... Haru...
+ハル> ハル です … ハル … | {です I'm} {ハル Haru}... {ハル#2 Haru}...
 * wait .5
 mimi shock
-ミミ> ハル さん ！ すみません ！ | Haru! I'm so sorry!
+ミミ> ハル さん ！ すみません ！ | {ハル Haru}! {すみません I'm so sorry}!
 haru laugh
 &= always
 % … すみません … | ...Excuse Me...
@@ -153,7 +153,7 @@ maimai love
 mimi 110 angry cross,cross face=-1
 haru 230 angry cross,cross face=1
 * wait .5
-ミミ> ふん ！ | Hmph!
+ミミ> ふん ！ | {ふん Hmph}!
 ? 知[し]らない 人[ひと] を 呼[よ]びます=呼ぶ 。 何[なん] と 言[い]います=言う か 。 | すみません ！ | だれ ？ | おやすみ ！
 = glove | Mimi didn't know Kumada's name, so it was すみません！ "Excuse me!" | You want to call to somebody you don't know. What do you say? | Excuse me! | Who? | Good night!
 ^ 名前[なまえ] が わかりません 。 「 すみません ！ 」 と 言[い]います 。

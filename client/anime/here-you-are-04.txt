@@ -26,7 +26,7 @@
 * noise birds
 + x0sprout 170 192 90
 haru 84 happy down,hold hold=x0can,r
-ハル> みず 、 どうぞ 。 | Have some water. | whisper
+ハル> みず 、 どうぞ 。 | {どうぞ Have} {みず some water}. | whisper
 * sound pour
 * wait .4
 haru offL by=run in=.8
@@ -34,7 +34,7 @@ haru offL by=run in=.8
 + x0sprout 170 192 90
 + x0flood 170 196 30
 mimi 84 happy down,hold hold=x0can,r
-ミミ> みず 、 どうぞ 。 | Have some water. | whisper
+ミミ> みず 、 どうぞ 。 | {どうぞ Have} {みず some water}. | whisper
 * sound pour
 * wait .4
 mimi offL by=run in=.8
@@ -43,10 +43,10 @@ mimi offL by=run in=.8
 + x0flood 170 197 65
 penda 84 happy down,hold hold=x0can,r
 ponkotsu 282 happy hold,down hold=x0can,l
-ペン田> みず 、 どうぞ 。 | Have some water. | whisper
+ペン田> みず 、 どうぞ 。 | {どうぞ Have} {みず some water}. | whisper
 * sound splash
 ponkotsu proud
-ポンコツ3号> みず 、 どうぞ ！ ！ | HAVE SOME WATER!! | shout
+ポンコツ3号> みず 、 どうぞ ！ ！ | {どうぞ HAVE} {みず SOME WATER}!! | shout
 penda shock
 * mark puddle
 * wait .5
@@ -62,11 +62,11 @@ haru shock
 mimi sweat
 penda plain
 * sound record-scratch
-ハル> えっ ！ ？ | Huh?!
-?> ハル | ミミ さん 、 それ 、 なに ？ | Mimi, what's that? | ミミ
-- right | … みず です 。 | ...It's water.
-- near | … りんご です 。 | ...It's an apple. | りんご ？ … それ 、 なに ？ | An apple? ...What's that?
-- near | … ありがとう 。 | ...Thank you. | ありがとう ？ … それ 、 なに ？ | Thank you? ...What's that?
+ハル> えっ ！ ？ | {えっ Huh}?!
+?> ハル | ミミ さん 、 それ 、 なに ？ | {ミミ Mimi}, {なに what's} {それ that}? | ミミ
+- right | … みず です 。 | ...{です It's} {みず water}.
+- near | … りんご です 。 | ...{です It's} {りんご an apple}. | りんご ？ … それ 、 なに ？ | {りんご An apple}? ...{なに What's} {それ that}?
+- near | … ありがとう 。 | ...{ありがとう Thank you}. | ありがとう ？ … それ 、 なに ？ | {ありがとう Thank you}? ...{なに What's} {それ that}?
 haru laugh
 mimi laugh
 [park wide time=dawn] The plant. Only its two leaves are still above the water.
@@ -75,23 +75,23 @@ mimi laugh
 * sound water-drops
 * mark flood
 * wait 1
-ミミ> ごめんなさい ！ ！ | I'M SORRY!! | off
-ハル> ごめんなさい ！ | I'm sorry! | off
-ポンコツ3号> エラー ！ エラー ！ | Error! Error! | off
+ミミ> ごめんなさい ！ ！ | {ごめんなさい I'M SORRY}!! | off
+ハル> ごめんなさい ！ | {ごめんなさい I'm sorry}! | off
+ポンコツ3号> エラー ！ エラー ！ | {エラー Error}! {エラー#2 Error}! | off
 % はる 、 はる 、 はる | Spring, Spring, Spring
 [park wide weather=snow cut=fade] Winter. Snow is falling. The little plant stands under a small yellow umbrella.
 * noise wind
 + x0winterpark 170 192 100 back
 + x0sprouthat 150 192 110
 maimai 60 happy
-マイマイ> … どうぞ 。 | ...Here you are.
+マイマイ> … どうぞ 。 | ...{どうぞ Here you are}.
 * wait .8
 [park wide weather=petals cut=fade] Spring, and then another spring. The plant is a thin young tree now.
 * noise birds
 + x0sapling 190 192 110
 haru 70 happy
 mimi 286 happy
-ハル> みず 、 どうぞ 。 | Have some water.
+ハル> みず 、 どうぞ 。 | {どうぞ Have} {みず some water}.
 * wait .6
 [park wide cut=fade] Many springs later. The tree is tall and wide. One red apple is hanging on it. Everybody is looking up.
 + x0appletreeone 170 192 110 back
@@ -102,10 +102,10 @@ ponkotsu 292 love lcd=りんご
 * sound sparkle
 * mark tree
 * wait .8
-ハル> どうぞ ！ | You have it!
-ミミ> どうぞ ！ | You have it!
-ペン田> どうぞ ！ | You have it!
-ポンコツ3号> どうぞ ！ | You have it!
+ハル> どうぞ ！ | {どうぞ You have it}!
+ミミ> どうぞ ！ | {どうぞ You have it}!
+ペン田> どうぞ ！ | {どうぞ You have it}!
+ポンコツ3号> どうぞ ！ | {どうぞ You have it}!
 * wait .5
 [park wide] Nobody takes the apple. Then it lets go of the tree, all by itself. Maimai has just arrived, right underneath.
 + x0appletree 210 192 110 back
@@ -118,16 +118,16 @@ maimai shock
 mimi 300 love
 * mark fall
 * wait .7
-?> ミミ | マイマイ さん 、 りんご 、 どうぞ ！ | Maimai, the apple's for you! | マイマイ
-- right | … ありがとう ！ | ...Thank you!
-- near | … なに ？ | ...What? | りんご です ！ どうぞ ！ | It's an apple! Here you are!
-- wrong | … いいえ 、 どうぞ 。 | ...No, you have it. | えっ … | Huh...
+?> ミミ | マイマイ さん 、 りんご 、 どうぞ ！ | {マイマイ Maimai}, the apple's {どうぞ for you}! | マイマイ
+- right | … ありがとう ！ | ...{ありがとう Thank you}!
+- near | … なに ？ | ...{なに What}? | りんご です ！ どうぞ ！ | {です It's} {りんご an apple}! {どうぞ Here you are}!
+- wrong | … いいえ 、 どうぞ 。 | ...{いいえ No}, {どうぞ you have it}. | えっ … | {えっ Huh}...
 &= before
 [park wide time=evening] A while ago. Maimai brings water to a plant with two dry leaves.
 + x0sproutdry 230 192 90
 maimai 120 happy
 + x0can 176 192 80
-マイマイ> みず 、 どうぞ 。 | Have some water.
+マイマイ> みず 、 どうぞ 。 | {どうぞ Have} {みず some water}.
 * sound water-drops
 * wait .5
 &= good | … ありがとう ！ | ...Thank You! | どうぞ, ありがとう, and then どういたしまして: "here you are", "thank you", "you're welcome". Now you have all three.
@@ -141,7 +141,7 @@ mimi 232 laugh
 ponkotsu 292 laugh up,up
 * sound munch
 * wait .6
-マイマイ> … りんご … ！ | ...An apple...!
+マイマイ> … りんご … ！ | ...{りんご An apple}...!
 * sound applause
 &= oops | いいえ 、 どうぞ … | No, You Have It... | "No, you have it" is polite, but it went on until winter. In the end, somebody has to say ありがとう.
 ^ 「 いいえ 、 どうぞ 。 」 … また 、 冬[ふゆ] に なりました 。
@@ -152,8 +152,8 @@ ponkotsu 292 laugh up,up
 maimai 70 sweat
 mimi 226 sweat point,down
 haru 300 sweat
-マイマイ> … いいえ 、 どうぞ … | ...No, you have it...
-ミミ> いいえ 、 どうぞ … | No, you have it...
+マイマイ> … いいえ 、 どうぞ … | ...{いいえ No}, {どうぞ you have it}...
+ミミ> いいえ 、 どうぞ … | {いいえ No}, {どうぞ you have it}...
 * wait .5
 ハル> … みんな 、 どうぞ 。 | ...Let's share it.
 mimi love
@@ -167,18 +167,18 @@ maimai 64 plain
 haru 142 happy
 mimi 200 happy
 penda 280 happy
-ミミ> マイマイ さん 、 ありがとう ！ | Thank you, Maimai!
-ハル> ありがとう ！ | Thank you!
+ミミ> マイマイ さん 、 ありがとう ！ | {ありがとう Thank you}, {マイマイ Maimai}!
+ハル> ありがとう ！ | {ありがとう Thank you}!
 * wait .6
 haru puzzled
 * sound clock-tick
 * wait .7
 maimai proud
-マイマイ> どういたしまして ！ | You're welcome!
+マイマイ> どういたしまして ！ | {どういたしまして You're welcome}!
 * mark quick
 mimi shock
 haru shock
-ハル> … はやい ！ ？ | ...That was QUICK?!
+ハル> … はやい ！ ？ | ...{はやい That was QUICK}?!
 * react maimai laugh
 [park wide time=dawn] The next morning. There are five little heaps of earth in a row, and a watering can with a bow on it.
 * noise birds
@@ -189,14 +189,14 @@ haru shock
 + x0mound 280 192 90
 + x0canbow 310 150 90
 * wait .6
-マイマイ> … みず 、 どうぞ 。 | ...Have some water. | off
+マイマイ> … みず 、 どうぞ 。 | ...{どうぞ Have} {みず some water}. | off
 * wait .8
 &= next | なにいろ ？ | What Color Is It?
 [paving wide] A red wall, or nearly. One round eye opens in the middle of it.
 + x0wallred 170 192 100
 + x0wallredeyes 170 192 100
 * wait .5
-box> あか ？ | Red?
+box> あか ？ | {あか Red}?
 ? 「 ありがとう ！ 」 … 何[なん] と 言[い]います=言う か 。 | どういたしまして 。 | ごめんなさい 。 | すみません ！
 = quick | For once, Maimai was quick! どういたしまして, "you're welcome". | "Thank you!" What do you say back? | You're welcome. | I'm sorry. | Excuse me!
 ^ 「 ありがとう 」 の あと は 、 「 どういたしまして 」 です 。

@@ -34,28 +34,28 @@
 + x0duckb 182 186 80
 + x0duck 234 184 80
 mike 304 happy
-ミケ> とり ！ | Birds!
+ミケ> とり ！ | {とり Birds}!
 mike proud
 * sound pop
-ミケ> いち 、 に 、 さん … | One, two, three...
+ミケ> いち 、 に 、 さん … | {いち One}, {に two}, {さん three}...
 * sound pop
-ミケ> … よん 、 ご ！ | ...four, five!
+ミケ> … よん 、 ご ！ | ...{よん four}, {ご five}!
 * sound sparkle
 * mark ducks
 * wait .5
 [park wide cut=wipe] Haru comes along with some bread, and looks around. Mike holds their head high.
 mike 60 proud
 haru 250 happy down,front hold=bread,r from=right by=walk in=1.5
-ハル> とり ！ いくつ ？ | Birds! How many?
-ミケ> ご ！ | Five!
+ハル> とり ！ いくつ ？ | {とり Birds}! {いくつ How many}?
+ミケ> ご ！ | {ご Five}!
 haru puzzled
-ハル> … ご ？ | ...Five?
+ハル> … ご ？ | ...{ご Five}?
 haru plain
 * wait .4
-ハル> ろく です 。 | It's six.
+ハル> ろく です 。 | {です It's} {ろく six}.
 * sound record-scratch
 mike shock
-ミケ> ろく ！ ？ | SIX?!
+ミケ> ろく ！ ？ | {ろく SIX}?!
 % ご ！ ろく ！ | Five! Six!
 [park wide cut=wipe] The ducks again. There's one more at the end of the row now. It has ears, and its beak is on crooked.
 + x0duck 26 184 80
@@ -66,22 +66,22 @@ mike shock
 + x0kittenduck 300 190 76
 * mark six
 * wait 1.2
-ミケ> いち 、 に 、 さん … | One, two, three... | off
-ミケ> よん 、 ご … | Four, five... | off
+ミケ> いち 、 に 、 さん … | {いち One}, {に two}, {さん three}... | off
+ミケ> よん 、 ご … | {よん Four}, {ご five}... | off
 * wait .6
-ミケ> … ろく ？ | ...Six? | off
+ミケ> … ろく ？ | ...{ろく Six}? | off
 [park wide] Mike and Haru stare at the row. The sixth duck stares back.
 + x0kittenduck 300 190 80
 mike 60 puzzled
 + x0duck 206 184 80
 + x0duckb 252 186 80
 haru 140 puzzled down,front hold=bread,r
-?> ハル | いくつ ？ | How many? | ミケ
-- right | … ろく 。 | ...Six.
-- near | ご ！ | Five! | ご ？ … いち 、 に 、 さん 、 よん 、 ご … いくつ ？ | Five? ...One, two, three, four, five... How many?
-- near | に ！ | Two! | に ？ … いち 、 に 、 さん 、 よん 、 ご … いくつ ？ | Two? ...One, two, three, four, five... How many?
+?> ハル | いくつ ？ | {いくつ How many}? | ミケ
+- right | … ろく 。 | ...{ろく Six}.
+- near | ご ！ | {ご Five}! | ご ？ … いち 、 に 、 さん 、 よん 、 ご … いくつ ？ | {ご Five}? ...{いち One}, {に two}, {さん three}, {よん four}, {ご#2 five}... {いくつ How many}?
+- near | に ！ | {に Two}! | に ？ … いち 、 に 、 さん 、 よん 、 ご … いくつ ？ | {に Two}? ...{いち One}, {に#2 two}, {さん three}, {よん four}, {ご five}... {いくつ How many}?
 haru proud
-ハル> はい 、 ろく ！ | Yes, six!
+ハル> はい 、 ろく ！ | {はい Yes}, {ろく six}!
 mike sad
 * wait .5
 % これ 、 とり ？ | Is This a Bird?
@@ -92,11 +92,11 @@ mike sad
 + x0kittenduck 70 190 80 id=cat
 * sound whistle
 * move e 400 184 in=1.2
-ミケ> いち … | One... | off
+ミケ> いち … | {いち One}... | off
 * move d 400 186 in=1.4
-ミケ> に … | Two... | off
+ミケ> に … | {に Two}... | off
 * move c 400 184 in=1.6
-ミケ> さん 、 よん 、 ご … | Three, four, five... | off
+ミケ> さん 、 よん 、 ご … | {さん Three}, {よん four}, {ご five}... | off
 * wait 1
 * move cat 86 190 in=.5
 * sound cat-meow
@@ -106,10 +106,10 @@ mike sad
 haru 200 puzzled down,front hold=bread,r
 mike 290 puzzled
 * wait .6
-?> ハル | これ 、 とり です か ？ | Is this a bird? | ミケ
-- right | いいえ 、 ねこ です ！ | No, it's a cat!
-- near | いいえ 、 ご です ！ | No, it's five! | ご ？ … これ 、 とり です か ？ | Five? ...Is this a bird?
-- wrong | はい 、 とり です ！ | Yes, it's a bird! | とり … はい 。 | A bird... All right.
+?> ハル | これ 、 とり です か ？ | {です+か Is} {これ this} {とり a bird}? | ミケ
+- right | いいえ 、 ねこ です ！ | {いいえ No}, {です it's} {ねこ a cat}!
+- near | いいえ 、 ご です ！ | {いいえ No}, {です it's} {ご five}! | ご ？ … これ 、 とり です か ？ | {ご Five}? ...{です+か Is} {これ this} {とり a bird}?
+- wrong | はい 、 とり です ！ | {はい Yes}, {です it's} {とり a bird}! | とり … はい 。 | {とり A bird}... {はい All right}.
 &= before
 [kitchen wide] Yesterday. Mike counts the fish on the low table: one, two... and a kitten on a plate.
 + lowtable 120 190 150
@@ -117,7 +117,7 @@ mike 290 puzzled
 + x0fishplate 120 155 90
 + x0fishplate 176 155 90
 mike 246 shock
-ミケ> いち 、 に 、 ねこ ！ ？ | One, two, CAT?!
+ミケ> いち 、 に 、 ねこ ！ ？ | {いち One}, {に two}, {ねこ CAT}?!
 * wait .4
 &= good | いいえ 、 ねこ です ！ | No, It's a Cat! | Four, five, six is よん, ご, ろく. There really were five とり, birds. Mike was right, and so was Haru, nearly.
 ^ とり は ご 、 ねこ は いち 。 二人[ふたり] とも 、 正[ただ]しい です 。
@@ -127,8 +127,8 @@ mike 246 shock
 + bread 140 182 34
 haru 200 laugh
 mike 290 proud
-ハル> ねこ ！ | It's a cat!
-ミケ> とり は 、 ご ！ | The birds make five!
+ハル> ねこ ！ | It's {ねこ a cat}!
+ミケ> とり は 、 ご ！ | {とり The birds} make {ご five}!
 * sound munch
 &= oops | がー ！ | Quack! | いいえ is "no". The kitten heard とり, "bird", and did its very best.
 ^ 「 とり です 」 と 言[い]いました 。 だから 、 ねこ は がんばりました 。
@@ -136,14 +136,14 @@ mike 290 proud
 + x0kittenduck 96 190 90
 haru 200 happy down,front hold=bread,r
 mike 290 puzzled
-ハル> とり さん 、 どうぞ 。 | Here you are, birdie.
+ハル> とり さん 、 どうぞ 。 | {どうぞ Here you are}, {とり birdie}.
 * wait .5
 * sound char-puzzled
 ! ガー ？
 * wait .5
 mike shock
 haru shock
-ハル> … ねこ ？ | ...A cat?
+ハル> … ねこ ？ | ...{ねこ A cat}?
 &= always
 % … どうぞ 。 | ...Here You Are.
 [street wide weather=rain time=evening cut=iris] Evening, and it's raining. Mike walks home under an umbrella. Something small is hiding behind the box at the side of the street.
@@ -151,25 +151,25 @@ haru shock
 + x0kittenpeek 70 152 80
 + x0crate 70 192 90
 mike 240 plain hold=umbrella,r
-ミケ> いち 、 に … | One, two...
+ミケ> いち 、 に … | {いち One}, {に two}...
 * wait .5
 mike puzzled face=-1
 * sound cat-meow
 * wait .8
 mike happy
-ミケ> … こんばんは 。 | ...Good evening.
+ミケ> … こんばんは 。 | ...{こんばんは Good evening}.
 * wait .6
 [street wide weather=rain time=evening] Nobody else is here now. The umbrella is standing open, with the kitten sitting dry underneath it.
 + x0kitten 120 192 76
 + umbrella 136 140 120
 * mark umbrella
-ミケ> どうぞ ！ | Here you are! | off
+ミケ> どうぞ ！ | {どうぞ Here you are}! | off
 * wait 1
 &= next | なな 、 はち 、 きゅう 、 じゅう | Seven, Eight, Nine, Ten
 [park wide] Mike stands by a tree with both eyes shut, counting out loud.
 + tree 60 100 90 back
 mike 110 sleepy
-ミケ> … はち 、 きゅう 、 じゅう ！ | ...eight, nine, ten!
+ミケ> … はち 、 きゅう 、 じゅう ！ | ...{はち eight}, {きゅう nine}, {じゅう ten}!
 ? 「 よん 、 ご … 」 つぎ は なに です か 。 | ろく | さん | いち
 = six | よん, ご, ろく: four, five, six. Six was the one with the crooked beak. | "Four, five..." What comes next? | Six | Three | One
 ^ いち 、 に 、 さん 、 よん 、 ご 、 ろく 。

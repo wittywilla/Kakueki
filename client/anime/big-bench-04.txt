@@ -39,23 +39,23 @@
 + x0elephantsit 170 142 74
 + x0smallbench 36 192 80 back
 + x0mouse 36 180 70
-ゾウ> … ひくい ？ | ...Is it low down there? | off
+ゾウ> … ひくい ？ | ...{ひくい Is it low} down there? | off
 * wait .4
-ネズミ> たかい ！ ？ | Is it HIGH up there?! | off
+ネズミ> たかい ！ ？ | Is it {たかい HIGH} up there?! | off
 * mark apart
 * wait .6
 [mountain wide time=evening] The elephant points at the red sky with its trunk. The mouse jumps, but there's a whole bench in the way.
 + x0bigbench 200 192 100 back
 + x0elephantsit 170 142 74
 + x0mouse 36 192 70 id=m
-ゾウ> きれい ！ | It's beautiful! | off
+ゾウ> きれい ！ | {きれい It's beautiful}! | off
 * sound boing
 * move m 36 166 in=.3
 * move m 36 192 in=.3
-?> ゾウ | うみ 、 きれい ？ | Is the sea beautiful? | ネズミ | off
-- right | … ひくい ！ | ...I'm too low!
-- wrong | きれい ！ | It's beautiful! | … ほんとう ？ | ...Really?
-- near | ちかい ！ | It's near! | ちかい ？ … いいえ 、 とおい 。 | Near? ...No, it's far.
+?> ゾウ | うみ 、 きれい ？ | Is {うみ the sea} {きれい beautiful}? | ネズミ | off
+- right | … ひくい ！ | ...{ひくい I'm too low}!
+- wrong | きれい ！ | {きれい It's beautiful}! | … ほんとう ？ | ...{ほんとう Really}?
+- near | ちかい ！ | {ちかい It's near}! | ちかい ？ … いいえ 、 とおい 。 | {ちかい Near}? ...{いいえ No}, {とおい it's far}.
 * wait .4
 % ！ | !
 [mountain wide time=night cut=wipe] Night. The elephant is asleep. The mouse looks at the big bench, then at the little one, then at the big one again.
@@ -77,9 +77,9 @@
 + x0cloth 240 142 90
 + x0mouse 190 142 70
 + x0elephant 20 192 70
-ゾウ> … なに ？ | ...What is it? | off
+ゾウ> … なに ？ | ...{なに What is it}? | off
 * wait .5
-ネズミ> どうぞ ！ | Here you are! | off
+ネズミ> どうぞ ！ | {どうぞ Here you are}! | off
 * mark cloth
 * wait .3
 % おなじ ！ | The Same!
@@ -97,10 +97,10 @@
 + x0smallbench 222 138 100
 + x0mouse 222 122 80
 * wait .7
-?> ネズミ | ベンチ 、 いい ？ | Is the bench good? | ゾウ | off
-- right | いい ！ おなじ ！ | It's good! We're the same!
-- near | たかい ！ | It's high! | はい 、 たかい ！ … いい ？ | Yes, it's high! ...Is it good?
-- near | ちいさい 。 | It's small. | はい 、 ちいさい 。 … いい ？ | Yes, it's small. ...Is it good?
+?> ネズミ | ベンチ 、 いい ？ | Is {ベンチ the bench} {いい good}? | ゾウ | off
+- right | いい ！ おなじ ！ | {いい It's good}! {おなじ We're the same}!
+- near | たかい ！ | {たかい It's high}! | はい 、 たかい ！ … いい ？ | {はい Yes}, {たかい it's high}! ...{いい Is it good}?
+- near | ちいさい 。 | {ちいさい It's small}. | はい 、 ちいさい 。 … いい ？ | {はい Yes}, {ちいさい it's small}. ...{いい Is it good}?
 &= before
 [mountain wide] A few days ago. The elephant's bench was gigantic. The mouse jumped, and jumped.
 + x0bigbench 190 192 110 back
@@ -108,7 +108,7 @@
 * sound boing
 * move m 190 160 in=.3
 * move m 190 192 in=.3
-ネズミ> たかい … | It's high... | off
+ネズミ> たかい … | {たかい It's high}... | off
 * wait .4
 &= good | おなじ ！ | The Same! | おなじ means "the same". An elephant and a mouse aren't the same at all. But the view is.
 ^ ゾウ と ネズミ 。 おおきさ は ちがいます 。 でも 、 うみ は おなじ です 。
@@ -119,8 +119,8 @@
 + x0smallbench 222 138 100
 + x0mouseglad 222 122 80
 * light day
-ネズミ> うみ ！ | The sea! | off
-ゾウ> … きれい 。 | ...Beautiful. | off
+ネズミ> うみ ！ | {うみ The sea}! | off
+ゾウ> … きれい 。 | ...{きれい Beautiful}. | off
 * sound sparkle
 &= oops | ほんとう ？ | Really? | The mouse said "beautiful" just to be nice. So the elephant lifted it up to have a real look.
 ^ 「 きれい ！ 」 … でも 、 ネズミ は 見[み]えません でした 。
@@ -129,7 +129,7 @@
 + x0elephantglad 130 192 104
 + x0mouse 222 60 66
 * wait .7
-ネズミ> … きれい … ！ | ...Beautiful...! | off
+ネズミ> … きれい … ！ | ...{きれい Beautiful}...! | off
 * sound sparkle
 &= always
 % ここ 、 いい ？ | Is It All Right Here?
@@ -141,7 +141,7 @@
 + x0mousesleep 222 122 80
 * sound char-sleepy
 * wait .6
-キリン> … すみません 。 | ...Excuse me. | off
+キリン> … すみません 。 | ...{すみません Excuse me}. | off
 * wait .4
 [mountain wide] Four very long, spotted legs are standing next to the bench. The rest is too high up to see.
 + x0bigbench 130 192 100 back
@@ -149,17 +149,17 @@
 + x0smallbench 180 142 90
 + x0mouse 180 128 72
 + x0giraffelegs 290 192 100
-キリン> ここ 、 いい ？ | Is it all right here? | off
+キリン> ここ 、 いい ？ | {いい Is it all right} {ここ here}? | off
 * mark legs
 * wait .5
-ネズミ> … た 、 たかい ！ ！ | ...T-TALL!! | off
+ネズミ> … た 、 たかい ！ ！ | ...{たかい T-TALL}!! | off
 * wait .5
 &= next | どこ ？ | Where Is It?
 [room wide] A room with a lot of things in it. Somebody is looking under the table, with glasses on top of their head.
 + lowtable 200 192 120
 boss 96 puzzled pose=kneel specs=up feet=slippers
 * wait .5
-box> どこ ？ | Where?
+box> どこ ？ | {どこ Where}?
 ? 「 たかい 」 の はんたい は 、 なに です か 。 | ひくい | おもい | ながい
 = apart | たかい is high or tall, and ひくい is low. | What's the opposite of "high"? | Low | Heavy | Long
 ^ 「 ひくい 」 です 。

@@ -19,21 +19,21 @@
 * sound doorbell
 jii 262 plain wear=overcoat hat=flat from=right by=walk in=1.8
 * wait .6
-オオキ> こんにちは 。 | Hello.
+オオキ> こんにちは 。 | {こんにちは Hello}.
 * wait .8
-ユウ> はい ！ | Yes! | off
+ユウ> はい ！ | {はい Yes}! | off
 jii shock
 * wait .5
 jii puzzled
-オオキ> … こんにちは ？ | ...Hello?
+オオキ> … こんにちは ？ | ...{こんにちは Hello}?
 * sound pop
 kid 92 happy k=.85 g=143
-ユウ> はい ！ こんにちは ！ | Yes! Hello!
+ユウ> はい ！ こんにちは ！ | {はい Yes}! {こんにちは Hello}!
 * react jii surprised
-?> オオキ | … みせ です か ？ | ...Is this a shop? | ユウ
-- right | はい ！ みせ です ！ | Yes! It's a shop!
-- near | いいえ ！ | No! | いいえ ？ … みせ です か ？ | No? ...Is this a shop?
-- near | ありがとう ！ | Thank you! | ありがとう ？ … みせ です か ？ | Thank you? ...Is this a shop?
+?> オオキ | … みせ です か ？ | ...{です+か Is this} {みせ a shop}? | ユウ
+- right | はい ！ みせ です ！ | {はい Yes}! {です It's} {みせ a shop}!
+- near | いいえ ！ | {いいえ No}! | いいえ ？ … みせ です か ？ | {いいえ No}? ...{です+か Is this} {みせ a shop}?
+- near | ありがとう ！ | {ありがとう Thank you}! | ありがとう ？ … みせ です か ？ | {ありがとう Thank you}? ...{です+か Is this} {みせ a shop}?
 kid proud
 jii plain
 % いいえ 。 | No.
@@ -43,24 +43,24 @@ kid 92 happy k=.85 g=143
 jii 262 plain wear=overcoat hat=flat
 * sound put-down
 + x0mikan 164 87 110 id=mikan
-ユウ> これ ？ | This?
+ユウ> これ ？ | {これ This}?
 * wait .8
-オオキ> いいえ 。 | No.
+オオキ> いいえ 。 | {いいえ No}.
 kid puzzled
 * wait .4
 * hide mikan
 kid happy
 * sound kettle
 + kettle 160 62 80 id=kettle
-ユウ> これ ？ | This?
+ユウ> これ ？ | {これ This}?
 * wait .5
-オオキ> いいえ 。 | No.
+オオキ> いいえ 。 | {いいえ No}.
 kid sweat
 * hide kettle
 * sound boing
 + daruma 164 70 90 id=daruma
-ユウ> これ ！ ？ | This?!
-オオキ> いいえ 。 | No.
+ユウ> これ ！ ？ | {これ This}?!
+オオキ> いいえ 。 | {いいえ No}.
 * hide daruma
 [shop wide cut=wipe] The counter is covered with things: a rocket, a little tree and a snowman. Yu is out of breath.
 + x0counter 112 192 100
@@ -71,26 +71,26 @@ kid sweat
 kid 92 sweat k=.85 g=143
 jii 272 angry cross,cross wear=overcoat hat=flat
 * wait .6
-ユウ> これ ？ これ ？ これ ！ ？ | This? This? THIS?! | shout
+ユウ> これ ？ これ ？ これ ！ ？ | {これ This}? {これ#2 This}? {これ#3 THIS}?! | shout
 * sound clock-tick
 * wait 1
-オオキ> いいえ 。 いいえ 。 いいえ 。 | No. No. No.
+オオキ> いいえ 。 いいえ 。 いいえ 。 | {いいえ No}. {いいえ#2 No}. {いいえ#3 No}.
 kid cry
 * camera in to=kid zoom=1.6 in=.8
-ユウ> いいえ … | No...
+ユウ> いいえ … | {いいえ No}...
 * wait .6
 % これ ください 。 | This, Please.
 [shop wide] The old man leans over the counter and points down. He's pointing at something behind it.
 + x0counter 112 192 100
 kid 92 plain k=.85 g=143
 jii 240 plain point,down wear=overcoat hat=flat
-オオキ> … これ 。 | ...This.
+オオキ> … これ 。 | ...{これ This}.
 kid puzzled
-ユウ> これ ？ | This?
-オオキ> はい 。 | Yes.
+ユウ> これ ？ | {これ This}?
+オオキ> はい 。 | {はい Yes}.
 * sound sparkle
 kid shock
-ユウ> はい ！ ？ | YES?!
+ユウ> はい ！ ？ | {はい YES}?!
 [shop wide cut=wipe] The other side of the counter. Yu is standing on a wooden box. Without it, Yu would be very small indeed.
 + x0counterback 140 192 100 back
 + x0crate 200 192 112 back
@@ -100,17 +100,17 @@ kid 200 shock k=.85 g=143
 * mark box
 * wait 1
 kid puzzled
-?> オオキ | はこ 、 ください 。 | The box, please. | ユウ
-- right | はい 、 どうぞ ！ | Yes, here you are!
-- near | これ ？ みかん です か ？ | This? The orange? | いいえ 。 はこ です 。 | No. The box.
-- wrong | いいえ ！ | No! | … いいえ ？ | ...No?
+?> オオキ | はこ 、 ください 。 | {はこ The box}, {ください please}. | ユウ
+- right | はい 、 どうぞ ！ | {はい Yes}, {どうぞ here you are}!
+- near | これ ？ みかん です か ？ | {これ This}? {みかん The orange}? | いいえ 。 はこ です 。 | {いいえ No}. {はこ The box}.
+- wrong | いいえ ！ | {いいえ No}! | … いいえ ？ | ...{いいえ No}?
 &= good | はい 、 どうぞ ！ | Yes, Here You Are! | はい is "yes" and いいえ is "no". Point at something and say これ: that's "this". Add ください, and it's yours.
 ^ 「 はい 、 どうぞ ！ 」 はじめて 、 「 はい 」 です 。
 [shop wide] The old man holds the wooden box. Yu jumps for joy, then sinks down behind the counter.
 + x0counter 112 192 100
 jii 262 plain hold,hold hold=x0crate,both,80 wear=overcoat hat=flat
 kid 92 laugh up,up k=.85 g=143
-ユウ> ありがとう ！ | Thank you!
+ユウ> ありがとう ！ | {ありがとう Thank you}!
 * wait .5
 * sound slide-down
 kid shock down,down g=189
@@ -122,9 +122,9 @@ kid shock down,down g=189
 + x0counter 112 192 100
 jii 250 angry wear=overcoat hat=flat
 kid 92 angry k=.85 g=143
-ユウ> いいえ ！ | No!
-オオキ> いいえ 。 | No.
-ユウ> いいえ ！ ！ ！ | NO!!! | shout
+ユウ> いいえ ！ | {いいえ No}!
+オオキ> いいえ 。 | {いいえ No}.
+ユウ> いいえ ！ ！ ！ | {いいえ NO}!!! | shout
 * sound crash
 * camera shake
 kid shock g=189
@@ -132,8 +132,8 @@ kid shock g=189
 jii shock
 * wait .6
 jii plain
-オオキ> … これ 、 ください 。 | ...This, please.
-ユウ> … はい 。 | ...Yes. | off
+オオキ> … これ 、 ください 。 | ...{これ This}, {ください please}.
+ユウ> … はい 。 | ...{はい Yes}. | off
 &= always
 % … はい ？ | ...Yes?
 [shop wide time=evening cut=iris] Evening. Grandma comes in with a basket. There's nobody behind the counter, or so it seems.
@@ -141,14 +141,14 @@ jii plain
 + x0counter 112 192 100
 * sound doorbell
 gran 256 happy down,hold hold=basket,r from=right by=walk in=1.8
-おばあさん> こんにちは 。 | Hello.
+おばあさん> こんにちは 。 | {こんにちは Hello}.
 * wait .8
 gran puzzled
-ユウ> はい ！ | Yes! | off
+ユウ> はい ！ | {はい Yes}! | off
 * wait .5
 * react gran surprised
 gran shock
-ユウ> はい ！ はい ！ | Yes! Yes! | off
+ユウ> はい ！ はい ！ | {はい Yes}! {はい#2 Yes}! | off
 [shop wide time=evening cut=wipe] The other side of the counter. The box is gone. Yu is jumping up and down, and still can't see over the top.
 + x0counterback 140 192 100 back
 gran 80 puzzled down,hold hold=basket,r under=1
@@ -156,7 +156,7 @@ kid 200 sweat up,up k=.85 g=189
 * react kid hop
 * wait .6
 * react kid hop
-ユウ> はい ！ こんにちは ！ | Yes! Hello!
+ユウ> はい ！ こんにちは ！ | {はい Yes}! {こんにちは Hello}!
 * wait .8
 [nightroom wide time=night cut=iris] Late at night. The old man sits with the wooden box in front of him. He's holding a saw.
 * noise crickets
@@ -166,16 +166,16 @@ jii 96 plain down,front hold=x0saw,r pose=sit feet=slippers
 * wait 1
 * mark saw
 jii proud
-オオキ> … はい 。 | ...Yes.
+オオキ> … はい 。 | ...{はい Yes}.
 * sound wood-tap
 * wait .8
 &= next | いす 、 ください ！ | A Chair, Please!
 [shop wide] The next day. Yu stands behind the counter again, a little higher than before. The old man walks in.
 + x0counter 112 192 100
 kid 92 proud k=.85 g=143
-ユウ> こんにちは ！ | Hello!
+ユウ> こんにちは ！ | {こんにちは Hello}!
 jii 300 plain wear=overcoat hat=flat from=right by=walk in=1.4
-オオキ> いいえ 。 | No.
+オオキ> いいえ 。 | {いいえ No}.
 ? 「 みせ です か ？ 」 … 何[なん] と 言[い]います=言う か 。 | はい ！ | こんばんは ！ | おはよう ！
 = | It really was a shop, so Yu said はい, "yes". | "Is this a shop?" It is! What do you say? | Yes! | Good evening! | Good morning!
 ^ みせ です から 、 ユウ は 「 はい ！ 」 と 言[い]いました 。

@@ -42,14 +42,14 @@ mike 70 puzzled
 * sound char-sleepy
 ニニ> … こんに … | ...Hel... | off
 mike shock
-ミケ> しー ！ | Shh! | whisper
+ミケ> しー ！ | {しー Shh}! | whisper
 * mark shh
 * wait .5
 [platform wide time=night] A cold wind blows over the platform. Haru shivers, and doesn't wake up.
 * noise wind
 + bench 170 160 120 back
 haru 170 sleepy pose=sit belly,belly
-ハル> … さむい … | ...Cold...
+ハル> … さむい … | ...{さむい Cold}...
 * mark cold
 * wait .7
 % あたたかい | Warm
@@ -59,7 +59,7 @@ haru 170 sleepy pose=sit belly,belly
 haru 250 sleepy pose=sit
 mike 40 happy front,front hold=x0blanket,both
 mike 160 happy by=walk in=1.4
-ミケ> … どうぞ 。 | ...Here you are. | whisper
+ミケ> … どうぞ 。 | ...{どうぞ Here you are}. | whisper
 * sound cloth
 * wait .5
 [platform wide time=night] Haru is wrapped up in the blanket, and smiling asleep. Nini has curled up on the bench, too.
@@ -68,7 +68,7 @@ mike 160 happy by=walk in=1.4
 haru 200 sleepy pose=sit wear=blanket
 + x0kittensleep 256 150 76
 mike 90 happy
-ハル> … あたたかい … | ...Warm...
+ハル> … あたたかい … | ...{あたたかい Warm}...
 * sound purr
 * mark warm
 * wait .8
@@ -83,19 +83,19 @@ haru plain
 * sound clock-tick
 * wait .5
 haru shock
-ハル> でんしゃ ！ ！ | THE TRAIN!! | shout
+ハル> でんしゃ ！ ！ | {でんしゃ THE TRAIN}!! | shout
 * mark train
 * wait .4
 [platform wide time=night] Haru has jumped up. Mike sits in front of them, and looks very sorry.
 * noise crickets
 haru 220 sweat wear=blanket
 mike 100 sad
-?> ハル | でんしゃ 、 もう ない ？ | Is the train gone already? | ミケ
-- right | もう ない 。 | It's gone.
-- near | まだ 。 | Not yet. | まだ ！ ？ … でも 、 ない … 。 もう ない ？ | Not yet?! ...But there isn't one... Is it gone?
-- near | おやすみ 。 | Good night. | いいえ 、 でんしゃ … 。 もう ない ？ | No, the train... Is it gone?
+?> ハル | でんしゃ 、 もう ない ？ | Is {でんしゃ the train} {もう+ない gone already}? | ミケ
+- right | もう ない 。 | {もう+ない It's gone}.
+- near | まだ 。 | {まだ Not yet}. | まだ ！ ？ … でも 、 ない … 。 もう ない ？ | {まだ Not yet}?! ...{でも But} {ない there isn't one}... Is it {もう+ない#2 gone}?
+- near | おやすみ 。 | {おやすみ Good night}. | いいえ 、 でんしゃ … 。 もう ない ？ | {いいえ No}, {でんしゃ the train}... Is it {もう+ない gone}?
 haru tired
-ハル> … つかれた … | ...I'm so tired...
+ハル> … つかれた … | ...{つかれた I'm so tired}...
 * mark tired
 * wait .5
 % おつかれさま | You Worked Hard
@@ -104,13 +104,13 @@ haru tired
 kumada 290 happy down,front hold=papercuphot,r from=right by=walk in=1.3
 haru 176 tired wear=blanket front,front hold=papercuphot,both
 mike 60 happy
-くまだ> おちゃ 、 どうぞ 。 | Have some tea.
+くまだ> おちゃ 、 どうぞ 。 | {どうぞ Have} {おちゃ some tea}.
 * wait .4
 haru happy
-?> ハル | … つかれた … | ...I'm so tired... | くまだ
-- right | おつかれさま 。 | You worked hard today.
-- near | おはよう ！ | Good morning! | まだ よる … 。 つかれた … | It's still night... I'm so tired...
-- wrong | わたし も 。 | Me, too. | … みんな 、 つかれた 、 ね … | ...We're all tired, aren't we...
+?> ハル | … つかれた … | ...{つかれた I'm so tired}... | くまだ
+- right | おつかれさま 。 | {おつかれさま You worked hard today}.
+- near | おはよう ！ | {おはよう Good morning}! | まだ よる … 。 つかれた … | It's {まだ still} {よる night}... {つかれた I'm so tired}...
+- wrong | わたし も 。 | {わたし Me}, {も too}. | … みんな 、 つかれた 、 ね … | ...We're {みんな all} {つかれた tired}, {ね aren't we}...
 &= before
 [platform wide time=night] A little earlier. Mike and Nini fell asleep under a lamp that was afraid of the dark.
 * noise crickets
@@ -128,9 +128,9 @@ haru 150 cry wear=blanket front,front hold=papercuphot,both
 + x0kitten 206 192 92
 kumada 290 happy
 mike 60 happy
-ハル> … ありがとう 。 | ...Thank you.
+ハル> … ありがとう 。 | ...{ありがとう Thank you}.
 * wait .5
-ニニ> おつかれさま ！ | You worked hard! | off
+ニニ> おつかれさま ！ | {おつかれさま You worked hard}! | off
 &= oops | わたし も 。 | Me, Too. | わたし も is honest. Kumada had worked until midnight. So they said おつかれさま to each other.
 ^ みんな 、 つかれました=疲れる 。 みんな 、 おつかれさま です 。
 [platform wide time=night] Haru and Kumada sit side by side on the bench, and sigh at the same time. Then they laugh.
@@ -142,8 +142,8 @@ mike 50 happy
 * wait .5
 haru laugh
 kumada laugh
-ハル> おつかれさま 。 | You worked hard.
-くまだ> おつかれさま 。 | You worked hard.
+ハル> おつかれさま 。 | {おつかれさま You worked hard}.
+くまだ> おつかれさま 。 | {おつかれさま You worked hard}.
 &= always
 % いえ | Home
 [street wide time=night cut=iris] Kumada walks Haru home. Haru still has the blanket on, and it drags along behind. Something small is riding on it.
@@ -151,7 +151,7 @@ kumada laugh
 kumada 90 happy
 haru 180 happy wear=blanket
 + x0kittenglad 262 192 84
-ハル> だいじょうぶ … ちかい 。 | It's all right... it's not far.
+ハル> だいじょうぶ … ちかい 。 | {だいじょうぶ It's all right}... {ちかい it's not far}.
 * wait .4
 kumada offL by=walk in=2.4 wait=no
 haru offL by=walk in=2.8
@@ -160,13 +160,13 @@ haru offL by=walk in=2.8
 [platform wide time=night] Mike is alone on the platform. Mike looks left, looks right, and counts.
 * noise crickets
 mike 170 happy
-ミケ> … いち … | ...One...
+ミケ> … いち … | ...{いち One}...
 * wait .8
 mike plain
-ミケ> … に … ？ | ...Two...?
+ミケ> … に … ？ | ...{に Two}...?
 * wait .6
 mike shock
-ミケ> … ニニ ！ ？ | ...NINI?!
+ミケ> … ニニ ！ ？ | ...{ニニ NINI}?!
 * mark nini
 * wait .5
 &= next | おはよう 、 えき | Good Morning, Station
@@ -175,7 +175,7 @@ mike shock
 mike 170 sleepy pose=loaf
 * sound char-sleepy
 * wait .6
-box> … しー … 。 | ...Shh...
+box> … しー … 。 | ...{しー Shh}...
 ? ともだち が 「 つかれた … 」 と 言[い]いました=言う 。 何[なん] と 言[い]います=言う か 。 | おつかれさま 。 | いただきます 。 | はじめまして 。
 = tired | おつかれさま。 You'll hear it at the end of every working day in Japan. | A friend says, "I'm so tired..." What do you say? | You worked hard. | Let's eat. | Nice to meet you.
 ^ 「 おつかれさま 。 」 と 言[い]います 。

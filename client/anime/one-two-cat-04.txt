@@ -35,10 +35,10 @@
 * noise rain
 + tree 300 100 88 back
 mike 130 cry hold=lantern,r,60 from=left by=run in=1.2
-ミケ> もう いい かい ？ | Ready?
+ミケ> もう いい かい ？ | {もう+いい+かい Ready}?
 * wait .8
 mike 200 sweat by=run in=.8
-ミケ> もう いい かい ！ ？ | READY?! | shout
+ミケ> もう いい かい ！ ？ | {もう+いい+かい READY}?! | shout
 * wait 1.2
 mike sad
 [park wide weather=rain time=night cut=wipe] Mike walks past one bush after another, counting them.
@@ -46,11 +46,11 @@ mike sad
 + x0bush 170 180 60 back
 + x0bush 280 180 60 back
 mike 50 sad hold=lantern,r,60
-ミケ> … いち … | ...One...
+ミケ> … いち … | ...{いち One}...
 mike 160 sad by=walk in=1.2
-ミケ> … に … | ...two...
+ミケ> … に … | ...{に two}...
 mike 270 cry by=walk in=1.2
-ミケ> … さん … | ...three...
+ミケ> … さん … | ...{さん three}...
 * sound rattle
 * wait .8
 mike plain
@@ -60,10 +60,10 @@ mike plain
 mike 220 shock hold=lantern,r,60
 * mark ears
 * wait .8
-?> ニニ | … もう いい よ … | ...Ready... | ミケ
-- right | みつけた ！ | Found you!
-- near | まあ だ だ よ 。 | Not yet. | … もう いい よ … | ...Ready...
-- near | こんばんは 。 | Good evening. | … もう いい よ … | ...Ready...
+?> ニニ | … もう いい よ … | ...{もう+いい+よ Ready}... | ミケ
+- right | みつけた ！ | {みつけた Found you}!
+- near | まあ だ だ よ 。 | {まあ+だ+だ#2+よ Not yet}. | … もう いい よ … | ...{もう+いい+よ Ready}...
+- near | こんばんは 。 | {こんばんは Good evening}. | … もう いい よ … | ...{もう+いい+よ Ready}...
 mike cry
 * sound cat-meow
 % いくつ ？ | How Many?
@@ -72,7 +72,7 @@ mike cry
 + x0kittensad 150 192 88
 mike 206 cry hold=lantern,l,60
 * wait .8
-ミケ> … ありがとう 。 | ...Thank you.
+ミケ> … ありがとう 。 | ...{ありがとう Thank you}.
 * sound purr
 * wait .6
 mike love
@@ -81,17 +81,17 @@ mike love
 * sound door-open
 mike 262 sweat
 gran 92 shock down,hold hold=bowl,r feet=slippers
-おばあさん> ミケ さん ！ | Mike!
+おばあさん> ミケ さん ！ | {ミケ Mike}!
 gran happy
-?> おばあさん | ごはん です よ 。 いくつ ？ | Dinner's ready. How many? | ミケ
-- right | に ！ | Two!
-- near | ご ！ | Five! | ご ！ ？ … いくつ ？ | FIVE?! ...How many?
-- wrong | いち 。 | One. | いち ？ … はい 。 | One? ...All right.
+?> おばあさん | ごはん です よ 。 いくつ ？ | Dinner's ready. {いくつ How many}? | ミケ
+- right | に ！ | {に Two}!
+- near | ご ！ | {ご Five}! | ご ！ ？ … いくつ ？ | {ご FIVE}?! ...{いくつ How many}?
+- wrong | いち 。 | {いち One}. | いち ？ … はい 。 | {いち One}? ...{はい All right}.
 &= before
 [park wide time=evening] Earlier that evening. Everybody has gone home from hide and seek. Somebody is still hiding.
 + x0kittenpeek 170 130 110
 + x0bush 170 192 105
-ニニ> … もう いい よ 。 | ...Ready. | off
+ニニ> … もう いい よ 。 | ...{もう+いい+よ Ready}. | off
 * wait .8
 &= good | に ！ | Two! | いくつ？ asks "how many?" Mike used to say いち, one. Today it's に, two.
 ^ 「 いくつ ？ 」 「 に ！ 」 今日[きょう] から 、 ふたり です 。
@@ -101,7 +101,7 @@ mike 170 love under=1 g=166
 + lowtable 126 194 130
 + x0twobowls 124 166 110
 gran 290 laugh feet=slippers
-おばあさん> に ！ はい 、 どうぞ ！ | Two! Here you are!
+おばあさん> に ！ はい 、 どうぞ ！ | {に Two}! {どうぞ Here you are}!
 * sound munch
 * wait .8
 &= oops | いち … ？ | One...? | いち is one. に is two. There was one bowl, and two hungry cats. They managed.
@@ -112,11 +112,11 @@ mike 170 sweat under=1 g=166
 + lowtable 126 194 130
 + x0onebowl 124 166 110
 gran 290 happy feet=slippers
-ミケ> … どうぞ 。 | ...Here you are.
+ミケ> … どうぞ 。 | ...{どうぞ Here you are}.
 * sound cat-meow
 * wait .5
 gran shock
-おばあさん> に ！ ？ | TWO?!
+おばあさん> に ！ ？ | {に TWO}?!
 gran laugh
 &= always
 % なまえ 、 なに ？ | What's Your Name?
@@ -125,28 +125,28 @@ gran laugh
 + x0kitten 176 192 92 id=cat
 mike 240 happy
 gran 92 happy feet=slippers
-おばあさん> なまえ 、 なに ？ | What's your name?
+おばあさん> なまえ 、 なに ？ | {なに What's} {なまえ your name}?
 * wait .7
-ミケ> いち … | One...
+ミケ> いち … | {いち One}...
 * wait .8
 * hide cat
 + x0kittenglad 176 192 92
 * sound sparkle
-ニニ> に ！ | Two! | off
+ニニ> に ！ | {に Two}! | off
 * mark first
 mike shock
 * wait .6
 gran laugh
-おばあさん> ニニ ！ いい なまえ ！ | Nini! What a good name!
+おばあさん> ニニ ！ いい なまえ ！ | {ニニ Nini}! What a {いい good} {なまえ name}!
 [platform wide time=dawn cut=iris] Early morning at the station. Mike and Nini sit side by side on the platform. They're both wearing station caps.
 * noise platform
 mike 130 proud
 + x0kittencap 206 192 92
-ミケ> いち ！ | One!
-ニニ> に ！ | Two! | off
+ミケ> いち ！ | {いち One}!
+ニニ> に ！ | {に Two}! | off
 haru 292 happy from=right by=walk in=1.5
 haru shock
-ハル> いち … に … ねこ ！ ？ | One... two... cats?!
+ハル> いち … に … ねこ ！ ？ | {いち One}... {に two}... {ねこ cats}?!
 mike laugh
 * mark caps
 * wait .5
@@ -156,17 +156,17 @@ mike laugh
 + suitcase 276 168 90
 mike 130 happy
 + x0kittencap 200 192 92
-ミケ> いち ！ | One!
-ニニ> に ！ | Two! | off
+ミケ> いち ！ | {いち One}!
+ニニ> に ！ | {に Two}! | off
 * sound cat-meow
 * wait .8
 mike shock
-ミケ> … さん ！ ？ | ...THREE?!
+ミケ> … さん ！ ？ | ...{さん THREE}?!
 &= next | どうぞ 、 ありがとう | Please and Thank You
 [street wide] A street in the morning. One red apple is lying on a box, all by itself.
 + x0crate 170 192 100
 + apple 170 130 70
-box> どうぞ 。 | Help yourself.
+box> どうぞ 。 | {どうぞ Help yourself}.
 ? 「 いち 、 に 、 さん … 」 つぎ は なに です か 。 | よん | いち | じゅう
 = | Keep going: いち, に, さん, よん, ご, ろく, なな, はち, きゅう, じゅう. You can count to ten! | "One, two, three..." What comes next? | Four | One | Ten
 ^ いち 、 に 、 さん 、 よん 、 ご 。
