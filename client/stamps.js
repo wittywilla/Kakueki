@@ -1,5 +1,6 @@
 // The stamp book's pictures. Every side quest ending and every reading quest has its own ink stamp, and the picture shows what you did to earn it.
 // One ink on cream paper, like the rubber stamps at Japanese stations. Each quest has its own ink and its own outline. All drawn for Kakueki.
+import { mannersArt, mannersShapes } from './manners-stamps.js';
 const P = '#FFFBF0', I = 'currentColor';
 const mode = m => (m === 'ink' ? `fill="${I}"` : m === 'wash' ? `fill="${P}" stroke="${I}" stroke-width="1.8" stroke-linejoin="round"` : m === 'cut' ? `fill="${P}"` : `fill="${P}" stroke="${I}" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"`);
 const two = (tag, a, m) => `<${tag} ${a} ${mode(m)}/>` + (m === 'wash' ? `<${tag} ${a} fill="${I}" fill-opacity=".26"/>` : '');
@@ -119,6 +120,8 @@ const poly = n => a => 43 / Math.cos(((a + Math.PI / n) % (2 * Math.PI / n)) - M
 const SHAPE = { 'a-konbini': ['#1F7A4A', soft(5)], 'a-supa': ['#B3352B', wavy(18, 1.6)], 'a-densha': ['#0B6291', () => 46], 'a-maps': ['#2F6B3A', poly(8)], 'a-manners': ['#8A3F78', wavy(5, 3)], 'a-koban': ['#2B4A9B', poly(6)], 'a-copy': ['#3F5560', soft(9)], 'a-shokudo': ['#A3421A', wavy(12, 2)], 'a-post': ['#C0282D', a => soft(8)(a) - 1.2 + 1.2 * Math.cos(36 * a)], 'a-clinic': ['#0F6E6E', wavy(4, 3)], 'a-hall': ['#6B4A9E', poly(10)], 'a-office': ['#34495E', soft(4)], 'a-friends': ['#B02F63', wavy(8, 2.500)], 'a-neighbours': ['#7A5212', wavy(6, 2.500)], express: ['#A3271F', wavy(24, 1.4)], read: ['#B3352B', () => 46] };
 const INKS = ['#B3352B', '#0B6291', '#7A4FB0', '#1F7A4A'], outline = (f, k) => { let d = ''; for (let i = 0; i < 144; i++) { const a = i * Math.PI / 72, r = f(a) * k; d += `${i ? 'L' : 'M'}${(50 + r * Math.sin(a)).toFixed(1)} ${(50 - r * Math.cos(a)).toFixed(1)}`; } return d + 'z'; };
 const seed = s => [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+Object.assign(ART, mannersArt({ D, C, E, R, L, T, P, at, tilt, who, heart, tick, say, phone, sign, letter, train, car, clock, cup, brolly, bowl, fish, gift, house, note, zzz, star, steam, cross, ask, paper, door, pair }));
+Object.assign(SHAPE, mannersShapes({ poly, wavy, soft }));
 export const stampsOf = quest => ART[quest] || {};
 export const howEarned = (quest, key) => ART[quest]?.[key]?.[0] || '';
 // The print itself. Without `got`, only an empty outline shows, so nothing is given away.
