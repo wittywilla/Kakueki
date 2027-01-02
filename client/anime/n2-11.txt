@@ -327,7 +327,7 @@ ken sweat
 [tone wide time=night cut=fade] Later still. Ōgami has found the note on his own door, with his glasses on his nose for once. He reads the note twice.
 * clock 23:58
 * noise none
-+ n2bosshall 170 100 340 back
++ n2bosshall 170 100 100 back
 boss 92 shock face=1
 * wait 1.6
 boss sad

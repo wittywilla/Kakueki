@@ -59,7 +59,7 @@ penda 236 plain hip,hip
 * clock 7:00
 * noise birds
 penda 262 plain hip,hip
-boss 70 sad specs=up from=left by=walk
+boss 86 sad specs=up from=left by=walk
 * sound footsteps
 * wait 1.6
 大神> … 寒[さむ]い な 。 | ...(It's) {寒い cold}, {な isn't it}?
@@ -95,7 +95,7 @@ penda 250 plain
 [carriage wide time=night cut=fade] Eleven years ago, the last car of the train, and nobody else in it. A white envelope lies on the luggage rack. Somebody is looking up at it: Ōgami, and his hair is still black.
 * noise train-ride
 youngogami 150 puzzled
-+ envelope 214 62 60
++ n2rack 214 44 100 back
 * wait 1.2
 大神> 開[あ]けて=開ける は いけない と 、 わかって=わかる いた=いる 。 | (I) {わかって+いた knew} (that I) {開けて+は+いけない mustn't open} (it). | off
 * wait .8
@@ -269,7 +269,7 @@ penda shock
 * wait 1.2
 [tabletop close] The letter again. There are two neat red lines through the big red word, and a name stamped beside them. The line under it is still there.
 * noise none
-+ n2undone 170 100 160
++ n2undone 170 100 150
 * mark undone
 * wait 2
 [lostoffice mid] Ōgami looks Penda in the eye.
@@ -289,7 +289,7 @@ penda 250 plain
 * wait .8
 [tone wide time=night] Late last night, Ōgami found Penda's answer on his door.
 * noise none
-+ n2bosshall 170 100 340 back
++ n2bosshall 170 100 100 back
 boss 92 sad face=1
 大神> … 七時[しちじ] 、 か 。 | ...{七時 Seven o'clock}, {か huh}? | whisper
 * wait .8

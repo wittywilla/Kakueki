@@ -205,7 +205,6 @@ ken 306 shock
 % 十回目[じゅっかいめ] | {十回目 The Tenth Time}
 [lostoffice mid time=evening] Penda has the umbrella in both flippers, and has gone back to work already.
 * noise none
-+ n2case 180 176 78
 penda 250 sad hold=n2oldshut,both
 ken 92 sad
 ペン田> … 受付[うけつけ] を 、 しなければ=する な 。 | ...(I) {しなければ have to do} {受付 the paperwork}, {な don't I}?
@@ -227,7 +226,6 @@ ken puzzled
 * wait 2.4
 [lostoffice mid time=evening] Penda hasn't said anything for a long time. Their glasses have steamed up a little.
 * noise rain
-+ n2case 180 176 78
 penda 250 cry hold=n2oldshut,both
 ken 92 happy
 * wait 1.4
@@ -316,8 +314,8 @@ ken happy
 * wait .6
 [tabletop close time=evening] Somebody's tea. There's still a little left. A briefcase is standing next to it.
 * noise rain
-+ n2case 236 84 130
-+ teabowl 128 118 90
++ n2case 226 92 190
++ teabowl 116 128 90
 * wait 1.8
 [office mid time=evening] At the same time, on an upper floor. Ōgami is reading something, all by himself.
 * noise rain

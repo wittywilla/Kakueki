@@ -369,7 +369,7 @@ ponkotsu sweat
 * sound clock-tick
 ponkotsu C plain
 + desk 284 190 90
-+ lamp 284 152 60
++ lamp 284 168 60
 + n2record 170 184 90 id=strip
 * wait 1.6
 * sound paper

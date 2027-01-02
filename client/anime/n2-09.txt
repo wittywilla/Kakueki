@@ -212,10 +212,11 @@ ken puzzled
 * wait .8
 [office mid] Ōgami is alone at lunch. In front of him is one white block of tofu, and nothing else.
 * noise office
-boss 92 sad specs=up
-+ n2tofu 170 178 120
-+ n2badge 250 176 90 id=badge
-ken 250 puzzled from=right by=walk
+boss 74 sad specs=up
++ desk 160 188 96
++ n2tofu 142 168 90
++ n2badge 190 173 62 id=badge
+ken 262 puzzled from=right by=walk
 * wait .8
 青木> 部長[ぶちょう] 。 今日[きょう] の お昼[ひる] 、 お豆腐[とうふ] だけ です か 。 | {部長 Manager}. {です+か Is} {今日+の today's} {お昼 lunch} {だけ just} {お豆腐 tofu}?
 * wait .5
@@ -229,10 +230,11 @@ boss shock
 大神> 好物[こうぶつ] だ 。 | (It) {だ is} (my) {好物 favorite}. | write
 * wait 1
 [office mid] Ōgami and the tofu look at each other.
-boss 92 tired specs=up
-+ n2tofu 170 178 120
-+ n2badge 250 176 90 id=badge
-ken 250 sad
+boss 74 tired specs=up
++ desk 160 188 96
++ n2tofu 142 168 90
++ n2badge 190 173 62 id=badge
+ken 262 sad
 * noise office
 青木> … おいしい です よ ね 、 お豆腐[とうふ] 。 | ...(It) {です is} {おいしい delicious}, {よ+ね isn't it}? {お豆腐 Tofu}.
 * wait .8
