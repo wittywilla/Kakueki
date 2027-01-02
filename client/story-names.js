@@ -10,6 +10,7 @@ export const ARMS = w('down hip up wave out hold front cam ear cheek chin head b
 export const WEAR = w('work coat apron yukata scarf blanket overcoat uniform').concat(NEW_WEAR), HATS = w('sun flat rail news ears').concat(NEW_HATS);
 export const VIEWS = w('wide mid close');
 export const BACKGROUNDS = w('room nightroom kitchen office cafe shop station carriage gate street park class library museum clinic stage lift liftopen shrine onsen beach mountain night nightsea snow rain rainy window pane tone focus flash shock speed tabletop platform lostoffice corridor oldline oldlineopen oldcarriage cab lake paving nightfield n4store');
+BACKGROUNDS.push(...w('n1lineday n1lineopen n1linedusk n1nightoffice n1linewax n1linewane n1moonwindow n1village n1villagelight n1front n1fronthalf n1tophouse n1lowlake n1bellbank n1fogbank n1fog n1bankmoon n1lowstation n1lowhouse n1moonhouse n1moonstation n1redtrain n1redshut n1redwindow n1shed n1graveyard'));
 BACKGROUNDS.push(...w('xn2stop xn2branch xn2hill xn2coast xn2arcade xn2meeting xn2lakebed xn2dam xn2lake xn2lakenight xn2town xn2square xn2cellar xn2callsplit')); // the new N2 series
 BACKGROUNDS.push(...w('n5longago n5river n5midriver'));
 export const TIMES = w('day dawn evening night'), WEATHER = w('none rain snow petals wind'), CUTS = w('cut fade wipe iris');
@@ -46,6 +47,7 @@ export const PROPS = w(`
   n5page2 n5thinkl n5thinkr n5pad n5fishbook n5books n5lunch n5quiet n5bigplant
   n5page3 n5page3oil n5page4 n5last3 n5last4 n5croquette n5half n5halves n5coins n5rock n5paper n5stall n5oilystamp n5kids n5boat n5farboat n5over n5farover n5box n5boxopen n5eyes
   n4seven n4resume n4marks n4poster n4wet n4paint n4stripes n4radio
+  n1oldmap n1wobbly n1staffonly n1flask n1busstop n1sheet n1stroke n1cross n1pawsheet n1sheetflat n1redline n1roster n1rulerback n1framedown n1flour n1railflour n1railpaws n1nightshot n1moonbook n1crewlist n1ledgergap n1ledgerfixed n1stain n1sumiko n1halves n1fishstall n1message n1kuri n1card n1stoplog n1loanform n1receiver n1sill n1lantern n1lanternname n1rednote n1moonred n1lostsign n1crate n1crateopen n1childnote n1finds n1stone n1jar n1quilt n1schoolphoto n1photoback n1photocorner n1recorder n1consent n1consentflat n1rulerchip n1boxlabel n1clock013 n1boxes n1grave n1frameback n1notes n1notenew
 `);
 PROPS.push(...w('xn2goat xn2goatr xn2goatface xn2sealed xn2sealedbit xn2order xn2plate xn2request xn2rules xn2hay xn2lunch xn2fence xn2bento xn2bagenv xn2fridge xn2van xn2ballotbox xn2vote xn2votes xn2tally xn2tally15 xn2croquette xn2tofu xn2fish xn2hairwax xn2alarm xn2posters xn2housea xn2houseb xn2dry xn2siren xn2glow xn2step xn2contract xn2contractm xn2buswall xn2flag xn2broom xn2busopen xn2busshut xn2stoppole xn2speech xn2tel xn2telring xn2tel4 xn2tel4ring xn2handset xn2handset4 xn2duck xn2cooker xn2kettle xn2tune')); // the new N2 series
 export const HELD = w(`
@@ -59,6 +61,7 @@ export const HELD = w(`
   n2formview n2record n2jacket n2jacketok n2label n2shoebag
   n5pad n5fishbook n5croquette n5half n5coins
   n4resume n4radio n4paint
+  n1oldmap n1staffonly n1flask n1stone n1jar n1schoolphoto n1photoback n1flour n1nightshot n1crewlist n1loanform n1receiver n1lantern
 `);
 HELD.push(...w('xn2sealed xn2sealedbit xn2order xn2bagenv xn2croquette xn2tofu xn2fish xn2hairwax xn2alarm xn2dry xn2contract xn2contractm xn2flag xn2broom xn2speech xn2handset xn2handset4 xn2duck')); // the new N2 series
 // Limits, so that one file can't slow down everyone who opens it.
