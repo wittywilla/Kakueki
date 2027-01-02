@@ -75,9 +75,9 @@
 歳|さい|ctr|counter for years of age
 度|ど|ctr|degrees; occasions
 番|ばん|ctr|number … (in order)
-キロ|キロ|ctr|kilogram; kilometre
+キロ|キロ|ctr|kilogram; kilometer
 グラム|グラム|ctr|gram
-メートル|メートル|ctr|metre
+メートル|メートル|ctr|meter
 一本|いっぽん|num|one (long thing)
 三本|さんぼん|num|three (long things)
 一匹|いっぴき|num|one (small animal)
@@ -173,7 +173,7 @@
 締める|しめる|v1|to tie, fasten
 かける|かける|v1|to put on (glasses); hang
 差す|さす|v5|to put up (an umbrella)
-# Adjectives and colours|いろいろ|iroiro
+# Adjectives and colors|いろいろ|iroiro
 うるさい|うるさい|adj-i|noisy, annoying
 汚い|きたない|adj-i|dirty
 危ない|あぶない|adj-i|dangerous; watch out!
@@ -191,10 +191,10 @@
 不便|ふべん|adj-na|inconvenient
 楽|らく|adj-na|easy, comfortable
 結構|けっこう|adj-na|fine; no, thank you
-黒|くろ|n|black (the colour)
-白|しろ|n|white (the colour)
-赤|あか|n|red (the colour)
-青|あお|n|blue (the colour)
+黒|くろ|n|black (the color)
+白|しろ|n|white (the color)
+赤|あか|n|red (the color)
+青|あお|n|blue (the color)
 ピンク|ピンク|n|pink
 # At the café|カフェ|kafe
 食べ物|たべもの|n|food

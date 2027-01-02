@@ -39,7 +39,9 @@ final class RootViewController: UIViewController {
     }
 
     func open(_ server: Server) {
-        Saved.server = server.isInside ? nil : server
+        let next = server.isInside ? nil : server
+        if next != Saved.server { Reminders.clear() } // another place has other progress, and its page sets its own
+        Saved.server = next
         show(StationViewController(server: server))
     }
 

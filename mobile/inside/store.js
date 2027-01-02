@@ -1,6 +1,6 @@
 // Everything the learner has done, in IndexedDB. One record a card, an answer and so on, so years of study stay quick to save.
 // Requests take turns, and each has one transaction, so an answer is either saved whole or not at all. Nobody is told "saved" before it is.
-const NAME = 'kakueki-inside', VERSION = 6, KEYS = { cards: ['item', 'skill'], reviews: 'id', journeys: 'id', scenes: ['id', 'ending'], watched: ['id', 'what'], writing: 'item', wallet: 'key', exams: 'id', express: 'scope', runs: 'id' }, ALL = ['about', ...Object.keys(KEYS)];
+const NAME = 'kakueki-inside', VERSION = 6, KEYS = { cards: ['item', 'skill'], reviews: 'id', journeys: 'id', scenes: ['id', 'ending'], watched: ['id', 'what'], writing: 'item', wallet: 'key', exams: 'id', express: 'scope', runs: 'id', met: 'item', stamps: 'id', stampPictures: 'id' }, ALL = ['about', ...Object.keys(KEYS)];
 export const TABLES = Object.keys(KEYS);
 const ask = r => new Promise((yes, no) => { r.onsuccess = () => yes(r.result); r.onerror = () => no(r.error); });
 const keyOf = (table, row) => [KEYS[table]].flat().map(k => row[k]).join('\n');
@@ -9,8 +9,8 @@ export function createStore(idb = globalThis.indexedDB) {
   let opening = null, last = Promise.resolve(), M = null; // M: what's in the database, apart from the answers, which are only counted
   const open = () => opening ??= new Promise((yes, no) => {
     const o = idb.open(NAME, VERSION);
-    // Whatever an older version doesn't have yet is added, and nothing it has is touched.
-    o.onupgradeneeded = () => { const d = o.result, has = n => d.objectStoreNames.contains(n); if (!has('about')) d.createObjectStore('about'); for (const [t, keyPath] of Object.entries(KEYS)) if (!has(t)) { const s = d.createObjectStore(t, { keyPath }); if (t === 'reviews') { s.createIndex('ts', 'ts'); s.createIndex('item', 'item'); } } };
+    // Whatever number it comes from, anything that's missing is made. met is when each thing was first answered, which stamps are worked out from.
+    o.onupgradeneeded = () => { const d = o.result, make = (t, more) => !d.objectStoreNames.contains(t) && d.createObjectStore(t, more); make('about'); for (const [t, keyPath] of Object.entries(KEYS)) { const s = make(t, { keyPath }); if (s && t === 'reviews') { s.createIndex('ts', 'ts'); s.createIndex('item', 'item'); } } };
     o.onsuccess = () => { const d = o.result, forget = () => { opening = null; d.close(); }; d.onversionchange = d.onclose = forget; yes(d); };
     o.onerror = () => no(o.error);
   }).catch(e => { opening = null; throw e; });
@@ -24,13 +24,15 @@ export function createStore(idb = globalThis.indexedDB) {
     const { t, over, rev } = b, at = n => t.objectStore(n); let changed = false;
     try {
       if (M?.rev !== rev) { // the first time, or another tab has saved something
-        const [settings, course, count, ...rows] = await Promise.all([ask(at('about').get('settings')), ask(at('about').get('course')), ask(at('reviews').count()), ...TABLES.map(n => (n === 'reviews' ? [] : ask(at(n).getAll())))]);
-        M = { rev, settings, course, count, rows: Object.fromEntries(TABLES.map((n, i) => [n, new Map(rows[i].map(r => [keyOf(n, r), r]))])) };
+        const [settings, course, brought, count, ...rows] = await Promise.all([ask(at('about').get('settings')), ask(at('about').get('course')), ask(at('about').get('brought')), ask(at('reviews').count()), ...TABLES.map(n => (n === 'reviews' ? [] : ask(at(n).getAll())))]);
+        M = { rev, settings, course, brought, count, rows: Object.fromEntries(TABLES.map((n, i) => [n, new Map(rows[i].map(r => [keyOf(n, r), r]))])) };
       }
       const touch = () => { if (!changed) { changed = true; at('about').put(++M.rev, 'rev'); } };
       const out = await work({
-        get settings() { return M.settings; }, get course() { return M.course; }, get count() { return M.count; },
+        get settings() { return M.settings; }, get course() { return M.course; }, get count() { return M.count; }, get brought() { return M.brought || []; },
         set: (k, v) => { touch(); M[k] = v; at('about').put(v, k); },
+        loads: async () => await ask(at('about').get('loads')) || [], keepLoads(list) { touch(); at('about').put(list, 'loads'); }, // what's needed to take a progress file back
+        kept: async () => await ask(at('about').get('kept')) || [], keep(list) { touch(); at('about').put(list, 'kept'); }, // copies from before something was brought in
         rows: n => [...M.rows[n].values()], get: (n, ...k) => M.rows[n].get(k.join('\n')),
         put(n, row) { touch(); if (n === 'reviews') M.count++; else M.rows[n].set(keyOf(n, row), row); at(n).put(row); }, // for answers, only ever new ones
         drop(n, row) { touch(); M.rows[n].delete(keyOf(n, row)); at(n).delete([KEYS[n]].flat().length > 1 ? KEYS[n].map(k => row[k]) : row[KEYS[n]]); },

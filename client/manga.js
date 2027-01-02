@@ -1,5 +1,5 @@
 // Reads the manga, from two panels to sixteen: ink drawings, speech bubbles, and Japanese that can be tapped.
-import { h, fill, go, S, $app, api, card, record, known, jp, speak, hush, sayBtn, sheet, toast, dayId, shuffle, helpAt, muted, speaker, speedBtn, silent } from './core.js';
+import { send, unsaved, h, fill, go, S, $app, api, card, record, known, jp, speak, hush, sayBtn, sheet, toast, dayId, shuffle, helpAt, muted, speaker, speedBtn, silent } from './core.js';
 import { plain, parseTokens } from './text.js';
 import { MANGA, SFX } from './manga-data.js';
 import { MANGA_WORDS } from './manga-words.js';
@@ -58,7 +58,7 @@ export function readManga(id) {
   function question(n) {
     const [q, options, right] = asks[n]; let again = false, over = false; const last = n === asks.length - 1; fill(after);
     const bs = shuffle(options.map((t, i) => [t, i])).map(([t, i]) => { const x = h('button.opt', { onclick: () => {
-      if (over) return; if (i !== right && !again && bs.length > 2) { again = true; x.disabled = true; x.classList.add('near'); x.append(h('span.mark', { 'aria-hidden': 'true' }, '△')); fill(after, h('p.nearnote', { role: 'status' }, h('strong', h('span', { lang: 'ja' }, 'おしい！'), ' Not quite right.'), ' Have another go.')); return; }
+      if (over) return; if (i !== right && !again && bs.length > 2) { again = true; x.disabled = true; x.classList.add('near'); x.append(h('span.mark', { 'aria-hidden': 'true' }, '△')); fill(after, h('p.nearnote', { role: 'status' }, h('strong', h('span', { lang: 'ja' }, 'おしい！'), ' Not quite right.'), ' Try again.')); return; }
       over = true; const ok = i === right; if (ok) sfx('good'); else wrong++; bs.forEach(y => { y.el.disabled = true; if (y.i === right) y.el.classList.add('ok'); }); if (!ok) x.classList.add('no');
       if (last) return done(!wrong); const next = h('button.btn.main.wide', { onclick: () => { question(n + 1); quiz.scrollIntoView({ block: 'start' }); quiz.querySelector('h2').focus({ preventScroll: true }); } }, 'Next question');
       fill(after, h('p.nearnote', { role: 'status' }, h('strong', { lang: 'ja', class: ok ? 'good' : 'bad' }, ok ? 'ばっちり！' : 'どんまい！'), ok ? ' That\'s right.' : ' The answer is the one marked in green.'), next); next.focus({ preventScroll: true });
@@ -68,7 +68,7 @@ export function readManga(id) {
   async function done(ok, end = 'read', note = m.note) {
     const fresh = [...words.values()].filter(v => !known(v.id) && !card(v.id)).slice(0, 10);
     fill(after, h('div.react', { role: 'status' }, mike(ok ? 'cheer' : 'oops', 72), h('div', h('strong', { class: ok ? 'good' : 'bad' }, m.pick ? 'そうなったか！' : ok ? 'ばっちり！' : 'Not this time'), h('p', note))), h('div.stack', m.pick && h('button.btn.main.wide', { onclick: () => { undo(); } }, 'Go back and choose again'), fresh.length > 0 && h('button.btn.wide', { onclick: e => { record(fresh.map(v => ({ item: v.id, skill: 'recognise', rating: 1, source: 'story' }))); e.currentTarget.replaceWith(h('p.muted', `${fresh.length} words added to your reviews.`)); } }, `Add ${fresh.length} new word${fresh.length === 1 ? '' : 's'} to my reviews`), h('a.btn.wide' + (m.pick ? '' : '.main'), { href: '#/library/manga' }, 'More manga'))); everyone(after, ok || m.pick ? 'right' : 'almost');
-    try { const r = await api('scenes', { id: m.id, ending: end, day: dayId() }); S.data.scenes = r.scenes; S.data.wallet = r.wallet; } catch { toast('You finished, but we couldn\'t reach the server to save it.'); }
+    try { const r = await send('scenes', { id: m.id, ending: end, day: dayId() }); S.data.scenes = r.scenes; S.data.wallet = r.wallet; } catch (e) { unsaved(e); }
   }
   // A branching manga stops before its last panel, and what you say decides what is drawn there.
   let undo;
