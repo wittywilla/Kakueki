@@ -1,7 +1,7 @@
 // Gifts: souvenirs for work and for a host family, giving and receiving, returning a gift, and what some people avoid. Two situations at every level.
 // Customs differ, so nothing here is wrong in itself: the notes say who might mind, and why. Set out as in manners-daily.js, which hands over q, T and the park.
 export const gifts = ({ q, T, HELLO }) => {
-  const GIVING = [['parlor', { box: 'hands' }], T('A tatami room with a low table. One person is holding out a wrapped box to the other with both hands.', '畳[たたみ] の 部屋[へや] です 。 一人[ひとり] が 、 両手[りょうて] で 箱[はこ] を 渡[わた]して います 。')];
+  const GIVING = [['parlor', { box: 'hands' }], T('A tatami room. One person is giving the other a wrapped box, holding it in both hands.', '畳[たたみ] の 部屋[へや] です 。 一人[ひとり] が 、 両手[りょうて] で 箱[はこ] を 渡[わた]して います 。')];
   const BOX = [['parlor', { box: 'table', cups: 1 }], T('A tatami room with tea on a low table. There\'s a wrapped box with a ribbon between two people.', '畳[たたみ] の 部屋[へや] です 。 テーブル に お茶[ちゃ] と 、 リボン の ついた 箱[はこ] が あります 。')];
   const BAG = [['parlor', { box: 'bag' }], T('A tatami room with a low table. A paper bag with a gift inside is standing on it.', '畳[たたみ] の 部屋[へや] です 。 テーブル の 上[うえ] に 、 お土産[みやげ] の 紙袋[かみぶくろ] が あります 。')];
   const OPEN = [['parlor', { box: 'open', cups: 1, guest: 'bear' }], T('A tatami room with tea on a low table. An open box of small cakes is on it.', '畳[たたみ] の 部屋[へや] です 。 テーブル に お茶[ちゃ] と お菓子[かし] が あります 。')];

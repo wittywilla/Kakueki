@@ -33,7 +33,7 @@ const SAY = {
   start: ['Start', '始[はじ]める'], next: ['Next', '次[つぎ]へ'], back: ['Back to the picture', '絵[え]に 戻[もど]る'], look: ['Look around', '周[まわ]りを 見[み]る'],
   take: ['Take it', '撮[と]る'], ask: ['Ask first', '先[さき]に 聞[き]く'], away: ['Put the camera away', 'カメラを しまう'],
   what: ['What will you do?', 'どう しますか 。'], tap: ['Tap a circle to look closer. You can decide whenever you like.', '丸[まる]を 押[お]すと 、 近[ちか]くで 見[み]られます=見られる 。 いつでも 決[き]めて いいです 。'],
-  near: ['Not quite. Have another go.', 'もう 一度[いちど] 、 考[かんが]えて みましょう 。'], why: ['Why?', 'どうして ？'], yes: ['That\'s right.', 'そうです ね 。'], how: ['How will you ask?', '何[なん]と 言[い]いますか 。'],
+  near: ['Not quite. Try again.', 'もう 一度[いちど] 、 考[かんが]えて みましょう 。'], why: ['Why?', 'どうして ？'], yes: ['That\'s right.', 'そうです ね 。'], how: ['How will you ask?', '何[なん]と 言[い]いますか 。'],
   photo: ['Your photo', '撮[と]った 写真[しゃしん]'], kept: ['Camera away', 'カメラは しまいました'], source: ['Source', '出典[しゅってん]'], checked: ['Checked on', '確認[かくにん]した 日[ひ]'],
   english: ['English', '英語[えいご]'], again: ['Go again', 'もう 一度[いちど]'], not: ['Not this one', 'もう 一度[いちど]'], home: ['Back to Manners', 'マナーの ページへ'], earned: ['New stamp!', '新[あたら]しい スタンプ ！'], had: ['You have this stamp already', 'この スタンプは もう あります'],
   level: ['Level', 'レベル'], only: ['Japanese only', '日本語[にほんご]だけ'], help: ['If someone filmed you secretly, or you saw it happen', '盗撮[とうさつ]=:secret filming に あった=あう 時[とき] 、 見[み]た=見る 時[とき]'], more: ['Everyday manners', '毎日[まいにち]の マナー'], photos: ['Photo games', '写真[しゃしん]の ゲーム'],
