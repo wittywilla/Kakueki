@@ -1,4 +1,4 @@
-# a-little-zoo-6 | N5 | 人[ひと] 。 | The Sign
+# a-little-zoo-6 | N5 | 人[ひと] 。 | Person
 @ kind anime
 @ series the-little-zoo-next-door 6
 @ subtitles on
@@ -37,7 +37,7 @@ haru 200 puzzled wear=work face=-1
 * wait 1
 タク> … え ？ | ...{え What}?
 * wait .6
-タク> 外[そと] から は 、 初[はじ]めて 見[み]ます=見る 。 | I've {初めて never} {見ます seen} it from the {外 outside} before. | think
+タク> 外[そと] から は 、 初[はじ]めて 見[み]ます=見る 。 | (I) {見ます am seeing} (it) {から from} {外 outside} for the {初めて first time}. | think
 * wait .6
 [tabletop close] The sign, close up. It has two lines of writing on it.
 * noise birds
@@ -55,9 +55,9 @@ boss 158 sweat
 kumada 226 sweat wear=overcoat
 mimi 290 sweat ears=up
 * wait 1.4
-くまだ> … いい 天気[てんき] です … ね 。 | ...{いい Nice} {天気 weather}...
+くまだ> … いい 天気[てんき] です … ね 。 | ...(It) {です is} {いい nice} {天気 weather}... {ね isn't it}?
 mimi angry
-ミミ> くまだ さん 。 もう 、 だめ です 。 | {くまだ Kumada}. It's too late.
+ミミ> くまだ さん 。 もう 、 だめ です 。 | {くまだ Kumada}. (It) {です is} {だめ no good} {もう anymore}.
 * titles
 % 二年[にねん] 前[まえ] | Two Years Ago
 [xn5cpersonhouse wide] The director bows very low. Taku stands by the sign with his arms at his sides.
@@ -66,47 +66,47 @@ mimi angry
 haru 112 plain wear=work
 boss 240 sad pose=bow
 * wait .6
-園長> … すみません でした 。 | ...I'm so {すみません sorry}.
+園長> … すみません でした 。 | ...{すみません+でした My apologies}.
 boss sad pose=none
-園長> 二年[にねん] 前[まえ] 、 ライオン が いなく なりました=なる 。 お客[きゃく]さん も 、 来[こ]なく=来る なりました=なる 。 | {二年 Two years} {前 ago}, the {ライオン lion} left. Then the {お客さん visitors} stopped coming, {も too}.
-園長> みんな で 、 考[かんが]えました=考える 。 「 何[なに] が 、 いちばん 珍[めずら]しい です か 。 」 | We {みんな all} {考えました thought} about it. "{何 What's} the {いちばん most} {珍しい unusual} thing there is?"
+園長> 二年[にねん] 前[まえ] 、 ライオン が いなく なりました=なる 。 お客[きゃく]さん も 、 来[こ]なく=来る なりました=なる 。 | {二年 Two years} {前 ago}, the {ライオン lion} {いなく+なりました went away}. {お客さん Visitors} {来なく+なりました#2 stopped coming}, {も too}.
+園長> みんな で 、 考[かんが]えました=考える 。 「 何[なに] が 、 いちばん 珍[めずら]しい です か 。 」 | {みんな All} together, (we) {考えました thought}. "{何 What} {です is} the {いちばん most} {珍しい unusual}?"
 haru puzzled
-タク> … 人[ひと] は 、 珍[めずら]しく ない です よ 。 | ...{人 People} aren't unusual.
+タク> … 人[ひと] は 、 珍[めずら]しく ない です よ 。 | ...{人 People} {珍しく+ない aren't unusual}.
 boss puzzled
-園長> どうぶつえん に 、 いません=いる よ 。 | {いません There aren't any} in a {どうぶつえん zoo}.
+園長> どうぶつえん に 、 いません=いる よ 。 | {いません There are none} in a {どうぶつえん zoo}.
 * mark rare
 * wait 1.2
 haru shock
-タク> … はい 。 いません=いる ね 。 | ...{はい True}. {いません There aren't}.
+タク> … はい 。 いません=いる ね 。 | ...{はい True}. {いません There are none}, {ね are there}?
 * wait .8
 [xn5cpersonhouse mid] Taku looks down. Kumada's eyes are full of tears.
 * noise birds
 haru 100 sad wear=work
 kumada 236 cry wear=overcoat
 * wait .6
-タク> わたし は 、 ここ で 、 何[なに] も しません=する でした ね 。 いす に 座[すわ]って=座る 、 お弁当[べんとう] を 食[た]べて=食べる … 。 | {わたし I} never did {何+も anything} {ここ here}, did I? I {座って sat} on a {いす chair}, {食べて ate} my {お弁当 lunch}...
-くまだ> でも 、 みんな に 手[て] を 振[ふ]りました ！ | {でも But} you {振りました waved} to {みんな everybody}!
-くまだ> 毎日[まいにち] 、 みんな に 、 おはよう と 言[い]いました=言う ！ | {毎日 Every day}, you {言いました said} {おはよう good morning} to {みんな everybody}!
+タク> わたし は 、 ここ で 、 何[なに] も しません=する でした ね 。 いす に 座[すわ]って=座る 、 お弁当[べんとう] を 食[た]べて=食べる … 。 | {わたし I} {しません+でした didn't do} {何+も anything} {ここ here}, {ね right}? (I) {座って sat} on a {いす chair}, {食べて ate} (my) {お弁当 boxed lunch}...
+くまだ> でも 、 みんな に 手[て] を 振[ふ]りました ！ | {でも But} (you) {振りました waved} (your) {手 hand} to {みんな everyone}!
+くまだ> 毎日[まいにち] 、 みんな に 、 おはよう と 言[い]いました=言う ！ | {毎日 Every day}, (you) {言いました said} {おはよう good morning} to {みんな everyone}!
 haru shock
 * wait 1
 haru plain
 kumada sad
-くまだ> … タク さん 。 怒[おこ]って=怒る います=いる か 。 | ...{タク Taku}. {怒って+います Are you angry}?
+くまだ> … タク さん 。 怒[おこ]って=怒る います=いる か 。 | ...{タク Taku}. Are (you) {怒って+います angry}?
 * wait 1.2
 haru angry
-タク> … はい 。 怒[おこ]って=怒る います=いる 。 | ...{はい Yes}. {怒って+います I'm angry}.
+タク> … はい 。 怒[おこ]って=怒る います=いる 。 | ...{はい Yes}. (I) {怒って+います am angry}.
 kumada shock
 * wait 1
-タク> この 紙[かみ] は 、 うそ です 。 わたし は 、 ここ で 一度[いちど] も 寝[ね]て=寝る いません=いる 。 | {この This} {紙 sign} is {うそ not true}. I've never {一度+も once} {寝て slept} {ここ here}.
+タク> この 紙[かみ] は 、 うそ です 。 わたし は 、 ここ で 一度[いちど] も 寝[ね]て=寝る いません=いる 。 | {この This} {紙 sign} {です is} a {うそ lie}. {わたし I} {寝て+いません haven't slept} {ここ here} {一度+も even once}.
 * mark angry
 * wait .8
 kumada puzzled
-?> くまだ | … 紙[かみ] の 、 どこ が だめ です か 。 | ...{どこ Which part} of the {紙 sign} is {だめ wrong}? | タク
-- right | 「 昼寝[ひるね] が 好[す]き です 」 の 所[ところ] です 。 | The {所 part} about {好き liking} {昼寝 naps}.
-- near | 全部[ぜんぶ] です 。 | {全部 All} of it. | え ？ 「 人[ひと] 」 も です か 。 … くま です か ！？ | {え What}? "{人 Person}" {も too}? ...Are you a {くま bear}?!
-- wrong | 「 人[ひと] 」 の 所[ところ] です 。 わたし は 、 人[ひと] じゃ ない です 。 | The "{人 person}" {所 part}. {わたし I'm} {じゃ+ない not} a {人 person}. | … え ？ … 何[なん] です か ？ | ...{え What}? ...Then {何 what} are you?
+?> くまだ | … 紙[かみ] の 、 どこ が だめ です か 。 | ...{どこ What part} of the {紙 sign} {です is} {だめ wrong}? | タク
+- right | 「 昼寝[ひるね] が 好[す]き です 」 の 所[ところ] です 。 | The {所 part} (that says) "{好き Likes} {昼寝 naps}."
+- near | 全部[ぜんぶ] です 。 | {全部 Everything}. | え ？ 「 人[ひと] 」 も です か 。 … くま です か ！？ | {え What}? "{人 Person}," {も too}? ...{です#2 Are} (you) a {くま bear}?!
+- wrong | 「 人[ひと] 」 の 所[ところ] です 。 わたし は 、 人[ひと] じゃ ない です 。 | The "{人 person}" {所 part}. {わたし I} {じゃ+ない am not} a {人#2 person}. | … え ？ … 何[なん] です か ？ | ...{え What}? ...{何 What} {です are} (you)?
 * wait .6
-タク> ちょっと 、 家[うち] へ 帰[かえ]ります=帰る 。 | I'm {帰ります going} {家 home} for a while.
+タク> ちょっと 、 家[うち] へ 帰[かえ]ります=帰る 。 | (I) {帰ります am going} {家 home} {ちょっと for a bit}.
 haru offL by=walk in=1.4
 kumada cry
 * wait 1.2
@@ -117,21 +117,21 @@ kumada 84 sad wear=overcoat
 boss 156 sad
 mimi 284 plain ears=up face=-1
 * wait .8
-園長> … 何[なに] が 聞[き]こえます=聞こえる か 。 | ...{何 What} can you {聞こえます hear}? | whisper
+園長> … 何[なに] が 聞[き]こえます=聞こえる か 。 | ...{何 What} can (you) {聞こえます hear}? | whisper
 * sound write
 * wait .6
-ミミ> … 鉛筆[えんぴつ] です 。 何[なに] か 、 書[か]いて=書く います=いる 。 | ...A {鉛筆 pencil}. He's {書いて writing} {何+か something}. | whisper
+ミミ> … 鉛筆[えんぴつ] です 。 何[なに] か 、 書[か]いて=書く います=いる 。 | ...A {鉛筆 pencil}. (He) {書いて+います is writing} {何+か something}. | whisper
 boss shock
-園長> 仕事[しごと] を 、 やめます=やめる か ！ | He's {やめます quitting} his {仕事 job}! | whisper
+園長> 仕事[しごと] を 、 やめます=やめる か ！ | Will (he) {やめます quit} (his) {仕事 job}?! | whisper
 kumada cry
 mimi angry
-ミミ> しーっ ！ … まだ 、 わかりません=わかる 。 | {しーっ Shh}! ...We {わかりません don't know} that {まだ yet}. | whisper
+ミミ> しーっ ！ … まだ 、 わかりません=わかる 。 | {しーっ Shh}! ...(I) {わかりません don't know} {まだ yet}. | whisper
 * sound paper
 mimi shock
-ミミ> … あ 。 紙[かみ] を 、 捨[す]てました=捨てる 。 … もう 一枚[いちまい] 、 書[か]いて=書く います=いる 。 | ...{あ Oh}. He {捨てました threw away} the {紙 paper}. ...He's {書いて writing} another {一枚 one}. | whisper
+ミミ> … あ 。 紙[かみ] を 、 捨[す]てました=捨てる 。 … もう 一枚[いちまい] 、 書[か]いて=書く います=いる 。 | ...{あ Oh}. (He) {捨てました threw away} the {紙 paper}. ...(He) {書いて+います is writing} {もう+一枚 another one}. | whisper
 * mark pencil
 * wait 1
-くまだ> … たくさん 、 書[か]きます=書く ね 。 | ...He has {たくさん a lot} to {書きます write}, doesn't he? | whisper
+くまだ> … たくさん 、 書[か]きます=書く ね 。 | ...(He) {書きます writes} {たくさん a lot}, {ね right}? | whisper
 * wait 1.2
 [room wide time=night] Inside, Taku sits at a low table with a sheet of paper in front of him. He looks at it, and laughs a little.
 * noise crickets
@@ -142,7 +142,7 @@ haru 160 puzzled pose=sit hold=xn5cnewpaper,r,40
 * wait 1
 haru happy
 * wait .6
-タク> … よし 。 | ...{よし There}. | think
+タク> … よし 。 | ...{よし Good}. | think
 * wait 1
 % 空[あ]いた いす | The Empty Chair
 [xn5cpersonhouse wide] The next morning. It's ten, and there's nobody in the window, and the sign on its post is blank. The director and Ponkotsu stand outside.
@@ -154,9 +154,9 @@ ponkotsu 258 plain
 * wait .6
 ポンコツ3号> 動物[どうぶつ] 、 三[さん]びき 。 | {三びき Three} {動物 animals}.
 boss cry
-園長> … 三[さん]びき 、 です か 。 | ...{三びき Three}, is it?
+園長> … 三[さん]びき 、 です か 。 | ...{三びき Three}?
 * wait 1
-ポンコツ3号> … エラー で は ありません=ある 。 | ...This is {ありません not} an {エラー error}.
+ポンコツ3号> … エラー で は ありません=ある 。 | ...(It) {ありません is not} an {エラー error}.
 * mark three
 * wait 1.2
 [xn5cpersonhouse wide] Taku comes along the path with a big sheet of paper in both hands. The director shuts his eyes.
@@ -165,28 +165,28 @@ boss cry
 haru 68 plain wear=work hold=xn5cnewpaper,both,46 from=left by=walk in=1.4
 boss 196 sad face=-1
 * wait .4
-タク> おはようございます 。 遅[おそ]く なりました=なる 。 | {おはようございます Good morning}. Sorry I'm {遅く late}.
-園長> タク さん … 。 仕事[しごと] を 、 やめます=やめる か 。 | {タク Taku}... Are you {やめます quitting} your {仕事 job}?
+タク> おはようございます 。 遅[おそ]く なりました=なる 。 | {おはようございます Good morning}. {遅く+なりました Sorry to be late}.
+園長> タク さん … 。 仕事[しごと] を 、 やめます=やめる か 。 | {タク Taku}... Will (you) {やめます quit} (your) {仕事 job}?
 haru puzzled
-タク> え ？ やめません=やめる よ 。 | {え What}? I'm {やめません not quitting}.
+タク> え ？ やめません=やめる よ 。 | {え What}? (I) {やめません won't quit}.
 boss shock
-タク> 新[あたら]しい 紙[かみ] です 。 うそ は 、 だめ です から 。 | It's a {新しい new} {紙 sign}. {から Because} {うそ lies} are {だめ no good}.
+タク> 新[あたら]しい 紙[かみ] です 。 うそ は 、 だめ です から 。 | (It) {です is} a {新しい new} {紙 sign}. {から Because} {うそ lies} {です#2 are} {だめ no good}.
 * mark quit
 * wait .8
 haru happy
-タク> わたし は 、 昼寝[ひるね] より 、 好[す]き な もの が あります=ある 。 毎日[まいにち] 、 ここ に 来[く]る から 、 わかりました=わかる 。 | {あります There's} something I {好き like} {より more than} {昼寝 naps}. I {わかりました found out} {から because} I {来る come} {ここ here} {毎日 every day}.
+タク> わたし は 、 昼寝[ひるね] より 、 もっと 好[す]き な もの が あります=ある 。 毎日[まいにち] 、 ここ に 来[く]る から 、 わかりました=わかる 。 | {あります There is} {もの something} {わたし I} {好き like} {もっと more} {より than} {昼寝 naps}. {から Because} (I) {来る come} {ここ here} {毎日 every day}, (I) {わかりました found out}.
 boss puzzled
-?> 園長 | … 何[なに] が 好[す]き です か 。 | ...{何 What} do you {好き like}? | タク
+?> 園長 | … 何[なに] が 好[す]き です か 。 | ...{何 What} do (you) {好き like}? | タク
 - right | ここ の みんな です 。 | {みんな Everyone} {ここ here}.
-- near | ここ の お弁当[べんとう] です 。 | The {お弁当 lunches} {ここ here}. | ああ 、 おいしい です ね 。 … それ だけ です か 。 | {ああ Ah}, they're {おいしい good}, aren't they? ...Is {それ that} {だけ all}?
-- wrong | この いす です 。 | {この This} {いす chair}. | … いす … 。 わたし たち は 、 いす の 次[つぎ] です か … 。 | ...The {いす chair}... So {わたし+たち we} come {次 after} the {いす chair}...
+- near | ここ の お弁当[べんとう] です 。 | The {お弁当 boxed lunches} {ここ here}. | ああ 、 おいしい です ね 。 … それ だけ です か 。 | {ああ Ah}, (they) {です are} {おいしい good}, {ね right}? ...{です#2 Is} {それ that} {だけ all}?
+- wrong | この いす です 。 | {この This} {いす chair}. | … いす … 。 わたし たち は 、 いす の 次[つぎ] です か … 。 | ...The {いす chair}... {です Are} {わたし+たち we} {次 next} after the {いす#2 chair}...?
 &= before
 [xn5cstaffrain wide] Taku looks at the big window, and then at the chair.
 * noise rain
 + chair 210 190 100 back
 haru 90 shock wear=work
 * wait .8
-タク> … この 部屋[へや] です 。 | ...It's {この this} {部屋 room}.
+タク> … この 部屋[へや] です 。 | ...(It) {です is} {この this} {部屋 room}.
 * wait .8
 &= good | みんな | Everyone | ここの みんな です is four short words. The director had to sit down. Kumada needed a second handkerchief.
 ^ タク さん は 、 「 ここ の みんな 」 が 好[す]き です 。 園長[えんちょう] も 、 くまだ さん も 、 泣[な]きました 。
@@ -196,7 +196,7 @@ boss 60 cry
 haru 162 sweat wear=work
 kumada 272 cry
 * wait .8
-くまだ> わたし たち も … 好[す]き です ！ | {わたし+たち We} {好き like} you, {も too}!
+くまだ> わたし たち も … 好[す]き です ！ | {わたし+たち We}... {好き like} (you), {も too}!
 * wait 1
 &= oops for=2 | いす の 次[つぎ] | After the Chair | The director polished that chair every morning for a week. If Taku liked it that much, it had to be a very good chair.
 ^ タク さん が いちばん 好[す]き な もの は 、 いす で は ありません=ある 。 でも 、 園長[えんちょう] は 、 毎日[まいにち] いす を 掃除[そうじ] しました 。
@@ -207,10 +207,10 @@ boss 228 plain pose=bow
 kumada 58 plain pose=bow
 haru 312 sweat head,head wear=work
 * wait .8
-園長> … いす さん 、 おはようございます 。 | ...{おはようございます Good morning}, Mr. {いす Chair}.
+園長> … いす さん 、 おはようございます 。 | ...Mr. {いす Chair}, {おはようございます good morning}.
 * wait 1
 &= always
-% 新[あたら]しい 紙[かみ] | The New Sign
+% 新[あたら]しい 紙[かみ] | A New Sign
 [tabletop close] The new sign, close up, up on its post.
 * noise birds
 + xn5cpersonsignnew 160 236 250
@@ -227,8 +227,8 @@ haru 158 happy wave,hold g=152 k=.62 wear=work hold=bento,r,40
 + xn5cfamilyback 268 184 130
 * wait 1.2
 * react haru wave
-タク> … 仕事[しごと] は 、 いつも と 同[おな]じ です 。 | ...The {仕事 job} is the {同じ same} {いつも as always}. | think
-タク> でも 、 今日[きょう] は 、 知[し]って=知る います=いる 。 | {でも But} {今日 today}, I {知って+います know} what it is. | think
+タク> … 仕事[しごと] は 、 いつも と 同[おな]じ です 。 | ...(My) {仕事 job} {です is} {同じ the same} as {いつも always}. | think
+タク> でも 、 今日[きょう] は 、 知[し]って=知る います=いる 。 | {でも But} {今日 today}, (I) {知って+います know}. | think
 * wait 1.2
 [xn5czoogate wide time=evening] It's five. Everyone walks out through the gate together. The director looks nervous again.
 * noise evening
@@ -243,15 +243,15 @@ boss 288 sweat face=-1
 園長> タク さん … 。 明日[あした] … 。 | {タク Taku}... {明日 Tomorrow}...
 haru sad
 * wait 1.2
-タク> … 「 明日[あした] は 、 来[こ]なくて=来る いい です 」 です か 。 前[まえ] の 仕事[しごと] は 、 五[いつ]つ とも 、 そう でした=だ 。 | ..."You don't have to {来なくて come} {明日 tomorrow}"? That's how it went at all {五つ five} of my {前 old} {仕事 jobs}.
+タク> … 「 明日[あした] は 、 来[こ]なくて=来る いい です 」 です か 。 前[まえ] の 仕事[しごと] は 、 五[いつ]つ とも 、 そう でした=だ 。 | ..."(You) {来なくて+いい don't have to come} {明日 tomorrow}"? {五つ+とも All five} of (my) {前 previous} {仕事 jobs} {でした were} {そう like that}.
 boss shock
-園長> いいえ ！ 「 明日[あした] も 、 来[き]て=来る ください=くださる 」 です ！ | {いいえ No}! It's "{ください Please} {来て come} {明日 tomorrow}, {も too}"!
+園長> いいえ ！ 「 明日[あした] も 、 来[き]て=来る ください=くださる 」 です ！ | {いいえ No}! (It) {です is} "{ください Please} {来て come} {明日 tomorrow}, {も too}"!
 * mark tomorrow
 * wait 1
 haru cry
 * wait .8
 haru happy
-タク> … はい 。 隣[となり] です から 。 | ...{はい I will}. I only live {隣 next door}.
+タク> … はい 。 隣[となり] です から 。 | ...{はい Yes}. {から Because} (I) {です am} {隣 next door}.
 * wait 1
 [xn5czoogate wide] The next morning. Taku comes to the ticket window, as he does every day. Ponkotsu lights up.
 * noise birds
@@ -263,8 +263,8 @@ haru 110 happy from=left by=walk in=1.2
 haru shock
 * mark adult
 * wait 1.4
-タク> … 今[いま] 、 「 大人[おとな] 」 と 言[い]いました=言う か ！ | ...Did you {言いました say} "{大人 adult}" {今 just now}?!
-ポンコツ3号> 四[よん]ひき 、 全部[ぜんぶ] 、 います=いる 。 開[あ]けます=開ける 。 | {四ひき Four}, and {全部 all} {います here}. {開けます Opening} up.
+タク> … 今[いま] 、 「 大人[おとな] 」 と 言[い]いました=言う か ！ | ...Did (you) {言いました say} "{大人 adult}" {今 just now}?!
+ポンコツ3号> 四[よん]ひき 、 全部[ぜんぶ] 、 います=いる 。 開[あ]けます=開ける 。 | {四ひき Four}. {全部 All} {います are here}. (We) {開けます are opening}.
 * wait 1
 [xn5czoogate wide] A little later. Somebody stands at the ticket window with a small suitcase and a towel around their neck. From behind, they're mostly hair.
 * noise birds
@@ -276,7 +276,7 @@ ponkotsu 252 plain
 * sound robot-beep
 ポンコツ3号> 子供[こども] 、 一枚[いちまい] 。 | {一枚 One} {子供 child}.
 * wait 1.4
-レオ> … 人[ひと] を 、 見[み]に=見る 来[き]ました=来る 。 | ...I {来ました came} to {見に see} the {人 person}.
+レオ> … 人[ひと] を 、 見[み]に=見る 来[き]ました=来る 。 | ...(I) {来ました came} {見に to see} the {人 person}.
 ponkotsu shock
 * mark leo
 * wait 2
@@ -290,7 +290,7 @@ haru 158 happy wave,down g=152 k=.62 wear=work
 + xn5cleowave 230 196 80
 * wait 1
 * react haru wave
-レオ> … 人[ひと] は 、 元気[げんき] です ね 。 | ...The {人 person} is doing {元気 well}.
+レオ> … 人[ひと] は 、 元気[げんき] です ね 。 | ...The {人 person} {です is} {元気 well}, {ね right}?
 * wait 1.6
 ? タク さん は 、 どうして 怒[おこ]りました=怒る か 。 | 紙[かみ] が うそ でした=だ から 。 | 人[ひと] は 動物[どうぶつ] じゃ ない から 。 | 仕事[しごと] が 多[おお]かった から 。
 = angry | Being on show didn't bother him much. Being called a napper did. | Why was Taku angry?

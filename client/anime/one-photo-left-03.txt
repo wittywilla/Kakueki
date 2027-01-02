@@ -28,14 +28,14 @@
 yu 236 proud
 mei 84 happy
 * wait .5
-ユウ> 今日[きょう] は 、 大丈夫[だいじょうぶ] です ！ | It's going to work {今日 today}!
+ユウ> 今日[きょう] は 、 大丈夫[だいじょうぶ] です ！ | {今日 Today}, (it) {です will be} {大丈夫 OK}!
 * sound steam
 yu shock
 * sound thump
 * camera shake
 * wait 1
 yu sweat
-ユウ> … 明日[あした] は 、 大丈夫[だいじょうぶ] です 。 | ...It's going to work {明日 tomorrow}.
+ユウ> … 明日[あした] は 、 大丈夫[だいじょうぶ] です 。 | ...{明日 Tomorrow}, (it) {です will be} {大丈夫 OK}.
 mei laugh
 * wait .8
 [tabletop close] The photo of the bicycle lies on a table. Only the bottom half is in it: two small wheels, a red frame, and the tip of a dog's tail.
@@ -43,19 +43,20 @@ mei laugh
 + xn5cphbicycle 170 98 185
 * sound paper
 * wait .8
-メイ> 子供[こども] の 自転車[じてんしゃ] です ね 。 | It's a child's {自転車 bicycle}, {ね isn't it}? | off
-ユウ> パン屋[や] さん の お客[きゃく]さん も 、 小[ちい]さい です ね 。 … あ ！ | The bakery's {お客さん customer} was {小さい small}, {も too}. ...{あ Oh}! | off
+メイ> 子供[こども] の 自転車[じてんしゃ] です ね 。 | (It) {です is} a {子供 child's} {自転車 bicycle}, {ね isn't it}? | off
+ユウ> パン屋[や] さん の お客[きゃく]さん も 、 小[ちい]さい です ね 。 … あ ！ | The {パン屋 bakery's} {お客さん customer} {です is} {小さい small}, {も too}. ...{あ Oh}! | off
 * wait .7
 [xn5cphotoshop mid] Yū leans in with shining glasses. Mei waits.
 * noise office
 yu 226 love
++ xn5cshopcounter 252 188 100
 mei 104 puzzled
 ユウ> 子供[こども] が 、 写真[しゃしん] を 撮[と]りました=撮る ！ | A {子供 child} {撮りました took} the {写真 photos}!
 * wait .7
 mei plain
-メイ> この カメラ は 、 高[たか]い です よ 。 子供[こども] は 、 使[つか]いません=使う 。 | {この This} is an {高い expensive} {カメラ camera}. A {子供 child} wouldn't {使いません use} it.
+メイ> この カメラ は 、 高[たか]い です よ 。 子供[こども] は 、 使[つか]いません=使う 。 | {この This} {カメラ camera} {です is} {高い expensive}. A {子供 child} {使いません wouldn't use} (it).
 yu sad
-ユウ> … そう です ね 。 じゃあ 、 とても 小[ちい]さい 大人[おとな] です 。 | ...Good point. {じゃあ Then} it's a {とても very} {小さい small} {大人 adult}.
+ユウ> … そう です ね 。 じゃあ 、 とても 小[ちい]さい 大人[おとな] です 。 | ...{そう+です True}. {じゃあ Then} (it) {です#2 is} a {とても very} {小さい small} {大人 adult}.
 mei sweat
 * wait .9
 * titles
@@ -65,10 +66,10 @@ mei sweat
 + xn5cdog 244 192 110
 mei 124 happy from=left by=walk in=1.4
 * wait .4
-メイ> こんにちは 。 … 自転車[じてんしゃ]屋[や]さん は 、 どこ です か 。 | {こんにちは Hello}. ...{どこ Where's} the {自転車屋さん bicycle shop}?
+メイ> こんにちは 。 … 自転車[じてんしゃ]屋[や]さん は 、 どこ です か 。 | {こんにちは Hello}. ...{どこ Where} {です is} the {自転車屋さん bicycle shop}?
 * wait 1
 mei sweat
-メイ> … すみません 。 犬[いぬ] に 聞[き]きました=聞く 。 | ...{すみません Sorry}. I just {聞きました asked} a {犬 dog}.
+メイ> … すみません 。 犬[いぬ] に 聞[き]きました=聞く 。 | ...{すみません Sorry}. (I) {聞きました asked} a {犬 dog}.
 * sound bike-bell
 * wait .5
 mei shock
@@ -81,26 +82,26 @@ sumi 272 plain back=1
 * sound steam
 mei 66 happy from=left by=walk in=1.2
 * wait .3
-スミさん> それ は 、 売[う]りません=売る 。 | {それ That} one's {売りません not for sale}.
+スミさん> それ は 、 売[う]りません=売る 。 | (I) {売りません won't sell} {それ that}.
 mei shock
 * wait .8
-メイ> … あの 、 まだ 、 何[なに]も 言[い]っていません=言う 。 | ...{あの Um}, I {言っていません haven't said} {何も anything} {まだ yet}.
+メイ> … あの 、 まだ 、 何[なに]も 言[い]っていません=言う 。 | ...{あの Um}, (I) {言っていません haven't said} {何も anything} {まだ yet}.
 sumi happy back=0
-スミさん> みんな 、 聞[き]きます=聞く から 。 | {みんな Everybody} {聞きます asks}.
+スミさん> みんな 、 聞[き]きます=聞く から 。 | {から Because} {みんな everybody} {聞きます asks}.
 * wait .6
 mei plain hold=xn5cphbicycle,both,70
 * sound paper
-メイ> この 写真[しゃしん] の 自転車[じてんしゃ] です か 。 | Is {この this} the {自転車 bicycle} in this {写真 photo}?
+メイ> この 写真[しゃしん] の 自転車[じてんしゃ] です か 。 | {です Is} (it) the {自転車 bicycle} in {この this} {写真 photo}?
 sumi shock
 * wait 1.2
 sumi puzzled
-スミさん> … どこ で 、 これ を ？ | ...{どこ Where} did you get {これ this}?
-メイ> おじいさん の カメラ です 。 | It was in my grandfather's {カメラ camera}.
+スミさん> … この 写真[しゃしん] は 、 どこ に ありました=ある か 。 | ...{どこ Where} {ありました was} {この this} {写真 photo}?
+メイ> おじいさん の カメラ の 中[なか] です 。 | {中 In} (my) {おじいさん grandfather's} {カメラ camera}.
 * camera in to=sumi zoom=1.7 in=0
 sumi plain
 * wait 1.2
 sumi happy
-スミさん> … ああ 。 そう です か 。 | ...{ああ Ah}. {そう Is that so}.
+スミさん> … ああ 。 そう です か 。 | ...{ああ Ah}. {そう+です Is that so}.
 * camera home in=0
 * wait .6
 [xn5cbikeshop mid] Ms. Sumi stands beside the red bicycle and looks at Mei.
@@ -108,36 +109,36 @@ sumi happy
 + xn5credbike 170 206 120
 sumi 262 plain
 mei 76 puzzled
-スミさん> 二十二年[にじゅうにねん] 前[まえ] 、 壊[こわ]れました=壊れる 。 わたし が 、 直[なお]しました=直す 。 | {二十二年 Twenty-two years} {前 ago}, it {壊れました broke}. {わたし I} {直しました fixed} it.
+スミさん> 二十二年[にじゅうにねん] 前[まえ] 、 壊[こわ]れました=壊れる 。 わたし が 、 直[なお]しました=直す 。 | {二十二年 Twenty-two years} {前 ago}, (it) {壊れました broke}. {わたし I} {直しました fixed} (it).
 sumi sad
-スミさん> でも 、 あの 子[こ] は 、 来[き]ません=来る でした 。 | {でも But} {あの that} {子 child} never came back.
+スミさん> でも 、 あの 子[こ] は 、 来[き]ません=来る でした 。 | {でも But} {あの that} {子 child} {来ません+でした didn't come}.
 * mark child
 * wait .8
 mei shock
-メイ> 子供[こども] です か ！ … カメラ を 、 使[つか]いました=使う か 。 | A {子供 child}! ...And they {使いました used} the {カメラ camera}?
+メイ> 子供[こども] です か ！ … カメラ を 、 使[つか]いました=使う か 。 | A {子供 child}! ...Did (they) {使いました use} the {カメラ camera}?
 sumi happy
-スミさん> はい 。 毎日[まいにち] 。 とても 、 上手[じょうず] でした=だ 。 | {はい Yes}. {毎日 Every day}. {とても Very} {上手 good at} it, too.
+スミさん> はい 。 毎日[まいにち] 。 とても 、 上手[じょうず] でした=だ 。 | {はい Yes}. {毎日 Every day}. (They) {でした were} {とても very} {上手 good} (at it).
 mei sweat
-メイ> … ユウ さん に 、 謝[あやま]ります=謝る 。 | ...I owe {ユウ Yū} an apology. | think
+メイ> … ユウ さん に 、 謝[あやま]ります=謝る 。 | ...(I) {謝ります will apologize} to {ユウ Yū}. | think
 * wait .7
 mei plain
-スミさん> 毎月[まいつき] 、 空気[くうき] を 入[い]れます=入れる 。 | I {入れます put} {空気 air} in the tires {毎月 every month}.
-?> スミさん | どうして 売[う]りません=売る か 。 わかります=わかる か 。 | Do you {わかります know} {どうして why} I {売りません don't sell} it? | メイ
-- right | まだ 、 あの 子[こ] の 自転車[じてんしゃ] です から 。 | {から Because} it {まだ still} belongs to {あの that} {子 child}.
-- near | 大切[たいせつ] です から 。 | {から Because} it's {大切 important}. | そう です 。 でも 、 誰[だれ] の です か 。 | It is. {でも But} {誰 whose} is it?
-- wrong | 誰[だれ]も 好[す]き じゃない です から 。 | {から Because} {誰も nobody} wants it. | えっ ！ みんな 、 大好[だいす]き です よ ！ 毎日[まいにち] 聞[き]きます=聞く よ ！ | {えっ What}! {みんな Everybody} {大好き loves} it! They {聞きます ask} me {毎日 every day}!
+スミさん> 毎月[まいつき] 、 空気[くうき] を 入[い]れます=入れる 。 | {毎月 Every month}, (I) {入れます put} {空気 air} (in it).
+?> スミさん | どうして 売[う]りません=売る か 。 わかります=わかる か 。 | {どうして Why} is (it) {売りません not for sale}? Do (you) {わかります know}? | メイ
+- right | まだ 、 あの 子[こ] の 自転車[じてんしゃ] です から 。 | {から Because} (it) {です is} {まだ still} {あの that} {子 child's} {自転車 bicycle}.
+- near | 大切[たいせつ] です から 。 | {から Because} (it) {です is} {大切 important}. | そう です 。 でも 、 誰[だれ] の です か 。 | {そう+です Right}. {でも But} {誰 whose} {です#2 is} (it)?
+- wrong | 誰[だれ]も 好[す]き じゃない です から 。 | {から Because} {誰も nobody} {好き+じゃない likes} (it). | えっ ！ みんな 、 大好[だいす]き です よ ！ 毎日[まいにち] 聞[き]きます=聞く よ ！ | {えっ What}! {みんな Everybody} {大好き loves} (it)! (They) {聞きます ask} {毎日 every day}!
 * wait .5
 sumi happy
 mei happy
-メイ> この 町[まち] の 人[ひと] は 、 みんな 、 待[ま]っています=待つ ね 。 | {みんな Everybody} in {この this} {町 town} is {待っています waiting} for somebody.
+メイ> この 町[まち] の 人[ひと] は 、 みんな 、 待[ま]っています=待つ ね 。 | {みんな Everybody} in {この this} {町 town} {待っています is waiting}, {ね right}?
 * wait .9
 % 「 メ 」 | "Me"
 [tabletop close] The name on the red bicycle, close up. It says メ. The rest has been rubbed away.
 * noise none
 + xn5cnameplate 170 104 100
 * wait 1
-メイ> … メ 。 | ...Me. | off
-スミさん> 名前[なまえ] です 。 あと は 、 消[き]えました=消える 。 | It's a {名前 name}. The rest has worn off. | off
+メイ> … メ 。 | ...{メ Me}. | off
+スミさん> 名前[なまえ] です 。 あと は 、 消[き]えました=消える 。 | (It) {です is} a {名前 name}. The {あと rest} {消えました disappeared}. | off
 * mark me
 * wait .8
 [xn5cbikeshop mid] Mei thinks hard. Ms. Sumi watches her, and waits.
@@ -147,17 +148,17 @@ mei 92 puzzled chin,down
 メイ> メグ さん … ？ メアリー さん … ？ | {メグ Meg}...? {メアリー Mary}...?
 * wait .8
 sumi plain
-スミさん> … お客[きゃく]さん 、 お名前[なまえ] は ？ | ...{お客さん Ma'am}, your {お名前 name}?
+スミさん> … お客[きゃく]さん 、 お名前[なまえ] は ？ | ...{お客さん Ma'am}, (your) {お名前 name}?
 mei happy down,down
-メイ> メイ です 。 | {メイ Mei}.
+メイ> メイ です 。 | (I) {です am} {メイ Mei}.
 * wait 1.6
 mei plain
 * wait .9
 mei sweat
-メイ> … メ の 名前[なまえ] は 、 多[おお]い です ね ！ | ...There sure are {多い a lot of} names with "me"!
+メイ> … メ の 名前[なまえ] は 、 多[おお]い です ね ！ | ...There {です are} {多い a lot of} {名前 names} with {メ "Me"}, {ね huh}!
 * wait .6
 sumi smug
-スミさん> … 多[おお]い です ね 。 | ...There sure are.
+スミさん> … 多[おお]い です ね 。 | ...There {です are} {多い a lot}.
 * wait .9
 % 乗[の]りません=乗る | I Don't Ride
 [xn5cbikeshop wide] Ms. Sumi has rolled out a tall green bicycle with a basket, next to the small red one. Mei takes a step back.
@@ -167,30 +168,30 @@ sumi smug
 sumi 298 happy
 mei 54 sweat
 * sound bike-bell
-スミさん> ちょっと 、 乗[の]って=乗る ください=くださる 。 | Go on, try this one.
+スミさん> ちょっと 、 乗[の]って=乗る ください=くださる 。 | {ください Please} {乗って ride} (it) {ちょっと for a bit}.
 mei shock
-メイ> わたし ？ いいえ 、 乗[の]った=乗る こと が 、 ありません=ある 。 | Me? {いいえ No}, {わたし I've} never ridden one.
+メイ> わたし ？ いいえ 、 乗[の]った=乗る こと が 、 ありません=ある 。 | {わたし Me}? {いいえ No}, (I) {乗った+ありません have never ridden} (one).
 * mark never
 * wait .6
 スミさん> 本当[ほんとう]に ？ | {本当に Really}?
 mei puzzled
 * wait .8
-?> スミさん | どう します=する か 。 | So, what'll it be? | メイ
-- right | 少[すこ]し 怖[こわ]い です 。 でも 、 乗[の]ります=乗る 。 | I'm {少し a little} {怖い scared}. {でも But} I'll {乗ります ride} it.
-- near | 少[すこ]し 怖[こわ]い です 。 | I'm {少し a little} {怖い scared}. | 怖[こわ]い です ね 。 でも 、 乗[の]ります=乗る か 。 | It is {怖い scary}. {でも But} will you {乗ります ride} it?
-- wrong | じゃあ 、 小[ちい]さい 自転車[じてんしゃ] に 乗[の]ります=乗る 。 | {じゃあ Then} I'll {乗ります ride} the {小さい small} one. | えっ 。 それ は 、 子供[こども] の です よ 。 | {えっ Huh}? {それ That} one's for a {子供 child}.
+?> スミさん | どう します=する か 。 | {どう What} will (you) {します do}? | メイ
+- right | 少[すこ]し 怖[こわ]い です 。 でも 、 乗[の]ります=乗る 。 | (It) {です is} {少し a little} {怖い scary}. {でも But} (I) {乗ります will ride}.
+- near | 少[すこ]し 怖[こわ]い です 。 | (It) {です is} {少し a little} {怖い scary}. | 怖[こわ]い です ね 。 でも 、 乗[の]ります=乗る か 。 | (It) {です is} {怖い scary}, {ね isn't it}? {でも But} will (you) {乗ります ride}?
+- wrong | じゃあ 、 小[ちい]さい 自転車[じてんしゃ] に 乗[の]ります=乗る 。 | {じゃあ Then} (I) {乗ります will ride} the {小さい small} {自転車 bicycle}. | えっ 。 それ は 、 子供[こども] の です よ 。 | {えっ Huh}? {それ That} {です is} a {子供 child's}.
 &= before
 [xn5cbakery wide] The bakery. Mei looks at a photo of a hand and some bread.
 * noise cafe
 mei 120 puzzled hold=xn5cphbread,both,66
-メイ> 誰[だれ] が 撮[と]りました=撮る か 。 | {誰 Who} {撮りました took} this?
+メイ> 誰[だれ] が 撮[と]りました=撮る か 。 | {誰 Who} {撮りました took} (it)?
 * wait .4
 [street wide time=evening] The street of small shops. Grandpa clutches his mouth, and sweats.
 * noise evening
 jii 200 sweat mouth,mouth
 おじいさん> … 知[し]らない=知る 。 | ...{知らない No idea}.
 * wait .4
-&= good | 怖[こわ]い です 。 でも | Scared, But | You can be scared and do it anyway. でも is a small word that changes everything after it.
+&= good | 怖[こわ]い です 。 でも | It's Scary. But... | You can be scared and do it anyway. でも is a small word that changes everything after it.
 ^ 怖[こわ]い です 。 でも 、 乗[の]ります 。 「 でも 」 の あと が 、 大切[たいせつ] です 。
 [xn5cbikeshop wide] Mei sits on the tall green bicycle with her eyes shut. Ms. Sumi stands right behind her.
 * noise crowd
@@ -198,9 +199,9 @@ jii 200 sweat mouth,mouth
 mei 170 cry pose=sit face=1 g=172
 sumi 84 happy
 * wait .8
-スミさん> 前[まえ] を 、 見[み]て=見る ください=くださる 。 | {見て Look} straight {前 ahead}.
+スミさん> 前[まえ] を 、 見[み]て=見る ください=くださる 。 | {ください Please} {見て look} {前 ahead}.
 mei shock
-メイ> は 、 はい ！ | O-Okay!
+メイ> は 、 はい ！ | Y-{はい Yes}!
 * wait .7
 &= oops for=2 | 子供[こども] の 自転車[じてんしゃ] | A Child's Bicycle | 小さい自転車 is the small bicycle. It was made for somebody about a meter tall. Mei is not.
 ^ 小[ちい]さい 自転車[じてんしゃ] は 、 子供[こども] の です 。 大人[おとな] は 、 乗[の]りません 。
@@ -211,7 +212,7 @@ mei 120 sweat pose=sit face=1 g=190
 sumi 264 laugh mouth,down
 * wait 1
 mei sad
-メイ> … 大[おお]きい 自転車[じてんしゃ] を 、 お願[ねが]いします=お願いする 。 | ...I'll take the {大きい big} one, {お願いします please}.
+メイ> … 大[おお]きい 自転車[じてんしゃ] を 、 お願[ねが]いします=お願いする 。 | ...The {大きい big} {自転車 bicycle}, {お願いします please}.
 sumi love
 * sound laugh
 * wait .8
@@ -222,7 +223,7 @@ sumi love
 + xn5cgreenbike 62 192 110 id=ride
 mei 52 shock pose=sit face=1 g=172
 * wait .4
-メイ> あ 、 あ 、 あ … 危[あぶ]ない ！ | {あ Ah}, {あ#2 ah}, {あ#3 ah}... Look out!
+メイ> あ 、 あ 、 あ … 危[あぶ]ない ！ | {あ Ah}, {あ#2 ah}, {あ#3 ah}... {危ない Watch out}!
 * move ride 190 192 in=2.2
 mei 180 shock by=slide in=2.2
 * wait .7
@@ -235,11 +236,11 @@ mei puzzled
 * noise wind
 mei 170 puzzled pose=sit face=1
 * wait .8
-メイ> 乗[の]っています=乗る 。 … どうして ？ | I'm {乗っています riding}. ...How? | think
+メイ> 乗[の]っています=乗る 。 … どうして ？ | (I) {乗っています am riding}. ...{どうして How come}? | think
 mei love
 * sound sparkle
 * wait 1.2
-[street wide] Mei rides off to the right. Three steps behind her, Grandpa is running with both hands out.
+[street wide] Mei rides off to the right. Three meters behind her, Grandpa is running with both hands out.
 * noise wind
 + xn5cgreenbike 230 192 110 id=ride
 mei 220 love pose=sit face=1 g=172
@@ -258,19 +259,19 @@ jii 180 plain pose=stand down,down
 mei 166 puzzled face=-1
 jii 74 tired belly,belly
 * wait .8
-メイ> おじいさん ！ どうして 、 疲[つか]れています=疲れる か 。 | {おじいさん Grandpa}! {どうして Why} are you so {疲れています tired}?
+メイ> おじいさん ！ どうして 、 疲[つか]れています=疲れる か 。 | {おじいさん Grandpa}! {どうして Why} are (you) {疲れています tired}?
 jii shock down,down
 * wait .6
 jii sweat
 おじいさん> … 知[し]らない=知る 。 | ...{知らない No idea}.
 * wait .8
 mei plain
-メイ> … 誰[だれ] が 、 わたし に 、 自転車[じてんしゃ] を 教[おし]えました=教える か 。 | ...{誰 Who} {教えました taught} {わたし me} to ride a {自転車 bicycle}?
+メイ> … 誰[だれ] が 、 わたし に 、 自転車[じてんしゃ] を 教[おし]えました=教える か 。 | ...{誰 Who} {教えました taught} {わたし me} (to ride) a {自転車 bicycle}?
 * camera in to=jii zoom=1.7 in=0
 jii plain
 * wait 1.4
 jii happy
-おじいさん> … パン 、 食[た]べる ？ | ...Want some {パン bread}?
+おじいさん> … パン 、 食[た]べる ？ | ...{食べる Eat} some {パン bread}?
 * camera home in=0
 mei shock
 * wait .9
@@ -279,17 +280,17 @@ mei shock
 + chair 132 190 90 back
 mei 132 puzzled front,front pose=sit face=-1 feet=slippers
 * wait 1
-メイ> 体[からだ] は 、 覚[おぼ]えています=覚える 。 | My {体 body} {覚えています remembers}. | think
+メイ> 体[からだ] は 、 覚[おぼ]えています=覚える 。 | (My) {体 body} {覚えています remembers}. | think
 * wait .9
 mei sad
-メイ> … わたし は 、 何[なに] を 忘[わす]れました=忘れる か 。 | ...{何 What} did {わたし I} forget? | think
+メイ> … わたし は 、 何[なに] を 忘[わす]れました=忘れる か 。 | ...{何 What} did {わたし I} {忘れました forget}? | think
 * wait 1.2
-&= next | 誰[だれ]も いません | Nobody on the Platform
+&= next | 誰[だれ]も いません | Nobody There
 [tabletop close] The next photo: an empty platform, a long time ago. Two shadows lie on the ground. One is tall, and one is very small.
 * noise none
 + xn5cphplatform 170 98 185
 * wait 1
-メイ> … 誰[だれ]も いません=いる 。 でも … 。 | ...There's {誰も nobody} there. {でも But}... | off
+メイ> … 誰[だれ]も いません=いる 。 でも … 。 | ...{誰も+いません Nobody is there}. {でも But}... | off
 * wait .6
 ? 赤[あか]い 自転車[じてんしゃ] は 、 どうして まだ お店[みせ] に あります=ある か 。 | 子供[こども] が 、 来[こ]なかった=来る から です 。 | まだ 、 壊[こわ]れている=壊れる から です 。 | とても 高[たか]い から です 。
 = child | She fixed it, and its owner never came. So she puts in air every month, just in case. | Why is the red bicycle still at the shop?

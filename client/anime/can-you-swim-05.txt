@@ -44,24 +44,24 @@ penda 96 sweat out,out empty=1 hat=swim
 + xn5cwater 170 196 100
 * sound water-drops
 * wait .8
-ペンダ> ノア さん は 、 いません=いる ！ | There's {いません no} {ノア Noa} here!
+ペンダ> ノア さん は 、 いません=いる ！ | {ノア Noa} {いません isn't here}!
 mori puzzled
-森コーチ> … でも 、 今[いま] 、 そこ に … 。 | ...{でも But} {今 just now}, right {そこ there}...
-ペンダ> 誰[だれ] も いません=いる 。 | {誰+も Nobody's} {いません here}.
+森コーチ> … でも 、 今[いま] 、 そこ に … 。 | ...{でも But} {今 just now}, {そこ there}...
+ペンダ> 誰[だれ] も いません=いる 。 | {誰+も Nobody} {いません is here}.
 * sound water-drops
 * wait 1
-森コーチ> … 水[みず] の 中[なか] から 、 何[なに] か 、 出[で]て=出る います=いる よ 。 | ...{何+か Something's} {出て coming} up {から from} {中 under} the {水 water}.
+森コーチ> … 水[みず] の 中[なか] から 、 何[なに] か 、 出[で]て=出る います=いる よ 。 | ...{何+か Something} {出て+います is coming out} {から from} {中 under} the {水 water}, {よ you know}.
 penda shock
 * mark bubbles
 * wait .8
 mori plain
-?> 森コーチ | 水[みず] の 中[なか] に 、 誰[だれ] か います=いる か 。 | Is there {誰+か somebody} {中 under} the {水 water}? | ペンダ
-- right | いいえ 、 誰[だれ] も いません=いる 。 | {いいえ No}, there's {誰+も nobody}.
-- near | はい 、 誰[だれ] か います=いる 。 | {はい Yes}, there's {誰+か somebody}. | … 誰[だれ] です か 。 | ...{誰 Who} is it?
-- wrong | 魚[さかな] が 、 二人[ふたり] います=いる 。 | There are {二人 two people} who are {魚 fish}. | … 「 二人[ふたり] 」 ？ 魚[さかな] は 、 一匹[いっぴき] 、 二匹[にひき] です よ 。 | ..."{二人 Two people}"? {魚 Fish} are {一匹 one fish}, {二匹 two fish}.
+?> 森コーチ | 水[みず] の 中[なか] に 、 誰[だれ] か います=いる か 。 | {います Is} {誰+か somebody} {中 in} the {水 water}? | ペンダ
+- right | いいえ 、 誰[だれ] も いません=いる 。 | {いいえ No}, {誰+も nobody} {いません is there}.
+- near | はい 、 誰[だれ] か います=いる 。 | {はい Yes}, {誰+か somebody} {います is there}. | … 誰[だれ] です か 。 | ...{誰 Who} {です is} (it)?
+- wrong | 魚[さかな] が 、 二人[ふたり] います=いる 。 | There {います are} {二人 two people} (who are) {魚 fish}. | … 「 二人[ふたり] 」 ？ 魚[さかな] は 、 一匹[いっぴき] 、 二匹[にひき] です よ 。 | ..."{二人 Two people}"? {魚 Fish} {です are} "{一匹 one fish}, {二匹 two fish}," {よ you know}.
 * wait .4
 penda sweat
-ペンダ> … 大[おお]きい 魚[さかな] です 。 | ...It's a {大きい big} {魚 fish}.
+ペンダ> … 大[おお]きい 魚[さかな] です 。 | ...(It) {です is} a {大きい big} {魚 fish}.
 * wait 1
 * titles
 % 四十秒[よんじゅうびょう] | Forty Seconds
@@ -73,7 +73,7 @@ noa 196 sweat pose=crouch wear=swim hat=swim g=190
 * wait 1
 森コーチ> … 三十秒[さんじゅうびょう] 。 | ...{三十秒 Thirty seconds}. | off
 * wait 1
-ペンダ> 魚[さかな] さん ！ もう 、 いい です よ ！ | Mr. {魚 Fish}! That's {いい good} enough {もう now}! | off
+ペンダ> 魚[さかな] さん ！ もう 、 いい です よ ！ | {魚 Fish}! (That) {です is} {いい enough} {もう now}! | off
 * wait .8
 森コーチ> … 四十秒[よんじゅうびょう] 。 | ...{四十秒 Forty seconds}. | off
 noa shock
@@ -90,7 +90,7 @@ noa 200 tired wear=swim hat=swim
 * wait .8
 ノア> はあ … はあ … 。 こんばんは 、 コーチ 。 | *puff*... *puff*... {こんばんは Good evening}, {コーチ Coach}.
 mori happy
-森コーチ> こんばんは 、 魚[さかな] さん 。 | {こんばんは Good evening}, Ms. {魚 Fish}.
+森コーチ> こんばんは 、 魚[さかな] さん 。 | {こんばんは Good evening}, {魚 Fish}.
 * mark caught
 * wait 1.2
 % 新聞[しんぶん] の 顔[かお] | The Face in the Newspaper
@@ -100,9 +100,9 @@ noa 62 sad wear=swim hat=swim
 penda 138 angry out,out empty=1 hat=swim
 mori 288 plain hold,hold hold=xn5cnewspage,both,38
 * wait .6
-森コーチ> ノア は 、 県[けん] で いちばん 速[はや]い です 。 | {ノア Noa} is the {速い fast}{いちばん est} in the {県 prefecture}.
+森コーチ> ノア は 、 県[けん] で いちばん 速[はや]い です 。 | {ノア Noa} {です is} the {速い fast}{いちばん est} in the {県 prefecture}.
 penda sweat
-ペンダ> それ は 、 … 新聞[しんぶん] の 人[ひと] です 。 この ノア さん は 、 全然[ぜんぜん] 、 泳[およ]げません=泳ぐ ！ | {それ That's}... the {人 girl} in the {新聞 newspaper}. {この This} {ノア Noa} {泳げません can't swim} {全然 at all}!
+ペンダ> それ は 、 … 新聞[しんぶん] の 人[ひと] です 。 この ノア さん は 、 全然[ぜんぜん] 、 泳[およ]げません=泳ぐ ！ | {それ That} {です is}... the {人 person} in the {新聞 newspaper}. {この This} {ノア Noa} {泳げません can't swim} {全然 at all}!
 noa shock
 * wait .8
 noa happy
@@ -113,9 +113,9 @@ noa happy
 + xn5cnewspage 170 104 165
 * sound paper
 * wait 1
-ペンダ> 「 十一歳[じゅういっさい] 、 ノア さん 、 いちばん 」 … 。 | "{ノア Noa}, {十一歳 eleven}, is {いちばん number one}"... | off
+ペンダ> 「 十一歳[じゅういっさい] 、 ノア さん 、 いちばん 」 … 。 | "{十一歳 Eleven years old}, {ノア Noa}, {いちばん number one}"... | off
 * wait 1
-ペンダ> … でも 、 嬉[うれ]しい 顔[かお] じゃ ない です ね 。 | ...{でも But} that {じゃ+ない isn't} a {嬉しい happy} {顔 face}. | off
+ペンダ> … でも 、 嬉[うれ]しい 顔[かお] じゃ ない です ね 。 | ...{でも But} (that) {じゃ+ない+です isn't} a {嬉しい happy} {顔 face}, {ね is it}? | off
 * mark face
 * wait 1.4
 [xn5cpool mid] Noa looks at the floor. Penda has put their wings down. Coach Mori is listening.
@@ -124,12 +124,12 @@ penda 60 sad empty=1 hat=swim
 noa 170 sad wear=swim hat=swim
 mori 280 plain
 * wait .6
-ノア> … 笛[ふえ] の 音[おと] が 、 怖[こわ]く なりました=なる 。 | ...I {なりました got} {怖く scared} of the {音 sound} of the {笛 whistle}.
-ノア> 朝[あさ] も 、 夜[よる] も 、 笛[ふえ] 。 いちばん の 次[つぎ] も 、 また 、 いちばん 。 | {笛 Whistles} in the {朝 morning}, {笛 whistles} at {夜 night}. {次 After} {いちばん first} place, first place {また again}.
+ノア> … 笛[ふえ] の 音[おと] が 、 怖[こわ]く なりました=なる 。 | ...(I) {なりました got} {怖く scared} of the {音 sound} of the {笛 whistle}.
+ノア> 朝[あさ] も 、 夜[よる] も 、 笛[ふえ] 。 いちばん の 次[つぎ] も 、 また 、 いちばん 。 | {朝 Morning} and {夜 night}, {笛 whistles}. {次 After} {いちばん number one}, {いちばん#2 number one} {また again}.
 mori sad
 * wait 1
-森コーチ> … わたし は 、 その 顔[かお] を 、 見[み]ました=見る 。 毎日[まいにち] 、 見[み]ました=見る 。 | ...{わたし I} {見ました saw} {その that} {顔 face}. I {見ました#2 saw} it {毎日 every day}.
-森コーチ> でも 、 何[なに] も 、 言[い]いません=言う でした 。 … ごめんなさい 。 | {でも And} I {言いません+でした didn't say} {何+も anything}. ...{ごめんなさい I'm sorry}.
+森コーチ> … わたし は 、 その 顔[かお] を 、 見[み]ました=見る 。 毎日[まいにち] 、 見[み]ました=見る 。 | ...{わたし I} {見ました saw} {その that} {顔 face}. (I) {見ました#2 saw} (it) {毎日 every day}.
+森コーチ> でも 、 何[なに] も 、 言[い]いません=言う でした 。 … ごめんなさい 。 | {でも But} (I) {言いません+でした didn't say} {何+も anything}. ...{ごめんなさい I'm sorry}.
 noa shock
 * mark sorry
 * wait 1.6
@@ -145,16 +145,16 @@ mori shock
 森コーチ> え ？ … いいえ 。 わたし は 、 ポスター を 見[み]ました=見る 。 | {え What}? ...{いいえ No}. {わたし I} {見ました saw} the {ポスター poster}.
 penda puzzled
 mori sweat
-森コーチ> … この クラス は 、 大人[おとな] も 、 いい です か 。 | ...Is {この this} {クラス class} for {大人 grown-ups}, {も too}?
+森コーチ> … この クラス は 、 大人[おとな] も 、 いい です か 。 | ...{です Is} {この this} {クラス class} {いい okay} for {大人 grown-ups}, {も too}?
 * mark signup
 * wait 1.4
 noa puzzled
-ノア> … コーチ が 、 です か ？ はじめて の クラス です よ ？ | ...{コーチ Coach}, you? It's for beginners.
+ノア> … コーチ が 、 です か ？ はじめて の クラス です よ ？ | ...(You), {コーチ Coach}? (It) {です#2 is} a {クラス class} for {はじめて first-timers}, {よ you know}?
 * wait .8
-?> ノア | コーチ は 、 いつも プール の 外[そと] に いました=いる ね 。 どうして です か 。 | You {いました were} {いつも always} {外 outside} the {プール pool}, {コーチ Coach}. {どうして Why}? | 森コーチ
-- right | … 泳[およ]げません=泳ぐ から 。 | ...{から Because} I {泳げません can't swim}.
-- near | … 仕事[しごと] です から 。 | ...{から Because} it's my {仕事 job}. | 今[いま] は 、 仕事[しごと] じゃ ない です よ 。 | You aren't {仕事 working} {今 now}.
-- wrong | … 水[みず] が ありません=ある から 。 | ...{から Because} {ありません there isn't} any {水 water}. | … あります=ある よ 。 たくさん 。 | ...{あります There is}. {たくさん Lots}.
+?> ノア | コーチ は 、 いつも プール の 外[そと] に いました=いる ね 。 どうして です か 。 | {コーチ Coach}, (you) {いました were} {いつも always} {外 outside} the {プール pool}. {どうして Why}? | 森コーチ
+- right | … 泳[およ]げません=泳ぐ から 。 | ...{から Because} (I) {泳げません can't swim}.
+- near | … 仕事[しごと] です から 。 | ...{から Because} (it) {です is} {仕事 work}. | 今[いま] は 、 仕事[しごと] じゃ ない です よ 。 | (It) {じゃ+ない+です isn't} {仕事 work} {今 now}, {よ you know}.
+- wrong | … 水[みず] が ありません=ある から 。 | ...{から Because} there {ありません isn't any} {水 water}. | … あります=ある よ 。 たくさん 。 | ...{あります There is}. {たくさん Lots}.
 noa shock
 * wait 1.6
 penda love up,up
@@ -168,13 +168,13 @@ penda 130 shock up,up empty=1 hat=swim
 mori 220 puzzled
 kaisen 302 puzzled from=right by=walk in=1
 * wait .5
-カイ先生> ペンダ さん ！！ 何[なに] が 、 「 わたし も 」 です か ！！ | {ペンダ PENDA}!! {何 WHAT'S} "{わたし ME} {も TOO}"?!
+カイ先生> ペンダ さん ！！ 何[なに] が 、 「 わたし も 」 です か ！！ | {ペンダ PENDA}!! {何 WHAT} {です IS} "{わたし ME}, {も TOO}"?!
 penda sweat down,down
 * wait 1.4
-ペンダ> … お腹[なか] が 、 空[す]きました=空く 。 | ...I'm {空きました hungry}.
+ペンダ> … お腹[なか] が 、 空[す]きました=空く 。 | ...(I) am {空きました hungry}.
 * mark hungry
 * wait 1.2
-シズさん> おにぎり 、 あります=ある よ 。 | {あります I've got} {おにぎり rice balls}. | off
+シズさん> おにぎり 、 あります=ある よ 。 | There {あります are} {おにぎり rice balls}, {よ you know}. | off
 * wait 1
 % 目[め] を 開[あ]けて | Open Your Eyes
 [xn5cpoolin wide] Coach Mori stands in the pool in a cap, with both eyes shut tight. Noa holds out a hand to her. Penda nods, like an expert.
@@ -184,20 +184,20 @@ noa 176 happy out,down wear=swim hat=swim
 mori 276 cry up,up wear=swim hat=swim
 + xn5cwater 170 196 100
 * wait .8
-ノア> コーチ 。 目[め] を 、 開[あ]けて=開ける ください=くださる 。 | {コーチ Coach}. {ください Please} {開けて open} your {目 eyes}.
+ノア> コーチ 。 目[め] を 、 開[あ]けて=開ける ください=くださる 。 | {コーチ Coach}. {ください Please} {開けて open} (your) {目 eyes}.
 mori shock down,down
-森コーチ> … 開[あ]けました=開ける 。 | ...They're {開けました open}.
-ペンダ> 最初[さいしょ] は 、 みんな 、 怖[こわ]い です よ 。 | {みんな Everybody's} {怖い scared} at {最初 first}.
+森コーチ> … 開[あ]けました=開ける 。 | ...(I) {開けました opened} (them).
+ペンダ> 最初[さいしょ] は 、 みんな 、 怖[こわ]い です よ 。 | {みんな Everybody} {です is} {怖い scared} at {最初 first}, {よ you know}.
 * wait .6
 mori happy
-森コーチ> … ノア は 、 いい 先生[せんせい] です ね 。 | ...You're a {いい good} {先生 teacher}, {ノア Noa}.
+森コーチ> … ノア は 、 いい 先生[せんせい] です ね 。 | ...{ノア Noa}, (you) {です are} a {いい good} {先生 teacher}.
 noa love
 * wait .8
 mori plain
-?> 森コーチ | … また 、 泳[およ]ぎます=泳ぐ か 。 | ...Will you {泳ぎます swim} {また again}? | ノア
-- right | はい 。 でも 、 ゆっくり 、 泳[およ]ぎたい=泳ぐ です 。 | {はい Yes}. {でも But} I {泳ぎたい want to swim} {ゆっくり slowly}.
-- near | はい 、 泳[およ]ぎます=泳ぐ 。 | {はい Yes}, {泳ぎます I will}. | … 速[はや]く 、 です か 。 | ...{速く Fast}?
-- wrong | はい 。 また 、 いちばん に なります=なる 。 | {はい Yes}. I'll {なります be} {いちばん number one} {また again}. | … ノア 。 新聞[しんぶん] の 顔[かお] です よ 。 | ...{ノア Noa}. You're making the {新聞 newspaper} {顔 face}.
+?> 森コーチ | … また 、 泳[およ]ぎます=泳ぐ か 。 | ...Will (you) {泳ぎます swim} {また again}? | ノア
+- right | はい 。 でも 、 ゆっくり 、 泳[およ]ぎたい=泳ぐ です 。 | {はい Yes}. {でも But} (I) {泳ぎたい want to swim} {ゆっくり slowly}.
+- near | はい 、 泳[およ]ぎます=泳ぐ 。 | {はい Yes}, (I) {泳ぎます will swim}. | … 速[はや]く 、 です か 。 | ...{速く Fast}?
+- wrong | はい 。 また 、 いちばん に なります=なる 。 | {はい Yes}. (I) {なります will be} {いちばん number one} {また again}. | … ノア 。 新聞[しんぶん] の 顔[かお] です よ 。 | ...{ノア Noa}. (That) {です is} the {新聞 newspaper} {顔 face}.
 &= before
 [xn5cpoolin mid] Noa has gone under the water, all the way up to her eyes. Penda stands in front of her.
 * noise none
@@ -215,9 +215,9 @@ noa 268 shock wear=swim hat=swim g=303
 + xn5cwater 170 212 100
 * move noa 250 168 in=3
 * wait 1.5
-ノア> … 楽[たの]しい です 。 | ...This is {楽しい fun}. | off
+ノア> … 楽[たの]しい です 。 | ...(This) {です is} {楽しい fun}. | off
 * wait 1.4
-&= oops for=3 | だめ です ！ | No, You Don't! | いちばんに なります is "I'll be number one". It's a fine thing to say with a different face. Two people who can't swim stopped the best swimmer in the prefecture.
+&= oops for=3 | だめ です ！ | No! | いちばんに なります is "I'll be number one". It's a fine thing to say with a different face. Two people who can't swim stopped the best swimmer in the prefecture.
 ^ 「 いちばん に なります 」 は 、 いい 言葉[ことば] です 。 でも 、 ノア さん の 顔[かお] は 、 嬉[うれ]しく ない です 。
 [xn5cpoolin wide] Penda has both wings out, and Coach Mori has her arms crossed. Between them, Noa is laughing.
 * noise stream
@@ -227,7 +227,7 @@ mori 280 angry cross,cross wear=swim hat=swim
 + xn5cwater 170 196 100
 * wait .6
 ペンダ> だめ です ！ ゆっくり です ！ | {だめ No}! {ゆっくり Slowly}! | shout
-ノア> … はい 、 はい 。 ゆっくり 、 ね 。 | ...{はい Okay}, {はい#2 okay}. {ゆっくり Slowly}.
+ノア> … はい 、 はい 。 ゆっくり 、 ね 。 | ...{はい Okay}, {はい#2 okay}. {ゆっくり Slowly}, {ね right}?
 * wait 1
 &= always
 % 笛[ふえ] | The Whistle
@@ -236,14 +236,14 @@ mori 280 angry cross,cross wear=swim hat=swim
 mori 236 plain hold,down hold=xn5cwhistle,l,70
 noa 110 plain wear=swim hat=swim
 * wait .6
-森コーチ> これ は 、 もう 、 使[つか]いません=使う 。 捨[す]てます=捨てる 。 | I'm {もう not} going to {使いません use} {これ this} anymore. I'll {捨てます throw it away}.
+森コーチ> これ は 、 もう 、 使[つか]いません=使う 。 捨[す]てます=捨てる 。 | (I) {使いません won't use} {これ this} {もう anymore}, and {捨てます will throw} (it) away.
 noa puzzled
 * wait 1.2
-ノア> … わたし が 、 もらいます=もらう 。 | ...{わたし I'll} {もらいます take it}.
+ノア> … わたし が 、 もらいます=もらう 。 | ...{わたし I} {もらいます will take} (it).
 mori shock
-森コーチ> 怖[こわ]く ない です か ？ | Doesn't it {怖く scare} you?
+森コーチ> 怖[こわ]く ない です か ？ | {ない+です Aren't} (you) {怖く scared}?
 noa proud
-ノア> 自分[じぶん] で 吹[ふ]きます=吹く から 。 | Not if I {吹きます blow it} {自分+で myself}.
+ノア> 自分[じぶん] で 吹[ふ]きます=吹く から 。 | {から Because} (I) {吹きます will blow} (it) {自分+で myself}.
 * mark whistle
 * wait 1.6
 [xn5cwall wide time=night] August 29th, at night. Penda and Noa stand in town under the biggest poster, looking very small.
@@ -252,14 +252,14 @@ noa proud
 penda 48 tired empty=1 k=.62
 noa 292 plain k=.82
 * wait .8
-ペンダ> ノア さん 。 今日[きょう] 、 わたし は 、 何[なん]メートル でした=だ か 。 | {ノア Noa}. {何メートル How many meters} did I do {今日 today}?
-ノア> … 三[さん]メートル です 。 | ...{三メートル Three}.
+ペンダ> ノア さん 。 今日[きょう] 、 わたし は 、 何[なん]メートル でした=だ か 。 | {ノア Noa}. {何メートル How many meters} (did) {わたし I} (do) {今日 today}?
+ノア> … 三[さん]メートル です 。 | ...{三メートル Three meters}.
 penda sad
-ペンダ> 明日[あした] は 、 二十五[にじゅうご]メートル です ね 。 | And {明日 tomorrow} it's {二十五メートル twenty-five}.
+ペンダ> 明日[あした] は 、 二十五[にじゅうご]メートル です ね 。 | {明日 Tomorrow} {です is} {二十五メートル twenty-five meters}, {ね right}?
 ノア> … はい 。 | ...{はい Yes}.
 * wait 1.6
 penda plain
-ペンダ> … 明日[あした] 、 みんな に 、 言[い]います=言う 。 | ...I'm going to {言います tell} {みんな everybody} {明日 tomorrow}.
+ペンダ> … 明日[あした] 、 みんな に 、 言[い]います=言う 。 | ...{明日 Tomorrow}, (I) {言います will tell} {みんな everybody}.
 noa shock
 * mark tell
 * wait 1.6

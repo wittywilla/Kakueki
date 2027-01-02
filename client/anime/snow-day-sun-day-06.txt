@@ -35,7 +35,7 @@ jii 292 plain from=right by=walk in=1.4
 * wait .5
 林さん> … 箱[はこ] が 、 四[よっ]つ あります=ある 。 | ...{あります There are} {四つ four} {箱 boxes}. | whisper
 * wait .5
-北さん> … 箱[はこ] です ね 。 | ...Those are {箱 boxes}. | whisper
+北さん> … 箱[はこ] です ね 。 | ...(Those) {です are} {箱 boxes}, {ね aren't they}? | whisper
 gran sad
 林さん> 一月[いちがつ] に も 、 ここ に 箱[はこ] が ありました=ある 。 … ソラ さん が 、 来[き]た=来る 日[ひ] です 。 | {ありました There were} {箱 boxes} {ここ here} in {一月 January}, {も too}. ...The {日 day} {ソラ Sora} {来た came}. | whisper
 jii shock
@@ -48,34 +48,34 @@ jii shock
 jii 262 sad hold,down hold=xn5cdry,l
 kid 120 happy hat=ears from=left by=walk in=1.2
 * wait .4
-ソラ> おはようございます ！ 寒[さむ]い です ね ！ | {おはようございます Good morning}! It's {寒い cold}, {ね isn't it}?
+ソラ> おはようございます ！ 寒[さむ]い です ね ！ | {おはようございます Good morning}! (It) {です is} {寒い cold}, {ね isn't it}?
 jii plain
-北さん> … 冬[ふゆ] です から 。 | ...Well, it's {冬 winter}.
+北さん> … 冬[ふゆ] です から 。 | ...{から Because} (it) {です is} {冬 winter}.
 * wait .6
 kid puzzled
 ソラ> その 花[はな] は 、 もう 寝[ね]ました=寝る か 。 | Has {その that} {花 flower} {寝ました gone to sleep} {もう already}?
-北さん> はい 。 でも 、 種[たね] が 、 たくさん あります=ある 。 | {はい Yes}. {でも But} {あります there are} {たくさん lots} of {種 seeds} in it.
+北さん> はい 。 でも 、 種[たね] が 、 たくさん あります=ある 。 | {はい Yes}. {でも But} {あります there are} {たくさん a lot} of {種 seeds}.
 * wait .8
 jii sweat
 * wait .7
 北さん> … ソラ さん 。 | ...{ソラ Sora}.
-?> 北さん | あの 箱[はこ] は … 。 引[ひ]っ越[こ]します=引っ越す か 。 | {あの Those} {箱 boxes}... Are you {引っ越します moving}? | ソラ
-- right | いいえ 、 ずっと ここ に います=いる 。 箱[はこ] は 、 みかん です 。 | {いいえ No}, I'm {います staying} {ここ here} {ずっと for good}. The {箱 boxes} are {みかん mandarins}.
-- near | いいえ 。 | {いいえ No}. | でも 、 箱[はこ] が 、 四[よっ]つ あります=ある 。 何[なん] の 箱[はこ] です か 。 | {でも But} {あります there are} {四つ four} {箱 boxes}. {何 What} {箱#2 boxes} are they?
-- wrong | はい 、 とても 重[おも]い です ！ | {はい Yes}, they're {とても very} {重い heavy}! | … は 、 はい ？ … いつ です か 。 | ...Y-{はい Yes}? ...{いつ When}?
+?> 北さん | あの 箱[はこ] は … 。 引[ひ]っ越[こ]します=引っ越す か 。 | {あの Those} {箱 boxes}... Are (you) {引っ越します moving}? | ソラ
+- right | いいえ 、 ずっと ここ に います=いる 。 箱[はこ] は 、 みかん です 。 | {いいえ No}, (I) {います will stay} {ここ here} {ずっと for good}. The {箱 boxes} {です are} {みかん mandarins}.
+- near | いいえ 。 | {いいえ No}. | でも 、 箱[はこ] が 、 四[よっ]つ あります=ある 。 何[なん] の 箱[はこ] です か 。 | {でも But} {あります there are} {四つ four} {箱 boxes}. {何 What} {箱#2 boxes} {です are} (they)?
+- wrong | はい 、 とても 重[おも]い です ！ | {はい Yes}, (they) {です are} {とても very} {重い heavy}! | … は 、 はい ？ … いつ です か 。 | ...Y-{はい yes}? ...{いつ When}?
 jii shock
 * mark mikan
 * wait .6
-ソラ> 沖縄[おきなわ] の おばあさん から です 。 北[きた]さん も 、 どうぞ ！ | They're {から from} my {おばあさん grandma} in {沖縄 Okinawa}. {どうぞ Have} some, {北さん Mr. Kita}!
+ソラ> 沖縄[おきなわ] の おばあさん から です 。 北[きた]さん も 、 どうぞ ！ | (They) {です are} {から from} {おばあさん Grandma} in {沖縄 Okinawa}. {北さん Mr. Kita}, {どうぞ please} (have some), {も too}!
 * wait .4
-林さん> … よかった ！ よかった です ね 、 北[きた]さん ！ | ...Oh, {よかった thank goodness}! Isn't that {よかった#2 good}, {北さん Mr. Kita}? | off
+林さん> … よかった ！ よかった です ね 、 北[きた]さん ！ | ...{よかった Thank goodness}! (That) {です is} {よかった#2 good}, {ね isn't it}, {北さん Mr. Kita}? | off
 jii sweat
-北さん> … 知[し]りません=知る 。 | ...{知りません No idea} what you mean.
+北さん> … 知[し]りません=知る 。 | ...(I) {知りません don't know}.
 kid laugh
 * wait .8
-林さん> … 見[み]て=見る いません=いる よ ！ | ...I'm {見て+いません not looking}! | off
+林さん> … 見[み]て=見る いません=いる よ ！ | ...(I) {見て+いません am not looking}! | off
 * wait 1
-% 缶[かん] の 下[した] | Under the Tin's Paper
+% 紙[かみ] の 下[した] | Under the Paper
 [xn5ckita wide] Mr. Kita's room, that afternoon. There's a box of mandarins on the floor, and the round blue tin is on the low table. Everybody has come.
 * noise wind
 + xn5clowtable 176 192 100
@@ -85,21 +85,21 @@ kid 116 happy feet=socks
 gran 300 happy feet=socks
 jii 220 plain hold,down hold=xn5cdry,l feet=socks
 * wait .5
-林さん> 北[きた]さん 、 みかん を いくつ 食[た]べました=食べる か 。 | {いくつ How many} {みかん mandarins} have you {食べました eaten}, {北さん Mr. Kita}?
-北さん> … 知[し]りません=知る 。 … 六[むっ]つ です 。 | ...{知りません No idea}. ...{六つ Six}.
+林さん> 北[きた]さん 、 みかん を いくつ 食[た]べました=食べる か 。 | {北さん Mr. Kita}, {いくつ how many} {みかん mandarins} did (you) {食べました eat}?
+北さん> … 知[し]りません=知る 。 … 六[むっ]つ です 。 | ...(I) {知りません don't know}. ...{六つ Six}.
 kid laugh
 * mark six
 * wait .7
 kid happy
 ソラ> 種[たね] を 、 この 缶[かん] に 入[い]れましょう=入れる 。 | {入れましょう Let's put} the {種 seeds} in {この this} {缶 tin}.
 * wait .4
-林さん> 春[はる] まで 、 おやすみなさい です ね 。 | {おやすみなさい Good night} {まで until} {春 spring}.
+林さん> 春[はる] まで 、 おやすみなさい です ね 。 | {おやすみなさい Good night} {まで until} {春 spring}, {ね right}?
 * sound paper
 kid puzzled
 * wait .6
 ソラ> … 北[きた]さん 。 紙[かみ] の 下[した] に 、 何[なに]か あります=ある よ 。 | ...{北さん Mr. Kita}. {あります There's} {何か something} {下 under} the {紙 paper}.
 jii puzzled
-北さん> … 知[し]りません=知る 。 本当[ほんとう]に 、 知[し]りません=知る 。 | ...{知りません I don't know}. I {本当に really} {知りません#2 don't}.
+北さん> … 知[し]りません=知る 。 本当[ほんとう]に 、 知[し]りません=知る 。 | ...(I) {知りません don't know}. (I) {本当に really} {知りません#2 don't know}.
 * mark under
 * wait 1
 [tabletop close] An old letter, yellow, folded twice. The writing is small and round.
@@ -107,7 +107,7 @@ jii puzzled
 + xn5coldletter 170 104 300
 ひまわり> ゆきだるま さん 、 ことし も ありがとう 。 | {ゆきだるま Snowman}, {ありがとう thank you} for {ことし this year}, {も too}. | write
 * wait .5
-ひまわり> また 、 はる に 。 ひまわり より 。 | See you {また again} in the {はる spring}. From, {ひまわり Sunflower}. | write
+ひまわり> また 、 はる に 。 ひまわり より 。 | {また See you} in the {はる spring}. {より From} {ひまわり Sunflower}. | write
 * mark letter
 * wait 1.8
 [xn5ckita mid] Mr. Kita has stopped moving. Ms. Hayashi looks at Sora.
@@ -117,9 +117,9 @@ gran 250 puzzled feet=socks
 kid 172 puzzled feet=socks
 * wait 1
 ?> 林さん | … この 手紙[てがみ] は 、 誰[だれ] が 書[か]きました=書く か 。 | ...{誰 Who} {書きました wrote} {この this} {手紙 letter}? | ソラ
-- right | ハナ さん です 。 北[きた]さん の 字[じ] と 、 違[ちが]います=違う 。 | {ハナ Hana}. It's {違います not the same} as Mr. Kita's {字 handwriting}.
-- near | ひまわり さん です 。 | {ひまわり Sunflower}. | ひまわり さん は 、 二人[ふたり] います=いる よ 。 どちら です か 。 | {います There are} {二人 two} {ひまわり Sunflowers}. {どちら Which} one?
-- wrong | わたし です 。 | {わたし Me}. | ソラ さん の 手紙[てがみ] は 、 「 ゆきだるま より 」 です よ 。 | Yours say "{より From}, the {ゆきだるま snowman}".
+- right | ハナ さん です 。 北[きた]さん の 字[じ] と 、 違[ちが]います=違う 。 | {ハナ Hana}. (It) {違います is different} {と from} {北さん Mr. Kita's} {字 handwriting}.
+- near | ひまわり さん です 。 | {ひまわり Sunflower}. | ひまわり さん は 、 二人[ふたり] います=いる よ 。 どちら です か 。 | {います There are} {二人 two} {ひまわり Sunflowers}. {どちら Which} {です is} (it)?
+- wrong | わたし です 。 | {わたし Me}. | ソラ さん の 手紙[てがみ] は 、 「 ゆきだるま より 」 です よ 。 | {ソラ Sora}, (your) {手紙 letter} {です is} "{より From} the {ゆきだるま snowman}."
 &= before
 [xn5cfromwindow wide] August. Sora holds up a very small snowman on a plate, in front of a sunflower.
 * noise cicadas
@@ -134,7 +134,7 @@ kid 222 happy hold=xn5cdrip,both,90
 + xn5cphotohana 204 130 60
 kid 96 plain pose=seiza feet=socks
 jii 288 plain feet=socks
-北さん> 手紙[てがみ] を 書[か]いて=書く 、 わたし は 、 ハナ の 声[こえ] を 聞[き]きました=聞く 。 | When {わたし I} {書いて wrote} the {手紙 letters}, I {聞きました heard} {ハナ Hana's} {声 voice}.
+北さん> 手紙[てがみ] を 書[か]いて=書く 、 わたし は 、 ハナ の 声[こえ] を 聞[き]きました=聞く 。 | {わたし I} {書いて wrote} {手紙 letters} and {聞きました heard} {ハナ Hana's} {声 voice}.
 * wait .5
 &= good | ハナ さん の 字[じ] | Hana's Handwriting | 違います is "it's different". Thick brush for Mr. Kita, pencil for Sora. Small and round had to be someone else.
 ^ 北[きた]さん の 字[じ] は 、 大[おお]きい です 。 この 字[じ] は 、 小[ちい]さい です 。 だから 、 違[ちが]う 人[ひと] です 。
@@ -144,7 +144,7 @@ jii 170 cry hold,hold hold=xn5coldletter,both,46 feet=socks
 gran 284 sad feet=socks
 kid 72 sad feet=socks
 * wait 1.2
-北さん> … はい 。 ハナ の 字[じ] です 。 | ...{はい Yes}. It's {ハナ Hana's} {字 handwriting}.
+北さん> … はい 。 ハナ の 字[じ] です 。 | ...{はい Yes}. (It) {です is} {ハナ Hana's} {字 handwriting}.
 * wait 1.2
 &= oops for=2 | みんな の 字[じ] | Everyone's Handwriting | わたしです is "it was me". To be quite sure, they put everybody's letters side by side.
 ^ ソラ の 字[じ] と 、 北[きた]さん の 字[じ] と 、 この 字[じ] 。 三[みっ]つ とも 、 違[ちが]います 。
@@ -152,9 +152,9 @@ kid 72 sad feet=socks
 * noise wind
 + xn5cthreeletters 170 98 105
 * wait .8
-ソラ> … わたし の 字[じ] は 、 下手[へた] です ね 。 | ...{わたし My} {字 handwriting} is {下手 bad}, {ね isn't it}? | off
+ソラ> … わたし の 字[じ] は 、 下手[へた] です ね 。 | ...{わたし My} {字 handwriting} {です is} {下手 bad}, {ね isn't it}? | off
 * wait .5
-北さん> … これ は 、 ハナ の です 。 | ...{これ This one} is {ハナ Hana's}. | off
+北さん> … これ は 、 ハナ の です 。 | ...{これ This one} {です is} {ハナ Hana's}. | off
 * wait 1.2
 &= always
 % 雪[ゆき] の 日[ひ] | A Snow Day
@@ -165,35 +165,35 @@ jii 226 plain hold,down hold=xn5coldletter,l feet=socks
 kid 130 sad feet=socks
 gran 300 sad feet=socks
 * wait 1
-北さん> … 三年[さんねん] 、 ここ に ありました=ある 。 | ...It {ありました was} {ここ here} for {三年 three years}.
+北さん> … 三年[さんねん] 、 ここ に ありました=ある 。 | ...(It) {ありました was} {ここ here} for {三年 three years}.
 * wait .8
 kid plain
-ソラ> ハナ さん に も 、 会[あ]いたかった=会う です 。 | I wish I could have {会いたかった met} {ハナ Hana}, {も too}.
+ソラ> ハナ さん に も 、 会[あ]いたかった=会う です 。 | (I) {会いたかった wanted to meet} {ハナ Hana}, {も too}.
 * mark wish
 * wait .7
 jii happy
-北さん> … もう 、 会[あ]いました=会う よ 。 | ...You {もう already} {会いました have}.
+北さん> … もう 、 会[あ]いました=会う よ 。 | ...(You) {もう already} {会いました met} (her).
 kid shock
 * wait 1.5
 gran shock
-林さん> あ ！ 外[そと] ！ 外[そと] を 見[み]て=見る ください=くださる ！ | {あ Oh}! {外 Outside}! {見て+ください Look} {外#2 outside}!
+林さん> あ ！ 外[そと] ！ 外[そと] を 見[み]て=見る ください=くださる ！ | {あ Oh}! {外 Outside}! {ください Please} {見て look} {外#2 outside}!
 kid smug
-ソラ> … 林[はやし]さん 、 見[み]て=見る います=いる ね 。 | ...You're {見て+います looking}, {林さん Ms. Hayashi}.
+ソラ> … 林[はやし]さん 、 見[み]て=見る います=いる ね 。 | ...{林さん Ms. Hayashi}, (you) {見て+います are looking}, {ね aren't you}?
 * wait .6
 gran laugh
-林さん> 見[み]て=見る います=いる ！ 毎日[まいにち] 、 見[み]て=見る います=いる ！ | I'm {見て+います looking}! I {見て#2+います#2 look} {毎日 every day}!
+林さん> 見[み]て=見る います=いる ！ 毎日[まいにち] 、 見[み]て=見る います=いる ！ | (I) {見て+います am looking}! {毎日 Every day}, (I) {見て#2+います#2 am looking}!
 * mark looking
 kid laugh
 * wait 1
 [xn5cyardwinter wide weather=snow] The garden is already turning white. Sora runs out with both arms in the air. Ms. Hayashi comes down the last step very carefully, and Mr. Kita follows.
 * noise none
 kid 98 love hat=ears up,up from=right by=run in=1
-ソラ> 雪[ゆき] です ！！ | It's {雪 snow}!! | shout
+ソラ> 雪[ゆき] です ！！ | {雪 Snow}!! | shout
 * wait .4
 gran 208 sweat from=right by=walk in=2
 jii 286 plain wear=overcoat from=right by=walk in=1.6
 * wait .4
-林さん> … 冷[つめ]たい ！ 三年[さんねん] 、 下[した] に 来[き]ません=来る でした よ 。 | ...It's {冷たい cold}! I {来ません+でした haven't come} {下 down} here in {三年 three years}.
+林さん> … 冷[つめ]たい ！ 三年[さんねん] 、 下[した] に 来[き]ません=来る でした よ 。 | ...{冷たい Cold}! (I) {来ません+でした didn't come} {下 down} for {三年 three years}.
 gran happy
 * mark down
 * wait 1
@@ -204,12 +204,12 @@ jii 214 plain wear=overcoat
 gran 292 happy
 kid 46 puzzled hat=ears
 * wait .5
-ソラ> 北[きた]さん 。 ポケット に 、 いつも ボタン が あります=ある ね 。 | You {いつも always} {あります have} {ボタン buttons} in your {ポケット pocket}, {ね don't you}, {北さん Mr. Kita}?
-北さん> 冬[ふゆ] は 、 いつも あります=ある 。 | In {冬 winter}, {いつも always}.
+ソラ> 北[きた]さん 。 ポケット に 、 いつも ボタン が あります=ある ね 。 | {北さん Mr. Kita}. (You) {いつも always} {あります have} {ボタン buttons} in (your) {ポケット pocket}, {ね don't you}?
+北さん> 冬[ふゆ] は 、 いつも あります=ある 。 | In {冬 winter}, (I) {いつも always} {あります have} (some).
 * wait .6
-ソラ> … ひまわり さん と 、 雪[ゆき]だるま さん です 。 | ...It's {ひまわり Sunflower}, {と and} the {雪だるま snowman}.
+ソラ> … ひまわり さん と 、 雪[ゆき]だるま さん です 。 | ...{ひまわり Sunflower} {と and} the {雪だるま snowman}.
 jii happy
-北さん> はい 。 もう 、 一分[いっぷん] じゃありません=だ 。 | {はい Yes}. And it's {じゃありません not} just {一分 one minute} {もう anymore}.
+北さん> はい 。 もう 、 一分[いっぷん] じゃありません=だ 。 | {はい Yes}. (It) {じゃありません isn't} {一分 one minute} {もう anymore}.
 kid love
 * mark together
 * wait 1.3
@@ -231,16 +231,16 @@ kid plain hat=ears hold=none down,hold hold=xn5cbrush,r
 * wait .3
 ソラ> 手紙[てがみ] が あります=ある ！ | {あります There's} a {手紙 letter}!
 * wait .4
-ソラ> 「 雪[ゆき]だるま さん へ 」 … じゃない 。 | "Dear {雪だるま Snowman}"... {じゃない No}, it doesn't say that.
+ソラ> 「 雪[ゆき]だるま さん へ 」 … じゃない 。 | "{へ Dear} {雪だるま Snowman}"... (it) {じゃない isn't}.
 kid shock
 * mark notsnowman
 * wait 1
 [xn5csnowclose close] The letter, close up. The writing is thick and black, made with a brush.
 * noise birds
 + xn5cbrush 170 104 300
-北さん> ソラ さん 。 今年[ことし] も 、 ありがとう 。 | {ソラ Sora}. {ありがとう Thank you} for {今年 this year}. | off
+北さん> ソラ さん 。 今年[ことし] も 、 ありがとう 。 | {ソラ Sora}. {ありがとう Thank you} for {今年 this year}, {も too}. | off
 * wait .6
-北さん> また 、 明日[あした] 。 北[きた] より 。 | See you {明日 tomorrow}. {より From}, {北 Kita}. | off
+北さん> また 、 明日[あした] 。 北[きた] より 。 | {また See you} {明日 tomorrow}. {より From} {北 Kita}. | off
 * mark tomorrow
 * wait 2
 [xn5cyardwinter wide time=dawn] Sora won't let go of the letter. At his door, Mr. Kita pretends to clear the snow with a scoop.
@@ -250,7 +250,7 @@ kid 150 cry hat=ears down,hold hold=xn5cbrush,r
 jii 276 plain wear=overcoat hold=xn5cscoop,r
 * wait .8
 kid happy
-ソラ> 北[きた]さん ！ 「 明日[あした] 」 は 、 今日[きょう] です よ ！ | {北さん Mr. Kita}! It's already {明日 tomorrow} {今日 today}!
+ソラ> 北[きた]さん ！ 「 明日[あした] 」 は 、 今日[きょう] です よ ！ | {北さん Mr. Kita}! "{明日 Tomorrow}" {です is} {今日 today}!
 jii shock
 * wait .8
 jii laugh
@@ -261,9 +261,9 @@ jii laugh
 * noise birds
 + xn5ctinopen 170 104 230
 * wait .8
-林さん> ひまわり さん へ 。 来年[らいねん] は 、 少[すこ]し 小[ちい]さい 花[はな] を 、 お願[ねが]いします=お願いする 。 | Dear {ひまわり Sunflower}. {お願いします Please} be a {少し slightly} {小さい smaller} {花 flower} {来年 next year}. | off
+林さん> ひまわり さん へ 。 来年[らいねん] は 、 少[すこ]し 小[ちい]さい 花[はな] を 、 お願[ねが]いします=お願いする 。 | {へ Dear} {ひまわり Sunflower}. {来年 Next year}, a {少し slightly} {小さい smaller} {花 flower}, {お願いします please}. | off
 * wait .7
-林さん> … いいえ 。 大[おお]きい 花[はな] で 、 いい です 。 林[はやし] より 。 | ...{いいえ No}. A {大きい big} {花 one} is {いい fine}. {より From}, {林 Hayashi}. | off
+林さん> … いいえ 。 大[おお]きい 花[はな] で 、 いい です 。 林[はやし] より 。 | ...{いいえ No}. A {大きい big} {花 flower} {です is} {いい fine}. {より From} {林 Hayashi}. | off
 * mark hayashi
 * wait 1.6
 ? 箱[はこ] の 中[なか] に は 、 何[なに] が ありました=ある か 。 | 沖縄[おきなわ] の みかん です 。 | ソラ の 本[ほん] です 。 | 雪[ゆき]だるま です 。

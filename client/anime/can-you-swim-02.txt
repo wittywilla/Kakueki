@@ -32,38 +32,38 @@
 * noise none
 kaisen 196 shock
 * wait .8
-カイ先生> … 水[みず] は ？ どこ ？ | ...{どこ Where's} the {水 water}?
+カイ先生> … 水[みず] は ？ どこ ？ | ...The {水 water}? {どこ Where} (is it)?
 shizu 300 happy wear=swim hat=swim from=right by=walk in=1.2
-シズさん> 今日[きょう] は 、 掃除[そうじ] の 日[ひ] です 。 ドア に 、 書[か]いて=書く あります=ある よ 。 | It's {掃除 cleaning} {日 day}. It {書いて says so} on the {ドア door}.
+シズさん> 今日[きょう] は 、 掃除[そうじ] の 日[ひ] です 。 ドア に 、 書[か]いて=書く あります=ある よ 。 | {今日 Today} {です is} {掃除 cleaning} {日 day}. (It) {書いて+あります is written} on the {ドア door}, {よ you know}.
 kaisen sad
 * wait .8
-カイ先生> … 今日[きょう] は 、 クラス が … ない です 。 | ...Then there's... {ない no} {クラス class} {今日 today}.
+カイ先生> … 今日[きょう] は 、 クラス が … ない です 。 | ...{今日 Today}, there {です is}... {ない no} {クラス class}.
 penda 84 love empty=1 hat=swim from=left by=run in=1
 * wait .3
-ペンダ> 残念[ざんねん] です ！ とても 、 残念[ざんねん] です ！ | What a {残念 shame}! What a terrible {残念#2 shame}!
+ペンダ> 残念[ざんねん] です ！ とても 、 残念[ざんねん] です ！ | (What) a {残念 shame}! {とても Such} a {残念#2 shame}!
 * sound sparkle
 * mark shame
 * wait 1
 shizu puzzled
-シズさん> … とても 、 嬉[うれ]しい 顔[かお] です よ 。 | ...That's a {とても very} {嬉しい happy} {顔 face}.
+シズさん> … とても 、 嬉[うれ]しい 顔[かお] です よ 。 | ...(That) {です is} a {とても very} {嬉しい happy} {顔 face}.
 penda shock
 * wait .9
 * titles
-% 広[ひろ]い です ね | So Much Room
+% 広[ひろ]い です ね | Roomy, Isn't It?
 [xn5cpooldry mid] Coach Kai hangs his head. Penda pats the air near him, not quite brave enough to pat the coach.
 * noise none
 kaisen 232 sad
 penda 92 sweat down,out empty=1 hat=swim
-カイ先生> … あと 、 五回[ごかい] です 。 五回[ごかい] だけ です 。 | ...There are {五回 five} {あと left}. {だけ Only} {五回#2 five}.
+カイ先生> … あと 、 五回[ごかい] です 。 五回[ごかい] だけ です 。 | ...{五回 Five times} {あと more}. {だけ Only} {五回#2 five times}.
 penda puzzled
-ペンダ> 五回[ごかい] ？ 何[なに] が です か 。 | {五回 Five}? Five {何 what}?
+ペンダ> 五回[ごかい] ？ 何[なに] が です か 。 | {五回 Five times}? Of {何 what}?
 kaisen shock
 * wait .8
 kaisen sweat
-カイ先生> … 何[なん]でも ない です ！！ | ...IT'S {何でも NOTHING}!!
+カイ先生> … 何[なん]でも ない です ！！ | ...(IT) {です IS} {何でも+ない NOTHING}!!
 * mark five
 * wait .6
-シズさん> 皆[みな]さん ！ ここ 、 広[ひろ]い です よ ！ | {皆さん Everybody}! There's {広い so much room} down {ここ here}! | off
+シズさん> 皆[みな]さん ！ ここ 、 広[ひろ]い です よ ！ | {皆さん Everybody}! (It) {です is} {広い roomy} {ここ here}! | off
 penda shock
 kaisen shock
 * wait .9
@@ -73,16 +73,16 @@ kaisen shock
 shizu 236 happy pose=seiza wear=swim hat=swim
 noa 78 plain pose=fly wear=swim hat=swim g=196
 * wait 1
-シズさん> おにぎり 、 食[た]べます=食べる か 。 | Want a {おにぎり rice ball}?
+シズさん> おにぎり 、 食[た]べます=食べる か 。 | Will (you) {食べます have} a {おにぎり rice ball}?
 ノア> … あと で 。 | ...{あと Later}.
 * wait .5
 noa happy
 * wait .9
-シズさん> ノア さん 、 とても 上手[じょうず] です ね 。 | {ノア Noa}, you're {とても very} {上手 good at} that.
+シズさん> ノア さん 、 とても 上手[じょうず] です ね 。 | {ノア Noa}, (you) {です are} {とても very} {上手 good} (at it).
 noa shock
 * wait .8
 noa sweat pose=stand g=192
-ノア> テレビ ！ テレビ で 見[み]ました=見る ！ | {テレビ TV}! I {見ました saw} it on {テレビ#2 TV}!
+ノア> テレビ ！ テレビ で 見[み]ました=見る ！ | {テレビ TV}! (I) {見ました saw} (it) on {テレビ#2 TV}!
 * mark tv
 * wait .8
 % 水[みず] が ない プール | A Pool with No Water
@@ -92,19 +92,19 @@ penda 62 plain empty=1 hat=swim
 noa 142 plain wear=swim hat=swim
 shizu 210 happy wear=swim hat=swim
 kaisen 292 love up,up
-カイ先生> 皆[みな]さん ！！ 今日[きょう] は 、 水[みず] が ありません=ある ！！ | {皆さん EVERYBODY}!! {ありません THERE'S NO} {水 WATER} {今日 TODAY}!!
+カイ先生> 皆[みな]さん ！！ 今日[きょう] は 、 水[みず] が ありません=ある ！！ | {皆さん EVERYBODY}!! {今日 TODAY}, THERE {ありません IS NO} {水 WATER}!!
 penda happy
-ペンダ> はい ！ | {はい Right}!
-カイ先生> だから 、 怖[こわ]くない=怖い です ！！ | {だから SO} IT {怖くない ISN'T SCARY}!!
+ペンダ> はい ！ | {はい Yes}!
+カイ先生> だから 、 怖[こわ]くない=怖い です ！！ | {だから SO} (IT) {です IS} {怖くない NOT SCARY}!!
 penda shock
 * wait .9
 ペンダ> … あ 。 | ...{あ Oh}.
 kaisen happy down,down
-カイ先生> ゆっくり ！！！ 静[しず]か に ！！！ 練習[れんしゅう] しましょう=する ！！！ | {ゆっくり SLOWLY}!!! QUIETLY!!! {しましょう LET'S} {練習 PRACTICE}!!!
+カイ先生> ゆっくり ！！！ 静[しず]か に ！！！ 練習[れんしゅう] しましょう=する ！！！ | {ゆっくり SLOWLY}!!! {静か QUIETLY}!!! {しましょう LET'S} {練習 PRACTICE}!!!
 * camera shake
 noa puzzled
 * wait .8
-シズさん> 先生[せんせい] 。 声[こえ] が 、 大[おお]きい です 。 | {先生 Coach}. You're {大きい loud}.
+シズさん> 先生[せんせい] 。 声[こえ] が 、 大[おお]きい です 。 | {先生 Coach}. (Your) {声 voice} {です is} {大きい loud}.
 kaisen shock
 * wait .6
 カイ先生> … すみません ！！！ | ...{すみません SORRY}!!!
@@ -113,7 +113,7 @@ kaisen shock
 noa 56 shock wear=swim hat=swim
 penda 158 plain empty=1 hat=swim
 kaisen 272 happy down,hold hold=xn5cwhistle,r,84
-カイ先生> じゃあ 、 この 笛[ふえ] で … | {じゃあ OKAY}, WHEN I BLOW {この THIS} {笛 WHISTLE}...
+カイ先生> じゃあ 、 この 笛[ふえ] で … | {じゃあ THEN}, WITH {この THIS} {笛 WHISTLE}...
 * wait .5
 * camera in to=noa zoom=1.5 in=0
 noa cry
@@ -128,13 +128,13 @@ penda proud down,up hold=xn5cwhistle,r,84
 カイ先生> … ペンダ さん ？ | ...{ペンダ Penda}?
 penda sweat
 * wait .5
-?> カイ先生 | どうして 、 笛[ふえ] を 取[と]りました=取る か 。 | {どうして Why} did you {取りました take} my {笛 whistle}? | ペンダ
-- right | わたし は 、 笛[ふえ] が 怖[こわ]い です 。 | {わたし I'm} {怖い scared} of {笛 whistles}.
-- near | … 怖[こわ]い です から 。 | ...{から Because} of being {怖い scared}. | 怖[こわ]い ？ 何[なに] が 怖[こわ]い です か 。 | {怖い Scared}? {怖い#2 Scared} of {何 what}?
-- wrong | ノア さん が 、 怖[こわ]い です 。 | I'm {怖い scared} of {ノア Noa}. | えっ ？ ノア さん が ？ … 小[ちい]さい です よ ？ | {えっ Huh}? Of {ノア Noa}? ...But she's {小さい tiny}.
+?> カイ先生 | どうして 、 笛[ふえ] を 取[と]りました=取る か 。 | {どうして Why} did (you) {取りました take} the {笛 whistle}? | ペンダ
+- right | わたし は 、 笛[ふえ] が 怖[こわ]い です 。 | {わたし I} {です am} {怖い scared} of {笛 whistles}.
+- near | … 怖[こわ]い です から 。 | ...{から Because} (I) {です am} {怖い scared}. | 怖[こわ]い ？ 何[なに] が 怖[こわ]い です か 。 | {怖い Scared}? {怖い#2 Scared} of {何 what}?
+- wrong | ノア さん が 、 怖[こわ]い です 。 | (I) {です am} {怖い scared} of {ノア Noa}. | えっ ？ ノア さん が ？ … 小[ちい]さい です よ ？ | {えっ Huh}? Of {ノア Noa}? ...(She) {です is} {小さい little}, {よ you know}?
 * wait .5
 kaisen sad
-カイ先生> … すみません 。 笛[ふえ] は 、 もう 使[つか]いません=使う 。 | ...{すみません I'm sorry}. I {使いません won't use} it {もう any more}.
+カイ先生> … すみません 。 笛[ふえ] は 、 もう 使[つか]いません=使う 。 | ...{すみません I'm sorry}. (I) {使いません won't use} the {笛 whistle} {もう anymore}.
 noa shock
 * mark kind
 * wait 1.2
@@ -147,10 +147,10 @@ noa happy
 noa 226 plain pose=crouch wear=swim hat=swim
 kaisen 284 happy down,hold hold=xn5cstopwatch,r
 * wait .5
-ノア> 前[まえ] を 、 見[み]て=見る ください=くださる 。 手[て] は 、 後[うし]ろ 。 | {見て Look} {前 ahead}. {手 Arms} {後ろ back}.
+ノア> 前[まえ] を 、 見[み]て=見る ください=くださる 。 手[て] は 、 後[うし]ろ 。 | {ください Please} {見て look} {前 ahead}. {手 Arms} {後ろ back}.
 ペンダ> こう です か 。 | {こう Like this}? | off
 noa happy
-ノア> はい 。 じゃあ 、 足[あし] で … | {はい Yes}. Now, with your {足 feet}, just...
+ノア> はい 。 じゃあ 、 足[あし] で … | {はい Yes}. {じゃあ Then}, with (your) {足 feet}...
 * sound boing
 * wait .4
 [xn5cdrypit wide] Penda shoots across the bottom of the pool on their belly, with both eyes shut for joy. Noa, Shizu and Coach Kai stare.
@@ -178,13 +178,13 @@ penda 124 dizzy empty=1 hat=swim tilt=8
 noa 250 love wear=swim hat=swim from=right by=run in=1
 * wait .6
 penda love tilt=0
-ペンダ> 泳[およ]げました=泳ぐ ！！ | I {泳げました swam}!!
+ペンダ> 泳[およ]げました=泳ぐ ！！ | (I) {泳げました managed to swim}!!
 noa puzzled
 * wait .9
-ノア> … 水[みず] が 、 ありません=ある よ 。 | ...{ありません There's no} {水 water}, though.
+ノア> … 水[みず] が 、 ありません=ある よ 。 | ...There {ありません is no} {水 water}, {よ you know}.
 penda plain
 * wait 1
-ペンダ> … 小[ちい]さい こと です 。 | ...A {小さい small} detail.
+ペンダ> … 小[ちい]さい こと です 。 | ...(That) {です is} a {小さい small} {こと thing}.
 noa laugh
 * sound laugh
 * wait .8
@@ -198,27 +198,27 @@ kaisen 294 happy
 * sound water-tap
 + xn5cankle 170 190 100
 * wait .8
-カイ先生> 少[すこ]し だけ 、 水[みず] を 入[い]れました=入れる ！！ | I'VE {入れました LET IN} {少し A LITTLE} {水 WATER}!!
+カイ先生> 少[すこ]し だけ 、 水[みず] を 入[い]れました=入れる ！！ | (I) {入れました LET IN} {だけ JUST} {少し A LITTLE} {水 WATER}!!
 penda happy
-ペンダ> そう です か 。 どこ に です か 。 | Oh? {どこ Where}?
+ペンダ> そう です か 。 どこ に です か 。 | {そう Is that so}? {どこ Where}?
 * wait .9
 noa puzzled
-?> ノア | ペンダ さん 。 水[みず] は 、 どこ に あります=ある か 。 | {ペンダ Penda}. {どこ Where's} the {水 water}? | ペンダ
-- right | … わたし の 足[あし] の 上[うえ] に あります=ある 。 | ...It's {上 over} {わたし my} {足 feet}.
-- near | プール の 中[なか] に あります=ある 。 | It's {中 in} the {プール pool}. | わたし たち も 、 プール の 中[なか] です よ 。 下[した] を 、 見[み]て=見る ください=くださる 。 | So are we. {見て Look} {下 down}.
-- wrong | 水[みず] は 、 ありません=ある よ 。 掃除[そうじ] の 日[ひ] です 。 | There {ありません isn't any}. It's {掃除 cleaning} {日 day}. | … じゃあ 、 足[あし] は 、 どうして 冷[つめ]たい です か 。 | ...{じゃあ Then} {どうして why} are your {足 feet} {冷たい cold}?
+?> ノア | ペンダ さん 。 水[みず] は 、 どこ に あります=ある か 。 | {ペンダ Penda}. {どこ Where} {あります is} the {水 water}? | ペンダ
+- right | … わたし の 足[あし] の 上[うえ] に あります=ある 。 | ...(It) {あります is} {上 over} {わたし my} {足 feet}.
+- near | プール の 中[なか] に あります=ある 。 | (It) {あります is} {中 in} the {プール pool}. | わたし たち も 、 プール の 中[なか] です よ 。 下[した] を 、 見[み]て=見る ください=くださる 。 | {わたし+たち We} {です are} {中 in} the {プール pool}, {も too}. {ください Please} {見て look} {下 down}.
+- wrong | 水[みず] は 、 ありません=ある よ 。 掃除[そうじ] の 日[ひ] です 。 | There {ありません isn't any} {水 water}. (It) {です is} {掃除 cleaning} {日 day}. | … じゃあ 、 足[あし] は 、 どうして 冷[つめ]たい です か 。 | ...{じゃあ Then} {どうして why} {です are} (your) {足 feet} {冷たい cold}?
 &= before
 [xn5cpoolin mid] Penda and Noa stand in the pool. Noa whispers.
 * noise none
 penda 104 sweat empty=1 hat=swim
 noa 226 plain wear=swim hat=swim
 + xn5cwater 170 226 100
-ノア> 泳[およ]げません=泳ぐ ね ？ | You {泳げません can't swim}, can you?
+ノア> 泳[およ]げません=泳ぐ ね ？ | (You) {泳げません can't swim}, {ね right}?
 * wait .4
 [xn5cpoollobby mid time=evening] Coach Kai is alone with a notice in his hands.
 * noise none
 kaisen 220 sad hold=xn5clastsign,both,64
-カイ先生> … 最後[さいご] の クラス です 。 | ...This is the {最後 last} {クラス class}. | whisper
+カイ先生> … 最後[さいご] の クラス です 。 | ...(This) {です is} the {最後 last} {クラス class}. | whisper
 * wait .4
 &= good | 足[あし] の 上[うえ] | Over My Feet | 足の上に is "on top of my feet". Penda looked down, saw the water, and stayed where they were.
 ^ 水[みず] は 、 足[あし] の 上[うえ] に ありました 。 でも 、 ペンダ さん は 、 走[はし]りません でした 。
@@ -229,7 +229,7 @@ noa 228 plain wear=swim hat=swim
 + xn5cankle 170 190 100
 * wait 1.1
 penda plain
-ペンダ> … 冷[つめ]たい です 。 … でも 、 大丈夫[だいじょうぶ] です 。 | ...It's {冷たい cold}. ...{でも But} I'm {大丈夫 okay}.
+ペンダ> … 冷[つめ]たい です 。 … でも 、 大丈夫[だいじょうぶ] です 。 | ...(It) {です is} {冷たい cold}. ...{でも But} (I) {です#2 am} {大丈夫 okay}.
 noa love
 * wait .9
 &= oops for=2 | おにぎり は 、 大丈夫[だいじょうぶ] です | The Rice Balls Are Safe | 水はありません is "there's no water". There was. Penda found out with their feet.
@@ -244,7 +244,7 @@ kaisen 300 shock
 + xn5cankle 170 190 100
 * sound splash
 * wait 1
-シズさん> おにぎり は 、 大丈夫[だいじょうぶ] です 。 | The {おにぎり rice balls} are {大丈夫 safe}.
+シズさん> おにぎり は 、 大丈夫[だいじょうぶ] です 。 | The {おにぎり rice balls} {です are} {大丈夫 safe}.
 penda sweat
 * wait 1
 &= always
@@ -255,13 +255,13 @@ penda sweat
 shizu 40 happy wave,down wear=swim hat=swim
 penda 130 happy empty=1 hat=swim
 noa 302 happy wear=swim hat=swim
-シズさん> じゃあ 、 また 来週[らいしゅう] ！ | See you {来週 next week}!
+シズさん> じゃあ 、 また 来週[らいしゅう] ！ | {じゃあ Well}, {また see you} {来週 next week}!
 shizu offL happy by=walk
 * wait .6
 noa plain
 ノア> … ペンダ さん 。 笛[ふえ] … 、 ありがとう 。 | ...{ペンダ Penda}. The {笛 whistle}... {ありがとう Thank you}.
 penda puzzled
-ペンダ> 何[なん] の こと です か 。 わたし は 、 笛[ふえ] が 怖[こわ]い です よ 。 | {何 What} do you mean? {わたし I'm} the one who's {怖い scared} of {笛 whistles}.
+ペンダ> 何[なん] の こと です か 。 わたし は 、 笛[ふえ] が 怖[こわ]い です よ 。 | {何 What} do you mean? {わたし I} {です#2 am} {怖い scared} of {笛 whistles}, {よ you know}.
 noa shock
 * wait .8
 noa laugh
@@ -273,13 +273,13 @@ kaisen 236 puzzled pose=crouch face=-1
 penda 70 puzzled empty=1 hat=swim
 noa 306 puzzled wear=swim hat=swim
 * wait .9
-カイ先生> … 砂[すな] ？ 誰[だれ] の です か 。 | ...{砂 Sand}? {誰 Whose} is this?
+カイ先生> … 砂[すな] ？ 誰[だれ] の です か 。 | ...{砂 Sand}? {誰 Whose} {です is} (it)?
 * wait .6
-ノア> そこ は 、 シズ さん の … 。 | That's where {シズ Shizu} was...
+ノア> そこ は 、 シズ さん の … 。 | {そこ That spot} (is) {シズ Shizu}'s...
 * mark sand
 penda shock
 * wait .9
-ペンダ> プール に 、 砂[すな] は ありません=ある よ ね 。 | There {ありません isn't any} {砂 sand} at a {プール pool}.
+ペンダ> プール に 、 砂[すな] は ありません=ある よ ね 。 | There {ありません isn't any} {砂 sand} in a {プール pool}, {ね right}?
 * wait .7
 noa plain
 ノア> … 海[うみ] に 、 あります=ある 。 | ...{あります There is} at {海 the sea}.
@@ -294,7 +294,7 @@ shizu 176 plain
 ? ペンダ さん は 、 「 残念[ざんねん] です 」 と 言[い]いました=言う 。 本当[ほんとう] は ？ | とても 、 嬉[うれ]しい です 。 | とても 、 悲[かな]しい です 。 | 怒[おこ]っています=怒る 。
 = shame | Penda's words and Penda's face didn't match. Shizu noticed. | Penda said "What a shame!" How did Penda really feel?
 ^ 水[みず] が ありません 。 だから 、 ペンダ さん は 、 嬉[うれ]しい です 。
-? ペンダ さん は 、 どうして 笛[ふえ] を 取[と]りました=取る か 。 | ノア さん は 、 笛[ふえ] が 怖[こわ]い です から 。 | 笛[ふえ] が 、 ほしい です 。 | 先生[せんせい] が 、 嫌[きら]い です 。
+? ペンダ さん は 、 どうして 笛[ふえ] を 取[と]りました=取る か 。 | ノア さん は 、 笛[ふえ] が 怖[こわ]い から です 。 | 笛[ふえ] が 、 ほしい から です 。 | 先生[せんせい] が 、 嫌[きら]い だ から です 。
 = kind | Penda saw Noa's face, and took the blame. Later, when Noa says thank you, Penda acts as if they don't know why. | Why did Penda take the whistle?
 ^ ペンダ さん は 、 ノア さん の 顔[かお] を 見[み]ました 。 そして 、 「 わたし が 怖[こわ]い です 」 と 言[い]いました 。
 ? シズ さん は 、 プール の 前[まえ] に 、 どこ へ 行[い]きました=行く か 。 | 海[うみ] です 。 | 公園[こうえん] です 。 | 学校[がっこう] です 。

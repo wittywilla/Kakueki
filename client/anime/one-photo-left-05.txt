@@ -1,4 +1,4 @@
-# a-one-photo-5 | N5 | 一[いち]メートル の 世界[せかい] | A Meter off the Ground
+# a-one-photo-5 | N5 | 一[いち]メートル の 世界[せかい] | The World at One Meter
 @ kind anime
 @ series one-photo-left 5
 @ subtitles on
@@ -35,24 +35,25 @@
 [xn5cphotoshop mid] It's raining outside the photo shop. Yū twists their hands together. Mei has the photo in both hands.
 * noise rain
 yu 264 sweat
++ xn5cshopcounter 278 188 100
 mei 84 happy hold=xn5cphrain,both,70
 * wait .6
-メイ> 二十三枚目[にじゅうさんまいめ] は 、 おじいさん の 家[いえ] の 窓[まど] です 。 今日[きょう] も 、 雨[あめ] です ね 。 | {二十三枚目 Number twenty-three} is a {窓 window} at {おじいさん Grandpa's} {家 house}. And it's {雨 raining} {今日 today}, {も too}.
-ユウ> あの 、 メイ さん 。 わたし 、 一[ひと]つ 、 言[い]って=言う いません=いる … 。 | {あの Um}, {メイ Mei}. There's {一つ one thing} {わたし I} {言って+いません haven't told} you...
+メイ> 二十三枚目[にじゅうさんまいめ] は 、 おじいさん の 家[いえ] の 窓[まど] です 。 今日[きょう] も 、 雨[あめ] です ね 。 | {二十三枚目 Number twenty-three} {です is} the {窓 window} at {おじいさん Grandpa's} {家 house}. (It) {です#2 is} {雨 raining} {今日 today}, {も too}.
+ユウ> あの 、 メイ さん 。 わたし 、 一[ひと]つ 、 言[い]って=言う いません=いる … 。 | {あの Um}, {メイ Mei}. There is {一つ one thing} {わたし I} {言って+いません haven't said}...
 mei puzzled
-メイ> 何[なん] です か ？ | {何 What} is it?
+メイ> 何[なん] です か ？ | {何 What} {です is} (it)?
 yu shock
 * wait .8
 yu smug
-ユウ> … 雨[あめ] です から 、 傘[かさ] を 、 どうぞ 。 | ...{から Since} it's {雨 raining}, {どうぞ please} take an {傘 umbrella}.
+ユウ> … 雨[あめ] です から 、 傘[かさ] を 、 どうぞ 。 | ...{から Because} (it) {です is} {雨 raining}, {どうぞ please} (take) an {傘 umbrella}.
 mei happy
-メイ> … ありがとう ございます 。 | ...{ありがとう Thank you}.
+メイ> … ありがとう ございます 。 | ...{ありがとう+ございます Thank you}.
 * mark secret
 * wait .8
 yu cry
 * wait 1
 * titles
-% 二十三枚目[にじゅうさんまいめ] の 窓[まど] | Window Number Twenty-Three
+% 二十三枚目[にじゅうさんまいめ] の 窓[まど] | The Window in Photo 23
 [xn5cgramproom wide] Grandpa's house. Rain runs down an old window. Grandpa has his arms crossed, and Mei hasn't even said hello yet.
 * noise rain
 jii 236 sweat cross,cross feet=slippers
@@ -60,14 +61,14 @@ mei 124 plain feet=slippers from=left by=walk in=1.3
 * wait .3
 おじいさん> 知[し]らない=知る 。 | {知らない No idea}.
 mei puzzled
-メイ> … まだ 、 何[なに]も 聞[き]いて=聞く いません=いる よ 。 | ...I {聞いて+いません haven't asked} {何も anything} {まだ yet}.
+メイ> … まだ 、 何[なに]も 聞[き]いて=聞く いません=いる よ 。 | ...(I) {聞いて+いません haven't asked} {何も anything} {まだ yet}.
 jii shock down,down
 * wait .8
 jii plain
-?> おじいさん | … じゃあ 、 今日[きょう] は 、 何[なに] を し に 来[き]た=来る ？ | ...{じゃあ Then} {何 what} did you {来た come} here to do {今日 today}? | メイ
-- right | 写真[しゃしん] の 窓[まど] を 、 見[み]に=見る 来[き]ました=来る 。 | I {来ました came} to {見に see} the {窓 window} in the {写真 photo}.
-- near | 窓[まど] を 、 見[み]に=見る 来[き]ました=来る 。 | I {来ました came} to {見に see} a {窓 window}. | 窓[まど] は 、 たくさん ある よ 。 どんな 窓[まど] ？ | {ある There are} {たくさん lots} of {窓 windows}. {どんな What kind}?
-- wrong | カメラ を 、 返[かえ]しに=返す 来[き]ました=来る 。 | I {来ました came} to {返しに give back} the {カメラ camera}. | だめ だ ！ まだ 、 あと 一枚[いちまい] ある よ ！ | {だめ No}! {ある There's} {まだ still} {一枚 one photo} {あと left}!
+?> おじいさん | … じゃあ 、 今日[きょう] は 、 何[なに] を し に 来[き]た=来る ？ | ...{じゃあ Then} {何 what} did (you) {来た come} to {し do} {今日 today}? | メイ
+- right | 写真[しゃしん] の 窓[まど] を 、 見[み]に=見る 来[き]ました=来る 。 | (I) {来ました came} to {見に see} the {窓 window} in the {写真 photo}.
+- near | 窓[まど] を 、 見[み]に=見る 来[き]ました=来る 。 | (I) {来ました came} to {見に see} a {窓 window}. | 窓[まど] は 、 たくさん ある よ 。 どんな 窓[まど] ？ | {ある There are} {たくさん a lot of} {窓 windows}. {どんな What kind of} {窓#2 window}?
+- wrong | カメラ を 、 返[かえ]しに=返す 来[き]ました=来る 。 | (I) {来ました came} to {返しに return} the {カメラ camera}. | だめ だ ！ まだ 、 あと 一枚[いちまい] ある よ ！ | {だめ No}! {ある There is} {まだ still} {一枚 one} (photo) {あと left}!
 mei plain
 * wait .4
 [xn5cgramproom wide] Mei stands in front of the old window and holds the photo out. She closes one eye.
@@ -75,7 +76,7 @@ mei plain
 mei 208 puzzled feet=slippers hold=xn5cphrain,both,56
 jii 42 plain feet=slippers
 * wait .8
-メイ> … 違[ちが]います=違う 。 写真[しゃしん] の 窓[まど] は 、 もっと 大[おお]きい です 。 | ...It's {違います different}. The {窓 window} in the {写真 photo} is {もっと+大きい bigger}.
+メイ> … 違[ちが]います=違う 。 写真[しゃしん] の 窓[まど] は 、 もっと 大[おお]きい です 。 | ...(It) {違います is different}. The {窓 window} in the {写真 photo} {です is} {もっと+大きい bigger}.
 jii happy
 おじいさん> … もっと 、 下[した] だ よ 。 | ...{もっと+下 Lower}.
 mei shock
@@ -101,18 +102,18 @@ mei shock
 + xn5cdogback 130 176 92 back
 * sound pop
 * wait 1.2
-メイ> … 同[おな]じ です 。 | ...It's {同じ the same}. | off
+メイ> … 同[おな]じ です 。 | ...(It) {です is} {同じ the same}. | off
 * mark same
 * wait 1.2
-メイ> 窓[まど] も 、 犬[いぬ] も 、 同[おな]じ です 。 | The {窓 window}, {も and} the {犬 dog}: they're {同じ the same}. | off
+メイ> 窓[まど] も 、 犬[いぬ] も 、 同[おな]じ です 。 | {も Both} the {窓 window} {も#2 and} the {犬 dog} {です are} {同じ the same}. | off
 * wait .8
-メイ> おじいさん は … 膝[ひざ] です 。 | And {おじいさん Grandpa} is... {膝 knees}. | off
+メイ> おじいさん は … 膝[ひざ] です 。 | {おじいさん Grandpa} {です is}... {膝 knees}. | off
 * wait 1.6
 [xn5cgramproom mid] Mei is still sitting on the floor. She turns her head, very slowly, and looks at the post right beside her.
 * noise rain
 mei 168 puzzled pose=seiza face=-1
 * wait 1
-メイ> … この 柱[はしら] に 、 何[なに]か あります=ある 。 | ...{あります There's} {何か something} on {この this} {柱 post}.
+メイ> … この 柱[はしら] に 、 何[なに]か あります=ある 。 | ...{あります There is} {何か something} on {この this} {柱 post}.
 * wait .8
 [tabletop close] The wooden post, close up. There are three lines on it, one above the other, and next to each one somebody has written a month.
 * noise none
@@ -130,11 +131,11 @@ mei 168 puzzled pose=seiza face=-1
 mei 226 shock pose=seiza face=-1 hold=xn5cphrain,both,60
 jii 92 plain pose=seiza
 * wait 1
-おじいさん> あの 日[ひ] も 、 こんな 雨[あめ] だった=だ 。 | It was {雨 raining} just {こんな like this} on {あの that} {日 day}, {も too}.
+おじいさん> あの 日[ひ] も 、 こんな 雨[あめ] だった=だ 。 | {あの That} {日 day}, {も too}, (it) {だった was} {雨 raining} {こんな like this}.
 jii happy
 ?> おじいさん | 写真[しゃしん] は 、 誰[だれ] が 撮[と]った=撮る ？ | {誰 Who} {撮った took} the {写真 photos}? | メイ
-- right | … わたし です 。 わたし が 、 撮[と]りました=撮る 。 | ...{わたし Me}. {わたし#2 I} {撮りました took} them.
-- near | 四歳[よんさい] の 子[こ] です 。 | A {四歳 four-year-old} {子 child}. | うん 。 その 子[こ] の 名前[なまえ] は 、 何[なに] ？ | {うん Yes}. {何 What's} {その that} {子 child's} {名前 name}?
+- right | … わたし です 。 わたし が 、 撮[と]りました=撮る 。 | ...(It) {です was} {わたし me}. {わたし#2 I} {撮りました took} (them).
+- near | 四歳[よんさい] の 子[こ] です 。 | A {四歳 four-year-old} {子 child}. | うん 。 その 子[こ] の 名前[なまえ] は 、 何[なに] ？ | {うん Yes}. {何 What} is {その that} {子 child's} {名前 name}?
 - wrong | 犬[いぬ] です 。 | The {犬 dog}. | 犬[いぬ] は 、 写真[しゃしん] の 中[なか] に いる よ 。 | The {犬 dog} {いる is} {中 in} the {写真 photo}.
 &= before
 [xn5chaltfive wide time=evening] The platform, on Sunday evening. Mei has just found out who the tall one was.
@@ -142,9 +143,9 @@ jii happy
 mei 110 sad
 jii 226 plain
 * wait .5
-メイ> … 小[ちい]さい 影[かげ] は 、 誰[だれ] です か 。 | ...{誰 Who's} the {小さい small} {影 shadow}?
+メイ> … 小[ちい]さい 影[かげ] は 、 誰[だれ] です か 。 | ...{誰 Who} {です is} the {小さい small} {影 shadow}?
 * wait .5
-おじいさん> … 電車[でんしゃ] が 、 来[き]た=来る ね 。 | ...The {電車 train's} {来た here}.
+おじいさん> … 電車[でんしゃ] が 、 来[き]た=来る ね 。 | ...The {電車 train} {来た has come}.
 * wait .8
 &= good | わたし が | It Was Me | わたしが 撮りました puts が on the one who did it. Who took them? I did. She'd been looking for a stranger for a month.
 ^ 「 誰[だれ] が ？ 」 「 わたし が 」 。 メイ さん は 、 毎日[まいにち] 、 自分[じぶん] を 探[さが]しました=探す 。
@@ -153,7 +154,7 @@ jii 226 plain
 jii 100 cry pose=seiza
 mei 226 laugh pose=seiza
 * wait .8
-おじいさん> … やっと 、 会[あ]えた=会える ね 。 | ...So you've {会えた met} her {やっと at last}.
+おじいさん> … やっと 、 あの 子[こ] に 会[あ]えた=会える ね 。 | ...(You) {やっと finally} {会えた met} {あの that} {子 child}.
 * wait 1.2
 &= oops for=2 | 犬[いぬ] の 写真[しゃしん] | The Dog's Photos | 犬 is "dog". It's in every picture, so it can't have taken them. It did look rather proud.
 ^ 犬[いぬ] は 、 写真[しゃしん] を 撮[と]りません 。 でも 、 いつも 写真[しゃしん] の 中[なか] に います 。
@@ -164,7 +165,7 @@ mei 226 laugh pose=seiza
 jii 62 puzzled feet=slippers
 mei 284 laugh feet=slippers
 * wait .8
-メイ> … いいえ 。 わたし です ね 。 | ...{いいえ No}. It was {わたし me}, {ね wasn't it}?
+メイ> … いいえ 。 わたし です ね 。 | ...{いいえ No}. (It) {です was} {わたし me}, {ね wasn't it}?
 * wait 1.2
 &= always
 % 二十二年[にじゅうにねん] 前[まえ] | Twenty-Two Years Ago
@@ -186,21 +187,21 @@ ota laugh
 komei 236 proud hold,hold hold=xn5cfilmcam,both,70 by=walk from=left in=2
 jii 76 happy from=left by=walk in=2.4
 * wait .6
-小さいメイ> スミ さん ！ こんにちは ！ | {スミ Ms. Sumi}! {こんにちは Hello}!
+小さいメイ> スミ さん ！ こんにちは ！ | {さん Ms.} {スミ Sumi}! {こんにちは Hello}!
 * wait .4
-小さいメイ> おじいさん ！ 遅[おそ]い ！ | {おじいさん Grandpa}! You're {遅い slow}!
+小さいメイ> おじいさん ！ 遅[おそ]い ！ | {おじいさん Grandpa}! (You) are {遅い slow}!
 jii sweat
 * wait .8
-おじいさん> メイ は 、 毎日[まいにち] 、 みんな と 話[はな]した=話す よ 。 わたし は 、 いつも 、 うしろ に いた=いる 。 | You {話した talked} to {みんな everybody}, {毎日 every day}. And {わたし I} {いた was} {いつも always} {うしろ right behind} you. | off
+おじいさん> メイ は 、 毎日[まいにち] 、 みんな と 話[はな]した=話す よ 。 わたし は 、 いつも 、 うしろ に いた=いる 。 | {メイ Mei}, (you) {話した talked} with {みんな everybody} {毎日 every day}. {わたし I} {いた was} {いつも always} {うしろ behind} (you). | off
 * wait 1.2
 [xn5cgramproom wide] The last day. It's raining. Little Mei stands at the window with the camera, and a pair of small red boots waits by the post.
 * noise rain
 + xn5cbabyboots 96 188 90
 komei 216 sad feet=slippers hold,hold hold=xn5cfilmcam,both,70
 * wait 1
-小さいメイ> あと 、 一枚[いちまい] ！ みんな で 、 撮[と]りたい=撮る ！ | There's {一枚 one} {あと left}! I {撮りたい want to take} it with {みんな everybody}!
+小さいメイ> あと 、 一枚[いちまい] ！ みんな で 、 撮[と]りたい=撮る ！ | {一枚 One} {あと left}! (I) {撮りたい want to take} (it) with {みんな everybody}!
 * wait 1
-おじいさん> でも 、 雨[あめ] で 、 誰[だれ]も 来[こ]なかった=来る 。 お母[かあ]さん が 、 早[はや]く 来[き]た=来る 。 | {でも But} with the {雨 rain}, {誰も nobody} {来なかった came}. And your {お母さん mother} {来た came} {早く early}. | off
+おじいさん> でも 、 雨[あめ] で 、 誰[だれ]も 来[こ]なかった=来る 。 お母[かあ]さん が 、 早[はや]く 来[き]た=来る 。 | {でも But} {で because of} the {雨 rain}, {誰も nobody} {来なかった came}. (Your) {お母さん mother} {来た came} {早く early}. | off
 * mark lastday
 * wait 1.6
 [xn5cgramproom mid] Today. The two of them sit on the floor, side by side. The rain has nearly stopped.
@@ -208,23 +209,23 @@ komei 216 sad feet=slippers hold,hold hold=xn5cfilmcam,both,70
 jii 104 plain pose=seiza
 mei 226 sad pose=seiza
 * wait .6
-メイ> … どうして 、 言[い]いません=言う でした か 。 | ...{どうして Why} {言いません+でした didn't you say} so?
+メイ> … どうして 、 言[い]いません=言う でした か 。 | ...{どうして Why} didn't (you) {言いません+でした say} (so)?
 jii sweat
 * wait .8
-おじいさん> 言[い]った=言う ら 、 メイ は 、 町[まち] の 人[ひと] と 話[はな]さない=話す よ 。 | If I had, you'd {話さない never have talked} to anybody in {町 town}.
+おじいさん> 言[い]った=言う ら 、 メイ は 、 町[まち] の 人[ひと] と 話[はな]さなかった=話す よ 。 | {ら If} (I) {言った had said} (so), {メイ you} {話さなかった wouldn't have talked} with {人 people} in {町 town}.
 mei shock
 * wait 1.4
 mei happy
-メイ> … 十人[じゅうにん] と 、 話[はな]しました=話す 。 | ...I {話しました talked} to {十人 ten people}.
+メイ> … 十人[じゅうにん] と 、 話[はな]しました=話す 。 | ...(I) {話しました talked} with {十人 ten people}.
 jii love
 * mark ten
 * wait .8
-おじいさん> … 犬[いぬ] も 、 入[い]れて=入れる ？ | ...{入れて Counting} the {犬 dog}?
+おじいさん> … 犬[いぬ] も 、 入[い]れて=入れる ？ | ...{入れて Counting} the {犬 dog}, {も too}?
 mei laugh
-メイ> … 十一人[じゅういちにん] です 。 | ...{十一人 Eleven}.
+メイ> … 十一人[じゅういちにん] です 。 | ...{十一人 Eleven people}.
 * wait 1
 mei sad
-メイ> でも 、 わたし は 、 全部[ぜんぶ] 、 忘[わす]れました=忘れる 。 | {でも But} {わたし I} {忘れました forgot} {全部 all of it}.
+メイ> でも 、 わたし は 、 全部[ぜんぶ] 、 忘[わす]れました=忘れる 。 | {でも But} {わたし I} {忘れました forgot} {全部 everything}.
 jii plain
 おじいさん> 町[まち] は 、 覚[おぼ]えて=覚える いる よ 。 | The {町 town} {覚えて+いる remembers}.
 * mark town
@@ -232,18 +233,18 @@ jii plain
 mei puzzled
 メイ> おじいさん 。 どうして 、 写真[しゃしん] に 、 顔[かお] が ありません=ある か 。 | {おじいさん Grandpa}. {どうして Why} {ありません are there no} {顔 faces} in the {写真 photos}?
 jii happy
-おじいさん> みんな 、 大[おお]きかった=大きい 。 メイ は 、 小[ちい]さかった=小さい 。 | {みんな Everybody} {大きかった was big}, and {メイ you} {小さかった were small}.
+おじいさん> みんな 、 大[おお]きかった=大きい 。 メイ は 、 小[ちい]さかった=小さい 。 | {みんな Everybody} {大きかった was big}. {メイ Mei}, (you) {小さかった were small}.
 * wait 1.6
 [xn5cgramproom wide] Mei stands up in front of the window, as tall as she is. Grandpa looks up at her from the floor.
 * noise birds
 mei 196 plain feet=slippers
 jii 62 happy pose=seiza
 * wait .8
-メイ> … 今[いま] は 、 見[み]えます=見える 。 | ...I {見えます can see} them {今 now}.
+メイ> … 今[いま] は 、 見[み]えます=見える 。 | ...{今 Now} (I) {見えます can see} (them).
 * mark cansee
 * wait 1
 mei happy
-メイ> あと 、 一枚[いちまい] 。 みんな で 、 撮[と]りましょう=撮る 。 | There's {一枚 one} {あと left}. {撮りましょう Let's take} it with {みんな everybody}.
+メイ> あと 、 一枚[いちまい] 。 みんな で 、 撮[と]りましょう=撮る 。 | {一枚 One} (photo) {あと left}. {撮りましょう Let's take} (it) with {みんな everybody}.
 * wait 1.4
 &= next | 二十四枚目[にじゅうよんまいめ] | Number Twenty-Four
 [street wide] The street of small shops. Mei takes a very, very deep breath.

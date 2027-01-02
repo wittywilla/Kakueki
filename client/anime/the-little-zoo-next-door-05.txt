@@ -38,13 +38,13 @@
 + chair 130 190 100 back
 haru 130 sad pose=sit wear=work
 * wait 1
-タク> … 今日[きょう] は 、 誰[だれ] も 来[き]ません=来る ね 。 | ...{誰+も Nobody's} {来ません coming} {今日 today}, are they?
+タク> … 今日[きょう] は 、 誰[だれ] も 来[き]ません=来る ね 。 | ...{誰+も Nobody} {来ません is coming} {今日 today}, {ね right}?
 * sound door-open
 * wait .4
 kumada 250 sad from=right by=walk in=1.2
-くまだ> … はい 。 誰[だれ] も 、 来[き]ません=来る 。 | ...{はい No}. {誰+も Nobody}.
+くまだ> … はい 。 誰[だれ] も 、 来[き]ません=来る 。 | ...{はい Right}. {誰+も Nobody} {来ません is coming}.
 haru shock
-タク> くまだ さん ！ まだ 、 五時[ごじ] じゃ ありません よ ！ | {くまだ Kumada}! It's {じゃ+ありません not} {五時 five o'clock} {まだ yet}!
+タク> くまだ さん ！ まだ 、 五時[ごじ] じゃ ありません よ ！ | {くまだ Kumada}! (It) {じゃ+ありません isn't} {五時 five o'clock} {まだ yet}!
 kumada plain
 くまだ> お客[きゃく]さん が 、 いません=いる から 。 | {から Because} {いません there are no} {お客さん visitors}.
 * mark rule
@@ -59,27 +59,27 @@ haru 128 plain wear=work
 ponkotsu 48 plain from=left by=slide in=1
 * sound robot-beep
 * wait .6
-ポンコツ3号> 今日[きょう] の お客[きゃく]さん 。 大人[おとな] 、 ゼロ 。 子供[こども] 、 ゼロ 。 | {お客さん Visitors} {今日 today}: {大人 adults}, {ゼロ zero}. {子供 Children}, {ゼロ#2 zero}.
-ミミ> 静[しず]か です 。 いい です ね 。 | It's so {静か quiet}. It's {いい lovely}.
+ポンコツ3号> 今日[きょう] の お客[きゃく]さん 。 大人[おとな] 、 ゼロ 。 子供[こども] 、 ゼロ 。 | {今日 Today's} {お客さん visitors}. {大人 Adults}, {ゼロ zero}. {子供 Children}, {ゼロ#2 zero}.
+ミミ> 静[しず]か です 。 いい です ね 。 | (It) {です is} {静か quiet}. (It) {です#2 is} {いい nice}, {ね isn't it}?
 * wait .8
 マイマイ> … おはようございます 。 | ...{おはようございます Good morning}. | off
 haru puzzled
-タク> マイマイ さん 。 もう 、 十一時[じゅういちじ] です よ 。 | {マイマイ Maimai}. It's {もう already} {十一時 eleven}.
-マイマイ> 雨[あめ] の 日[ひ] は 、 速[はや]い です 。 | I'm {速い fast} on {雨 rainy} {日 days}. | off
-ポンコツ3号> 動物[どうぶつ] 、 四[よん]ひき 。 全部[ぜんぶ] 、 います=いる 。 | {四ひき Four} {動物 animals}. {全部 All} {います here}.
+タク> マイマイ さん 。 もう 、 十一時[じゅういちじ] です よ 。 | {マイマイ Maimai}. (It) {です is} {もう already} {十一時 eleven}.
+マイマイ> 雨[あめ] の 日[ひ] は 、 速[はや]い です 。 | (I) {です am} {速い fast} on {雨 rainy} {日 days}. | off
+ポンコツ3号> 動物[どうぶつ] 、 四[よん]ひき 。 全部[ぜんぶ] 、 います=いる 。 | {四ひき Four} {動物 animals}. {全部 All} {います are here}.
 haru puzzled
-タク> … 三[さん]びき です よ 。 くまだ さん 、 ミミ さん 、 マイマイ さん 。 | ...{三びき Three}. {くまだ Kumada}, {ミミ Mimi} and {マイマイ Maimai}.
+タク> … 三[さん]びき です よ 。 くまだ さん 、 ミミ さん 、 マイマイ さん 。 | ...(There) {です are} {三びき three}. {くまだ Kumada}, {ミミ Mimi}, {マイマイ Maimai}.
 kumada sweat
 mimi plain
-くまだ> … お茶[ちゃ] が 、 おいしい です ね ！ | ...This {お茶 tea} is {おいしい delicious}, {ね isn't it}!
+くまだ> … お茶[ちゃ] が 、 おいしい です ね ！ | ...The {お茶 tea} {です is} {おいしい delicious}, {ね isn't it}!
 * mark snail
 * wait 1
 haru sad
-タク> … 前[まえ] の 本屋[ほんや] も 、 お客[きゃく]さん が 、 いません=いる でした 。 … すぐ 、 終[お]わりました=終わる 。 | ...The {本屋 bookstore} I worked at {前 before} didn't have any {お客さん customers}, {も either}. ...It {終わりました closed} {すぐ right away}.
+タク> … 前[まえ] の 本屋[ほんや] も 、 お客[きゃく]さん が 、 いません=いる でした 。 … すぐ 、 終[お]わりました=終わる 。 | ...(My) {前 last} {本屋 bookstore} {いません+でした had no} {お客さん customers}, {も either}. ...(It) {終わりました was over} {すぐ soon}.
 kumada shock
 * wait 1
 haru plain
-タク> わたし 、 外[そと] へ 行[い]きます=行く 。 | {わたし I'm} {行きます going} {外 outside}.
+タク> わたし 、 外[そと] へ 行[い]きます=行く 。 | {わたし I} {行きます am going} {外 outside}.
 mimi shock ears=up
 ミミ> だめ です ！ | {だめ No}!
 くまだ> だめ です ！！ | {だめ No}!!
@@ -87,16 +87,16 @@ mimi shock ears=up
 * wait .8
 haru puzzled
 kumada sweat
-?> くまだ | … どうして 、 外[そと] へ 行[い]きたい=行く です か 。 | ...{どうして Why} do you {行きたい want to go} {外 outside}? | タク
-- right | お客[きゃく]さん を 、 呼[よ]びたい です から 。 | {から Because} I {呼びたい want to call} the {お客さん visitors} in.
-- near | 窓[まど] の 前[まえ] へ 、 行[い]きたい=行く です 。 | I {行きたい want to go} {前 in front} of the {窓 window}. | 窓[まど] の 前[まえ] は 、 だめ です ！ … 何[なに] を 、 します=する か 。 | {だめ Not} {前 in front} of the {窓 window}! ...{何 What} would you {します do} there?
-- wrong | 雨[あめ] が 好[す]き です から 。 | {から Because} I {好き like} the {雨 rain}. | じゃあ 、 中[なか] から 、 見[み]ましょう=見る ！ 一緒[いっしょ] に ！ | {じゃあ Then} {見ましょう let's watch} it {から from} {中 inside}! {一緒+に Together}!
+?> くまだ | … どうして 、 外[そと] へ 行[い]きたい=行く です か 。 | ...{どうして Why} do (you) {行きたい want to go} {外 outside}? | タク
+- right | お客[きゃく]さん を 、 呼[よ]びたい です から 。 | {から Because} (I) {呼びたい want to call} {お客さん visitors}.
+- near | 窓[まど] の 前[まえ] へ 、 行[い]きたい=行く です 。 | (I) {行きたい want to go} {前 in front} of the {窓 window}. | 窓[まど] の 前[まえ] は 、 だめ です ！ … 何[なに] を 、 します=する か 。 | {前 In front} of the {窓 window} {です is} {だめ no good}! ...{何 What} will (you) {します do}?
+- wrong | 雨[あめ] が 好[す]き です から 。 | {から Because} (I) {好き like} {雨 rain}. | じゃあ 、 中[なか] から 、 見[み]ましょう=見る ！ 一緒[いっしょ] に ！ | {じゃあ Then} {見ましょう let's watch} (it) {から from} {中 inside}! {一緒+に Together}!
 * wait .4
-くまだ> 外[そと] は … 寒[さむ]い です ！ とても 、 寒[さむ]い です ！ | {外 Outside} is... {寒い cold}! It's {とても very} {寒い#2 cold}!
+くまだ> 外[そと] は … 寒[さむ]い です ！ とても 、 寒[さむ]い です ！ | {外 Outside} {です is}... {寒い cold}! (It) {です#2 is} {とても very} {寒い#2 cold}!
 haru sweat
 * wait .6
-タク> … 七月[しちがつ] です よ 。 | ...It's {七月 July}.
-ミミ> お茶[ちゃ] を 、 どうぞ ！ 座[すわ]って=座る ください=くださる ！ | Have some {お茶 tea}! {ください Please}, {座って sit down}!
+タク> … 七月[しちがつ] です よ 。 | ...(It) {です is} {七月 July}.
+ミミ> お茶[ちゃ] を 、 どうぞ ！ 座[すわ]って=座る ください=くださる ！ | {どうぞ Have} (some) {お茶 tea}! {ください Please} {座って sit down}!
 * mark july
 * wait 1.2
 % 赤[あか]い 傘[かさ] | The Red Umbrella
@@ -106,20 +106,20 @@ haru sweat
 haru 92 shock wear=work
 kumada 272 shock
 * wait .8
-タク> あ ！ お客[きゃく]さん です ！ | {あ Oh}! A {お客さん visitor}!
+タク> あ ！ お客[きゃく]さん です ！ | {あ Oh}! (It) {です is} a {お客さん visitor}!
 kumada angry up,up
 くまだ> ガオー ！ | {ガオー ROAR}! | shout
 * wait 1
 haru puzzled
-タク> … くまだ さん を 、 見[み]て=見る いません=いる ね 。 | ...She's {見て+いません not looking} at you, {くまだ Kumada}.
+タク> … くまだ さん を 、 見[み]て=見る いません=いる ね 。 | ...(She) {見て+いません isn't looking at} {くまだ you}, {ね right}?
 kumada sad down,down
 * mark look
 * wait 1
-くまだ> … はい 。 知[し]って=知る います=いる 。 | ...{はい No}. I {知って+います know}.
+くまだ> … はい 。 知[し]って=知る います=いる 。 | ...{はい Right}. (I) {知って+います know}.
 haru shock
-タク> じゃあ 、 何[なに] を 見[み]て=見る います=いる か 。 | {じゃあ Then} {何 what} IS she {見て+います looking} at?
+タク> じゃあ 、 何[なに] を 見[み]て=見る います=いる か 。 | {じゃあ Then} {何 what} is (she) {見て+います looking at}?
 kumada sweat
-くまだ> … 窓[まど] です ！ いい 窓[まど] です から ！ | ...The {窓 window}! {から Because} it's such a {いい nice} {窓#2 window}!
+くまだ> … 窓[まど] です ！ いい 窓[まど] です から ！ | ...The {窓 window}! {から Because} (it) {です#2 is} a {いい nice} {窓#2 window}!
 * wait 1
 [xn5cstaffrain wide] Noon. A boxed lunch has come in through the very small door, and Taku is eating it on his chair. Outside, the woman has a boxed lunch too.
 * noise rain
@@ -131,11 +131,11 @@ haru puzzled
 タク> … あの 人[ひと] も 、 お弁当[べんとう] です 。 | ...{あの That} {人 person} has a {お弁当 boxed lunch}, {も too}. | think
 * wait .8
 haru happy
-タク> … 一緒[いっしょ] に 、 食[た]べて=食べる います=いる ね 。 | ...We're {食べて eating} {一緒+に together}. | think
+タク> … 一緒[いっしょ] に 、 食[た]べて=食べる います=いる ね 。 | ...(We) {食べて+います are eating} {一緒+に together}, {ね right}? | think
 * mark lunch
 * wait 1.6
 haru plain
-タク> … でも 、 外[そと] は 、 雨[あめ] です 。 | ...{でも But} it's {雨 raining} out {外 there}. | think
+タク> … でも 、 外[そと] は 、 雨[あめ] です 。 | ...{でも But} {外 outside}, (it) {です is} {雨 raining}. | think
 * wait 1
 [xn5cdoorrain wide] Taku has opened the door to the path, and the rain is loud. The woman stares at him.
 * noise heavy-rain
@@ -143,29 +143,29 @@ haru plain
 haru 112 happy wear=work
 ame 236 plain
 * wait .8
-タク> どうぞ 、 中[なか] へ 。 | {どうぞ Please}, come {中 in}.
+タク> どうぞ 、 中[なか] へ 。 | {どうぞ Please}, (come) {中 inside}.
 ame shock
 * wait 1.6
-女の人> … 話[はな]しました=話す ！ | ...It {話しました TALKED}!
+女の人> … 話[はな]しました=話す ！ | ...(It) {話しました talked}!
 haru puzzled
 タク> え ？ | {え What}?
-女の人> 人[ひと] が 、 話[はな]しました=話す ！！ | The {人 person} {話しました TALKED}!!
+女の人> 人[ひと] が 、 話[はな]しました=話す ！！ | The {人 person} {話しました talked}!!
 * mark talked
 * wait 1.4
 ame love
-?> 女の人 | わたし に 、 話[はな]しました=話す か ！？ | Were you {話しました talking} to {わたし me}?! | タク
-- right | はい 。 外[そと] は 、 寒[さむ]い です から 、 どうぞ 。 | {はい Yes}. {から Since} it's {寒い cold} {外 out there}, {どうぞ please} come in.
-- near | はい 、 話[はな]しました=話す 。 | {はい Yes}, I {話しました was}. | また ！ また 、 話[はな]しました=話す ！ … 何[なん] と 言[い]いました=言う か ！？ | It did it {また AGAIN}! It {話しました talked}! ...{何 What} did you {言いました say}?!
-- wrong | いいえ 、 話[はな]しません=話す 。 | {いいえ No}, I {話しません don't talk}. | … 今[いま] 、 話[はな]しました=話す よ ！！ | ...You {話しました talked} {今 JUST NOW}!!
+?> 女の人 | わたし に 、 話[はな]しました=話す か ！？ | Did (you) {話しました talk} to {わたし me}?! | タク
+- right | はい 。 外[そと] は 、 寒[さむ]い です から 、 どうぞ 。 | {はい Yes}. {から Because} (it) {です is} {寒い cold} {外 outside}, {どうぞ please} (come in).
+- near | はい 、 話[はな]しました=話す 。 | {はい Yes}, (I) {話しました talked}. | また ！ また 、 話[はな]しました=話す ！ … 何[なん] と 言[い]いました=言う か ！？ | {また Again}! (It) {話しました talked} {また#2 again}! ...{何 What} did (you) {言いました say}?!
+- wrong | いいえ 、 話[はな]しません=話す 。 | {いいえ No}, (I) {話しません don't talk}. | … 今[いま] 、 話[はな]しました=話す よ ！！ | ...(You) {話しました talked} {今 just now}!!
 &= before
 [xn5czoogate wide time=evening] Taku turns to Kumada, who's holding a postcard.
 * noise evening
 haru 84 puzzled face=1
 kumada 236 sweat wear=overcoat hold=xn5ccard,l,62
 タク> … 人[ひと] ？ | ...{人 Person}?
-くまだ> … いい 天気[てんき] です ね 。 | ...{いい Nice} {天気 weather} we're having.
+くまだ> … いい 天気[てんき] です ね 。 | ...(It) {です is} {いい nice} {天気 weather}, {ね isn't it}?
 * wait .6
-&= good | どうぞ 、 中[なか] へ | Come On In | どうぞ is one little word for "please, go ahead". She'd been having lunch outside that window for weeks, and nobody had ever said it.
+&= good | どうぞ 、 中[なか] へ | Please, Come In | どうぞ is one little word for "please, go ahead". She'd been having lunch outside that window for weeks, and nobody had ever said it.
 ^ 女[おんな] の 人[ひと] は 、 いつも 、 窓[まど] の 前[まえ] で お弁当[べんとう] を 食[た]べました 。 今日[きょう] 、 初[はじ]めて 、 中[なか] で 食[た]べました 。
 [xn5cstaffrain wide] The woman and Taku are having tea together. Her umbrella stands in the corner, dripping.
 * noise rain
@@ -173,7 +173,7 @@ kumada 236 sweat wear=overcoat hold=xn5ccard,l,62
 ame 226 happy hold=tea,l
 haru 110 happy wear=work hold=tea,r
 * wait .8
-女の人> … 温[あたた]かい です 。 | ...It's so {温かい warm}.
+女の人> … 温[あたた]かい です 。 | ...(It) {です is} {温かい warm}.
 * wait 1
 &= oops for=2 | 話[はな]しません ！ | I Don't Talk! | 話しません is "I don't talk". It's very hard to say that to somebody and be believed.
 ^ タク さん は 、 「 話[はな]しません=話す 」 と 言[い]いました 。 でも 、 それ は 、 話[はな]して います=いる 。
@@ -182,7 +182,7 @@ haru 110 happy wear=work hold=tea,r
 * sound laugh
 ame 232 happy
 haru 96 sweat mouth,mouth wear=work
-女の人> とても 、 面白[おもしろ]い 人[ひと] です ね ！ | What a {とても very} {面白い funny} {人 person}!
+女の人> とても 、 面白[おもしろ]い 人[ひと] です ね ！ | (You) {です are} a {とても very} {面白い funny} {人 person}, {ね you know}!
 * wait 1
 &= always
 % 地図[ちず] | The Map
@@ -193,21 +193,21 @@ haru 178 happy wear=work
 kumada 104 sweat up,up
 mimi 38 sweat ears=up
 * wait .6
-女の人> ありがとうございました 。 また 、 来週[らいしゅう] 、 来[き]ます=来る 。 | {ありがとうございました Thank you}. I'll {来ます come} {また again} {来週 next week}.
+女の人> ありがとうございました 。 また 、 来週[らいしゅう] 、 来[き]ます=来る 。 | {ありがとうございました Thank you}. (I) will {来ます come} {また again} {来週 next week}.
 ame happy pose=none
 haru puzzled
-タク> いつも 、 水曜日[すいようび] です か 。 | Is it {いつも always} {水曜日 Wednesdays}?
-女の人> はい 。 十二時[じゅうにじ] に 、 窓[まど] の 前[まえ] です 。 一緒[いっしょ] に 食[た]べます=食べる から 。 | {はい Yes}. In {前 front} of the {窓 window}, at {十二時 twelve}. {から Because} that's when we {食べます eat} {一緒+に together}.
+タク> いつも 、 水曜日[すいようび] です か 。 | {です Is} (it) {いつも always} {水曜日 Wednesdays}?
+女の人> はい 。 十二時[じゅうにじ] に 、 窓[まど] の 前[まえ] です 。 一緒[いっしょ] に 食[た]べます=食べる から 。 | {はい Yes}. At {十二時 twelve}, {前 in front} of the {窓 window}. {から Because} (we) {食べます eat} {一緒+に together}.
 haru shock
 * wait 1
-女の人> … この どうぶつえん の 人[ひと] は 、 優[やさ]しい です ね ！ | ...The {人 person} at {この this} {どうぶつえん zoo} is so {優しい kind}!
+女の人> … この どうぶつえん の 人[ひと] は 、 優[やさ]しい です ね ！ | ...The {人 person} at {この this} {どうぶつえん zoo} {です is} {優しい kind}, {ね you know}!
 ame offR by=walk in=1.2
 * wait 1
 haru puzzled face=-1
 タク> … 「 どうぶつえん の 人[ひと] 」 ？ | ..."The {人 person} at the {どうぶつえん zoo}"?
 * wait 1
-くまだ> あ ！ 五時[ごじ] です ！ お疲[つか]れさまでした ！ | {あ Oh}! It's {五時 five o'clock}! {お疲れさまでした Good work today}!
-ポンコツ3号> 一時[いちじ] です 。 | It's {一時 one o'clock}. | off
+くまだ> あ ！ 五時[ごじ] です ！ お疲[つか]れさまでした ！ | {あ Oh}! (It) {です is} {五時 five o'clock}! {お疲れさまでした Good work today}!
+ポンコツ3号> 一時[いちじ] です 。 | (It) {です is} {一時 one o'clock}. | off
 * sound robot-beep
 * mark one
 kumada offL down,down by=run in=.9
@@ -218,7 +218,7 @@ mimi offL by=run in=.7
 * sound paper
 haru 160 puzzled wear=work hold=xn5czoomap,both,56
 * wait .6
-タク> 忘[わす]れ物[もの] … 。 地図[ちず] です ね 。 | {忘れ物 She left something}... It's a {地図 map}.
+タク> 忘[わす]れ物[もの] … 。 地図[ちず] です ね 。 | {忘れ物 Something left behind}... (It) {です is} a {地図 map}, {ね isn't it}?
 * wait .8
 [tabletop close] The map, close up. It shows the whole zoo, room by room, with a little picture in each one.
 * noise rain
@@ -234,10 +234,10 @@ haru 160 puzzled wear=work hold=xn5czoomap,both,56
 + chair 210 190 100 back
 haru 90 shock wear=work
 * wait 2
-タク> … この 部屋[へや] です 。 | ...It's {この this} {部屋 room}.
+タク> … この 部屋[へや] です 。 | ...(It) {です is} {この this} {部屋 room}.
 * mark room
 * wait 1.8
-&= next | 人[ひと] 。 | The Sign
+&= next | 人[ひと] 。 | Person
 [xn5czoopath wide] Sunshine again. Taku is standing on the path, in front of something that we can't see.
 * noise birds
 haru 166 shock wear=work

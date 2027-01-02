@@ -23,7 +23,7 @@ Taku starts work at the smallest zoo in Japan. At five o'clock a bell rings, and
 
 **Running jokes:** Kumada is too polite for a bear. Maimai sets out for home at five and has reached the gate by morning. Ponkotsu sells every adult a child's ticket. The bell.
 
-**Shape:** 1 It's Five O'Clock · 2 The Bear Next Door · 3 The Rabbit Is Off Today · 4 The Lion's Room · 5 A Zoo in the Rain · 6 The Sign
+**Shape:** 1 It's Five O'Clock · 2 The Bear Next Door · 3 The Rabbit Has the Day Off · 4 The Lion's Room · 5 A Zoo in the Rain · 6 The Sign
 
 **Facts**
 - The zoo opens at ten and closes at five. A ticket is 300 yen for adults and 100 for children.

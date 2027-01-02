@@ -49,10 +49,10 @@ penda 66 shock empty=1
 emi 188 love up,up
 boss 286 happy
 * wait .6
-エミさん> ペンダ さん ！！ 町[まち] の 人[ひと] が 、 二百人[にひゃくにん] 、 来[き]ました=来る よ ！ | {ペンダ Penda}!! {二百人 Two hundred} {人 people} from {町 town} {来ました are here}!
+エミさん> ペンダ さん ！！ 町[まち] の 人[ひと] が 、 二百人[にひゃくにん] 、 来[き]ました=来る よ ！ | {ペンダ Penda}!! {二百人 Two hundred} {人 people} from {町 town} {来ました came}!
 penda sweat
 ペンダ> … 二百人[にひゃくにん] 。 | ...{二百人 Two hundred}.
-社長> 楽[たの]しみ です ね 。 わたし は 、 いちばん 前[まえ] です 。 | I'm looking forward to it. {わたし I've} got a seat right at the {前 front}.
+社長> 楽[たの]しみ です ね 。 わたし は 、 いちばん 前[まえ] です 。 | (This) {です is} {楽しみ exciting}, {ね isn't it}? {わたし I} {です#2 am} at the {いちばん very} {前 front}.
 emi happy down,down
 * mark crowd
 * wait .8
@@ -61,11 +61,11 @@ emi happy down,down
 penda 92 cry empty=1
 shizu 240 happy hold,down hold=xn5conigiri,l
 * wait .5
-シズさん> 百個[ひゃっこ] 、 作[つく]りました=作る 。 一[ひと]つ 、 どうぞ 。 | I {作りました made} {百個 a hundred}. {どうぞ Have} {一つ one}.
+シズさん> 百個[ひゃっこ] 、 作[つく]りました=作る 。 一[ひと]つ 、 どうぞ 。 | (I) {作りました made} {百個 a hundred}. {どうぞ Please have} {一つ one}.
 penda sad
-ペンダ> … 泳[およ]ぐ 前[まえ] に 、 食[た]べません=食べる 。 | ...I {食べません don't eat} {前 before} I {泳ぐ swim}.
+ペンダ> … 泳[およ]ぐ 前[まえ] に 、 食[た]べません=食べる 。 | ...(I) {食べません don't eat} {前 before} {泳ぐ swimming}.
 shizu plain
-シズさん> 泳[およ]ぎます=泳ぐ か 。 | {泳ぎます Are you going to swim}?
+シズさん> 泳[およ]ぎます=泳ぐ か 。 | Will (you) {泳ぎます swim}?
 * wait 1.2
 ペンダ> … いただきます 。 | ...{いただきます Thank you for the food}.
 * sound munch
@@ -83,11 +83,11 @@ penda 70 shock empty=1 hat=swim
 noa 192 plain wear=swim hat=swim
 kaisen 284 love up,up
 * wait .5
-カイ先生> みなさん ！！！ ペンギン の 、 ペンダ さん です ！！！ | EVERYBODY!!! {ペンダ PENDA} THE {ペンギン PENGUIN}!!!
+カイ先生> みなさん ！！！ ペンギン の 、 ペンダ さん です ！！！ | {みなさん EVERYBODY}!!! (THIS) {です IS} {ペンダ PENDA} THE {ペンギン PENGUIN}!!!
 * sound applause
 * wait 1
 noa happy
-ノア> … 笛[ふえ] 、 吹[ふ]きます=吹く ね 。 | ...I'm going to {吹きます blow} the {笛 whistle}, okay? | whisper
+ノア> … 笛[ふえ] 、 吹[ふ]きます=吹く ね 。 | ...(I) {吹きます will blow} the {笛 whistle}, {ね okay}? | whisper
 * wait .6
 noa plain down,hold hold=xn5cwhistle,r,64
 * wait .6
@@ -99,21 +99,21 @@ noa plain down,hold hold=xn5cwhistle,r,64
 + xn5ctownwatch 160 94 120 back
 penda 170 sad empty=1 hat=swim
 * wait 1.6
-ペンダ> … みなさん 。 | ...Everybody.
+ペンダ> … みなさん 。 | ...{みなさん Everybody}.
 * wait 1
 penda plain
-ペンダ> わたし は 、 ペンギン です 。 でも … 。 | {わたし I'm} a {ペンギン penguin}. {でも But}...
+ペンダ> わたし は 、 ペンギン です 。 でも … 。 | {わたし I} {です am} a {ペンギン penguin}. {でも But}...
 * wait 1.4
-?> ペンダ | … わたし は 、 何[なに] を 言[い]いたい=言う です か 。 | ...{何 What} do I {言いたい want to say}? | ペンダ
-- right | 全然[ぜんぜん] 、 泳[およ]げません=泳ぐ 。 | I {泳げません can't swim} {全然 at all}.
-- near | 今日[きょう] は 、 泳[およ]ぎません=泳ぐ 。 | I'm {泳ぎません not swimming} {今日 today}. | 「 今日[きょう] は 」 … 。 明日[あした] も 、 です 。 | "{今日 Today}"... And not {明日 tomorrow}, {も either}.
-- wrong | とても 速[はや]く 、 泳[およ]ぎます=泳ぐ 。 | I {泳ぎます swim} {とても very} {速く fast}. | … いいえ 。 うそ は 、 もう 、 いい です 。 | ...{いいえ No}. I've had {もう enough} of {うそ lies}.
+?> ペンダ | … わたし は 、 何[なに] を 言[い]いたい=言う です か 。 | ...{何 What} do {わたし I} {言いたい want to say}? | ペンダ
+- right | 全然[ぜんぜん] 、 泳[およ]げません=泳ぐ 。 | (I) {泳げません can't swim} {全然 at all}.
+- near | 今日[きょう] は 、 泳[およ]ぎません=泳ぐ 。 | (I) {泳ぎません won't swim} {今日 today}. | 「 今日[きょう] は 」 … 。 明日[あした] も 、 です 。 | "{今日 Today}"... {明日 Tomorrow}, {も too}.
+- wrong | とても 速[はや]く 、 泳[およ]ぎます=泳ぐ 。 | (I) {泳ぎます swim} {とても very} {速く fast}. | … いいえ 。 うそ は 、 もう 、 いい です 。 | ...{いいえ No}. {いい Enough} with the {うそ lies} {もう already}.
 * wait 2
 penda sweat
 ペンダ> … すみません 。 | ...{すみません I'm sorry}.
 * mark truth
 * wait 1.6
-% わたし も です | Me Too
+% わたし も です | Me Neither
 [xn5cpool wide] Nobody makes a sound. On the near side, Coach Kai's mouth hangs open. Emi and the president look at each other.
 * noise none
 + xn5ctownwatch 160 92 100 back
@@ -122,14 +122,14 @@ emi 146 shock feet=slippers
 boss 224 shock feet=slippers
 kaisen 300 shock
 * wait 1.6
-子供> … ぼく も です ！ | ...{も So} can't {ぼく I}! | off
+子供> … ぼく も です ！ | ...{ぼく Me} {も neither}! | off
 penda shock
 * wait 1
 emi sweat
 エミさん> … わたし も です 。 | ...{わたし Me} {も neither}.
 * wait .8
 boss sweat
-社長> … わたし も 、 です 。 海[うみ] へ 行[い]った=行く 日[ひ] は 、 いつも 、 お腹[なか] が 痛[いた]く なりました=なる 。 | ...Nor me. {いつも Every time} we {行った went} to {海 the sea}, I had a {痛く sore} {お腹 stomach}.
+社長> … わたし も 、 です 。 海[うみ] へ 行[い]った=行く 日[ひ] は 、 いつも 、 お腹[なか] が 痛[いた]く なりました=なる 。 | ...{わたし Me} {も neither}. On {日 days} (we) {行った went} to {海 the sea}, (my) {お腹 stomach} {いつも always} {なりました started} {痛く hurting}.
 * mark me
 emi shock
 * wait 1.2
@@ -137,14 +137,14 @@ kaisen puzzled
 カイ先生> … え ？ ペンダ さん は 、 泳[およ]げません=泳ぐ か ！？ | ...{え WHAT}? {ペンダ PENDA} {泳げません CAN'T SWIM}?!
 * mark kai
 * wait .8
-ペンダ> … カイ 先生[せんせい] 。 毎週[まいしゅう] 、 見[み]て=見る いました=いる よ 。 | ...{先生 Coach} {カイ Kai}. You've {見て been watching} me {毎週 every week}.
+ペンダ> … カイ 先生[せんせい] 。 毎週[まいしゅう] 、 見[み]て=見る いました=いる よ 。 | ...{先生 Coach} {カイ Kai}. (You) {見て+いました were watching} {毎週 every week}, {よ you know}.
 * wait 1
 [xn5cpool wide] Penda stands at the very edge of the pool, with the water right behind them, and beams at everybody.
 * noise crowd
 + xn5ctownwatch 160 92 100 back
 penda 130 happy empty=1 hat=swim g=168
 * wait .6
-ペンダ> みなさん 、 ありがとう ございます ！ | {ありがとう Thank you}, everybody!
+ペンダ> みなさん 、 ありがとう ございます ！ | {みなさん Everybody}, {ありがとう thank you}!
 penda happy pose=bow
 * wait .8
 penda shock up,up pose=none
@@ -157,7 +157,7 @@ penda shock up,up pose=none
 + xn5cbubbles 130 150 90
 + xn5cbubbles 196 166 70
 * wait 1.8
-ペンダ> … 目[め] を 、 開[あ]けて=開ける ください=くださる 。 … はい 。 開[あ]けました=開ける 。 | ...{ください Please} {開けて open} your {目 eyes}. ...{はい Okay}. They're {開けました open}. | think
+ペンダ> … 目[め] を 、 開[あ]けて=開ける ください=くださる 。 … はい 。 開[あ]けました=開ける 。 | ...{ください Please} {開けて open} (your) {目 eyes}. ...{はい Okay}. {開けました Opened} (them). | think
 * wait 1.2
 % 背中[せなか] で | On My Back
 [xn5cpoolin wide] Something round and white comes up in the middle of the pool. It's Penda, flat on their back, and they aren't sinking. Noa stands in the water beside them.
@@ -168,25 +168,25 @@ noa 276 shock wear=swim hat=swim
 + xn5cwater 170 206 100
 * sound water-drops
 * wait 1.2
-ノア> … ペンダ さん 。 浮[う]いて います=いる ！ | ...{ペンダ Penda}. {浮いて+います You're floating}!
+ノア> … ペンダ さん 。 浮[う]いて います=いる ！ | ...{ペンダ Penda}. (You) {浮いて+います are floating}!
 ペンダ> … え ？ わたし が ？ | ...{え What}? {わたし Me}? | off
 noa happy
-ノア> ペンギン は 、 浮[う]きます ！ 本[ほん] で 読[よ]みました=読む ！ | {ペンギン Penguins} {浮きます float}! I {読みました read} it in a {本 book}!
+ノア> ペンギン は 、 浮[う]きます ！ 本[ほん] で 読[よ]みました=読む ！ | {ペンギン Penguins} {浮きます float}! (I) {読みました read} (it) in a {本 book}!
 * mark float
 * wait .8
-ペンダ> … もっと 早[はや]く 、 言[い]って=言う ください=くださる ！ | ...You could have {言って told} me {もっと+早く sooner}! | off
+ペンダ> … もっと 早[はや]く 、 言[い]って=言う ください=くださる ！ | ...{ください Please} {言って tell} (me) {もっと+早く sooner}! | off
 noa laugh
 * wait .8
 noa happy
-ノア> 足[あし] を 、 動[うご]かして=動かす 。 ゆっくり 、 ゆっくり 。 | {動かして Move} your {足 feet}. {ゆっくり Slowly}, {ゆっくり#2 slowly}.
+ノア> 足[あし] を 、 動[うご]かして=動かす 。 ゆっくり 、 ゆっくり 。 | {動かして Move} (your) {足 feet}. {ゆっくり Slowly}, {ゆっくり#2 slowly}.
 * sound splash
 * move boat 150 156 in=1.4
 * wait 1.4
 noa plain
-?> ノア | 今[いま] 、 何[なに] が 見[み]えます=見える か 。 | {何 What} can you {見えます see} {今 right now}? | ペンダ | off
-- right | 天井[てんじょう] です 。 とても 、 きれい です 。 | The {天井 ceiling}. It's {とても very} {きれい pretty}.
-- near | 何[なに] も 見[み]えません=見える 。 | I {見えません can't see} {何+も anything}. | 目[め] を 、 開[あ]けて=開ける ください=くださる 。 | {ください Please} {開けて open} your {目 eyes}.
-- wrong | プール の 下[した] が 見[み]えます=見える 。 | I can {見えます see} the {下 bottom} of the {プール pool}. | え ？ 背中[せなか] が 下[した] です よ 。 | {え What}? It's your {背中 back} that's facing {下 down}.
+?> ノア | 今[いま] 、 何[なに] が 見[み]えます=見える か 。 | {何 What} can (you) {見えます see} {今 now}? | ペンダ | off
+- right | 天井[てんじょう] です 。 とても 、 きれい です 。 | The {天井 ceiling}. (It) {です#2 is} {とても very} {きれい pretty}.
+- near | 何[なに] も 見[み]えません=見える 。 | (I) {見えません can't see} {何+も anything}. | 目[め] を 、 開[あ]けて=開ける ください=くださる 。 | {ください Please} {開けて open} (your) {目 eyes}.
+- wrong | プール の 下[した] が 見[み]えます=見える 。 | (I) {見えます can see} the {下 bottom} of the {プール pool}. | え ？ 背中[せなか] が 下[した] です よ 。 | {え What}? (Your) {背中 back} {です is} {下 down}, {よ you know}.
 * wait .6
 [xn5cpoolin wide] Penda moves along the pool, feet first and very slowly. The whole town counts out loud.
 * noise crowd
@@ -201,7 +201,7 @@ noa plain
 * move boat 250 160 in=4
 エミさん> 十[じゅう]メートル ！ | {十メートル Ten meters}! | off
 * wait 2.2
-カイ先生> ペンダ さん ！！ 素敵[すてき] です ！！ とても 、 遅[おそ]い です ！！ | {ペンダ PENDA}!! {素敵 WONDERFUL}!! {とても SO} {遅い SLOW}!! | off
+カイ先生> ペンダ さん ！！ 素敵[すてき] です ！！ とても 、 遅[おそ]い です ！！ | {ペンダ PENDA}!! (THAT) {です IS} {素敵 WONDERFUL}!! {とても VERY} {遅い SLOW}!! | off
 * mark slow
 * wait 2
 [xn5cpool wide] Nine minutes later. Coach Kai has lost his voice, and holds a stopwatch. Noa leans out over the edge of the pool.
@@ -213,10 +213,10 @@ noa 110 love wear=swim hat=swim
 noa happy
 ノア> 二十四[にじゅうよん]メートル ！ | {二十四メートル Twenty-four meters}!
 kaisen shock
-?> カイ先生 | … あと 、 何[なん]メートル です か 。 | ...{何メートル How many} {あと more}? | ノア
-- right | あと 、 一[いち]メートル です ！ | {一メートル One} {あと more}!
-- near | あと 、 少[すこ]し です ！ | Just {少し a little} {あと more}! | 「 少[すこ]し 」 は 、 何[なん]メートル です か ！ | {何メートル How many meters} is "{少し a little}"?!
-- wrong | 二十四[にじゅうよん]メートル です 。 | {二十四メートル Twenty-four meters}. | … それ は 、 もう 、 終[お]わりました=終わる ！ | ...{それ Those} are {もう already} {終わりました done}!
+?> カイ先生 | … あと 、 何[なん]メートル です か 。 | ...{何メートル How many meters} {あと left}? | ノア
+- right | あと 、 一[いち]メートル です ！ | {一メートル One meter} {あと left}!
+- near | あと 、 少[すこ]し です ！ | {少し A little} {あと left}! | 「 少[すこ]し 」 は 、 何[なん]メートル です か ！ | {何メートル How many meters} {です is} "{少し a little}"?!
+- wrong | 二十四[にじゅうよん]メートル です 。 | {二十四メートル Twenty-four meters}. | … それ は 、 もう 、 終[お]わりました=終わる ！ | ...{それ Those} {終わりました are done} {もう already}!
 &= before
 [xn5cwall wide time=night] Night, under the biggest poster in town. Penda and Noa look very small.
 * noise crickets
@@ -224,7 +224,7 @@ kaisen shock
 penda 48 plain empty=1 k=.62
 noa 292 shock k=.82
 * wait .6
-ペンダ> … 明日[あした] 、 みんな に 、 言[い]います=言う 。 | ...I'm going to {言います tell} {みんな everybody} {明日 tomorrow}.
+ペンダ> … 明日[あした] 、 みんな に 、 言[い]います=言う 。 | ...{明日 Tomorrow}, (I) {言います will tell} {みんな everybody}.
 * wait .8
 &= good | あと 、 一[いち]メートル | One More Meter | あと counts what's left. Twenty-four down, one to go: two hundred people said あと 一メートル together, and one pair of feet touched the wall.
 ^ ペンダ さん は 、 二十五[にじゅうご]メートル 、 泳[およ]ぎました=泳ぐ 。 背中[せなか] で 、 泳[およ]ぎました=泳ぐ 。
@@ -236,7 +236,7 @@ noa 292 shock k=.82
 + xn5cpendafloatjoy 206 160 90
 + xn5cwater 170 206 100
 * wait 1
-ペンダ> … 壁[かべ] です か ？ これ 、 壁[かべ] です か ！ | ...Is it the {壁 wall}? Is {これ this} the {壁#2 wall}?! | off
+ペンダ> … 壁[かべ] です か ？ これ 、 壁[かべ] です か ！ | ...{です Is} (it) the {壁 wall}? {です#2 Is} {これ this} the {壁#2 wall}?! | off
 * wait 1.4
 &= oops for=3 | もう 一度[いちど] ？ | Once More? | 二十四メートル is how far Penda had come, not how far was left. Coach Kai wanted to start counting again. Penda's feet hit the wall just in time.
 ^ 「 二十四[にじゅうよん]メートル 」 は 、 もう 泳[およ]いだ=泳ぐ 所[ところ] です 。 あと は 、 一[いち]メートル だけ です 。
@@ -248,7 +248,7 @@ noa 292 shock k=.82
 + xn5cwater 170 206 100
 * sound thump
 * wait 1
-ペンダ> … すみません 。 これ 、 終[お]わり です か ？ | ...{すみません Excuse me}. Is {これ this} the {終わり end}? | off
+ペンダ> … すみません 。 これ 、 終[お]わり です か ？ | ...{すみません Excuse me}. {です Is} {これ this} the {終わり end}? | off
 * wait 1.4
 &= always
 % 十一分[じゅういっぷん] | Eleven Minutes
@@ -258,16 +258,16 @@ noa 292 shock k=.82
 kaisen 172 cry point,down
 penda 270 happy empty=1
 * wait .6
-カイ先生> 十一分[じゅういっぷん] です … 。 この プール で 、 いちばん 、 遅[おそ]い です … 。 | {十一分 Eleven minutes}... It's the {遅い slow}{いちばん est} in the history of {この this} {プール pool}... | whisper
+カイ先生> 十一分[じゅういっぷん] です … 。 この プール で 、 いちばん 、 遅[おそ]い です … 。 | (It) {です is} {十一分 eleven minutes}... (It) {です#2 is} the {いちばん number one} {遅い slowest} in {この this} {プール pool}... | whisper
 penda proud
-ペンダ> 「 いちばん 」 です か 。 | The "{いちばん -est}"? I'll take it.
+ペンダ> 「 いちばん 」 です か 。 | "{いちばん Number one}"?
 * mark slowest
 * wait 1
 kaisen love
-カイ先生> 新[あたら]しい 生徒[せいと] が 、 三十人[さんじゅうにん] です … ！ | {三十人 Thirty} {新しい new} {生徒 students}...! | whisper
+カイ先生> 新[あたら]しい 生徒[せいと] が 、 三十人[さんじゅうにん] です … ！ | There {です are} {三十人 thirty} {新しい new} {生徒 students}...! | whisper
 penda puzzled
-ペンダ> … 先生[せんせい] 。 声[こえ] は 、 どこ です か 。 | ...{先生 Coach}. {どこ Where's} your {声 voice}?
-カイ先生> … ありません=ある 。 | ...{ありません Gone}. | whisper
+ペンダ> … 先生[せんせい] 。 声[こえ] は 、 どこ です か 。 | ...{先生 Coach}. {どこ Where} {です is} (your) {声 voice}?
+カイ先生> … ありません=ある 。 | ...(It) {ありません is gone}. | whisper
 * wait 1.2
 % 島[しま] から | From the Island
 [xn5cshallow wide time=dawn] The next morning, at the sea. Shizu stands in the water up to her waist. Noa is on one side of her, and Penda is on the other.
@@ -277,20 +277,20 @@ shizu 168 plain wear=swim hat=sun
 noa 272 happy wear=swim
 + xn5cankle 170 160 100
 * wait .8
-シズさん> … 今日[きょう] は 、 何人[なんにん] です か 。 | ...{何人 How many} of us {今日 today}?
-ノア> 五人[ごにん] です 。 先生[せんせい] と 、 コーチ も 、 船[ふね] に います=いる 。 | {五人 Five}. {先生 Coach} Kai and {コーチ Coach} Mori are in the {船 boat}, {も too}.
+シズさん> … 今日[きょう] は 、 何人[なんにん] です か 。 | ...{何人 How many} (of us) {です are} there {今日 today}?
+ノア> 五人[ごにん] です 。 先生[せんせい] と 、 コーチ も 、 船[ふね] に います=いる 。 | {五人 Five}. {先生 Coach} (Kai) and {コーチ Coach} (Mori) {います are} in the {船 boat}, {も too}.
 shizu happy
-シズさん> じゃあ 、 今日[きょう] は 、 島[しま] まで 。 | {じゃあ Then} {今日 today}, we go to {島 the island}.
+シズさん> じゃあ 、 今日[きょう] は 、 島[しま] まで 。 | {じゃあ Then} {今日 today}, {まで all the way to} {島 the island}.
 * mark five
 * wait 1.2
 [xn5cfromisland wide] The little island. Shizu stands under the trees in her straw hat, and looks back across the water. Far away on a hill, there's one yellow window.
 * noise waves
 + xn5cbackhat 170 196 100
 * wait 2
-シズさん> … 小[ちい]さい です ね 。 わたし の 窓[まど] 。 | ...It's so {小さい small}. {わたし My} {窓 window}. | off
+シズさん> … 小[ちい]さい です ね 。 わたし の 窓[まど] 。 | ...(It) {です is} {小さい small}, {ね isn't it}? {わたし My} {窓 window}. | off
 * wait 1.4
-ノア> 電気[でんき] が 、 ついて=つく います=いる よ 。 | The {電気 light} is {ついて on}. | off
-シズさん> はい 。 つけて=つける 来[き]ました=来る 。 … 四十年[よんじゅうねん] 、 誰[だれ] か に 、 見[み]て=見る ほしかった=ほしい です 。 | {はい Yes}. I left it {つけて on}. ...For {四十年 forty years}, I've {ほしかった wanted} {誰+か somebody} to {見て see} it. | off
+ノア> 電気[でんき] が 、 ついて=つく います=いる よ 。 | The {電気 light} {ついて+います is on}, {よ you know}. | off
+シズさん> はい 。 つけて=つける 来[き]ました=来る 。 … 四十年[よんじゅうねん] 、 誰[だれ] か に 、 見[み]て=見る ほしかった=ほしい です 。 | {はい Yes}. {つけて Turned} (it) on before {来ました coming}. ...For {四十年 forty years}, (I) {ほしかった wanted} {誰+か somebody} to {見て look}. | off
 * mark window
 * wait 2.4
 &= next | 泳[およ]げます か | Can You Swim?
@@ -301,9 +301,9 @@ boss 286 cry out,out wear=swim hat=swim
 + xn5cpendafloatjoy 86 160 70
 + xn5cwater 170 206 100
 * wait .8
-子供> ペンダ さん は 、 泳[およ]げます=泳ぐ か 。 | {ペンダ Penda}, {泳げます can you swim}? | off
+子供> ペンダ さん は 、 泳[およ]げます=泳ぐ か 。 | {ペンダ Penda}, can (you) {泳げます swim}? | off
 * wait 1
-ペンダ> … はい 。 ゆっくり 、 なら 。 | ...{はい Yes}. {なら If} it's {ゆっくり slowly}. | off
+ペンダ> … はい 。 ゆっくり 、 なら 。 | ...{はい Yes}. {なら If} (I go) {ゆっくり slowly}. | off
 * wait 1.6
 ? ペンダ さん が 「 泳[およ]げません=泳ぐ 」 と 言[い]いました=言う 。 町[まち] の 人[ひと] は 、 何[なん] と 言[い]いました=言う か 。 | 「 わたし も です 」 。 | 「 帰[かえ]りましょう=帰る 」 。 | 「 うそ は だめ です 」 。
 = me | A child said it first. Then Emi, and then the president, who'd had a stomachache at the sea every summer. | What did the people of the town say?
