@@ -87,7 +87,7 @@ clerk 278 sleepy wear=blanket feet=slippers pose=sit
 + xn5slipc 196 170 100
 * mark notes
 * wait .6
-[tabletop close] One of the notes, in thin violet letters that shake a little.
+[tabletop close] One note, close up, in thin violet letters that shake a little.
 + xn5noteok 170 100 190 turn=-4
 あおい> 「 大丈夫[だいじょうぶ] です か 。 」 | "Are you all right?" | write
 * wait .8

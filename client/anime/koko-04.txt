@@ -17,6 +17,7 @@
 @ word ひな | Hina, a name
 @ word しずか | quiet
 @ word いっぱい | full, lots
+% 紙[かみ] | A Piece of Paper
 [xn5living wide] Evening. Koko sits by the open box. Daichi has found a piece of paper at the bottom of it. Gran comes closer.
 * light evening
 + xn5openbox 284 190 90
@@ -199,7 +200,7 @@ daichi laugh
 だいち> 時計[とけい] ？ ！ | The clock?!
 yone laugh
 おばあちゃん> はい 。 時計[とけい] さん も 。 | Yes. The clock, too.
-[xn5living mid] Koko looks down at its own heart, and taps it with one finger.
+[xn5living mid] Koko looks down at its own heart, and taps it.
 * clock none
 mame 170 puzzled belly,down
 * sound wood-tap

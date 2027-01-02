@@ -92,7 +92,7 @@ mame 150 sad face=1
 * sound char-aww
 * wait 1.2
 % もう 一人[ひとり] | One More
-[xn5living wide cut=fade] The doorbell. A child with pigtails stands there with a red umbrella. It's Hina, from next door. Koko stares.
+[xn5living wide cut=fade] The bell rings. Hina, who lives across the street, comes in with a red umbrella. Koko stares.
 * noise birds
 * sound doorbell
 mame 110 plain face=1
@@ -233,8 +233,8 @@ yone 60 plain feet=slippers
 = me | The other robot was Koko in the mirror. That's why Koko says 友達じゃありません, "It isn't a friend". | Who was in the mirror?
 ^ 鏡[かがみ] の 中[なか] の ロボット は 、 ココ です 。 友達[ともだち] じゃありません でした 。
 ? ひな は 、 だれ です か 。 | ココ の 友達[ともだち] です 。 | ココ の 鏡[かがみ] です 。 | ロボット です 。
-= child | Hina is the child from next door. She does what Koko does, like a mirror, but she's a person, and she's Koko's first friend. | Who's Hina?
-^ ひな は 、 隣[となり] の 家[いえ] の 子供[こども] です 。 人[ひと] です 。 ココ の 友達[ともだち] です 。
+= child | Hina lives across the street. She does what Koko does, like a mirror, but she's a person, and she's Koko's first friend. | Who's Hina?
+^ ひな は 、 近[ちか]く の 家[いえ] の 子供[こども] です 。 人[ひと] です 。 ココ の 友達[ともだち] です 。
 ? よね は 、 だれ です か 。 | おばあちゃん です 。 | ひな です 。 | 写真[しゃしん] の 人[ひと] です 。
 = gran | On Koko's back it says よねへ, "To Yone". Gran says わたしです, "That's me". | Who's Yone?
 ^ よね は 、 おばあちゃん の 名前[なまえ] です 。 ココ は 、 おばあちゃん へ の 箱[はこ] です 。

@@ -164,12 +164,12 @@ daichi laugh
 * react daichi laugh
 &= oops | 全部[ぜんぶ] 、 それ です | All of It, That | それ is near the person you're talking to, and あれ is far from you both. Koko wasn't sure, and brought everything. Twice.
 ^ 「 それ 」 は 、 あなた の 近[ちか]く です 。 「 あれ 」 は 、 遠[とお]い です 。 ココ は 、 全部[ぜんぶ] 持[も]って 来[き]ました 。
-[xn5living wide] Three o'clock. Gran is behind a mountain of things: an umbrella, a chair, a suitcase, a clock and a plant. Only her hair shows.
+[xn5living wide] Three o'clock. Gran is behind a mountain of things: an umbrella, a chair, a suitcase and a clock. Only her hair shows.
 * clock 15:00
 yone 120 shock feet=slippers
 + suitcase 90 160 70
 + chair 156 160 66
-+ plant 120 130 70
++ book 122 124 90
 + clock 150 112 40
 + umbrella 84 112 50
 daichi 300 shock feet=slippers
