@@ -14,7 +14,7 @@ haru 85 angry stop,stop face=1; + checkout 262 175 136 back
 レジ> 係員[かかりいん] が 参[まい]ります=参る 。 しばらく お待[ま]ち ください 。|An assistant is on the way. Please wait.
 ハル> 呼[よ]ばないで=呼ぶ 。 まだ 戦[たたか]える 。|Don't call anyone. I can still fight.
 [shop mid] An assistant arrives and presses one button. Haru scratches their head.
-clerk 190 happy down,point face=-1; haru 62 sweat head,down face=1; + checkout 300 175 136 back
+attendant 190 happy down,point face=-1; haru 62 sweat head,down face=1; + checkout 300 175 136 back
 店員> こちら の 画面[がめん] は 、 もう 終[お]わって=終わる います=いる よ 。|You'd already finished, actually.
 ハル> え ？ いつ から ？|What? Since when?
 [shop wide] Haru trudges away in tears. Coins wait in the machine's tray.

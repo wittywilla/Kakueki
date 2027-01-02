@@ -4,12 +4,12 @@
 @ subtitles first
 @ about For three years, Mimi has sung on the platform to one listener, who is always asleep. Tonight Mimi is giving up.
 @ stamp round stars #7A4FA3 #D9791F | アンコール | 23:55 | guitar 48 54 130; zzz 73 32 56 ink=2
-@ cast くまだ kumada U Kumada
-@ cast ミミ mimi n Mimi
-@ cast 岡田 jii C Okada
-@ cast 田所 clerk P Tadokoro
+@ cast くまだ kumada C Kumada
+@ cast ミミ mimi G Mimi
+@ cast 岡田 jii J Okada
+@ cast 田所 attendant P Tadokoro
 @ cast 運転士 mei T The driver
-@ cast ペン田 penda B Penda
+@ cast ハル haru B Haru
 @ word アンコール | an encore, one more song
 @ word ぐう | the sound of snoring
 @ word 三年間[さんねんかん] | for three years
@@ -60,7 +60,7 @@ mimi sad
 * clock 23:56
 * noise evening
 mimi 92 shock
-clerk 250 plain wear=uniform from=right by=walk in=1.4
+attendant 250 plain wear=uniform from=right by=walk in=1.4
 田所> 駅[えき] で 歌[うた]う の は 、 禁止[きんし] です よ 。 | You can't sing in the station.
 mimi sweat
 * react mimi bow
@@ -68,7 +68,7 @@ mimi sweat
 * wait .8
 [station mid time=night] Tadokoro looks straight ahead, with both hands over both ears.
 mimi 92 puzzled
-clerk 250 plain ear,ear wear=uniform
+attendant 250 plain ear,ear wear=uniform
 * mark ears
 田所> いいえ 。 今[いま] 、 耳[みみ] が 痛[いた]い ん です 。 何[なに] も 聞[き]こえません=聞こえる 。 | No. I've got an earache at the moment. I can't hear a thing.
 ミミ> … 三年間[さんねんかん] 、 ずっと です か 。 | ...For three whole years?
@@ -122,13 +122,13 @@ mimi 95 puzzled down,hold hold=n3mikan,r,90
 ミミ> 毎晩[まいばん] 、 一[ひと]つ 入[はい]って=入る いる ん です 。 くまだ さん でしょう ？ | There's one in here every night. It's you, isn't it?
 くまだ> わたし じゃない よ 。 わたし なら 、 飲[の]みもの を 入[い]れる 。 | Not me. I'd have left a drink.
 [station mid time=night] Tadokoro turns around with both hands still over both ears.
-clerk 220 sweat ear,ear wear=uniform
+attendant 220 sweat ear,ear wear=uniform
 mimi 92 puzzled down,hold hold=n3mikan,r,90
 田所> わたし でも ありません=ある よ 。 | It isn't me, either.
 mimi plain
 * wait .8
 ミミ> … 聞[き]こえて=聞こえる いる じゃない です か 。 | ...So you can hear.
-clerk shock
+attendant shock
 * sound record-scratch
 * wait 1
 ?? 田所[たどころ] さん は 、 どうして 耳[みみ] を 押[お]さえて=押さえる います=いる か 。 | 歌[うた] が 聞[き]こえない=聞こえる こと に したい=する から です 。 | 耳[みみ] が 本当[ほんとう] に 痛[いた]い から です 。 | ミミ の 歌[うた] が 嫌[きら]い だ から です 。
@@ -271,7 +271,7 @@ kumada shock
 % 十秒[じゅうびょう] | Ten Seconds
 [station mid time=night] Tadokoro looks at a watch, then at Mimi, then at the watch again.
 * clock 0:00
-clerk 220 sweat down,hold hold=stopwatch,r wear=uniform
+attendant 220 sweat down,hold hold=stopwatch,r wear=uniform
 mimi 70 happy hold=guitar,both
 田所> 時間[じかん] です 。 … でも 、 歌[うた] が まだ 終[お]わって=終わる いません=いる 。 | It's time. ...But the song isn't finished.
 * sound clock-tick
@@ -298,7 +298,7 @@ mimi cry
 [station mid time=night] Okada wipes his eyes. Tadokoro claps, and then quickly covers both ears again.
 * clock 0:00
 jii 92 happy face=1
-clerk 250 sweat ear,ear wear=uniform face=-1
+attendant 250 sweat ear,ear wear=uniform face=-1
 岡田> あした も 、 寝[ね]に=寝る 来[き]て=来る いい です か 。 | May I come and sleep here tomorrow, too?
 ミミ> はい 。 終[お]わり の 前[まえ] に 、 起[お]こします=起こす ね 。 | Yes. I'll wake you up before the end. | off
 田所> 早[はや]く 乗[の]って=乗る ください ！ 何[なに] も 聞[き]こえません=聞こえる けど ！ | Get on, please! Not that I can hear anything!
@@ -321,7 +321,7 @@ kumada shock
 * clock none
 * noise evening
 kumada 220 sad wear=apron face=1
-clerk 90 puzzled wear=uniform face=1
+attendant 90 puzzled wear=uniform face=1
 田所> その 人[ひと] は … 二[ふた]つ目[め] の コップ の ？ | Was that man... the one with the second cup?
 * wait .8
 kumada 220 sad face=-1
@@ -344,15 +344,15 @@ mei cry
 運転士> … どうして 、 知[し]って=知る いる の ？ お父[とう]さん の 歌[うた] な のに 。 | ...How does anybody know it? It's Dad's song.
 * wait 2
 &= next | 間違[まちが]い電話[でんわ] | Wrong Number, Right Person
-[station wide time=night] Penda, a penguin in a tie, sits on the bench. The phone lying on the bench beside them is ringing.
+[station wide time=night] Haru stands by the bench. A phone left on the bench is ringing.
 * clock 23:55
 * noise evening
 + bench 190 162 140 back
-penda 160 sweat g=176
+haru 62 sweat
 + phone 236 142 44
 * sound phone-ring
 * wait .6
-ペン田> … いいえ 。 わたし は 、 ゆうこ さん で は ありません=ある 。 | ...No. I'm not Yuko.
+ハル> … いいえ 。 わたし は 、 ゆうこ さん で は ありません=ある 。 | ...No. I'm not Yuko.
 ? 岡田[おかだ] さん は 、 どうして 毎晩[まいばん] 駅[えき] で 寝[ね]て=寝る いました=いる か 。 | 歌[うた] を 聞[き]く と 、 眠[ねむ]れる=眠る から です 。 | 歌[うた] が つまらない から です 。 | 仕事[しごと] で 疲[つか]れて=疲れる いる から です 。
 = sleep | Home is too quiet to sleep. Listening to Mimi, he could sleep again: 眠れるようになりました. | Why did Okada sleep at the station every night?
 ^ 奥[おく]さん が 亡[な]くなって から 、 家[いえ] で は 眠[ねむ]れません でした 。 ミミ の 歌[うた] を 聞[き]いて 、 また 眠[ねむ]れる よう に なりました 。

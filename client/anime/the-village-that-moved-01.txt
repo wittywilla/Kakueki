@@ -1,0 +1,328 @@
+# a-n2-village-1 | N2 | ただいま | I'm Home
+@ kind anime
+@ series the-village-that-moved 1
+@ subtitles off
+@ about Once a year the lake behind the dam goes down, and a whole village walks home. Nagase has a notice to read out before four o'clock. Nobody will let her finish a sentence.
+@ stamp drop single #2F6F86 #B98050 | 引っ越した村 | THE VILLAGE THAT MOVED | house 50 42 104; waves 50 68 96 ink=2
+@ person sugimori hair=thinning,white skin=2 looks=masculine age=older beard=moustache top=vest,brown,white legs=pants,olive shoes=brown
+@ person rikukun hair=spiky,black skin=3 looks=either age=child top=tee,orange legs=shorts,navy shoes=white
+@ person numata hair=side,gray skin=2 looks=masculine glasses=square top=suit,charcoal,white legs=pants,charcoal shoes=black
+@ cast 永瀬 mio W Nagase
+@ cast 久田 fumi D Hisada
+@ cast 杉森 sugimori K Sugimori
+@ cast リク rikukun F Riku
+@ cast 沼田 numata R Numata
+@ word 永瀬[ながせ]さん | Nagase (with さん)
+@ word 杉森[すぎもり]さん | Sugimori (with さん)
+@ word 所長[しょちょう] | the head of an office
+@ word お答[こた]え | an answer (polite)
+@ word しかねます | (I) am not in a position to
+@ word コンコン | knock, knock
+@ word はあい | coming! yes?
+@ word 風通[かぜとお]し | how well air flows through
+@ word よすぎる | too good
+@ word お帰[かえ]り | leaving (polite); going home
+@ word さ来年[らいねん] | the year after next
+@ word もらえない | can't get (someone to)
+@ word 三十軒[さんじゅっけん] | thirty (houses)
+@ word 村長[そんちょう] | a village mayor
+@ word 印鑑[いんかん] | a personal seal, used to sign
+@ word ダム | a dam
+@ word 管理所[かんりじょ] | a control office
+@ word 水位[すいい] | the water level
+@ word 石段[いしだん] | stone steps
+@ word 四十年[よんじゅうねん] | forty years
+@ word 十一月[じゅういちがつ] | November
+@ word みなさん | everybody
+@ word お知[し]らせ | a notice
+@ word サイレン | a siren
+@ word すきま風[かぜ] | a draft
+@ word ふた | a lid
+@ word いってきます | I'm off (and I'll be back)
+@ word おじゃまします | said when you enter somebody's home
+@ word ごめんください | hello? is anyone home?
+[xn2lakebed wide time=dawn] The bottom of a drained lake, at dawn. Old stone walls, a gatepost, and stone steps leading up to the hills. Not one house.
+* noise wind
+* wait 1.2
+久田> ただいま 。 | I'm home. | off
+杉森> ただいま 。 | I'm home. | off
+リク> ただいま ！ | I'm home! | off
+* wait .8
+[xn2lakebed mid time=dawn] Nagase, all alone, looks left and then right. There's nobody to welcome her.
+mio 170 puzzled
+* wait .6
+永瀬> … 家[いえ] 、 一軒[いっけん] も ない の に 。 | ...But there isn't a single house here.
+* sound wind-chime
+* wait 1
+* titles
+% 十一月[じゅういちがつ] の 日曜日[にちようび] | A Sunday in November
+[xn2dam wide cut=wipe] The road along the top of a dam. Behind the railing, the water is very low. Nagase has her phone in one hand.
+* clock 8:20
+* noise birds
+mio 120 plain down,ear hold=phone,r
+* wait .6
+沼田> 沼田[ぬまた] です 。 お知[し]らせ は 、 もう 読[よ]みました=読む か 。 | It's Numata. Have you read out the notice yet? | phone
+永瀬> いえ 、 これから です 。 … あの 、 所長[しょちょう] 。 これ 、 私[わたし] が 読[よ]む ん です か 。 | No, I'm just about to. ...Um, sir. Am I really the one who has to read it?
+沼田> 私[わたし] が 行[い]った=行く ところ で 、 だれ も 喜[よろこ]びません=喜ぶ 。 | Nobody would be pleased to see me. | phone
+[tabletop close] The notice, in big letters, with one line of text. It comes from the dam control office.
++ xn2dry 170 100 150
+* mark notice
+永瀬> 「 来年[らいねん] から は 、 水位[すいい] を 下[さ]げません=下げる 」 。 … 一行[いちぎょう] だけ です か 。 | "From next year, the water level will not be lowered." ...Just one line? | off
+沼田> 理由[りゆう] を 聞[き]かれたら=聞く 、 「 お答[こた]え しかねます 」 と 。 | If they ask why, say you're "not in a position to answer". | phone
+* wait .8
+[xn2dam close] Nagase, still on the phone, frowns.
+mio C puzzled down,ear hold=phone,r
+永瀬> では 、 いつ まで か と 聞[き]かれたら=聞く ？ | And if they ask how long for?
+沼田> … 「 当分[とうぶん] の 間[あいだ] 」 。 | ..."For the time being." | phone
+永瀬> それ って 、 ずっと と いう 意味[いみ] です よ ね ？ | That means forever, doesn't it?
+* sound phone-buzz
+mio angry
+永瀬> … 切[き]れた=切れる 。 | ...He hung up.
+% 壁[かべ] の ない 家[いえ] | The House with No Walls
+[xn2lakebed wide] On the lake bed, a rectangle of old foundation stones with a name post: Hisada. Hisada stands inside it, beside a low table.
+* clock 10:00
+* noise wind
++ xn2housea 180 196 104 back
++ lowtable 226 186 50
+fumi 190 happy
+mio 36 plain from=left by=walk
+* wait .5
+永瀬> あの 、 ダム 管理所[かんりじょ] の 永瀬[ながせ] と 申[もう]します=申す 。 | Excuse me, I'm Nagase, from the dam office.
+久田> あら 、 お客[きゃく]さん ！ どうぞ 、 どうぞ 。 | Oh, a visitor! Come in, come in.
+* sound footsteps
+mio 112 plain by=walk
+* wait .6
+fumi shock
+* sound record-scratch
+久田> ちょっと ！ あなた 、 今[いま] … 壁[かべ] を 通[とお]った=通る わ よ 。 | Hold on! Did you just... walk through the wall?
+mio shock
+永瀬> えっ 。 | What?
+* wait .8
+[xn2lakebed mid] Riku, who's ten, has appeared beside Nagase with their arms folded.
+rikukun 248 smug cross
+mio 100 sweat
+リク> 玄関[げんかん] は 、 あっち 。 壁[かべ] から 入[はい]る なんて 、 失礼[しつれい] だ よ 。 | The front door's over there. It's rude to come in through the wall.
+永瀬> す=する 、 すみません 。 | S-sorry.
+* wait .6
+[xn2lakebed wide] Nagase has gone all the way round to the doorstep, and knocks on nothing at all.
++ xn2housea 140 196 104 back
+fumi 140 happy
+mio 296 sweat wave,down
+rikukun 62 proud
+* wait .4
+* sound knock
+* wait .3
+リク> コンコン 。 | Knock, knock.
+永瀬> … ありがとう 。 | ...Thank you.
+永瀬> ごめんください 。 | Hello? Is anyone home?
+久田> はあい 、 どなた ？ | Coming! Who is it?
+* wait .6
+mio puzzled
+永瀬> さっき から 、 見[み]えて=見える いる はず だ けど … 。 | She's been able to see me this whole time... | think
+* wait .6
+[xn2lakebed mid] Hisada waves an arm proudly around her house: mud, stones, and sky.
+mio 92 plain
+fumi 248 proud out
+* mark house
+?> 久田 | 狭[せま]い ところ です けど 、 どうぞ 、 上[あ]がって=上がる ください 。 | It's only a small place, but please, come in. | 永瀬
+- right | おじゃまします 。 明[あか]るくて=明るい 、 いい お宅[たく] です ね 。 | Thank you. What a lovely, bright house.
+- near | おじゃまします 。 風通[かぜとお]し が 、 よすぎる くらい です ね 。 | Thank you. It's almost too airy, isn't it? | そう な の よ 。 昔[むかし] から 、 すきま風[かぜ] が ひどくて=ひどい 。 … あなた 、 今[いま] 、 笑[わら]った=笑う ？ | I know. It's always been so drafty. ...Were you laughing just now?
+- wrong | あの 、 ここ 、 外[そと] です よ ね ？ | Um, this is outdoors, isn't it? | … お帰[かえ]り は 、 あちら です 。 あ 、 玄関[げんかん] から ね 。 | ...The way out is over there. By the front door, please.
+?? 永瀬[ながせ] は 、 なぜ 「 失礼[しつれい] だ 」 と 言[い]われました=言う か 。 | 玄関[げんかん] で は なく 、 壁[かべ] が あった=ある 所[ところ] から 入[はい]った=入る から です 。 | お土産[みやげ] を 持[も]って=持つ こなかった=来る から です 。 | 名前[なまえ] を 言[い]わなかった=言う から です 。
+= house | There's nothing there now but a line of stones. To the people who lived there, it's still a wall. | Why was Nagase told that she was being rude?
+^ 今[いま] は 、 石[いし] が 並[なら]んで いる だけ です 。 でも 、 住[す]んで いた 人[ひと] に とって は 、 そこ は 今[いま] でも 壁[かべ] です 。
+[xn2lakebed mid] Hisada gives Nagase a tour. She points at a patch of mud as if it were a brand-new kitchen.
+mio 92 puzzled
+fumi 248 proud down,point
+* noise wind
+久田> ここ が 台所[だいどころ] 。 窓[まど] から 、 山[やま] が よく 見[み]える でしょう 。 | This is the kitchen. You get a good view of the hills from the window, don't you?
+永瀬> … はい 。 窓[まど] が なくて も 、 よく 見[み]えます=見える 。 | ...Yes. Even without the window.
+久田> それ で 、 こっち が お風呂[ふろ] 。 | And this is the bathroom.
+* sound squeak
+fumi shock down,stop
+久田> あ 、 開[あ]けない=開ける で ！ 今[いま] 、 散[ち]らかって=散らかる いる から ！ | Oh, don't open it! It's a mess in there!
+mio dizzy
+永瀬> 開[あ]ける 、 と 言[い]われて=言う も … 。 | Open what, exactly...? | think
+* wait .8
+% 言[い]わせて=言う もらえない | If I Could Just Say
+[xn2lakebed mid] Nagase sits on the ground at a low table, and takes a deep breath. Hisada sits opposite her.
+* clock 11:30
+* noise birds
++ lowtable 170 200 90
+mio 84 plain pose=seiza
+fumi 256 happy pose=seiza hold=kettle,r
+永瀬> 実[じつ] は 、 来年[らいねん] から … 。 | To tell you the truth, from next year...
+久田> 来年[らいねん] は 、 お豆[まめ]=豆 を 煮[に]よう=煮る と 思[おも]って=思う 。 お好[す]き=好き ？ | Next year I'm thinking of doing beans. Do you like beans?
+永瀬> あ 、 はい 。 … いえ 、 そう で は なくて 。 | Oh, yes. ...No, that's not what I mean.
+* sound pour
+* wait .6
+[xn2lakebed mid] Riku leans in from the side, holding a rice ball out to Nagase.
+mio 92 sweat
+rikukun 240 happy from=right by=hop hold=onigiri,r
+永瀬> 実[じつ] は 、 来年[らいねん] から … 。 | To tell you the truth, from next year...
+リク> はい 、 おにぎり 。 中[なか] は 、 魚[さかな] 。 … この 湖[みずうみ] の じゃ ない よ 。 | Here, a rice ball. There's fish in it. ...Not from this lake.
+永瀬> … いただきます 。 | ...Thank you.
+* sound munch
+* wait .8
+[xn2lakebed wide] A second house, with the name Sugimori. Sugimori stands very straight, just inside. Nagase stops at the doorstep, and doesn't touch a single stone.
++ xn2houseb 130 196 104 back
+sugimori 136 plain
+mio 296 plain from=right by=walk
+* wait .6
+永瀬> ごめんください 。 杉森[すぎもり]さん 、 実[じつ] は 、 来年[らいねん] から … 。 | Hello? Sugimori, to tell you the truth, from next year...
+杉森> あなた 、 この 石段[いしだん] を 、 どう 思[おも]う 。 | What do you make of these steps?
+mio puzzled
+永瀬> え ？ … きれい 、 です ね 。 | Sorry? ...They're very clean.
+* wait .5
+杉森> 四十年[よんじゅうねん] 前[まえ] 、 ここ に は 、 三十軒[さんじゅっけん] の 家[いえ] が あった=ある 。 ダム が できる こと に なって 、 村[むら] ごと 、 山[やま] の 上[うえ] へ 引[ひ]っ越[こ]した=引っ越す 。 | Forty years ago there were thirty houses here. Then it was decided to build a dam, and we moved up the hill, the whole village at once.
+永瀬> … 反対[はんたい] した=する 人[ひと] は 、 いなかった=いる ん です か 。 | ...Wasn't anybody against it?
+sugimori sad
+杉森> いた=いる 。 … いた=いる が 、 最後[さいご] に 印鑑[いんかん] を 押[お]した=押す の は 、 村長[そんちょう] だった=です 私[わたし] だ 。 | There were people. ...There were, but in the end the one who signed was the mayor. Me.
+* wait 1
+sugimori plain
+杉森> それ より 、 ここ を 見[み]なさい=見る 。 | Never mind that. Look here.
+[tone close] One of the old steps, up close. Three of the stones are worn and green. The fourth is new, and has been set in neatly.
++ xn2step 170 100 130
+* mark steps
+杉森> 去年[きょねん] は 、 ここ が 崩[くず]れて=崩れる いた=いる 。 四十年[よんじゅうねん] 水[みず] の 底[そこ] に ある の に 、 村[むら] は 、 古[ふる]く=古い なる どころか 、 きれい に なり つつ ある 。 | Last year this one had crumbled. After forty years under water, far from falling apart, the village keeps getting tidier. | off
+* wait 1
+[xn2lakebed mid] Nagase stares at Sugimori. He won't look back at her.
+mio 92 shock
+sugimori 248 plain
+永瀬> だれ か が 、 直[なお]して=直す いる 、 と いう こと です か 。 水[みず] の 中[なか] で ？ | You mean somebody's mending it? Under the water?
+リク> 魚[さかな] だ よ 。 | It's the fish. | off
+杉森> 魚[さかな] に 、 石[いし] は 運[はこ]べない=運ぶ 。 … が 、 まあ 、 魚[さかな] かもしれない な 。 | Fish can't carry stones. ...Although, well. Perhaps it is the fish.
+永瀬> どっち です か 。 | Which is it?
+杉森> … 私[わたし] は 、 知[し]らない こと に して いる 。 | ...I've decided not to know.
+* wait .8
+永瀬> 知[し]らない 、 で は なくて 、 「 知[し]らない こと に して いる 」 … ？ | Not "I don't know", but "I've decided not to know"...? | think
+* wait 1
+[xn2lakebed mid] Sugimori turns at last, and looks straight at Nagase.
+mio 92 sweat
+sugimori 248 plain
+* camera in to=sugimori zoom=1.7 in=.6
+* noise none
+杉森> ところで 、 永瀬[ながせ]さん 。 あなた 、 何[なに] か 言[い]い=言う に 来[き]た=来る ん だろう 。 | By the way, Nagase. You came here to tell us something, didn't you?
+* sound heartbeat
+* wait .8
+* camera home in=.4
+* mark promise
+?> 杉森 | 来年[らいねん] も 、 … 来[き]て=来る くれる ね ？ | You'll come next year, too... won't you? | 永瀬
+- right | 来年[らいねん] の こと は 、 後[あと] で 、 きちんと お話[はな]し させて=する ください 。 | About next year: please let me sit down with you later, and tell you properly.
+- near | 来[こ]られない=来る こと も ない 、 と 思[おも]います=思う … 。 | I think it's not impossible that I could come... | … それ は 、 来[く]る の か 。 来[こ]ない=来る の か 。 | ...So is that a yes, or a no?
+- wrong | もちろん です 。 来年[らいねん] も 、 さ来年[らいねん] も ！ | Of course! Next year, and the year after that! | そう か 。 では 、 席[せき] を 用意[ようい] して おこう 。 | I see. Then we'll keep a place for you.
+&= good | 座[すわ]って=座る 聞[き]く 話[はなし] | Something to Hear Sitting Down | きちんとお話しさせてください asks for the chance to say something difficult, without hiding that there is something. 来られないこともない is two negatives, and sounds like an excuse.
+^ 「 きちんと お話[はな]し させて ください 」 は 、 言[い]いにくい こと が ある と 、 正直[しょうじき] に 伝[つた]える 言[い]い方[かた] です 。 「 来[こ]られない こと も ない 」 は 、 はっきり しない 返事[へんじ] です 。
+[xn2lakebed mid] Sugimori's shoulders drop. He almost smiles.
+* noise wind
+mio 92 sweat
+sugimori 248 plain
+* wait .6
+sugimori happy
+杉森> … いい 話[はなし] で は ない 、 と いう 顔[かお] だ 。 | ...From your face, it isn't good news.
+永瀬> … すみません 。 | ...I'm sorry.
+杉森> いや 。 黙[だま]って 帰[かえ]った=帰る 人[ひと] も いた=いる から な 。 | No. Others have gone home without saying anything.
+&= oops | 永瀬[ながせ]さん の 席[せき] | A Place for Nagase | もちろんです is a promise. If you already know you can't keep it, きちんとお話しさせてください is kinder than a cheerful yes.
+^ 「 もちろん です 」 は 、 約束[やくそく] の 言葉[ことば] です 。 守[まも]れない と わかって いる とき は 、 明[あか]るく 答[こた]える より 、 正直[しょうじき] に 話[はな]す ほう が 親切[しんせつ] です 。
+[xn2lakebed mid] Riku has put a cushion down on the mud, just for Nagase, who has gone pale.
+* noise wind
++ cushion 172 182 84
+mio 80 dizzy
+rikukun 262 happy
+リク> ここ 、 永瀬[ながせ]さん の 席[せき] ！ 毎年[まいとし] 、 ずっと ね ！ | This is your place! Every year, forever!
+永瀬> … 紙[かみ] が 、 どんどん 重[おも]く=重い なる 。 | ...This piece of paper keeps getting heavier. | think
+* wait .8
+&= always
+% 四時[よじ] の サイレン | The Four O'Clock Siren
+[xn2lakebed wide] Everybody's outside now. Nagase unfolds the notice, and the three of them gather in front of her.
+* clock 15:55
+* noise wind
+mio 46 sweat hold=xn2dry,both
+fumi 160 happy
+sugimori 228 plain
+rikukun 288 happy
+永瀬> みなさん ！ 聞[き]いて=聞く ください 。 実[じつ] は 、 来年[らいねん] から … ！ | Everybody! Please listen. To tell you the truth, from next year...!
+* sound ferry-horn
+* wait 1
+mio dizzy
+永瀬> … 今[いま] ！ ？ | ...Now?!
+* wait .8
+[xn2lakebed wide time=evening cut=fade] Late afternoon. A siren on a pole starts to wail. Hisada, Sugimori and Riku stop talking.
+* clock 16:00
+* noise wind
++ xn2siren 30 190 110
+fumi 100 plain
+sugimori 168 plain
+rikukun 226 sad
+* sound ferry-horn
+* wait 1.2
+久田> あら 、 もう 時間[じかん] 。 … お鍋[なべ]=鍋 の ふた 、 閉[し]めた=閉める かしら 。 | Oh, is it time already? ...Did I put the lid back on the pot?
+リク> おばあちゃん 、 お鍋[なべ]=鍋 、 ない よ 。 | There isn't a pot.
+久田> 気持[きも]ち の 問題[もんだい] よ 。 | It's the thought that counts.
+* wait .8
+[xn2lakebed wide time=evening] At the bottom of the steps, all three turn round and bow to the empty ground.
+fumi 120 plain pose=bow face=-1
+sugimori 210 plain pose=bow face=-1
+rikukun 290 plain pose=bow face=-1
+* noise none
+* wait .8
+久田> いってきます 。 | I'm off. Back soon.
+杉森> いってきます 。 | I'm off. Back soon.
+* mark leaving
+* wait 1
+[xn2lakebed close time=evening] Nagase watches them go. Her eyes are wet.
+mio C sad
+永瀬> … 「 さようなら 」 じゃ ない ん だ 。 | ...They don't say goodbye. | think
+* sound paper
+永瀬> 四時[よじ] まで に 、 読[よ]む はず だった 。 … 読[よ]めなかった=読む 。 | I was supposed to read it out by four. ...I couldn't. | think
+* wait 1.2
+[xn2dam wide time=night cut=fade] Night, on top of the dam. Nagase stands at the railing with her phone. The water has started to rise.
+* clock 20:40
+* noise crickets
+mio 120 plain down,ear hold=phone,r
+* sound phone-ring
+* wait 1
+永瀬> 所長[しょちょう] 、 出[で]ない=出る な 。 もう 、 帰[かえ]った=帰る きり か 。 | He isn't answering. I suppose he went home, and that was that.
+* wait .8
+mio puzzled
+永瀬> … ん ？ | ...Hm?
+[xn2lakenight wide] The dark lake. Deep under the water, something is shining.
+* noise none
++ xn2glow 110 176 90 id=light
+* sound water-drops
+* wait 1.5
+永瀬> 光[ひか]って=光る いる … 。 水[みず] の 中[なか] 、 だ よ ね 。 | There's a light... That's under the water, isn't it? | off
+* wait .6
+* move light 180 146 in=2.5
+* wait 1.2
+永瀬> 動[うご]いた=動く 。 | It moved. | off
+* wait .8
+* move light 236 120 in=3
+永瀬> あそこ は … 石段[いしだん] の ある 所[ところ] だ 。 | That's where... the steps are. | off
+* mark light
+* wait 1.5
+[xn2dam close time=night] Nagase, wide-eyed, holding on to her phone.
+mio C shock down,ear hold=phone,r
+* sound heartbeat
+永瀬> … 魚[さかな] 、 じゃ ない 。 | ...That's not a fish.
+* wait 2
+&= next | 掃除[そうじ] された=する 石段[いしだん] | The Swept Steps
+[xn2lakebed mid] Riku explains their theory, pointing at nothing in particular. They're completely serious.
+* noise birds
+rikukun 170 proud down,point
+* wait .5
+リク> 手[て] が 一本[いっぽん] しか ない 、 大[おお]きい 魚[さかな] な ん だ よ 。 | It's a big fish, and it's only got one arm.
+? 沼田[ぬまた] の 「 当分[とうぶん] の 間[あいだ] 」 は 、 ここ で は どんな 意味[いみ] です か 。 | 「 もう 、 ずっと 」 と いう 意味[いみ] です 。 | 「 来年[らいねん] だけ 」 と いう 意味[いみ] です 。 | 「 四時[よじ] まで 」 と いう 意味[いみ] です 。
+= notice | The words mean "for the time being", but Nagase hears what's behind them, and he hangs up instead of saying no. | What does Numata's "for the time being" mean here?
+^ 言葉[ことば] の 上[うえ] で は 「 しばらく 」 です が 、 終[お]わり が いつ か 言[い]いません 。 永瀬[ながせ] が 「 ずっと です よ ね 」 と 聞[き]く と 、 電話[でんわ] は 切[き]れて しまいました 。
+? 杉森[すぎもり]さん に よる と 、 昔[むかし] の 村[むら] は どう なって います=いる か 。 | 水[みず] の 中[なか] な の に 、 少[すこ]し ずつ きれい に なって います=いる 。 | 毎年[まいとし] 、 少[すこ]し ずつ 崩[くず]れて=崩れる います=いる 。 | 四十年[よんじゅうねん] 前[まえ] と 、 何[なに] も 変[か]わって=変わる いません=いる 。
+= steps | 古くなるどころか、きれいになりつつある: far from getting older, it's gradually getting tidier. | According to Sugimori, what's happening to the old village?
+^ 「 〜どころか 」 は 、 予想[よそう] と 反対[はんたい] だ と 言[い]う とき に 使[つか]います 。 「 〜つつ ある 」 は 、 今[いま] 変[か]わって いる 途中[とちゅう] だ と いう 意味[いみ] です 。
+? 杉森[すぎもり]さん が 「 知[し]らない こと に して いる 」 と 言[い]った=言う の は 、 なぜ だ と 考[かんが]えられます=考える か 。 | 何[なに] か 気[き]づいて いる が 、 言[い]いたくない=言う から です 。 | 本当[ほんとう] に 、 何[なに] も 知[し]らない から です 。 | 永瀬[ながせ] の 名前[なまえ] を 忘[わす]れた=忘れる から です 。
+= steps | 知らない is "I don't know". 知らないことにしている is "I act as if I don't". He has an idea, and would rather leave it alone. | Why do you think Sugimori said he's "decided not to know"?
+^ 「 知[し]らない 」 と 「 知[し]らない こと に して いる 」 は 、 違[ちが]います 。 後[あと] の ほう は 、 本当[ほんとう] は 何[なに] か 知[し]って いる 、 または 、 気[き]づいて いる とき の 言葉[ことば] です 。
+? 帰[かえ]る とき 、 みんな が 「 いってきます 」 と 言[い]った=言う の は 、 なぜ です か 。 | 今[いま] でも 、 ここ が 自分[じぶん] の 家[いえ] だ と 思[おも]って=思う いる から です 。 | これから 、 旅行[りょこう] に 行[い]く から です 。 | 永瀬[ながせ] に 、 道[みち] を 聞[き]かれた=聞く から です 。
+= leaving | You say いってきます when you leave your own home and mean to come back. | Why did everyone say いってきます when they left?
+^ 「 いってきます 」 は 、 自分[じぶん] の 家[いえ] を 出[で]る とき の 挨拶[あいさつ] です 。 「 また 帰[かえ]って くる 」 と いう 気持[きも]ち が 入[はい]って います 。
+~ 〜どころか says the truth is the opposite of what you'd expect. 〜つつある is a change under way. 〜かねます is a very polite "I can't". 〜たところで is "even if I did, it wouldn't help". And 〜ことにしている can be a quiet way to say "I know, but don't ask".
+^ 「 〜かねます 」 は 、 とても 丁寧[ていねい] な 「 できません 」 です 。 「 〜た ところ で 」 の 後[あと] に は 、 「 意味[いみ] が ない 」 と いう 内容[ないよう] が 来[き]ます 。 「 〜こと に して いる 」 は 、 自分[じぶん] で そう 決[き]めて 、 続[つづ]けて いる こと です 。

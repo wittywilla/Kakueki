@@ -124,6 +124,7 @@ Open **Read** for:
 - **Ekimae Radio**, short programmes from a tiny studio by the station. Listen, answer two or three questions, then read the script if you like.
 - **Ekimae Shimbun**, a newspaper with articles on eight topics at every level. Read one or have it read to you, answer a few questions, then say what you think. **In brief** has short items for every stop from N3 up, made from that stop's own words.
 - **Manga** from two panels to sixteen. Choose a length to suit the time you have. **Vertical** switches to traditional top-to-bottom text.
+- **Anime**, short cartoons where you answer for the characters. Press the big button at the top to start, or to go on from where you stopped. Each series has its own page, where you can mark an episode as watched or not watched. Marking never changes your points or stamps.
 - **Side quests**, where you get something done in Japanese, such as buying lunch, catching a train, reporting a lost umbrella or talking to your boss. Fourteen are animated, with more than one ending.
 - **Stamps**, a different one for every side quest ending and every reading quest. The picture shows how you earned it.
 

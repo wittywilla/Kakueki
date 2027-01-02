@@ -53,7 +53,7 @@ mike offR by=walk in=1.4
 * clock 7:00
 * noise birds
 + bench 92 160 100 back
-+ x0folded 92 166 110
++ x0folded 92 166 110 back
 mike 230 happy from=right by=hop in=1
 ミケ> おはよう ！ | Good morning!
 * wait .6
@@ -71,7 +71,7 @@ gran sad
 [platform wide weather=petals] Mike sits alone in front of the empty bench.
 * clock none
 + bench 92 160 100 back
-+ x0folded 92 166 110
++ x0folded 92 166 110 back
 mike 200 cry
 * camera in to=mike zoom=1.5 in=1.5
 * wait .8
@@ -80,7 +80,7 @@ mike 200 cry
 % おはよう ！ | Good Morning!
 [platform wide weather=petals] Mike is crying. Somebody very large in a blue coat walks up behind them. It's a bear.
 + bench 46 160 100 back
-+ x0folded 46 166 110
++ x0folded 46 166 110 back
 mike 250 cry
 * sound thump
 * wait .4
@@ -194,7 +194,7 @@ mike laugh
 * mark back
 * wait .6
 &= next | はい ！ いいえ ！ | Yes! No!
-[shop wide] A small shop with a long counter. There's nobody behind it, or so it seems.
+[shop wide] A small shop. There's nobody here, or so it seems.
 * clock none
 + x0counter 112 192 100
 box> はい ！ | Yes!

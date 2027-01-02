@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { figure, placed } from '../client/manga-art.js';
-const POSES = ['stand', 'walk', 'run', 'crouch', 'sit', 'seiza', 'bow', 'jump', 'floor', 'dogeza', 'kneel', 'ride', 'fly', 'fall', 'lie', 'bed'], PEOPLE = ['haru', 'ken', 'mei', 'boss', 'clerk', 'gran', 'jii', 'kumada', 'mimi', 'kid'];
+const POSES = ['stand', 'walk', 'run', 'crouch', 'sit', 'seiza', 'bow', 'jump', 'floor', 'dogeza', 'kneel', 'ride', 'fly', 'fall', 'lie', 'bed'], PEOPLE = ['haru', 'ken', 'mei', 'boss', 'clerk', 'attendant', 'gran', 'jii', 'kumada', 'mimi', 'kid', 'sora', 'daichi', 'priya', 'yone', 'kitsu', 'mame'];
 const LEG = /<path d="M(\S+) (\S+)L(\S+) (\S+)L(\S+) (\S+)" fill="none" stroke="[^"]+" stroke-width="([\d.]+)"/, CUP = /<path transform="translate\((\S+) (\S+)\) rotate\((\S+)\)" d="M-([\d.]+)-2V0A/g;
 
 test('the shoe covers the end of the leg in every pose and in between', () => {
