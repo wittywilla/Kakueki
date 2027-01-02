@@ -1,5 +1,6 @@
 // The stamp book's pictures. Every side quest ending and every reading quest has its own ink stamp, and the picture shows what you did to earn it.
 // One ink on cream paper, like the rubber stamps at Japanese stations. Each quest has its own ink and its own outline. All drawn for Kakueki.
+import { lifeArt, lifeShapes } from './life-stamps.js';
 import { abroadArt, abroadShapes } from './abroad-stamps.js';
 import { mannersArt, mannersShapes } from './manners-stamps.js';
 import { dailyArt, dailyShapes } from './daily-stamps.js';
@@ -127,6 +128,7 @@ const ART = {
   },
 };
 
+Object.assign(ART, lifeArt({ box, P, D, C, E, R, L, T, at, tilt, who, heart, star, tick, cross, zzz, ask, coin, say, bag, cup, phone, sign, bus, hill, pin, paper, drops }));
 Object.assign(ART, dailyArt({ D, C, E, R, L, T, P, at, tilt, who, pair, heart, star, tick, cross, zzz, ask, coin, say, burst, steam, rays, drops, note, moon, sun, bag, cup, bowl, pot, rice, fish, apple, box, paper, phone, brolly, slip, letter, gift, house, door, tree, book, books, clock, sign, lamp, bin, mic, glass, snip, pill, card, bubbles, sticks, pail, camera, ground }));
 // A few pictures reach further out than the rest, so they're printed a little smaller to keep clear of the border.
 const SMALL = { 'a-densha': { hill: .9, temple: .86, zoo: .88, asleep: .88 }, 'a-supa': { child: .84, over: .88 }, 'a-office': { trust: .88, cheers: .9 }, 'a-shokudo': { regular: .88 }, 'a-koban': { arrived: .88 }, 'a-manners': { chopsticks: .92, guest: .92 }, express: { rapid: .86, bullet: .88, limited: .9 } };
@@ -139,6 +141,7 @@ const SHAPE = { 'a-bus': ['#1E6A48', wavy(10, 1.8)], 'a-konbini': ['#1F7A4A', so
 Object.assign(SHAPE, dailyShapes({ poly, wavy, soft }));
 for (const s of SETS) if (s.stamps) { Object.assign(ART, s.stamps.art({ D, C, E, R, L, T, P, at, tilt, who, pair, heart, star, tick, cross, ask, coin, say, burst, steam, bag, bin, moon, sun })); Object.assign(SHAPE, s.stamps.shapes({ poly, wavy, soft })); }
 Object.assign(ART, rideStamps({ D, C, E, R, L, T, P, at, tilt, who, heart, star, tick, cross, rain, zzz, ask, coin, burst, card, clock, phone, paper, sign, bus, hill, box, waves, brolly })); Object.assign(SHAPE, rideShapes({ wavy, soft, poly }));
+Object.assign(SHAPE, lifeShapes({ poly, wavy, soft }));
 Object.assign(SHAPE, outingShapes({ poly, wavy, soft }));
 Object.assign(ART, vendingArt({ D, C, E, R, L, T, at, tilt, who, heart, tick, cross, phone, paper, train, cup, brolly, bowl, clock, star, steam, coin, burst, ask, rain }));
 Object.assign(SHAPE, vendingShapes({ poly, wavy, soft }));

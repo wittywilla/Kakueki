@@ -6,6 +6,7 @@ import { FRAMES } from '../client/art.js';
 import '../client/ride-art.js';
 import { ROLE } from '../client/cast.js';
 import { parseTokens, plain, hasJapanese, hasKanji } from '../client/text.js';
+import { lifePlayer } from './life-kit.js';
 import { abroadPlayer } from './abroad-kit.js';
 import { dailyPlayer } from '../scripts/daily-player.js';
 import { dailyChecks } from './daily-kit.js';
@@ -17,7 +18,7 @@ const fine = new Set(), read = (src, at) => { if (fine.has(src)) return; for (co
 // Anything a learner reads may come twice: in English, and in Japanese with readings.
 const both = (x, id) => { if (x?.ja !== undefined || x?.en !== undefined) { assert.ok(x.en && x.ja, `${id}: ${JSON.stringify(x)}`); read(x.ja, id); assert.ok(hasJapanese(x.ja)); } return x; }, LV = ['NEW', 'N5', 'N4', 'N3', 'N2', 'N1'];
 const player = (id, log) => {
-  const s = { ...abroadPlayer({ read, id }), ...dailyChecks({ read, id, theme: log.theme }), lv: log.lv || pick(LV), pick, shuffle, chance: p => Math.random() < p, vary: (k, l) => { assert.ok(k && l.length > 1); return pick(l); }, at() {}, async trash() {}, staff(m) { assert.ok(m.id && m.name && m.en); }, theme: log.theme, weather() {}, async act(n) { log.acts.add(n); }, async scan() {},
+  const s = { ...lifePlayer({ read, id, pick }), ...abroadPlayer({ read, id }), ...dailyChecks({ read, id, theme: log.theme }), lv: log.lv || pick(LV), pick, shuffle, chance: p => Math.random() < p, vary: (k, l) => { assert.ok(k && l.length > 1); return pick(l); }, at() {}, async trash() {}, staff(m) { assert.ok(m.id && m.name && m.en); }, theme: log.theme, weather() {}, async act(n) { log.acts.add(n); }, async scan() {},
     async scene(n, o = {}) { both(o.text, id); assert.ok(FRAMES[n], n); log.acts.add(n); }, async tap({ prompt, spots, answer, good, hint }) { [prompt, good, hint, ...spots.map(x => x.note)].forEach(x => x && assert.ok(both(x, id).ja, `${id}: no Japanese for ${x}`)); assert.ok(prompt && good && spots.length > 1); for (const x of spots) { read(x.ja, id); assert.ok(x.en && GEAR_KINDS.includes(x.kind), `${id}: ${x.kind}`); if (x.v !== answer) assert.ok(x.note, `${id}: nothing happens at ${x.v}`); } assert.equal(new Set(spots.map(x => x.v)).size, spots.length); assert.equal(spots.filter(x => x.v === answer).length, 1, `${id}: ${prompt}`); return Math.random() < .6; },
     async stopcall({ who, line, en, sign, goal, goalEn, how }) { assert.ok(en && sign && goalEn && how); assert.ok(who in ROLE); read(line, id); read(goal, id); return Math.random() < .5; },
     async notice({ rows, prompt, options, answer, good }) { assert.ok(both(prompt, id).ja && both(good, id).ja); [...rows, ...options].forEach(x => { read(x[0], id); assert.ok(x[1]); }); assert.equal(options.filter(x => x[2] === answer).length, 1); return Math.random() < .6; },
