@@ -10,6 +10,8 @@
 @ cast おじいさん jii C Grandpa
 @ cast ユウ yu A Yū
 @ cast スミさん sumi G Ms. Sumi
+@ word おじいちゃん | Grandpa
+
 @ word 自転車[じてんしゃ]屋[や]さん | a bicycle shop
 @ word 子[こ] | a child
 @ word 二十二年[にじゅうにねん] | twenty-two years
@@ -259,7 +261,7 @@ jii 180 plain pose=stand down,down
 mei 166 puzzled face=-1
 jii 74 tired belly,belly
 * wait .8
-メイ> おじいさん ！ どうして 、 疲[つか]れています=疲れる か 。 | {おじいさん Grandpa}! {どうして Why} are (you) {疲れています tired}?
+メイ> おじいちゃん ！ どうして 、 疲[つか]れています=疲れる か 。 | {おじいちゃん Grandpa}! {どうして Why} are (you) {疲れています tired}?
 jii shock down,down
 * wait .6
 jii sweat

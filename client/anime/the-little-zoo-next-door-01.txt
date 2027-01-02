@@ -65,7 +65,7 @@ haru puzzled
 % いつも と 同[おな]じ | Same as Always
 [xn5cstaff wide] The staff room has one very big window and not much else. The director shows Taku a chair.
 * noise birds
-+ chair 190 190 100 back
++ chair 190 170 100 back
 haru 120 happy wear=work
 boss 264 happy
 * wait .5
@@ -94,8 +94,8 @@ boss happy
 [xn5cstaff wide] Taku sits on the chair, alone. Outside the big window, people stop, look in, and wave.
 * noise birds
 * clock 10:30
-+ chair 130 190 100 back
-haru 130 plain pose=sit wear=work
++ chair 130 170 100 back
+haru 130 plain pose=sit wear=work g=187
 * wait .8
 + xn5cvisitors 232 92 110 back
 * sound footsteps
@@ -133,8 +133,8 @@ haru puzzled
 [xn5cstaff wide] Noon. A boxed lunch has come through the very small door. Taku eats, and the people outside clap.
 * noise birds
 * clock 12:00
-+ chair 130 190 100 back
-haru 130 shock pose=sit wear=work
++ chair 130 170 100 back
+haru 130 shock pose=sit wear=work g=187
 * sound door-open
 + bento 86 112 46 id=lunch
 * wait .9

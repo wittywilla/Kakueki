@@ -176,9 +176,6 @@ haru 90 puzzled
 * light night
 haru shock
 * wait .6
-[xn5clionroom wide] There's nobody in the lion's room, just a big cushion, and a wall full of pictures.
-* noise crickets
-* wait 1
 &= good | レオ へ | To Leo | います tells you where somebody is. 温泉にいます is true, and nobody cried. They wrote to him instead.
 ^ 「 温泉[おんせん] に います 」 は 、 本当[ほんとう] の こと です 。 子供[こども] は 、 レオ に 手紙[てがみ] を 書[か]きました 。
 [xn5czoopath wide] The next day. There's a new sign on the lion's door, and a red mailbox next to it. Two visitors stand in front, and the director beams.
@@ -207,7 +204,7 @@ haru 140 puzzled wear=work
 * wait .8
 &= always
 % 何[なん]びき ？ | How Many?
-[xn5czoogate wide time=evening] A week later, in the evening. At the ticket window sits the robot, Ponkotsu. Taku counts on his fingers.
+[xn5czoogate wide time=evening] A month later, in the evening. At the ticket window sits the robot, Ponkotsu. Taku counts on his fingers.
 * noise evening
 + xn5cbooth 252 192 100
 ponkotsu 252 happy
@@ -252,8 +249,8 @@ kumada 236 sweat back,back wear=overcoat
 &= next | 雨[あめ] の どうぶつえん | A Zoo in the Rain
 [xn5cstaffrain wide] Rain on the big window. Nobody is outside. Taku sits on his chair and looks out.
 * noise rain
-+ chair 130 190 100 back
-haru 130 sad pose=sit wear=work
++ chair 130 170 100 back
+haru 130 sad pose=sit wear=work g=187
 * wait .7
 タク> … 今日[きょう] は 、 誰[だれ] も 来[き]ません=来る ね 。 | ...{誰+も Nobody} {来ません is coming} {今日 today}, {ね right}?
 * wait .6

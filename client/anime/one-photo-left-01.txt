@@ -11,6 +11,8 @@
 @ cast ユウ yu A Yū
 @ cast 太田さん ota R Mr. Ōta
 @ cast 男の人 - S A delivery driver
+@ word おじいちゃん | Grandpa
+
 @ word あと | left, remaining
 @ word 二十三枚[にじゅうさんまい] | twenty-three (flat things)
 @ word 二十四枚[にじゅうよんまい] | twenty-four (flat things)
@@ -73,7 +75,7 @@ jii plain
 mei puzzled hold,down hold=xn5cfilmcam,l
 jii plain down,down hold=none
 * wait .5
-メイ> あと 一枚[いちまい] ？ … おじいさん ？ | {一枚 One} (photo) {あと left}? ...{おじいさん Grandpa}?
+メイ> あと 一枚[いちまい] ？ … おじいちゃん ？ | {一枚 One} (photo) {あと left}? ...{おじいちゃん Grandpa}?
 jii offR by=run
 * sound door-close
 * wait .9
@@ -139,7 +141,7 @@ yu puzzled
 - wrong | 新[あたら]しい カメラ を ください=くださる 。 | A {新しい new} {カメラ camera}, {ください please}. | えっ 、 これ は 、 とても いい カメラ です よ ！ | {えっ Huh}? {これ This} {です is} a {とても very} {いい good} {カメラ camera}!
 mei happy
 yu happy
-ユウ> じゃあ 、 明日[あした] 、 また 来[き]て=来る ください=くださる 。 | {じゃあ Then} {ください please} {来て come} {また again} {明日 tomorrow}.
+ユウ> じゃあ 、 フィルム を 切[き]ります=切る ね 。 明日[あした] 、 また 来[き]て=来る ください=くださる 。 | {じゃあ Then} (I) {切ります will cut} the {フィルム film}, {ね all right}? {ください Please} {来て come} {また again} {明日 tomorrow}.
 * sound steam
 yu sweat
 ユウ> … 明後日[あさって] 。 | ...{明後日 The day after tomorrow}.
@@ -188,7 +190,7 @@ yu 236 happy
 ?> ユウ | この 人[ひと] の 仕事[しごと] は 、 何[なん] でしょう=だ か 。 | {でしょう I wonder} {何 what} {この this} {人 person's} {仕事 job} is. | メイ
 - right | パン屋[や] さん です か 。 | A {パン屋 baker}?
 - near | お店[みせ] の 人[ひと] です か 。 | {人 Somebody} from a {お店 shop}? | はい 。 白[しろ]い 粉[こな] を 使[つか]う お店[みせ] です 。 | {はい Yes}. A {お店 shop} that {使う uses} {白い white} {粉 powder}.
-- wrong | 駅[えき] の 人[ひと] です か 。 | {人 Somebody} from the {駅 station}? | 駅[えき] の 床[ゆか] も 、 白[しろ] と 黒[くろ] です ね … 。 | The {駅 station} {床 floor} {です is} {白 white} {と and} {黒 black}, {も too}...
+- wrong | 駅[えき] の 人[ひと] です か 。 | {人 Somebody} from the {駅 station}? | 隣[となり] の 町[まち] の 駅[えき] の 床[ゆか] も 、 白[しろ] と 黒[くろ] です ね … 。 | The {床 floor} of the {駅 station} in the {隣 next} {町 town} {です is} {白 white} {と and} {黒 black}, {も too}...
 &= good | パン の におい | The Smell of Bread | White powder, a long apron, a black and white floor. Nobody said "bakery", but all three were in the picture.
 ^ 「 粉[こな] 」 と 「 エプロン 」 と 「 床[ゆか] 」 を 見[み]て 、 パン屋[や] さん だ と わかりました 。
 [street wide] A street of small shops. Mei stops, closes her eyes and smells the air.
@@ -201,7 +203,7 @@ mei love
 * wait .7
 &= oops for=2 | 駅[えき] の 靴[くつ] | Shoes at the Station | 駅 is "station". Mei looked at a great many shoes that afternoon. Nobody minded, but everybody wondered.
 ^ 駅[えき] に は 、 靴[くつ] が たくさん あります 。 でも 、 白[しろ]い 粉[こな] は ありません でした 。
-[station wide] The station. Mei crouches on the floor with the photo in her hand, looking at a stranger's shoes.
+[station wide] The big station in the next town. Mei crouches on the floor with the photo in her hand, looking at a stranger's shoes.
 * noise train
 mei 130 puzzled pose=crouch hold=xn5cphshoes,r,56
 clerk 236 shock
@@ -266,7 +268,7 @@ ota 236 sweat wear=apron
 ^ フィルム は 二十四枚[にじゅうよんまい] です 。 二十三枚[にじゅうさんまい] は 、 もう 見[み]ました 。
 ? おじいさん は 、 本当[ほんとう]に カメラ の こと を 知[し]りません=知る か 。 | いいえ 、 何[なに]か 知[し]っています=知る 。 | はい 、 知[し]りません=知る 。 | いいえ 、 これ は おじいさん の 仕事[しごと] です 。
 = grandpa | He didn't know whose it was, but he knew exactly how many were left. Then he ran. | Does Grandpa really know nothing about the camera?
-^ おじいさん は 、 「 あと 一枚[いちまい] です 」 と 言[い]いました 。 知[し]らない 人[ひと] は 、 それ を 言[い]いません 。
+^ おじいさん は 、 「 あと 一枚[いちまい] だ よ 」 と 言[い]いました 。 知[し]らない 人[ひと] は 、 それ を 言[い]いません 。
 ? パン屋[や] さん は 、 メイ さん に 何[なん] と 言[い]いました=言う か 。 | 「 遅[おそ]かった=遅い です ね 。 」 | 「 はじめまして 。 」 | 「 お元気[げんき] で 。 」
 = late | 遅かったですね is what you say to somebody you've been waiting for. Mei has never met him. Has she? | What did Mr. Ōta say to Mei?
 ^ 「 遅[おそ]かった です ね 」 は 、 待[ま]って いた 人[ひと] に 言[い]います 。 太田[おおた] さん は 、 誰[だれ] を 待[ま]って いました か 。

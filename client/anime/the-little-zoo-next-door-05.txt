@@ -35,8 +35,8 @@
 @ word お疲[つか]れさまでした | good work today (said when work ends)
 [xn5cstaffrain wide] Rain on the big window. Nobody is outside. Taku sits on his chair and looks out.
 * noise rain
-+ chair 130 190 100 back
-haru 130 sad pose=sit wear=work
++ chair 130 170 100 back
+haru 130 sad pose=sit wear=work g=187
 * wait 1
 タク> … 今日[きょう] は 、 誰[だれ] も 来[き]ません=来る ね 。 | ...{誰+も Nobody} {来ません is coming} {今日 today}, {ね right}?
 * sound door-open
@@ -53,10 +53,10 @@ kumada plain
 % お客[きゃく]さん は 、 ゼロ | Zero Visitors
 [xn5cstaffrain wide] Mimi has come in too, and is listening to the rain with her eyes shut. Kumada has a cup of tea. Ponkotsu rolls in.
 * noise rain
-mimi 282 happy
-kumada 210 plain hold=tea,r
-haru 128 plain wear=work
-ponkotsu 48 plain from=left by=slide in=1
+mimi 292 happy
+kumada 216 plain hold=tea,l
+haru 120 plain wear=work
+ponkotsu 42 plain from=left by=slide in=1
 * sound robot-beep
 * wait .6
 ポンコツ3号> 今日[きょう] の お客[きゃく]さん 。 大人[おとな] 、 ゼロ 。 子供[こども] 、 ゼロ 。 | {今日 Today's} {お客さん visitors}. {大人 Adults}, {ゼロ zero}. {子供 Children}, {ゼロ#2 zero}.
@@ -75,7 +75,7 @@ mimi plain
 * mark snail
 * wait 1
 haru sad
-タク> … 前[まえ] の 本屋[ほんや] も 、 お客[きゃく]さん が 、 いません=いる でした 。 … すぐ 、 終[お]わりました=終わる 。 | ...(My) {前 last} {本屋 bookstore} {いません+でした had no} {お客さん customers}, {も either}. ...(It) {終わりました was over} {すぐ soon}.
+タク> … 本屋[ほんや] の 仕事[しごと] も 、 お客[きゃく]さん が 、 いません=いる でした 。 … すぐ 、 終[お]わりました=終わる 。 | ...(My) {本屋 bookstore} {仕事 job} {いません+でした had no} {お客さん customers}, {も either}. ...(It) {終わりました was over} {すぐ soon}.
 kumada shock
 * wait 1
 haru plain
@@ -115,17 +115,17 @@ haru puzzled
 kumada sad down,down
 * mark look
 * wait 1
-くまだ> … はい 。 知[し]って=知る います=いる 。 | ...{はい Right}. (I) {知って+います know}.
+くまだ> … はい 。 知[し]って=知る います=いる 。 | ...{はい Right}. (I) {知って+います know}. | whisper
 haru shock
 タク> じゃあ 、 何[なに] を 見[み]て=見る います=いる か 。 | {じゃあ Then} {何 what} is (she) {見て+います looking at}?
 kumada sweat
-くまだ> … 窓[まど] です ！ いい 窓[まど] です から ！ | ...The {窓 window}! {から Because} (it) {です#2 is} a {いい nice} {窓#2 window}!
+くまだ> … 窓[まど] です ！ いい 窓[まど] です から ！ | ...The {窓 window}! {から Because} (it) {です#2 is} a {いい nice} {窓#2 window}! | whisper
 * wait 1
 [xn5cstaffrain wide] Noon. A boxed lunch has come in through the very small door, and Taku is eating it on his chair. Outside, the woman has a boxed lunch too.
 * noise rain
-+ chair 88 190 100 back
++ chair 88 170 100 back
 + xn5craingirleat 206 96 88 back
-haru 88 eat pose=sit wear=work hold=bento,both,56
+haru 88 eat pose=sit wear=work hold=bento,both,56 g=187
 * wait 1.2
 haru puzzled
 タク> … あの 人[ひと] も 、 お弁当[べんとう] です 。 | ...{あの That} {人 person} has a {お弁当 boxed lunch}, {も too}. | think
@@ -141,7 +141,7 @@ haru plain
 * noise heavy-rain
 * sound door-open
 haru 112 happy wear=work
-ame 236 plain
+ame 236 plain down,hold hold=xn5credumbrellaheld,r
 * wait .8
 タク> どうぞ 、 中[なか] へ 。 | {どうぞ Please}, (come) {中 inside}.
 ame shock
@@ -154,7 +154,7 @@ haru puzzled
 * wait 1.4
 ame love
 ?> 女の人 | わたし に 、 話[はな]しました=話す か ！？ | Did (you) {話しました talk} to {わたし me}?! | タク
-- right | はい 。 外[そと] は 、 寒[さむ]い です から 、 どうぞ 。 | {はい Yes}. {から Because} (it) {です is} {寒い cold} {外 outside}, {どうぞ please} (come in).
+- right | はい 。 外[そと] は 、 雨[あめ] です から 、 どうぞ 。 | {はい Yes}. {から Because} (it) {です is} {雨 raining} {外 outside}, {どうぞ please} (come in).
 - near | はい 、 話[はな]しました=話す 。 | {はい Yes}, (I) {話しました talked}. | また ！ また 、 話[はな]しました=話す ！ … 何[なん] と 言[い]いました=言う か ！？ | {また Again}! (It) {話しました talked} {また#2 again}! ...{何 What} did (you) {言いました say}?!
 - wrong | いいえ 、 話[はな]しません=話す 。 | {いいえ No}, (I) {話しません don't talk}. | … 今[いま] 、 話[はな]しました=話す よ ！！ | ...(You) {話しました talked} {今 just now}!!
 &= before
@@ -182,25 +182,25 @@ haru 110 happy wear=work hold=tea,r
 * sound laugh
 ame 232 happy
 haru 96 sweat mouth,mouth wear=work
-女の人> とても 、 面白[おもしろ]い 人[ひと] です ね ！ | (You) {です are} a {とても very} {面白い funny} {人 person}, {ね you know}!
+女の人> とても 、 面白[おもしろ]い 人[ひと] です ね ！ | (You) {です are} a {とても very} {面白い funny} {人 person}, {ね aren't you}!
 * wait 1
 &= always
 % 地図[ちず] | The Map
 [xn5cstaffrain wide] The woman is leaving. She bows to Taku. Behind him, Kumada and Mimi stand as still as two statues.
 * noise rain
-ame 300 happy pose=bow
+ame 290 happy pose=bow hold=xn5credumbrellaheld,r
 haru 178 happy wear=work
 kumada 104 sweat up,up
 mimi 38 sweat ears=up
 * wait .6
 女の人> ありがとうございました 。 また 、 来週[らいしゅう] 、 来[き]ます=来る 。 | {ありがとうございました Thank you}. (I) will {来ます come} {また again} {来週 next week}.
-ame happy pose=none
+ame happy pose=none down,hold
 haru puzzled
 タク> いつも 、 水曜日[すいようび] です か 。 | {です Is} (it) {いつも always} {水曜日 Wednesdays}?
-女の人> はい 。 十二時[じゅうにじ] に 、 窓[まど] の 前[まえ] です 。 一緒[いっしょ] に 食[た]べます=食べる から 。 | {はい Yes}. At {十二時 twelve}, {前 in front} of the {窓 window}. {から Because} (we) {食べます eat} {一緒+に together}.
+女の人> はい 。 十二時[じゅうにじ] に 、 窓[まど] の 前[まえ] で 、 一緒[いっしょ] に 食[た]べます=食べる 。 | {はい Yes}. At {十二時 twelve}, (we) {食べます eat} {一緒+に together} in {前 front} of the {窓 window}.
 haru shock
 * wait 1
-女の人> … この どうぶつえん の 人[ひと] は 、 優[やさ]しい です ね ！ | ...The {人 person} at {この this} {どうぶつえん zoo} {です is} {優しい kind}, {ね you know}!
+女の人> … この どうぶつえん の 人[ひと] は 、 優[やさ]しい です ね ！ | ...The {人 person} at {この this} {どうぶつえん zoo} {です is} {優しい kind}, {ね right}!
 ame offR by=walk in=1.2
 * wait 1
 haru puzzled face=-1
@@ -231,7 +231,7 @@ haru 160 puzzled wear=work hold=xn5czoomap,both,56
 * wait 1.8
 [xn5cstaffrain wide] Taku has put the paper down. He looks at the big window, and then at the chair.
 * noise none
-+ chair 210 190 100 back
++ chair 210 170 100 back
 haru 90 shock wear=work
 * wait 2
 タク> … この 部屋[へや] です 。 | ...(It) {です is} {この this} {部屋 room}.
@@ -251,7 +251,7 @@ haru 166 shock wear=work
 = look | Kumada roared his very best, and she didn't even turn her head. She had her lunch when Taku had his. | What did the woman come to see?
 ^ 女[おんな] の 人[ひと] は 、 くま を 見[み]ません=見る でした 。 人[ひと] を 見[み]て 、 お弁当[べんとう] を 食[た]べました 。
 ? 地図[ちず] の 「 ひと 」 の 部屋[へや] は 、 どこ です か 。 | タク さん の 部屋[へや] です 。 大[おお]きい 窓[まど] が あります=ある 。 | ライオン の 部屋[へや] です 。 | 園長[えんちょう] の 部屋[へや] です 。
-= map | A big window, a person, a boxed lunch. Ponkotsu has been counting right since the first day. | Where is the "Person" room on the map?
+= map | A big window, a person, a boxed lunch. The extra one Ponkotsu always counted was Taku. | Where is the "Person" room on the map?
 ^ くま 、 うさぎ 、 かたつむり 、 ライオン 。 そして 、 人[ひと] 。 部屋[へや] は 、 五[いつ]つ です 。
 ~ 人が話しました: が points at who did it. In episode 1, Taku said くまが、話しました in just the same way.
 ^ 前[まえ] は 、 タク さん が 「 くま が 、 話[はな]しました=話す 」 と 言[い]いました=言う 。 今日[きょう] は 、 女[おんな] の 人[ひと] が 「 人[ひと] が 、 話[はな]しました=話す 」 と 言[い]いました=言う 。

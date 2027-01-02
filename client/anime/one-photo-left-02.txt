@@ -10,6 +10,8 @@
 @ cast おじいさん jii C Grandpa
 @ cast ユウ yu A Yū
 @ cast 太田さん ota R Mr. Ōta
+@ word おじいちゃん | Grandpa
+
 @ word 正直[しょうじき] | honest
 @ word 塩[しお] | salt
 @ word お客[きゃく]さん | a customer
@@ -84,6 +86,7 @@ mei 104 sweat
 - right | 塩[しお] が 、 少[すこ]し 多[おお]い です 。 | There {です is} {少し a little} {多い too much} {塩 salt}.
 - near | … おいしい です よ 。 | ...(It) {です is} {おいしい good}. | お客[きゃく]さん の 顔[かお] は 、 そう 言[い]っていません=言う よ 。 | {お客さん Your} {顔 face} {言っていません isn't saying} {そう that}.
 - wrong | とても 甘[あま]い です 。 | (It) {です is} {とても very} {甘い sweet}. | 甘[あま]い ？ 砂糖[さとう] は 、 ぜんぜん ありません=ある よ ！ | {甘い Sweet}? {ありません There is no} {砂糖 sugar} {ぜんぜん at all}!
+メイ> … すみません 。 本当[ほんとう] に 、 塩[しお] が 多[おお]い です 。 | ...{すみません Sorry}. There {本当+に really} {です is} {多い too much} {塩 salt}.
 ota shock
 * wait 1.2
 * sound sparkle
@@ -225,7 +228,7 @@ jii 250 sweat hold=book,both
 * wait .7
 メイ> こんにちは 。 | {こんにちは Hello}.
 * wait .4
-メイ> … おじいさん 。 | ...{おじいさん Grandpa}.
+メイ> … おじいちゃん 。 | ...{おじいちゃん Grandpa}.
 jii shock hold=none
 * sound paper
 * wait .6
@@ -271,7 +274,7 @@ mei puzzled
 = tall | He held his hand out at the height of the counter. Mei thought of a short grown-up. What do you think of? | How tall was the small customer?
 ^ 太田[おおた] さん は 、 手[て] で 背[せ] を 見[み]せました 。 とても 低[ひく]い です 。
 ? おじいさん は 、 どうして パン の 味[あじ] を 知[し]っています=知る か 。 | 昔[むかし] 、 食[た]べた=食べる から です 。 | 自分[じぶん] で 作[つく]った=作る から です 。 | メイ さん が 言[い]った=言う から です 。
-= old | 昔と同じです. He's eaten it before, and then he remembered that he wasn't supposed to know anything. | How does Grandpa know how the bread tastes?
+= old | 昔と同じだ. He's eaten it before, and then he remembered that he wasn't supposed to know anything. | How does Grandpa know how the bread tastes?
 ^ 「 昔[むかし] と 同[おな]じ 」 と 言[い]う 人[ひと] は 、 昔[むかし] の 味[あじ] を 知[し]って います 。
 ~ 正直に言ってください asks for the truth. Starting with 少し ("a little") is the polite way to give it: 塩が、少し多いです.
 ^ 「 少[すこ]し 」 を 使[つか]う と 、 やさしく 聞[き]こえます 。 本当[ほんとう] は 、 「 とても 」 でした 。

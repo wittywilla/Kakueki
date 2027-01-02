@@ -11,6 +11,8 @@
 @ cast ユウ yu A Yū
 @ cast 古賀さん koga J Mr. Koga
 @ cast 子供 hina M child
+@ word おじいちゃん | Grandpa
+
 @ word 影[かげ] | a shadow
 @ word 虫[むし] | a bug
 @ word 髪[かみ] | hair
@@ -197,7 +199,7 @@ jii 232 shock
 * sound record-scratch
 * wait 1
 mei plain
-メイ> おじいさん 。 この 影[かげ] は 、 おじいさん です ね 。 | {おじいさん Grandpa}. {この This} {影 shadow} {です is} {おじいさん#2 you}, {ね isn't it}?
+メイ> おじいちゃん 。 この 影[かげ] は 、 おじいちゃん です ね 。 | {おじいちゃん Grandpa}. {この This} {影 shadow} {です is} {おじいちゃん#2 you}, {ね isn't it}?
 jii sweat
 おじいさん> … 知[し]らない=知る 。 | ...{知らない No idea}.
 mei smug

@@ -142,7 +142,7 @@ gran angry
 kid shock
 * camera in to=gran zoom=1.7 in=0
 * mark view
-林さん> 大[おお]きい です 。 夏[なつ] は 、 窓[まど] の 前[まえ] に あります=ある 。 外[そと] が 、 何[なに]も 見[み]えません 。 | (They) {です are} {大きい big} and, in {夏 summer}, {あります are} in {前 front} of the {窓 window}. (I) {見えません can't see} {何も anything} {外 outside}.
+林さん> 大[おお]きい です 。 夏[なつ] は 、 窓[まど] の 前[まえ] に ありました=ある 。 外[そと] が 、 何[なに]も 見[み]えません=見える でした 。 | (They) {です are} {大きい big}. In {夏 summer}, (they) {ありました were} in {前 front} of the {窓 window}. (I) {見えません+でした couldn't see} {何も anything} {外 outside}.
 * camera in to=kid zoom=1.8 in=0
 kid smug
 * wait .8

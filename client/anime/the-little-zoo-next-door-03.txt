@@ -67,7 +67,7 @@ haru sweat
 * noise birds
 * clock 10:20
 + bench 226 180 96 back
-mimi 226 tired pose=sit wear=scarf hold=bag,both
+mimi 226 tired pose=sit wear=scarf hold=bag,both g=187
 haru 60 puzzled wear=work from=left by=walk in=1.2
 * wait .4
 タク> … ミミ さん 。 今日[きょう] は 、 休[やす]み です ね 。 | ...{ミミ Mimi}. {今日 Today} {です is} (your) {休み day off}, {ね right}?
@@ -96,10 +96,10 @@ mimi plain
 % 静[しず]か な 所[ところ] | A Quiet Place
 [library wide] The library. Mimi sits with a big book, and her ears slowly come down. Taku sits across from her.
 * noise none
-+ chair 246 190 90 back
-+ chair 96 190 90 back
-mimi 246 plain pose=sit wear=scarf ears=up hold=book,both face=-1
-haru 96 happy pose=sit wear=work face=1
++ chair 246 170 90 back
++ chair 96 170 90 back
+mimi 246 plain pose=sit wear=scarf ears=up hold=book,both face=-1 g=187
+haru 96 happy pose=sit wear=work face=1 g=187
 ミミ> … 図書館[としょかん] に 来[き]ました=来る 。 | ...(We) {来ました came} to the {図書館 library}.
 * wait 1.5
 * sound page-turn
@@ -133,7 +133,7 @@ ponkotsu plain
 * wait 1
 [xn5cstaff wide] The staff room. The chair is empty. Outside the big window, people look in, and nobody's waving. The director runs in.
 * noise birds
-+ chair 130 190 100 back
++ chair 130 170 100 back
 + xn5clookers 246 92 110 back
 * wait .8
 * sound running
@@ -165,10 +165,10 @@ haru puzzled
 * wait .8
 [library wide] Mimi has closed her book and holds it tight. She doesn't look at Taku.
 * noise none
-+ chair 246 190 90 back
-+ chair 96 190 90 back
-mimi 246 sad pose=sit wear=scarf ears=down hold=book,both face=1
-haru 96 plain pose=sit wear=work face=1
++ chair 246 170 90 back
++ chair 96 170 90 back
+mimi 246 sad pose=sit wear=scarf ears=down hold=book,both face=1 g=187
+haru 96 plain pose=sit wear=work face=1 g=187
 * wait .8
 ミミ> 五年[ごねん] 、 休[やす]みません=休む でした 。 | (I) {休みません+でした took no days off} for {五年 five years}. | whisper
 ミミ> 今日[きょう] 、 休[やす]みました=休む 。 … すぐ 、 新[あたら]しい うさぎ が います=いる 。 | {今日 Today}, (I) {休みました took the day off}. ...{すぐ Right away}, {います there is} a {新しい new} {うさぎ rabbit}. | whisper
@@ -199,8 +199,8 @@ kumada 112 sweat
 ^ 「 ミミ さん の 方[ほう] が いい 」 は 、 「 ミミ さん が 、 もっと いい 」 の 意味[いみ] です 。 ミミ さん は 、 ゆっくり 休[やす]みました 。
 [library wide time=evening] Late in the day. Mimi is asleep over her book with her ears down. She's smiling.
 * noise none
-+ chair 246 190 90 back
-mimi 246 sleepy pose=sit wear=scarf ears=down hold=book,both face=-1
++ chair 246 170 90 back
+mimi 246 sleepy pose=sit wear=scarf ears=down hold=book,both face=-1 g=187
 * sound page-turn
 * wait 1.4
 ミミ> … にんじん … 。 | ...{にんじん Carrots}... | whisper

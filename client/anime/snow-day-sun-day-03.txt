@@ -310,7 +310,7 @@ jii plain pose=none
 [xn5cyardrainy wide weather=rain] Heavy rain in the garden. A black umbrella stands all by itself in the grass.
 * noise heavy-rain
 + xn5cumbrella 110 190 100
-kid 210 puzzled from=right by=walk in=1
+kid 210 puzzled hold,down hold=xn5cyellowup,l from=right by=walk in=1
 * wait .7
 ソラ> … 誰[だれ] の 傘[かさ] です か 。 | ...{誰 Whose} {傘 umbrella} {です is} (it)?
 ? ソラ は 、 どうして 雪[ゆき]だるま に 「 ごめんなさい 」 と 言[い]いました=言う か 。 | 雪[ゆき]だるま は 、 暖[あたた]かい 日[ひ] が 怖[こわ]い から です 。 | 朝[あさ] 、 遅[おそ]く 起[お]きた=起きる から です 。 | アイスクリーム を 食[た]べた=食べる から です 。
