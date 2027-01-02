@@ -30,8 +30,19 @@ const note = (x, y, k, c, two) => `<g transform="translate(${x} ${y}) scale(${k}
 add('n3notes', note(-36, 8, 1, '#E8433A', 1) + note(2, -12, 1.15, '#F4C24D') + note(36, 6, .95, '#4FA59C', 1), [52, 40]);
 // One mandarin, and a red net bag of them, as shops sell them in winter.
 const mikan = (x, y, k = 1) => `<g transform="translate(${x} ${y}) scale(${k})">` + o(0, 0, 12, 10, '#F59A33', 2.2) + p('M-3-9l3 3l4-3l-1 4h-5z', '#5E9E5C', 1.2) + [[-5, 2], [1, 5], [6, 1]].map(([a, c]) => o(a, c, .8, .8, '#D9791F', 0)).join('') + '</g>';
-add('n3mikan', mikan(0, 0), [13, 12], [0, 2, 84, 0]);
-add('n3mikanbag', mikan(-10, -10) + mikan(11, -9) + mikan(0, -25, .95) + `<g stroke="#D8323C" stroke-width="1.300" fill="none">${many(5, i => `<path d="M${-22 + i * 9}-2L${-6 + i * 4}-42M${22 - i * 9}-2L${6 - i * 4}-42"/>`)}</g>` + p('M-6-42h12l4-9h-20z', '#D8323C', 1.8), [24, 52]);
+add('n3mikan', mikan(0, 0), [13, 12], [0, 11, 84, 0]);
+add('n3mikanbag', mikan(-10, -10) + mikan(11, -9) + mikan(0, -25, .95) + `<g stroke="#D8323C" stroke-width="1.300" fill="none">${many(5, i => `<path d="M${-22 + i * 9}-2L${-6 + i * 4}-42M${22 - i * 9}-2L${6 - i * 4}-42"/>`)}</g>` + p('M-6-42h12l4-9h-20z', '#D8323C', 1.8), [24, 52], [0, -46, 90, 0]);
+add('n3spill', p('M-34 0q-4-5 8-6q20-4 40-1q18 1 20 5q-4 5-30 5q-34 2-38-3z', '#B9803F', 2) + L('M26 3q3 8 0 15', 4, '#B9803F'), [38, 12]); // tea that has run over
 // A guitar case lying open. In the second one, somebody has left a mandarin.
 const guitarcase = p('M-74 4q-6-20 16-22q18-2 30 4h62q10 0 10 9t-10 9h-62q-12 8-30 6q-14-1-16-6z', '#4A4A78', 2.8) + p('M-66 3q-4-14 12-15q16-1 26 4h62q5 0 5 3t-5 3h-62q-10 7-26 6q-9 0-12-1z', '#C4506A', 1.8) + p('M-74-2q-8-34 16-38q18-2 30 6h62q10 0 10 10v6H-28q-12-6-30-4q-14 2-16 20z', '#5B5B90', 2.6);
 add('n3case', guitarcase, [78, 42]); add('n3casemikan', guitarcase + mikan(-38, -2, .85), [78, 42]);
+// Two futons side by side: one slept in, and one that nobody has touched.
+const futon = (x, used) => b(x - 62, -12, 124, 14, '#FFFDF5', 5, 2.4) + b(x - 60, -22, 30, 13, '#FFFFFF', 6, 2.2) + (used ? p(`M${x - 8}-14q10-16 26-12q28-6 42 4v10h-68z`, '#A9C7E8', 2.4) + L(`M${x + 8}-22q8 6 6 12M${x + 30}-24q-2 8 6 14`, 1.4, '#6D8FB8') : b(x - 26, -18, 88, 18, '#F2B9C4', 4, 2.4) + L(`M${x - 20}-9h76`, 1.4, '#C98494'));
+add('n3futons', futon(-72, 1) + futon(74), [140, 30]);
+
+// ---------- Episode 4: the phone ----------
+// The screen of a phone that's ringing, close up, and a number on a scrap of paper that has been folded and unfolded for years.
+add('n3ringing', b(-42, -78, 84, 156, '#3B4A66', 12, 3) + b(-35, -66, 70, 126, '#1D2A4A', 5, 2) + o(0, -34, 17, 17, '#8FA7C4', 0) + o(0, -39, 6, 6, '#E8EEF6', 0) + p('M-11-24q1-9 11-9t11 9z', '#E8EEF6', 0) + say(0, -4, 10, '知らない番号', '#FFFFFF') + o(-18, 36, 11, 11, '#E8433A', 0) + o(18, 36, 11, 11, '#3FA37A', 0) + `<path d="M-24 37q6-5 12 0" stroke="#FFF" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M14 31q0 8 8 10" stroke="#FFF" stroke-width="3" fill="none" stroke-linecap="round"/>`, [44, 80]);
+add('n3number', b(-46, -26, 92, 52, '#FBF3DF', 1, 2.4) + L('M0-26v52M-46 0h92', 1, '#CDBB95') + say(0, -5, 14, 'ゆうこ') + many(3, i => many([3, 4, 4][i], k => o([-34, -12, 16][i] + k * 5, 13, 1.7, 1.7, '#4A4460', 0))) + L('M-19 13h3M5 13h6', 1.6, '#4A4460'), [48, 28]);
+// A telephone table at home, with an old phone on it.
+add('n3phonetable', L('M-26-44V0M26-44V0', 6) + L('M-26-44V-2M26-44V-2', 2.4, '#B98050') + b(-34, -50, 68, 9, WOOD, 2, 2.4) + b(-16, -62, 34, 12, '#F4EEE0', 3, 2.2) + many(3, i => many(3, k => o(-2 + i * 6, -59 + k * 3, 1, 1, '#7D7466', 0))) + p('M-20-64q0-8 8-8h20q8 0 8 8h-8l-2-3h-16l-2 3z', '#F4EEE0', 2.2), [36, 74]);
