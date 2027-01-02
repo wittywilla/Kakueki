@@ -30,6 +30,18 @@ const paired = (s, jp, max) => {
   }
   put(src.slice(last)); return { en: text(at.map(x => x[0]).join(''), 'The English', max), at };
 };
+// What lights up together while a line is spoken. words: [{ n, beats, word, kana, punct, phrase }], at: the pieces from paired(). isName(word) knows the people of this story.
+// A marked word lights alone, so です lights "is" and not the word before it. A particle nobody marked stays with its word. A name stays lit until さん, くん or 部長 has been said, and both light everything that either of them means.
+const AFTER_NAME = /^(さん|ちゃん|さま|くん|うじ|し|どの|たん|たち|がた)$/, CALLED = /^(さん|ちゃん|様|さま|くん|君|氏|殿|たち|達|方|方々)$/, JOB = /^(先生|先輩|後輩|部長|課長|係長|社長|副社長|店長|駅長|会長|主任|室長|局長|校長|園長|村長|町長|市長|館長|工場長|隊長|船長|教授|博士|医師|選手|監督|コーチ|記者|刑事|巡査|専務|常務|支店長|管理人|親方|師匠|おばさん|おじさん|お姉さん|お兄さん|おばあさん|おじいさん)$/;
+export function litTogether(words, at = [], isName = () => false) {
+  const marked = n => at.some(([, of]) => of?.includes(n)), out = []; let before = null;
+  for (const w of words) {
+    const u = out.at(-1), address = before && !before.punct && (CALLED.test(w.word) && AFTER_NAME.test(w.kana) && !/^(は|が|を|に|で|へ|と|も|の|や|か)$/.test(before.word) || JOB.test(w.word) && isName(before.word));
+    if (u && (w.punct ? u.phrase === w.phrase : address || !marked(w.n) && u.phrase === w.phrase)) { u.ns.push(w.n); u.beats += w.beats; u.words.push(w); u.phrase = w.phrase; } else out.push({ phrase: w.phrase, ns: [w.n], beats: w.beats, words: [w] });
+    if (!w.punct || !/^[「『（]/.test(w.word)) before = w;
+  }
+  return out;
+}
 const text = (s, what, max) => { s = (s || '').trim(); if (!s) no(`${what} is missing.`); if (s.length > max) no(`${what} is too long: ${s.length} characters, and the most is ${max}.`); return s; };
 // Japanese, with a reading on every kanji: 駅[えき] へ 行[い]きます=行く 。
 function japanese(s, what, max = MAX.text) {
