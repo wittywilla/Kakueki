@@ -5,7 +5,7 @@ import { choose, placeIn, putPlace, sendNow } from './watched.js';
 import { takeStart } from './anime-library.js';
 import { endScreen } from './anime-end.js';
 import { plain, parseTokens } from './text.js';
-import { parseStories } from './story-text.js';
+import { parseStories, litTogether } from './story-text.js';
 import { ANIME } from './anime-list.js';
 import { MANGA_WORDS } from './manga-words.js';
 import { spoken as extra } from './talks.js';
@@ -35,6 +35,12 @@ const REACT = { happy: 'sway', hop: 'hop', clap: 'shake', cheer: 'hop', nod: 'no
 export const thumb = a => svg(room(a.bg, true) + [[a.star[0], 110, 1], [a.star[1], 235, -1]].filter(x => x[0]).map(([n, x, face]) => { const f = fig1(n, x, 'happy', { face }, 'wide'); return `<g transform="translate(${f.at} ${f.g})">${drawn(f)}</g>`; }).join(''));
 // The vowel of each beat in a line, so a mouth can follow it. Silence where there's a comma or a full stop.
 const ROWS = { a: 'あかがさざただなはばぱまやらわゃぁ', i: 'いきぎしじちぢにひびぴみりぃゐ', u: 'うくぐすずつづぬふぶぷむゆるゅぅゔ', e: 'えけげせぜてでねへべぺめれぇゑ', o: 'おこごそぞとどのほぼぽもよろをょぉ' };
+// The title and everybody in the episode. The cast stays in the lower half and the title above their heads, as large as fits on one line.
+export function titleCard(series, people) {
+  const cast = [...new Set(Object.values(people || {}).map(c => c.figure).filter(Boolean))], k = cast.length > 6 ? .46 : .52, parade = h('div.tvparade', { 'aria-hidden': 'true' }), long = Math.max(8, plain(series.title).length);
+  parade.innerHTML = svg(room('street', true) + cast.map((n, i) => { const f = fig1(n, 0, 'happy', { face: 1 }, 'wide'); return `<g transform="translate(${cast.length === 1 ? 170 : 42 + i * 222 / Math.max(1, cast.length - 1)} 196) scale(${k})"><g class="tvhop" style="--n:${i}">${drawn(f)}</g></g>`; }).join(''));
+  return [parade, h('div', h('h1', { lang: 'ja', style: `--f:${Math.min(6, 62 / long).toFixed(2)}` }, jp(series.title)), h('small.tv-en', series.en))];
+}
 export function mouths(src) {
   const out = []; for (const t of parseTokens(src)) { if (t.punct) { if (/[、。！？!?…]/.test(t.surface)) out.push('-'); continue; }
     for (const c of t.kana.replace(/[ァ-ヶ]/g, x => String.fromCharCode(x.charCodeAt(0) - 96))) { const v = Object.keys(ROWS).find(k => ROWS[k].includes(c)); if (/[ゃゅょぁぃぅぇぉ]/.test(c) && out.length) out[out.length - 1] = v; else out.push(c === 'ー' ? out.at(-1) || '-' : v || 'n'); } }
@@ -78,11 +84,12 @@ export async function watchAnime(id) {
   const nameOf = who => m.cast?.[who]?.en || who, roleOf = who => { const v = m.cast?.[who]?.voice; return !who ? 'P' : v === 'n' || v === '-' ? undefined : v; };
   const callOf = who => both(nameOf(who), who), sounds = src => m.level === 'NEW' && h('span.tvromaji', { lang: 'ja-Latn' }, romaji(src));
   let line = null; const caption = l => { if (l !== undefined) line = l; if (!line) return void fill(sub); if (!subs) return void fill(sub, h('p.tvnosub', T('nosubs'))); fill(sub, h('p.tvline', line.who && h('b', callOf(line.who), ['think', 'write', 'phone', 'whisper'].includes(line.how) && T(line.how)), line.el = h('span', J(line.jp)), sounds(line.jp), line.enEl = h('span.tven', line.at && !onlyJa() ? line.at.map(([t, of]) => (of ? Object.assign(h('span.tvpair', t), { of }) : t)) : line.en))); };
-  // While a line is spoken, the English that goes with each phrase lights up with it. A phrase with nothing of its own in English lights nothing.
+  // While a line is spoken, the English that goes with each word lights up with it. A word with nothing of its own in English lights nothing there.
+  const people = new Set(Object.keys(m.cast || {}).flatMap(k => [k, k.replace(/(さん|くん|ちゃん|様|先生|先輩|部長|課長|係長|社長|店長|駅長|会長)$/, '')])), isName = w => people.has(w) || /\bname\b/.test(m.words?.[w] || '');
   const pairUp = (l, f) => {
-    if (!l?.at || !l.el || !l.enEl) return; const all = [...l.el.querySelectorAll('.phrase')], total = all.reduce((n, p) => n + p.say.beats, 0); let sum = 0, now = null; if (f !== null) for (const p of all) { if (sum <= f * total) now = p; sum += p.say.beats; }
-    if (l.lit === now) return; l.lit = now; all.forEach(p => p.classList.toggle('now', p === now)); // without a recording, nothing else marks the Japanese
-    for (const e of l.enEl.querySelectorAll('.tvpair')) e.classList.toggle('now', !!now && e.of.some(i => i >= now.say.from && i <= now.say.to));
+    if (!l?.at || !l.el || !l.enEl) return; const all = l.units ||= litTogether([...l.el.querySelectorAll('.phrase')].flatMap((p, phrase) => p.say.words.map(w => ({ ...w, phrase }))), l.at, isName), total = all.reduce((n, u) => n + u.beats, 0); let sum = 0, now = null; if (f !== null) for (const u of all) { if (sum <= f * total) now = u; sum += u.beats; }
+    if (l.lit === now) return; l.lit = now; for (const u of all) for (const w of u.words) w.el.classList.toggle('now', u === now);
+    for (const e of l.enEl.querySelectorAll('.tvpair')) e.classList.toggle('now', !!now && e.of.some(i => now.ns.includes(i)));
   };
   // ---------- The stage ----------
   const G = tag => document.createElementNS('http://www.w3.org/2000/svg', tag), live = () => stage?.scene;
@@ -151,7 +158,7 @@ export async function watchAnime(id) {
   async function talk(t, me) {
     const beats = mouths(t.jp), quietly = t.how === 'think' || t.how === 'write', g = quietly ? null : figs.get(t.figure), note = t.how === 'write' && h('div.tvnote', h('span', jp(t.jp))); let last; if (note) { screen.querySelector('.tvnote')?.remove(); screen.append(note); } caption(t); says.textContent = subs ? '' : onlyJa() ? `${t.who} ${say1('nosubs2')}` : `${t.who ? nameOf(t.who) + ' speaks. ' : ''}Subtitles are off.`;
     const mouth = v => { if (!g || v === last) return; last = v; g.pose.querySelectorAll('.v').forEach(x => x.toggleAttribute('data-on', x.classList.contains('v-' + v))); }, frac = f => { mouth(beats[Math.min(beats.length - 1, Math.floor(f * beats.length))]); pairUp(line, f); };
-    if (g) { g.pose.classList.add('talking'); mouth('n'); } const el = line?.el, ok = !note && !muted() && await speak(plain(t.jp), { role: roleOf(t.who), frac, quiet: true, ...(el && { el, mode: 'word' }) });
+    if (g) { g.pose.classList.add('talking'); mouth('n'); } const el = line?.el, ok = !note && !muted() && await speak(plain(t.jp), { role: roleOf(t.who), frac, quiet: true, ...(el && { el, mode: line.at && !onlyJa() ? 'off' : 'word' }) });
     if (me === token && ok !== true) { const ms = (beats.length * (note ? 190 : 130) + (note ? 1300 : 500)) / pace()[0]; if (still()) await wait(ms); else { const t0 = performance.now(); while (me === token && performance.now() - t0 < ms) { frac((performance.now() - t0) / ms); await wait(70); } } }
     pairUp(t, null); note && note.remove(); if (g) { g.pose.classList.remove('talking'); mouth('-'); } if (me === token) await wait(260);
   }
@@ -208,9 +215,9 @@ export async function watchAnime(id) {
     const skip = h('button.tvskip', { type: 'button', onclick: () => { skipped = true; } }, T('skip')); let skipped = false, over = false; const until = async ms => { for (let t = 0; t < ms && !skipped && !over && me === token; t += 80) await wait(80); }, show = (...x) => fill(cardBox, ...x, skip);
     if (studio) { cardBox.className = 'tvcard c-studio'; show(h('div', h('span.tvlogo', { 'aria-hidden': 'true' }), h('p', { lang: 'ja' }, jp(series.studio.jp)), h('small.tv-en', series.studio.en + ' presents'))); await until(2000); fill(cardBox); cardBox.className = 'tvcard'; return; }
     onScreen(''); // the clock would stand on somebody's feet
+    caption(null); // so would the last line, under the title
     if (me === token) {
-      const sung = song && !muted() && await song.play().then(() => true, () => false); if (song) song.onended = () => { over = true; }; cardBox.className = 'tvcard c-title'; const parade = h('div.tvparade', { 'aria-hidden': 'true' }), cast = [...new Set(Object.values(m.cast || {}).map(c => c.figure).filter(Boolean))];
-      parade.innerHTML = svg(room('street', true) + cast.map((n, i) => { const f = fig1(n, 0, 'happy', { face: 1 }, 'wide'); return `<g transform="translate(${38 + i * 220 / Math.max(1, cast.length - 1)} 196) scale(${cast.length > 6 ? .54 : .62})"><g class="tvhop" style="--n:${i}">${drawn(f)}</g></g>`; }).join('')); show(parade, h('div', h('h1', { lang: 'ja' }, jp(series.title)), h('small.tv-en', series.en))); if (!sung) sfx('jingle'); await until(sung ? 90000 : 4200);
+      const sung = song && !muted() && await song.play().then(() => true, () => false); if (song) song.onended = () => { over = true; }; cardBox.className = 'tvcard c-title'; show(...titleCard(series, m.cast)); if (!sung) sfx('jingle'); await until(sung ? 90000 : 4200);
     }
     if (me === token) { cardBox.className = 'tvcard c-episode'; skipped = false; show(h('div', h('small', T('episode', m.number ?? a.n)), h('h2', { lang: 'ja' }, jp(m.title)), h('small.tv-en', m.en))); await until(2600); }
     if (song) { song.onended = null; song.pause(); } fill(cardBox); cardBox.className = 'tvcard'; if (me === token) onScreen(clock);
