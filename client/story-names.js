@@ -3,7 +3,7 @@
 const w = s => s.trim().split(/\s+/);
 export const LEVELS = w('NEW N5 N4 N3 N2 N1');
 import { PEOPLE, ANIMALS, NEW_WEAR, NEW_HATS } from './anime-people.js';
-export const FIGURES = w('haru mei mike ken gran jii kid clerk boss mimi kumada penda ponkotsu maimai shoe').concat(Object.keys(PEOPLE), Object.keys(ANIMALS));
+export const FIGURES = w('haru mei mike ken gran jii kid clerk attendant boss mimi kumada penda ponkotsu maimai shoe').concat(Object.keys(PEOPLE), Object.keys(ANIMALS));
 export const MOODS = w('happy eat proud shock angry sad sweat dizzy smug sleepy puzzled plain cry laugh love tired yawn cream');
 export const POSES = w('stand walk run crouch sit seiza bow jump floor dogeza kneel ride fly fall lie bed loaf curl stretch');
 export const ARMS = w('down hip up wave out hold front cam ear cheek chin head belly back point reach mouth bite pat stop umb low keys cross pray shrug type up-l up-r hold-l hold-r glass-l glass-r glass');
@@ -24,7 +24,7 @@ export const REACTIONS = w('happy hop clap cheer nod love proud laugh relieved t
 // The shapes and borders a stamp can have, as in docs/STAMPS.md.
 export const STAMP_SHAPES = w('round square soft wavy scallop flower clover hexagon octagon ticket plum shield sun drop'), STAMP_BORDERS = w('double single thick dotted dashed rails beads stars lace none');
 // What people are called in scripts, and which figure plays them. A script can add its own with @ cast.
-export const WHO = { ハル: 'haru', ミケ: 'mike', メイ: 'mei', 店員: 'clerk', 駅長: 'clerk', 作業員: 'clerk', 部長: 'boss', 店主: 'boss', 担当者: 'boss', 金貸し: 'boss', 男: 'haru', おばあさん: 'gran', 先生: 'gran', 子供: 'kid', ケン: 'ken', 旅行者: 'ken', おじいさん: 'jii', 医者: 'boss', 編集者: 'boss', 美容師: 'mei', 司書: 'mei', 運転手: 'clerk', お巡りさん: 'clerk', 係の人: 'clerk', 係員: 'clerk', ペン田: 'penda', ポンコツ3号: 'ponkotsu', マイマイ: 'maimai', ミミ: 'mimi', くまだ: 'kumada' };
+export const WHO = { ハル: 'haru', ミケ: 'mike', メイ: 'mei', 店員: 'attendant', 駅長: 'clerk', 作業員: 'attendant', 部長: 'boss', 店主: 'boss', 担当者: 'boss', 金貸し: 'boss', 男: 'haru', おばあさん: 'gran', 先生: 'gran', 子供: 'kid', ケン: 'ken', 旅行者: 'ken', おじいさん: 'jii', 医者: 'boss', 編集者: 'boss', 美容師: 'mei', 司書: 'mei', 運転手: 'clerk', お巡りさん: 'clerk', 係の人: 'clerk', 係員: 'attendant', ペン田: 'penda', ポンコツ3号: 'ponkotsu', マイマイ: 'maimai', ミミ: 'mimi', くまだ: 'kumada' };
 export const PROPS = w(`
   house cupboard flowers dandelion pot potcool box chair key mop clock fridge fridgeopen umbrella broken cake camera tail photo train calendar laptop phone pudding cup onigiri table desk counter futon
   book jug glass bill paper blank club cushion finder split zig hand puff stars spark zzz spiral flash store fork spoon bench tree bike suitcase bag plant tv sign vending washer bed sofa

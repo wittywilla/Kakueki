@@ -70,7 +70,7 @@ mei R laugh mouth,down; haru L tired down,head
 
 # m-n5-ramen | N5 | 大[おお]きい の を ください | A big one, please
 [cafe mid] Haru comes up to the counter of a ramen shop and raises a hand to order.
-clerk R happy; haru L happy down,wave; + counter 268 178 86
+attendant R happy; haru L happy down,wave; + counter 268 178 86
 店員> いらっしゃいませ 。 大[おお]きい の と 小[ちい]さい の が あります=ある 。|Welcome. We have large and small.
 ハル> 大[おお]きい の を ください 。|A large one, please.
 [focus wide] The bowl that arrives is as big as a bath.
@@ -252,7 +252,7 @@ gran C! shock cheek,ear hold=phone,r
 ! ガーン
 おばあさん> 服[ふく] が ない ？|No clothes?
 [flash wide] The next day, a delivery driver brings a huge box of clothes. Haru has no idea why.
-clerk 282 happy out,down face=-1; haru 70 puzzled down,chin face=1; + box 176 139 165
+attendant 282 happy out,down face=-1; haru 70 puzzled down,chin face=1; + box 176 139 165
 店員> おばあさん から です 。 シャツ が 二十枚[にじゅうまい] あります=ある 。|It's from your grandmother. There are twenty shirts.
 ハル> どうして … ？|Why…?
 ? 電話[でんわ] の とき 、 ハル は どこ に いました=いる か 。 | お風呂[ふろ] です 。 | 学校[がっこう] です 。 | 店[みせ] です 。
