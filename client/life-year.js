@@ -48,28 +48,14 @@ const year = {
 };
 
 const gift = {
-  id: 'l-gift', title: '贈[おく]り物[もの] の 気持[きも]ち', en: 'Gifts for every kind of day', place: 'The stationery shop, and where the envelopes go', scene: 'stationer', icon: '贈', level: 3,
+  id: 'l-gift', title: '贈[おく]り物[もの] の 気持[きも]ち', en: 'Gifts for every kind of day', place: 'The stationery shop, the office and next door', scene: 'stationer', icon: '贈', level: 3,
   endings: {
-    wedding: ['末永くお幸せに', 'Happy ever after', 'love', 'Mei and Aya both cried. So did the person who came to fix the microphone.'],
-    funeral: ['静かなお別れ', 'A quiet goodbye', 'cry', 'You didn\'t need many words. You were there, and the family saw you.'],
     sick: ['早くよくなってね', 'Get well soon', 'happy', 'Twenty minutes, a good book and no long speeches. Just right.'],
     omiyage: ['お土産は個包装で', 'One for everyone', 'cheer', 'Fourteen people, sixteen biscuits. You ate the last two on the stairs with Suzuki.'],
     thanks: ['お返しの季節', 'And one in return', 'happy', 'They gave you towels, you gave them tea, and now they\'re bringing you oranges. It may never end.'],
   },
   async play(s) {
-    const job = ['wedding', 'funeral', 'sick', 'omiyage', 'thanks'].includes(s.theme) ? s.theme : s.vary('life-gift', ['wedding', 'funeral', 'sick', 'omiyage', 'thanks']);
-    if (job === 'wedding') {
-      await s.say('ハル', 'メイ さん と アヤ さん の 結婚式[けっこんしき] 、 来月[らいげつ] だ ね 。', "Mei and Aya's wedding is next month, isn't it?");
-      await s.signs({ prompt: 'Money is often given at a wedding, in a special envelope. Which one?', signs: s.shuffle([['info', '寿[ことぶき]', 'Long life and happiness', 'joy'], ['info', '御香典[おこうでん]', 'For a funeral', 'sad'], ['info', 'お見舞[みま]い', 'For someone ill', 'ill']]), answer: 'joy' });
-      await s.paper({ prompt: 'The shop has a small guide. Which notes do you use?', title: ['ご祝儀[しゅうぎ]=:wedding gift money の 準備[じゅんび]', 'Preparing a wedding gift'], lines: [['お札[さつ] は 新[あたら]しい もの を 使[つか]います 。', 'Use new notes.'], ['名前[なまえ] は 濃[こ]い 墨[すみ] で 書[か]きます 。', 'Write your name in dark ink.']], options: [['新[あたら]しい お札[さつ]', 'New notes', 'new'], ['古[ふる]い お札[さつ]', 'Old notes', 'old'], ['小銭[こぜに] だけ', 'Only coins', 'coins']], answer: 'new', note: 'Friends often give 30,000 yen, but it depends on who you are to each other. Many people avoid even numbers, which divide in two. If the invitation says 会費制, you pay a set fee instead.' });
-      await s.choose('You reach the desk at the wedding.', [{ jp: '本日[ほんじつ] は おめでとう ございます 。', en: 'Congratulations on this happy day.', v: 1, tone: 'good', note: 'Unwrap the envelope from its cloth, turn it to face them, and hold it out with both hands.' }, { jp: 'ご愁傷[しゅうしょう]さま です 。', en: "I'm sorry for your loss.", v: 0, tone: 'oops', note: 'That\'s for funerals. There\'s a very long second, then you both start laughing. おめでとうございます.' }]); return 'wedding';
-    }
-    if (job === 'funeral') {
-      s.place('home-room'); await s.say('大家さん', '昨日[きのう] 、 隣[となり] の おじいさん が 亡[な]くなりました=亡くなる 。', 'The old man next door passed away yesterday.');
-      await s.choose('You liked him very much. What do you say?', [{ jp: 'そう です か 。 とても 残念[ざんねん] です 。', en: "I see. I'm so sorry.", v: 1, tone: 'good' }, { jp: 'いつも 親切[しんせつ] に して もらいました=もらう 。', en: 'He was always so kind to me.', v: 1, tone: 'good', note: 'A small true memory is worth more than a perfect phrase.' }, { jp: '死[し]にました=死ぬ か 。', en: 'So he died?', v: 0, tone: 'oops', note: '死ぬ is very blunt for a person. People say 亡くなる, to pass away. The landlord knows you meant well.' }]);
-      await s.sort({ prompt: 'You\'re going to the wake. What\'s usual?', bins: [['いい', 'Usual', 'ok'], ['避[さ]ける', 'Better not', 'no']], items: s.shuffle([['黒[くろ]い 服[ふく]', 'Black clothes', 'ok', 'Plain and dark. Any style, for anyone.'], ['派手[はで] な 時計[とけい]', 'A flashy watch', 'no', 'A wedding ring or a string of pearls is fine.'], ['御香典[おこうでん]', 'Money in a funeral envelope', 'ok', 'Unless the family says they\'re not accepting it: 辞退.'], ['ぴかぴか の 新[あたら]しい お札[さつ]', 'Crisp new notes', 'no', 'They can look as if you\'d been getting ready for it. Fold one once.'], ['静[しず]か な お辞儀[じぎ]', 'A quiet bow', 'ok', 'If you don\'t know what to do, a bow is enough.']]) });
-      await s.blank('You meet his family at the door.', 'この 度[たび] は 、 ＿＿ 。', ['ご愁傷[しゅうしょう]さま です', 'おめでとう ございます', 'お世話[せわ] に なります'], 'ご愁傷[しゅうしょう]さま です', "I'm so sorry for your loss.|Say it softly and let it trail off. Some faiths use other words, and a quiet bow suits them all."); return 'funeral';
-    }
+    const job = ['sick', 'omiyage', 'thanks'].includes(s.theme) ? s.theme : s.vary('life-gift', ['sick', 'omiyage', 'thanks']);
     if (job === 'sick') {
       await s.sort({ prompt: 'Suzuki is in hospital with a broken leg. What could you take?', bins: [['持[も]って 行[い]く', 'Take it', 'ok'], ['やめて おく', 'Leave it', 'no']], items: s.shuffle([['本[ほん] や 雑誌[ざっし]', 'Books or magazines', 'ok', 'The days are long in there.'], ['鉢植[はちう]え の 花[はな]', 'A plant in a pot', 'no', 'It has roots, and 根付く sounds like 寝付く, staying ill in bed. Many people avoid it.'], ['スマホ の 充電器[じゅうでんき]', 'A phone charger', 'ok', 'The best present of all.'], ['匂[にお]い の 強[つよ]い 花[はな]', 'Flowers with a strong smell', 'no', 'Other people share the room. Some hospitals don\'t allow flowers at all.']]) });
       s.place('clinic-room'); await s.blank('Ask at the desk.', '鈴木[すずき] さん の お見舞[みま]い に ＿＿ 。', ['来[き]ました', '来[き]て ください', '来[き]ません'], '来[き]ました', "I've come to see Suzuki.|Check the visiting hours, 面会時間, before you set off.");
@@ -89,5 +75,5 @@ const gift = {
 export const YEAR_QUESTS = [year, gift];
 export const YEAR_TRIPS = {
   'EK-17': ['l-year', 'january', 'Spend a year on one street: greetings, holidays and fireworks.'],
-  'EK-18': ['l-gift', 'omiyage', 'Choose the right envelope, the right words and the right box of biscuits.'],
+  'EK-18': ['l-gift', 'omiyage', 'Visit a friend in the hospital, bring something back for the office, and say thank you twice.'],
 };

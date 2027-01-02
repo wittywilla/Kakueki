@@ -18,7 +18,7 @@ test('every topic has ten phrases and a side quest', () => {
   for (const q of LIFE) assert.ok(['l-tap', 'l-temple'].includes(q.id) || Object.values(LIFE_TRIPS).some(t => t[0] === q.id), `${q.id} has no lesson`);
 });
 test('every scene a quest asks for is drawn', () => {
-  const src = ['card', 'roads', 'school', 'visit', 'home', 'year', 'holy', 'lesson', 'days'].map(n => file(`client/life-${n}.js`)).join('\n'), names = [...src.matchAll(/s\.place\('([^']+)'/g)].map(m => m[1]).concat(LIFE.map(q => q.scene + '-room'));
+  const src = ['card', 'roads', 'school', 'visit', 'home', 'year', 'holy', 'lesson', 'days', 'rites'].map(n => file(`client/life-${n}.js`)).join('\n'), names = [...src.matchAll(/s\.place\('([^']+)'/g)].map(m => m[1]).concat(LIFE.map(q => q.scene + '-room'));
   for (const n of new Set(names)) { assert.ok(FRAMES[n], `${n} isn't drawn`); if (!n.startsWith('station')) assert.doesNotMatch(FRAMES[n]({}), /NaN|undefined/, n); }
 });
 test('the longer readings go from N3 to N1, and every kanji has a reading', () => {

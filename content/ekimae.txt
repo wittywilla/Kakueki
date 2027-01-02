@@ -233,7 +233,7 @@ ICカードは使えますか|あいしーかーどはつかえますか|カー�
 土足厳禁|どそくげんきん|靴を脱いでください|No shoes inside|on a sign|Look for a shelf or a bag for your shoes.
 参拝時間|さんぱいじかん|お参りできる時間|Visiting hours|on a sign|Many temples close around four or five.
 御朱印をお願いします|ごしゅいんをおねがいします|御朱印を書いてください|Could I have the temple or shrine seal, please?|you say|Visit first, then ask. It's a record of a visit, so bring a proper book for it.
-鐘をついてもいいですか|かねをついてもいいですか|鐘を鳴らしてもいいですか|May I ring the bell?|you say|Always ask. Many bells tell the time for the whole neighbourhood.
+鐘をついてもいいですか|かねをついてもいいですか|鐘を鳴らしてもいいですか|May I ring the bell?|you say|Always ask. Many bells tell the time for the whole neighborhood.
 お線香をあげる|おせんこうをあげる|お線香に火をつけて立てる|To offer incense|you read|How many sticks, and whether they stand or lie, depends on the temple.
 # Remembering at home|うちの おまいり|uchi no omairi
 神棚|かみだな|家の中の小さい神社|A household Shinto shelf|you read|Usually up high. Plenty of homes don't have one.
@@ -255,7 +255,7 @@ ICカードは使えますか|あいしーかーどはつかえますか|カー�
 まだ考えています|まだかんがえています|もう少し考えたいです|I'm still thinking|you say|A much better answer than silence.
 もう一度説明してもらえますか|もういちどせつめいしてもらえますか|もう一回教えてください|Could you explain that again?|you say|Someone else was hoping you'd ask.
 後ろに回してください|うしろにまわしてください|後ろの人に渡してください|Pass it back, please|teacher says|Take one handout, and give the rest to the person behind.
-補講|ほこう|休みになった授業の代わりの授業|A make-up class|on a sign|At university. It replaces a class that was 休講, called off.
+補講|ほこう|休みになった授業の代わりの授業|A makeup class|on a sign|At university. It replaces a class that was 休講, called off.
 出席はどうやって取りますか|しゅっせきはどうやってとりますか|来たことをどうやって伝えますか|How is attendance taken?|you say|A card, a code, a slip of paper or not at all. Each teacher decides.
 # School clubs|ぶかつ|bukatsu
 見学してもいいですか|けんがくしてもいいですか|見てもいいですか|May I come and watch?|you say|You can watch as many clubs as you like.
@@ -272,10 +272,21 @@ ICカードは使えますか|あいしーかーどはつかえますか|カー�
 初詣|はつもうで|新年に初めて神社やお寺へ行く|The first visit of the year|you read|A shrine or a temple, whichever you like. Any day early in January is fine.
 福は内|ふくはうち|いいことが家に来るように|Good luck, come in!|people call out|Said at Setsubun in February, while throwing beans.
 お彼岸|おひがん|春分と秋分のころの七日間|The week around each equinox|you read|Many families visit graves. The equinoxes are public holidays.
-花まつり|はなまつり|お釈迦様の誕生日のお祝い|The flower festival, for the Buddha's birthday|on a sign|At temples on 8 April. It isn't a day off.
-七五三|しちごさん|三歳、五歳、七歳のお祝い|A celebration for children of 3, 5 and 7|you read|Around 15 November, though families go whenever suits them.
+花まつり|はなまつり|お釈迦様の誕生日のお祝い|The flower festival, for the Buddha's birthday|on a sign|At temples on April 8. It isn't a day off.
+七五三|しちごさん|三歳、五歳、七歳のお祝い|A celebration for children of 3, 5 and 7|you read|Around November 15, though families go whenever suits them.
 お宮参り|おみやまいり|赤ちゃんの初めてのお参り|A baby's first shrine visit|you read|About a month after the birth. The baby's health comes first.
 合格祈願|ごうかくきがん|試験に受かりますように|A prayer to pass an exam|on a sign|You'll see it on charms and plaques in January.
 厄年|やくどし|気をつけたほうがいいと言われる年|An "unlucky" age|you read|An old custom. Some people mark it, and some never think about it.
 除夜の鐘|じょやのかね|大晦日の夜の鐘|The New Year's Eve bell|you read|Traditionally 108 strokes, at temples.
 どんなお祭りですか|どんなおまつりですか|お祭りについて教えてください|What kind of festival is it?|you say|People love being asked about their own.
+# Weddings and farewells|おいわいと おわかれ|oiwai to owakare
+末永くお幸せに|すえながくおしあわせに|ずっと幸せでいてください|I wish you lasting happiness|you say|To a couple at their wedding.
+喜んで出席します|よろこんでしゅっせきします|ぜひ行きたいです|I'd be delighted to come|you say|On the reply card, circle 出席.
+ご祝儀|ごしゅうぎ|お祝いのお金|Gift money for a wedding|you read|Friends often give 30,000 yen, but it depends on who you are to each other.
+会費制|かいひせい|みんなが決まったお金を払う|Everyone pays a set fee|on a sign|Then there's no need for gift money.
+受付はこちらです|うけつけはこちらです|ここで名前を書いてください|The desk is here|staff say|Give your name, and hand over the envelope with both hands.
+どこで知り合ったんですか|どこでしりあったんですか|どこで会いましたか|How did you two meet?|you say|Good for the person next to you at the table.
+お通夜|おつや|お葬式の前の夜の集まり|A wake|you read|Usually the evening before the funeral.
+お焼香|おしょうこう|香をつまんで、火に入れること|Offering incense at a funeral|you read|Follow the person before you. A quiet bow is fine, too.
+残念でなりません|ざんねんでなりません|とても悲しく思います|I'm so very sorry|you say|Add a small memory, if you have one.
+何かできることはありますか|なにかできることはありますか|手伝いましょうか|Is there anything I can do?|you say|Ask it again a few weeks later, too.
