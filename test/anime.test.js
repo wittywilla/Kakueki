@@ -1,0 +1,40 @@
+// Every anime episode: that it loads, can be read and tapped, and can be played to both of its endings.
+import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync, readdirSync } from 'node:fs';
+import { ANIME } from '../client/anime-list.js'; import { parseStories } from '../client/story-text.js'; import { parseTokens, hasKanji } from '../client/text.js'; import { CAST } from '../client/cast.js'; 
+const file = f => readFileSync(new URL('../client/anime/' + f, import.meta.url), 'utf8'), load = a => parseStories(file(a.file)), { series, problems } = parseStories(file('series.txt'));
+const scenes = m => [...m.scenes, ...(m.endings || []).flatMap(e => e.scenes), ...['before', 'always', 'next'].flatMap(k => m[k]?.scenes || [])], lines = m => scenes(m).flatMap(x => x.steps.filter(t => t.t === 'say' || t.t === 'talk'));
+const japanese = m => [m.title, ...lines(m).flatMap(t => [t.jp, ...(t.options || []).flatMap(o => [o.jp, ...(o.back ? [o.back.jp] : [])])]), ...m.asks.flatMap(a => [a.q, ...a.o]), ...(m.endings || []).map(e => e.jp), ...scenes(m).filter(x => x.chapter).map(x => x.chapter.jp), ...(m.next ? [m.next.jp] : [])];
+
+test('the series file has one series for each level, each with a studio and a song', () => {
+  assert.deepEqual(problems, []); assert.deepEqual(series.map(s => s.level), ['N5', 'N4', 'N3', 'N2', 'N1']); for (const s of series) assert.ok(s.studio && s.theme && s.about, s.id);
+});
+test('the list and the episode files agree', () => {
+  assert.deepEqual(ANIME.map(a => a.file).sort(), readdirSync(new URL('../client/anime/', import.meta.url)).filter(f => f.endsWith('.txt') && f !== 'series.txt').sort()); assert.equal(new Set(ANIME.map(a => a.id)).size, ANIME.length);
+  for (const a of ANIME) { const r = load(a); assert.deepEqual(r.problems, [], a.file); const [m] = r.stories; assert.deepEqual([m.id, m.level, m.series, m.number, m.title, m.en, m.kind], [a.id, a.level, a.series, a.n, a.title, a.en, 'anime']); assert.ok(series.some(s => s.id === m.series && s.level === (m.level === 'NEW' ? 'N5' : m.level)), a.id); assert.ok(a.star.length <= 2); }
+});
+test('every episode has questions to answer, two endings, and a quiz with explanations', () => {
+  for (const a of ANIME) { const [m] = load(a).stories, talks = lines(m).filter(t => t.t === 'talk'); assert.ok(talks.length >= 2, a.id); assert.ok(talks.every(t => t.as && t.figure), a.id); assert.ok(talks.some(t => t.options.some(o => o.kind === 'wrong')) && talks.some(t => t.options.some(o => o.kind === 'near')), a.id); assert.deepEqual(m.endings.map(e => e.end), ['good', 'oops']); assert.ok(m.asks.length >= 3 && m.asks.every(q => q.why && q.en && q.o.length === 3), a.id); }
+});
+test('everyone who speaks has a name, a figure and a voice, and is on stage when they do', () => {
+  for (const a of ANIME) { const [m] = load(a).stories; for (const x of scenes(m)) { const here = new Set((x.who || []).map(w => w[0])); for (const t of x.steps) { if (t.t === 'fig') t.off ? here.delete(t.name) : here.add(t.name); if ((t.t === 'say' || t.t === 'talk') && t.who) { const c = m.cast[t.who]; assert.ok(c, `${a.id}: ${t.who} isn't in the cast`); assert.ok(c.voice === '-' || CAST[c.voice], c.voice); if (t.figure && !['think', 'write', 'off', 'phone'].includes(t.how)) assert.ok(here.has(t.figure), `${a.id}: ${t.who} speaks without being there: ${t.en}`); if (t.as && !t.asHow) assert.ok(here.has(t.asFigure), `${a.id}: ${t.as} answers without being there`); } } }
+    // Two people in one episode never share a voice.
+    const voices = Object.values(m.cast).map(c => c.voice).filter(v => v !== '-'); assert.equal(new Set(voices).size, voices.length, a.id); }
+});
+test('every kanji in the anime has a reading, and every word can be tapped', async () => {
+  const { MANGA_WORDS } = await import('../client/manga-words.js'), { loadContent } = await import('../server/content.js'), c = loadContent('/nonexistent'), known = new Set(c.items.flatMap(i => (i.word ? [i.word] : i.kind === 'grammar' ? i.title.split('・') : []))), missing = new Set();
+  for (const a of ANIME) { const [m] = load(a).stories, cast = new Set(Object.keys(m.cast)); for (const src of japanese(m)) for (const t of parseTokens(src)) { for (const g of t.segs) if (!g.r) assert.ok(!hasKanji(g.t), `${a.id}: ${g.t}`); if (!t.punct && !known.has(t.lemma) && !known.has(t.surface) && !MANGA_WORDS[t.surface] && !c.spoken.words[t.surface] && !m.words?.[t.surface] && !cast.has(t.surface)) missing.add(`${a.id}: ${t.surface}`); } }
+  assert.deepEqual([...missing], []);
+});
+test('everything the player says can be in Japanese only, with readings', async () => {
+  const { SAY, pair, romaji } = await import('../client/anime-ja.js'), ok = (s, where) => { assert.ok(s, where); for (const t of parseTokens(s)) for (const g of t.segs) if (!g.r) assert.ok(!hasKanji(g.t), `${where}: ${g.t}`); };
+  for (const k of Object.keys(SAY)) { const [en, ja] = pair(k, 'テスト', 'テスト'); if (['other', 'keep'].includes(k)) assert.ok(en && ja === ''); else { ok(ja, k); assert.ok(en || k === 'meaning', k); } }
+  for (const a of ANIME) { const [m] = load(a).stories; ok(a.showJa, a.id); ok(m.noteJa, a.id); for (const e of m.endings) ok(e.noteJa, `${a.id} ${e.end}`); for (const q of m.asks) ok(q.whyJa, `${a.id}: ${q.en}`); }
+  assert.equal(romaji('これ は 、 駅[えき] です 。 はい ！'), 'Kore wa, eki desu. Hai!');
+});
+test('the newcomer episode stays short, and its answers are in English too', () => {
+  const m = load(ANIME.find(a => a.level === 'NEW')).stories[0]; for (const t of lines(m)) assert.ok(parseTokens(t.jp).filter(x => !x.punct).length <= 8, t.en); assert.ok(m.subtitles === 'on' && m.asks.every(q => q.oEn));
+});
+test('every episode is part of a serial: chapters, a cliffhanger after both endings, a preview and a stamp', async () => {
+  const { ANIME_STAMPS } = await import('../client/stamp-anime.js'), { stampsFrom } = await import('../scripts/anime-stamps.js'); assert.deepEqual(ANIME_STAMPS, stampsFrom(), 'run: node scripts/anime-stamps.js');
+  for (const a of ANIME) { const [m] = load(a).stories; assert.ok(scenes(m).filter(x => x.chapter).length >= 3, a.id); assert.ok(m.always && m.next && m.stamp, a.id); if (a.n > 1) assert.ok(m.before, `${a.id} needs a recap`); }
+});
