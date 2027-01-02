@@ -18,7 +18,7 @@ export const TALK_LINES = {
     line('amda', 'AMDA 国際[こくさい] 医療[いりょう] 情報[じょうほう]センター', 'AMDA Medical Information Center', { tel: '0120-339-266', who: ['言葉[ことば]の 通[つう]じる 病院[びょういん]を 探[さが]す 人[ひと] 。 悩[なや]みを 話[はな]す 電話[でんわ]では ありません', 'For finding a clinic that speaks your language. It isn\'t a listening line'], cost: FREE, hours: ['月[げつ]〜金[きん] 10:00〜16:00 。 祝日[しゅくじつ]と 12月[がつ] 29日[にち]〜1月[がつ] 3日[みっか]は 休[やす]み', 'Mon to Fri, 10 am to 4 pm. Closed on holidays and 29 December to 3 January'], lang: ['やさしい 日本語[にほんご] 、 英語[えいご] 。 ほかの 言葉[ことば]は 日[ひ]に よって 違[ちが]います', 'Easy Japanese and English. Others depend on the day'], url: 'https://www.amdamedicalcenter.com/' }),
   ],
   young: [
-    line('kodomo', '24時間[じかん] 子供[こども]  SOSダイヤル', '24-hour SOS line for children', { tel: '0120-0-78310', who: ['子供[こども]と 、 子供[こども]の ことで 悩[なや]んで いる 大人[おとな]', 'Children, and adults worried about a child'], cost: FREE, hours: ALWAYS, lang: JA, url: 'https://www.mext.go.jp/a_menu/shotou/seitoshidou/06112210.htm' }),
+    line('kodomo', '24時間[じかん] 子供[こども] SOSダイヤル', '24-hour SOS line for children', { tel: '0120-0-78310', who: ['子供[こども]と 、 子供[こども]の ことで 悩[なや]んで いる 大人[おとな]', 'Children, and adults worried about a child'], cost: FREE, hours: ALWAYS, lang: JA, url: 'https://www.mext.go.jp/a_menu/shotou/seitoshidou/06112210.htm' }),
     line('child', 'チャイルドライン', 'Childline Japan', { tel: '0120-99-7777', chat: 'https://childline.or.jp/chat', who: ['18歳[さい]までの 子供[こども]', 'Anyone up to 18'], cost: FREE, hours: ['毎日[まいにち] 16:00〜21:00 。 12月[がつ] 29日[にち]〜1月[がつ] 3日[みっか]は 休[やす]み', 'Every day, 4 pm to 9 pm. Closed 29 December to 3 January'], lang: JA, url: 'https://childline.or.jp/tel' }),
   ],
   work: [

@@ -43,7 +43,7 @@ export const PROPS = w(`
   n5page2 n5thinkl n5thinkr n5pad n5fishbook n5books n5lunch n5quiet n5bigplant
   n5page3 n5page3oil n5page4 n5last3 n5last4 n5croquette n5half n5halves n5coins n5rock n5paper n5stall n5oilystamp n5kids n5boat n5farboat n5over n5farover n5box n5boxopen n5eyes
   n4seven n4resume n4marks n4poster n4wet n4paint n4stripes n4radio
-  h3curtain h2copier h2copierjam h2copiernote h2rota h2note h4oldcup
+  h3curtain h2copier h2copierjam h2copiernote h2rota h2note h2meds h4front h4oldcup
 `);
 export const HELD = w(`
   box key mop phone umbrella cake camera clock photo pudding onigiri jug bill paper blank book club fork spoon bag suitcase plant lantern daruma bonsai trash bird crow roomba scales robot sign
@@ -55,7 +55,7 @@ export const HELD = w(`
   n2formview n2record n2jacket n2jacketok n2label n2shoebag
   n5pad n5fishbook n5croquette n5half n5coins
   n4resume n4radio n4paint
-  h2rota
+  h2rota h2meds
 `);
 // Limits, so that one file can't slow down everyone who opens it.
 export const MAX = { file: 300000, line: 700, stories: 60, scenes: 90, steps: 400, lines: 320, figures: 8, props: 24, asks: 14, cast: 24, words: 300, options: 4, choices: 4, title: 80, text: 200, english: 320, note: 500, wait: 10, problems: 50 };

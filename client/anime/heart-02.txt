@@ -79,11 +79,11 @@ emi sweat
 西村> … 図書館[としょかん] みたい 。 | ...It's like a library. | think
 * titles
 % お気[き] づかい なく | Please Don't Trouble Yourself
-[office mid] Nishimura sits at their desk. On the chair there's a thick cushion, and on the desk there's nothing at all.
+[office mid] Nishimura sits at their desk. There's nothing on it but a thick cushion.
 * clock 9:10
 * noise office
 + desk 210 192 116
-+ cushion 92 158 90 back
++ cushion 190 176 80
 shiori 92 puzzled pose=sit wear=work
 emi 292 happy wear=work face=-1
 田辺> 仕事[しごと] は 、 全部[ぜんぶ] こちら で やって=やる おきました=おく から 。 ゆっくり 座[すわ]って=座る いて ね 。 | We've done all your work for you. You just sit and take it easy.
@@ -116,15 +116,15 @@ shiori plain
 * wait 1.2
 西村> 紙[かみ]づまり に 、 無理[むり] も 何[なに] も ない と 思[おも]う けど 。 | I don't see how a paper jam could be pushing myself. | think
 % 正午[しょうご] | Noon
-[cafe mid cut=wipe] Lunch. Nishimura sets down a glass of water and a small medicine box. Aikawa, across the table, stops moving.
+[cafe mid cut=wipe] Lunch. Nishimura sets down a glass of water and a sheet of tablets. Aikawa, across the table, stops moving.
 * clock 12:20
 * noise cafe
 + table 170 190 110
-+ water 130 142 60
-+ pudding 212 144 66
-shiori 72 plain down,hold hold=medicine,r,56 wear=work
++ glass 132 174 90
++ pudding 208 166 66
+shiori 72 plain down,hold hold=h2meds,r wear=work
 jun 268 sweat wear=work
-* sound box
+* sound label-peel
 * wait 1
 相川> あ 、 それ … 。 | Oh, is that...
 西村> うん 、 昼[ひる] の 分[ぶん] 。 当分[とうぶん] は 続[つづ]ける こと に なって=なる いる の 。 | Yes, the midday one. I'll be taking it for a good while yet.
@@ -154,17 +154,17 @@ shiori sad
 [office wide] The office is empty. The copier is still blinking red. Nishimura looks left, looks right, and creeps up to it.
 * clock 13:10
 * noise none
-+ h2copierjam 226 190 130
++ h2copierjam 226 186 130 back
 shiori 60 smug from=left by=walk in=1.6 wear=work
 西村> … 久[ひさ]しぶり 。 元気[げんき] だった=元気 ？ | ...Long time no see. How have you been? | whisper
 * sound printer
 * wait .8
 西村> そう 。 わたし も 、 まあまあ 。 | I see. Me too, so-so. | whisper
-shiori 140 happy down,reach
+shiori 158 happy down,reach pose=crouch
 * sound wood-tap
 * wait .8
 * sound paper
-shiori puzzled hold,hold hold=h2rota,both
+shiori 130 puzzled hold,hold hold=h2rota,both pose=stand
 [tone close] A crumpled sheet of paper. It's a rota, with a name for each day: whose turn it is to talk to Nishimura.
 * noise none
 + h2rota 170 104 170
@@ -188,7 +188,7 @@ shiori 84 plain hold,hold hold=h2rota,both wear=work
 [office mid] Aikawa puts the coffee down on the desk and bows to Nishimura.
 * noise office
 + desk 176 192 110
-+ coffee 176 142 54
++ coffee 176 168 54
 jun 276 sweat wear=work
 shiori 76 happy wear=work
 相川> じゃあ 、 直接[ちょくせつ] … 。 何[なに] か 、 手伝[てつだ]う こと は あります=ある か 。 | Then, directly... Is there anything I can help with?
@@ -200,7 +200,7 @@ shiori 76 happy wear=work
 [office mid] Aikawa stands by the desk, very small, with the coffee going cold. Nishimura lets out a long breath.
 * noise office
 + desk 176 192 110
-+ coffee 176 142 54
++ coffee 176 168 54
 jun 276 sad wear=work
 shiori 76 tired wear=work
 * wait 1.2
@@ -212,7 +212,6 @@ jun plain
 [office wide] Miura comes in, sees the crumpled sheet in Nishimura's hands, and stops dead.
 * clock 13:30
 * noise office
-+ desk 176 180 90 back
 shiori 84 plain hold,hold hold=h2rota,both wear=work
 daichi 280 shock from=right by=walk wear=suit
 * wait .8
@@ -235,7 +234,7 @@ daichi sad
 * camera home in=0
 daichi puzzled
 三浦> 半分[はんぶん] 。 | Half.
-西村> 全部[ぜんぶ] は 、 まだ 無理[むり] です 。 長[なが]い メール も 、 途中[とちゅう] で 頭[あたま] に 入[はい]らなく=入る なる 。 でも 、 ゼロ だ と 、 いない の と 同[おな]じ です 。 | I can't manage all of it yet. Halfway through a long email, it stops going in. But with none at all, I might as well not be here.
+西村> 全部[ぜんぶ] は 、 まだ 無理[むり] です 。 長[なが]い メール も 、 途中[とちゅう] で 頭[あたま] に 入[はい]らなく=入る なる ん です 。 でも 、 ゼロ だ と 、 いない の と 同[おな]じ です 。 | I can't manage all of it yet. Halfway through a long email, it stops going in. But with none at all, I might as well not be here.
 * wait .8
 daichi plain
 三浦> … わかった=わかる 。 半分[はんぶん] だ 。 多[おお]ければ=多い 、 その 場[ば] で 言[い]って=言う くれ=くれる 。 | ...Understood. Half. If it's too much, tell me on the spot.
@@ -243,8 +242,8 @@ shiori smug
 西村> それ から 、 あの 子[こ] も 。 | And that one, too.
 [office wide] Nishimura gives the copier one gentle tap on its bottom left corner. Aikawa, Tanabe and Miura hold their breath.
 * noise none
-+ h2copier 96 190 130
-shiori 34 plain down,reach wear=work
++ h2copier 112 186 130 back
+shiori 46 plain down,reach pose=crouch wear=work
 jun 168 puzzled wear=work
 emi 236 puzzled wear=work
 daichi 304 puzzled wear=suit
@@ -258,16 +257,15 @@ daichi happy
 * react jun clap
 田辺> 動[うご]いた=動く ！ | It's working!
 三浦> 三[さん]か月[げつ] 、 だれ も 直[なお]せなかった=直せる の に 。 | For three months, nobody could fix it.
-shiori happy
+shiori happy down,down pose=stand
 西村> 無理[むり] に 引[ひ]く から です 。 つまった=つまる とき は 、 待[ま]つ の が 先[さき] 。 | That's because you pull. When it's jammed, first you wait.
 % 二時[にじ] | Two O'Clock
-[office wide] Two in the afternoon. Everybody is at work. Nishimura stands by their desk with their bag, and can't bring themself to speak.
+[office wide] Two in the afternoon. Everybody is at work. Nishimura stands there with their bag, and can't bring themself to speak.
 * clock 14:00
 * noise office
-+ desk 124 192 90
 shiori 52 sweat hold=bag,l wear=work
 jun 196 plain hold=papers,both wear=work
-emi 284 plain hold=laptop,both wear=work
+emi 284 plain hold=papercup,r down,hold wear=work
 * wait 1
 西村> 「 お先[さき] に 失礼[しつれい] します=する 」 。 この 一言[ひとこと] が 、 一番[いちばん] 難[むずか]しい 。 | "Excuse me for leaving first." Those are the hardest words of all. | think
 * wait 1
@@ -318,7 +316,7 @@ daichi 310 shock reach,down wear=suit
 = help | All of it was too much and none was worse: 半分返してください. | What did Nishimura ask Miura for?
 ^ 全部[ぜんぶ] は まだ 無理[むり] で 、 ゼロ だ と いない の と 同[おな]じ だ から 、 「 半分[はんぶん] 返[かえ]して ください 」 と 頼[たの]みました 。
 ? 三浦[みうら] さん は 、 どうして 西村[にしむら] さん を 避[さ]けて=避ける いました か 。 | 仕事[しごと] を 増[ふ]やした=増やす 責任[せきにん] を 感[かん]じて=感じる いた から です 。 | 会議[かいぎ] が たくさん あった=ある から です 。 | 西村[にしむら] さん を 怒[おこ]って=怒る いた から です 。
-= | He'd piled the work on, and couldn't face them. 合わせる顔がない is "to be too ashamed to face somebody". | Why was Miura avoiding Nishimura?
+= | Miura had piled the work on, and couldn't face Nishimura. 合わせる顔がない is "to be too ashamed to face somebody". | Why was Miura avoiding Nishimura?
 ^ 「 君[きみ] なら できる 」 と 言[い]って 仕事[しごと] を 増[ふ]やした の は 、 三浦[みうら] さん でした 。 「 合[あ]わせる 顔[かお] が ない 」 は 、 申[もう]し訳[わけ]なくて 会[あ]えない と いう 意味[いみ] です 。
 ? 「 波[なみ] が ある 」 は 、 ここ で は どんな 意味[いみ] です か 。 | 調子[ちょうし] の いい 日[ひ] も 、 悪[わる]い 日[ひ] も ある 。 | 明日[あした] は 海[うみ] へ 行[い]く 予定[よてい] だ 。 | 仕事[しごと] が とても 忙[いそが]しい 。
 = | Waves go up and down. It's an honest way to say recovery isn't a straight line. | What does 波がある mean here?

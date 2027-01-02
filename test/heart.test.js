@@ -27,7 +27,7 @@ test('facts have a source, a link and the day they were read, and the notices sa
 });
 test('the page of people to talk to has hours, a way to reach them, a source and a date', () => {
   assert.match(TALK_ON, /^20\d\d-/); for (const k of ['japan', 'languages', 'young', 'work', 'world']) assert.ok(TALK_LINES[k].length, k); const all = Object.values(TALK_LINES).flat(); assert.equal(new Set(all.map(x => x.id)).size, all.length);
-  for (const x of all) { read(x.name, x.id); assert.ok(x.en && (x.tel || x.chat || x.link), x.id); for (const k of x.tel || x.chat ? ['who', 'cost', 'hours', 'lang'] : ['who', 'cost']) pair(x[k], `${x.id} ${k}`); assert.match(x.url, /^https:\/\//); assert.match(x.on, /^20\d\d-\d\d-\d\d$/); if (x.tel) assert.match(x.tel, /^[#+\d][\d -]+$/, x.id); }
+  for (const x of all) { read(x.name, x.id); assert.ok(x.en && (x.tel || x.chat || x.link), x.id); for (const k of !x.place ? ['who', 'cost', 'hours', 'lang'] : x.tel ? ['who', 'hours', 'lang'] : ['who']) pair(x[k], `${x.id} ${k}`); assert.match(x.url, /^https:\/\//); assert.match(x.on, /^20\d\d-\d\d-\d\d$/); if (x.tel) assert.match(x.tel, /^[#+\d][\d -]+$/, x.id); }
 });
 test('every heavier story and every lesson has a calm heads-up, and each one leads somewhere real', () => {
   for (const q of HEART) pair(HEADS[q.id].note, q.id); const ids = new Set([...MANGA, ...ANIME].map(x => x.id)); for (const [id, x] of Object.entries(HEADS)) { pair(x.note, id); if (!id.startsWith('h-')) { assert.ok(ids.has(id), id); read(x.title, id); assert.ok(x.en && x.to.endsWith(id) && LEVELS.includes(x.level), id); } }

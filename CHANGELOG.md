@@ -2,6 +2,7 @@
 
 ## Next
 
+- **How are you, really?** Lessons at six levels about saying how you feel, asking a friend and listening well, telling a boss or teacher, a first appointment and a stress check form, with three manga and two anime. **If you need to talk** lists official support lines in Japan and elsewhere, and works offline. It teaches language and isn't medical advice.
 - **A much bigger cast for the stories:** 40 new people and 10 new animals, and a way to build more in a story's script, with all kinds of hair, skin, ages and bodies, glasses, hearing aids, canes, wheelchairs and headscarves. There are 18 new voices too. [People for stories](docs/PEOPLE.md).
 - In side quests you pay with a story card that holds pretend yen. Your own card and points are never used.
 - The daily places have six levels, from new to Japanese to N1, each with its own last question, and a Japanese-only switch.
