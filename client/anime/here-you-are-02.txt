@@ -44,7 +44,7 @@ mimi offL by=run in=.9
 * mark glove
 * wait .5
 [street wide cut=wipe] A hat is lying in the street. Haru picks it up, and looks down the road.
-haru 190 puzzled down,front hold=hat,r,70
+haru 190 puzzled front,front hold=hat,both,70
 haru shock
 ハル> すみません ！ | {すみません Excuse me}!
 haru offL by=run in=.9
@@ -64,7 +64,7 @@ ponkotsu offL by=slide in=.7
 kumada 70 plain wear=overcoat
 * wait .4
 mimi 180 angry down,front hold=x0glove,r k=.7 g=170
-haru 238 angry down,front hold=hat,r,70 k=.66 g=168
+haru 238 angry front,front hold=hat,both,70 k=.66 g=168
 ponkotsu 300 angry down,front hold=wallet,r,60 k=.62 g=166
 * camera shake
 ミミ> すみません ！ ！ | {すみません EXCUSE ME}!! | shout
@@ -89,7 +89,7 @@ mimi 240 sweat down,front hold=x0glove,r from=right by=run in=.9
 [paving wide cut=wipe] Kumada looks at the glove, and then at one bare hand. Haru has arrived with a hat, and Ponkotsu is close behind.
 kumada 46 shock wear=overcoat down,front hold=x0glove,r
 mimi 130 happy
-haru 206 sweat down,front hold=hat,r,70
+haru 206 sweat front,front hold=hat,both,70
 ponkotsu 290 happy down,front hold=wallet,r,60 from=right by=slide in=.9
 くまだ> あ … ！ ありがとう ！ | {あ Oh}...! {ありがとう Thank you}!
 * sound sparkle
@@ -112,7 +112,7 @@ maimai 130 plain
 ^ 「 すみません ！ 」 知[し]らない 人[ひと] を 呼[よ]ぶ とき の 言葉[ことば] です 。
 [paving wide] Everybody has their own things back: Kumada the glove, and Mimi the hat. Haru pats an empty pocket, and Ponkotsu beeps.
 kumada 46 happy wear=overcoat down,front hold=x0glove,r
-mimi 128 laugh down,front hold=hat,r,70
+mimi 128 laugh front,front hold=hat,both,70
 haru 206 shock belly,down
 ponkotsu 290 happy down,front hold=wallet,r,60 lcd=どうぞ
 ハル> あ ！ | {あ Oh}!

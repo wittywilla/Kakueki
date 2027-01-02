@@ -110,7 +110,7 @@ haru 210 plain face=-1
 - wrong | ふん ！ | {ふん Hmph}! | … ごめんなさい … | ...{ごめんなさい I'm sorry}...
 &= before
 [street wide] A few days ago. Haru runs all the way down the street to give back Mimi's hat.
-haru 240 sweat down,front hold=hat,r,70
+haru 240 sweat front,front hold=hat,both,70
 haru 120 happy by=run in=.9
 ハル> すみません ！ | {すみません Excuse me}!
 * wait .5
