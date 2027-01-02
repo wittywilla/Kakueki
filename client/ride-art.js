@@ -115,7 +115,7 @@ const fastcar = o => r(0, 0, 400, 240, '#F0ECE4') + r(0, 0, 400, 12, '#DDD6C8') 
 Object.assign(FRAMES, {
   // The platform: with a train at it, pulling away, or empty under the station's name.
   'go-rail': o => (o.kind === 'limited' ? platformBase({ weather: o.weather }) + rails + `<g class="rolling">${fastTrain(o)}</g>` + edge : FRAMES['station-platform'](o)),
-  'go-railstop': o => platformBase({ weather: o.weather }) + rails + edge + nameSign(o.stop || '') + (o.npc ? animal(o.npc, 318, 150, .85, 'npc', '#2F4B7C', o.cap ? `<g transform="translate(0 -15)">${cap(0)}</g>` : '', 'down') : ''),
+  'go-railstop': o => platformBase({ weather: o.weather || 'sun' }) + rails + edge + nameSign(o.stop || '') + (o.npc ? animal(o.npc, 318, 150, .85, 'npc', '#2F4B7C', o.cap ? `<g transform="translate(0 -15)">${cap(0)}</g>` : '', 'down') : ''),
   'go-railin': railcar, 'go-expressin': fastcar,
 });
 FRAMES['rail-room'] = o => FRAMES['go-railstop']({ stop: '中央駅', ...o }); SAFE['rail-room'] = [4, 192];
