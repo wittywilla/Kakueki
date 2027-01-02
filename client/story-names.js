@@ -41,5 +41,9 @@ export const HELD = w(`
   dumbbell stopwatch salt alarm alarmring coffee devil oldphoto classphoto resignation oldticket
   openbook stampbook sketchbook memo form formsealed formblank namelist trainplan resignback papercup papercuphot hanko taiyaki ruler redpencil envelope
 `);
+// Made for the easy N5 series (anime-sets-new-n5b.js).
+PROPS.push(...w(`xn5bshutyellow xn5bopenyellow xn5bshutblue xn5bopenblue xn5bshutblack xn5bopenblack xn5bshutgreen xn5bopengreen xn5bshutpink xn5bopenpink xn5bshutclear xn5bopenclear xn5bshutstripe xn5bopenstripe xn5bshutpurple xn5bopenpurple xn5bshutred xn5bopenred xn5bshutorange xn5bopenorange xn5bshutwhite xn5bopenwhite xn5bshutsmall xn5bopensmall xn5bshutthread xn5bopenthread xn5bstand1 xn5bstand2 xn5bstand6 xn5bstand7 xn5bstand8 xn5bstand9 xn5bstand10 xn5bstand0 xn5bstandgive xn5bthread xn5bname xn5bhandle xn5bnameume xn5binsidesun xn5binsidecat xn5bglasses xn5bflask xn5bpaws xn5bflower xn5bwetflower`));
+HELD.push(...w(`xn5bshutyellow xn5bopenyellow xn5bshutblue xn5bopenblue xn5bshutblack xn5bopenblack xn5bshutgreen xn5bopengreen xn5bshutpink xn5bopenpink xn5bshutclear xn5bopenclear xn5bshutstripe xn5bopenstripe xn5bshutpurple xn5bopenpurple xn5bshutred xn5bopenred xn5bshutorange xn5bopenorange xn5bshutwhite xn5bopenwhite xn5bshutsmall xn5bopensmall xn5bshutthread xn5bopenthread xn5bthread xn5bflask xn5bflower`));
+BACKGROUNDS.push(...w(`xn5bcorner xn5bcornerwet xn5bcornerlate xn5bfront xn5bfrontnight`));
 // Limits, so that one file can't slow down everyone who opens it.
 export const MAX = { file: 300000, line: 700, stories: 60, scenes: 90, steps: 400, lines: 320, figures: 8, props: 24, asks: 14, cast: 24, words: 300, options: 4, choices: 4, title: 80, text: 200, english: 320, note: 500, wait: 10, problems: 50 };

@@ -32,3 +32,9 @@
 @ season 1 13 | 紙[かみ] の 上[うえ] の 線[せん] | The Line on the Paper
 @ season 2 13 | 乗客[じょうきゃく] たち | The Passengers
 @ about In an old timetable there's a train drawn by hand, in red, with no number. Officially, it never ran.
+// Five easy N5 series. Their story bibles are in docs/anime/.
+## ten-little-umbrellas | N5 | 傘[かさ] が 十本[じゅっぽん] | Ten Little Umbrellas
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme ten-little-umbrellas
+@ season 1 6 | 赤[あか]い かさ | The Red Umbrella
+@ about Ten umbrellas are waiting in a station's lost and found. Each one has a story, and the cat already knows how the last one ends.

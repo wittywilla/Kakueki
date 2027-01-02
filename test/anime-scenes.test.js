@@ -17,13 +17,15 @@ const SHOWN = {
   'train(?! to| has gone|\'s train)': 'train trainopen trainshut lasttrain lasttrainopen lasttrainwindow carriage trainplan cab', 'doorway': 'doorway', 'door(?!way|s)': 'doorway shutdoor lostoffice', 'doors': 'trainopen trainshut lasttrain lasttrainopen lasttrainwindow', 'window': 'library oldline oldlineopen carriage window', 'shelves': 'lostoffice library', 'track(?!s)|rails': 'track oldline oldlineopen', 'gate': 'gate', 'lake': 'lake', 'beach|sea': 'beach', 'park': 'park carriage', 'platform': 'station platform trainopen lasttrain cab', 'corridor': 'corridor', 'library': 'library', 'carriage': 'carriage oldcarriage',
   'rain(y)?': 'rain', 'petals': 'petals', 'gust': 'wind', 'snail|Maimai': 'maimai', 'robot|Ponkotsu': 'ponkotsu', 'Mike|cat': 'mike', 'Penda': 'penda', 'Kumada|bear': 'kumada', 'Mimi|rabbit(?! on)': 'mimi', 'Haru(?!\'s feet)': 'haru', 'Grandma': 'gran', 'Mei(?!\'s side)': 'mei', 'Gen': 'jii', 'Sasaki|Ōgami': 'boss', 'Tadokoro': 'clerk', 'Tsukishima': 'mei', 'Aoki|Ken': 'ken',
 };
+// The easy N5 series (anime-sets-new-n5b.js) have sets of the same thing, found by how their names begin.
+const NEW5 = { 'rain(y)?': /^xn5b\w+(wet|late)$/, 'umbrellas?': /^xn5b(open|shut|stand|inside|name|handle)/, 'window': /^xn5bcorner/, 'door(?!way|s)': /^xn5bfront/, 'paw prints?': /^xn5bpaws/, 'Mike|cat': /^xn5binsidecat/ };
 // Named in the words on purpose, but not in the picture: who somebody is pointing at, or what has just gone.
 const UNSEEN = { 'n4-01.txt': [/The train has gone/] };
 const drawn = x => { const all = new Set([x.bg, x.weather]), q = o => { if (!o) return; for (const v of [].concat(o.hold || [])) all.add(Array.isArray(v) ? v[0] : v); for (const k of ['wear', 'hat', 'feet', 'pose']) if (o[k]) all.add(o[k]); if (o.gloves) all.add('gloves'); };
   for (const p of x.prop || []) all.add(p[0]); for (const w of x.who || []) { all.add(w[0]); q(w[3]); } for (const t of x.steps) { if (t.t === 'prop') all.add(t.prop[0]); if (t.t === 'fig') { all.add(t.name); q(t.q); } if (t.t === 'weather') all.add(t.name); } return all; };
-export function missing(x) { const all = drawn(x), out = []; for (const [word, by] of Object.entries(SHOWN)) { const m = x.alt.match(new RegExp(`(?<![\\w-])(?:${word})(?![\\w-])`)); if (m && !by.split(' ').some(n => all.has(n))) out.push(m[0]); } return out; }
+export function missing(x) { const all = drawn(x), out = []; for (const [word, by] of Object.entries(SHOWN)) { const m = x.alt.match(new RegExp(`(?<![\\w-])(?:${word})(?![\\w-])`)); if (m && !by.split(' ').some(n => all.has(n)) && !(NEW5[word] && [...all].some(n => NEW5[word].test(n)))) out.push(m[0]); } return out; }
 
-for (const f of fs.readdirSync(DIR).filter(f => /^n\d.*\.txt$/.test(f))) test(`${f}: everything a scene's description names is in its picture`, () => {
+for (const f of fs.readdirSync(DIR).filter(f => /^(n\d|ten-little-umbrellas|my-left-your-right|the-color-shop|my-family-is-big|sunday-is-closed).*\.txt$/.test(f))) test(`${f}: everything a scene's description names is in its picture`, () => {
   const m = parseStories(fs.readFileSync(new URL(f, DIR), 'utf8')).stories[0], scenes = [...m.scenes, ...(m.endings || []).flatMap(e => e.scenes), ...(m.always?.scenes || []), ...(m.next?.scenes || [])]; assert.ok(scenes.length > 10);
   assert.deepEqual(scenes.filter(x => !(UNSEEN[f] || []).some(r => r.test(x.alt))).map(x => [x.alt, missing(x)]).filter(([, l]) => l.length), []);
 });
