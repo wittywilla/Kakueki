@@ -31,6 +31,7 @@
 @ word 十[じゅっ]さい | ten years old
 @ word こわくなかった | wasn't scary
 @ word きいて | listening
+@ word います | am (doing)
 @ word ひびき | Hibiki, a name that also means "echo"
 @ word たける | Takeru, a name
 @ word さき | Saki, a name
