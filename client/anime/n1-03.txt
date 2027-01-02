@@ -3,7 +3,7 @@
 @ series the-moonlit-timetable 3
 @ subtitles off
 @ about Gen teaches Tsukishima to draw a train. Then she looks at the red line again, and sees that whoever drew it wasn't alone.
-@ stamp ticket single #A33A6B #2B3A67 | 定規 と 赤鉛筆 | ONE BREATH | pencil 50 48 120; rails 50 80 80 ink=2
+@ stamp ticket single #A33A6B #2B3A67 | 定規 と 赤鉛筆 | ONE BREATH | pencil 50 48 120; rails 78 32 38 ink=2
 @ cast 月島 mei T Tsukishima
 @ cast 源 jii C Gen
 @ cast 若い源 haru B Gen, fifty years ago
@@ -96,6 +96,7 @@ mei puzzled
 * wait .8
 [tone close time=evening] One of the notes, close up. It's newer than the others. It has her own name on it, a time, and the word "lines".
 * noise home
+* sound paper
 + n1notenew 170 100 230
 * wait 1.4
 月島> … 今日[きょう] の 約束[やくそく] も 、 貼[は]って=貼る ある 。 | ...He's put up today, too. | think
@@ -142,6 +143,7 @@ mei sweat
 * wait 1
 [room mid time=evening] Tsukishima lets her breath go all at once. Gen bends over the sheet with his arms folded.
 * noise crickets
+* sound pick-up
 mei 250 shock
 jii 92 plain cross
 + desk 170 192 116
@@ -286,6 +288,7 @@ mei puzzled
 * wait 1.2
 [library mid time=night] Tsukishima holds her breath and draws a line with the red pencil. Then she opens her mouth to speak.
 mei 170 plain down,out hold=redpencil,r,110 gloves=1
+* sound write
 * wait .8
 月島> 源[げん] さん 、 何[なに] を して=する いる ん です か 。 | Gen, what are you doing?
 mei shock
@@ -386,6 +389,7 @@ mei 262 sad wear=overcoat
 [room mid time=evening] Gen sits still for a moment before he speaks.
 * clock none
 * noise crickets
+* sound clock-tick
 jii 110 plain
 mei 252 plain
 + desk 170 192 116
@@ -416,6 +420,7 @@ boss 176 plain back=1 by=walk in=2.4
 [room wide time=evening] Gen has got up and turned his back. Tsukishima bows low.
 * clock none
 * noise crickets
+* sound cloth
 jii 92 plain back=1
 mei 236 sad pose=bow
 * wait 1
@@ -425,6 +430,7 @@ jii plain back=0 face=1
 mei sad pose=none
 源> … 腹[はら] が 減[へ]った=減る 。 あんた も 、 食[た]べて=食べる いけ 。 | ...I'm hungry. You'd better stay and eat, too.
 [room mid time=evening] Gen has put two bowls of rice on the table. He isn't quite looking at her.
+* sound dishes
 jii 96 puzzled
 mei 248 happy
 + desk 170 192 116
@@ -438,6 +444,7 @@ mei shock
 [room mid time=night] Later that evening. Gen holds out an old wooden ruler to Tsukishima.
 * clock 20:45
 * noise crickets
+* sound pick-up
 jii 84 plain down,out hold=ruler,r,50
 mei 262 puzzled
 * wait 1
