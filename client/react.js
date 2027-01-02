@@ -11,6 +11,8 @@
 //   in a tale surprised  worried  shy  sleepy  wave  bow
 // In story data the name goes after the English: "佐藤> えっ ！ | What?! | surprised". Write "none" to stop one being picked from the words.
 //
+// Someone holding something: put them and the thing together in <g class="a-holding"> with no transform of its own. They then smile instead of waving, clapping or cheering, so nothing is left in the air, and the thing moves with them.
+//
 // Nothing waits for a reaction. It only changes how someone looks for a moment, so screen readers never hear it: if it matters, say it in words too.
 // With reduced motion the face changes and nothing moves. During timed and graded tests (body.testing) nothing happens at all.
 // Nobody is ever sad about, cross with or laughing at the learner: everyone() only uses the kind ones below.
@@ -117,15 +119,17 @@ function paws(who, name, fur, k) {
 // Back to normal, at once.
 function calm(el) { const b = busy.get(el); if (!b) return; clearTimeout(b.timer); b.bits.forEach(x => x.remove()); b.moves.forEach(a => a.cancel()); b.held?.forEach(a => { a.style.display = ''; }); el.classList.remove('reacting'); b.back?.(); busy.delete(el); }
 
+// Hands that are full stay where they are.
+export const handsFull = (name, full) => (full && REACTIONS[name]?.paws ? 'happy' : name);
 const find = el => (!el ? null : el.matches?.('.alive[data-face],.mike') ? el : el.querySelector?.('.alive[data-face],.mike') || null);
 export function react(el, name, { after = 0, keep = false } = {}) {
-  const who = find(el), q = REACTIONS[name]; if (!who || !q || document.body.classList.contains('testing')) return;
+  const who = find(el), holding = who?.closest('.a-holding'); name = handsFull(name, holding); const q = REACTIONS[name]; if (!who || !q || document.body.classList.contains('testing')) return;
   if (after) return void setTimeout(() => who.isConnected && react(who, name, { keep }), after);
   calm(who); const now = { bits: [], moves: [] }, mike = who.classList.contains('mike'), k = .9 + Math.random() * .25; busy.set(who, now);
   if (mike) { if (!keep && who.look) now.back = who.look(q.mike); } else { const g = document.createElementNS('http://www.w3.org/2000/svg', 'g'), where = readFace(who.dataset.face); if (where.mark && who.closest('.asker')) where.mark = [where.mark[0] - 6, where.mark[1] + 5]; /* round portraits would cut it off */ g.innerHTML = face(name, where); (who.querySelector('.a-head') || who).append(g); now.bits.push(g); who.classList.add('reacting'); if (q.paws && !still()) { const held = [...who.querySelectorAll('.a-arms')], p = paws(who, q.paws, where.fur, k); held.forEach(a => { a.style.display = 'none'; }); now.held = held; now.bits.push(...p.bits); now.moves.push(...p.moves); } }
   let lasts = 1700 * k;
   if (!still() && who.animate) {
-    const [part, steps, ms] = MOVES[q.move](mike ? (who.clientWidth || 90) / 90 : 1, Math.random() < .5 ? 1 : -1), body = mike ? who.querySelector('svg') : who.closest('.npc') || who, on = (part === 'head' && who.querySelector(mike ? '.m-head' : '.a-head')) || body;
+    const [part, steps, ms] = MOVES[q.move](mike ? (who.clientWidth || 90) / 90 : 1, Math.random() < .5 ? 1 : -1), body = mike ? who.querySelector('svg') : holding || who.closest('.npc') || who, on = (part === 'head' && who.querySelector(mike ? '.m-head' : '.a-head')) || body;
     for (const t of mike && on !== body ? who.querySelectorAll('.m-head') : [on]) now.moves.push(t.animate(steps, { duration: ms * k, easing: 'ease-in-out' })); lasts = Math.max(lasts, ms * k);
   }
   now.timer = setTimeout(() => calm(who), lasts);

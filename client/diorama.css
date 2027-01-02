@@ -46,7 +46,10 @@ position:relative;overflow:hidden;background:linear-gradient(var(--sky1),var(--s
 .band-train{position:absolute;z-index:2;left:6px;bottom:3px;width:142px;height:36px;transform:translateX(calc(var(--p)*(100*var(--cqw,1cqw) - 158px)));transition:transform .7s cubic-bezier(.3,0,.2,1)}.band-train .cattrain{display:block;height:100%;width:auto;max-width:none}
 .band-stop,.band-end{position:absolute;bottom:9px;width:4px;height:22px;margin-left:-2px;background:var(--pole);border-radius:2px 2px 0 0}.band-stop{left:50%}.band-end{right:12px}
 .band-stop::before,.band-end::before{content:"";position:absolute;left:-9px;top:-3px;width:22px;height:13px;border-radius:4px;background:#FFFBF5;border:2.5px solid #3B2A30;box-sizing:border-box}
-.band.passed .band-stop::before{background:var(--amber)}.band-end::before{background:linear-gradient(#FFFBF5 0 3px,var(--go) 3px 6px,#FFFBF5 6px)}
+/* a name in dark and the line's colour under it, like the signs at a real stop */
+.band-stop::before,.band-end::before{background:linear-gradient(#3B2A30,#3B2A30) 50% 1.5px/9px 2px no-repeat,linear-gradient(var(--go),var(--go)) 0 100%/100% 2.5px no-repeat,#FFFBF5}.band.passed .band-stop::before{background-color:var(--amber)}
+/* the train isn't inside the view, so its windows need their own colour for the time of day */
+.band{--glass:#BFE6F5}.dio-ride[data-time=dusk]~.band-train{--glass:#FFE3A3}.dio-ride[data-time=night]~.band-train,:root[data-theme=dark] .band{--glass:#FFDF8E}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .band{--glass:#FFDF8E}}
 .band>.passing{z-index:3;right:8px;top:6px;transform:none}
 @media(max-height:620px){.band{height:46px;border-radius:14px}.dio-ride{--land:46px}.band-train{width:118px;height:30px;transform:translateX(calc(var(--p)*(100*var(--cqw,1cqw) - 134px)))}}
 

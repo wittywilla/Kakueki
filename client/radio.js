@@ -9,7 +9,7 @@ import { spoken, heard, finished, listen, quiz, script, theEnd, shelves } from '
 const ja = s => h('span', { lang: 'ja' }, s);
 
 // The studio: a window on the tracks, a lamp, a row of microphones and whoever is on today. The bars only move while someone is talking.
-const mic = x => `<g transform="translate(${x} 150)"><path d="M0 12v30" stroke="#5A6670" stroke-width="4"/><rect x="-9" y="-16" width="18" height="30" rx="9" fill="#3B4A54"/><path d="M-9-4h18M-9 3h18" stroke="#8C98A0" stroke-width="2"/></g>`;
+const mic = x => `<g transform="translate(${x} 150)"><path d="M0 12v12" stroke="#5A6670" stroke-width="4"/><rect x="-11" y="22" width="22" height="4.500" rx="2" fill="#5A6670"/><rect x="-9" y="-16" width="18" height="30" rx="9" fill="#3B4A54"/><path d="M-9-4h18M-9 3h18" stroke="#8C98A0" stroke-width="2"/></g>`;
 const cans = `<g transform="translate(0 -4)"><path d="M-26-4q-2-27 26-27t26 27" fill="none" stroke="#28405E" stroke-width="5"/><rect x="-32" y="-10" width="11" height="18" rx="5" fill="#C4402F"/><rect x="21" y="-10" width="11" height="18" rx="5" fill="#C4402F"/></g>`;
 function studio(t) {
   const cast = [...new Set(t.lines.map(l => l.who))].filter(w => w !== 'ミケ'), cat = t.lines.some(l => l.who === 'ミケ'), from = cat ? 165 : 120, step = (350 - from) / Math.max(1, cast.length - 1);

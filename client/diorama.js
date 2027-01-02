@@ -3,7 +3,7 @@
 // Only transform and opacity ever move, and whatever is off screen stands still.
 import { h } from './core.js';
 import { train, FRIENDS } from './train.js';
-import { animal, pace } from './art.js';
+import { animal, pace, kinds } from './art.js';
 import { sfx } from './sound.js';
 import { atPlatform } from './riders.js';
 import { everyone } from './react.js';
@@ -31,7 +31,7 @@ const ROOFS = ['r1', 'r2', 'r3'], any = (r, list) => list[r() * list.length | 0]
 const home = (x, r) => house(x, .85 + r() * .3, any(r, ROOFS), r() < .5 ? 'w1' : 'w2');
 // [far away, close by] for each line.
 const VIEWS = {
-  KANA: r => [peak(520, 560, 170) + hills('d-hill', 140, 40, r), hills('d-near', 176, 18, r, 160) + row(r, 150, (x, r) => (r() < .4 ? home(x, r) : tree(x, .9 + r() * .5, 'd-pink')))],
+  KANA: r => [hills('d-hill', 140, 40, r), hills('d-near', 176, 18, r, 160) + row(r, 150, (x, r) => (r() < .4 ? home(x, r) : tree(x, .9 + r() * .5, 'd-pink'))), peak(520, 560, 170)], // the big mountain stands alone, so it's only drawn once however wide the screen is
   N5: r => [hills('d-far', 118, 50, r, 400) + hills('d-hill', 146, 36, r), hills('d-near', 178, 14, r, 160) + row(r, 105, (x, r) => (r() < .6 ? home(x, r) : r() < .7 ? tree(x, .9 + r() * .4) : pole(x)))],
   N4: r => [hills('d-far', 124, 40, r, 400) + row(r, 150, (x, r) => block(x, 50 + r() * 30 | 0, 70 + r() * 50 | 0, 'd-t1')), hills('d-near', 184, 10, r, 160) + row(r, 100, (x, r) => (r() < .4 ? shop(x, .95 + r() * .2, any(r, ['d-r1', 'd-r2', 'd-r3'])) : r() < .6 ? home(x, r) : r() < .5 ? block(x, 46, 66 + r() * 30 | 0, 'd-w2') : tree(x, 1 + r() * .3)))],
   N3: r => [`<rect class="d-sea" y="128" width="${W}" height="72"/><path class="d-foam" d="M60 146h90v4H60zM420 160h120v4H420zM880 142h80v4H880zM1240 156h110v4H1240z"/>` + boat(300, 150) + boat(1050, 142) + light(700, 172) + hills('d-hill', 166, 22, r, 400), hills('d-sand', 184, 10, r, 160) + row(r, 130, (x, r) => (r() < .7 ? pine(x, .8 + r() * .5) : home(x, r)))],
@@ -43,7 +43,7 @@ const VIEWS = {
 let n = 0; const made = new Map();
 const layers = line => { if (!made.has(line)) made.set(line, (VIEWS[line] || VIEWS.N5)(dice(line.split('').reduce((a, c) => a * 31 + c.charCodeAt(0), 7)))); return made.get(line); };
 // One layer, drawn once and shown as many times as the screen needs.
-const strip = (cls, art, reps) => { const id = 'dio' + ++n; return `<svg class="${cls}" viewBox="0 0 ${W * reps} 200" aria-hidden="true" focusable="false"><g id="${id}">${art}</g>${Array.from({ length: reps - 1 }, (_, i) => `<use href="#${id}" x="${W * (i + 1)}"/>`).join('')}</svg>`; };
+const strip = (cls, art, reps, once = '') => { const id = 'dio' + ++n; return `<svg class="${cls}" viewBox="0 0 ${W * reps} 200" aria-hidden="true" focusable="false">${once}<g id="${id}">${art}</g>${Array.from({ length: reps - 1 }, (_, i) => `<use href="#${id}" x="${W * (i + 1)}"/>`).join('')}</svg>`; };
 const CLOUD = 'M-70 24Q-98 24-98 2Q-98-20-74-22Q-64-52-32-46Q-12-74 20-56Q48-62 56-34Q92-36 94-4Q94 24 68 24z';
 // Nine skies side by side, so a very wide screen sees more clouds and not the same three grown huge. They're hung from the sun, not from the screen's edge, so the clear sky around it is there at every width, however far the clouds drift.
 const SKY = `<i class="dio-orb"></i><svg class="dio-clouds" viewBox="0 0 7200 110" aria-hidden="true"><g class="dio-drift">${Array.from({ length: 9 }, (_, i) => `<path transform="translate(${i * 800 + 445} 44) scale(.5)" d="${CLOUD}"/><path transform="translate(${i * 800 + 640} 72) scale(.36)" d="${CLOUD}"/><path transform="translate(${i * 800 + 90} 36) scale(.44)" d="${CLOUD}"/>`).join('')}</g></svg>`;
@@ -51,8 +51,8 @@ export const timeOf = (hr = new Date().getHours()) => (hr < 5 || hr >= 19 ? 'nig
 // Asleep while out of sight.
 const seen = 'IntersectionObserver' in globalThis ? new IntersectionObserver(es => { for (const e of es) e.target.classList.toggle('asleep', !e.isIntersecting); }) : null;
 export function diorama(line, cls = '', reps = 2) {
-  const [far, near] = layers(line), el = h('div.dio' + cls, { 'data-time': timeOf(), 'data-line': line });
-  el.innerHTML = SKY + strip('dio-far', far, reps) + strip('dio-near', near, reps); seen?.observe(el); return el; // only ever this file's own drawings
+  const [far, near, once] = layers(line), el = h('div.dio' + cls, { 'data-time': timeOf(), 'data-line': line });
+  el.innerHTML = SKY + strip('dio-far', far, reps, once) + strip('dio-near', near, reps); seen?.observe(el); return el; // only ever this file's own drawings
 }
 const draw = (tag, markup) => { const e = h(tag); e.innerHTML = markup; return e; };
 // The cat train at the platform, with its doors open and people moving about. A tap shuts the doors, everyone hurries to a seat, and off it goes and comes back round.
@@ -66,7 +66,8 @@ export function catTrain(stops) {
 }
 // A friend lives at every stop. The same one as on the map.
 export const friendAt = i => FRIENDS[i % (FRIENDS.length - 1)];
-export const friendArt = (kind, size = 72) => { const s = h('span.dio-pal', { 'aria-hidden': 'true', style: `width:${size}px;${pace()}` }); s.innerHTML = `<svg viewBox="-34 -50 68 78">${animal(kind, 0, 0)}</svg>`; return s; };
+// whole: standing on their feet with a wave, and not just from the chest up.
+export const friendArt = (kind, size = 72, whole = false) => { const s = h('span.dio-pal', { 'aria-hidden': 'true', style: `width:${size}px;${pace()}` }); s.innerHTML = whole ? `<svg viewBox="-34 -50 68 113">${animal(kind, 0, 0, 1, '', kinds[kind], '', 'down wave')}</svg>` : `<svg viewBox="-34 -50 68 78">${animal(kind, 0, 0)}</svg>`; return s; };
 // The top of a lesson: the train crosses the view as the answers come in, and a friend gets on at every quarter.
 export function rideBar(total, line, halfway) {
   const view = diorama(line, '.dio-ride', 5), car = h('span.band-train'), el = h('div.band', { role: 'progressbar', 'aria-label': 'Progress', 'aria-valuemin': 0, 'aria-valuemax': total }, view, h('i.band-rail'), halfway && h('i.band-stop'), h('i.band-end'), car);
