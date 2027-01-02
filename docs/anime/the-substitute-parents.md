@@ -24,6 +24,8 @@ N2, step 16. **This page gives away the ending.** The rules are in [ANIME.md](..
 
 **Facts:** 委任状 is a letter that lets somebody act for you. · A real school checks who's coming: Nishio rings Teruko in episode 2, and she says yes to both. · Elementary school has six grades, and Ritsu's in the fifth. · Hozumi is "she", Shibasaki and Nishio are "he", Ritsu is "they".
 
+**From episode 2:** Shibasaki knew the handwriting by its ink: washable green, on the same sleeve every week. · Teruko told the teacher that she'd asked both of them, and she's waiting for Ritsu to say it themselves. She hopes to be home by summer. · Nishio has read the essay. · Ritsu's second essay (May tenth) says that there are three people at home. · Hozumi now calls Ritsu by name. · When Hozumi drives, she's on the left of the picture with the wheel in front of her (`xn2wheel`), and Ritsu's seat is on the right.
+
 **Level:** natural speed, and nobody says what they mean. From N2: 〜ないことはない, 〜のは山々だが, 〜わけにはいかない, 〜次第, 〜ものか, 〜きれない.
 
 **Episodes:** 1 It Isn't That I Can't · 2 Whose Handwriting? · 3 The First Meeting Lasts Four Hours · 4 Three Lunchboxes · 5 The Cleaner's Bill · 6 Welcome Home · 7 A Letter of Resignation · 8 Both Chairs

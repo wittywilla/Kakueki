@@ -23,6 +23,8 @@ N2, step 17. **This page gives away the ending.** The rules are in [ANIME.md](..
 
 **Facts:** 議事録 usually give what was decided, not everything that was said. · 異議なし is what people call out to agree in a meeting. · 縦読み, reading the first letters downward, is an old game. Here it works by sound: 売 is う, 倉 is そ, 電 is で, and then す. · Iguchi, Ōtsuki are "she", Tokura is "he", Fuyuki is "they".
 
+**From episode 2:** Two years before episode 1 there were ten chairs. · The tops were made by the president's mother, who died that March. She also wrote the motto. Tokura asked for one word to be changed, "only this month". · Iguchi's hidden words: おなか (June), さむい (December), だれか (February), うそです (March). · Tokura says he'll only read the beginnings. · The president was outside the door and heard だれか. · Tokura isn't a bad person, and that's the problem.
+
 **Level:** office Japanese at natural speed, where a phrase means something other than what it says. From N2: 〜かねる, 〜次第, 〜に関して, 〜ずに済む, 〜つつある, 〜ということだ.
 
 **Episodes:** 1 No Objections · 2 Twenty-Six Years · 3 We'll Look Into It · 4 The Temp · 5 No Minutes Were Taken · 6 What the Cleaner Heard · 7 The Warehouse · 8 Minutes of the Last Meeting

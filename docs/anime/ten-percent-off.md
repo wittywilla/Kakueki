@@ -25,6 +25,8 @@ N2, step 11. **This page gives away the ending.** The rules are in [ANIME.md](..
 
 **Facts:** 一割 is ten percent. · Somebody married to the other side's negotiator has to say so at once: in episode 2 both tell their companies, and both companies decide that it's an advantage. · Katsuragi is "he", Shizuka and Kanna are "she", Manabe is "they".
 
+**From episode 2:** The deal is for 2,000 pillows at 3,000 yen each. · The last page in the folder is a map, drawn two years ago. · Both companies say 好都合 about the same thing. · Kanna sells a blue folder labeled ママ対策. · The popcorn machine is still there. Next comes a 50-kilo dog.
+
 **Level:** people interrupt each other, drop hints and change the subject. From N2: 〜かねる, 〜次第, 〜ものなら, 〜どころではない, 〜ずにはいられない, 〜っぱなし.
 
 **Episodes:** 1 Silence · 2 Whose Limit? · 3 The First Number · 4 No · 5 A Very Large Dog · 6 Manabe Says Nothing · 7 The Contract · 8 The Family Meeting

@@ -25,6 +25,8 @@ N2, step 14. **This page gives away the ending.** The rules are in [ANIME.md](..
 
 **Facts:** The paper band around a Japanese book is an 帯, and the publisher writes what's on it. · A first printing is usually a few thousand copies, so 800,000 is enormous. · The last lighthouse in Japan with a resident keeper became automatic in 2006. · Ayase and Hama are "she", Mayama is "he", Emoto is "they".
 
+**From episode 2:** 「浜へ」 on page one means "to Hama", not "to the beach". · Mayama won't say who told him the story. · A second letter comes, the same as the first, with one line more: とても、きれいでした. · Emoto reads the book for the first time. Nobody tests Hama and nobody tricks him.
+
 **Level:** what's left out matters as much as what's said. From N2: 〜はずだ／〜はずがない, 〜に相違ない, 〜どころか, 〜とは限らない, 〜つつ, 〜に基づいて.
 
 **Episodes:** 1 There's No "I" · 2 A Letter from a Reader · 3 The Night Shift · 4 A Million Copies · 5 Snow or Rain? · 6 The Last Page Is Missing · 7 A Correction · 8 The Lighthouse Child

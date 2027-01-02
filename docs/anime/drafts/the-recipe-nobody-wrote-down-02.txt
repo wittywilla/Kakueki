@@ -174,12 +174,12 @@ sota 248 plain wear=apron
 颯太> … 祖父[そふ] は 、 怒[おこ]りました=怒る か 。 | ...Did (my) {祖父 grandfather} {怒りました get angry}?
 配達員> いいえ 。 手紙[てがみ] を 、 火[ひ] の そば に 干[ほ]して=干す 。 「 たまたま 、 焦[こ]がした=焦がす の が ある 」 って 、 一[ひと]つ くれました=くれる 。 | {いいえ No}. (He) {干して dried} the {手紙 letter} {そば by} the {火 fire}. And (he) {くれました gave} (me) {一つ one}, {って saying} "{ある There's} one (I) {たまたま happened} to {焦がした scorch}".
 sota shock
-配達員> 茶色[ちゃいろ]くて=茶色い 、 ぱりぱり で 、 おせんべい みたい で … 。 | (It) was {茶色 brown} and {ぱりぱり crisp}, {みたい like} a {おせんべい rice cracker}...
+配達員> 茶色[ちゃいろ]くて=茶色い 、 ぱりぱり で 、 おせんべい みたい で … 。 | (It) was {茶色くて brown and} {ぱりぱり crisp}, {みたい like} a {おせんべい rice cracker}...
 * mark cracker
 * wait .8
 [tabletop close] The brown Nagori on its dish, with its crisp, toasted skin.
 + xn2nagoribrown 170 124 150
-颯太> 茶色[ちゃいろ] くて 、 ぱりぱり … 。 四[よっ]つ目[め] だ 。 | {茶色 Brown} and {ぱりぱり crisp}... (It) {だ is} the {四つ目 fourth}. | off
+颯太> 茶色[ちゃいろ]くて=茶色い 、 ぱりぱり … 。 四[よっ]つ目[め] だ 。 | {茶色くて Brown and} {ぱりぱり crisp}... (It) {だ is} the {四つ目 fourth}. | off
 * wait .6
 [xn2sweetshop close] Sōta's voice is very quiet.
 sota C shock wear=apron

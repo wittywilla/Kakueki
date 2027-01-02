@@ -27,6 +27,8 @@ N2, step 9. **This page gives away the ending.** The rules are in [ANIME.md](../
 
 **Facts:** A forecaster in Japan has to pass a national exam, 気象予報士. · 降水確率 is the chance of at least 1 mm of rain in a place in a set time. · 雨天中止 on a poster: called off if it rains. · The town, its river, the festival and the station are made up. · Amamiya and Kazami are "they", Hino and Okazaki are "she".
 
+**From episode 2:** The letter's routing slip went around five desks, and every one stamped it "done". · The town hall sent the TV station an answer on the 20th of last month, signed with a squiggle. · The clerk is Daichi (ready-made, K). · Hino says she'd never seen the letters. · Kazami's first forecast, 80% rain, comes true.
+
 **Level:** longer lines, and things that are left out. From N2: 〜に決まっている, 〜はずがない, 〜にしては, 〜おかげで／〜せいで, 〜かねない, 〜ないことには.
 
 **Care:** no accident ever happens, and nobody is hurt. When the stand comes down, it's taken down.

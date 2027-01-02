@@ -25,6 +25,8 @@ N2, step 13. **This page gives away the ending.** The rules are in [ANIME.md](..
 
 **How her language is shown:** Elda speaks, and we hear only what Shirase makes of it, as a thought. When she speaks Japanese, we hear her own words.
 
+**From episode 2:** コロコロ is the old local word for the town's dumpling soup, and only people over seventy still use it. · Sawatari knows that Elda understands Japanese: he said there was a bug in her hair. · He's also the one who writes the postcards signed 家族より. · The mayor keeps away from the bell.
+
 **Level:** interruptions, hints, and things that are clear only when two scenes are put together. From N2: 〜ざるを得ない, 〜ばかりに, 〜をめぐって, 〜どころか, 〜かのように, 〜に違いない.
 
 **Episodes:** 1 One Sound · 2 A Family Breakfast · 3 Forty Years of Postcards · 4 The House by the River · 5 The Repair Bill · 6 I Was Wrong · 7 The Rope · 8 What the Bell Said

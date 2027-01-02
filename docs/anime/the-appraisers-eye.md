@@ -23,6 +23,8 @@ N2, step 19. **This page gives away the ending.** The rules are in [ANIME.md](..
 
 **Facts:** 大切になさってください, "please take good care of it", is Kujō's own way of putting it. It doesn't mean "fake" in general. · Gold mending, 金継ぎ, joins the pieces with lacquer and covers the join with gold powder. · Famous tea bowls often come in a wooden box with writing on the lid, and the box matters nearly as much as the bowl. · Kujō and Taku are "he", Shizue is "she", Uryū is "they".
 
+**From episode 2:** Uryū's second notebook has two columns: what he says, and what he really thinks. · When somebody asks "is it real?", they have to be answered. · The blue jar is new, and its blue is the sea at the customer's home. · Kujō wants to find all seven bowls before he tells Shizue. · His list: one, Shizue; two, "cat?". A cat at a stall in the morning market drinks out of the second bowl.
+
 **Level:** very polite, very indirect, and everybody means something else. From N2: 〜ないことには, 〜にほかならない, 〜といっても, 〜からといって, 〜に越したことはない, 〜ものなら.
 
 **Episodes:** 1 Please Take Good Care of It · 2 The Second Notebook · 3 A Bowl for the Cat · 4 The Real One · 5 Bought Back · 6 The Dealer · 7 An Exhibition of Fakes · 8 The Seventh Bowl

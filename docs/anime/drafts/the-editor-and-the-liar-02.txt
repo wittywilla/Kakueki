@@ -36,6 +36,7 @@
 @ word 二回目[にかいめ] | the second time
 @ word 三通[さんつう] | three letters
 @ word 探偵[たんてい] | a detective
+@ word おきながら | (売っておきながら) although one has done it (with blame)
 [xn2editroom mid] Ayase and Emoto stand on either side of a white envelope. Neither of them wants to be the one to pick it up.
 * clock 15:30
 * noise office
