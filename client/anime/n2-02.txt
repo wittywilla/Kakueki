@@ -345,7 +345,7 @@ ken 62 happy
 ponkotsu love
 ポンコツ3号> 完璧[かんぺき] な 書類[しょるい] を 見[み]た=見る の は 、 初[はじ]めて です 。 | (It) {です is} {初めて the first time} (I've) {見た seen} {完璧 perfect} {書類 paperwork}. | whisper
 * react ken proud
-&= oops | 館内[かんない] 放送[ほうそう] | {館内 Building} {放送 Announcement} | 申し上げる lowers the speaker, and おっしゃる raises the other person. Neither helps if you've just told a robot a secret.
+&= oops for=2 | 館内[かんない] 放送[ほうそう] | {館内 Building} {放送 Announcement} | 申し上げる lowers the speaker, and おっしゃる raises the other person. Neither helps if you've just told a robot a secret.
 ^ 「 申[もう]し上[あ]げる 」 は 自分[じぶん] を 低[ひく]く し 、 「 おっしゃる 」 は 相手[あいて] を 高[たか]く します 。 けれど 、 ロボット に 秘密[ひみつ] を 話[はな]せば 、 どちら も 役[やく] に 立[た]ちません 。
 [lostoffice wide time=night] Ponkotsu's voice comes out of every loudspeaker in the building. Penda wakes up in the middle of it.
 + lamp 286 154 62

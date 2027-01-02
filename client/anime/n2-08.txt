@@ -52,6 +52,8 @@
 @ word しわざ | somebody's doing
 @ word まちがい | a mistake
 @ word 確認中[かくにんちゅう] | being checked
+@ word いくらでも | as many as you like
+@ word 言[い]いかけて | starting to say
 [lostoffice wide] The shelves have been pushed back to make room. A paper banner hangs on the wall: "Year-End Party". Penda is straightening chairs that are already straight.
 * clock 16:30
 * noise office
@@ -91,7 +93,7 @@ ken 62 sad
 ponkotsu 172 plain
 penda 284 plain
 * sound robot-beep
-ポンコツ3号> ピッ 。 翻訳[ほんやく] 、 しますか=する 。 | {ピッ Beep}. Shall (I) {翻訳+しますか translate}?
+ポンコツ3号> ピッ 。 翻訳[ほんやく] 、 します=する か 。 | {ピッ Beep}. Shall (I) {翻訳+します+か translate}?
 * wait .5
 青木> … しなくて=する いい 。 | ...(You) {しなくて+いい don't have to}.
 * wait .8
@@ -132,7 +134,7 @@ ken 250 shock
 ?> 大神 | 私[わたし] が 来[き]て=来る は 、 みんな に 気[き] を つかわせる=つかう か な 。 | {来て If} {私 I} {来て come}, (I'll) {気+を+つかわせる make} {みんな+に everybody} {気+を+つかわせる uneasy}, {か+な won't I}? | 青木
 - right | とんでもない 。 部長[ぶちょう] が 来[き]て=来る くださって=くださる こそ 、 忘年会[ぼうねんかい] です 。 | {とんでもない Not at all}. (It) {です is} {忘年会 a year-end party} {こそ precisely because} {部長 you} {来て+くださって came}, (sir).
 - near | とんでもない 。 部長[ぶちょう] に 来[き]て=来る いただいて=いただく まで 、 忘年会[ぼうねんかい] です 。 | {とんでもない Not at all}. (It) {です is} {忘年会 a year-end party} {まで even to the point of} {来て+いただいて having} {部長 you} {来て+いただいて come}, (sir). | … そこまで して=する 、 やる もの な の か 。 | ...Is (it) {もの something} (people) {やる do}, {そこまで+して going that far}?
-- wrong | はい 。 かなり 、 つかいます=つかう 。 | {はい Yes}. (We do) {つかいます feel uneasy}, {かなり quite a lot}. | … 正直[しょうじき] だ な 。 餅[もち] だけ 、 置[お]いて=置く いこう 。 | ...(You) {だ are} {正直 honest}, {な aren't you}? (I'll) {だけ just} {置いて+いこう leave} {餅 the rice cakes}.
+- wrong | はい 。 かなり 、 つかいます=つかう 。 | {はい Yes}. (We do) {つかいます feel uneasy}, {かなり quite a lot}. | … 正直[しょうじき] だ な 。 では 、 餅[もち] を 一[ひと]つ 食[た]べたら=食べる 、 帰[かえ]る 。 | ...(You) {だ are} {正直 honest}, {な aren't you}? {では Then} (I'll) {帰る go home} {食べたら when} (I've) {食べたら eaten} {一つ one} {餅 rice cake}.
 [lostoffice mid time=evening] Ōgami has joined them. The plate of rice cakes is in the middle of everybody.
 boss 92 plain specs=up
 penda 250 sweat
@@ -142,7 +144,7 @@ penda 250 sweat
 大神> いや 。 上[うえ] の 階[かい] から 、 歩[ある]いて=歩く 二分[にふん] だ 。 | {いや No}. (It) {だ is} {二分 two minutes} {歩いて on foot} {から from} {上+の+階 the floor above}.
 * wait .6
 青木> この 餅[もち] 、 どう された=する ん です か 。 | {この These} {餅 rice cakes}: {どう+された+ん+です+か where did} (you) {どう+された+ん+です+か get} (them)? | off
-大神> … 正月[しょうがつ] の 残[のこ]り=残る だ 。 一人[ひとり] で は 、 食[た]べきれなくて=食べきれる な 。 | ...(They) {だ are} {残り left over} from {正月 New Year}. (I) {食べきれなくて couldn't finish} (them) {一人+で+は alone}.
+大神> … 正月[しょうがつ] の 残[のこ]り=残る だ 。 一人[ひとり] で は 、 食[た]べきれなくて=食べきる な 。 | ...(They) {だ are} {残り left over} from {正月 New Year}. (I) {食べきれなくて couldn't finish} (them) {一人+で+は alone}.
 * wait .6
 青木> 餅[もち] 、 小[ちい]さく=小さい 切[き]って=切る あります=ある ね 。 | {餅 The rice cakes} are {切って+あります cut} {小さく small}, {ね aren't they}? | off
 大神> … のど に つまる と 、 危[あぶ]ない から な 。 ゆっくり 、 よく かんで=かむ 食[た]べなさい=食べる 。 | ...{から Because} (it's) {危ない dangerous} {と if} (they) {つまる get stuck} {のど+に in the throat}. {食べなさい Eat} {ゆっくり slowly}, {かんで chewing} {よく well}.
@@ -169,7 +171,7 @@ penda 298 plain hip,hip
 ポンコツ3号> ピッ 。 次[つぎ] は 、 「 今年[ことし] 、 忘[わす]れたい=忘れる こと 」 です 。 一人[ひとり] ずつ 、 どうぞ 。 | {ピッ Beep}. {次 Next} {です is} "{こと Things} (I) {忘れたい want to forget} {今年 this year}." {一人+ずつ One person at a time}, {どうぞ please}.
 * wait .6
 penda puzzled hip,hip
-ペン田> 忘年会[ぼうねんかい] と は 、 一年[いちねん] を 忘[わす]れる 会[かい] だ から な 。 … しかし 、 うち=うつ は 忘[わす]れ物[もの] の 係[かかり] だ 。 | {から After all}, {忘年会 a year-end party} {だ is} {会 a party} for {忘れる forgetting} {一年 the year}. ...{しかし But} {うち we} {だ#2 are} {係 the section} for {忘れ物 forgotten things}.
+ペン田> 忘年会[ぼうねんかい] と は 、 一年[いちねん] を 忘[わす]れる 会[かい] だ から な 。 … しかし 、 うち は 忘[わす]れ物[もの] の 係[かかり] だ 。 | {から After all}, {忘年会 a year-end party} {だ is} {会 a party} for {忘れる forgetting} {一年 the year}. ...{しかし But} {うち we} {だ#2 are} {係 the section} for {忘れ物 forgotten things}.
 * wait .5
 ポンコツ3号> では 、 私[わたし] から 。 忘[わす]れたい=忘れる こと 、 「 海[うみ] 」 です 。 | {では Then}, {から from} {私 me}. {こと The thing} (I) {忘れたい want to forget} {です is} "{海 the sea}."
 * react ken laugh
@@ -225,7 +227,7 @@ ken 250 puzzled
 ペン田> … 「 あの 晩[ばん] 」 、 と 言[い]った=言う な 。 | ..."{あの That} {晩 night}," (he) {言った said}, {な didn't he}? | off
 ken plain
 * wait 1.2
-?? 大神[おおがみ] 部長[ぶちょう] は 、 話[はなし] を 始[はじ]める 前[まえ] に 、 何[なに] を しました=する か 。 | 餅[もち] を 、 大[おお]きく=大きい 一口[ひとくち] 食[た]べました=食べる 。 | お茶[ちゃ] を 、 全部[ぜんぶ] 飲[の]みました=飲む 。 | 赤[あか]い ペン を 、 ペン田[だ] に 渡[わた]しました=渡す 。
+?? 大神[おおがみ] 部長[ぶちょう] は 、 「 あの 晩[ばん] 」 と 言[い]いかけて=言いかける 、 何[なに] を しました=する か 。 | 餅[もち] を 、 大[おお]きく=大きい 一口[ひとくち] 食[た]べました=食べる 。 | お茶[ちゃ] を 、 全部[ぜんぶ] 飲[の]みました=飲む 。 | 赤[あか]い ペン を 、 ペン田[だ] に 渡[わた]しました=渡す 。
 = bite | He'd just said "that night". Then his courage ran out, and he took a bite of rice cake instead of finishing. | What did Ōgami do just when he was about to tell them something?
 ^ 「 実[じつ] は 、 あの 晩[ばん] … 」 と 言[い]いかけて 、 勇気[ゆうき] が なくなり 、 餅[もち] を 口[くち] に 入[い]れて しまいました 。
 % 赤[あか]い ペン | {赤い The Red} {ペン Pen}
@@ -243,7 +245,7 @@ ken 92 puzzled
 * mark pen
 ペン田> … 赤[あか]い ペン 、 か 。 | ...{赤い A red} {ペン pen}, {か huh}? | off
 * wait .8
-青木> 部長[ぶちょう] 、 ふだん は 、 判[はん] しか 押[お]しません=押す よ ね 。 | {部長 The Manager} {ふだん usually} {しか+押しません only stamps} (with his) {判 seal}, {よ+ね doesn't he}? | off
+青木> 部長[ぶちょう] って 、 ふだん は 、 判[はん] を 押[お]す だけ です よ ね 。 | {部長 The Manager} {ふだん usually} {だけ just} {押す stamps} (things with) {判 a seal}, {よ+ね doesn't he}? | off
 ペン田> … ああ 。 ペン を 持[も]って=持つ いる ところ は 、 見[み]た=見る こと が ない=ある 。 | ...{ああ Yes}. (I've) {こと+が+ない never} {見た seen} (him) {持って+いる+ところ holding} {ペン a pen}. | off
 * wait 1.2
 [tabletop close time=night] A memory: the letter, and the big red strokes across it.
@@ -260,7 +262,7 @@ ponkotsu 92 proud
 ?> ポンコツ3号 | ピッ 。 品名[ひんめい] 、 赤[あか]い ペン 。 … 手紙[てがみ] の 犯人[はんにん] は 、 部長[ぶちょう] です か 。 | {ピッ Beep}. {品名 Item}: {赤い red} {ペン pen}. ...{です+か Is} {犯人 the culprit} of {手紙 the letter} {部長 the Manager}? | ペン田
 - right | まだ 、 決[き]めつける わけ に は いかない=いく 。 | (We) {わけ+に+は+いかない can't} {決めつける jump to conclusions} {まだ yet}.
 - near | もう 、 決[き]めつけない=決めつける わけ に は いかない=いく 。 | (We) {わけ+に+は+いかない can't} {決めつけない not jump to conclusions} {もう anymore}. | 了解[りょうかい] 。 「 犯人[はんにん] 」 と 、 印刷[いんさつ] します=する 。 | {了解 Understood}. (I) will {印刷+します print} "{犯人 culprit}".
-- wrong | 今[いま] すぐ 、 部長[ぶちょう] を 問[と]い詰[つ]める 。 | (I'll) {問い詰める press} {部長 the Manager} (for answers) {今+すぐ right now}. | … 餅[もち] を 、 持[も]って=持つ 行[い]きますか=行く 。 | ...Will (you) {持って+行きますか take} {餅 the rice cakes}?
+- wrong | 今[いま] すぐ 、 部長[ぶちょう] を 問[と]い詰[つ]める 。 | (I'll) {問い詰める press} {部長 the Manager} (for answers) {今+すぐ right now}. | … 餅[もち] を 、 持[も]って=持つ 行[い]きます=行く か 。 | ...Will (you) {持って+行きます+か take} {餅 the rice cakes}?
 &= before
 [tabletop close time=night] The lid of an old box, close up.
 * noise none
@@ -278,10 +280,10 @@ boss 170 sweat specs=up
 [lostoffice mid time=evening] Penda has written out the label by hand, very carefully.
 penda 246 plain hold=n2label,both
 ken 92 plain
-ペン田> 赤[あか]い ペン は 、 世[よ]の中[なか] に 、 何万本[なんまんぼん] も ある 。 | {ある There are} {何万本 tens of thousands} of {赤い red} {ペン pens} {世の中+に in the world}.
+ペン田> 赤[あか]い ペン は 、 世[よ]の中[なか] に 、 いくらでも ある 。 | {ある There are} {いくらでも any number} of {赤い red} {ペン pens} {世の中+に in the world}.
 * wait .8
 青木> … はい 。 | ...{はい Yes}.
-&= oops | 犯人[はんにん] | {犯人 The Culprit} | 〜わけにはいかない means you can't do it, because it wouldn't be right. 〜ないわけにはいかない flips it: you can't not do it. Ponkotsu printed a label, and it had to go somewhere.
+&= oops for=2 | 犯人[はんにん] | {犯人 The Culprit} | 〜わけにはいかない means you can't do it, because it wouldn't be right. 〜ないわけにはいかない flips it: you can't not do it. Ponkotsu printed a label, and it had to go somewhere.
 ^ 「 〜 わけ に は いかない 」 は 「 事情[じじょう] が あって 、 できない 」 、 「 〜 ない わけ に は いかない 」 は 「 しなければ ならない 」 と いう 意味[いみ] です 。
 [lostoffice mid time=evening] Penda has a large label stuck to their front. It says "Culprit".
 penda 246 puzzled
@@ -309,7 +311,7 @@ penda shock hip,hip
 jii 92 happy front,front hold=gift,both
 penda 250 shock
 * wait .5
-林> こんばんは 。 忘年会[ぼうねんかい] は 、 まだ 間[ま]に合[あ]う か な 。 | {こんばんは Good evening}. (Am I) {まだ still} {間に合う in time} for {忘年会 the year-end party}?
+林> こんばんは 。 忘年会[ぼうねんかい] 、 まだ 間[ま]に合[あ]う か な 。 | {こんばんは Good evening}. (Am I) {まだ still} {間に合う in time} for {忘年会 the year-end party}?
 * wait .6
 ペン田> … なぜ 、 ここ を 。 | ...{なぜ Why} {ここ here}?
 林> 電話[でんわ] が 来[き]て=来る ね 。 「 今[いま] なら 、 無料[むりょう] です 」 って 。 | {電話 A phone call} {来て came}, {ね you see}. "{なら If} (it's) {今 now}, (it) {です is} {無料 free}," {って it said}.
@@ -318,13 +320,18 @@ penda 250 shock
 [lostoffice wide time=evening] They come in one after another: the woman with the other half of Hayashi's shoes, the visitor with the button, and the office worker who was the next person.
 * noise cafe
 + n2banner 190 34 104 back
-jii 26 happy
-mei 80 happy from=left by=walk
++ n2chairs 196 164 170 back
+jii 36 happy
++ n2redshoe 27 196 30
++ n2madeshoe 45 196 27
+mei 88 happy
++ n2madeshoe 76 196 27
++ n2blueshoe 99 196 30
 * wait .5
-gran 134 happy from=left by=walk in=2.4
+gran 146 happy from=left by=walk in=2.4
 * wait .5
-haru 188 happy wear=overcoat from=left by=walk in=3
-penda 262 love hip,hip
+haru 200 happy wear=overcoat from=left by=walk in=3
+penda 268 love hip,hip
 * wait 2
 ponkotsu 326 proud from=right by=slide
 ポンコツ3号> ピッ 。 持[も]ち主[ぬし] の 皆[みな]さん に 、 連絡[れんらく] しました=する 。 | {ピッ Beep}. (I) {連絡+しました contacted} {皆さん all} {持ち主 the owners}. | off
@@ -332,7 +339,7 @@ ponkotsu 326 proud from=right by=slide
 * wait .8
 林> いす が 、 足[た]りない=足りる ね 。 | (There) {足りない aren't enough} {いす chairs}, {ね are there}?
 * wait .6
-ペン田> … 二十[にじゅう] で は 、 少[すく]なすぎた か 。 | ...{二十 Twenty} was {少なすぎた too few}, {か huh}?
+ペン田> … 二十[にじゅう] で は 、 少[すく]なすぎた=少なすぎる か 。 | ...{二十 Twenty} was {少なすぎた too few}, {か huh}?
 * wait 1
 [lostoffice mid time=evening cut=fade] Much later. Every chair has been used. Maimai comes in through the doorway, out of breath, with a mailbag full of letters.
 * clock 21:00
@@ -341,7 +348,7 @@ maimai 92 happy
 + doorway 92 250 150 back
 + mailbag 40 168 60
 ken 250 laugh
-マイマイ> 急行便[きゅうこうびん] で ー す=する 。 忘年会[ぼうねんかい] の 、 お返事[へんじ] です 。 | {急行便 Express delivery}! (These) {です are} {お返事 the replies} for {忘年会 the year-end party}.
+マイマイ> 急行便[きゅうこうびん] でーす=です 。 忘年会[ぼうねんかい] の 、 お返事[へんじ] です 。 | {急行便 Express delivery}! (These) {でーす are} {お返事 the replies} for {忘年会 the year-end party}.
 * wait .6
 ken puzzled
 青木> え ？ 返事[へんじ] なら 、 もう … 。 | {え Huh}? {なら If} (it's) {返事 the replies}, (we) {もう already}...
@@ -352,10 +359,11 @@ ken sad
 * mark late
 青木> … 係長[かかりちょう] に は 、 明日[あした] 、 渡[わた]します=渡す 。 | ...(I'll) {渡します give} (them) to {係長 the Chief} {明日 tomorrow}.
 * wait 1.4
-[lostoffice mid time=night cut=fade] The party is over. Aoki and Ponkotsu are clearing up. Then Aoki notices something small and white among the crumbs.
+[lostoffice mid time=night cut=fade] The party is over. Aoki and Ponkotsu are clearing up, and Penda has fallen asleep on their feet. Then Aoki notices something small and white among the crumbs.
 * noise none
-ken 92 happy
-ponkotsu 250 happy
+ken 62 happy
+ponkotsu 172 happy
+penda 286 sleepy hip,hip
 青木> 係長[かかりちょう] 、 寝[ね]ちゃった=寝る ね 。 | {係長 The Chief} {寝ちゃった fell asleep}, {ね huh}?
 ポンコツ3号> ピッ 。 笑[わら]い=笑う ながら 、 寝[ね]て=寝る います=いる 。 | {ピッ Beep}. (They're) {寝て+います sleeping} {ながら while} {笑い smiling}.
 * wait 1
@@ -378,11 +386,11 @@ ken 250 puzzled
 ? 忘年会[ぼうねんかい] の 返事[へんじ] は 、 本当[ほんとう] は どう いう 意味[いみ] でした か 。 | 来[く]る つもり が ない=ある 、 と いう 意味[いみ] でした 。 | よく 考[かんが]えて=考える から 決[き]める 、 と いう 意味[いみ] でした 。 | 十二月[じゅうにがつ] なら 行[い]ける=行く 、 と いう 意味[いみ] でした 。
 = reply | Ponkotsu explained this one in episode 4. 前向きに検討します means "I won't". | What did the replies to the invitation really mean?
 ^ 「 前向[まえむ]き に 検討[けんとう] します 」 は 、 第四話[だいよんわ] で ポンコツ が 訳[やく]した とおり 、 「 やりません 」 と いう 意味[いみ] でした 。
-? ペン田[だ] は 、 赤[あか]い ペン に ついて=つく 、 どう 考[かんが]えました=考える か 。 | 気[き] に なる が 、 まだ 部長[ぶちょう] の しわざ と は 決[き]められない=決める 。 | 部長[ぶちょう] が 手紙[てがみ] を 書[か]いた=書く の に 、 まちがい ない=ある 。 | 珍[めずら]しい ペン な ので 、 高[たか]く=高い 売[う]れる=売る 。
+? ペン田[だ] は 、 赤[あか]い ペン に ついて=つく 、 どう 考[かんが]えました=考える か 。 | 気[き] に なる が 、 まだ 部長[ぶちょう] の しわざ と は 決[き]められない=決める 。 | 手紙[てがみ] に 赤[あか]い 字[じ] を 書[か]いた=書く の は 、 部長[ぶちょう] に まちがい ない=ある 。 | 珍[めずら]しい ペン な ので 、 高[たか]く=高い 売[う]れる=売る 。
 = pen | Penda remembered the red strokes on the letter. But a pen isn't proof. | What did Penda think about the red pen?
 ^ 手紙[てがみ] の 赤[あか]い 字[じ] を 思[おも]い出[だ]しました が 、 ペン だけ で は 証拠[しょうこ] に ならない と 考[かんが]えて 、 決[き]めつけません でした 。
 ? マイマイ が 持[も]って=持つ きた 返事[へんじ] は 、 どんな もの でした か 。 | おととし の 忘年会[ぼうねんかい] に 、 全員[ぜんいん] が 出席[しゅっせき] する と いう 返事[へんじ] でした 。 | 今年[ことし] の 忘年会[ぼうねんかい] を 、 断[ことわ]る 返事[へんじ] でした 。 | 来年[らいねん] の 忘年会[ぼうねんかい] の 案内[あんない] でした 。
 = late | Two years ago, everybody had said yes. Penda never knew. | What were the replies that Maimai brought?
-^ おととし は 、 全員[ぜんいん] が 「 出席[しゅっせき] 」 と 返事[へんじ] を して いました 。 それ が 届[とど]かなかった ので 、 ペン田[だ] は だれ も 来[こ]ない と 思[おも]って いた の です 。
+^ おととし は 、 全員[ぜんいん] が 「 出席[しゅっせき] 」 と 返事[へんじ] を して いました 。 それ が 届[とど]かなかった ので 、 ペン田[だ] は だれ も 来[こ]ない と 思[おも]って 、 会[かい] を やめた の です 。
 ~ 〜てこそ says that something only counts because of this one thing: 来てくださってこそ, "it's your being here that makes it". 〜てまで is "going as far as to", usually with a frown.
 ^ 「 〜 て こそ 」 は 「 それ が あって 、 初[はじ]めて 意味[いみ] が ある 」 、 「 〜 て まで 」 は 「 そんな 無理[むり] を して 」 と いう 気持[きも]ち を 表[あらわ]します 。

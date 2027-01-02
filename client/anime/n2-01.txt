@@ -322,7 +322,7 @@ penda 92 plain
 * wait 2
 大神> … そう か 。 見[み]つかる と いい な 。 | ...{そう+か I see}. (I) {いい hope} (they're) {見つかる found}.
 * react penda relieved
-&= oops | 老眼鏡[ろうがんきょう] | {老眼鏡 Reading Glasses} | お見せしかねます would have been a polite "I'm afraid I can't show you". 〜かねません means "might well". Luckily for everyone, Ōgami never knows where his glasses are.
+&= oops for=2 | 老眼鏡[ろうがんきょう] | {老眼鏡 Reading Glasses} | お見せしかねます would have been a polite "I'm afraid I can't show you". 〜かねません means "might well". Luckily for everyone, Ōgami never knows where his glasses are.
 ^ 「 お見[み]せ しかねます 」 と 言[い]えば 、 丁寧[ていねい] に 断[ことわ]る こと が できました 。 「 〜 かねません 」 は 「 〜 する かもしれない 」 と いう 意味[いみ] です 。 幸[さいわ]い 、 大神[おおがみ] 部長[ぶちょう] は いつも 老眼鏡[ろうがんきょう] を 探[さが]して います 。
 [lostoffice mid time=evening] Ōgami holds the envelope up to the light, at arm's length. Penda has stopped breathing.
 + doorway 244 250 150 back

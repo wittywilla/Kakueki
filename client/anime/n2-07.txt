@@ -95,7 +95,7 @@ penda 170 plain
 + n2callpenda 170 100 100
 ペン田> 残[のこ]り=残る 四十日[よんじゅうにち] 、 傘[かさ] は 二百九十二本[にひゃくきゅうじゅうにほん] 。 今日[きょう] は 、 持[も]ち主[ぬし] に 電話[でんわ] を かける 。 | {四十日 Forty days} {残り remaining}, {二百九十二本 292} {傘 umbrellas}. {今日 Today} (we) {電話+を+かける phone} {持ち主 the owners}.
 * wait .5
-青木> … 係長[かかりちょう] の 声[こえ] 、 二回[にかい] 聞[き]こえません=聞こえる か 。 | ...Can't (you) {聞こえません hear} {係長+の the Chief's} {声 voice} {二回 twice}? | off
+青木> … 係長[かかりちょう] の 声[こえ] 、 二重[にじゅう] に 聞[き]こえません=聞こえる か 。 | ...Doesn't {係長+の the Chief's} {声 voice} {聞こえません sound} {二重+に double}? | off
 * wait .5
 penda sweat
 ペン田> … 山[やま] が 、 近[ちか]い から な 。 | ...{から Because} {山 the mountains} are {近い near}.
@@ -129,7 +129,7 @@ ken 150 sweat
 + n2callaoki 170 100 100
 青木> … 今[いま] の 音[おと] 、 何[なん] です か 。 | ...{何 What} {です was} {今+の that} {音 sound} {今 just now}?
 * wait .5
-ペン田> うち=うつ の 、 冷蔵庫[れいぞうこ] だ 。 | (It) {だ is} {うち+の my} {冷蔵庫 refrigerator}. | off
+ペン田> うち の 、 冷蔵庫[れいぞうこ] だ 。 | (It) {だ is} {うち+の my} {冷蔵庫 refrigerator}. | off
 * wait .4
 ポンコツ3号> … 波[なみ] です 。 | ...(It) {です is} {波 the waves}. | off
 * wait .8
@@ -143,8 +143,8 @@ ken 250 puzzled
 + n2twofront 170 100 100
 * mark kasa
 ?> ペン田 | それ より 、 青木[あおき] くん 。 後[うし]ろ に 、 傘[かさ] が 見[み]えて=見える いる ぞ 。 | {それ+より Never mind that}, {青木 Aoki}. {傘 Umbrellas} are {見えて+いる visible} {後ろ+に behind} (you). | 青木
-- right | 傘[かさ] の 一本[いっぽん] や 二本[にほん] 、 どこ の うち=うつ に も あります=ある よ 。 | {一本 One} {傘 umbrella} {や or} {二本 two}: (there) {あります are} (some) in {どこ+の any} {うち home}.
-- near | 傘[かさ] の 百[ひゃっ]本[ぽん] や 二百本[にひゃっぽん] 、 どこ の うち=うつ に も あります=ある よ 。 | {百本 A hundred} {傘 umbrellas} {や or} {二百本 two hundred}: (there) {あります are} (some) in {どこ+の any} {うち home}. | … 百[ひゃっ]本[ぽん] 。 君[きみ] の うち=うつ も 、 大変[たいへん] だ な 。 | ...{百本 A hundred}? {君+の Your} {うち home} {だ is} {大変 hard work} {も too}, {な isn't it}?
+- right | 傘[かさ] の 一本[いっぽん] や 二本[にほん] 、 どこ の うち に も あります=ある よ 。 | {一本 One} {傘 umbrella} {や or} {二本 two}: (there) {あります are} (some) in {どこ+の any} {うち home}.
+- near | 傘[かさ] の 百[ひゃっ]本[ぽん] や 二百本[にひゃっぽん] 、 どこ の うち に も あります=ある よ 。 | {百本 A hundred} {傘 umbrellas} {や or} {二百本 two hundred}: (there) {あります are} (some) in {どこ+の any} {うち home}. | … 百[ひゃっ]本[ぽん] 。 君[きみ] の うち も 、 大変[たいへん] だ な 。 | ...{百本 A hundred}? {君+の Your} {うち home} {だ is} {大変 hard work} {も too}, {な isn't it}?
 - wrong | 係長[かかりちょう] の 後[うし]ろ に も 、 同[おな]じ 棚[たな] が 見[み]えます=見える 。 | {同じ The same} {棚 shelf} is {見えます visible} {後ろ+に behind} {係長 you} {も too}, (Chief). | … 電波[でんぱ] が 、 悪[わる]い よう だ 。 聞[き]こえない=聞こえる 。 | ...{電波 The signal} {よう+だ seems} {悪い bad}. (I) {聞こえない can't hear} (you).
 [lostoffice wide] What the camera doesn't show: Lost Property, as always. Aoki is at one end of the desk, in front of a cloth with a room painted on it.
 * noise office
@@ -183,7 +183,7 @@ ponkotsu 170 happy
 [room mid] Back on the call. Aoki is already looking somewhere else.
 ken 150 sweat
 + n2callaoki 170 100 100
-青木> あ=ある 、 宅配便[たくはいびん] が 来[き]た=来る みたい=みる です 。 ちょっと 、 失礼[しつれい] します=する 。 | {あ Oh}, {宅配便 a delivery} {みたい+です seems} (to have) {来た come}. {失礼+します Excuse} (me) {ちょっと a moment}.
+青木> あ 、 宅配便[たくはいびん] が 来[き]た=来る みたい です 。 ちょっと 、 失礼[しつれい] します=する 。 | {あ Oh}, {宅配便 a delivery} {みたい+です seems} (to have) {来た come}. {失礼+します Excuse} (me) {ちょっと a moment}.
 ken offR by=walk
 * wait .8
 [kitchen mid] Penda on the call. Their eyes go up, toward something high.
@@ -205,6 +205,7 @@ ponkotsu offR by=slide
 * sound clock-tick
 ken 96 puzzled reach,down face=-1
 * wait 1.2
+* mark tana
 青木> … 十一年前[じゅういちねんまえ] の 、 二月[にがつ] … 。 | ...{十一年前 Eleven years ago}, {二月 February}... | whisper
 * wait 1
 * sound footsteps
@@ -295,7 +296,7 @@ ken 92 shock
 * wait .6
 ken happy
 青木> … ありがとう ございます 。 | ...{ありがとう+ございます Thank you}.
-&= oops | 左[ひだり] の 手袋[てぶくろ] | {左+の Left} {手袋 Gloves} | 〜次第 means "as soon as": the promise comes first, and the telling follows. 〜て以来 means "ever since". Penda looked at the top shelf a little too quickly, and so did everybody else.
+&= oops for=2 | 左[ひだり] の 手袋[てぶくろ] | {左+の Left} {手袋 Gloves} | 〜次第 means "as soon as": the promise comes first, and the telling follows. 〜て以来 means "ever since". Penda looked at the top shelf a little too quickly, and so did everybody else.
 ^ 「 〜 次第[しだい] 」 は 「 〜 したら 、 すぐ に 」 、 「 〜 て 以来[いらい] 」 は 「 〜 して から 、 ずっと 」 と いう 意味[いみ] です 。
 [lostoffice wide] A box has come down off the shelf. The floor is covered in knitted things with five fingers, and every one is for the left hand.
 ken 60 sweat
@@ -378,6 +379,10 @@ penda 150 plain front,front hold=n2oldbox,both face=1
 ペン田> 「 二月[にがつ] 九日[ここのか] 。 子供[こども] の 箱[はこ] 。 持[も]ち主[ぬし] 、 名前[なまえ] を 言[い]わず=言う に 帰[かえ]る 」 … 。 | "{二月+九日 February 9}. {子供+の A child's} {箱 box}. {持ち主 Owner} {帰る went home} {言わず+に without saying} (their) {名前 name}"... | off
 * wait 1.4
 ペン田> … 規則[きそく] で は 、 三[さん]か月[げつ] で 、 捨[す]てなければ=捨てる ならなかった=なる 。 | ...{規則+で+は By the rules}, (it) {捨てなければ+ならなかった had to be thrown away} {三か月+で after three months}. | off
+* wait 1
+ペン田> … ほか の 物[もの] は 、 毎年[まいとし] 、 延長[えんちょう] を 申請[しんせい] して=する いる 。 だが 、 中身[なかみ] の 確認[かくにん] が いる 。 | ...(For) {ほか+の the other} {物 things}, (I) {申請+して+いる apply} (for) {延長 extensions} {毎年 every year}. {だが But} (that) {いる#2 requires} {確認 a check} of {中身 the contents}. | off
+* wait .8
+ペン田> … この 箱[はこ] は 、 見[み]て=見る いない=いる 。 | ...(I) {見て+いない haven't looked} (in) {この this} {箱 box}. | off
 * wait 2
 &= next | 忘年会[ぼうねんかい] | {忘年会 The Year-End Party}
 [lostoffice mid] A paper banner hangs on the wall. It says "Year-End Party", and it's February.
@@ -388,7 +393,7 @@ penda 246 proud
 青木> 係長[かかりちょう] 。 今[いま] 、 二月[にがつ] です よ 。 | {係長 Chief}. (It) {です is} {二月 February} {今 now}.
 ペン田> 予約[よやく] が 、 取[と]れなかった=取れる ん だ 。 | (I) {取れなかった couldn't get} {予約 a reservation}.
 ? 青木[あおき] は 、 棚[たな] の 所[ところ] で 何[なに] を 探[さが]して=探す いました=いる か 。 | 十一年前[じゅういちねんまえ] の 二月[にがつ] の 箱[はこ] です 。 | 持[も]ち主[ぬし] の わからない=わかる 傘[かさ] です 。 | ポンコツ の 古[ふる]い 部品[ぶひん] です 。
-= kasa | In the dark, Aoki was reading the dates: "February, eleven years ago..." | What was Aoki looking for on the shelves?
+= tana | In the dark, Aoki was reading the dates: "February, eleven years ago..." | What was Aoki looking for on the shelves?
 ^ 明[あ]かり の 消[き]えた 棚[たな] の 前[まえ] で 、 「 十一年前[じゅういちねんまえ] の 、 二月[にがつ] … 」 と 、 箱[はこ] の 札[ふだ] を 読[よ]んで いました 。
 ? 大神[おおがみ] 部長[ぶちょう] は 、 なぜ 在宅[ざいたく] 勤務[きんむ] に した=する の です か 。 | みんな に 、 休[やす]んで=休む ほしかった から です 。 | 空調[くうちょう] の 工事[こうじ] が 、 あった=ある から です 。 | 家[いえ] の 書斎[しょさい] を 、 見[み]せたかった=見せる から です 。
 = kouji | There was no work on the air conditioning. He wanted them to rest, and then came in himself. | Why did Ōgami make everybody work from home?

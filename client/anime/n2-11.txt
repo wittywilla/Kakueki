@@ -4,10 +4,12 @@
 @ subtitles off
 @ about Express delivery, says Maimai, as always. But two letters have been riding around at the bottom of that bag for eleven years. One of them is the answer Aoki never got. The other one is addressed to Penda.
 @ stamp hexagon single #0B6291 #B3352B | 急行便 | BETTER LATE | letter 41 38 145 turn=-8; letter 58 54 145 turn=6 ink=2
+@ person youngogami hair=side,black skin=2 looks=masculine body=broad top=suit,gray legs=pants,gray shoes=black
 @ cast ペン田 penda C Penda
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
 @ cast 大神 boss U Ōgami
+@ cast 若手[わかて] youngogami - Young Ōgami
 @ cast マイマイ maimai T Maimai
 @ word 二通[につう] | two letters
 @ word 急行便[きゅうこうびん] | express delivery
@@ -40,13 +42,14 @@
 @ word 社内便[しゃないびん] | mail inside a company
 @ word わからず | without knowing
 @ word 上下[じょうげ] | top and bottom, which way up
+@ word 受付日[うけつけび] | the date something was received
 [corridor wide time=night] The corridor outside Lost Property. Maimai is about three meters away, and coming as fast as possible.
 * clock 20:10
 * noise none
 maimai 250 happy
 * sound slide-down
 * wait .6
-マイマイ> 急行便[きゅうこうびん] で ー す=する 。 | {急行便 Express delivery}!
+マイマイ> 急行便[きゅうこうびん] でーす=です 。 | {急行便 Express delivery}!
 * wait .8
 [lostoffice mid time=night] Aoki and Ponkotsu stand facing the doorway. They've been standing there for some time.
 * noise none
@@ -74,7 +77,7 @@ ponkotsu 288 plain
 * clock 21:20
 maimai 190 proud
 * sound slide-down
-マイマイ> もう 、 すぐ で ー す=する 。 | {もう Almost} {すぐ there}!
+マイマイ> もう 、 すぐ でーす=です 。 | {もう Almost} {すぐ there}!
 * sound rimshot
 * wait .8
 * titles
@@ -99,13 +102,13 @@ maimai 250 sad
 ken 92 sad
 青木> … どうして 、 言[い]って=言う くれなかった=くれる ん です か 。 | ...{どうして Why} {言って+くれなかった+ん+です+か didn't} (you) {言って+くれなかった+ん+です+か tell} (us)?
 * wait .8
-マイマイ> 住所[じゅうしょ] の 場所[ばしょ] に 、 行[い]った=行く ん です 。 三[さん]か月[げつ] かけて 。 … でも 、 道[みち] が 、 わからなくて=わかる 。 | (I) {行った+ん+です went} {場所+に to the place} of {住所 the address}. {かけて Taking} {三か月 three months}. ...{でも But} (I) {わからなくて didn't know} {道 the way}.
+マイマイ> 届[とど]け=届ける に 、 出[で]かけた=出かける ん です 。 三[さん]か月[げつ] かけて=かける 。 … でも 、 道[みち] が 、 わからなくて=わかる 。 | (I) {出かけた+ん+です went out} {届け+に to deliver} (it). {かけて Taking} {三か月 three months}. ...{でも But} (I) {わからなくて didn't know} {道 the way}.
 * wait .8
 ken puzzled
 青木> … どこ まで 、 行[い]った=行く ん です か 。 | ...{どこ+まで How far} did (you) {行った+ん+です+か go}?
 マイマイ> … 駅[えき] の 、 反対側[はんたいがわ] です 。 | ...(It) {です was} {反対側 the other side} of {駅 the station}.
 * wait .6
-青木> … 三[さん]か月[げつ] かけて 、 駅[えき] の 反対側[はんたいがわ] まで … 。 | ...{かけて Taking} {三か月 three months} {まで to reach} {反対側 the other side} of {駅 the station}...
+青木> … 三[さん]か月[げつ] かけて=かける 、 駅[えき] の 反対側[はんたいがわ] まで … 。 | ...{かけて Taking} {三か月 three months} {まで to reach} {反対側 the other side} of {駅 the station}...
 マイマイ> 信号[しんごう] が 、 すぐ 、 赤[あか] に なる ん です 。 | {信号 The light} {なる+ん+です turns} {赤 red} {すぐ right away}.
 * sound rimshot
 * wait .8
@@ -113,7 +116,7 @@ maimai cry
 マイマイ> だれ か に 聞[き]けば=聞く よかった=いい の に 、 恥[は]ずかしくて=恥ずかしい 、 聞[き]けません=聞く でした 。 | (I) {聞けば+よかった should have asked} {だれ+か someone}, {の+に but} (I was) {恥ずかしくて embarrassed} and {聞けません+でした couldn't ask}.
 * wait 1.2
 * camera in to=maimai zoom=1.4 in=1
-?> マイマイ | 急行便[きゅうこうびん] な のに 、 十一年[じゅういちねん] も … 。 怒[おこ]って=怒る いますか 。 | {なのに Even though} (it's) {急行便 express delivery}, {十一年+も eleven whole years}... Are (you) {怒って+いますか angry}? | 青木
+?> マイマイ | 急行便[きゅうこうびん] な のに 、 十一年[じゅういちねん] も … 。 怒[おこ]って=怒る います=いる か 。 | {のに Even though} (it's) {急行便 express delivery}, {十一年+も eleven whole years}... Are (you) {怒って+います+か angry}? | 青木
 - right | 怒[おこ]る どころ じゃ ない=ある です 。 今[いま] 、 届[とど]いた=届く ん です から 。 | (This) {です is} {どころ+じゃ+ない no time} (to be) {怒る angry}. {から After all}, (it) {今 just now} {届いた+ん arrived}.
 - near | 怒[おこ]らず=怒る に は いられない=いる です 。 今[いま] 、 届[とど]いた=届く ん です から 。 | (I) {怒らず+に+は+いられない can't help getting angry}. {から After all}, (it) {今 just now} {届いた+ん arrived}. | … です よ ね 。 … 殻[から] に 、 入[はい]って=入る います=いる 。 | ...(Of course) (you) {です are}. ...(I'll be) {入って+います inside} (my) {殻 shell}.
 - wrong | 次[つぎ] から は 、 地図[ちず] を 持[も]って=持つ いって=行く ください=下さる 。 | {から From} {次 next time}, {ください please} {持って+いって take} {地図 a map}. | … 持[も]って=持つ いました=いる 。 逆[さか]さま でした 。 | ...(I) {持って+いました had} (one). (It) {でした was} {逆さま upside down}.
@@ -127,7 +130,7 @@ maimai cry
 + n2toaoki 170 100 160
 * wait 1
 * mark box
-ペン田> 「 箱[はこ] は 、 あります=ある 。 いつまで も 、 預[あず]かって います=いる 。 」 | "{あります There is} {箱 the box}. (We) are {預かって+います keeping} (it) {いつまで+も for as long as it takes}." | off
+ペン田> 「 箱[はこ] は 、 あります=ある 。 いつまで も 、 預[あず]かって=預かる います=いる 。 」 | "{あります There is} {箱 the box}. (We) are {預かって+います keeping} (it) {いつまで+も for as long as it takes}." | off
 * wait 1.6
 ペン田> 「 急[いそ]がず=急ぐ に 、 取[と]り=取る に 来[き]て=来る ください=下さる 。 傘[かさ] は 、 返[かえ]さなくて=返す 、 いい です 。 」 | "{ください Please} {取り+に+来て come and get} (it) {急がず+に without hurrying}. (You) {返さなくて+いい+です don't have to return} {傘 the umbrella}." | off
 * wait 2
@@ -136,12 +139,12 @@ maimai cry
 ken 92 cry hold=paper,both
 penda 250 sweat
 * wait 1
-青木> … 三[さん]か月[げつ] の 規則[きそく] 、 なのに 、 「 いつまで も 」 って 、 書[か]いた=書く ん です か 。 | ...(It was) {規則 a rule} of {三か月 three months}, {なのに and yet} (you) {書いた+ん+です+か wrote} "{いつまで+も for as long as it takes}"?
+青木> … 規則[きそく] で は 三[さん]か月[げつ] な のに 、 「 いつまで も 」 って 、 書[か]いた=書く ん です か 。 | ...{のに Even though} (it's) {三か月 three months} {規則+で+は by the rules}, (you) {書いた+ん+です+か wrote} "{いつまで+も for as long as it takes}"?
 * wait .8
 penda plain
 ペン田> … 書[か]いた=書く 以上[いじょう] 、 捨[す]てる わけ に は いかない=いく だろう 。 | ...{以上 Now that} (I'd) {書いた written} (it), (I) {わけ+に+は+いかない couldn't very well} {捨てる throw} (it) {捨てる away}, {だろう could I}?
 * wait .8
-青木> … 箱[はこ] を 、 一段[いちだん] ずつ 上[うえ] へ 隠[かく]して=隠す いた=いる の は … 。 | ...(So) {の+は the reason} (you) {隠して+いた were hiding} {箱 the box} {上+へ higher}, {一段+ずつ one shelf at a time}...
+青木> … 箱[はこ] を 、 毎年[まいとし] 、 一段[いちだん] ずつ 上[うえ] の 棚[たな] に 移[うつ]して=移す いた=いる の は … 。 | ...(So) {の+は the reason} (you) {移して+いた were moving} {箱 the box} {上+の+棚+に to a higher shelf}, {一段+ずつ one at a time}, {毎年 every year}...
 ペン田> … 約束[やくそく] だった から な 。 | ...{から Because} (it) {だった was} {約束 a promise}.
 * wait 1
 ken plain
@@ -179,12 +182,12 @@ penda shock
 ponkotsu 92 puzzled
 penda 250 plain hold=paper,both
 * sound robot-beep
-ポンコツ3号> ピッ 。 差出人[さしだしにん] の 名前[なまえ] が 、 ありません=ある 。 受付[うけつけ] 日[ひ] は 、 二月[にがつ] 十日[とおか] 。 … 十一年前[じゅういちねんまえ] です 。 | {ピッ Beep}. {ありません There is no} {差出人+の sender's} {名前 name}. {受付 Received} {日 date}: {二月+十日 February 10}. ...(It) {です is} {十一年前 eleven years ago}.
+ポンコツ3号> ピッ 。 差出人[さしだしにん] の 名前[なまえ] が 、 ありません=ある 。 受付日[うけつけび] は 、 二月[にがつ] 十日[とおか] 。 … 十一年前[じゅういちねんまえ] です 。 | {ピッ Beep}. {ありません There is no} {差出人+の sender's} {名前 name}. {受付日 Received date}: {二月+十日 February 10}. ...(It) {です is} {十一年前 eleven years ago}.
 * wait .8
 ペン田> … 手紙[てがみ] を なくした=なくす 、 次[つぎ]の日[ひ] だ 。 | ...(It) {だ is} {次の日 the day after} (I) {なくした lost} {手紙 the letter}.
 * wait 1
 ponkotsu plain
-ポンコツ3号> 筆跡[ひっせき] を 、 照合[しょうごう] しますか=する 。 | Shall (I) {照合+しますか cross-check} {筆跡 the handwriting}?
+ポンコツ3号> 筆跡[ひっせき] を 、 照合[しょうごう] します=する か 。 | Shall (I) {照合+します+か cross-check} {筆跡 the handwriting}?
 * wait 1
 ペン田> … いや 。 もう 、 知[し]って=知る いる 。 | ...{いや No}. (I) {もう already} {知って+いる know}.
 * wait 1.2
@@ -194,9 +197,9 @@ ponkotsu plain
 + n2tomorrow 170 100 156
 * wait 1.2
 * mark note
-大神> 明日[あした] の 朝[あさ] 、 返[かえ]したい=返す もの が あります=ある 。 | "{明日+の Tomorrow} {朝 morning}, {あります there is} {もの something} (I) {返したい want to return}." | write
+大神> 明日[あした] の 朝[あさ] 、 お返[かえ]し=返す したい=する もの が あります=ある 。 | "{明日+の Tomorrow} {朝 morning}, {あります there is} {もの something} (I) {お返し+したい want to return}." | write
 * wait .8
-大神> 七時[しちじ] に 、 会社[かいしゃ] の 裏[うら] の 公園[こうえん] で 、 待[ま]って=待つ います=いる 。 | "(I) will be {待って+います waiting} {七時+に at seven}, {公園+で in the park} {裏+の behind} {会社 the company}." | write
+大神> 七時[しちじ] に 、 会社[かいしゃ] の 裏[うら] の 公園[こうえん] で 、 お待[ま]ち=待つ して=する います=いる 。 | "(I) will be {お待ち+して+います waiting} {七時+に at seven}, {公園+で in the park} {裏+の behind} {会社 the company}." | write
 * wait 2.4
 [lostoffice mid time=night] Nobody says anything. Only the second hand moves.
 * noise none
@@ -224,22 +227,22 @@ ken cry
 [park wide time=dawn cut=fade] Eleven years ago, seven in the morning. Ōgami stands in the park behind the office, with something white in his hand.
 * clock 7:00
 * noise birds
-boss 130 plain hold=letter,r
+youngogami 130 plain hold=letter,r
 * sound clock-tick
 * wait 1.6
-大神> … 。 | ... | whisper
+大神> … 。 | ... | off
 * wait .6
-[park wide cut=fade] Ten past nine. He's still there. Footsteps go by, and none of them stop.
+[park wide cut=fade] Ten past nine. He's still there. Once in a while there are footsteps, and none of them stop.
 * clock 9:10
 * noise birds
-boss 130 sad hold=letter,r
+youngogami 130 sad hold=letter,r
 * sound footsteps
 * wait 1.6
-大神> … 来[こ]ない=来る か 。 … 当然[とうぜん] だ な 。 | ...(They're) {来ない not coming}, {か huh}? ...(It) {だ is} {当然 only natural}. | whisper
+大神> … 来[こ]ない=来る か 。 … 当然[とうぜん] だ な 。 | ...(They're) {来ない not coming}, {か huh}? ...(It) {だ is} {当然 only natural}. | off
 * wait 1
-大神> … 会[あ]い=会う に 行[い]けば=行く 、 いい だけ な の に な 。 | ...{だけ All} (I have to do) is {行けば go} {会い+に to see} (them), {の+に and yet}... | whisper
+大神> … 会[あ]い=会う に 行[い]けば=行く 、 いい だけ な の に な 。 | ...{だけ All} (I have to do) is {行けば go} {会い+に to see} (them), {の+に and yet}... | off
 * wait 1
-boss offR by=walk
+youngogami offR by=walk
 * sound footsteps
 * wait 1.6
 % どちら も 、 待[ま]って=待つ いた=いる | {どちら+も Both} {待って+いた Were Waiting}
@@ -267,14 +270,14 @@ penda 250 plain
 - near | やめない=やめる こと は ない=ある 。 遅[おく]れて=遅れる も 、 君[きみ] は 、 届[とど]けた=届ける 。 | (You) {やめない+こと+は+ない might just quit}. {も Even if} (it was) {遅れて late}, {君 you} {届けた delivered} (it). | … どっち です か … ？ | ...{どっち Which} {です is} (it)...?
 - wrong | 急行便[きゅうこうびん] と いう 名前[なまえ] を 、 やめよう=やめる 。 | {やめよう Let's stop} (using) {名前 the name} "{急行便 express delivery}". | … それ だけ は 、 いや です 。 | ...{それ+だけ+は Anything but that}. (I) {いや+です don't want} (that).
 &= before
-[lostoffice mid time=night] Aoki and Penda, last night, staring at each other.
+[lostoffice mid time=night] Earlier the same night. Aoki and Penda, staring at each other.
 * noise none
 ken 92 shock
 penda 250 shock
-ペン田> 返事[へんじ] は 、 その 日[ひ] の うち=うつ に 、 社内便[しゃないびん] で 、 出[だ]した=出す 。 | (I) {出した sent} {返事 the reply} {その+日+の+うち+に that same day}, {社内便+で by internal mail}.
+ペン田> 返事[へんじ] は 、 その 日[ひ] の うち に 、 社内便[しゃないびん] で 、 出[だ]した=出す 。 | (I) {出した sent} {返事 the reply} {その+日+の+うち+に that same day}, {社内便+で by internal mail}.
 青木> … 社内便[しゃないびん] って … 。 | ...{社内便 Internal mail}...?
 * wait .6
-マイマイ> 急行便[きゅうこうびん] で ー す=する … 。 | {急行便 Express delivery}... | off
+マイマイ> 急行便[きゅうこうびん] でーす=です … 。 | {急行便 Express delivery}... | off
 * wait .8
 &= good | 急行[きゅうこう] | {急行 Express} | 〜ことはない after a verb means "there's no need to". 〜ないことはない is a double negative: "it isn't that I won't", so "I might". Two nots make a maybe.
 ^ 「 〜 こと は ない 」 は 「 する 必要[ひつよう] は ない 」 、 「 〜 ない こと は ない 」 は 「 する 可能性[かのうせい] も ある 」 と いう 意味[いみ] です 。
@@ -285,7 +288,7 @@ penda 250 happy
 マイマイ> … では 、 お返事[へんじ] 、 お預[あず]かり=預かる します=する 。 急行[きゅうこう] で ！ | ...{では Then} (I'll) {お預かり+します take charge of} {お返事 the reply}. {急行+で By express}!
 * wait .6
 ペン田> … いや 、 これ は 、 歩[ある]いて=歩く 行[い]く 。 | ...{いや No}. (I'll) {歩いて walk} {行く over} (with) {これ this one}.
-&= oops | 地図[ちず] の 上下[じょうげ] | {地図+の The Map's} {上下 Top and Bottom} | 〜ことはない after a verb means "there's no need to". 〜ないことはない is a double negative: "it isn't that I won't", so "I might". Maimai took it as a maybe, and then went out to practice.
+&= oops for=2 | 地図[ちず] の 上下[じょうげ] | {地図+の The Map's} {上下 Top and Bottom} | 〜ことはない after a verb means "there's no need to". 〜ないことはない is a double negative: "it isn't that I won't", so "I might". Maimai took it as a maybe, and then went out to practice.
 ^ 「 〜 こと は ない 」 は 「 する 必要[ひつよう] は ない 」 、 「 〜 ない こと は ない 」 は 「 する 可能性[かのうせい] も ある 」 と いう 意味[いみ] です 。
 [corridor mid time=night] Aoki is teaching Maimai how to hold a map. Maimai looks at it with one eye, and at the corridor with the other.
 maimai 92 puzzled
@@ -318,13 +321,14 @@ ken sweat
 * noise none
 + n2doornote 170 92 150
 * wait 1
-ペン田> … 自分[じぶん] で 、 貼[は]って=貼る きた 。 | ...(I) {貼って+きた went and stuck} (it) {貼って+きた up} {自分+で myself}. | off
+ペン田> … 部長[ぶちょう] の 部屋[へや] の ドア に 、 自分[じぶん] で 、 貼[は]って=貼る きた=くる 。 | ...(I) {貼って+きた went and stuck} (it) {ドア+に on the door} of {部長+の the Manager's} {部屋 room} {自分+で myself}. | off
 * sound rimshot
 * wait 1.6
-[corridor wide time=night cut=fade] Later still. Ōgami has found the note, with his glasses on his nose for once. He reads the note twice.
+[tone wide time=night cut=fade] Later still. Ōgami has found the note on his own door, with his glasses on his nose for once. He reads the note twice.
 * clock 23:58
 * noise none
-boss 120 shock
++ n2bosshall 170 100 340 back
+boss 92 shock face=1
 * wait 1.6
 boss sad
 大神> … 七時[しちじ] 、 か 。 | ...{七時 Seven o'clock}, {か huh}? | whisper
@@ -335,15 +339,15 @@ boss sad
 * noise birds
 boss 110 sad specs=up
 penda 250 plain hip,hip
-大神> … 返[かえ]したい=返す もの が 、 ある 。 | ...{ある There is} {もの something} (I) {返したい want to return}.
+大神> … 寒[さむ]い な 。 | ...(It's) {寒い cold}, {な isn't it}?
 ? マイマイ は 、 なぜ 青木[あおき] へ の 手紙[てがみ] を 届[とど]けられなかった=届ける の です か 。 | 道[みち] が わからず=わかる 、 人[ひと] に も 聞[き]けなかった=聞く から です 。 | 手紙[てがみ] を 、 途中[とちゅう] で なくした=なくす から です 。 | 青木[あおき] が 、 受[う]け取[と]らなかった=受け取る から です 。
 = two | Maimai spent three months looking, and was too embarrassed to ask the way. | Why couldn't Maimai deliver the letter to Aoki?
 ^ 三[さん]か月[げつ] かけて 探[さが]しました が 、 恥[は]ずかしくて 、 だれ に も 道[みち] を 聞[き]けません でした 。
 ? 十一年前[じゅういちねんまえ] の 朝[あさ] に ついて=つく 、 正[ただ]しい の は どれ です か 。 | 一人[ひとり] は 待[ま]って=待つ いて=いる 、 もう 一人[ひとり] は 知[し]らなかった=知る 。 | 二人[ふたり] とも 、 約束[やくそく] の 時間[じかん] を 間違[まちが]えた=間違える 。 | ペン田[だ] が 、 わざと 行[い]かなかった=行く 。
 = note | The note said seven o'clock. It was still in Maimai's bag at seven o'clock. | Which is true about that morning eleven years ago?
 ^ 手紙[てがみ] を 書[か]いた 人[ひと] は 、 二時間[にじかん] 以上[いじょう] 待[ま]ちました が 、 ペン田[だ] に は その 手紙[てがみ] が 届[とど]いて いません でした 。
-? ペン田[だ] は 、 部長[ぶちょう] へ の 案内[あんない] を 、 どう やって=やる 渡[わた]しました=渡す か 。 | 部長[ぶちょう] の 部屋[へや] の ドア に 、 自分[じぶん] で 貼[は]りました=貼る 。 | 社内便[しゃないびん] で 、 送[おく]りました=送る 。 | 青木[あおき] に 、 届[とど]けて=届ける もらいました=もらう 。
-= tape | This time Penda took no chances. | How did Penda get the note to Ōgami?
+? ペン田[だ] は 、 部長[ぶちょう] へ の 案内[あんない] を 、 どう やって=やる 知[し]らせました=知らせる か 。 | 部長[ぶちょう] の 部屋[へや] の ドア に 、 自分[じぶん] で 貼[は]りました=貼る 。 | 社内便[しゃないびん] で 、 送[おく]りました=送る 。 | 青木[あおき] に 、 届[とど]けて=届ける もらいました=もらう 。
+= tape | This time Penda took no chances. | How did Penda let Ōgami know?
 ^ 社内便[しゃないびん] に 頼[たの]まず 、 自分[じぶん] で ドア に 貼[は]って きました 。
 ~ 差出人 is the sender of a letter and 宛名 is the name it's addressed to. An envelope with no 差出人 can't be sent back, so it just keeps traveling.
 ^ 手紙[てがみ] に は 、 受[う]け取[と]る 人[ひと] の 名前[なまえ] だけ で なく 、 自分[じぶん] の 名前[なまえ] も 書[か]く の が 普通[ふつう] です 。

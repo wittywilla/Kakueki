@@ -4,6 +4,7 @@
 @ subtitles off
 @ about Aoki asked to be sent to Lost Property, and nobody has ever asked why. Now there's a box on the desk that should have been thrown away eleven years ago, and a robot that needs to see some proof of identity.
 @ stamp square double #B3352B #2B3A67 | 返却済 | RETURNED AT LAST | box 50 54 155; letter 50 32 100 ink=2
+@ person youngaoki hair=short,dark skin=5 looks=either age=child top=tee,green legs=pants,purple shoes=brown
 @ cast ペン田 penda C Penda
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
@@ -53,13 +54,13 @@ penda 266 plain hip,hip
 青木> … 小学生[しょうがくせい] の 時[とき] 、 引[ひ]っ越[こ]し=引っ越す を した=する ん です 。 | ...(It) {です was} {時 when} (I was) {小学生+の in elementary school}. (I) {引っ越し+を+した moved}.
 ペン田> … うむ 。 | ...{うむ Mm}.
 * wait .6
-青木> その 日[ひ] 、 電車[でんしゃ] に 、 箱[はこ] を 忘[わす]れました=忘れる 。 クラス の みんな が 、 手紙[てがみ] を 書[か]いて=書く くれた=くれる 箱[はこ] です 。 | {その That} {日 day}, (I) {忘れました forgot} {箱 a box} {電車+に on the train}. (It) {です was} {箱#2 a box} of {手紙 letters} that {みんな everyone} {クラス+の in} (my) {クラス+の class} {書いて+くれた wrote} (me).
+青木> その 日[ひ] 、 電車[でんしゃ] に 、 箱[はこ] を 忘[わす]れました=忘れる 。 クラス の みんな が 書[か]いて=書く くれた=くれる 手紙[てがみ] の 入[はい]った=入る 箱[はこ] です 。 | {その That} {日 day}, (I) {忘れました forgot} {箱 a box} {電車+に on the train}. (It) {です was} {箱#2 a box} {入った holding} {手紙 letters} {みんな everyone} {クラス+の in} (my) {クラス+の class} {書いて+くれた wrote} (me).
 * wait 1
 [station wide time=night weather=rain cut=fade] Eleven years ago, at night. A child is crying on the platform, and Penda is holding out an umbrella.
 * noise rain
-kid 96 cry k=.84 g=190
+youngaoki 96 cry hat=kidcap k=.84 g=190
 penda 226 puzzled hold,down hold=n2newopen,l k=.84 g=190
-青木> 窓口[まどぐち] の 前[まえ] で 、 泣[な]いて=泣く しまって=仕舞う 。 名前[なまえ] も 、 言[い]えなくて=言う 。 | {の+前+で In front of} {窓口 the window}, (I) {泣いて+しまって ended up crying}. (I) {言えなくて couldn't say} (my) {名前 name} {も either}. | off
+青木> ホーム で 、 泣[な]いて=泣く しまって=しまう 。 名前[なまえ] も 、 言[い]えなくて=言う 。 | {ホーム+で On the platform}, (I) {泣いて+しまって ended up crying}. (I) {言えなくて couldn't say} (my) {名前 name} {も either}. | off
 * wait 1
 青木> そう したら=する 、 ペンギン の 駅員[えきいん] さん が 、 傘[かさ] を 貸[か]して=貸す くれました=くれる 。 | {そう+したら Then} {ペンギン+の a penguin} {駅員 station attendant} {貸して+くれました lent} (me) {傘 an umbrella}. | off
 * wait 1.4
@@ -78,6 +79,7 @@ ken happy
 * noise none
 penda 246 sad hold=teabowl,both
 ken 92 plain
+* mark silent
 ペン田> 異動[いどう] の 希望[きぼう] に 、 「 遺失物係[いしつぶつがかり] 」 と 書[か]いた=書く の も … 。 | And {書いた writing} "{遺失物係 Lost Property}" as (your) {希望 preference} for {異動 a transfer}... (that) {も too}...
 * wait .5
 青木> 入社[にゅうしゃ] して=する 、 三年[さんねん] 、 毎年[まいとし] 書[か]きました=書く 。 | (For) {三年 three years} (after I) {入社+して joined the company}, (I) {書きました wrote} (it) {毎年 every year}.
@@ -90,11 +92,11 @@ ken sweat
 * sound rimshot
 * wait 1
 * camera in to=penda zoom=1.4 in=.8
-* mark silent
+* wait .1
 ?> ペン田 | なぜ 、 今[いま] まで 、 だまって=だまる いた=いる 。 | {なぜ Why} did (you) {だまって+いた keep quiet} {今+まで until now}? | 青木
 - right | 言[い]おう=言う に も 、 言[い]えなかった=言う ん です 。 係長[かかりちょう] が 、 毎晩[まいばん] 、 待[ま]って=待つ いた=いる から 。 | {言おう+に+も Even when} (I) {言おう+に+も tried to say} (it), (I) {言えなかった+ん+です couldn't}. {から Because} {係長 you}, (Chief), were {待って+いた waiting} {毎晩 every night}.
-- near | 言[い]おう=言う と も しなかった ん です 。 係長[かかりちょう] が 、 毎晩[まいばん] 、 待[ま]って=待つ いた=いる から 。 | (I) {言おう+と+も+しなかった+ん+です didn't even try to say} (it). {から Because} {係長 you}, (Chief), were {待って+いた waiting} {毎晩 every night}. | … 正直[しょうじき] だ な 。 少[すこ]し 、 傷[きず]ついた=傷つく ぞ 。 | ...(You) {だ are} {正直 honest}, {な aren't you}? (I'm) {傷ついた hurt}, {少し a little}.
-- wrong | 係長[かかりちょう] こそ 、 箱[はこ] の こと 、 だまって=だまる いました=いる よ ね 。 | {係長+こそ You}, (Chief), {だまって+いました kept quiet} {こと about} {箱 the box}, {よ+ね didn't you}? | … 箱[はこ] ？ 何[なん] の 箱[はこ] だ 。 … 知[し]らん=知る 。 | ...{箱 Box}? {何+の What} {箱#2 box} {だ is} (it)? ...(I) {知らん don't know}.
+- near | 言[い]おう=言う と も しなかった=する ん です 。 係長[かかりちょう] が 、 毎晩[まいばん] 、 待[ま]って=待つ いた=いる から 。 | (I) {言おう+と+も+しなかった+ん+です didn't even try to say} (it). {から Because} {係長 you}, (Chief), were {待って+いた waiting} {毎晩 every night}. | … 正直[しょうじき] だ な 。 少[すこ]し 、 傷[きず]ついた=傷つく ぞ 。 | ...(You) {だ are} {正直 honest}, {な aren't you}? (I'm) {傷ついた hurt}, {少し a little}.
+- wrong | 係長[かかりちょう] こそ 、 いつも 、 何[なに] も 話[はな]して=話す くれません=くれる よ ね 。 | {係長+こそ You}, (Chief), {いつも always} {話して+くれません tell} (me) {何+も nothing}, {よ+ね don't you}? | … 聞[き]かれて=聞く いない=いる から だ 。 | ...(It) {だ is} {から because} (I) {聞かれて+いない haven't been asked}.
 [lostoffice wide time=night] Penda gets up without a word, and walks over to the shelves.
 ken 290 puzzled
 penda 190 plain hip,hip
@@ -104,7 +106,7 @@ penda 90 plain hip,hip face=-1 by=walk
 * wait 1.2
 [lostoffice mid time=night] When Penda turns around, they're holding an old box, tied with red string.
 * noise none
-penda 246 plain hold=n2oldbox,both
+penda 246 plain front,front hold=n2oldbox,both
 ken 92 shock
 * sound heartbeat
 * wait 1.6
@@ -132,7 +134,7 @@ ken puzzled
 ポンコツ3号> 記録[きろく] で は 、 持[も]ち主[ぬし] の 身長[しんちょう] は 、 百三十[ひゃくさんじゅう] センチ です 。 | {記録+で+は By the record}, {持ち主+の the owner's} {身長 height} {です is} {百三十+センチ 130 centimeters}.
 * sound rimshot
 * wait .5
-青木> … 伸[の]びた ん だ よ 。 | ...(I) {伸びた grew}.
+青木> … 伸[の]びた=伸びる ん だ よ 。 | ...(I) {伸びた grew}.
 * wait .5
 penda puzzled
 ペン田> ポンコツ 。 十一年[じゅういちねん] で 、 人間[にんげん] は 伸[の]びる 。 | {ポンコツ Ponkotsu}. {十一年+で In eleven years}, {人間 humans} {伸びる grow}.
@@ -192,7 +194,7 @@ penda 250 plain
 + n2kidone 170 100 150
 * wait .8
 * mark reply
-青木> 「 新[あたら]しい 学校[がっこう] で も 、 がんばって=頑張る 。 返事[へんじ] 、 待[ま]って=待つ います=いる 」 … 。 | "{がんばって Do your best} {学校+で at} (your) {新しい new} {学校 school} {も too}. (I) am {待って+います waiting} (for) {返事 a reply}"... | off
+青木> 「 新[あたら]しい 学校[がっこう] で も 、 がんばって=頑張る 。 返事[へんじ] 、 待[ま]ってる=待つ ね 」 … 。 | "{がんばって Do your best} {学校+で at} (your) {新しい new} {学校 school} {も too}. (I'm) {待ってる+ね waiting} (for) {返事 a reply}"... | off
 * wait 2
 [lostoffice mid] Aoki holds the letter very carefully by its edges.
 * noise none
@@ -200,10 +202,10 @@ ken 92 cry hold=paper,both
 penda 250 sad
 青木> … みんな 、 返事[へんじ] を 、 待[ま]って=待つ いた=いる ん です ね 。 | ...{みんな Everyone} {待って+いた was waiting} (for) {返事 a reply}, {ね weren't they}?
 * wait 1
-青木> 私[わたし] 、 住所[じゅうしょ] も 、 全部[ぜんぶ] この 箱[はこ] に 入[い]れて=入れる いて=いる … 。 出[だ]せなかった=出る ん です 。 | {私 I} had {入れて+いて put} {住所 the addresses} {も too}, {全部 all} (of them), {この+箱+に in this box}... (I) {出せなかった+ん+です couldn't send} (one).
+青木> 私[わたし] 、 住所[じゅうしょ] も 、 全部[ぜんぶ] この 箱[はこ] に 入[い]れて=入れる いて=いる … 。 出[だ]せなかった=出す ん です 。 | {私 I} had {入れて+いて put} {住所 the addresses} {も too}, {全部 all} (of them), {この+箱+に in this box}... (I) {出せなかった+ん+です couldn't send} (one).
 * wait 1.6
 penda plain
-ペン田> … 返事[へんじ] と いう の は 、 遅[おく]れて=遅れる も 、 届[とど]けば=届ける いい 。 | ...{返事 A reply} is {いい fine} {も even if} (it's) {遅れて late}, {届けば as long as} (it) {届けば arrives}.
+ペン田> … 返事[へんじ] と いう の は 、 遅[おく]れて=遅れる も 、 届[とど]けば=届く いい 。 | ...{返事 A reply} is {いい fine} {も even if} (it's) {遅れて late}, {届けば as long as} (it) {届けば arrives}.
 * wait 1
 ken plain
 青木> … 二年[にねん] で も ？ | ...{も Even} {二年 two years}?
@@ -232,7 +234,7 @@ ponkotsu 172 happy
 * noise none
 + n2kidthree 170 100 150
 * wait .8
-青木> 「 新[あたら]しい 町[まち] に は 、 ペンギン が いますか 」 。 | "{いますか Are there} {ペンギン penguins} {町+に+は in} (your) {新しい new} {町 town}?" | off
+青木> 「 新[あたら]しい 町[まち] に は 、 ペンギン が います=いる か 」 。 | "{います+か Are there} {ペンギン penguins} {町+に+は in} (your) {新しい new} {町 town}?" | off
 * wait 1.2
 [lostoffice mid] Aoki looks up from the letter, at Penda. Penda straightens their tie.
 * noise office
@@ -264,7 +266,7 @@ penda puzzled
 * sound rimshot
 * wait 1
 boss sad
-大神> … ペン田[だ] 。 十一年[じゅういちねん] 遅[おく]れた=遅れる 返事[へんじ] でも 、 届[とど]けば=届ける 、 いい の か 。 | ...{ペン田 Penda}. Is {返事 a reply} {いい fine} {でも even if} (it's) {十一年 eleven years} {遅れた late}, {届けば as long as} (it) {届けば arrives}?
+大神> … ペン田[だ] 。 十一年[じゅういちねん] 遅[おく]れた=遅れる 返事[へんじ] でも 、 届[とど]けば=届く 、 いい の か 。 | ...{ペン田 Penda}. Is {返事 a reply} {いい fine} {でも even if} (it's) {十一年 eleven years} {遅れた late}, {届けば as long as} (it) {届けば arrives}?
 * wait 1.4
 penda plain
 ペン田> … 待[ま]って=待つ いる 人[ひと] が 、 いれば=いる 。 | ...{いれば If there is} {人 somebody} {待って+いる waiting}.
@@ -304,7 +306,7 @@ ken 92 happy
 ペン田> … 残業[ざんぎょう] に なる ぞ 。 | ...(It'll) {なる become} {残業 overtime}.
 * wait .6
 青木> 知[し]って=知る ます 。 | (I) {知って+ます know}.
-&= oops | 異動届[いどうとどけ] | {異動届 The Transfer Form} | 〜からこそ means "precisely because": finding it is the reason to stay. 〜以上 means "now that", and what follows is something you feel you have to do. Luckily, somebody had already filed the form.
+&= oops for=2 | 異動届[いどうとどけ] | {異動届 The Transfer Form} | 〜からこそ means "precisely because": finding it is the reason to stay. 〜以上 means "now that", and what follows is something you feel you have to do. Luckily, somebody had already filed the form.
 ^ 「 〜 から こそ 」 は 理由[りゆう] を 強[つよ]く 言[い]う 言[い]い方[かた] 、 「 〜 以上[いじょう] 」 は 「 〜 した の だ から 、 当然[とうぜん] 」 と いう 意味[いみ] です 。
 [lostoffice mid time=evening] Ponkotsu has a corner of paper sticking out of its mouth. It's chewing.
 ponkotsu 92 eat
@@ -344,13 +346,13 @@ penda 170 shock
 ken 92 shock
 penda 250 shock
 * wait .8
-ペン田> その 日[ひ] の うち=うつ に 、 社内便[しゃないびん] で 、 出[だ]した=出す 。 | (I) {出した sent} (it) {その+日+の+うち+に that same day}, {社内便+で by internal mail}.
+ペン田> その 日[ひ] の うち に 、 社内便[しゃないびん] で 、 出[だ]した=出す 。 | (I) {出した sent} (it) {その+日+の+うち+に that same day}, {社内便+で by internal mail}.
 * wait 1.2
 青木> … 社内便[しゃないびん] って … 。 | ...{社内便 Internal mail}...?
 * wait 1
 * sound slide-down
 * wait .6
-マイマイ> 急行便[きゅうこうびん] で ー す=する … 。 | {急行便 Express delivery}... | off
+マイマイ> 急行便[きゅうこうびん] でーす=です … 。 | {急行便 Express delivery}... | off
 * wait 2
 &= next | マイマイ の 二通[につう] の 手紙[てがみ] | {マイマイ+の Maimai's} {二通+の Two} {手紙 Letters}
 [corridor mid] Maimai stands in the middle of the corridor, and for once isn't moving forward at all.
@@ -363,8 +365,10 @@ maimai 170 sad
 ? ポンコツ は 、 何[なに] を 見[み]て=見る 、 青木[あおき] を 持[も]ち主[ぬし] だ と 認[みと]めました=認める か 。 | 昔[むかし] の 紙[かみ] と 申請書[しんせいしょ] の 、 字[じ] の 形[かたち] です 。 | 青木[あおき] の 身長[しんちょう] です 。 | 青木[あおき] の 泣[な]き顔[がお] です 。
 = same | Aoki had grown, and wouldn't cry. But the さ hadn't changed. | How did Ponkotsu decide that Aoki was the owner?
 ^ 身長[しんちょう] も 表情[ひょうじょう] も 昔[むかし] と 違[ちが]いました が 、 「 さ 」 の 書[か]き方[かた] だけ は 、 変[か]わって いません でした 。
-? 子供[こども] の ころ の 青木[あおき] の 手紙[てがみ] に 、 返事[へんじ] が 来[こ]なかった=来る の は 、 なぜ だ と 考[かんが]えられます=考える か 。 | ペン田[だ] は 書[か]いた=書く が 、 まだ 届[とど]けられて=届ける いない=いる から です 。 | ペン田[だ] が 、 返事[へんじ] を 書[か]く の を 忘[わす]れた=忘れる から です 。 | 青木[あおき] が 、 住所[じゅうしょ] を 書[か]かなかった=書く から です 。
+? 子供[こども] の ころ の 青木[あおき] の 手紙[てがみ] に 、 返事[へんじ] が 来[こ]なかった=来る の は 、 なぜ だ と 考[かんが]えられます=考える か 。 | ペン田[だ] は 書[か]いた=書く が 、 まだ 届[とど]けられて=届ける いない=いる から です 。 | ペン田[だ] が 、 返事[へんじ] を 書[か]く の を 忘[わす]れた=忘れる から です 。 | ペン田[だ] が 、 箱[はこ] を 捨[す]てて=捨てる しまった=しまう から です 。
 = sent | Penda sent it "by internal mail". We know who carries that. | Why, most likely, did Aoki never get an answer as a child?
 ^ ペン田[だ] は その 日[ひ] の うち に 返事[へんじ] を 書[か]いて 、 社内便[しゃないびん] で 出[だ]しました 。 社内便[しゃないびん] は 、 マイマイ の 担当[たんとう] です 。
 ~ 〜っぱなし says something was left as it was when it should have been dealt with: 借りっぱなし, "borrowed and never returned". You'll hear 開けっぱなし and つけっぱなし at home.
 ^ 「 借[か]りっぱなし 」 は 、 「 借[か]りた まま 、 返[かえ]して いない 」 と いう こと です 。
+~ 〜ようにも〜ない means "I'd like to, but I can't". 〜ようともしない means "doesn't even try". Aoki tried every night.
+^ 「 言[い]おう に も 言[い]えない 」 は 「 言[い]いたい が 、 言[い]えない 」 、 「 言[い]おう と も しない 」 は 「 言[い]う 気持[きも]ち が ない 」 と いう 意味[いみ] です 。

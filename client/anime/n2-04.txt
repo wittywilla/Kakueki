@@ -297,7 +297,7 @@ penda proud
 ペン田> 残業[ざんぎょう] に なる ぞ 。 | (It'll) {なる become} {残業 overtime}.
 ken laugh
 青木> 知[し]って=知る ます 。 | (I) {知って+ます know}.
-&= oops | 引[ひ]っ越[こ]し=引っ越す 先[さき] | {引っ越し+先 A Place to Move To} | 〜ないことには means nothing can happen until this does. 〜までもなく means there's no need to. Penda heard "leave them behind" and started making other plans.
+&= oops for=2 | 引[ひ]っ越[こ]し=引っ越す 先[さき] | {引っ越し+先 A Place to Move To} | 〜ないことには means nothing can happen until this does. 〜までもなく means there's no need to. Penda heard "leave them behind" and started making other plans.
 ^ 「 〜 ない こと に は 」 は 「 まず それ を しなければ 、 始[はじ]まらない 」 、 「 〜 まで も なく 」 は 「 する 必要[ひつよう] が ない 」 と いう 意味[いみ] です 。
 [lostoffice wide time=evening] Penda is trying to carry every umbrella home at once. Two of them have opened.
 penda 150 sweat front,front hold=n2umbrellas,both
