@@ -30,3 +30,14 @@ N2, step 9. **This page gives away the ending.** The rules are in [ANIME.md](../
 **Care:** no accident ever happens, and nobody is hurt. When the stand comes down, it's taken down.
 
 **Episodes:** 1 Zero Percent · 2 Received · 3 The Sponsor · 4 Three Hundred Lunches · 5 The Real Storm · 6 Who Signed? · 7 One Bolt at a Time · 8 On the Air
+
+**Voices:** Amamiya A, Kazami Z, Hino W, Okazaki G.
+
+**Looks** (copy these lines into every episode):
+
+```text
+@ person amamiya hair=slick,gray skin=3 looks=either glasses=square top=suit,navy legs=pants,navy shoes=black
+@ person kazami hair=mop,black skin=2 looks=feminine top=sweater,yellow legs=pants,gray shoes=white
+@ person hino hair=bob,brown skin=4 looks=feminine body=broad top=blazer,black,white legs=pants,black shoes=black
+@ person okazaki hair=bun,gray skin=2 looks=feminine age=older body=broad top=blouse,pink legs=pants,brown shoes=brown
+```

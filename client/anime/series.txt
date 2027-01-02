@@ -92,3 +92,13 @@
 @ theme the-weather-forecasters-lie
 @ season 1 8 | 本番[ほんばん] | On the Air
 @ about The most trusted forecaster in town says it'll rain, and knows that it won't. The festival is called off. Nobody can work out why anybody would want that.
+## ten-percent-off | N2 | 一割引[いちわりび]き の 男[おとこ] | Ten Percent Off
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme ten-percent-off
+@ season 1 8 | 家族[かぞく] 会議[かいぎ] | The Family Meeting
+@ about Katsuragi can talk anybody down by ten percent. At home he agrees to everything, and then offers more. His new opponent has known him for years.
+## the-last-public-bath | N2 | 最後[さいご] の 銭湯[せんとう] | The Last Public Bath
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-last-public-bath
+@ season 1 8 | もういい | Enough
+@ about The bath will close when every regular has said they've had enough. All of them say they don't mind. Not one of them will turn over their tag.
