@@ -15,8 +15,8 @@ pub fn answer(buttons: usize) -> usize { let mut a = ANSWERS.lock().unwrap(); if
 const SILENCE: &str = "(()=>{const c=AudioNode.prototype.connect;AudioNode.prototype.connect=function(to,...r){if(to instanceof AudioDestinationNode&&!(to.context instanceof OfflineAudioContext)){const g=to.context.__quiet??=(()=>{const g=to.context.createGain();g.gain.value=0;c.call(g,to);return g})();return c.call(this,g,...r)}return c.call(this,to,...r)};const p=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){if(!this.__measured)this.muted=true;return p.call(this)}})()";
 pub fn prepare<'a>(b: WebviewWindowBuilder<'a, Wry, tauri::AppHandle>) -> WebviewWindowBuilder<'a, Wry, tauri::AppHandle> {
     let b = b.initialization_script(SILENCE);
-    // Windows uses Chromium's own pretend microphone, a yes to its question, and silence. The first switch is what wry sets by itself.
-    #[cfg(windows)] let b = b.additional_browser_args("--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection --mute-audio --use-fake-device-for-media-stream --use-fake-ui-for-media-stream");
+    // Windows uses Chromium's own pretend microphone, and silence. The question still comes to the app. It draws without the graphics card, so a test can't upset it. The first switch is what wry sets by itself.
+    #[cfg(windows)] let b = b.additional_browser_args("--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection --mute-audio --disable-gpu --use-fake-device-for-media-stream");
     b
 }
 pub fn start(w: &WebviewWindow) {
@@ -25,6 +25,12 @@ pub fn start(w: &WebviewWindow) {
     let port: u16 = env::var("KAKUEKI_TEST_DRIVE").ok().and_then(|p| p.parse().ok()).expect("a test build needs KAKUEKI_TEST_DRIVE"); let w = w.clone();
     let app = Router::new().route("/js", post(js)).route("/menu", get(items).post(choose)).route("/answer", post(|n: String| async move { ANSWERS.lock().unwrap().extend(n.parse::<usize>()); })).route("/size", post(size)).route("/theme", post(theme)).route("/shot", get(shot)).route("/notes", get(|| async { NOTES.lock().unwrap().join("\n") })).route("/device", get(|| async { kakueki_device::system::list() }).post(|s: String| async move { kakueki_device::system::set(&s) })).route("/close", post(|State(w): State<WebviewWindow>| async move { let _ = w.close(); })).with_state(w);
     async_runtime::spawn(async move { let l = tokio::net::TcpListener::bind(("127.0.0.1", port)).await.unwrap(); axum::serve(l, app).await.unwrap(); });
+}
+
+/// Tauri only stops after Windows asks it to repaint. Over a connection with no screen that never happens, so a test build stops by itself, and says so.
+#[cfg(windows)] pub fn ending(e: &tauri::RunEvent) {
+    static TURNS: AtomicU64 = AtomicU64::new(0);
+    match e { tauri::RunEvent::MainEventsCleared => { TURNS.fetch_add(1, Ordering::Relaxed); } tauri::RunEvent::ExitRequested { .. } => { thread::spawn(|| { thread::sleep(Duration::from_secs(2)); eprintln!("Stopped without Windows' help, after {} repaints.", TURNS.load(Ordering::Relaxed)); std::process::exit(0); }); } _ => {} }
 }
 
 fn eval(w: &WebviewWindow, code: String) -> Result<String, String> { let (tx, rx) = mpsc::channel(); w.eval_with_callback(code, move |s| { let _ = tx.send(s); }).map_err(|e| e.to_string())?; rx.recv_timeout(Duration::from_secs(5)).map_err(|e| e.to_string()) }
