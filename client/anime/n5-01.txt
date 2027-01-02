@@ -6,9 +6,9 @@
 @ stamp round rails #B3352B #0B6291 | 公園前 | KOENMAE | mike 50 51 130 mood=love
 @ cast ハル haru B Haru
 @ cast ミケ mike n Mike
-@ cast おばあちゃん gran C Grandma
+@ cast おばあちゃん gran G Grandma
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
-@ cast マイマイ maimai G Maimai
+@ cast マイマイ maimai T Maimai
 @ word スタンプ | a stamp, the kind you collect
 @ word ピー | beep
 @ word 四回目[よんかいめ] | the fourth time
