@@ -18,7 +18,7 @@ const SHOWN = {
   'rain(y)?': 'rain', 'petals': 'petals', 'gust': 'wind', 'snail|Maimai': 'maimai', 'robot|Ponkotsu': 'ponkotsu', 'Mike|cat': 'mike', 'Penda': 'penda', 'Kumada|bear': 'kumada', 'Mimi|rabbit(?! on)': 'mimi', 'Haru(?!\'s feet)': 'haru', 'Grandma': 'gran', 'Mei(?!\'s side)': 'mei', 'Gen': 'jii', 'Sasaki|Ōgami': 'boss', 'Tadokoro': 'clerk', 'Tsukishima': 'mei', 'Aoki|Ken': 'ken',
 };
 // Drawn for the N3 series (anime-sets-n3.js).
-for (const [word, more] of Object.entries({ 'umbrellas?': 'n3redumbrella n3redheld n3rackone n3racksignone n3handle n3rack n3racksign n3sign', 'piece of paper|sign': 'n3sign n3signdown n3racksign n3racksignone n3number', 'tea': 'papercup papercuphot', 'briefcase|bag': 'n3mikanbag', 'phone': 'n3ringing n3phonetable n3phoneoff', 'cups?': 'n3watercup', 'envelope': 'n3letternew n3letterold', 'uniform': 'gakuran' })) SHOWN[word] += ' ' + more;
+for (const [word, more] of Object.entries({ 'umbrellas?': 'n3redtag n3redumbrella n3redheld n3rackone n3racksignone n3handle n3rack n3racksign n3sign', 'piece of paper|sign': 'n3sign n3signdown n3racksign n3racksignone n3number', 'tea': 'papercup papercuphot', 'briefcase|bag': 'n3mikanbag', 'phone': 'n3ringing n3phonetable n3phoneoff', 'cups?': 'n3watercup n3pawcup', 'envelope': 'n3letternew n3letterold', 'uniform': 'gakuran', 'clock': 'clock', 'gloves?': 'n3gloves', 'book(?!s|case)': 'n3textbook n3logbook' })) SHOWN[word] += ' ' + more;
 // Drawn in anime-sets-n5.js.
 const N5 = {
   'piece of paper|sign': 'n5quiet n5lunch n5over n5farover', 'book(?!s|case)': 'n5page2 n5fishbook', 'Mike|cat': 'n5rock', 'Haru(?!\'s feet)': 'n5paper', 'photo(graph)?': 'n5longago', 'page': 'n5page2 n5page3 n5page3oil n5page4 n5last3 n5last4',

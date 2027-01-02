@@ -348,7 +348,7 @@ mei cry
 * clock 23:55
 * noise evening
 + bench 190 162 140 back
-goro 190 sweat cheek,down hold=phone,l,48 pose=sit
+goro 190 sweat cheek,down hold=phone,l,38 pose=sit
 * wait .6
 原田> … いいえ 。 わたし は 、 ゆうこ さん で は ありません=ある 。 | ...No. I'm not Yuko.
 ? 岡田[おかだ] さん は 、 どうして 毎晩[まいばん] 駅[えき] で 寝[ね]て=寝る いました=いる か 。 | 歌[うた] を 聞[き]く と 、 眠[ねむ]れる=眠る から です 。 | 歌[うた] が つまらない から です 。 | 仕事[しごと] で 疲[つか]れて=疲れる いる から です 。

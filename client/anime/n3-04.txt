@@ -38,7 +38,7 @@ goro shock
 * wait 1.4
 原田> 知[し]らない=知る 番号[ばんごう] だ 。 こんな 時間[じかん] に … 。 | I don't know this number. And at this hour... | off
 [station mid time=night] Harada picks up the phone and answers.
-goro 170 puzzled cheek,down hold=phone,l,48
+goro 170 puzzled cheek,down hold=phone,l,38
 原田> はい 、 もしもし 。 | Yes, hello?
 * wait .8
 男の人> … ゆうこ か 。 切[き]らないで=切る くれ 。 お父[とう]さん だ 。 | ...Yuko? Don't hang up. It's Dad. | phone
@@ -54,7 +54,7 @@ goro shock
 * noise evening
 + stall 236 194 100
 kumada 262 plain wear=apron k=1.02
-goro 74 sweat cheek,down hold=phone,l,48
+goro 74 sweat cheek,down hold=phone,l,38
 男の人> お前[まえ] の 結婚式[けっこんしき] に 、 行[い]かなかった=行く こと だ 。 | It's about your wedding. The one I didn't come to. | phone
 原田> あのう 、 すみません 。 わたし は … 。 | Um, excuse me. I'm...
 男の人> 悪[わる]かった=悪い 。 本当[ほんとう] に 、 悪[わる]かった=悪い 。 | I'm sorry. I'm so, so sorry. | phone
@@ -75,7 +75,7 @@ goro cry
 + n3watercup 206 172 110
 + n3watercup 238 172 110
 kumada 284 happy wear=apron
-goro 84 puzzled cheek,down hold=phone,l,48
+goro 84 puzzled cheek,down hold=phone,l,38
 原田> コーヒー を … 。 | A coffee, please... | whisper
 くまだ> はい 、 水[みず] を 二[ふた]つ 。 | Two waters. Here you go.
 原田> 二[ふた]つ も ？ | Two? | whisper
@@ -86,7 +86,7 @@ goro sweat
 [station wide time=night] Tadokoro, the station worker, points at the phone. Harada stands between Tadokoro and Kumada, sweating.
 * clock 23:56
 clerk 56 puzzled down,point wear=uniform face=1
-goro 166 sweat cheek,down hold=phone,l,48
+goro 166 sweat cheek,down hold=phone,l,38
 kumada 282 puzzled wear=apron face=-1
 田所> あと 四分[よんぷん] です よ 。 電車[でんしゃ] で は 、 電話[でんわ] は できません=できる 。 | Four minutes. And you can't talk on the phone on the train.
 ?> くまだ | 間違[まちが]い電話[でんわ] だ ね 。 何[なん] と 言[い]う つもり だ い ？ | That's a wrong number, isn't it? What are you going to tell them? | 原田
@@ -127,7 +127,7 @@ jii 140 sweat wear=yukata cheek,hold hold=n3handset,l,80;n3number,r,46 face=1
 * noise evening
 kumada 284 cry wear=apron face=-1
 clerk 50 cry wear=uniform face=1
-goro 164 cry cheek,down hold=phone,l,48
+goro 164 cry cheek,down hold=phone,l,38
 原田> この 番号[ばんごう] は … 先週[せんしゅう] から 、 わたし の です 。 | This number... has been mine since last week.
 原田> 父[ちち] に は 、 まだ 教[おし]えて=教える いません=いる 。 三年[さんねん] 、 電話[でんわ] して=する いない=いる ん です 。 | I haven't told my father yet. I haven't called him in three years.
 * wait .8
@@ -136,7 +136,7 @@ goro 164 cry cheek,down hold=phone,l,48
 * wait .8
 男の人> … わたし と 同[おな]じ です ね 。 | ...Just like me. | phone
 [station mid time=night] Harada holds the phone to the side of his face.
-goro 170 sad cheek,down hold=phone,l,48
+goro 170 sad cheek,down hold=phone,l,38
 男の人> 娘[むすめ] の 新[あたら]しい 番号[ばんごう] は 、 知[し]って=知る いる ん です 。 看護師[かんごし] で ね 。 今[いま] 、 休[やす]み時間[じかん] の はず です 。 | I do have her new number. She's a nurse, you see. She should be on her break now. | phone
 goro shock
 原田> じゃあ 、 かけて=かける ください ！ 今[いま] すぐ ！ | Then call her! Right now!
@@ -173,7 +173,7 @@ jii 140 angry wear=yukata cheek,down hold=n3handset,l,80 face=1
 jii 140 sweat cheek,out
 男の人> … 手[て] が 、 うるさい です 。 | ...My hand won't keep quiet.
 [station mid time=night] Harada smiles at the phone.
-goro 170 happy cheek,down hold=phone,l,48
+goro 170 happy cheek,down hold=phone,l,38
 原田> 大丈夫[だいじょうぶ] です 。 練習[れんしゅう] は 、 もう 十分[じゅうぶん] です よ 。 | You'll be fine. You've practiced enough.
 &= oops | かけ直[なお]し | Calling Back | きっと、まだ怒っています was too honest. 怒っているかもしれません, "she may be", would have left him a little room to hope. Harada had to call him back.
 ^ 「 きっと 怒[おこ]って います 」 は 、 少[すこ]し 強[つよ]すぎました 。 「 怒[おこ]って いる かもしれません 」 なら 、 希望[きぼう] が 残[のこ]ります 。 原田[はらだ] さん は 、 急[いそ]いで かけ直[なお]しました 。
@@ -181,7 +181,7 @@ goro 170 happy cheek,down hold=phone,l,48
 * clock 23:58
 kumada 284 angry cross,cross wear=apron face=-1
 clerk 50 angry hip,hip wear=uniform face=1
-goro 166 sweat cheek,down hold=phone,l,48
+goro 166 sweat cheek,down hold=phone,l,38
 * wait 1.2
 原田> … 切[き]れました=切れる 。 | ...He hung up.
 くまだ> かけ直[なお]し なさい 。 | Call him back.
@@ -215,7 +215,7 @@ clerk shock
 goro shock
 * wait .6
 [station close time=night] Harada presses the phone close to his ear.
-goro C! sweat cheek,down hold=phone,l,48
+goro C! sweat cheek,down hold=phone,l,38
 男の人> 出[で]ました=出る ！ ゆうこ が 、 出[で]ました=出る ！ | She answered! Yuko answered! | phone
 * mark late
 原田> なんて 言[い]って=言う いました=いる か ！ | What did she say?
@@ -240,7 +240,7 @@ goro shock
 * clock 0:00
 * noise none
 + lasttrainopen 170 200 130 back
-goro 170 sweat cheek,down hold=phone,l,48
+goro 170 sweat cheek,down hold=phone,l,38
 * sound phone-ring
 * wait 1.2
 原田> … も 、 もしもし 。 わたし だ けど 。 番号[ばんごう] が 変[か]わって=変わる … 。 | ...H-hello? It's me. I've got a new number...
