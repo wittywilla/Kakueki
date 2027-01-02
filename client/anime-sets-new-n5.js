@@ -580,3 +580,60 @@ SET_PLACES.xn5qmycoat2 = () => qbigcoat('#E6EEE8') + qpocket(`<g transform="rota
 SET_PLACES.xn5qmycoatdark = () => qbigcoat('#AAB4B4') + qpocket(L('M400 74L268 96', 40) + L('M400 74L268 96', 34, '#4A62A0') + L('M270 96L240 134', 26) + L('M270 96L240 134', 20, '#F2CDA6') + L('M266 78l6 34', 3)) + qdark;
 SET_PLACES.xn5qtext = () => qdesk('#8C919C') + b(84, -12, 172, 224, '#3A3F4C', 14, 3) + b(94, -6, 152, 212, '#F4F8FA', 6, 2) + b(94, -6, 152, 32, '#8FC0D8', 4, 2) + say(170, 16, 14, 'じゅん') + p('M108 48h124q8 0 8 8v56q0 8-8 8h-114l-14 12v-76q0-8 4-8z', '#FFFFFF', 2.4) + qlines(['何か、いりますか。', '返事は、', 'いつでもいいです。'], 172, 70, 20, 13, K);
 SET_PLACES.xn5qtag = () => all('#A9794F') + L('M170-60V260', 2.4, '#7A5232') + many(2, i => o(184, 40 + i * 118, 11, 11, '#5F3F28', 2.6)) + L('M184 46q-30 20-58 34', 3.4, '#FFFDF5') + `<g transform="rotate(-6 120 120)">` + p('M50 84h132l14 18v66h-146z', QPAPER, 3) + o(182, 104, 4, 4, '#A9794F', 1.8) + qlines(['今日は、寒いですね。', '手袋をしたほうが', 'いいです。'], 116, 112, 21, 12.5, QPEN) + '</g>';
+
+// ---------- What's This, Koko? episodes 5 to 8 ----------
+add('xn5lno', label('いいえ'), [24, 10]);
+// The box with a window cut in its side. The hole is a real one, so whoever is inside can be seen through it.
+const winbox = b(-38, -50, 76, 11, '#D9A868', 0, 0) + flat(-38, -50, 20, 50, '#D9A868') + flat(18, -50, 20, 50, '#D9A868') + flat(-38, -16, 76, 16, '#D9A868') + p('M-38-50h76v50h-76zM-18-40h36v24h-36z', 'none', 2.6) + L('M-38-8h20M18-8h20', 1.2, '#B9853F');
+add('xn5zwinbox', winbox, [40, 52]);
+const inwin = face => `<clipPath id="xn5zw"><rect x="-18" y="-40" width="36" height="24"/></clipPath>` + flat(-18, -40, 36, 24, '#8A6236') + `<g clip-path="url(#xn5zw)">${at(0, 22, .8, face)}</g>` + winbox;
+add('xn5zcarry', inwin(twin(openEyes + o(0, -57, 2.6, 2.8, '#C8394A', 1.2))), [40, 27], [0, -25, 80, 0]);
+add('xn5zempty', flat(-18, -40, 36, 24, '#8A6236') + winbox, [40, 27], [0, -25, 80, 0]);
+SET_DIMS.xn5zcarry = SET_DIMS.xn5zempty = [40, 27, 0, -25];
+SET_PLACES.xn5zdark = () => all('#17131A') + flat(-60, 8, 460, 3, '#FFE9A8') + `<path d="M-60 11h460v26h-460z" fill="#FFE9A8" opacity=".12"/>` + L('M-60 11L60 200M400 11L280 200', 2, '#2C242E');
+// Outside: the street, Gran's house, the view from the box, the station, the narrow street and the repair shop.
+const sky5 = all('#CDE8F2') + `<g fill="#FFFFFF">${[[60, 34, 1], [250, 24, .8]].map(([x, y, k]) => at(x, y, k, '<path d="M-26 8q-8-14 8-15q6-14 20-6q16-5 18 9q12 4 4 12z"/>')).join('')}</g>`;
+const zhouse5 = (x, c, r, w = 92) => b(x, 72, w, 80, c, 1, 2.4) + p(`M${x - 8} 74L${x + w / 2} 36L${x + w + 8} 74z`, r, 2.4) + b(x + 12, 88, 24, 22, '#BFE3F2', 1, 2) + L(`M${x + 24} 88v22M${x + 12} 99h24`, 1.4) + b(x + w - 36, 104, 22, 48, '#8A5A3A', 1, 2) + o(x + w - 19, 130, 1.6, 1.6, '#FFE39A', 1);
+const road5 = (f, fill = '#C9C4BC') => wide => wide ? f + floor(fill) + L('M-60 176H400', 1.4, '#AFA99F') : near(f);
+const zlane5 = sky5 + zhouse5(-36, '#F1E2C6', '#8C5A4A') + zhouse5(84, '#DDE6D0', '#5F7F9A') + zhouse5(212, '#F3D9CC', '#B0694E') + b(326, 112, 60, 40, '#B9C79A', 6, 2.2);
+const gran5 = sky5 + b(-60, 112, 120, 40, '#9CC07E', 8, 2.2) + b(290, 112, 120, 40, '#9CC07E', 8, 2.2) + b(84, 70, 170, 82, '#F6E6C8', 1, 2.8) + p('M66 74L169 22L272 74z', '#5E8C6A', 2.8) + o(122, 104, 18, 18, '#BFE3F2', 2.4) + L('M122 86v36M104 104h36', 1.8) + b(186, 92, 38, 60, '#A56F4B', 1, 2.4) + L('M205 92v60', 1.6) + b(232, 96, 12, 16, '#FFFDF5', 1, 1.6);
+SET_PLACES.xn5zlane = road5(zlane5); SET_PLACES.xn5zhome = road5(gran5);
+SET_PLACES.xn5zhina = road5(sky5 + b(-60, 118, 460, 34, '#9CC07E', 6, 2.2) + zhouse5(118, '#F3D9CC', '#C8614F', 110) + many(5, i => o(246 + i * 11, 140, 4.500, 4.500, ['#F2C14E', '#E4536A', '#FFFDF5'][i % 3], 1.4) + L(`M${246 + i * 11} 144v8`, 1.8, '#5E8C6A')));
+const boxwin = f => all('#D9A868') + `<clipPath id="xn5zv"><rect x="40" y="18" width="260" height="164"/></clipPath><g clip-path="url(#xn5zv)">${f}</g>` + p('M40 18h260v164h-260z', 'none', 4) + L('M-60 150H40M300 150H400M-60 60H40M300 60H400', 1.6, '#B9853F');
+SET_PLACES.xn5zview = () => boxwin(sky5 + flat(-60, 120, 460, 140, '#A9CF8C') + L('M-60 120H400', 2) + [[80, 1], [270, 1.15]].map(([x, k]) => at(x, 124, k, b(-5, -34, 10, 36, '#8A5A3A', 1, 2.2) + o(0, -56, 30, 28, '#7DB56E', 2.4))).join('') + L('M150 160l34-62M184 98h22v62', 5, '#5B86C4') + p('M184 98q-26 16-46 62h-12q18-54 54-70z', '#F2C14E', 2.4) + b(218, 138, 54, 6, '#A9774A', 1, 2) + b(218, 124, 54, 6, '#A9774A', 1, 2) + L('M224 144v14M266 144v14', 3));
+const eki5 = sky5 + b(-60, 70, 250, 82, '#EFE3CF', 0, 2.8) + b(-66, 56, 262, 16, '#9A5646', 1, 2.6) + b(8, 96, 92, 56, '#6F8C99', 1, 2.4) + L('M54 96v56M31 96v56M77 96v56', 1.6) + b(20, 76, 68, 16, '#33658A', 2, 2) + say(54, 88, 11, 'えき', '#FFFDF5') + o(142, 40, 20, 20, '#FFFDF5', 2.8) + L('M142 40V27M142 40L133 45', 2.4) + o(142, 40, 2, 2)
+  + b(212, 82, 86, 70, '#F4F1EA', 1, 2.6) + b(206, 72, 98, 12, '#4F6F8F', 1, 2.4) + b(226, 104, 30, 48, '#BFD6DE', 1, 2.2) + b(264, 104, 24, 22, '#BFE3F2', 1, 2) + say(255, 97, 9.5, 'こうばん') + o(255, 64, 5, 5, '#E4473C', 2) + b(320, 92, 80, 60, '#F3D0DA', 1, 2.4) + b(314, 82, 90, 12, '#F08FA6', 1, 2.2) + many(4, i => o(330 + i * 12, 136, 5, 5, ['#F2C14E', '#E4536A', '#FFFDF5', '#F08FA6'][i], 1.6) + L(`M${330 + i * 12} 141v11`, 2, '#5E8C6A'));
+SET_PLACES.xn5zeki = road5(eki5, '#D2CCC2');
+const post5 = b(-15, -62, 30, 50, '#E4473C', 5, 2.6) + b(-10, -52, 20, 5, '#5A2020', 1, 1.6) + b(-8, -40, 16, 12, '#FFFDF5', 1, 1.6) + b(-7, -12, 14, 14, '#9AA4AC', 0, 2.2);
+const alley5 = all('#D9E2E4') + b(-60, 0, 170, 152, '#CDBBA4', 0, 2.6) + b(206, 0, 200, 152, '#BFAE98', 0, 2.6) + many(6, i => L(`M-60 ${24 + i * 22}H110M206 ${24 + i * 22}H400`, 1, '#AE9C85')) + b(110, 84, 96, 68, '#E6DCC8', 0, 2) + L('M110 84h96', 2.4) + at(246, 156, 1, post5);
+SET_PLACES.xn5zalley = road5(alley5, '#B9B2A8');
+const face5 = (x, y, r, h, m, c = '#FFFDF5') => o(x, y, r, r, c, 2) + L(`M${x} ${y}L${(x + r * .72 * Math.sin(m / 60 * 6.2832)).toFixed(1)} ${(y - r * .72 * Math.cos(m / 60 * 6.2832)).toFixed(1)}M${x} ${y}L${(x + r * .48 * Math.sin((h % 12 + m / 60) / 12 * 6.2832)).toFixed(1)} ${(y - r * .48 * Math.cos((h % 12 + m / 60) / 12 * 6.2832)).toFixed(1)}`, 1.6);
+const cuckoo5 = (x, y, k = 1) => at(x, y, k, p('M-15 16v-24l15-13l15 13v24z', '#9A6340', 2) + L('M-5 16v14M5 16v9', 1.4) + o(-5, 31, 2.4, 3, '#E3B34C', 1.2)) + face5(x, y + 3 * k, 8.500 * k, 11, 20);
+const shopfront5 = all('#C9BBA6') + many(5, i => L(`M-60 ${20 + i * 30}H400`, 1, '#B3A48D')) + b(40, 34, 300, 118, '#8A5A3A', 1, 2.8) + b(30, 14, 320, 24, '#F2E6C8', 2, 2.8) + say(190, 32, 17, 'しゅうり', '#7A3A2A') + b(54, 52, 128, 78, '#E9F3F2', 1, 2.6) + L('M54 112h128', 2) + face5(78, 76, 15, 10, 10) + face5(118, 80, 18, 3, 0, '#F6E2B8') + cuckoo5(158, 78, .95) + b(66, 116, 26, 12, '#C8614F', 2, 1.8) + b(104, 114, 30, 14, '#6F8C99', 2, 1.8) + b(146, 116, 24, 12, '#E3B34C', 2, 1.8)
+  + b(204, 52, 112, 100, '#B98050', 1, 2.6) + b(212, 60, 44, 62, '#E9F3F2', 1, 2) + b(264, 60, 44, 62, '#E9F3F2', 1, 2) + L('M260 52v100', 2.2) + L('M234 60v62M286 60v62M212 90h44M264 90h44', 1.4);
+SET_PLACES.xn5zshopout = road5(shopfront5, '#B9B2A8');
+SET_PLACES.xn5zshopopen = road5(shopfront5 + b(208, 56, 54, 96, '#5A4636', 0, 2.2) + b(212, 78, 46, 4, '#8A5A3A', 0, 1.4) + face5(224, 69, 7, 4, 0) + b(238, 64, 14, 14, '#5E8279', 2, 1.6) + L('M262 52v100', 2.6), '#B9B2A8');
+const radio5 = b(-30, -38, 60, 38, '#A9683C', 8, 2.6) + o(-12, -19, 12, 12, '#E8D2A6', 2) + L('M-20-24h16M-22-19h20M-20-14h16', 1.2, '#8A5A34') + b(7, -31, 18, 10, '#FFF3C4', 2, 1.8) + L('M14-31v10', 1.4, '#C8394A') + o(11, -11, 4, 4, '#E3B34C', 1.6) + o(22, -11, 4, 4, '#E3B34C', 1.6);
+add('xn5zradio', radio5 + L('M-22-2V2M22-2V2', 4), [32, 42]);
+const zinside5 = all('#E4D2B4') + [[18, 0], [74, 0]].map(([y]) => b(-60, y + 32, 400, 6, '#8A5A3A', 0, 2)).join('') + face5(16, 30, 15, 9, 15) + face5(58, 32, 13, 3, 40, '#F6E2B8') + cuckoo5(100, 24, .95) + face5(146, 31, 14, 6, 0) + at(198, 50, .72, radio5) + face5(246, 32, 13, 12, 30, '#DCE8E4') + cuckoo5(286, 24, .95) + face5(326, 30, 14, 2, 20)
+  + at(26, 106, .76, radio5) + b(66, 82, 14, 24, '#6F8C99', 2, 2) + face5(106, 92, 12, 7, 10) + at(160, 106, .7, radio5.replaceAll('#A9683C', '#5E8279')) + o(216, 88, 15, 15, '#DCE8EE', 2.2) + L('M216 88l8-10M216 88l4 12M216 88l-12-3M216 103v3M208 106h16', 2) + face5(258, 92, 12, 4, 50, '#F6E2B8') + b(284, 78, 60, 74, '#A9774A', 1, 2.6) + many(3, i => b(290, 84 + i * 22, 48, 18, '#C79660', 1, 1.8) + o(314, 93 + i * 22, 2.4, 2.4, '#FFE39A', 1.2));
+SET_PLACES.xn5zshop = wide => wide ? zinside5 + floor('#A98A68') + L('M-60 172H400M-60 192H400', 1, '#8A6E4E') : near(zinside5);
+// A street map as big as a door, and every place on it is "here".
+add('xn5zbigmap', b(-62, -124, 124, 118, '#FFFDF5', 2, 2.8) + L('M-62-88H62M-62-50H62M-26-124V-6M22-124V-6', 7, '#DCD3C2') + b(-54, -116, 22, 20, '#CFE6BE', 1, 1.4) + b(30, -42, 24, 26, '#BFE3F2', 1, 1.4) + b(-20, -80, 34, 24, '#F0DCC0', 1, 1.4) + o(-2, -50, 8, 8, '#E4473C', 2) + say(-2, -28, 15, 'ここ', '#C8394A') + L('M-50-6V2M50-6V2', 5), [64, 126]);
+SET_HOLDS.xn5zkey2 = SET_HOLDS.xn5zkey3 = 'level';
+// Keys two and three, and the heart with more lights on.
+for (const [n, t] of [['2', '2'], ['3', '3']]) add('xn5zkey' + n, key(t), [40, 32], [-16, 0, 60, 0]);
+const shutheart = (...c) => heart('#F0708A', o(0, -26, 7, 7, '#5A2436', 1.6) + p('M-4-22h8l4 20h-16z', '#5A2436', 1.6) + lights5(...c)), openheart = (...c) => SET_PROPS.xn5heartopen.replace(lights5(LIT5, DIM5, DIM5), lights5(...c));
+add('xn5zlights2', shutheart(LIT5, LIT5, DIM5), [64, 62]); add('xn5zlights3', shutheart(LIT5, LIT5, LIT5), [64, 62]);
+add('xn5zheartopen2', openheart(LIT5, LIT5, DIM5), [94, 88]); add('xn5zheartopen3', openheart(LIT5, LIT5, LIT5), [94, 88]);
+// The living room with the clock taken down, with the cupboard open, and with a second photo on the wall.
+add('xn5zclock', o(0, 0, 17, 17, '#FFFDF5', 2.6) + L('M0 0V-12M0 0H8', 2.2) + o(0, 0, 1.6, 1.6), [18, 18], [0, 0, 100, 0]);
+const room5 = (h, m, more, less = s => s) => wide => wide ? less(living(h, m)) + more + floor('#D9B383') + L('M-60 170H400M-60 190H400M30 152v18M150 152v18M260 152v18M90 170v20M210 170v20M320 170v20', 1, '#B98E5E') : near(less(living(h, m)) + more);
+SET_PLACES.xn5zbare = room5(9, 10, o(236, 28, 1.8, 1.8), s => s.replace(clock5(9, 10), ''));
+SET_PLACES.xn5zopen = room5(15, 0, b(278, 80, 78, 70, '#5A3F2C', 2, 2.2) + at(302, 149, .8, SET_PROPS.xn5redcup) + at(324, 149, .8, SET_PROPS.xn5bluecup));
+const people5 = [['#C9D2D6', '#F4CBA6', -13], ['#37314A', '#F4CBA6', 13]].map(([h, s, x]) => p(`M${x - 9} 20q1-10 9-10t9 10z`, x < 0 ? '#F29BB2' : '#F2C14E', 1.6) + o(x, 2, 7, 8, s, 1.6) + p(`M${x - 8} 1q0-10 8-10t8 10q-8-5-16 0z`, h, 1.4) + L(`M${x - 3} 5q3 3 6 0`, 1.2)).join('');
+SET_PLACES.xn5zwall = room5(10, 20, at(118, 46, 1, `<g>${b(-27, -22, 54, 44, '#C79660', 2, 2.4) + b(-22, -17, 44, 34, '#E9F3F2', 1, 1.6)}<clipPath id="xn5zp"><rect x="-21" y="-16" width="42" height="32"/></clipPath><g clip-path="url(#xn5zp)">${people5 + at(0, 24, .36, twin(shutEyes + smile5))}</g></g>`));
+// Inside the cupboard, as Koko saw it: two cups on the shelf, and a little light where the door is open.
+const incup = cups => () => all('#33261E') + flat(232, -60, 46, 320, '#FFE9B0') + `<path d="M232-60h46l90 320h-250z" fill="#FFE9B0" opacity=".14"/>` + L('M232-60V260M278-60V260', 3) + flat(-60, 150, 292, 110, '#5A4030') + L('M-60 150H232', 3) + cups;
+SET_PLACES.xn5zcupboard = incup(at(86, 150, 3, SET_PROPS.xn5redcup) + at(166, 150, 3, SET_PROPS.xn5bluecup)); SET_PLACES.xn5zcupboard2 = incup('');
+add('xn5zphone9', b(-10, -18, 20, 36, '#37314A', 4, 2.2) + flat(-7.500, -14, 15, 27, '#E9F3F2') + say(0, -3, 6.500, '9:00'), [11, 19], [0, 13, 130, 0]);

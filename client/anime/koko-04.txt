@@ -254,10 +254,10 @@ mame 170 puzzled belly,down
 * mark three
 * wait 1.6
 &= next | いいえ ！ | No!
-[xn5living wide] Koko stands on the table with its arms crossed. Gran and Daichi both look up at it.
+[xn5livingam wide] Koko stands on the table with its arms crossed. Gran and Daichi both look up at it.
 * noise none
-+ lowtable 170 186 100
-mame 170 angry cross,cross g=168
++ lowtable 170 186 100 back
+mame 170 angry cross,cross g=158
 yone 50 shock feet=slippers
 daichi 294 shock feet=slippers hold=book,l,50 out,down
 だいち> ココ 、 これ は 、 本[ほん] です よ 。 | {ココ Koko}, {これ this} {です is} a {本 book}.

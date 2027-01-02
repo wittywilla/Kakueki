@@ -28,10 +28,10 @@ Watch: in order
 2. **Which One Is "That"?** Gran wants あれ. It's Gen's cup, out of the cupboard for the first time since he died. A key falls out of it.
 3. **Who Are You?** A mirror isn't a friend, and Hina is. On Koko's back it says "To Yone". Yone is Gran.
 4. **Yone.** The key opens Koko's heart, and Gen's voice says ありがとう. That's what "that" was. There are two more lights.
-5. **No!** Koko discovers いいえ, and uses it for everything. Under it, there's one real no.
-6. **Where's Here?** Koko has never been outside.
-7. **Gen's Friend.** The repair shop, and who kept Koko for so long.
-8. **Three Lights.** Everybody's in the living room, and the last thing Gen said.
+5. **No!** Koko discovers いいえ, and uses it for everything. Then Daichi says 箱, and Koko's いいえ is a real one: inside the box it's always night. Daichi listens, and cuts a window in it.
+6. **Where's Here?** Koko's first time outside. It follows a ticking sound and gets lost, and ココはどこ sounds like ここはどこ. It finds the repair shop.
+7. **Gen's Friend.** Tetsu has kept Gen's chair empty, and nobody has told him. Key 2 plays Gen practicing ありがとう, with Tetsu correcting him.
+8. **Here, Here.** The clock stops at three, and key 3 is inside it. The last recording is an ordinary three o'clock. Koko's name is Gen's ここ、ここ as he hid it in the cupboard.
 
 **Facts**
 
@@ -44,6 +44,12 @@ Watch: in order
 - Gen had Koko repaired, and died before it was ready. The repair shop's paper says "Repair", "Name: Gen", "Item: robot".
 - Koko is about as high as a cat, with a green leaf on its head and a pink heart on its chest. The heart has a keyhole and three small lights. One is lit from the end of episode 4.
 - The key has a paper tag with a 1 on it.
+- Each key opens one recording, and lights one light: 1 in Gen's cup (episode 4), 2 in Tetsu's drawer (episode 7), 3 in the living room clock, which it stopped (episode 8).
+- Gen hid Koko in the cupboard next to the two cups for one afternoon, and took the cups out himself. That's when Koko heard his name, あれ, and ここ、ここ.
+- **Tetsu** (voice C, "he") mends clocks and radios in an old shop in a narrow street near the station. He sent the box to Yone for Gen, and didn't know that Gen had died.
+- The box has a window in its side, and no lid, from episode 5.
+- Gran's house has a green roof and a round window. Hina's is across the street, with a red roof.
+- From the end of episode 8 there are two photos on the wall. Koko has a tiny red umbrella of its own.
 - Koko can't read handwriting yet. Hina reads the label on its back.
 - Daichi calls Yone おばあちゃん. Hina does too.
 
@@ -56,3 +62,7 @@ Watch: in order
 - Ep. 2: わたしも、「あれ」！ (he called her あれ, too). いつも、「あれ」.
 - Ep. 3: 鏡さん. 友達は、わたしです！ for "I'm the one who's your friend". お茶です。どうぞ。 「鏡」は、名前じゃありません. よねです as Gran's first name, said by herself.
 - Ep. 4: それです。「あれ」は、それです。 from Gen. 時計さん、ありがとう！ 湯のみの中の鍵！ 名前のげんさんです as the near miss. 「あれ」は、「ありがとう」ですか. The paper: しゅうり, もの for "item" (a real one would say 品名).
+- Ep. 5: いいえさん. 箱は、だめですか, and 箱の中は…夜です. 「いいえ」、ありがとう.
+- Ep. 6: ココはどこ and ここはどこ: a name like ココ may start high, where ここ starts low, and nobody has listened to how the voices say them. 駅は、ロボットじゃありませんよ.
+- Ep. 7: げんさんは…写真です. いい「いいえ」です. げんさんの「あれ」です for a person. ありが… cut off in the middle.
+- Ep. 8: 時計さんは、元気です. 湯のみの隣は…ロボットですか. ここは、いいね.
