@@ -1,0 +1,231 @@
+# a-quiet-drum-1 | N5 | 一番[いちばん] 大[おお]きい 太鼓[たいこ] | The Biggest One
+@ kind anime
+@ series the-quiet-drum 1
+@ subtitles on
+@ about Takeru makes the loudest sound in the hall. Hibiki makes the smallest. So who gets the biggest drum in the festival?
+@ stamp round double #7A3B22 #C4581E | 一番大きい | TON. | burst 50 52 120; note 76 32 44 ink=2
+@ cast ひびき noa F Hibiki
+@ cast たける kai Y Takeru
+@ cast さき hina M Saki
+@ cast 藤田[ふじた] fumi D Fujita
+@ cast お父[とう]さん kofi R Dad
+@ cast ドン - J The drum
+@ word 太鼓[たいこ] | a Japanese drum
+@ word 打[う]つ | to hit, to play (a drum)
+@ word 打[う]った | hit, played (a drum)
+@ word お祭[まつ]り | a festival
+@ word 雷[かみなり] | thunder
+@ word うるさい | noisy
+@ word 聞[き]こえなかった | couldn't hear
+@ word 忘[わす]れ物[もの] | something left behind
+@ word とん | the sound of a soft tap
+@ word ドン | the sound of a big drum
+@ word うつ | Utsu, a name that doesn't exist
+@ word 一回[いっかい] | once
+@ word 十月[じゅうがつ] | October
+@ word 怒[おこ]りました | got angry
+@ word ひびき | Hibiki, a name that also means "echo"
+@ word たける | Takeru, a name
+@ word さき | Saki, a name
+@ word んー | a low hum
+@ word しー | shh
+[xn5thall wide] A Saturday evening in August, in the neighborhood hall. There's one very big drum and two small ones. Takeru plays as hard as he can, and Saki covers her ears.
+* noise cicadas
++ xn5tbig 170 190 100 back
++ xn5tsmall 66 190 90
++ xn5tsmall 268 190 90
+kai 66 proud up,hold hold=xn5tstick,r,80 under=1 feet=slippers
+hina 268 angry ear,ear under=1 feet=slippers
+* sound taiko
+* react kai hop
+たける> 見[み]て=見る ！ ぼく の 音[おと] が 、 一番[いちばん] 大[おお]きい よ ！ | {見て Look}! {ぼく+の My} {音 sound} (is) {一番 the most} {大きい loud}! | shout
+さき> うるさい ！ | (You're) {うるさい noisy}!
+* wait .4
+藤田> じゃあ 、 次[つぎ] は 、 ひびき さん 。 | {じゃあ Well then}, {次 next} (is) {ひびき Hibiki}. | off
+* wait 1
+kai puzzled down,down hold=none
+hina puzzled down,down
+藤田> … ひびき さん は 、 どこ ？ | ...{どこ Where} (is) {ひびき Hibiki}? | off
+ひびき> … ここ です 。 | ...(I) {です am} {ここ here}. | off
+藤田> え ？ | {え Huh}? | off
+* wait .4
+たける> 後[うし]ろ だ よ ！ 太鼓[たいこ] の 後[うし]ろ ！ | {だ It's} {後ろ behind}! {後ろ#2 Behind} the {太鼓 drum}!
+[xn5thall mid] Two eyes and some curly hair show over the top of the big drum. It's Hibiki.
+noa 170 sweat g=176
++ xn5tbig 170 262 130
+* sound pop
+ひびき> … ここ です … 。 | ...(I) {です am} {ここ here}...
+* wait .8
+* titles
+% 小[ちい]さい 「 とん 」 | One Small "Ton"
+[xn5thall wide] Hibiki stands at a small drum with two sticks. Takeru, Saki and the teacher, Fujita, are all watching.
++ xn5tsmall 84 190 90
+noa 84 sweat hold,hold hold=xn5tstick,l,80;xn5tstick,r,80 under=1 feet=slippers
+hina 170 plain feet=slippers
+kai 232 plain feet=slippers
+fumi 302 happy feet=slippers
+藤田> どうぞ 。 | {どうぞ Go ahead}.
+* sound heartbeat
+* wait 1.2
+ひびき> … はい 。 | ...{はい Yes}.
+* sound wood-tap
+* react noa nod
+* wait 1.2
+たける> … もう 、 打[う]った=打つ ？ | ...Did (you) {打った play} {もう already}?
+ひびき> … うん 。 打[う]った=打つ 。 | ...{うん Yes}. (I) {打った played}.
+kai laugh
+たける> 猫[ねこ] の 足[あし] の 音[おと] より 、 小[ちい]さい よ ！ | (That's) {小さい quieter} {より than} a {猫+の cat's} {足+の foot}{音 steps}!
+hina angry
+さき> たける ！ | {たける Takeru}!
+* mark ton
+[xn5thall mid] Fujita comes up close, leaning on her cane, and looks at Hibiki's mouth.
+noa 96 sweat
+fumi 244 plain
+藤田> ひびき さん 。 | {ひびき Hibiki}.
+?> 藤田 | 太鼓[たいこ] を 打[う]つ の は 、 好[す]き ？ | Do (you) {好き like} {打つ+の playing} the {太鼓 drum}? | ひびき
+- right | … はい 。 打[う]つ の が 、 好[す]き です 。 | ...{はい Yes}. (I) {好き like} {打つ+の playing} (it).
+- near | … はい 。 打[う]つ が 、 好[す]き です 。 | ...{はい Yes}. (I) {好き like} {打つ play}. | 「 うつ 」 が 、 好[す]き ？ … だれ ？ | (You) {好き like} "{うつ Utsu}"? ...{だれ Who} (is that)?
+- near | … はい 。 打[う]つ の が 、 好[す]き でした=です 。 | ...{はい Yes}. (I) {でした used to} {好き like} {打つ+の playing} (it). | でした ？ … 今[いま] は ？ | "{でした Used to}"? ...And {今 now}?
+* wait .5
+fumi happy
+藤田> … そう 。 よかった=いい 。 | ...{そう I see}. {よかった Good}.
+% 一番[いちばん] 大[おお]きい 太鼓[たいこ] | The Biggest Drum
+[xn5thall wide] Fujita stands in front of the big drum. The three children wait in a row.
++ xn5tbig 262 190 100 back
+fumi 262 happy feet=slippers
+kai 56 proud feet=slippers
+hina 112 plain feet=slippers
+noa 166 plain feet=slippers
+藤田> じゃあ 、 十月[じゅうがつ] の お祭[まつ]り の 太鼓[たいこ] です 。 | {じゃあ Now then}, the {太鼓 drums} for the {十月+の October} {お祭り festival}.
+藤田> 小[ちい]さい 太鼓[たいこ] は 、 さき さん と … | The {小さい small} {太鼓 drums} (are for) {さき Saki} {と and}...
+hina happy
+藤田> たける さん 。 | {たける Takeru}.
+kai shock
+たける> え ？ ぼく は 、 小[ちい]さい 太鼓[たいこ] ？ ！ | {え Huh}? {ぼく I} (get) a {小さい small} {太鼓 drum}?!
+藤田> 一番[いちばん] 大[おお]きい 太鼓[たいこ] は 、 ひびき さん 。 | {一番 The most} {大きい big} {太鼓 drum} (is for) {ひびき Hibiki}.
+hina shock
+noa shock
+* react kai surprised
+* react hina surprised
+* sound record-scratch
+* wait .6
+ひびき> … え ？ | ...{え Huh}?
+* mark biggest
+[xn5thall wide] Takeru points at his own chest. Hibiki has taken one step back.
++ xn5tbig 262 190 100 back
+fumi 262 plain feet=slippers
+kai 112 angry feet=slippers
+hina 50 plain feet=slippers
+noa 180 sweat feet=slippers
+たける> どうして です か ！ ひびき の 音[おと] より 、 ぼく の 音[おと] が 、 大[おお]きい です ！ | {どうして Why}?! {ぼく+の My} {音#2 sound} {です#2 is} {大きい louder} {より than} {ひびき+の Hibiki's} {音 sound}!
+藤田> そう ね 。 たける さん の 音[おと] は 、 とても 大[おお]きい 。 | {そう+ね That's right}. {たける+の Takeru's} {音 sound} (is) {とても very} {大きい loud}.
+たける> じゃあ 、 どうして … ！ | {じゃあ Then} {どうして why}...!
+藤田> 十月[じゅうがつ] に 、 わかる よ 。 | (You'll) {わかる understand} {に in} {十月 October}.
+* mark october
+[xn5thall mid] Fujita holds out two long sticks. Hibiki looks at them, and not at Fujita.
+fumi 244 plain hold,down hold=xn5tstick,l,120
+noa 96 sweat
+?> 藤田 | ひびき さん 、 どう する ？ | {ひびき Hibiki}, {どう what} will (you) {する do}? | ひびき
+- right | … 打[う]ちたい=打つ です 。 | ...(I) {打ちたい want to play} (it).
+- near | … 打[う]ちました=打つ 。 | ...(I) {打ちました played} (it). | もう ？ … 今[いま] 、 音[おと] が あった=ある ？ | {もう Already}? ...{あった Was there} a {音 sound} just {今 now}?
+- wrong | … 打[う]って=打つ ください 。 | ...{ください Please} {打って play} (it). | え ？ … 私[わたし] が ？ | {え Huh}? ...{私 Me}?
+&= good | 打[う]ちたい=打つ です | I Want to Play | 打ちたいです is "I want to play". 打つのが好きです is "I like playing": の turns what you do into a thing you can like.
+^ 「 打[う]ちたい 」 は 、 わたし の 気持[きも]ち です 。 「 打[う]つ の が 好[す]き 」 の 「 の 」 は 、 「 こと 」 です 。
+[xn5thall wide] Hibiki stands at the big drum and holds the long sticks. Takeru has turned his back.
++ xn5tbig 226 190 100 back
+noa 150 sweat hold,hold hold=xn5tstick,l,110;xn5tstick,r,110 feet=slippers
+fumi 306 happy feet=slippers
+kai 52 sad back=1 feet=slippers
+ひびき> … 大[おお]きい 。 | ...(It's) {大きい big}.
+藤田> うん 。 大[おお]きい ね 。 | {うん Yes}. (It's) {大きい big}, isn't it?
+noa happy
+* wait .6
+&= oops | 先生[せんせい] の 「 ドン 」 | The Teacher's "DON" | 打ってください asks somebody else to play. For what you want to do yourself, it's 打ちたいです.
+^ 「 打[う]って ください 」 は 、 ほか の 人[ひと] が 打[う]ちます 。 「 打[う]ちたい です 」 は 、 わたし が 打[う]ちます 。
+[xn5thall wide] Fujita stands at the big drum with one stick up high. She's seventy, and she walks with a cane. Nobody expects much.
++ xn5tbig 226 190 100 back
+fumi 290 proud up,down hold=xn5tstick,l,110 feet=slippers
+noa 130 plain feet=slippers
+kai 42 plain feet=slippers
+hina 86 plain feet=slippers
+藤田> じゃあ 、 一回[いっかい] だけ 。 | {じゃあ All right then}. {一回 Once} {だけ only}.
+* sound taiko
+* camera shake
+noa shock
+kai shock
+hina shock
+* react kai surprised
+* react hina surprised
+* wait 1
+たける> … 先生[せんせい] の 音[おと] が 、 一番[いちばん] 大[おお]きい 。 | ...{先生+の The teacher's} {音 sound} (is) {一番 the most} {大きい loud}.
+fumi happy down,down hold=none
+藤田> 次[つぎ] は 、 ひびき さん ね 。 | {次 Next} (is) {ひびき Hibiki}, all right?
+&= always
+% 夜[よる] の 太鼓[たいこ] | The Drum at Night
+[xn5thall wide time=night cut=fade] Ten o'clock, and the hall is dark. Hibiki has come back for a blue water bottle. The big drum stands alone.
+* noise wind
+* clock 22:00
++ xn5tbig 236 190 100 back
++ xn5tbottle 60 190 100
+noa 110 plain feet=slippers from=left by=walk in=1.2
+ひびき> … あった=ある 。 | ...{あった There (it) is}.
+* clock none
+* sound thunder
+* wait 1.4
++ xn5thum 236 114 90 back id=h
+ドン> んー … 。 | {んー Hmmm}... | off
+* hide h
+noa shock
+* wait 1
+ひびき> … え ？ | ...{え Huh}?
+[xn5thall mid time=night] Hibiki stands close to the big drum, with one hand on its skin.
++ xn5tbig 230 262 130 back
+noa 130 puzzled down,out
+* sound thunder
+* wait 1.2
++ xn5thum 230 163 116 back id=h
+ドン> んー … 。 | {んー Hmmm}... | off
+noa love
+ひびき> … 太鼓[たいこ] も 、 聞[き]いて=聞く いる 。 | ...The {太鼓 drum} (is) {聞いて+いる listening}, {も too}.
+* mark hum
+* hide h
+* wait .8
+[xn5thall wide time=night] Dad bursts in, much too loud. Hibiki jumps.
++ xn5tbig 236 190 100 back
+noa 150 shock feet=slippers
+kofi 48 happy feet=slippers from=left by=run in=.7
+* sound door-slide
+お父[とう]さん> ひびき ！ ！ 忘[わす]れ物[もの] 、 あった=ある ？ ！ | {ひびき Hibiki}!! Was your {忘れ物 lost thing} {あった there}?! | shout
+noa angry
+ひびき> しー ！ | {しー Shh}!
+kofi puzzled
+お父[とう]さん> え ？ | {え Huh}?
+noa plain
+ひびき> … 雷[かみなり] の 後[あと] で 、 太鼓[たいこ] が 「 んー 」 と 言[い]った=言う 。 | ...{後+で After} the {雷 thunder}, the {太鼓 drum} {言った said} "{んー hmmm}."
+* sound thunder
+* wait 1.6
+お父[とう]さん> … 何[なに] も 、 聞[き]こえなかった=聞こえる よ 。 | ...(I) {聞こえなかった couldn't hear} {何+も anything}.
+noa happy
+ひびき> 小[ちい]さい 音[おと] 。 とても 、 小[ちい]さい 音[おと] 。 | A {小さい quiet} {音 sound}. A {とても very} {小さい#2 quiet} {音#2 sound}.
+* wait .8
+* sound wood-tap
+* wait 1.2
+&= next | 速[はや]い 、 速[はや]い ！ | Faster, Faster!
+[xn5thall wide] Takeru and Saki play the small drums, and both of them are out of breath.
+* noise cicadas
++ xn5tsmall 90 190 90
++ xn5tsmall 220 190 90
+kai 90 dizzy hold,up hold=xn5tstick,l,80;xn5tstick,r,80 under=1 feet=slippers
+hina 220 dizzy up,hold hold=xn5tstick,l,80;xn5tstick,r,80 under=1 feet=slippers
+さき> 速[はや]い ！ 速[はや]い よ ！ | (It's) {速い fast}! (It's) {速い#2 fast}!
+? ひびき の 音[おと] は 、 どう でした=です か 。 | とても 小[ちい]さかった=小さい です 。 | 一番[いちばん] 大[おお]きかった=大きい です 。 | 音[おと] は 、 ありませんでした=ある 。
+= ton | Takeru said it was quieter than a cat's footsteps. But there was a sound. | What was Hibiki's sound like?
+^ 「 猫[ねこ] の 足[あし] の 音[おと] より 、 小[ちい]さい 」 と 言[い]いました 。 でも 、 音[おと] は ありました 。
+? たける は 、 どうして 怒[おこ]りました=怒る か 。 | 大[おお]きい 太鼓[たいこ] を 打[う]ちたかった=打つ です から 。 | 小[ちい]さい 太鼓[たいこ] が なかった=ない です から 。 | さき の 音[おと] が 、 大[おお]きかった=大きい です から 。
+= biggest | Takeru plays the loudest, so he was sure the big drum was his. | Why did Takeru get angry?
+^ たける の 音[おと] は 、 大[おお]きい です 。 でも 、 一番[いちばん] 大[おお]きい 太鼓[たいこ] は 、 ひびき の 太鼓[たいこ] です 。
+? 夜[よる] 、 太鼓[たいこ] は 、 いつ 「 んー 」 と 言[い]いました=言う か 。 | 雷[かみなり] の 後[あと] で 。 | 雷[かみなり] の 前[まえ] に 。 | お父[とう]さん の 声[こえ] の 後[あと] で 。
+= hum | A big drum's skin moves a little when there's a loud sound nearby. Hibiki heard it, and Dad didn't. | At night, when did the drum hum?
+^ 雷[かみなり] の 音[おと] が しました 。 その 後[あと] で 、 太鼓[たいこ] が 「 んー 」 と 言[い]いました 。
+~ 一番 is "the most": 一番大きい, "the biggest". より is "than": 猫より小さい, "smaller than a cat". の turns a verb into a thing: 打つのが好き, "I like playing".
+^ 「 一番[いちばん] 大[おお]きい 」 、 「 猫[ねこ] より 小[ちい]さい 」 、 「 打[う]つ の が 好[す]き 」 。

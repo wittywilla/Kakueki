@@ -151,5 +151,31 @@
   "shop": "xn5mshop",
   "clock": "xn5mclock",
   "awning": "xn5mshop"
+ },
+ "the-quiet-drum": {
+  "drum": "xn5tbig xn5tbigtear xn5tsmall xn5topen xn5tskin",
+  "drums": "xn5tbig xn5tsmall",
+  "big drum": "xn5tbig xn5tbigtear xn5topen",
+  "stick": "xn5tstick",
+  "sticks": "xn5tstick",
+  "window": "xn5thall xn5tworkshop",
+  "windows": "xn5thall",
+  "bottle": "xn5tbottle",
+  "pillow": "xn5tpillow",
+  "pot": "xn5tpot",
+  "floor": "xn5thall xn5tworkshop room",
+  "lanterns": "xn5tstreet",
+  "lantern": "xn5tstreet",
+  "stage": "xn5tbase",
+  "street": "xn5tstreet",
+  "river": "xn5triver",
+  "houses": "xn5triver",
+  "brush": "brush",
+  "writing": "xn5tinside xn5tinsidenew",
+  "wood": "xn5tinside xn5tinsidenew",
+  "names": "xn5tinside",
+  "skin": "xn5tbig xn5tbigtear xn5tedge xn5tskin xn5topen",
+  "tear": "xn5tedge xn5tbigtear",
+  "door": "xn5tworkshop xn5thall"
  }
 }
