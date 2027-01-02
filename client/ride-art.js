@@ -11,10 +11,11 @@ const rider = (kind, x, y, k = .5) => animal(kind, x, y, k);
 const RIDERS = ['rabbit', 'bear', 'shiba'];
 // Passengers seen through the windows: nothing shows below y, where the side of the vehicle starts.
 const behind = (y, code) => `<svg x="0" y="50" width="400" height="${y - 50}" viewBox="0 50 400 ${y - 50}">${code}</svg>`;
+const driver = (x, y, w, h) => `<svg x="${x}" y="${y}" width="${w}" height="${h}" viewBox="${x} ${y} ${w} ${h}">${rider('shiba', x + w / 2, y + h * .64, w / 60)}</svg>`;
 const bus = o => {
   const b = o.place || {}, q = b.paint || '#2F9A63', front = (b.door || 'front') === 'front', coach = b.coach;
   return r(14, 44, 372, 120, '#F7F5EC', 14) + r(14, 112, 372, 50, q, 6) + r(14, 108, 372, 5, '#FFFFFF') + [92, 138, 262, 310].map(x => r(x, 66, 42, 40, '#A9CBD8', 4)).join('') + r(20, 62, 16, 48, '#A9CBD8', 5)
-    + behind(106, rider('shiba', 30, 92, .42) + RIDERS.map((k, i) => rider(k, [113, 283, 331][i], 92, .44)).join(''))
+    + driver(20, 62, 16, 46) + behind(106, RIDERS.map((k, i) => rider(k, [113, 283, 331][i], 92, .44)).join(''))
     + leaves(44, 64, 38, 94) + (coach ? r(196, 118, 84, 38, '#E9EEF0', 3, 'stroke="#8C98A0" stroke-width="2"') + t(238, 142, 'トランク', '#33434C', 13) : leaves(192, 64, 58, 94))
     + r(104, 46, 84, 17, '#14181A', 3) + t(146, 59, `${b.no || ''} ${b.to || ''}`.trim(), '#FFC163', b.to?.length > 5 ? 9.5 : 11.5)
     + (coach ? plate(63, 46, 42, '入口', '#1F5FA8') : plate(63, 46, 42, front ? '入口' : '出口', front ? '#1F5FA8' : '#5A6670') + plate(221, 46, 46, front ? '出口' : '入口', front ? '#5A6670' : '#1F5FA8'))
@@ -48,7 +49,7 @@ Object.assign(FRAMES, {
 Object.assign(SAFE, { 'go-bus': [14, 190], 'go-busoff': [14, 190], 'go-busin': [4, 192] });
 // Trams run down the middle of the road, and you wait on a narrow platform between the traffic and the tracks.
 const tram = o => { const b = o.place || {}, q = b.paint || '#3E8E5A', front = (b.door || 'mid') === 'front';
-  return ln('M200 40l-18-20h36z', '#5A6670', 3) + r(20, 40, 360, 8, '#8C98A0', 4) + r(14, 46, 372, 112, '#F7F5EC', 16) + r(14, 112, 372, 40, q) + r(14, 104, 372, 5, q) + r(20, 60, 18, 42, '#A9CBD8', 5) + r(362, 60, 18, 42, '#A9CBD8', 5) + [92, 138, 264, 312].map(x => r(x, 62, 42, 40, '#A9CBD8', 5)).join('') + behind(102, rider('shiba', 32, 90, .4) + rider('rabbit', 113, 90, .44) + rider('bear', 285, 90, .44))
+  return ln('M200 40l-18-20h36z', '#5A6670', 3) + r(20, 40, 360, 8, '#8C98A0', 4) + r(14, 46, 372, 112, '#F7F5EC', 16) + r(14, 112, 372, 40, q) + r(14, 104, 372, 5, q) + r(20, 60, 18, 42, '#A9CBD8', 5) + r(362, 60, 18, 42, '#A9CBD8', 5) + [92, 138, 264, 312].map(x => r(x, 62, 42, 40, '#A9CBD8', 5)).join('') + driver(20, 60, 18, 42) + behind(102, rider('rabbit', 113, 90, .44) + rider('bear', 285, 90, .44))
     + leaves(46, 58, 40, 98) + leaves(194, 58, 56, 98) + plate(66, 46, 40, front ? '入口' : '出口', front ? '#1F5FA8' : '#5A6670', 9) + plate(222, 46, 46, front ? '出口' : '入口', front ? '#5A6670' : '#1F5FA8', 9) + r(100, 47, 84, 14, '#14181A', 2) + t(142, 58, `${b.no || ''} ${b.to || ''}`.trim(), '#FFC163', 9.5) + c(22, 130, 5, '#FFF3C4') + [70, 120, 280, 330].map(x => `<g class="wheel">${c(x, 163, 9, '#2A3238') + ln(`M${x - 4} 163h8`, '#9AA8AF', 2)}</g>`).join('') + r(50, 154, 300, 6, '#4B5A63', 2); };
 const island = (o, cls) => sky(o.weather, 170) + back(o, 150) + r(0, 148, 400, 92, '#8D969C') + r(0, 150, 400, 3, '#C9CDD0') + ln('M0 16h400', '#6B7C88', 1.6) + r(0, 168, 400, 3, '#DDE3E6') + r(0, 177, 400, 3, '#DDE3E6') + (cls === 'none' ? '' : `<g class="${cls}">${tram(o)}</g>`) + r(0, 184, 400, 38, '#C9CDD0') + r(0, 184, 400, 7, '#F2C14E') + r(0, 222, 400, 18, '#7B868D') + many(7, i => r(8 + i * 62, 229, 34, 4, '#F4F7F8', 1)) + ln('M0 212h400', '#8C98A0', 2)
   + (() => { const x = (o.place?.door || 'mid') === 'front' ? 16 : 372; return r(x - 9, 211, 18, 5, '#8C98A0', 2) + r(x - 2, 86, 4, 127, '#5A6670') + r(x - 15, 74, 30, 26, '#2F6FB0', 3) + t(x, 91, '電停', '#fff', 11); })() + (o.stop && cls === 'leaving' ? plate(200, 20, 30 + o.stop.length * 15, o.stop, '#2F6FB0', 14) : '');
