@@ -1,6 +1,7 @@
 // Settings: the voice, where every other choice lives, and what can only be set when Kakueki starts.
 import { h, api, S, toast } from './core.js';
 import { donateButtons } from './donate.js';
+import { awayState } from './server-away.js';
 import { channelName } from './server-care.js';
 import { voice } from './server-voice.js';
 import { LOOKS, mini, moodOf, wear } from './server-art.js';
@@ -21,7 +22,7 @@ const keeping = (d, again) => d.original !== undefined && panel('Lessons you\'ve
 
 export async function settings(d, again, page, arg, X) {
   const desk = S.user.desktop, dock = d.net.docker, on = x => (x ? 'On' : 'Off'), COLS = ['Setting', 'Now', ''], START = ['Setting', 'Now', 'Technical name', ''];
-  const places = [['New accounts', d.signup ? 'Open' : 'Closed', 'people/signup', 'People'], ['Daily backup', on(d.autoBackup), 'backups/daily', 'Backups'], !desk && ['Home network', dock || d.secure ? 'Set outside Kakueki' : d.home ? 'Can connect' : 'Can\'t connect', 'devices/phone', 'Devices'], !desk && ['Where updates come from', channelName(d.channel), 'updates/channel', 'Updates']].filter(Boolean);
+  const places = [['New accounts', d.signup ? 'Open' : 'Closed', 'people/signup', 'People'], ['Daily backup', on(d.autoBackup), 'backups/daily', 'Backups'], !desk && ['Home network', dock || d.secure ? 'Set outside Kakueki' : d.home ? 'Can connect' : 'Can\'t connect', 'devices/phone', 'Devices'], !desk && d.remote && ['Away from home', d.remote.on === null ? 'Not chosen, so it\'s off' : awayState(d.remote).name, 'devices/away', 'Devices'], !desk && ['Where updates come from', channelName(d.channel), 'updates/channel', 'Updates']].filter(Boolean);
   const starts = [
     ['port', 'Port', String(d.net.port), 'The number at the end of the address. Change it only if another program already uses this one.', dock ? 'KAKUEKI_PORT' : 'PORT', '4700'],
     ['host', 'Who can reach the server', dock ? 'Set in Docker' : d.home ? 'Home network' : 'This computer', dock ? 'The address Docker listens on.' : 'Most people should use the button on the Devices page instead. This does the same from the start file.', dock ? 'KAKUEKI_BIND' : 'HOST', '0.0.0.0'],

@@ -120,3 +120,9 @@ test('one person can be brought back from a backup, and nobody else changes', as
   // Nothing changes when it can't be done
   const was = all(taken); writeFileSync(join(dir, 'backups/broken.db'), 'not a database'); assert.equal((await a('admin/backup', { do: 'bring-back', name: 'broken.db', id: taken })).status, 400); assert.equal((await a('admin/backup', { do: 'bring-back', name, id: 999 })).status, 404); assert.equal((await a('admin/backup', { do: 'bring-back', name: '../kakueki.db', id: 1 })).status, 404); assert.equal(all(taken), was); assert.ok((await a('admin')).backups.some(x => x.name.startsWith('before-return-')));
 });
+test('the owner\'s address for using the server away from home is checked before it\'s saved', () => {
+  const src = readFileSync(new URL('../client/server-away.js', import.meta.url), 'utf8'), at = src.indexOf('export function addressTrouble'), { addressTrouble: t } = new Function(src.slice(at, src.indexOf('\n}', at) + 2).replace('export ', '') + ';return { addressTrouble };')();
+  for (const ok of ['home.example.com', 'Home.Example.com ', '203.0.113.7', '2001:db8::7', '[2001:db8::7]', 'a-b.example', '172.32.0.1']) assert.equal(t(ok), null, ok);
+  for (const inside of ['192.168.1.20', '10.0.0.4', '172.16.5.1', '127.0.0.1', '169.254.1.1', 'localhost', 'kakueki.local', 'server.lan', '::1', 'fe80::1', 'fd00::2']) assert.match(t(inside), /only works inside/, inside);
+  for (const no of ['', 'https://home.example.com', 'home.example.com/', 'home.example.com:4650', '203.0.113.7:4650', '203.0.113', '300.1.1.1', 'my home.com', '-a.com', 'home']) assert.match(t(no), /^Enter a name/, no);
+});

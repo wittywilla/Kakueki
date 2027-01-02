@@ -8,6 +8,7 @@ export const when = t => (t ? new Date(t).toLocaleString('en-GB', { dateStyle: '
 const midnight = t => new Date(t).setHours(0, 0, 0, 0);
 // "Today", "Yesterday", a weekday, then the date.
 export const near = t => { if (!t) return 'Not yet'; const n = Math.round((midnight(Date.now()) - midnight(t)) / 864e5); return n <= 0 ? 'Today' : n === 1 ? 'Yesterday' : n < 7 ? new Date(t).toLocaleDateString('en-GB', { weekday: 'long' }) : day(t); };
+export const lower = t => t.replace(/^(Today|Yesterday)$/, x => x.toLowerCase());
 export const size = b => (b > 1e9 ? (b / 1e9).toFixed(b > 1e10 ? 0 : 1) + ' GB' : b > 1e6 ? (b / 1e6).toFixed(b > 1e7 ? 0 : 1) + ' MB' : Math.max(1, Math.round(b / 1e3)) + ' KB');
 export const plural = (n, w, many = w + 's') => `${n.toLocaleString('en')} ${n === 1 ? w : many}`;
 // Small things remembered on this device only, such as a hidden checklist. Nothing here matters if it's lost.
