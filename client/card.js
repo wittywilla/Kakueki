@@ -1,4 +1,5 @@
 // The IC card: tap in each day, charge it by studying, spend points on Mike and new designs.
+import { bookLink } from './my-stamps.js';
 import { h, S, $app, api, toast, sheet, dayId, speak } from './core.js';
 import { mike } from './mascot.js';
 import { sfx } from './sound.js';
@@ -111,7 +112,7 @@ function calendar(view, move) {
   const nav = (step, label, glyph, ok) => h('button.calnav', { type: 'button', 'aria-label': label, 'data-step': step, disabled: !ok, onclick: () => move(step) }, h('span', { 'aria-hidden': 'true' }, glyph));
   return h('section.panel', h('div.calhead', h('h2', { 'aria-live': 'polite' }, view.toLocaleDateString('en', { month: 'long', year: 'numeric' })), nav(-1, 'Previous month', '‹', today(new Date(y, m, 1)) > first), nav(1, 'Next month', '›', today(new Date(y, m + 1, 1)) <= t)),
     h('div.calweek', { 'aria-hidden': 'true' }, [...'MTWTFSS'].map(d => h('span', d))), h('ol.cal', Array.from({ length: lead }, () => h('li', { 'aria-hidden': 'true' })), cells),
-    h('p.calkey', h('span', h('i.k-on'), `${days(studied)} studied`), h('span', h('i.k-x'), transfers === 1 ? '1 transfer ' : `${transfers} transfers `, h('span', { lang: 'ja' }, '乗り換え'))));
+    h('p.calkey', h('span', h('i.k-on'), `${days(studied)} studied`), h('span', h('i.k-x'), transfers === 1 ? '1 transfer ' : `${transfers} transfers `, h('span', { lang: 'ja' }, h('ruby', '乗', h('rt', 'の')), 'り', h('ruby', '換', h('rt', 'か')), 'え'))));
 }
 export function cardPage() {
   const page = $app().querySelector('.page'); let view = new Date(), news = null, mood = 'happy'; view = new Date(view.getFullYear(), view.getMonth(), 1);
@@ -157,8 +158,8 @@ export function cardPage() {
   const cal = () => calendar(view, step => { view = new Date(view.getFullYear(), view.getMonth() + step, 1); const old = page.querySelector('.calhead').parentNode, fresh = cal(); old.replaceWith(fresh); const b = fresh.querySelector(`[data-step="${step}"]`); (b.disabled ? fresh.querySelector('.calnav:not(:disabled)') : b)?.focus({ preventScroll: true }); });
   function render() {
     const n = streak(), [box, ...below] = gate();
-    page.replaceChildren(h('h1', 'IC card'), h('div.cardrow', box, h('div.cardside', below, goalRing(false), h('ul.earn', [[EARN.answer, 'Every answer, right or wrong'], [EARN.journey, 'A new story or side quest'], [EARN.ending, 'A new ending in an animated quest'], [EARN.exam, 'A JLPT practice test']].map(([p, t]) => h('li', h('b', `+${p}`), h('span', t)))), h('p.muted', 'Points never expire, and you don\'t lose anything for taking a day off.'))),
-      h('section.panel', h('h2', `${days(n)} of study`), h('p.muted', 'This number only ever goes up. If you take a break, that\'s just a transfer (', h('span', { lang: 'ja' }, '乗り換え'), '), and we\'ll be here when you get back.'), giftLine()),
+    page.replaceChildren(h('h1', 'IC card'), h('div.cardrow', box, h('div.cardside', below, goalRing(false), h('ul.earn', [[EARN.answer, 'Every answer, right or wrong'], [EARN.journey, 'A new story or side quest'], [EARN.ending, 'A new ending in an animated quest'], [EARN.exam, 'A JLPT practice test']].map(([p, t]) => h('li', h('b', `+${p}`), h('span', t)))), h('p.muted', 'Points never expire, and you don\'t lose anything for taking a day off.'), bookLink())),
+      h('section.panel', h('h2', `${days(n)} of study`), h('p.muted', 'This number only ever goes up. If you take a break, that\'s just a transfer (', h('span', { lang: 'ja' }, h('ruby', '乗', h('rt', 'の')), 'り', h('ruby', '換', h('rt', 'か')), 'え'), '), and we\'ll be here when you get back.'), giftLine()),
       cal(), shelf('design', 'Card designs'), shelf('hat', "Mike's wardrobe"));
   }
   render();

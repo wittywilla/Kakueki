@@ -78,3 +78,7 @@ test('what older.js adds works like the real thing', () => {
   const both = code => assert.equal(JSON.stringify(vm.runInContext(code, box)), JSON.stringify(vm.runInNewContext(code)), code);
   for (const c of ['[1,2,3].at(-1)', '[1,2,3].at(0)', '[1,2,3].at(9)??null', '[1,2,3].at(-4)??null', '[1,2,3].at()', '"あいう".at(-1)', '"abc".at(1)', 'new Float32Array([1,2]).at(-1)', '[1,5,2].findLastIndex(x=>x>1)', '[1].findLastIndex(x=>x>1)', '[].findLastIndex(x=>1)', 'Object.hasOwn({a:1},"a")', 'Object.hasOwn({},"toString")', 'Object.keys([1])', '(()=>{const o=[];for(const k in [1])o.push(k);return o})()']) both(c);
 });
+test('no :has() inside another, which browsers ignore along with its whole rule', () => {
+  const nested = sel => { for (let i = sel.indexOf(':has('); i >= 0; i = sel.indexOf(':has(', i + 1)) { let d = 1, j = i + 5; while (j < sel.length && d) { if (sel[j] === '(') d++; if (sel[j] === ')') d--; j++; } if (sel.slice(i + 5, j).includes(':has(')) return true; } return false; };
+  assert.ok(nested('.a:not(:has(.b:not(:has(.c))))')); assert.ok(!nested('.a:has(.b):has(.c)')); assert.deepEqual(sheets.flatMap(f => rules(read(f)).map(r => r[1]).filter(nested)), []);
+});

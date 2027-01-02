@@ -2,6 +2,7 @@
 // Moods: happy, cheer, think, surprised, sleepy, proud, love, wave, conductor, oops, excited, yum, sing.
 // Mike never scolds or looks sad. Every mood is friendly, "oops" most of all.
 import { S } from './core.js';
+import { pace } from './art.js';
 
 const INK = '#4A353B', EYE = '#33242A', FUR = '#FFFBF5', DARK = '#66525B', ORANGE = '#F9AE57', PINK = '#FFB6BE', GOLD = '#FFCB4D', RED = '#E9575A';
 const line = (d, w = 4, c = EYE) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}"/>`;
@@ -114,14 +115,18 @@ const LABEL = {
 export function mike(mood = 'happy', size = 120, hat = S.settings.hat || 'cap') {
   if (!Object.hasOwn(LABEL, mood)) mood = 'happy';
   if (!Object.hasOwn(HAT, hat)) hat = 'cap';
+  const el = document.createElement('span'), draw = m => { el.className = 'mike mike-' + m; el.innerHTML = picture(m, hat); };
+  el.style.cssText = `width:${size}px;${pace()}`; el.setAttribute('role', 'img'); el.setAttribute('aria-label', `Mike the cat, ${LABEL[mood]}`); draw(mood);
+  // For react.js: another look for a moment. Gives back the way to undo it. The label stays, so screen readers aren't told about a passing smile.
+  el.look = m => { draw(m); return () => draw(mood); };
+  return el;
+}
+function picture(mood, hat) {
   const [hatShape, hatDetail] = HAT[hat], [neckShape, neckDetail] = NECK[hat] || NECK.collar;
   const back = BACK[mood] || '', front = FRONT[mood] || '';
-  const el = document.createElement('span');
-  el.className = 'mike mike-' + mood; el.style.width = size + 'px';
-  el.setAttribute('role', 'img'); el.setAttribute('aria-label', `Mike the cat, ${LABEL[mood]}`);
   // Fixed markup only: nothing here comes from user input. No ids, so any number of Mikes can share a page.
   // The m-halo copy is the white sticker edge that keeps dark parts visible on dark backgrounds. It moves with the same classes.
-  el.innerHTML = `<svg viewBox="0 0 200 200" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+  return `<svg viewBox="0 0 200 200" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
 <g class="m-halo" stroke="#fff" stroke-width="13" fill="#fff"><g class="m-tail"><path class="m-limb" d="${TAIL}" fill="none"/></g><path d="M38 160L72 146V182H46z" stroke="none"/>${back}<path d="${BODY}"/>${neckShape}
 <g class="m-head"><g class="m-ear-l"><path d="${EAR_L}"/></g><g class="m-ear-r"><path d="${EAR_R}"/></g><path d="${HEAD}"/>${hatShape}</g>${front}</g>
 <g class="m-tail">${limb(TAIL, ORANGE)}${line('M25 164Q23 151 33 150', 16, DARK)}</g>${back}
@@ -132,5 +137,4 @@ export function mike(mood = 'happy', size = 120, hat = S.settings.hat || 'cap') 
 <g fill="#FF9DA8" opacity="${mood === 'love' || mood === 'oops' ? .95 : .7}"><ellipse cx="54" cy="123" rx="9.500" ry="6"/><ellipse cx="146" cy="123" rx="9.500" ry="6"/></g>
 ${EYES[mood]}${MOUTH[mood]}<path d="M96.500 112h7q2 0 .8 1.800l-3 3.400q-1.300 1.200-2.600 0l-3-3.400q-1.200-1.800.8-1.800z" fill="#EE7384"/>
 <g stroke="${INK}" stroke-width="3.500">${hatShape}</g>${hatDetail}</g>${front}${FX[mood] || ''}</svg>`;
-  return el;
 }

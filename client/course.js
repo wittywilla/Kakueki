@@ -45,6 +45,6 @@ export function placement() {
     fill($app(), page); add(page, mike(right > m.asked.length / 2 ? 'proud' : 'happy', 150), h('p.arrive', { lang: 'ja' }, 'ここから！'), h('h1', `Start at ${stop.name}`), h('p.lead', `${LINES[stop.line].name}. ${right} of ${m.asked.length} right.`),
       h('p', sure >= .78 ? 'This looks like the right place for you.' : 'This is our best guess. If it feels too easy, skip ahead whenever you like.'),
       h('p.muted', warm ? 'You\'ve been here before, so it\'ll make a good warm-up.' : fillIn.length ? `We'll skip the ${fillIn.length} words and characters that come before this. They'll pop up in your reviews now and then, so you can catch anything you've forgotten.` : old && old !== stop ? 'You\'ll keep all your progress.' : ''),
-      h('div.stack', h('button.btn.main.wide', { onclick: settle }, 'Start here'), h('button.btn.wide', { onclick: async () => { await saveSettings({ courseAsked: info().version }); go('#/'); } }, 'Go back to where I was')), h('p.muted', 'You can retake this any time in Settings.')); scrollTo(0, 0);
+      h('div.stack', h('button.btn.main.wide', { 'data-lock': 'level', onclick: settle }, 'Start here'), h('button.btn.wide', { onclick: async () => { await saveSettings({ courseAsked: info().version }); go('#/'); } }, 'Go back to where I was')), h('p.muted', 'You can retake this any time in Settings.')); scrollTo(0, 0);
   }
 }

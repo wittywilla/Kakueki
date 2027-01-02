@@ -46,11 +46,18 @@ export const cardKey = (item, skill) => item + '\n' + skill;
 export const card = (item, skill = 'recognise') => S.cards.get(cardKey(item, skill));
 export const known = id => { const c = card(id); return !!c && c.rating > 1; };
 
-export async function api(path, body) {
+// Which stretch of progress this is. A reset starts a new one, and nothing made before it is ever sent again (server/ERASING.md).
+export const era = () => S.data?.era || '', ours = r => (r.era || '') === era();
+// Parental controls: when something needs the PIN, this asks for it and tries once more. parental.js sets it.
+let onLocked = null; export const whenLocked = fn => { onLocked = fn; };
+export async function api(path, body, asked) {
+  if (body && S.data?.era !== undefined) body = { era: S.data.era, ...body };
   const r = await fetch('/api/' + path, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {});
   const data = await r.json().catch(() => ({}));
-  if (!r.ok) { const e = new Error(data.error || 'Something went wrong. Please try again.'); e.status = r.status; e.data = data; if (r.status !== 401 && r.status !== 423) dispatchEvent(new CustomEvent('kk-api', { detail: `${path.split('?')[0]} (${r.status})` })); throw e; }
-  return data;
+  if (r.status === 423 && data.need === 'pin' && onLocked && !asked && await onLocked(data.lock)) return api(path, body, true);
+  if (!r.ok) { const e = new Error(data.error || 'Something went wrong. Please try again.'); e.status = r.status; e.data = data; if (r.status === 409 && data.reset) dispatchEvent(new Event('kk-reset')); else if (r.status !== 401 && r.status !== 423 && !/^(sync|carry|join)/.test(path)) dispatchEvent(new CustomEvent('kk-api', { detail: `${path.split('?')[0]} (${r.status})` })); throw e; }
+  if (data.newStamps) dispatchEvent(new CustomEvent('kk-stamps', { detail: data.newStamps }));
+  if (body) dispatchEvent(new CustomEvent('kk-saved', { detail: path })); return data; // client/sync.js sends it on
 }
 const store = { get: k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 // The course is too big for localStorage in Safari, which stops at 5 MB, so it has a database of its own.
@@ -60,15 +67,21 @@ const keep = (mode, ask) => new Promise((yes, no) => {
 });
 export async function loadAll() {
   try {
-    const [content, data] = await Promise.all([S.content || api('content'), api('state')]);
+    const [content, data] = await Promise.all([S.content?.whole || S.content || api('content'), api('state')]);
     const mine = data.user.inside; // the app that carries everything has all this already
-    if (content !== S.content && !mine) keep('readwrite', s => s.put(content, 'content')).then(() => localStorage.removeItem('kk-content')).catch(() => {});
-    useContent(content); useState(data); if (!mine) store.set('kk-state', data);
+    if (content !== (S.content?.whole || S.content) && !mine) keep('readwrite', s => s.put(content, 'content')).then(() => localStorage.removeItem('kk-content')).catch(() => {});
+    useContent(shelf(content, data)); useState(data); if (!mine) store.set('kk-state', data);
   } catch (e) {
     if (e.status) throw e;
     const c = await keep('readonly', s => s.get('content')).catch(() => null) || store.get('kk-content'), d = store.get('kk-state'); if (!c || !d) throw e;
-    useContent(c); useState(d); toast('You\'re offline. We\'ll save your answers once you\'re back.');
+    useContent(shelf(c, d)); useState(d); toast('You\'re offline. We\'ll save your answers once you\'re back.');
   }
+}
+// A parent can keep reading to easier levels. What's harder is left out here, once, so no page has to think about it. Lessons are never touched.
+export const easyEnough = (level, most) => !most || (typeof level === 'number' ? level : 6 - +level[1]) <= 6 - +most[1];
+function shelf(c, d) {
+  const most = (d.controls?.on && d.controls.most) || null; if (S.content && (S.content.whole || S.content) === c && (S.content.most || null) === most) return S.content; if (!most) return c;
+  const ok = x => easyEnough(x.level, most), sp = c.spoken; return { ...c, whole: c, most, journeys: c.journeys.filter(ok), ...(sp && { spoken: Object.fromEntries(Object.entries(sp).map(([k, v]) => [k, Array.isArray(v) ? v.filter(ok) : v])) }) };
 }
 function useContent(c) {
   if (S.content === c) return;
@@ -80,20 +93,21 @@ function useState(d) {
   S.cards = new Map(d.cards.map(c => [cardKey(c.item, c.skill), c]));
   // Answers given offline and not yet sent still count on this device.
   for (const r of queue()) local(r);
-  document.documentElement.dataset.theme = setting('theme');
+  for (const { path, body: b } of later()) { if (path === 'scenes') { const q = (d.scenes[b.id] ??= {}); q[b.ending] ??= 1; } if (path === 'journeys') d.journeys[b.id] ??= { best: b.score, total: b.total, times: 1 }; }
+  document.documentElement.dataset.theme = setting('theme'); dispatchEvent(new Event('kk-state'));
 }
 export const now = () => Date.now() + (S.skew || 0);
 const qKey = () => 'kk-queue-' + (S.user?.name || '').toLowerCase();
-const queue = () => store.get(qKey()) || [];
+const queue = () => (store.get(qKey()) || []).filter(ours); // answers from before a reset are left out, and go the next time this is saved
 const local = r => { const k = cardKey(r.item, r.skill), c = S.cards.get(k); S.cards.set(k, { ...(c || { item: r.item, skill: r.skill, s: 1, d: 5, reps: 0, lapses: 0 }), rating: r.rating, last: r.ts, due: r.ts + (r.rating === 1 ? 600000 : Math.max(86400000, (c?.s || 1) * 86400000)) }); };
 export const dayId = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 let sending = null;
 export function record(list) {
-  const rows = list.map(r => ({ id: uid(), ts: now(), ...r })); if (!rows.length) return Promise.resolve();
+  const rows = list.map(r => ({ id: uid(), ts: now(), era: era(), ...r })); if (!rows.length) return Promise.resolve();
   store.set(qKey(), [...queue(), ...rows]); rows.forEach(local); return flush();
 }
 export function flush() {
-  return sending ??= (async () => {
+  catchUp(); return sending ??= (async () => {
     await null; // Lets `sending` be assigned first; with an empty queue the clean-up below would otherwise run too early.
     try {
       let q; while ((q = queue().slice(0, 500)).length) {
@@ -102,19 +116,23 @@ export function flush() {
         for (const c of r.cards) S.cards.set(cardKey(c.item, c.skill), c);
         S.data.progress = r.progress; S.data.wallet = r.wallet; for (const x of q) S.data.reviews.push([x.ts, 0, x.rating]);
       }
-    } catch (e) { if (e.status) toast(e.message); } finally { sending = null; }
+    } catch (e) { if (e.status && !e.data?.reset) toast(e.message); } finally { sending = null; }
   })();
 }
-addEventListener('online', () => S.user && flush());
+// Something finished with no connection is kept on this device and sent later, with its stamp to follow.
+const lKey = () => 'kk-later-' + (S.user?.name || '').toLowerCase(), later = () => (store.get(lKey()) || []).filter(x => ours(x.body)); let posting = null;
+export async function send(path, body) { try { return await api(path, body); } catch (e) { if (!e.status && !S.user?.inside) { store.set(lKey(), [...later(), { path, body: { era: era(), ...body } }].slice(-200)); e.kept = true; } throw e; } }
+const catchUp = () => posting ??= (async () => { await null; try { let x; while ((x = later()[0])) { try { await api(x.path, x.body); } catch (e) { if (!e.status || e.status === 401 || e.status >= 500) break; } store.set(lKey(), later().slice(1)); } } finally { posting = null; } })();
+addEventListener('online', () => S.user && (flush(), catchUp()));
 // Games only touch the schedule when it is fair: a due card, or a slip on something already learned.
 export function noteGame(item, skill, ok, source) {
   const c = card(item, skill); if (!c) return;
   if (!ok || c.due <= now()) record([{ item, skill, rating: ok ? 3 : 1, source }]);
 }
 export const dueCards = () => [...S.cards.values()].filter(c => c.due <= now() && S.items.has(c.item)).sort((a, b) => a.due - b.due);
-export async function saveSettings(patch) { Object.assign(S.settings, patch); document.documentElement.dataset.theme = setting('theme'); try { await api('settings', patch); } catch (e) { toast('Not saved: ' + e.message); } }
+export async function saveSettings(patch) { const was = S.settings; S.settings = { ...was, ...patch }; document.documentElement.dataset.theme = setting('theme'); try { await api('settings', patch); } catch (e) { if (e.status === 423) S.settings = was; else toast('Not saved: ' + e.message); } }
 
-export const unsaved = () => toast(S.user?.inside ? 'You finished, but Kakueki couldn\'t save it on this device.' : 'You finished, but we couldn\'t reach the server to save it.');
+export const unsaved = e => toast(e?.kept ? 'You\'re offline. This is saved on your device, and we\'ll send it once you\'re back.' : S.user?.inside ? 'You finished, but Kakueki couldn\'t save it on this device.' : 'You finished, but we couldn\'t reach the server to save it.');
 
 let toastTimer;
 export function toast(msg) { const t = document.getElementById('toast'); t.textContent = msg; t.className = 'on'; clearTimeout(toastTimer); toastTimer = setTimeout(() => (t.className = ''), 4000); }
@@ -194,7 +212,7 @@ export async function speak(text, opt = {}) {
 const once = new Set(), tell = t => { if (!once.has(t)) { once.add(t); toast(t); } };
 async function speakNow(text, opt) {
   if (!vox.voices.length) { tell(S.user?.inside ? 'This copy of Kakueki doesn\'t have its voice.' : S.user?.owner ? `${S.user.desktop ? 'Kakueki\'s voice isn\'t here yet' : 'The voice isn\'t on your server yet'}. You can add it in Settings.` : 'The voice isn\'t on this server yet. Its owner can add it.'); return false; }
-  if (text.length > 400) return false; const r = await speakVox(text, { rate: 1, ...opt }); if (r !== 'failed') return r;
+  if (!/[\p{L}\p{N}]/u.test(text)) return true; /* "…" is a silence, not a missing line */ if (text.length > 400) return false; const r = await speakVox(text, { rate: 1, ...opt }); if (r !== 'failed') return r;
   tell(navigator.onLine || S.user?.inside ? 'This line can\'t be read aloud yet.' : 'You\'re offline. Only lines you\'ve heard before can be read aloud.'); return false;
 }
 export const hush = () => { reading?.end(); stopPlayer?.(false); };

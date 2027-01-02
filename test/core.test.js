@@ -56,13 +56,18 @@ test('server end to end', async t => {
   assert.deepEqual(Object.keys(st.examInfo.N5).sort(), Object.keys(content.exams.N5.map(q => q.paper).reduce((a, p) => ({ ...a, [p]: 1 }), {})).sort(), 'papers are listed separately');
   assert.equal((await call('POST', '/api/journeys', { id: 'mike', score: 1, total: 2 })).status, 200); await call('POST', '/api/journeys', { id: 'mike', score: 2, total: 2 }); await call('POST', '/api/journeys', { id: 'mike', score: 0, total: 2 });
   assert.deepEqual((await call('GET', '/api/state')).body.journeys.mike, { best: 2, total: 2, times: 3 });
-  const at = n => new Date(Date.now() + n * DAY).toISOString().slice(0, 10), w0 = (await call('POST', '/api/tap', { day: at(0) })).body;
+  const at = n => new Date(Date.now() + n * DAY).toISOString().slice(0, 10), { newStamps, ...w0 } = (await call('POST', '/api/tap', { day: at(0) })).body; assert.ok(newStamps.some(s => s.id === 'days:1'), 'the first day has a stamp, and says so once');
   assert.deepEqual((await call('POST', '/api/tap', { day: at(0) })).body, w0, 'tapping twice pays once'); assert.equal((await call('POST', '/api/tap', { day: at(-9) })).status, 400);
   for (let i = 1; i <= 6; i++) db.prepare('INSERT INTO wallet VALUES(1,?,10,0)').run('tap:' + at(-i * 20)); // long gaps between visits
   db.prepare("DELETE FROM wallet WHERE key=?").run('tap:' + at(0)); const w7 = (await call('POST', '/api/tap', { day: at(0) })).body; assert.equal(w7.taps.length, 7); assert.ok(w7.owned.includes('scarf'), 'gaps never cost a streak gift');
   assert.equal((await call('POST', '/api/buy', { id: 'kabuto' })).status, 400); assert.equal((await call('POST', '/api/buy', { id: 'scarf' })).body.settings.hat, 'scarf');
   const many = Array.from({ length: 20 }, (_, i) => ({ id: 'g' + i, item: content.items[i].id, skill: 'recognise', rating: 3, ts: Date.now() })); const g1 = (await call('POST', '/api/reviews', { reviews: many, day: at(0), zone: 0 })).body.wallet; assert.deepEqual(g1.goals, [at(0)]);
   assert.equal((await fetch(base + '/..%2fserver%2findex.js')).status, 404); assert.equal((await fetch(base + '/%2e%2e/package.json')).status, 404);
+  // A gap in a list is skipped, and a name every object has isn't taken for one of ours.
+  const gap = await call('POST', '/api/reviews', { reviews: [null, { id: 'after-gap', item, skill: 'produce', rating: 3, ts }, 5, null] }); assert.deepEqual([gap.status, gap.body.cards.length], [200, 1]);
+  for (const level of ['constructor', '__proto__', 'toString']) { assert.equal((await call('GET', '/api/exam?level=' + level)).status, 404); assert.equal((await call('POST', '/api/exam', { level, ids: ['x'] })).status, 404); }
+  const odd = [null, [null], 5, 'constructor', '__proto__', {}, [5, 'constructor', {}]], KEYS = { reviews: ['reviews', 'day', 'zone'], known: ['items', 'of'], tap: ['day'], writing: ['rows', 'day'], scenes: ['id', 'ending', 'day'], buy: ['id'], settings: ['constructor', 'theme', 'toString'], journeys: ['id', 'score', 'total'], exam: ['level', 'ids', 'answers', 'seconds'], report: ['text', 'kind', 'logs'] };
+  for (const [p, keys] of Object.entries(KEYS)) for (const k of keys) for (const v of odd) { const base = { exam: { level: 'N5', ids: [content.exams.N5[0].id] }, scenes: { id: content.spoken.talks[0].id, ending: 'done' }, journeys: { id: 'mike' } }[p], x = await call('POST', '/api/' + p, { ...base, [k]: v }); assert.ok(x.status < 500, `${p} with ${k}: ${JSON.stringify(v)} answered ${x.status}`); }
   await call('POST', '/api/logout', {}); assert.equal((await call('GET', '/api/state')).status, 401);
   assert.equal((await call('POST', '/api/login', as('test', 'wrong-password'))).status, 401);
   assert.equal((await call('POST', '/api/login', as('TEST', 'long-enough-1'))).status, 200);

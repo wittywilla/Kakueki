@@ -455,7 +455,7 @@ export const BGS = {};
     + o(0, 4, 27, 27, W, 2.8) + o(0, 4, 21, 21, W, 1.4) + p(Array.from({ length: 12 }, (_, i) => { const a = i * Math.PI / 6, c = Math.sin(a), s = -Math.cos(a), q = i % 3 ? 18 : 16; return `M${r1(c * q)} ${r1(4 + s * q)}L${r1(c * 20)} ${r1(4 + s * 20)}`; }).join(''), 'none', 1.3)
     + p('M0 4V-10', 'none', 2.4) + p('M0 4l9 6', 'none', 3) + o(0, 4, 2, 2, K, 0);
   // A small devil. `m` is its mood: 0 cheeky, 1 sad, 2 holding out a contract.
-  const devil = m => { const sad = m === 1, wing = k => at(12 * k, 8, sad ? 38 * k : 0, 1, p(`M0 0q${6 * k}-16 ${22 * k}-18q${-1 * k} 6 ${-4 * k} 8q5 0 ${6 * k} 5q-5-1-${8 * k} 3q3 2 ${2 * k} 7q-${6 * k}-5-${18 * k}-5z`.replace(/--/g, ''), K, 1.6));
+  const devil = m => { const sad = m === 1, wing = k => at(12 * k, 8, sad ? 38 * k : 0, 1, p(`M0 0q${6 * k}-16 ${22 * k}-18q${-1 * k} 6 ${-4 * k} 8q5 0 ${6 * k} 5q-5-1-${8 * k} 3q3 2 ${2 * k} 7q-${6 * k}-5-${18 * k}-5z`.replace(/--/g, ' '), K, 1.6));
     const eye = x => sad ? o(x, -11, 3.2, 4, K, 0) + o(x + 1, -12.5, 1.1, 1.3, W, 0) : o(x, -12, 3.6, 4.6, K, 0) + o(x + 1.2, -13.8, 1.3, 1.5, W, 0);
     return wing(-1) + wing(1)
       + (sad ? p('M8 24q12 4 12 14', 'none', 2.4) + p('M20 38l-4.500 4h9z', K, 1.4) : p('M8 22q18 2 17-12', 'none', 2.4) + p('M25 10l-5 5.500l9 1z', K, 1.4))
