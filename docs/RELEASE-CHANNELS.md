@@ -17,7 +17,7 @@ Kakueki uses the same channels as WittyMediaServer. Work moves one way: **testin
 
 ## What an app gets
 
-The apps don't follow a channel and never update themselves. Each numbered release has its own downloads on the [releases page](https://github.com/wittywilla/Kakueki/releases), and you install the new one over the old one. Here's how on [a computer](DESKTOP.md#4-update), and on [a phone or tablet](MOBILE.md#update).
+The apps don't follow a channel and never update themselves. Each numbered release has its own downloads on [Kakueki's downloads page](DOWNLOAD.md), and you install the new one over the old one. Here's how on [a computer](DESKTOP.md#4-update), and on [a phone or tablet](MOBILE.md#update).
 
 An app that's connected to a server shows that server's version of the course.
 

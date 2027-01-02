@@ -73,6 +73,15 @@ For Kakueki Lite, start with "Kakueki Lite needs a Kakueki server, which is free
 
 Checked on 1 January 2027. Apple's page doesn't say how it treats the word "free", and Google's doesn't say how it treats a tip that unlocks nothing. Ask each store before adding a way to pay.
 
+## The guides
+
+Our guides are on GitHub, on the website and on every server, and the first two can lead to a way to donate. So each set of guides is made twice:
+
+- **`/docs/`** is the full set, with links to GitHub.
+- **`/docs/app/`** is the same, without this page, and without links to GitHub or kakueki.app. Their addresses are shown as plain text.
+
+An app from a store that hides the donate buttons only ever opens the second one. `client/help.js` chooses, with the same check as the buttons. An app that isn't using a server shows its own short answers, and no link, until the website has the guides.
+
 ## Building for a store
 
 `client/stores.js` decides. Each app we package must add `KakuekiApp/<version> (<store>)` to its user agent, for example `KakuekiApp/1.0 (steam)`. Only `github`, `itch` and `flathub` show the buttons. A missing or unknown name hides them, and so does any web view we don't recognize.

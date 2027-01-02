@@ -2,7 +2,9 @@
 
 ## Do you need a server?
 
-**Probably not.** Every app called **Kakueki** has everything inside. Get it from the [releases page](https://github.com/wittywilla/Kakueki/releases), and you don't need the rest of this page.
+**Probably not.** Every app called **Kakueki** has everything inside. [Download it](DOWNLOAD.md), and you don't need the rest of this page.
+
+**On an iPhone or iPad, yes, for now.** We plan to release Kakueki officially on iPhone and iPad later. There's no date yet. For now, the best way is your own Kakueki server, opened in your web browser. [The iPhone and iPad guide](IPHONE.md) goes through it step by step.
 
 **It's all free,** whichever you choose, and nothing is locked. Running your own server costs nothing either, apart from a computer and its electricity. The only thing you could ever pay for is optional support for the developers, and it unlocks nothing.
 
@@ -11,7 +13,7 @@
 | | Needs a server? | Can connect to one? | Works offline? | Good for |
 |---|---|---|---|---|
 | **[Kakueki for computers](DESKTOP.md)** | No | Yes | Yes | Mac, Windows and Linux |
-| **[Kakueki for phones and tablets](MOBILE.md)** | No | Yes | Yes | iPhone, iPad and Android |
+| **[Kakueki for phones and tablets](MOBILE.md)** | No | Yes | Yes | Android. On iPhone and iPad, it's an early test you build yourself |
 | **[Kakueki Lite](MOBILE.md)** | **Yes** | Yes | After connecting once | A small app for any device, if you have a server |
 | **[Your browser](INSTALL.md#4-install-the-app-on-each-device)** | **Yes** | Yes | After connecting once | Any device, with nothing to download |
 
@@ -91,7 +93,7 @@ sudo useradd --system --home-dir /var/lib/kakueki --shell /usr/sbin/nologin kaku
 ```
 
 ```bash
-sudo mkdir -p /opt/kakueki && sudo cp -R package.json start.mjs LICENSE LICENSE-CONTENT CREDITS.md server client content scripts third_party /opt/kakueki/ && sudo chmod -R a+rX /opt/kakueki
+sudo mkdir -p /opt/kakueki && sudo cp -R package.json start.mjs LICENSE LICENSE-CONTENT CREDITS.md server client content docs scripts third_party /opt/kakueki/ && sudo chmod -R a+rX /opt/kakueki
 ```
 
 ```bash
@@ -145,11 +147,11 @@ At first, only the server computer can open Kakueki. Phones and tablets work bes
 - [Https at home](CONNECT.md#https-at-home), with nothing leaving your network
 - [NetBird](CONNECT.md#netbird), [ZeroTier](CONNECT.md#zerotier), [WireGuard](CONNECT.md#wireguard), [Cloudflare Tunnel](CONNECT.md#cloudflare-tunnel) and [your own domain](CONNECT.md#your-own-domain)
 
-The server page has these too, under **Settings > Manage this server > Connect**, with your own addresses filled in.
+The server page has these too, under **Settings > Manage this server > Devices**, with your own addresses filled in.
 
 ### Plain http at home
 
-The easy way is **Let my home network in** on the server page, under **Connect**. It gives you [a code to scan](CONNECT.md#the-quickest-way-scan-a-code). The steps below do the same by hand.
+The easy way is **Let my home network in** on the server page, under **Devices**. It gives you [a code to scan](CONNECT.md#the-quickest-way-scan-a-code). The steps below do the same by hand.
 
 Nothing is encrypted on your network this way. Your password isn't sent, but someone watching could copy your sign-in or see your progress, so use it only on a network you trust. Never forward this port on your router. Leave `SECURE_COOKIE` off, or sign-in won't work.
 
@@ -170,6 +172,8 @@ You can use any of these with your server:
 - **A browser:** follow the steps below to install the server's own web page as an app.
 
 Open your Kakueki address in the browser named below. Use the https address if you set one up, because each address installs as a separate app with its own offline copy.
+
+On an iPhone or iPad, [this guide](IPHONE.md) has every step from the start.
 
 After installing, open the app once while connected and sign in. That saves the lessons for offline use. Menu names can change a little between versions.
 
@@ -250,7 +254,7 @@ With Docker or systemd, or to do it by hand:
 
 1. Make a backup.
 2. Stop the server.
-3. Replace the `server`, `client`, `content`, `scripts` and `third_party` folders and the files beside them with the new version. Delete the old folders rather than copying over them. **Leave `data`, `voice` and `.env` alone.**
+3. Replace the `server`, `client`, `content`, `docs`, `scripts` and `third_party` folders and the files beside them with the new version. Delete the old folders rather than copying over them. **Leave `data`, `voice` and `.env` alone.**
 4. Start the server. Installed apps pick up the new version the next time they open while connected.
 
 - **systemd:** in step 3, replace the copies in `/opt/kakueki`, then run the `chmod` part of the setup again.
@@ -270,13 +274,13 @@ Install Node updates as they come out if you run Kakueki without Docker.
 
 ## 7. Settings
 
-| Name | Default | Use |
-|---|---|---|
-| `PORT` | `4649` | The port the server uses. |
-| `HOST` | `127.0.0.1` | `0.0.0.0` lets other devices connect directly. Not needed with Tailscale or Caddy. |
-| `DATA_DIR` | `data` in the Kakueki folder | Where progress is saved. |
-| `ALLOW_SIGNUP` | off | `1` lets anyone who can reach the server create an account, whatever the server page says. |
-| `SECURE_COOKIE` | off | `1` when you use https. Sign in at the https address from then on, since plain http may no longer work. |
+Most things are on the server page. A few are set when the server starts, and the ones people need most are:
+
+- **`HOST`:** set it to `0.0.0.0` to let other devices connect directly. You don't need it with Tailscale or Caddy.
+- **`SECURE_COOKIE`:** set it to `1` when you use https. Sign in at the https address from then on, because plain http may no longer work.
+- **`PORT`:** use another number if 4649 is taken.
+
+[Every setting](SERVER.md#settings) is in the server guide.
 
 How to set one:
 
@@ -288,27 +292,21 @@ How to set one:
 
 ## 8. If something goes wrong
 
-- **`EADDRINUSE`:** another program, or a second copy of Kakueki, is using the port. Close it, or set a different `PORT`.
-- **The start window closes at once, with no address shown:** open a terminal in the Kakueki folder and run `node server/index.js` to see the message.
-- **Another device can't connect:** check that the server is running and the computer is awake. For plain http, also check `HOST`, the firewall, and that both devices are on the same network.
-- **You sign in and it asks again:** `SECURE_COOKIE=1` is set but the address is plain http. Use the https address, or turn the setting off.
-- **It doesn't work offline:** check that the address starts with `https://`, then open the app once while connected.
-- **"Too many tries" when signing in:** wait a minute, or up to 15 minutes after many wrong tries on one account. Behind Tailscale or Caddy, all devices share the one-minute limit.
-- **Docker says it can't write to `/data`:** this happens if you swap the volume for a folder of your own. That folder must belong to user ID 1000.
+Look for what you see in [Fix a problem](TROUBLESHOOTING.md#starting-a-server). It covers starting, connecting, signing in and Docker.
 
 ## 9. Add natural voices and speech recognition
 
 **Kakueki's own voice** reads the whole course aloud and sounds the same on every device. The phone and tablet app with everything inside already has it. On a server, the first time the owner opens the map, there's a **Get the voice** button. Press it once, and the server downloads the recording from GitHub, checks it, and keeps it in the data folder. It's also in **Settings > Voice** and on the server page. This works in Docker too.
 
-If the server can't reach the internet, download the `kakueki-voice` file from the [releases page](https://github.com/wittywilla/Kakueki/releases) on another computer. Put it in the `voice` folder inside the Kakueki folder without renaming it, then restart Kakueki. The recordings belong to the makers of each voice, and anybody who gets the file has to follow [their terms](VOICES.md#what-the-voices-terms-say).
+If the server can't reach the internet, download the `kakueki-voice` file from [Kakueki's downloads](DOWNLOAD.md#other-files) on another computer. Put it in the `voice` folder inside the Kakueki folder without renaming it, then restart Kakueki. The recordings belong to the makers of each voice, and anybody who gets the file has to follow [their terms](VOICES.md#what-the-voices-terms-say).
 
 **Sound-by-sound listening** shows people which sound to fix when they speak. The owner adds it in **Settings > Speaking**, and the server downloads it once (138 MB). If the server can't reach the internet, get the two files listed in `server/listening.json` on another computer. Name them `sounds.onnx` and `runtime.wasm`, and put them in a folder called `listening` inside the `voice` folder.
 
 **Extra voices and speech recognition** are optional. Extra voices let you choose who's speaking, and can say lines you've added to the lessons yourself. Speech recognition gives **Say this** a second opinion. Without it, you're still graded, and can still record yourself and compare by ear. They run on the server computer, and every device connected to it can use them. These steps don't cover Docker, which needs the engines run separately, as the [server guide](SERVER.md#natural-voices-and-speech-recognition) explains.
 
-**On a Mac,** go to **Settings > Manage this server**, and press **Get it** beside each one. The server downloads it, checks it and unpacks it. Then press **Restart Kakueki**. Do it this way rather than in a browser: macOS marks files that a browser downloads, and would stop every program inside them one at a time.
+**On a Mac,** go to **Settings > Manage this server > Settings**, and press **Get it** beside each one. The server downloads it, checks it and unpacks it. Then press **Restart Kakueki**. Do it this way rather than in a browser: macOS marks files that a browser downloads, and would stop every program inside them one at a time.
 
-**On Windows and Linux,** from the [releases page](https://github.com/wittywilla/Kakueki/releases), download the **voices** file for the server computer's system and the **speech** file, which is the same for every system. The voices take about 2.1 GB once unpacked, and speech recognition about 0.6 GB.
+**On Windows and Linux,** from [Kakueki's downloads](DOWNLOAD.md), get the **voices** file for the server computer's system and the **speech** file, which is the same for every system. The voices take about 2.1 GB once unpacked, and speech recognition about 0.6 GB.
 
 1. Unpack both files. On Windows, the voices file may need [7-Zip](https://www.7-zip.org). On Linux, use `7z x` and `unzip`.
 2. Put the two folders you get in the `voice` folder inside the Kakueki folder. If there isn't one, make it. It should look like this, though the name of the voices folder depends on your system:

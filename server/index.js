@@ -14,6 +14,7 @@ import { findAll, startEngines } from './engines.js'; import { createExtras } fr
 import { createVoice } from './voice.js';
 import { createRecordings } from './recordings.js';
 import { createListening } from './listening.js';
+import { createGuides } from './guides.js';
 import { pipeline } from 'node:stream/promises';
 import { createAdmin } from './admin.js';
 import { createAccounts } from './accounts.js';
@@ -80,7 +81,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   // Something synced from a device happened at another time than now. Saving it never waits for anything, so one variable is enough.
   let synced = null; const clock = () => synced?.at ?? Date.now();
   const digest = t => createHash('sha256').update(t).digest('hex');
-  const accounts = createAccounts({ sql, tx, Fail }), controls = createParental({ db, sql, Fail }), stamps = createStamps({ sql, tx, Fail, marks: u => loading.marks(u), content: () => content, name: () => admin?.name?.() }), rooms = createRooms({ sql, marks: u => loading.marks(u), wallet: u => wallet(u), credit: (...a) => credit(...a), course: u => courseOf(sql('SELECT * FROM users WHERE id=?').get(u)), quests: QUESTS, spoken: spokenIds });
+  const accounts = createAccounts({ sql, tx, Fail }), controls = createParental({ db, sql, Fail }), stamps = createStamps({ sql, tx, Fail, marks: u => loading.marks(u), content: () => content, name: () => admin?.name?.() }), rooms = createRooms({ sql, marks: u => loading.marks(u), wallet: u => wallet(u), credit: (...a) => credit(...a), course: u => courseOf(sql('SELECT * FROM users WHERE id=?').get(u)), quests: QUESTS, spoken: spokenIds }), guides = createGuides(VERSION);
   // Browsers share cookies between ports, so the port keeps two copies on one computer from signing each other out.
   const cookie = (res, v, age) => `kakueki_${res.req.socket.localPort}=${v}; HttpOnly; SameSite=Lax; Path=/; Max-Age=${age}${secureCookie ? '; Secure' : ''}`;
   const signIn = (user, res) => {
@@ -390,6 +391,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
         const out = {}; for (const i of content.items) if ((i.kind === 'kana' ? i.script : i.kind === 'kanji' && i.level) === set && strokes.strokes[i.char]) out[i.char] = strokes.strokes[i.char];
         return res.writeHead(200, { 'Content-Type': 'application/json', 'Cache-Control': 'no-cache' }).end(JSON.stringify({ credit: strokes.credit, strokes: out }));
       }
+      if (/^\/docs(\/|$)/.test(url.pathname)) { if (await guides(req, res, { 'Content-Security-Policy': CSP }, () => !!userOf(req))) return; throw new Fail(404, 'There\'s no guide at this address. All of them are at /docs/.'); }
       const path = normalize(join(CLIENT, decodeURIComponent(url.pathname)));
       const file = path !== CLIENT && path !== CLIENT + sep && extname(path) ? path : join(CLIENT, 'index.html');
       if (!file.startsWith(CLIENT + sep)) throw new Fail(404, 'Not found.');

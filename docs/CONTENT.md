@@ -1,15 +1,48 @@
 # Writing course content
 
+> [!TIP]
+> Just want to add a lesson to your own Kakueki? [Make one by filling in boxes](SERVER.md#make-your-own). This page is for people who write the course files themselves.
+
 All content is plain text in `content/`. Numbered files (`vocab-n4-2.txt`, `kanji-4.txt`, `grammar-4.txt`) load after the unnumbered ones, and entries that already exist are skipped, so add new files rather than editing old ones.
 
 - **Vocabulary** `content/vocab-n4.txt`: a station header `# English name|日本語|romaji`, then about 18 to 24 related words as `word|kana|pos|meaning`. `pos` is one of `n vs v1 v5 vk adj-i adj-na adv exp pn num ctr conj`. `vs` words are the bare noun. Kana is hiragana, or katakana for loanwords. Meanings are short, in American spelling, and different from the meaning of any other word in the course, because they appear as quiz options.
 - **Examples and notes for words** `content/examples-n4.txt`: see [Examples for words](#examples-for-words) below.
-- **Kanji** `content/kanji.txt`: a level header `# N4`, then `字|オン,オン|くん,くん|meaning|strokes`. Kun readings are the kanji's own part only (食 is た). At least one on reading, unless the official list gives none (株 has only かぶ); at most three of each, commonest first. No kanji may repeat across files.
+- **Kanji** `content/kanji.txt`: a level header `# N4`, then `字|オン,オン|くん,くん|meaning|strokes`. Kun readings are the kanji's own part only (`食` is た). At least one on reading, unless the official list gives none (株 has only かぶ); at most three of each, commonest first. No kanji may repeat across files.
 - **Grammar** `content/grammar.txt`: `# N4`, then `@ title|short meaning`, one paragraph of explanation, then two examples as `- sentence|English|wrong,wrong,wrong`. Sentences use spaces between tokens, `漢字[かんじ]` furigana on every kanji, and `{…}` around the tested part. The three wrong options must be clearly wrong in that sentence, not just less common. Explain nuance: formality, who says it, what it implies, and what learners confuse it with.
+- **Daily life and Tokyo speech** `content/ekimae.txt` and `content/tokyo.txt`: a header as for vocabulary, then `phrase|kana|version|meaning|who or style|note`. The version is a plainer way to say it in `ekimae.txt`, and the textbook way in `tokyo.txt`. The fifth part is `staff say` or `you say` in the first, and a style such as `casual` in the second.
+- **Pitch accent** `content/pitch.txt`: `word|kana|accent|meaning`. The accent is 0 for flat, or the number of the beat after which the voice drops.
+- **Tokyo situations** `content/situations.json`: a place, a scene, a question and its options. Each option is the words, whether it's right, and why.
+- **Practice tests** `content/exams/n5.json` and the others: a list of questions with an `id`, `section`, `type`, `stem`, `options`, the number of the right `answer` counting from 0, and an `explain` that says why.
 - **Stories** `content/journeys.txt`: the format is documented at the top of that file. A scene with no `->` runs on into the next one.
 - **Conversations** `content/talks-n5.txt` to `talks-n1.txt`, and **Ekimae Radio** `content/radio.txt`: see [below](#conversations-and-ekimae-radio).
 - **The newspaper** `content/news-n5.txt` to `news-n1.txt` (any other file whose name starts with `news-n` is read too, such as `news-n1-2.txt`), and **News in brief** `content/briefs-n3.txt` to `briefs-n1.txt`: see [below](#ekimae-shimbun-the-newspaper).
 - **Manga** `client/manga-long.js`, and `client/manga-n5.js` to `manga-n1.js`: see [below](#manga).
+
+## Lessons of your own
+
+The [lesson maker](SERVER.md#make-your-own) writes these for you. This is what's inside, in case you'd like to read or write one by hand. **Share** gives you the same text, in a file ending in `.kakueki.txt`.
+
+```
+// A line like this is a comment
+== lesson
+id | k3f9x2
+level | N5
+stop | Grandma's kitchen | おばあちゃんの台所 | obaachan no daidokoro
+after | First words
+by | Your name
+== words
+鍋|なべ|n|cooking pot
+```
+
+`after` and `by` are optional. Without `after`, the stop goes at the end of the line. The parts after `lesson` can be any of these, once each. A lesson needs at least one word or grammar point.
+
+- `== words`: `word|kana|type|meaning`
+- `== examples`: as in [Examples for words](#examples-for-words), for this lesson's words
+- `== grammar`: `@ pattern|meaning`, then an explanation, then `- sentence with {gap}|English|three,wrong,answers`
+- `== talk`: as in [Conversations](#conversations-and-ekimae-radio). Its id is `own-`, then the lesson's id
+- `== story`: as in the other stories, with the kind `story`. Its id is made the same way
+
+One lesson can have up to 200 words, 40 grammar points, 20 conversations and 20 stories. Kakueki checks the whole file first. If something's wrong with it, the lesson is left out and the rest of the course carries on.
 
 ## Examples for words
 
@@ -24,7 +57,7 @@ Each word in a vocabulary file can have example sentences and a short note. They
 
 - `@ word|kana` says which word it is. Copy both parts exactly from the vocabulary file. The order doesn't matter.
 - `- sentence|English` is an example. One or two is plenty. Write the Japanese as in grammar examples: spaces between words and around punctuation, `漢字[かんじ]` furigana on every kanji, and one `{…}` around the word being taught, in whatever form it takes.
-- `! note` is optional, and there's only one for each word. Write one only where a learner would really go wrong: politeness, nuance, pairs such as 開く and 開ける, which particle to use, or a word that looks like an English one but isn't.
+- `! note` is optional, and there's only one for each word. Write one only where a learner would really go wrong: politeness, nuance, pairs such as <ruby>開<rt>あ</rt></ruby>く and <ruby>開<rt>あ</rt></ruby>ける, which particle to use, or a word that looks like an English one but isn't.
 - Lines starting with `#` are headings for whoever is editing. The app ignores them.
 
 Keep sentences short, and use words and grammar from that level or below. The English should be what someone would really say, not a word-for-word translation.

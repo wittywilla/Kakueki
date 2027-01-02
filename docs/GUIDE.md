@@ -1,12 +1,12 @@
 # App guide
 
-Kakueki teaches Japanese in English. We'd like to add other languages, but there's no date yet. It's in early access, so expect rough edges. It's open source, and it's actually free: every lesson and every feature, with no ads and no paid version. The only thing you could ever pay for is optional support for the developers, once or monthly, and it unlocks nothing.
+Kakueki teaches Japanese in English. It's an early version, so expect rough edges. It's completely free: every lesson and every feature is included.
 
-This guide starts with a tutorial, then covers each part of the app. If you don't have Kakueki yet, [see which one to get](INSTALL.md#do-you-need-a-server). Most people only need the app.
+This guide starts with your first ten minutes, then covers each part of the app. If you don't have Kakueki yet, [see which one to get](INSTALL.md#do-you-need-a-server). Most people only need the app.
 
 **Tutorial:** [Your first ten minutes](#your-first-ten-minutes)
 
-**Around the app:** [Map](#map) · [Reviews](#reviews) · [Reading](#reading) · [Games](#games) · [Writing](#writing) · [Tests](#tests) · [Progress](#progress) · [IC card and streak](#ic-card-and-streak) · [My Room](#my-room) · [Search](#search) · [Settings](#settings)
+**Around the app:** [Map](#map) · [Reviews](#reviews) · [Reading](#reading) · [Games](#games) · [Writing](#writing) · [Tests](#tests) · [Express challenges](#express-challenges) · [Progress](#progress) · [IC card and streak](#ic-card-and-streak) · [My Room](#my-room) · [Search](#search) · [Settings](#settings)
 
 **Help:** [Study offline](#study-offline) · [Accessibility](#accessibility) · [Keyboard shortcuts](#keyboard-shortcuts) · [Where your progress is](#where-your-progress-is) · [Your account](#your-account) · [Report a problem](#report-a-problem) · [Common questions](#common-questions)
 
@@ -18,9 +18,9 @@ This guide starts with a tutorial, then covers each part of the app. If you don'
 
 What happens first depends on how you use it:
 
-- **Kakueki on a phone or tablet:** it opens the course straight away. There's no account, so [go to the tour](#3-take-the-tour).
+- **Kakueki on a phone or tablet:** it opens the course straight away. There's no account, so [go straight to step 3](#3-read-your-first-word).
 - **Kakueki on a computer:** the app asks you to create an account. It stays on your computer.
-- **Kakueki Lite, or a browser:** you need a server's address. If the server is on the computer you're using, open <http://localhost:4649> in a browser. If someone else runs it, ask them for the address, and to let you create an account.
+- **Kakueki Lite, or a browser,** which is the best way on an iPhone or iPad [for now](IPHONE.md): you need a server's address. If the server is on the computer you're using, open <http://localhost:4649> in a browser. If someone else runs it, ask them for the address, and to let you create an account.
 
 To create an account, choose a name and a password of at least 10 characters. Three or four unrelated words work well.
 
@@ -34,22 +34,25 @@ Copy it into a password manager, save it as a file, or write it down. Then turn 
 
 <br clear="right">
 
-### 3. Take the tour
+### 3. Read your first word
 
-<img src="images/tour-question.webp" width="260" align="right" alt="The tutorial asks which sound あ makes. The answer, a, is marked right">
+<img src="images/welcome.webp" width="260" align="right" alt="Mike the cat asks you to put two kana together, ne and ko. There are three answers to choose from">
 
-Mike the cat shows you around and gives you a first question to try. It takes about a minute. You can skip it, and open it again later from **Settings > Help**.
+Mike the cat has a word for you to read. It takes about a minute, and you can choose **Skip this**.
 
-At the end, choose where to start:
+Then choose where to start:
 
-- **I'm new to Japanese** takes you to the Kana line.
+- **I'm new to Japanese** opens your first lesson on the Kana line.
 - **I know some already** lets you choose the level you've finished, or take a short quiz, usually 10 to 25 questions, that finds the right stop for you. If you're not sure of an answer, say so. Guessing makes it less accurate. You can go back a question, leave and carry on later, and change the result before you use it.
+- **Look around first** goes to the map.
+
+There's a longer tour in **Settings > Help > Show me the tutorial**, whenever you'd like it.
 
 <br clear="right">
 
 ### 4. Do your first lesson
 
-<img src="images/lesson.webp" width="260" align="right" alt="A lesson introduces the word 今, now, with an example sentence">
+<img src="images/lesson.webp" width="260" align="right" alt="A lesson introduces the word いま, now, with an example sentence">
 
 On the map, choose **Start lesson**. First you see what you'll be able to do by the end. Choose **Let's go**. New words come with their sound, their meaning and an example.
 
@@ -95,7 +98,7 @@ Each **line** is a level, and each **stop** is a topic with a few short lessons.
 
 You can hop between lines whenever you like. Nothing is locked. The stops you've finished fold away, so the map opens where you are.
 
-Further down, the **departure board (発車案内)** suggests a story, a side quest or a quick game for a change.
+Further down, the **departure board** (<ruby>発車案内<rt>はっしゃあんない</rt></ruby>) suggests a story, a side quest or a quick game for a change.
 
 <img src="images/station.webp" width="260" align="right" alt="A stop called いま なんじ, with four lessons and things to do">
 
@@ -170,16 +173,16 @@ If you use a server, its owner can make stamps too. They have a part of the book
 
 | Game | What you practice |
 |---|---|
-| 色 **Color trains** | Catching the train in the color you hear |
-| は **Switch the track** | Picking the right particle |
-| 連 **Couple the cars** | Putting a sentence in order |
-| あ **Kana rush** | Reading kana quickly |
-| 換 **Transfer** | Matching words to meanings |
-| 工 **Verb workshop** | Verb and adjective forms |
-| 発 **Departures** | Catching times, platforms and prices |
-| 高 **Pitch check** | The melody of Tokyo speech |
-| 声 **Say this** | Speaking aloud, graded on the spot |
-| 街 **Tokyo situations** | What a local would really say |
+| **Color trains** | Catching the train in the color you hear |
+| **Switch the track** | Picking the right particle |
+| **Couple the cars** | Putting a sentence in order |
+| **Kana rush** | Reading kana quickly |
+| **Transfer** | Matching words to meanings |
+| **Verb workshop** | Verb and adjective forms |
+| **Departures** | Catching times, platforms and prices |
+| **Pitch check** | The melody of Tokyo speech |
+| **Say this** | Speaking aloud, graded on the spot |
+| **Tokyo situations** | What a local would really say |
 
 Stops have games of their own too. **Take your time**, at the top of the page, turns off the clocks.
 
@@ -204,7 +207,7 @@ Kakueki can also check **each sound** and show you which one to fix, such as a �
 
 ## Writing
 
-<img src="images/write.webp" width="260" align="right" alt="Writing practice for the hiragana う, showing where the first stroke goes">
+<img src="images/write.webp" width="260" align="right" alt="Writing practice for the hiragana あ, showing where the first stroke goes">
 
 Open **Games > Writing practice**. Draw each stroke with a finger, a pen or a mouse. At first Mike shows you where to go, and that help fades as you improve. Each stroke has to be in the right place as well as the right shape. If one keeps going wrong, Kakueki shows it again with its direction, then gives you a few extra goes at that character.
 
@@ -215,12 +218,51 @@ If drawing isn't comfortable, choose **Pick the next stroke** instead.
 ## Tests
 
 - **Hiragana, Katakana and Kanji** tests let you choose the level, the length and the difficulty. **Show how to say it** adds the reading to kanji questions. Harder questions never show it.
+- **Graded tests** give you a grade from A to E, for N5 to N1. [How they work](#graded-tests)
 - **JLPT practice** has original questions laid out like the real test, from N5 to N1. Your result is a guide, not an official score.
 - **Graded tests** are a new mix of our own questions each time, so take them as often as you like. The short one is a rough guide, and the full one is as long as the real test. You can read the listening questions instead of hearing them, and leave and carry on later. A, B and C would probably pass. D is close, and E means the level needs more time. It's Kakueki's own estimate, not an official result.
 - **Which level am I?** is one test from N5 to N1 that works out which level you'd probably pass now. It goes in short rounds that get harder or easier to suit you, and you can stop after any question. It never changes your course.
 - **Timed** graded tests give you the real test's pace, or 1.5 or 2 times as long. A timed finish earns a stamp, and 10 to 20 extra points once a day. The clock keeps going if you leave, but you can always finish without it.
 
 Anything you miss goes into your reviews.
+
+### Graded tests
+
+Take one as often as you like. Each is a new mix of our own questions, balanced like the real test.
+
+1. Open **Tests** and choose a level under **Graded tests**.
+2. Choose the length. The short one is a rough guide. The full one is as long as the real test, so its grade is steadier.
+3. Choose whether you want the timer, and whether to hear the listening questions or read them.
+4. Press **Start**.
+
+You can leave and carry on later, and the clock stops while you're away. If time runs out, you can hand it in or keep going. Your result will just say that you went on.
+
+| Grade | What it means |
+|---|---|
+| A | You'd probably pass, with lots to spare |
+| B | You'd probably pass comfortably |
+| C | You'd probably pass, but only just |
+| D | You're close |
+| E | This level needs more time |
+
+**It's Kakueki's own estimate, not an official result.** Questions come back once you've seen most of them, and remembering one can make your score a little high.
+
+With a server, you need to be connected to start a test and to get your grade.
+
+## Express challenges
+
+Finished a lesson? You can race through it. **It's always optional.** Normal lessons never have a clock, nothing in the course waits for a race, and you lose nothing by taking your time.
+
+Open the lesson's stop on the map and look for **Express**. Once you've finished three lessons on a line, you can race the whole line too.
+
+- **You race your own best time.** A faster time catches a faster train: the Rapid, the Express, the Limited Express, then the Bullet Train.
+- **Knowing beats guessing.** Every miss adds time.
+- **The clock waits for you.** It stops while a recording plays, while you read the answer to something you missed, and when you pause.
+- **You get extra points and stamps** for new trains and for finishing. There's a stamp for going without the clock, too.
+
+**Want more time?** Choose 1.5× or 2×. The rewards are the same. You can also hide the clock, or choose **Do it without the clock**. To hide the races altogether, turn off **Show Express challenges** in Settings.
+
+On a server, you can choose **Join the leaderboard**. Others who've joined then see your name and best times, and nothing else. It's off until you turn it on.
 
 ## Progress
 
@@ -267,7 +309,7 @@ Homes differ from one family and one part of Japan to another. The notes say wha
 
 ## Search
 
-Choose **辞 Search** at the top to look up any word, kanji or grammar point in the course. You can type English, romaji, kana or kanji. Before you type, it lists what you studied most recently.
+Choose **Search** at the top to look up any word, kanji or grammar point in the course. You can type English, romaji, kana or kanji. Before you type, it lists what you studied most recently.
 
 ## Settings
 
@@ -279,7 +321,7 @@ Choose **辞 Search** at the top to look up any word, kanji or grammar point in 
 | **Reviews** | How much you want to remember. More means more reviews |
 | **Look** | Light, dark, or the same as your device |
 | **Parental controls** | A PIN for anything that could lose progress or change the app. [For parents](PARENTS.md) |
-| **Help** | The tutorial, this guide, and reporting an issue |
+| **Help** | Short answers, the tutorial, these guides, and reporting an issue |
 | **Reset or delete** | Starting again, or [deleting your account](#start-again-or-delete-your-account). Without a server, erasing everything on this device |
 | **Account** | Password, recovery code, a copy of your data, and signing out |
 | **This app** | On a phone or tablet: a copy of your progress, or which server you use |
@@ -386,7 +428,9 @@ The report already says where you are and what device you use. Open **What's sen
 
 - **With a server:** the server's owner, privately. They see your name. If the problem is in Kakueki itself, you can choose Kakueki's developer instead.
 - **Without a server:** Kakueki's developer. It opens [GitHub](https://github.com/wittywilla/Kakueki/issues) with everything filled in, and you press the button there. You need a free GitHub account, and anyone can read it.
-- **With parental controls:** only the server's owner. Without a server, the report waits for a parent, who can send it with the PIN.
+- **With parental controls:** only the server's owner. Without a server, the report waits for a parent, who can send it to us, open **Settings > Manage Kakueki > Problems** and choose **Post to GitHub**.
+
+On a server or a computer, you can include technical details, which help a lot: your browser, your screen size, the PIN.
 
 A server's owner might pass your report on to Kakueki's public GitHub page, without your name.
 
@@ -408,14 +452,4 @@ Plenty of online platforms offer one-to-one lessons. Take your Kakueki conversat
 
 ## Common questions
 
-**There's no sound.** Check that **Settings > Voice > Sound** is on and that your device isn't on silent. In the desktop app, press **Get the voice** in the same place. On a server, its owner does that. A line the owner has added or changed may not have a recording.
-
-**I have hundreds of reviews.** Do twenty and stop. The next day will be easier. If it keeps happening, take fewer new lessons for a week or choose **85%: fewer reviews**.
-
-**A word was too easy or too hard.** Just answer honestly. Kakueki adjusts from your answers.
-
-**Do I need a server?** Not to study. [This table](INSTALL.md#do-you-need-a-server) shows which app to get.
-
-**Can I use it on two devices?** Yes. To see the same progress on both, connect them to [a server](INSTALL.md) and sign in with the same account. Every Kakueki app can do that: [on a computer](DESKTOP.md#5-connect-to-a-kakueki-server), and [on a phone or tablet](MOBILE.md#connect-to-a-server), with Kakueki or Kakueki Lite. A browser works too. Without a server, each device keeps its own.
-
-**Does it replace a teacher?** No. It's good at helping you remember, read and listen. You'll still want to talk to people.
+[Questions people ask](FAQ.md) has short answers about cost, learning and privacy. If something isn't working, go to [Fix a problem](TROUBLESHOOTING.md).

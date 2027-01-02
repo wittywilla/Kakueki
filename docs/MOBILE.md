@@ -1,6 +1,8 @@
 # The phone and tablet apps
 
-There are two apps for iPhone, iPad and Android. **If you're not sure, get Kakueki.**
+There are two apps. **On Android, if you're not sure, get Kakueki.**
+
+**On an iPhone or iPad, use your web browser for now.** We plan to release Kakueki officially on iPhone and iPad later. There's no date yet. For now, the best way is your own Kakueki server, opened in your web browser. [Here's how](IPHONE.md)
 
 **Both apps can connect to a server. Only Kakueki Lite needs one.**
 
@@ -37,7 +39,7 @@ Both are early tests, and neither is in a store yet. Android has a download. On 
 
 You need Android 8 or later.
 
-1. Open the [releases page](https://github.com/wittywilla/Kakueki/releases) and get the file for the app you want:
+1. Open [Kakueki's downloads](DOWNLOAD.md#android) and get the file for the app you want:
    - **Kakueki:** `Kakueki-<version>-android-test.apk`
    - **Kakueki Lite:** `Kakueki-Lite-<version>-android-test.apk`
 2. Open it on your phone. Android asks whether to allow installs from that app, so say yes this once.
@@ -47,6 +49,8 @@ You need Android 8 or later.
 **Do you have that one already?** It has become Kakueki Lite. Install Kakueki Lite over it, and it keeps your server and settings. If Android refuses, remove the old app first, then connect again. Your progress is on your server either way. If you'd rather have everything inside, install Kakueki as well.
 
 ### iPhone and iPad
+
+**Most people should [use the browser](IPHONE.md) instead.** This part is for people with a Mac who want to try the apps early. [AltStore](ALTSTORE.md) will be simpler, but it isn't ready yet.
 
 The apps are built for iOS and iPadOS 15 and later. They haven't been tested on a real older device yet, so [tell us](https://github.com/wittywilla/Kakueki/issues) if something goes wrong on yours. Before 16.4, **Say this** uses a simpler check and can't show you which sound to fix.
 
@@ -86,7 +90,7 @@ To build the app yourself, you need a Mac with Xcode.
 
 In Kakueki this is optional. A [server](INSTALL.md) lets you edit lessons, share Kakueki with family, and see the same progress on all your devices. **Progress on your device and on a server are separate.** Connecting doesn't copy or delete either one.
 
-1. On the server computer, open **Settings > Manage this server > Connect**.
+1. On the server computer, open **Settings > Manage this server > Devices**.
 2. In Kakueki, choose **Settings > Connect to a server instead**. Kakueki Lite starts on this screen.
 3. Scan the code on the server's page, or type the address below it. At home it looks like `192.168.1.20:4649`.
 4. Sign in with your account on that server.
@@ -95,7 +99,7 @@ The app remembers your server. To change it, choose **Settings > Change server**
 
 **To stop using a server in Kakueki,** open the same screen and choose **Study on this device**. You'll see that button too if the server can't be reached. Your progress on the device will be as you left it.
 
-**The first time on an iPhone or iPad,** iOS asks whether the app can find devices on your local network. It can't reach a server at home without that.
+**The first time on an iPhone or iPad,** iOS asks whether the app can find devices on your local network. It can't reach a server at home without that. [Everything Kakueki asks for](PERMISSIONS.md)
 
 **An address that starts with http** works at home and over Tailscale, NetBird, ZeroTier or WireGuard. For anything on the open internet, the app insists on https. You'll also need https to record your voice while you're connected: see [Https at home](CONNECT.md#https-at-home).
 
@@ -103,7 +107,7 @@ The app remembers your server. To change it, choose **Settings > Change server**
 
 ## Update
 
-The apps don't update themselves. Get the new file from the [releases page](https://github.com/wittywilla/Kakueki/releases) and install it over the old one. On an iPhone or iPad, get the new version of the project, pack the course again for Kakueki, and press Run in Xcode.
+The apps don't update themselves. Get the new file from [Kakueki's downloads](DOWNLOAD.md#android) and install it over the old one. On an iPhone or iPad, get the new version of the project, pack the course again for Kakueki, and press Run in Xcode.
 
 Your progress stays, but **export it first if you use Kakueki without a server**. Android won't install a signed version over a test one, for example, and then you have to delete the old app. Restore your file afterwards.
 
@@ -128,84 +132,12 @@ To study offline with a server, open the app once while you're connected, and it
 
 ## Build the apps
 
-Everything is in `mobile/`. The server and the web app don't depend on it.
-
-**Pack the course first.** Kakueki carries it, so it can't be built without this. Run it again whenever the course or the app's pages change.
-
-```sh
-node mobile/tools/pack.mjs             # everything, with the voice
-node mobile/tools/pack.mjs --no-voice  # small and quick, for testing
-```
-
-The big files are downloaded once, checked, and kept in `mobile/build/`. Kakueki Lite doesn't need any of this.
-
-**Android** needs JDK 17 or later and the Android SDK.
-
-```sh
-cd mobile/android
-./gradlew assembleFullGithubDebug      # Kakueki, for testing
-./gradlew assembleLiteGithubDebug      # Kakueki Lite, for testing
-./gradlew assembleFullGithubRelease assembleLiteGithubRelease   # unsigned, for signing later
-./gradlew bundleLiteGoogleRelease                # Kakueki Lite for Google Play
-./gradlew -PassetPack bundleFullGoogleRelease    # Kakueki for Google Play
-```
-
-`full` and `lite` are the two apps. `github` and `google` differ only in the store they name. The test files are called `app-full-github-debug.apk` and `app-lite-github-debug.apk`, and everything is under `mobile/android/app/build/outputs`.
-
-**iPhone and iPad** need a Mac with Xcode 16 or later. The schemes are `Kakueki` and `KakuekiLite`.
-
-```sh
-cd mobile/ios
-xcodebuild build -project Kakueki.xcodeproj -scheme Kakueki -destination 'generic/platform=iOS Simulator'
-xcodebuild build -project Kakueki.xcodeproj -scheme KakuekiLite -destination 'generic/platform=iOS Simulator'
-xcodebuild archive -project Kakueki.xcodeproj -scheme Kakueki -destination 'generic/platform=iOS' -archivePath Kakueki.xcarchive CODE_SIGNING_ALLOWED=NO
-```
-
-Run `npm test` in `mobile` for the rules both apps share. After changing the icon or Mike, run `npm run art` on a Mac to redraw the pictures. After changing an Android library, run `./gradlew --write-locks test lint assembleRelease`.
+[Build the apps](BUILD.md#the-phone-and-tablet-apps) has the commands for Android, iPhone and iPad.
 
 ## Before the stores
 
-Nothing is signed. These steps are for whoever publishes the apps.
-
-**Every store**
-
-- Decide whether to publish both apps. Each one needs its own listing. Lite's should say in its first line that it needs a server.
-- Raise the version: `versionCode` and `versionName` in `mobile/android/app/build.gradle.kts`, and `CURRENT_PROJECT_VERSION` and `MARKETING_VERSION` in the Xcode project. Pack the course from that same version.
-- Write a privacy page. It can say that we collect nothing. Kakueki keeps progress on the device. The device's own backup can include a copy, which goes to the person's own Google or Apple account and never to us. Say that plainly, with [how to turn it off](SECURITY.md#your-phones-own-backup). When someone connects to a server, either app talks only to the server they chose, or to kakueki.app for the demo.
-- Tell the reviewers how to get in. **Kakueki** opens without a server or an account, so they can try all of it. For **Kakueki Lite**, point them to **Try the demo**, or lend them an account on a server.
-- Check what Lite's **Get the full app** opens. It's our releases page for now. Stores may not like a button that leads to downloads somewhere else, so point it to Kakueki's page in the same store.
-- Say that the app is free, and what any purchase is for. [Donations and app stores](DONATIONS.md#what-to-write-on-the-store-page) has wording for each store.
-- Keep donation links out. The store versions already hide the buttons, and the same page says why. The links to our guides on GitHub can still lead to a page with a Sponsor button. Check that before you submit, and move those guides to kakueki.app if it's a problem.
-
-**App Store**
-
-- Join the Apple Developer Program, register `app.kakueki` and `app.kakueki.client`, and choose your team in Xcode. Then use **Product > Archive** for each scheme.
-- Apple can refuse apps that only show a website ([guideline 4.2](https://developer.apple.com/app-store/review/guidelines/)). Kakueki has its whole course inside, so this is mostly a risk for Lite. Lite has its own first screen, code scanner, offline copy and file sharing, which helps.
-- The privacy answers start from `PrivacyInfo.xcprivacy`, which says that nothing is collected or tracked. Answer **Data Not Collected** for both apps, if that's still true.
-
-**Google Play**
-
-- Create an upload key and keep it somewhere safe, outside this repository. Without it, nobody can update an app that's already installed.
-- Google Play wants the `google` bundles (`.aab`).
-- The app itself can be 200 MB at most there, and Kakueki is bigger. `-PassetPack` puts the voice and sound-by-sound listening in an asset pack, which Google Play installs together with the app. Check [Google's current limits](https://support.google.com/googleplay/android-developer/answer/9859372) before you upload.
-- In the data safety form, neither app sends us anything. Kakueki's progress can be in [Android's own backup](https://developer.android.com/identity/data/autobackup), in the person's Google account, so check how Google wants that answered. Read its definitions again for Lite too, because it sends progress to the server each person chooses.
-- The apps target Android 16 (API 36). From API 37, Android asks people before an app can reach their home network. Before raising `targetSdk`, add that permission and ask for it on the connect screen.
-
-**GitHub Releases**
-
-- Use the `github` APKs, signed with `apksigner`. There's no 200 MB limit, so Kakueki is one file with everything inside.
-- Name them `Kakueki-<version>-android-test.apk` and `Kakueki-Lite-<version>-android-test.apk` while they're test versions.
+[What to do before publishing them](BUILD.md#before-the-stores) is in the same guide.
 
 ## How they're made, and why
 
-Each app is a small native shell around a web view: Swift for Apple, Kotlin for Android. We didn't use a framework such as Capacitor. Ours have to play one big voice file from the middle, switch between what's inside and a server, and keep their own rules about http, so we'd have had to write the important parts anyway. This way the iPhone apps have no outside code at all, and the Android apps have only Google's AndroidX and a code scanner.
-
-[EDITIONS.md](../mobile/EDITIONS.md) is the agreement between the parts: what goes inside, how it's served, and what each app says.
-
-- **One app, built two ways.** Kakueki and Kakueki Lite share all their code. Only Kakueki carries the course.
-- **No server inside.** In Kakueki, a small stand-in answers the app's questions on the device, with the same code for reviews, progress and tests that a server uses. Nothing is fetched from the network for it.
-- **The connect screen** is one page in `mobile/shared`, used by both apps on every system. It can ask the app to check an address, scan a code or open a server. The server's own pages can't do any of that. All they can do is ask to go back to this screen. Only the course inside the app can also ask to save a file.
-- **One place at a time.** The web view stays on the course inside the app, or on the server you chose. Other links open in your browser. Only Kakueki's own pages can use the microphone, and nothing can use the camera except the scanner.
-- **Plain http** is allowed only for home and private addresses. iOS enforces part of that itself (`NSAllowsLocalNetworking`). Android has no such setting, so the app checks every address. `mobile/test/addresses.json` tests the rule in both apps and in the page.
-- **Certificates** are never skipped. Android trusts the ones you've installed yourself, which https at home needs, and iOS does the same once you've turned the certificate on in Settings.
-- **Offline, when you use a server.** On Android, the web app's service worker does the job, and it needs https. Apple doesn't allow service workers in apps like this one, so the iPhone apps keep their own copy of Kakueki's files.
+[Why each app is a small shell of its own](BUILD.md#how-the-phone-apps-are-made-and-why), and what keeps it safe, is there too.

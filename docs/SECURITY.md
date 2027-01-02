@@ -37,19 +37,11 @@ If you connect either app to a server, the rest of this page applies while you'r
 
 This is how it works on a server, and in the desktop app. Your device turns your password into a **key**, and sends only the key.
 
-```mermaid
-sequenceDiagram
-    participant You
-    participant Device as Your device
-    participant Server
-    You->>Device: Name and password
-    Device->>Server: Name
-    Server-->>Device: Salt (random, not secret)
-    Note over Device: Password + salt, mixed<br/>600,000 times, makes a key
-    Device->>Server: Name and key
-    Note over Server: Hashes the key again and<br/>compares it with what's stored
-    Server-->>Device: Signed in
-```
+1. You type your name and password.
+2. Your device sends only the name. The server answers with that account's **salt**: some random characters that aren't secret.
+3. Your device mixes the password with the salt 600,000 times. What comes out is the key.
+4. Your device sends the name and the key.
+5. The server hashes the key again and compares it with what's stored. If they match, you're in.
 
 | Step | How |
 |---|---|
