@@ -323,5 +323,5 @@ add('x0fallpark', parkIn({ sky: '#E9F1F4', far: '#D9A85C', ground: '#DCD3A6', pa
 add('x0winterpark', parkIn({ sky: '#DCE6EF', far: '#C5D2DC', ground: '#F7FAFC', path: '#E6EDF3', tree: p('M-9 0q5-24 3-60h13q-2 36 4 60z', BARK, 2.6) + L('M-2-58q-6-24-32-38M-14-82l-6-22M4-58q4-28 28-44M16-84q10 0 22-6M1-60q2-26-2-58', 4.5, '#7B5636') + L('M-6-76q-8-12-26-22M8-78q6-14 22-26M19-89q8 0 17-4', 3, W) }), [330, 320]);
 // The mouse with both arms up and its eyes wide open.
 add('x0mousealarm', mouse({ arms: 'up' }), [26, 46]);
-// Food and drinks stay upright in the hand.
-for (const n of ['x0pitcher', 'x0noodles', 'x0emptybowl', 'x0hotnoodles', 'x0strangebowl', 'x0ice', 'x0teacup', 'x0slices']) SET_HOLDS[n] = 'level';
+// Food, drinks, and things with a handle on one side stay upright in the hand.
+for (const n of ['x0can', 'x0saw', 'x0bagtail', 'x0pitcher', 'x0noodles', 'x0emptybowl', 'x0hotnoodles', 'x0strangebowl', 'x0ice', 'x0teacup', 'x0slices']) SET_HOLDS[n] = 'level';
