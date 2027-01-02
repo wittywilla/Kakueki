@@ -57,3 +57,13 @@
 @ theme the-complaints-desk
 @ season 1 10 | 四番[よんばん] の 電話[でんわ] | The Fourth Phone
 @ about Three people in a basement answer the complaints for a company whose kettles sing. Every Thursday at three, somebody rings to say that hers is singing the wrong song.
+## the-landlords-handbook | N2 | 大家[おおや]さん の 心得[こころえ] | The Landlord's Handbook
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-landlords-handbook
+@ season 1 8 | 二百五号室[にひゃくごごうしつ] | Room 205
+@ about Somebody of twenty-four inherits an old block of flats, everybody in it, and a notebook of rules that only make sense afterwards.
+## ward-nine | N2 | 九階[きゅうかい] の ナースステーション | Ward Nine
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme ward-nine
+@ season 1 8 | 三月[さんがつ] 三日[みっか] の 夜[よる] | The Night of March 3
+@ about One night shift at a time on the ninth floor of a hospital. The diary says there's nothing to report. It leaves out all the best parts.

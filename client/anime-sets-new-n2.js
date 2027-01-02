@@ -77,7 +77,7 @@ N2_PLACES.xn2arcade = wide => wide ? arcade() + floor('#D9D3C6') + L('M-60 176H4
 // The street's meeting room: tatami upstairs, a low stage of folding tables, and clocks that don't agree.
 const meet = () => all('#F3E6CC') + flat(-60, 112, 460, 42, '#CDA873') + L('M-60 112H400', 2) + b(26, 20, 132, 72, W, 2, 2.8) + say(92, 36, 11, '会長選挙', RED) + [['花井', '大森'], ['ルミ', '柴田']].map((r, j) => r.map((n, i) => say(58 + i * 66, 58 + j * 22, 12, n, INK)).join('')).join('') + b(182, 14, 84, 76, '#CDE9F3', 0, 2.8) + L('M224 14v76', 2.4)
   + [[294, 30, -30], [322, 62, 55], [288, 84, 10]].map(([x, y, a]) => o(x, y, 13, 13, CREAM, 2.2) + `<g transform="rotate(${a} ${x} ${y})">${L(`M${x} ${y}v-9M${x} ${y}h6`, 1.8)}</g>`).join('');
-N2_PLACES.xn2meeting = wide => wide ? meet() + floor('#C9CF9C') + L('M-60 176H400M50 152L20 208M170 152V208M290 152L320 208', 1.4, '#8E9A62') : near(meet());
+N2_PLACES.xn2meeting = wide => wide ? meet() + floor('#C9A06E') + L('M-60 166H400M-60 182H400M60 152v14M210 152v14M130 166v16M280 166v16', 1.4, '#A98250') : near(meet());
 // A homemade ballot box, shut and with its lid off. The slip says "Eguchi".
 add('xn2ballotbox', b(-34, -44, 68, 56, '#DDB983', 1, 2.6) + b(-37, -50, 74, 11, '#CFA66C', 1, 2.4) + b(-14, -47, 28, 4.5, INK, 1, 0) + b(-25, -28, 50, 20, W, 1, 1.8) + say(0, -13, 12, '投票箱', INK), [38, 33, 0, -19]);
 const slip = n => b(-46, -30, 92, 60, W, 1, 2.6) + say(0, -15, 9, '会長にしたい人', '#6B6478') + L('M-34-9h68', 1.2, '#B5AEA1') + say(0, 17, 24, n, INK);
@@ -165,3 +165,54 @@ add('xn2tune', note(-34, 8, '#3F6EA8') + note(-12, -6, '#D2485A') + note(12, 2, 
 // A phone call, with both ends on the screen at once: the basement on the left and somebody's kitchen on the right.
 N2_PLACES.xn2callsplit = () => all('#E6E3DA') + b(-60, -4, 260, 9, '#B9B5BE', 0, 2.2) + b(-60, 7, 260, 6, '#C98B6A', 0, 2) + b(6, 30, 92, 62, '#FFFDF4', 2, 2.4) + say(52, 48, 11, '最後まで 聞く', RED) + L('M18 62h68M18 76h52', 2, '#B5AEA1')
   + p('M186-60H400V260H154z', '#F4F8EE', 0, 'none') + many(7, i => L(`M${176 - 0} ${96 + i * 18}H400`, 1, '#CFE0CE')) + b(222, 8, 130, 56, W, 2, 2.4) + L('M264 8v56M308 8v56', 2) + b(176, 150, 200, 60, '#E8DCC4', 0, 2.4) + p('M186-60L154 260', 'none', 7, W) + L('M183-60L151 260M189-60L157 260', 2.4);
+
+// ---------- The Landlord's Handbook ----------
+// Tsubame-so: two floors of old wooden flats with stairs outside. Upstairs the doors say 201, 202, 203, 204 and 206.
+const flatdoor = (x, y, n, c = '#8FA9A0', s = 1) => `<g transform="translate(${x} ${y}) scale(${s})">${b(-13, -44, 26, 44, c, 1, 2.2)}${o(8, -20, 1.700, 1.700, CREAM, 1.2)}${b(-8, -38, 16, 8, W, .5, 1.2)}${say(0, -31.600, 7, n, INK)}</g>`;
+const flats = () => all('#D9ECF5') + p('M-60 118q60-22 130-10t170-6t160 6V200H-60z', '#9CC58F', 2) + b(40, 62, 262, 110, '#EBDDBB', 0, 2.8) + L('M40 80h262M40 98h262M40 136h262M40 154h262', 1, '#D4C193') + p('M28 64l18-26h250l18 26z', '#6F86A8', 2.8) + L('M52 55h238M58 46h226', 1.4, '#566B8C')
+  + ['201', '202', '203', '204', '206'].map((n, i) => flatdoor(118 + i * 41, 114, n)).join('') + ['101', '102', '103', '104', '105'].map((n, i) => flatdoor(118 + i * 41, 172, n, '#C98B6A')).join('')
+  + b(92, 113, 212, 7, '#B7A27A', 0, 2.2) + many(16, i => L(`M${98 + i * 13.500} 113v-17`, 1.6, '#5E6670')) + L('M92 96h212', 2.6, '#5E6670') + p('M44 172l46-60h12l-46 60z', '#9AA0A8', 2.2) + many(6, i => L(`M${50 + i * 7.500} ${165 - i * 9.800}h12`, 1.6)) + b(54, 68, 42, 18, W, 1.5, 2.2) + say(75, 81, 11, 'つばめ荘', INK);
+N2_PLACES.xn2flats = wide => wide ? flats() + `<g transform="translate(0 20)">${floor('#C9C2B2')}</g>` : near(flats());
+// The landing upstairs, with two doors in view.
+const landing = (a, c) => () => all('#EBDDBB') + many(9, i => L(`M-60 ${14 + i * 18}h460`, 1.2, '#D4C193')) + b(-60, -6, 460, 12, '#6F86A8', 0, 2.4) + flatdoor(76, 152, a, '#8FA9A0', 2.5) + flatdoor(262, 152, c, '#8FA9A0', 2.5) + o(169, 30, 9, 6, '#FFE9A8', 2.2) + L('M169 6v18', 2.4) + b(130, 92, 20, 40, '#B9C0C6', 2, 2) + o(140, 104, 6, 6, W, 1.6);
+for (const [k, a, c] of [['xn2landing', '203', '204'], ['xn2landend', '204', '206']]) N2_PLACES[k] = wide => wide ? landing(a, c)() + floor('#B9B2A4') : near(landing(a, c)());
+// A tatami room where the rain comes in: stains on the ceiling, and a wet window.
+const leakroom = () => all('#F0E6CF') + b(-60, -6, 460, 22, '#D9C7A0', 0, 2.4) + [[70, 13, 30], [206, 12, 40], [286, 14, 20]].map(([x, y, r]) => p(`M${x - r} 4q${r * .3} ${y} ${r * .8} ${y * .7}q${r * .5} 5 ${r} -2q${r * .2} -6 ${r * .2} -${y * .7}z`, '#B99D6B', 1.4)).join('') + b(112, 40, 92, 70, '#9DB7C8', 1, 3) + L('M158 40v70M112 74h92', 2.4) + many(9, i => L(`M${120 + i * 9.500} ${48 + (i % 3) * 16}l-3 11`, 1.4, '#E6F1F7')) + b(232, 52, 74, 100, '#E0CFA8', 1, 2.4) + L('M269 52v100', 2) + o(262, 104, 3, 5, '#B99D6B', 1.4) + o(276, 104, 3, 5, '#B99D6B', 1.4);
+N2_PLACES.xn2leakroom = wide => wide ? leakroom() + floor('#C9A06E') : near(leakroom());
+// Drops that keep falling into whatever is under them.
+const drop = (x, y, s = 1) => p(`M${x} ${y}q${5 * s} ${8 * s} 0 ${11 * s}q-${5 * s}-${3 * s} 0-${11 * s}z`, '#7FC3E4', 1.6);
+add('xn2drips', `<g class="tvfig"><g class="f-steam">${drop(0, -130)}${drop(1, -92, .9)}${drop(-1, -54, 1.1)}${drop(0, -20, .9)}</g></g>` + L('M-9-3l-5-6M9-3l5-6', 1.8, '#5B9CC0'), [16, 134]);
+const pot = (top, more = '') => p('M-34-22h68q2 22-12 26h-44q-14-4-12-26z', '#8A5A44', 2.6) + p('M-34-16h-9q-3-7 4-7h5M34-16h9q3-7-4-7h-5', '#8A5A44', 2.4) + o(0, -22, 34, 8, top, 2.4) + more;
+add('xn2potempty', pot('#5C3B2E', o(0, -20, 26, 4.500, '#4A2F25', 0, 'none')), [44, 32], [0, 0, 80, 0]);
+add('xn2potfull', `<g class="tvfig"><g class="f-steam">${L('M-12-36q-5-7 0-13t0-13M4-38q-5-7 0-13t0-13M18-36q-5-7 0-13t0-13', 2.2, '#B9B2A4')}</g></g>` + pot('#F2D9A0', o(-16, -24, 7, 4, '#7FB069', 1.6) + o(-3, -25, 7, 4, W, 1.6) + o(11, -25, 7, 4, '#E5834A', 1.6) + o(20, -21, 5, 3, '#C98B6A', 1.4) + o(2, -20, 6, 3, '#7FB069', 1.4)), [44, 50], [0, 0, 80, 0]);
+// The handbook: shut, its first rule, and its last one.
+const notebook = more => p('M-30-38h60q3 0 3 3v72q0 3-3 3h-60z', '#3F6B5C', 2.6) + L('M-23-38v78', 2, '#2C4D42') + b(-18, -28, 46, 30, CREAM, 1, 1.8) + more;
+add('xn2handbook', notebook(say(5, -16, 7.5, '大家さんの', INK) + say(5, -4, 11, '心得', INK)), [34, 40], [0, 6, 62, 0]);
+const rule = (head, ...ls) => p('M-62-46q31-8 62 0q31-8 62 0v88q-31-8-62 0q-31-8-62 0z', '#FFFDF4', 2.8) + L('M0-46v88', 1.8, '#B5AEA1') + say(-31, -20, 11, head[0], RED) + say(-31, -2, 12, head[1], RED) + L('M-50 12h38', 1.4, '#B5AEA1') + ls.map((t, i) => say(31, -26 + i * 15, 10, t, INK)).join('');
+add('xn2rule1', rule(['心得', 'その一'], '雨の日は', '二百三に', '鍋を', '持って行く', 'こと'), [64, 52]); add('xn2rulelast', rule(['最後の', '心得'], '二百五から', '家賃が', '来たら', '安心', 'すること'), [64, 52]);
+add('xn2bankbook', p('M-50-36h100v84h-100z', '#FFFDF4', 2.6) + b(-50, -36, 100, 13, '#8FC7B8', 0, 2) + say(0, -26, 9, '家賃（二十五日）', INK) + [['二百二', 1], ['二百三', 1], ['二百四', 1], ['二百五', 0]].map(([t, k], i) => (k ? '' : flat(-46, -15 + i * 14, 92, 13, '#F9E48C')) + say(-26, -4.500 + i * 14, 9.5, t, INK) + say(22, -4.500 + i * 14, 9.5, '38,000', k ? INK : RED)).join(''), [52, 50]);
+add('xn2protest', b(-3, -14, 6, 62, '#C98B54', 1, 2) + b(-36, -50, 72, 40, W, 2, 2.6) + say(0, -33, 12, '値上げ', RED) + say(0, -18, 12, '反対！', RED), [38, 52], [-22, 40, 104, 14]);
+
+// ---------- Ward Nine ----------
+// A hospital at night, dark in its own right so that the lamps, the call lights and the line of light under a door can glow.
+const NIGHT = '#3B4A66', glowing = (x, y, rx, ry, c = '#FFE9A8', a = .28) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${c}" opacity="${a}"/>`;
+const callpanel = lit => b(28, 24, 104, 62, '#26324A', 3, 2.6) + say(80, 39, 9, 'ナースコール', '#C6D3E8') + ['905', '906', '907', '908', '909', '910'].map((n, i) => { const x = 36 + (i % 3) * 31, y = 46 + Math.floor(i / 3) * 19, on = n === lit; return b(x, y, 27, 15, on ? '#FF8A6B' : '#4C5C7A', 2, 1.6) + say(x + 13.500, y + 11, 9, n, on ? '#3A1410' : '#AEBBD3'); }).join('') + (lit ? glowing(82 + (lit === '908' ? -62 : 17), lit === '907' ? 54 : 72, 26, 20, '#FF8A6B', .22) : '');
+const nurses = (lit, day) => () => all(day ? '#E4ECEF' : NIGHT) + callpanel(lit) + b(166, 18, 92, 66, day ? '#BFE3F2' : '#22304A', 1, 2.8) + (day ? many(6, i => b(167 + i * 15, 83 - [22, 34, 18, 28, 38, 20][i], 15, [22, 34, 18, 28, 38, 20][i], '#A9BCC9', 0, 1.4)) : many(14, i => flat(172 + (i * 37) % 80, 40 + (i * 23) % 40, 3, 3, i % 3 ? '#F9E9A8' : '#F2B8A0'))) + L('M212 18v66', 2.4) + b(280, 26, 54, 96, '#55658A', 1, 2.4) + L('M280 50h54M280 74h54M280 98h54', 2) + many(9, i => b(284 + (i % 3) * 16, 32 + Math.floor(i / 3) * 24, 12, 16, ['#E5A3A8', '#8FC7B8', '#F2D9A0'][i % 3], 0, 1.4));
+const ward = (art, c) => wide => wide ? art() + floor(c) : near(art());
+N2_PLACES.xn2nurses = ward(nurses(''), '#2F3C55'); N2_PLACES.xn2nurses7 = ward(nurses('907'), '#2F3C55'); N2_PLACES.xn2nursesday = ward(nurses('', 1), '#C9D2D4');
+// The long desk of the nurses' station, with a lamp that is on.
+add('xn2longdesk', glowing(-46, -36, 44, 30) + b(-100, -6, 200, 12, '#D8C7A8', 1, 2.6) + b(-94, 6, 188, 44, '#A9B8CF', 0, 2.6) + L('M-30 6v44M34 6v44', 1.8) + p('M-52-6h22l-4-5h-14zM-42-11v-22l-12-8', '#7C8894', 2.4) + p('M-70-34l16-14 12 12-22 10z', '#F2C65A', 2.4), [102, 54]);
+// The corridor. There's a thin line of light under the door of 908.
+const hall = lit => () => all('#42526F') + b(-60, 104, 460, 7, '#8D9BB5', 1, 2) + [['907', 20], ['908', 196]].map(([n, x]) => b(x, 30, 62, 122, '#6B7C9B', 1, 2.6) + o(x + 53, 96, 2.500, 7, CREAM, 1.6) + b(x + 68, 52, 30, 16, W, 1, 2) + say(x + 83, 64, 10.5, n, INK)).join('') + (lit ? flat(198, 148, 58, 4, '#FFE9A8') + glowing(227, 154, 44, 9, '#FFE9A8', .35) : '') + b(132, 14, 34, 13, '#3F9B6E', 2, 2) + say(149, 24, 8.5, '非常口', W) + glowing(149, 24, 34, 20, '#8BE0B0', .16);
+N2_PLACES.xn2wardhall = ward(hall(0), '#34425C'); N2_PLACES.xn2wardhall8 = ward(hall(1), '#34425C');
+// A room for one, with the city outside. In the morning version it's light.
+const sickroom = day => () => all(day ? '#EAF1F2' : '#46587A') + b(150, 22, 120, 76, day ? '#BFE3F2' : '#1F2B44', 1, 3) + (day ? o(238, 46, 12, 12, '#FFE08A', 0, 'none') : o(240, 42, 9, 9, '#FFF3C4', 0, 'none')) + many(8, i => b(152 + i * 14.600, 98 - [26, 40, 20, 34, 24, 44, 18, 30][i], 14.600, [26, 40, 20, 34, 24, 44, 18, 30][i], day ? '#A9BCC9' : '#2C3B58', 0, 1.4) + (day ? '' : flat(156 + i * 14.600, 90 - (i % 3) * 6, 3, 3, '#F9E9A8'))) + L('M210 22v76', 2.4) + p('M132 14h20q4 50-4 96h-16zM268 14h24v96h-18q-8-46-6-96z', day ? '#F7D9B8' : '#6F7FA3', 2.4) + b(300, 60, 30, 92, day ? '#D8C7A8' : '#5D6C8C', 1, 2.4) + L('M300 90h30M300 120h30', 2);
+N2_PLACES.xn2wardroom = ward(sickroom(0), '#3A4966'); N2_PLACES.xn2wardday = ward(sickroom(1), '#D5DCDC');
+// The front of a hospital bed. Somebody standing behind it looks as if they're sitting up under the blanket.
+add('xn2bed', b(-66, -8, 132, 30, '#F4F6F8', 4, 2.6) + p('M-62-22q0-12 14-12h96q14 0 14 12v28q-62 10-124 0z', '#9CC4D6', 2.6) + p('M-62-20q62 9 124 0v-5q0-9-14-9h-96q-14 0-14 9z', '#FFFDF8', 2.4) + b(-72, 2, 144, 7, '#B9C4D0', 2, 2.2) + L('M-62 22v10M62 22v10', 3.4) + o(-62, 34, 4, 4, '#5A6478', 1.6) + o(62, 34, 4, 4, '#5A6478', 1.6), [74, 38]);
+add('xn2callbutton', L('M0 18q2 26-26 30q-20 4-22 20', 3.4, '#C6CCD6') + b(-11, -26, 22, 46, '#F4F6F8', 8, 2.6) + o(0, -12, 7, 7, '#FF8A6B', 2.2), [30, 50], [0, 2, 46, 0]);
+const diary = (head, rows) => b(-52, -48, 104, 96, '#FFFDF4', 2, 2.8) + b(-52, -48, 104, 17, '#C6D3E8', 2, 2.4) + say(0, -36, 9.5, head, INK) + rows.map(([t, x, c], i) => say(-30, -14 + i * 16, 10, t, INK) + say(18, -14 + i * 16, 10.5, x, c || INK) + L(`M-44 ${-9 + i * 16}h88`, 1, '#C9C2B6')).join('');
+add('xn2diary', diary('九階 夜勤日誌', [['22:00', '異常なし'], ['0:00', '異常なし'], ['2:00', '異常なし'], ['4:00', '異常なし']]), [54, 50]); add('xn2diarymarch', diary('三月三日（夜）', [['22:00', '異常なし'], ['0:00', '異常なし'], ['2:00', '異常なし'], ['担当', '？', RED]]), [54, 50]);
+add('xn2thanks', b(-44, -28, 88, 56, '#FFF6E3', 2, 2.6) + p('M-44-28l44 30 44-30', 'none', 2.2) + say(0, 12, 9, '三月三日の夜の方へ', INK) + p('M0-4q-7-8-3-11q3-1 3 3q0-4 3-3q4 3-3 11z', '#E58A96', 1.8), [46, 30], [-34, 16, 50, 0]);
+add('xn2torch', p('M-26-6h30v12h-30zM4-9l12-3v24l-12-3z', '#F2C65A', 2.2) + p('M16-12l60-22v68l-60-22z', '#FFF3C4', 0, 'none', 'opacity=".4"'), [30, 14], [-14, 0, 62, 0]);
+add('xn2bucket', p('M-24-30h48l-7 44h-34z', '#8FB8D0', 2.6) + o(0, -30, 24, 6, '#CFE9F5', 2.4) + L('M-24-30q24-34 48 0', 2.2), [28, 46]);

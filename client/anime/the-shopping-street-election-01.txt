@@ -188,15 +188,15 @@ genzo 248 proud from=right by=walk hold=xn2alarm,both
 jun dizzy
 江口> 選挙[せんきょ] に 限[かぎ]って 、 みんな 、 やさしく なる 。 | Funny how everyone turns nice when there's an election. | think
 % 投票[とうひょう] の 練習[れんしゅう] | A Practice Vote
-[xn2meeting wide cut=wipe] An upstairs room with tatami and three clocks, each showing a different time. Eguchi stands by the ballot box. Hanai, Shibata and Rumi wait their turn.
+[xn2meeting wide cut=wipe] An upstairs meeting room with three clocks, each showing a different time. Eguchi stands by the ballot box. Hanai, Shibata and Rumi wait their turn.
 * clock 16:00
 * noise office
 + desk 110 168 56
 + xn2ballotbox 110 150 66
-jun 46 plain wear=apron
-tomoe 176 happy wear=apron
-genzo 238 plain
-satsuki 298 happy
+jun 46 plain wear=apron feet=slippers
+tomoe 176 happy wear=apron feet=slippers
+genzo 238 plain feet=slippers
+satsuki 298 happy feet=slippers
 江口> では 、 投票[とうひょう] の 練習[れんしゅう] を 始[はじ]めます=始める 。 本番[ほんばん] は 、 日曜日[にちようび] です 。 | Right, let's practice voting. The real one is on Sunday.
 柴田> 待[ま]て=待つ 。 今[いま] は 、 三時[さんじ] 五十八分[ごじゅうはちふん] だ 。 | Wait. It's 3:58.
 ルミ> うち の 時計[とけい] は 、 四時[よじ] 二分[にふん] です けど 。 | My clock says 4:02.
@@ -242,10 +242,10 @@ jun puzzled
 [xn2meeting wide] Ōmori has come in too, and posts his slip with a thump. Hanai, Rumi and Shibata look at him hard.
 + desk 110 168 56
 + xn2ballotbox 110 150 66 id=box
-omori 46 proud wear=apron
-satsuki 176 angry
-tomoe 238 angry wear=apron
-genzo 298 angry
+omori 46 proud wear=apron feet=slippers
+satsuki 176 angry feet=slippers
+tomoe 238 angry wear=apron feet=slippers
+genzo 298 angry feet=slippers
 * noise none
 * sound stamp-thud
 大森> おれ の 字[じ] は 、 でかい から な 。 すぐ わかる ぞ 。 | My handwriting's nice and big. You'll know it right away.
@@ -307,7 +307,7 @@ jun 170 puzzled hold=xn2ballotbox,both wear=apron
 [xn2meeting wide time=evening] Eguchi lays the slips out on a desk, one by one, and then stops.
 + desk 226 168 96
 + xn2votes 226 146 90
-jun 120 puzzled wear=apron
+jun 120 puzzled wear=apron feet=slippers
 * noise crickets
 * sound paper
 * wait .8

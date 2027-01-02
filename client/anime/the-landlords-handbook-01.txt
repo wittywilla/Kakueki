@@ -1,0 +1,363 @@
+# a-n2-landlord-1 | N2 | 雨[あめ] の 日[ひ] の 鍋[なべ] | A Pot for Rainy Days
+@ kind anime
+@ series the-landlords-handbook 1
+@ subtitles off
+@ about Minegishi is twenty-four, and has just inherited an old block of flats and everybody in it. All their grandmother left them is a notebook of rules. Rule one: when it rains, take a pot to room 203. Nobody says why.
+@ stamp square single #2F6B4F #9A5B0C | つばめ荘 | A POT IS A POT | pot 50 54 130; drops 50 26 60 ink=2
+@ person minegishi hair=pixie,dark skin=3 looks=feminine top=hoodie,orange legs=jeans,navy shoes=white
+@ person toyama hair=bun,gray skin=2 looks=feminine age=older glasses=half top=blouse,purple legs=pants,charcoal shoes=brown
+@ person kubota hair=side,black skin=2 looks=masculine body=slim glasses=square top=cardigan,gray,white legs=pants,beige shoes=brown
+@ person nao hair=bob,dark skin=4 looks=either age=child top=stripes,green,white legs=shorts,navy shoes=red
+@ cast 峰岸 minegishi W Minegishi
+@ cast 遠山 toyama D Tōyama
+@ cast 久保田 kubota S Kubota
+@ cast ナオ nao F Nao
+@ word 大家[おおや]さん | a landlord
+@ word 大家[おおや] | a landlord
+@ word 心得[こころえ] | rules to go by, what you need to know
+@ word つばめ荘[そう] | Tsubame-so (the name of the flats)
+@ word 峰岸[みねぎし] | Minegishi
+@ word 遠山[とおやま] | Tōyama
+@ word 遠山[とおやま]さん | Tōyama (with さん)
+@ word 久保田[くぼた]さん | Kubota (with さん)
+@ word 二百三号室[にひゃくさんごうしつ] | room 203
+@ word 二百五号室[にひゃくごごうしつ] | room 205
+@ word 二百三[にひゃくさん] | 203
+@ word 二百二[にひゃくに] | 202
+@ word 二百四[にひゃくよん] | 204
+@ word 二百五[にひゃくご] | 205
+@ word 二百六[にひゃくろく] | 206
+@ word 百一[ひゃくいち] | 101
+@ word 雨漏[あまも]り | a leak in the roof
+@ word 家賃[やちん] | rent
+@ word 二十四歳[にじゅうよんさい] | twenty-four years old
+@ word そうか | I see
+@ word ええと | um, let me see
+@ word 子[こ]ども | a child
+@ word よかった | good, I'm glad
+@ word 犬[いぬ] | a dog
+@ word ちぇっ | (a grumble) aw, tch
+@ word おかわり | a second helping
+@ word ペット | a pet
+@ word ごはん | a meal, food
+@ word しないで | without doing, don't
+@ word うれしい | happy, glad
+@ word 助[たす]かる | to be a help
+@ word いっぱい | full
+@ word 言[い]いかけた | started to say
+@ word におい | a smell
+@ word あんた | you (rough and friendly)
+@ word 書[か]き始[はじ]めた | started writing
+@ word 言[い]い忘[わす]れました | forgot to say
+@ word 二十五日[にじゅうごにち] | the 25th
+@ word 峰岸[みねぎし]さん | Minegishi (with さん)
+@ word 二百六号室[にひゃくろくごうしつ] | room 206
+@ word 鍋[なべ] | a pot; hot pot, the meal cooked in it
+[xn2landing mid] A door marked 203. Minegishi stands outside it with a huge, steaming pot. Kubota, who has just opened up, stares at it.
+* noise rain
+minegishi 92 happy hold=xn2potfull,both
+kubota 248 puzzled
+* wait .8
+峰岸> 雨[あめ] な ので 、 鍋[なべ] を お持[も]ち しました=する ！ | It's raining, so I've brought you a pot!
+* wait 1
+久保田> … はい ？ | ...Sorry?
+* sound record-scratch
+* wait .6
+* titles
+% 大家[おおや]さん 、 二十四歳[にじゅうよんさい] | A Landlord at Twenty-Four
+[xn2flats wide cut=wipe] An old wooden block of flats with two floors, and stairs up the outside. Minegishi arrives with a suitcase. Tōyama is sweeping the path.
+* clock 10:00
+* noise birds
+toyama 262 plain hold=xn2broom,r
+minegishi 84 plain from=left by=walk hold=suitcase,l
+* wait .6
+峰岸> ここ が 、 つばめ荘[そう] … 。 | So this is Tsubame-so...
+遠山> 若[わか]い ね 。 新[あたら]しい 大家[おおや]さん ？ | You're young. Are you the new landlord?
+峰岸> はい 。 峰岸[みねぎし] です 。 大家[おおや] は 、 今日[きょう] が 初[はじ]めて です 。 | Yes. I'm Minegishi. It's my first day at it.
+[xn2flats mid] Tōyama leans on her broom, and looks Minegishi up and down.
+minegishi 92 sweat
+toyama 248 smug hold=xn2broom,r
+遠山> 百一[ひゃくいち] の 遠山[とおやま] 。 四十年[よんじゅうねん] 、 ここ に 住[す]んで=住む いる 。 何[なん]でも 聞[き]いて=聞く 。 | Tōyama, 101. I've lived here forty years. Ask me anything.
+遠山> ただし 、 本当[ほんとう] の こと を 言[い]う と は 限[かぎ]らない よ 。 | Mind you, I don't promise that it'll be true.
+* sound rimshot
+minegishi puzzled
+峰岸> … えっ ？ | ...What?
+* wait .6
+[xn2flats wide] Nao comes running along, and looks up at Minegishi with shining eyes.
+* noise birds
+toyama 272 plain hold=xn2broom,r
+minegishi 120 plain
+nao 190 happy from=right by=run
+* wait .3
+ナオ> 新[あたら]しい 大家[おおや]さん ？ 犬[いぬ] 、 飼[か]って=飼う も いい ？ | The new landlord? Can I have a dog?
+minegishi sweat
+峰岸> ええと 、 たぶん … 。 | Um, maybe...
+遠山> だめ だ よ 、 ナオ 。 ペット は 禁止[きんし] 。 | No, Nao. No pets.
+nao sad
+ナオ> ちぇっ 。 | Aw.
+toyama smug
+遠山> 気[き] を つけて 。 子[こ]ども の 耳[みみ] に は 、 「 たぶん 」 は 「 はい 」 に 聞[き]こえる から 。 | Careful. To a child's ears, "maybe" is "yes".
+* wait .6
+[tabletop close] An old green notebook. On the cover it says "The Landlord's Handbook".
++ xn2handbook 170 118 190
+* sound put-down
+峰岸> 祖母[そぼ] が 残[のこ]した=残す 説明[せつめい] は 、 この ノート 一冊[いっさつ] だけ です 。 | This one notebook is all the explanation my grandmother left. | off
+* wait .4
+[tabletop close] The notebook is open at the first rule. It's in neat, old handwriting.
+* sound page-turn
++ xn2rule1 170 118 170
+* mark rule
+峰岸> 心得[こころえ] 、 その 一[いち] 。 雨[あめ] の 日[ひ] は 、 二百三号室[にひゃくさんごうしつ] に 鍋[なべ] を 持[も]って=持つ 行[い]く こと 。 | Rule one. When it rains, take a pot to room 203. | off
+* wait .5
+[xn2flats mid weather=rain] It has begun to rain. Minegishi holds the green notebook, lost. Tōyama looks up at the sky, and smiles to herself.
+* noise rain
+* sound thunder
+minegishi 92 puzzled hold=xn2handbook,r
+toyama 248 smug
+峰岸> 鍋[なべ] ？ どうして 、 鍋[なべ] な ん です か 。 | A pot? Why a pot?
+遠山> さあ ね 。 それ を 考[かんが]える の も 、 大家[おおや]さん の 仕事[しごと] だ から 。 | Who knows? Working that out is a landlord's job, too.
+遠山> ほら 、 ちょうど 降[ふ]って=降る きた 。 | Look, here's your rain.
+* wait .8
+% その 一[いち] | Rule One
+[kitchen mid] A small kitchen. Minegishi has an idea, and their whole face lights up.
+minegishi 92 puzzled cross
++ xn2potempty 250 186 120
+* wait .6
+峰岸> 雨[あめ] の 日[ひ] は 、 寒[さむ]い 。 一人[ひとり] だ と 、 料理[りょうり] も 面倒[めんどう] だ 。 | Rainy days are cold. And cooking for one is a bother. | think
+* sound ding
+minegishi love
+峰岸> そうか 。 おばあちゃん は 、 温[あたた]かい 鍋[なべ] を 届[とど]けて=届ける いた=いる ん だ ！ | I see. Grandma used to bring them a nice hot pot of food! | think
+* sound kitchen-chop
+* wait .8
+[kitchen mid] The same pot, full to the top with vegetables and steaming. Minegishi looks very proud of it.
+minegishi 92 proud out
++ xn2potfull 250 186 130
+* sound sparkle
+峰岸> 完璧[かんぺき] 。 | Perfect.
+* wait .6
+[xn2landing wide] Upstairs, outside 203. Minegishi walks along carefully with the pot. Nao watches it go by.
+* noise rain
+nao 190 puzzled
+minegishi 84 happy from=left by=walk hold=xn2potfull,both
+* wait .4
+ナオ> それ 、 ごはん ？ | Is that food?
+峰岸> うん 。 雨[あめ] の 日[ひ] は 、 二百三[にひゃくさん] に 鍋[なべ] を 持[も]って=持つ 行[い]く きまり=決まる な ん だ 。 | Yep. It's a rule. When it rains, 203 gets a pot.
+ナオ> … その 鍋[なべ] 、 中身[なかみ] も いる の ？ | ...Does the pot need something in it?
+minegishi puzzled
+峰岸> え ？ | Huh?
+* wait .5
+* sound knock
+* wait .5
+[xn2landing mid] The door is open. Kubota looks at the pot, then at Minegishi, then at the pot.
+minegishi 92 happy hold=xn2potfull,both
+kubota 248 puzzled
+久保田> … はい ？ | ...Sorry?
+峰岸> 大家[おおや] の 峰岸[みねぎし] です 。 遠慮[えんりょ] しないで 、 熱[あつ]い うち に どうぞ ！ | I'm Minegishi, your landlord. Don't be shy. Have it while it's hot!
+kubota sweat
+久保田> それ は 、 とても うれしい の です が … 。 とにかく 、 中[なか] へ 。 | That's very kind, but... Well, you'd better come in.
+* sound door-open
+% 二百三号室[にひゃくさんごうしつ] | Room 203
+[xn2leakroom wide] A small room with brown stains all over the ceiling. Water drips into a bucket, a bowl and a cup. Kubota stands there as if it were quite normal.
+* noise rain
++ xn2bucket 64 190 60
++ xn2drips 64 166 90
++ bowl 126 190 60
++ xn2drips 126 176 90
++ papercup 176 190 50
++ xn2drips 176 166 90
+kubota 226 plain feet=slippers
+minegishi 292 shock hold=xn2potfull,both feet=slippers
+* sound water-drops
+* wait 1.2
+久保田> 散[ち]らかって=散らかる いて=いる 、 すみません 。 | I'm sorry about the mess.
+* sound water-drops
+* wait .6
+[xn2leakroom mid] Kubota looks at the steaming pot, and picks his words with great care.
+kubota 92 sweat
+minegishi 248 puzzled hold=xn2potfull,both
+* mark pot
+?> 久保田 | 鍋[なべ] は 鍋[なべ] でも 、 その … 空[から] の ほう が 、 助[たす]かる ん です が 。 | A pot, yes, but... well... an empty one would be more of a help. | 峰岸
+- right | もしかして 、 雨漏[あまも]り の 水[みず] を 受[う]ける ため の 鍋[なべ] です か ！ | You mean the pot's for catching the leak?!
+- near | 空[から] です か 。 あまり おなか が すいて=空く いない=いる ん です ね 。 | Empty? So you aren't very hungry, then. | いえ 、 おなか は すいて=空く います=いる 。 あの 、 上[うえ] を 見[み]て=見る ください 。 | No, I'm hungry. Um, could you look up?
+- wrong | 空[から] の 鍋[なべ] で は 、 おなか が いっぱい に なりません=なる よ 。 | You won't get full on an empty pot! | … そう です ね 。 では 、 いただきます 。 | ...No, I suppose not. Well, thank you for the food.
+* sound water-drops
+* wait .8
+[xn2leakroom close] A drop of water lands right on Minegishi's head.
+minegishi C shock
+* sound splash
+* wait 1
+峰岸> … 雨[あめ] が 降[ふ]る たび に 、 こう な ん です か 。 | ...Is it like this every time it rains?
+[xn2leakroom mid] Kubota smiles, as if they were talking about the weather. Minegishi can't believe it.
+kubota 92 happy
+minegishi 248 shock
+久保田> ええ 。 でも 、 強[つよ]い 雨[あめ] の 日[ひ] だけ です から 。 | Yes. But only when it's raining hard.
+峰岸> どうして 、 直[なお]して=直す くれ と 言[い]わなかった=言う ん です か 。 | Why didn't you ask for it to be fixed?
+kubota sweat
+久保田> 言[い]いかけた こと は 、 ある ん です 。 … 五回[ごかい] ほど 。 | I did start to ask. ...About five times.
+* sound sad-sting
+* wait .8
+[xn2leakroom mid] Kubota holds up one hand, and counts. Minegishi's head slowly tips to one side.
+kubota 92 plain up,down
+minegishi 248 puzzled
+久保田> 最初[さいしょ] は 、 「 天井[てんじょう] が 、 少[すこ]し … 」 と 。 | The first time, I said, "The ceiling's a little..."
+久保田> そう したら=する 、 「 少[すこ]し なら 、 よかった 」 と 喜[よろこ]んで=喜ぶ くれた=くれる ん です 。 | And she said, "Only a little? Oh, good!" She was so pleased.
+峰岸> … 二回目[にかいめ] は ？ | ...And the second time?
+久保田> 「 雨[あめ] が 、 少[すこ]し … 」 と 。 そう したら=する 、 「 本当[ほんとう] に よく 降[ふ]る ね 」 と 。 | "The rain's a little..." And she said, "Yes, hasn't it been wet?"
+* sound rimshot
+minegishi tired
+峰岸> それ は 、 言[い]った=言う と は 言[い]えません=言う 。 | That doesn't count as telling her.
+kubota happy
+久保田> ええ 。 私[わたし] も 、 そう 思[おも]います=思う 。 | No. I don't think so either.
+* wait .6
+?? この 心得[こころえ] の 「 鍋[なべ] 」 は 、 何[なん] の ため の 物[もの] でした か 。 | 天井[てんじょう] から 落[お]ちる 水[みず] を 、 受[う]ける ため です 。 | 寒[さむ]い 日[ひ] に 、 温[あたた]かい 料理[りょうり] を 届[とど]ける ため です 。 | 大家[おおや]さん が 変[か]わった=変わる こと を 、 知[し]らせる ため です 。
+= pot | 鍋 is a pot, and also the meal you cook in it. Kubota's room needed the first kind. | What was the pot in the rule really for?
+^ 「 鍋[なべ] 」 に は 、 料理[りょうり] を する 道具[どうぐ] と 、 その 道具[どうぐ] で 作[つく]る 料理[りょうり] の 、 二[ふた]つ の 意味[いみ] が あります 。 ここ で は 、 水[みず] を 受[う]ける 道具[どうぐ] の こと でした 。
+% 空[から] の 鍋[なべ] と 、 もう 一[ひと]つ | One Empty Pot, and One More
+[xn2leakroom wide] The pot is on a low table now. Tōyama and Nao have come in without being asked. Nao already has chopsticks.
+* noise rain
++ lowtable 190 186 90
++ xn2potfull 190 160 62
+minegishi 52 tired feet=slippers
+kubota 112 plain feet=slippers
+toyama 262 happy from=right by=walk feet=slippers
+nao 304 happy from=right by=walk hold=chopsticks,r feet=slippers
+* wait .6
+遠山> いい におい だ ね 。 … その 顔[かお] だ と 、 わかった みたい だ ね 。 | Smells good. ...And from your face, I'd say you've worked it out.
+minegishi angry
+峰岸> 遠山[とおやま]さん ！ 知[し]って=知る いた=いる ん です か ！ | Tōyama! You knew?!
+遠山> もちろん 。 あんた の おばあさん も 、 最初[さいしょ] の 年[とし] に 、 同[おな]じ 間違[まちが]い を した=する から ね 。 | Of course. Your grandmother made the very same mistake, in her first year.
+* wait .8
+[xn2leakroom mid] Minegishi forgets to be angry. Tōyama is looking at the steam, and a long way past it.
+minegishi 92 puzzled
+toyama 248 plain
++ xn2potfull 170 196 100
+峰岸> でも 、 この ノート は 、 祖母[そぼ] が … 。 | But the notebook... didn't my grandmother...
+遠山> 書[か]き始[はじ]めた の は 、 その 前[まえ] の 大家[おおや]さん だ よ 。 | It was the landlord before her who began it.
+toyama happy
+遠山> だから 、 みんな で 食[た]べた=食べる 。 それから は 、 いつも 鍋[なべ] が 二[ふた]つ 。 空[から] の と 、 中身[なかみ] の ある の と 。 | So we all sat down and ate it. And ever after, there were two pots. One empty, and one not.
+* wait 1
+[xn2leakroom mid] Kubota raises one hand, like somebody in class.
+kubota 92 sweat up,down
+nao 248 puzzled
+久保田> … 中身[なかみ] の 話[はなし] を 、 言[い]い忘[わす]れました 。 とても 、 おいしかった=おいしい です 。 | ...I forgot to mention the other one. It was delicious.
+ナオ> それ 、 一番[いちばん] 大事[だいじ] じゃん 。 | That's the most important part!
+* react nao laugh
+* wait .8
+[xn2leakroom wide] Everybody is round the low table, eating. The drips sound almost like music.
+* noise rain
++ lowtable 180 186 90
++ xn2potfull 180 160 62
++ xn2bucket 262 192 50
++ xn2drips 262 172 90
+minegishi 60 happy feet=slippers pose=seiza
+kubota 116 happy feet=slippers pose=seiza
+toyama 232 happy feet=slippers pose=seiza
+nao 300 happy feet=slippers pose=seiza
+* sound water-drops
+ナオ> 雨[あめ] の 音[おと] 、 音楽[おんがく] みたい 。 | The rain sounds like music.
+* wait .5
+kubota sweat
+久保田> あの 、 実[じつ] は 、 一[ひと]つ 、 お願[ねが]い が … 。 | Um, actually, there's one thing I'd like to ask...
+* noise none
+* wait 1
+久保田> おかわり を 、 して も いい です か 。 | May I have some more?
+* sound applause
+nao laugh
+ナオ> 久保田[くぼた]さん が 、 お願[ねが]い した=する ！ | Kubota asked for something!
+toyama laugh
+遠山> 五年[ごねん] 住[す]んで=住む いて=いる 、 初[はじ]めて だ よ 。 | Five years here, and that's the first time ever.
+* wait .6
+minegishi plain
+峰岸> 屋根[やね] は 、 必[かなら]ず 直[なお]します=直す 。 | I'll get that roof fixed. I promise.
+* wait .6
+[xn2leakroom mid] The eating stops. Tōyama puts on a very gentle smile, the kind that has a question behind it.
+minegishi 92 plain
+toyama 248 smug
+* sound clock-tick
+* mark rent
+?> 遠山 | 直[なお]す の は いい けれど 、 家賃[やちん] も 上[あ]がる ん だろう ね ？ | Fixing it's all very well. But I suppose the rent will go up, too? | 峰岸
+- right | いいえ 。 今[いま] の ところ 、 上[あ]げる つもり は ありません 。 | No. For now, I've no intention of raising it.
+- near | 上[あ]がらない=上がる わけ で は ありません 。 | It isn't that it won't go up. | つまり 、 上[あ]がる ん だ ね 。 もう 一度[いちど] 、 はっきり 言[い]って 。 | So it will. Say that again, and say it plainly.
+- wrong | それ は 、 前向[まえむ]き に 検討[けんとう] します=する 。 | We'll give that every consideration. | みんな 、 聞[き]いた=聞く ？ 上[あ]がる って さ 。 | Did you all hear that? It's going up.
+&= good | 上[あ]げない=上げる 大家[おおや]さん | The Landlord Who Won't | 〜つもりはない says plainly that you don't mean to do something. 今のところ, "for now", keeps it honest.
+^ 「 〜 つもり は ない 」 は 、 「 そう する 気持[きも]ち が ない 」 と はっきり 伝[つた]える 言[い]い方[かた] です 。 「 今[いま] の ところ 」 を 付[つ]ける と 、 将来[しょうらい] の こと まで は 約束[やくそく] しない 、 正直[しょうじき] な 返事[へんじ] に なります 。
+[xn2leakroom wide] Everybody cheers. Nao jumps.
+minegishi 60 laugh feet=slippers
+kubota 116 happy feet=slippers
+toyama 232 laugh feet=slippers
+nao 300 happy pose=jump feet=slippers
+* sound applause
+遠山> それ なら 、 鍋[なべ] は 毎週[まいしゅう] で いい ね 。 | In that case, we'll have hot pot every week.
+minegishi sweat
+峰岸> … 雨[あめ] の 日[ひ] だけ です 。 | ...Only when it rains.
+&= oops | 値上[ねあ]げ 反対[はんたい] | Down with the Rent | 前向きに検討します sounds kind and promises nothing, so people hear whatever they're afraid of. 上げるつもりはありません would have calmed everybody down.
+^ 「 前向[まえむ]き に 検討[けんとう] します 」 は 、 はっきり した 返事[へんじ] で は ありません 。 だから 、 聞[き]いた 人[ひと] は 心配[しんぱい] に なります 。 「 上[あ]げる つもり は ありません 」 と 言[い]えば 、 安心[あんしん] して もらえました 。
+[xn2leakroom wide] Nao has made a sign in thirty seconds: "No to the rent rise!" Tōyama and Kubota stand behind them with folded arms.
+minegishi 60 shock feet=slippers
+nao 150 angry hold=xn2protest,r feet=slippers
+kubota 222 sweat cross feet=slippers
+toyama 290 smug cross feet=slippers
+* sound drum-roll
+ナオ> 値上[ねあ]げ 、 反対[はんたい] ！ | No to the rent rise!
+峰岸> ち=散る 、 違[ちが]います=違う ！ 上[あ]げません=上げる ！ 絶対[ぜったい] に 上[あ]げません=上げる ！ | N-no! I won't raise it! I'll never raise it!
+toyama happy
+遠山> うん 。 最初[さいしょ] から 、 そう 言[い]えば=言う いい 。 | There. You could have said so to begin with.
+&= always
+% 最後[さいご] の 心得[こころえ] | The Last Rule
+[room wide time=evening cut=fade] Evening, and it's dry outside. Minegishi kneels at a low table, tired and quite happy.
+* clock 18:30
+* noise crickets
++ lowtable 200 188 90
+minegishi 120 happy pose=seiza feet=slippers
+* wait .5
+峰岸> 今月[こんげつ] の 家賃[やちん] は 、 … 全員[ぜんいん] 、 ちゃんと 払[はら]って=払う いる 。 | This month's rent... Everybody's paid. Good.
+[tabletop close] The bank book. Room after room, all the same amount. The last line is marked.
+* sound page-turn
++ xn2bankbook 170 112 190
+* mark bank
+峰岸> 二百二[にひゃくに] 、 二百三[にひゃくさん] 、 二百四[にひゃくよん] 、 二百五[にひゃくご] … 。 毎月[まいつき] 、 二十五日[にじゅうごにち] に 。 | 202, 203, 204, 205... On the 25th, every month. | off
+* wait .6
+[tabletop close] The last page of the handbook. The writing here is different, and a little shaky.
+* sound page-turn
++ xn2rulelast 170 118 170
+* mark last
+峰岸> 最後[さいご] の 心得[こころえ] 。 二百五号室[にひゃくごごうしつ] から 家賃[やちん] が 来[き]たら=来る 、 安心[あんしん] する こと 。 | The last rule. When rent comes from room 205, be relieved. | off
+* wait .8
+[room close time=evening] Minegishi reads it again.
+minegishi C puzzled
+峰岸> 安心[あんしん] ？ … 家賃[やちん] が 来[き]て=来る 、 なぜ 安心[あんしん] する ん だろう 。 | Relieved? ...Why would anybody be relieved to get the rent?
+* wait .8
+[xn2landend wide time=evening] Outside, upstairs. Minegishi walks along the landing, reading the numbers on the doors.
+* noise crickets
+minegishi 60 plain from=left by=walk
+峰岸> 二百三[にひゃくさん] の 隣[となり] が 、 二百四[にひゃくよん] 。 その 隣[となり] が … 。 | Next to 203 there's 204. And next to that...
+* camera in to=minegishi zoom=1.5 in=.8
+* wait 1
+minegishi shock
+* noise none
+* sound heartbeat
+峰岸> … 二百六[にひゃくろく] ？ | ...206?
+* wait 1.2
+[xn2landend mid time=evening] Two doors, side by side: 204 and 206. Between them there's only a wall.
+* sound wind-chime
+* wait 1
+峰岸> 二百五号室[にひゃくごごうしつ] が 、 ない 。 | There is no room 205. | off
+* wait 1.5
+&= next | 二百五号室[にひゃくごごうしつ] の 家賃[やちん] | Rent from 205
+[xn2flats mid] Tōyama is sweeping the same bit of path, much too hard. She won't look at Minegishi.
+* noise birds
+minegishi 92 puzzled
+toyama 248 sweat hold=xn2broom,r
+* wait .5
+遠山> 二百五[にひゃくご] ？ さあ 、 最近[さいきん] 、 耳[みみ] が 遠[とお]くて=遠い ね 。 | 205? Sorry, my hearing isn't what it was.
+? 遠山[とおやま]さん の 「 本当[ほんとう] の こと を 言[い]う と は 限[かぎ]らない 」 は 、 どういう 意味[いみ] です か 。 | うそ を 言[い]う こと も ある 、 と いう 意味[いみ] です 。 | いつも うそ しか 言[い]わない=言う 、 と いう 意味[いみ] です 。 | 本当[ほんとう] の こと しか 言[い]わない=言う 、 と いう 意味[いみ] です 。
+= rule | 〜とは限らない means "not always". She may tell the truth, and she may not. | What does Tōyama mean by 本当のことを言うとは限らない?
+^ 「 〜 と は 限[かぎ]らない 」 は 、 「 いつも そう だ と は 言[い]えない 」 と いう 意味[いみ] です 。 本当[ほんとう] の こと を 言[い]う 日[ひ] も 、 言[い]わない 日[ひ] も ある の です 。
+? つばめ荘[そう] に 鍋[なべ] が 二[ふた]つ 届[とど]く ように なった=なる の は 、 なぜ です か 。 | 前[まえ] の 大家[おおや]さん も 間違[まちが]えて=間違える 、 みんな で 食[た]べた=食べる から です 。 | 雨漏[あまも]り が 、 二[ふた]つ の 部屋[へや] で 始[はじ]まった=始まる から です 。 | 久保田[くぼた]さん が 、 二[ふた]つ 欲[ほ]しい と 頼[たの]んだ=頼む から です 。
+= pot | Minegishi's grandmother made the same mistake. It was such a good evening that she kept it up. | Why did two pots come to Tsubame-so after that?
+^ 峰岸[みねぎし]さん の おばあさん も 、 最初[さいしょ] の 年[とし] に 、 料理[りょうり] の 鍋[なべ] を 持[も]って 来[き]ました 。 それ が 楽[たの]しかった ので 、 空[から] の 鍋[なべ] と 料理[りょうり] の 鍋[なべ] の 、 二[ふた]つ に なった の です 。
+? 峰岸[みねぎし]さん は 、 最後[さいご] に 何[なに] に 驚[おどろ]きました=驚く か 。 | 家賃[やちん] を 払[はら]って=払う いる 部屋[へや] が 、 建物[たてもの] に ない こと です 。 | 二百五号室[にひゃくごごうしつ] だけ が 、 家賃[やちん] を 払[はら]って=払う いない=いる こと です 。 | 二百六号室[にひゃくろくごうしつ] に 、 だれ か が 住[す]んで=住む いた=いる こと です 。
+= last | Money comes from 205 every month. But the doors go from 204 straight to 206. | What surprised Minegishi at the end?
+^ 二百五号室[にひゃくごごうしつ] から 、 毎月[まいつき] 家賃[やちん] が 届[とど]いて います 。 でも 、 二百四号室[にひゃくよんごうしつ] の 隣[となり] は 、 二百六号室[にひゃくろくごうしつ] でした 。
+~ 鍋は鍋でも means "a pot, yes, but not that kind". 〜たびに is every time something happens: 雨が降るたびに. And 言いかけたことはある is starting to say something, and not getting to the end.
+^ 「 〜 は 〜 でも 」 は 、 「 同[おな]じ 名前[なまえ] だ が 、 種類[しゅるい] が 違[ちが]う 」 と 言[い]う とき に 使[つか]います 。 「 〜 たび に 」 は 、 「 〜 の とき は 、 いつも 」 と いう 意味[いみ] です 。
