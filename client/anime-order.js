@@ -97,8 +97,8 @@ export const ORDER = {
     "The Substitute Parents",
     "Minutes of the Meeting",
     "The Piano in the Station",
-    "The Appraiser",
-    "The Silent Strike",
+    "The Appraiser's Eye",
+    "The Town That Did Its Job",
   ],
   N1: [
     "The Columnist",
