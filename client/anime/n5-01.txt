@@ -67,7 +67,7 @@ gran 92 happy pose=seiza hold=stampbook,both
 haru 248 plain pose=seiza
 + lowtable 170 198 84
 + tea 150 166 44
-おばあちゃん> ハル 、 これ を 見[み]て=見る ください 。 | {ハル Haru}, {見て have a look} at {これ this}.
+おばあちゃん> ハル 、 これ を 見[み]て=見る ください 。 | {ハル Haru}, {見て+ください have a look} at {これ this}.
 gran hold=none
 haru puzzled hold=stampbook,both
 * sound page-turn

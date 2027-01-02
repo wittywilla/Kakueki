@@ -46,6 +46,7 @@
 @ word だまされた | was deceived, was fooled
 @ word きません | doesn't come (出てきません: doesn't appear)
 @ word こない | doesn't come (出てこない: doesn't appear)
+@ word いない | (somebody) is not here
 [xn2editroom wide] A publisher's office full of books. Emoto, from sales, is holding one up over their head like a trophy. Ayase goes on working without looking up.
 emoto 90 laugh from=left by=run hold=xn2memoir,l
 ayase 236 plain hold=pen,r

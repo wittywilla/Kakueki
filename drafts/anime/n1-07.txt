@@ -98,10 +98,10 @@
 @ word 五十年[ごじゅうねん]ぶり | for the first time in fifty years
 @ word 切[き]り口[くち] | a cut edge
 % 切[き]り口[くち] | The Cut Edge
-[n1lineday mid] The big window by the old track. Gen holds an old page out to Tsukishima with both his eyes on the floor.
+[n1lineday mid] The big window by the old track. Gen has brought Tsukishima an old page. He holds it in both hands, and looks at the floor.
 * clock 14:00
 * noise birds
-jii 92 sad hat=flat down,out hold=n1crewlist,r,40
+jii 92 sad hat=flat hold=n1crewlist,both,40
 mei 250 shock gloves=1
 * wait 1.6
 源> 月島[つきしま] さん 。 … あんた に 、 返[かえ]す もの が ある 。 | Tsukishima. ...I've got something that belongs to you.
@@ -111,14 +111,14 @@ mei puzzled
 月島> この 大[おお]きさ 。 この 罫線[けいせん] 。 | This size. These ruled lines. | think
 [library mid] Tsukishima has opened the old crew ledger on the desk, at the place where a page is missing.
 * clock none
-* noise none
-mei 130 plain gloves=1 down,hold hold=n1crewlist,r,34
+* noise reading
+mei 130 plain gloves=1 hold=n1crewlist,both,34
 + desk 236 206 120
 + n1ledgergap 244 182 46
 * sound page-turn
 * wait 1.4
 [tabletop close] The ledger, close up. Then the page slides in from the right, and its cut edge meets the cut edge inside. There isn't a hair's breadth between them.
-* noise none
+* noise reading
 + n1ledgergap 170 100 180
 + n1crewlist 420 100 150 id=leaf
 * wait 1
@@ -179,15 +179,15 @@ mei smug
 % 点呼[てんこ] | Roll Call
 [library mid] Tsukishima holds the page under the lamp. She's put on a fresh pair of gloves for it.
 * clock 15:10
-* noise none
-mei 112 plain gloves=1 down,out hold=n1crewlist,r,44
+* noise reading
+mei 112 plain gloves=1 hold=n1crewlist,both,44
 + desk 236 206 120
 + lamp 304 180 70
 * wait 1.2
 月島> 乗客[じょうきゃく] 名簿[めいぼ] 。 車掌[しゃしょう] の 字[じ] だ 。 … 五行[ごぎょう] しか ない 。 | The passenger list, in the conductor's writing. ...There are only five lines. | think
 [tabletop close] The page, close up. Three names have a red tick beside them. The fourth has been crossed out. The last line has a dark stain over it.
 * clock none
-* noise none
+* noise reading
 + n1crewlist 170 104 200
 * wait 2
 月島> 谷[たに] トメ 。 小沢[おざわ] ヨシオ 。 … 水野[みずの] 、 澄子[すみこ] 。 | Tome Tani. Yoshio Ozawa. ...Sumiko Mizuno. | think
@@ -198,7 +198,7 @@ mei 112 plain gloves=1 down,out hold=n1crewlist,r,44
 [n1village wide time=night cut=fade] The village station, fifty years ago, under a full moon. The conductor stands on the short platform with a list in his hand. A path climbs the hill behind him, to one lit window.
 * clock none
 * noise crickets
-clerk 134 plain wear=uniform hat=rail down,hold hold=n1crewlist,r,34
+clerk 134 plain wear=uniform hat=rail hold=n1crewlist,both,34
 * wait 2
 車掌> 点呼[てんこ] を 取[と]ります=取る 。 … 谷[たに] トメ 様[さま] 。 | I'll now call the roll. ...Ms. Tome Tani.
 * wait 1
@@ -227,7 +227,7 @@ clerk 134 sad wear=uniform hat=rail down,hold hold=stopwatch,r
 [n1lineday mid] Gen stares at his own hands. Tsukishima lowers the page.
 * noise birds
 jii 92 sad
-mei 250 sad gloves=1 down,hold hold=n1crewlist,r,30
+mei 250 sad gloves=1 hold=n1crewlist,both,30
 * wait 1.2
 源> 車掌[しゃしょう] は な 、 一人[ひとり] ずつ 、 声[こえ] に 出[だ]して=出す 呼[よ]んだ そう だ 。 来[こ]ない=来る と 分[わ]かって=分かる いる 人[ひと] の 名前[なまえ] も 。 | The conductor called every one of them out loud, they say. Even the one he knew wasn't coming.
 mei plain
@@ -268,9 +268,9 @@ jii sad
 * mark other
 * wait 1
 [library mid] Tsukishima works it out, drawing in the air. Mike watches her.
-* noise none
-mei 130 puzzled gloves=1 down,point
-mike 262 plain g=196 k=1.1
+* noise reading
+mei 116 puzzled gloves=1 down,point
+mike 290 plain g=196 k=1.1
 * wait .8
 月島> 名前[なまえ] の ある 人[ひと] と 、 ほか に 一人[ひとり] 。 この 行[ぎょう] は 、 二人[ふたり] 分[ぶん] だ 。 | Somebody with a name, and one other. So this line stands for two people. | think
 * wait 1
@@ -283,7 +283,7 @@ mei shock
 % 本来[ほんらい] の 場所[ばしょ] | Where It Belongs
 [library wide cut=fade] The open ledger and the loose page lie side by side on the desk. Tsukishima stands over them. She hasn't moved for some time.
 * clock 16:40
-* noise none
+* noise reading
 mei 130 plain gloves=1
 + desk 220 166 124
 + n1ledgergap 196 150 34
@@ -328,10 +328,10 @@ mei sad
 * wait 1.6
 [library mid time=evening] A knock. Director Sasaki stands in the doorway. The page is in Tsukishima's hand, and there's no time to hide it.
 * clock none
-* noise none
+* noise reading
 + doorway 92 250 150 back
 boss 92 plain
-mei 250 shock gloves=1 down,hold hold=n1crewlist,r,30
+mei 250 shock gloves=1 hold=n1crewlist,both,30
 * sound knock
 * wait 1.2
 * mark whereabouts
@@ -355,7 +355,7 @@ mei 244 sad wear=overcoat
 &= good | 所在[しょざい] | Whereabouts | 所在不明 is for things: nobody knows where it is. 行方不明 is for people and ships. Everything you said was true, and nobody's name was in it.
 ^ 「 所在[しょざい] 不明[ふめい] 」 は 、 主[おも] に 物[もの] の あり場所[ばしょ] が 分[わ]からない こと 、 「 行方[ゆくえ] 不明[ふめい] 」 は 、 主[おも] に 人[ひと] の 行[い]き先[さき] が 分[わ]からない こと です 。 嘘[うそ] を つかず に 、 源[げん] さん の 名前[なまえ] も 守[まも]りました 。
 [library mid time=evening] Sasaki says nothing for a moment. Then he looks past her, at nothing in particular.
-* noise none
+* noise reading
 + doorway 92 250 150 back
 boss 92 plain
 mei 250 plain gloves=1
@@ -369,7 +369,7 @@ boss smug
 * wait 1.4
 &= oops | 五十年[ごじゅうねん]ぶり | After Fifty Years | 所在不明 is for things: nobody knows where it is. 行方不明 is for people and ships. And sometimes the person you were protecting has to come and say hello.
 ^ 「 所在[しょざい] 不明[ふめい] 」 は 、 主[おも] に 物[もの] の あり場所[ばしょ] が 分[わ]からない こと 、 「 行方[ゆくえ] 不明[ふめい] 」 は 、 主[おも] に 人[ひと] の 行[い]き先[さき] が 分[わ]からない こと です 。 「 本来[ほんらい] の 場所[ばしょ] に 戻[もど]りました 」 と 言[い]えば 、 だれ の 名前[なまえ] も 出[だ]さず に 済[す]みました 。
-[n1linedusk mid time=evening] Gen raises his cap to Sasaki through the open window. Sasaki stands as straight as a schoolboy.
+[n1linedusk mid time=evening] Gen raises his hand to Sasaki through the open window. Sasaki stands as straight as a schoolboy.
 * noise crickets
 jii 92 happy hat=flat down,wave
 boss 250 sweat
@@ -387,7 +387,7 @@ jii plain
 % 染[し]み の 下[した] | Under the Stain
 [library wide time=night cut=fade] Night. Tsukishima bends over the ledger under the lamp with a fine brush in her hand. Mike sits at the end of the desk.
 * clock 20:10
-* noise none
+* noise reading
 mei 130 plain gloves=1 down,out hold=brush,r,60
 + desk 220 166 124
 + n1ledgerfixed 224 150 34
@@ -398,7 +398,7 @@ mike 306 plain g=150 k=.62
 * wait 1
 [tabletop close time=night] The ledger, close up. The page is back in its place, held by a narrow strip of thin white paper.
 * clock none
-* noise none
+* noise reading
 + n1ledgerfixed 170 100 180
 * sound paper
 * wait 1.6
@@ -427,7 +427,7 @@ mei shock
 [library mid time=night] Tsukishima is alone. She lifts the page a little, so that the light of the lamp comes through it from behind.
 * clock 21:30
 * noise none
-mei 112 plain gloves=1 down,out hold=n1crewlist,r,40
+mei 112 plain gloves=1 hold=n1crewlist,both,40
 + desk 236 206 120
 + lamp 262 180 76
 * wait 1.2

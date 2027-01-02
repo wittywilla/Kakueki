@@ -1,0 +1,381 @@
+# a-n2-4 | N2 | ご参考[さんこう] まで | For Your Information
+@ kind anime
+@ series section-chief-penda-works-late 4
+@ subtitles off
+@ about A memo arrives with no name on it and a lot of polite words in it. Penda thinks it's wonderful news. Ponkotsu can translate office language into plain Japanese, and nobody has asked it to yet.
+@ stamp hexagon thick #2B3A67 #B3352B | ご参考まで | PLAIN WORDS, PLEASE | robot 36 46 110; papers 70 54 70 ink=2
+@ cast ペン田 penda C Penda
+@ cast 青木 ken B Aoki
+@ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
+@ cast マイマイ maimai T Maimai
+@ cast 大神 boss U Ōgami
+@ word ご参考[さんこう] | for your information
+@ word 差出人[さしだしにん] | the sender
+@ word 遺失物係[いしつぶつがかり] | the lost property section
+@ word 発展的[はってんてき] | progressive, for growth
+@ word 解消[かいしょう] | dissolving, clearing up
+@ word 十四年[じゅうよねん] | fourteen years
+@ word 地下[ちか] | underground, the basement
+@ word 機能[きのう] | a function, a feature
+@ word 持[も]ち帰[かえ]ります | take something back (to think about)
+@ word 八年前[はちねんまえ] | eight years ago
+@ word 読[よ]み取[と]り中[ちゅう] | reading (a machine)
+@ word かね | a question, as an older boss might ask it
+@ word わからない | not clear, not understood
+@ word でしょうか | a politer ですか
+@ word おわかり | understanding (honorific)
+@ word 国語[こくご] | (the school subject) Japanese
+@ word 金曜[きんよう] | Friday
+@ word 急行便[きゅうこうびん] | express delivery
+@ word ー | a sound drawn out, as when shouting
+@ word 水曜[すいよう] | Wednesday
+@ word ご案内[あんない] | an invitation, a notice
+@ word 十二日[じゅうににち] | the twelfth
+@ word 十五時[じゅうごじ] | 3 p.m.
+@ word 十五日[じゅうごにち] | the fifteenth
+@ word いす | a chair
+@ word ポンコツ | Ponkotsu (an old, worn-out machine)
+@ word 訳[やく]せ | translate it! (an order)
+@ word 三十一日[さんじゅういちにち] | the thirty-first
+@ word なくなります | will be gone
+@ word 三百十二本[さんびゃくじゅうにほん] | 312 (long, thin things)
+@ word こいつら | this lot (rough, fond)
+@ word 七本[ななほん] | seven (long, thin things)
+@ word 折[お]りたたみ傘[がさ] | a folding umbrella
+@ word すまない | I'm sorry (older, casual)
+@ word なくなる | to be gone
+@ word 四行[よんぎょう] | four lines of writing
+@ word だれか | somebody
+@ word 申[もう]し訳[わけ]なくて | feeling sorry, ashamed
+@ word 試[ため]したかった | wanted to try out
+@ word 預[あず]かった | took in to look after
+[lostoffice wide time=dawn] Monday morning. Aoki is first in. One sheet of paper lies in the middle of the desk, perfectly straight.
+* clock 8:40
+* noise office
++ desk 176 166 104
++ n2fyiflat 176 153 46
+* sound door-open
+ken 20 happy from=left by=walk
+ken 60 plain
+* wait .6
+青木> … 係長[かかりちょう] の 字[じ] じゃ ない=ある な 。 | ...That's not the chief's writing.
+* sound door-open
+penda 292 sleepy from=right by=walk hold=bag,l
+ペン田> おはよう 。 何[なん] だ 、 それ は 。 | Morning. What's that?
+ken puzzled
+青木> 机[つくえ] に 、 置[お]いて=置く ありました=ある 。 差出人[さしだしにん] の 名前[なまえ] が 、 ありません=ある 。 | It was on the desk. There's no name to say who it's from.
+* wait .6
+* titles
+% ご参考[さんこう] まで | For Your Information
+[tabletop close cut=wipe] The sheet, close up. It's typed, very polite, and there's one long word nobody would ever say out loud.
++ n2fyi 170 100 150
+* sound paper
+* mark memo
+青木> 「 ご参考[さんこう] まで 」 。 … 「 遺失物係[いしつぶつがかり] に つきまして=つく は 、 発展的[はってんてき] 解消[かいしょう] を 含[ふく]め=含める 、 体制[たいせい] を 見直[みなお]す 運[はこ]び=運ぶ と なりました=なる 」 。 | "For your information." ..."With regard to Lost Property, it has come about that the structure will be reviewed, up to and including a progressive dissolution." | off
+[lostoffice mid] Penda and Aoki on either side of the sheet. Penda's eyebrows are slowly rising.
+* noise office
+ken 92 puzzled hold=paper,both
+penda 246 plain
+ペン田> … 今[いま] 、 「 発展[はってん] 」 と 言[い]った=言う か 。 | ...Did you just say "progress"?
+青木> 言[い]いました=言う けど … 。 | I did, but...
+* wait .6
+penda love
+* sound sparkle
+ペン田> ついに 、 来[き]た=来る か 。 十四年[じゅうよねん] 、 待[ま]った=待つ かい が あった=ある 。 | So it's finally come. Fourteen years, and it was worth the wait.
+ken sweat
+青木> あの 、 係長[かかりちょう] 。 「 解消[かいしょう] 」 が 、 ついて=つく います=いる 。 | Um, Chief. There's a "dissolution" on the end.
+penda proud
+ペン田> 悩[なや]み=悩む が 解消[かいしょう] する 。 いい こと じゃ ない=ある か 。 | It dissolves our troubles. What's wrong with that?
+ペン田> それに 、 ここ を 見[み]ろ=見る 。 「 見直[みなお]す 」 と ある 。 やっと 、 私[わたし]たち は 見直[みなお]された=見直す ん だ 。 | And look here. It says "review". They've finally seen us in a better light.
+ken puzzled
+青木> その 「 見直[みなお]す 」 です か ね … 。 | I'm not sure it's that kind of review...
+* wait .6
+[lostoffice wide cut=fade] Penda holds a ruler up against the bare wall. They've already worked out where the sun will come in.
+* clock 9:15
+penda 236 happy face=1 down,out hold=ruler,r
+ken 84 sweat
++ n2window 300 88 90 back id=dream
+* sound kettle
+ペン田> まず は 、 窓[まど] だ 。 ここ に 、 窓[まど] を つけて=つける もらう 。 | First, a window. We'll have one put in right here.
+青木> ここ 、 地下[ちか] です よ 。 | We're in the basement.
+* wait .8
+* hide dream
+* sound pop
+penda puzzled
+ペン田> … では 、 窓[まど] の 絵[え] を 。 | ...Then a picture of a window.
+* wait .6
+ken plain
+青木> 係長[かかりちょう] 。 一度[いちど] 、 ちゃんと 調[しら]べた=調べる ほう が いい と 思[おも]います=思う 。 | Chief, I think we ought to look into this properly first.
+% 翻訳[ほんやく] 機能[きのう] | The Translator
+[lostoffice mid] Ponkotsu rolls in between them, its eye already lit.
+ken 62 plain
+penda 284 plain
+ponkotsu 172 proud from=left by=slide
+* sound robot-beep
+ポンコツ3号> ピッ 。 社内[しゃない] 文書[ぶんしょ] の 翻訳[ほんやく] 機能[きのう] が 、 あります=ある 。 | Beep. I have a function for translating company documents.
+青木> 何[なん] 語[ご]=語る から 、 何[なん] 語[ご]=語る に ？ | From what language into what?
+* wait .5
+ponkotsu happy
+ポンコツ3号> 丁寧[ていねい] な 日本語[にほんご] から 、 本当[ほんとう] の 日本語[にほんご] に 、 です 。 | From polite Japanese into real Japanese.
+* react ken surprised
+[tabletop close] A strip of paper with polite words on the left and short ones on the right.
++ n2slip 170 96 160
+* sound paper
+* wait .8
+* mark slip
+ポンコツ3号> 「 前向[まえむ]き に 検討[けんとう] します=する 」 は 、 「 やりません=やる 」 。 | "We'll give it positive consideration" means "We won't do it." | off
+ポンコツ3号> 「 一度[いちど] 、 持[も]ち帰[かえ]ります=持ち帰る 」 は 、 「 忘[わす]れます=忘れる 」 です 。 | "Let me take that back to the office" means "I'm going to forget this." | off
+[lostoffice mid] Aoki is impressed. Penda has gone rather quiet.
+ken 62 puzzled
+penda 284 sweat
+ponkotsu 172 proud
+青木> じゃあ 、 「 善処[ぜんしょ] します=する 」 は ？ | Then what about "We'll deal with it as appropriate"?
+ポンコツ3号> 「 今[いま] 、 初[はじ]めて 聞[き]きました=聞く 」 です 。 | "This is the first I've heard of it."
+ken laugh
+青木> すごい 。 全部[ぜんぶ] 、 合[あ]って=合う います=いる 。 | Wow. Those are all correct.
+ペン田> … 待[ま]て=待つ 。 窓[まど] の 件[けん] は 、 八年前[はちねんまえ] から 「 前向[まえむ]き に 検討[けんとう] 」 されて=する いる ぞ 。 | ...Wait. They've been giving my window "positive consideration" for eight years.
+* sound record-scratch
+* wait 1
+ken sweat
+青木> … その 紙[かみ] 、 翻訳[ほんやく] して=する もらいましょう=もらう 。 | ...Let's have it translate that sheet.
+* wait .5
+ponkotsu puzzled
+ポンコツ3号> ピッ 。 読[よ]み取[と]り中[ちゅう] 。 … 読[よ]み取[と]り中[ちゅう] 。 | Beep. Reading. ...Still reading.
+* sound clock-tick
+* wait 1.2
+ponkotsu sad
+ポンコツ3号> … この 翻訳[ほんやく] は 、 おすすめ しません=する 。 | ...I don't recommend this translation.
+* wait 1
+[lostoffice mid cut=fade] Before anybody can ask why, Ōgami looks in through the doorway.
++ doorway 92 250 150 back
+boss 92 sweat specs=up
+ken 250 plain
+* sound knock
+大神> … 例[れい] の 紙[かみ] は 、 もう 読[よ]んだ=読む かね 。 | ...That sheet of paper. Have you read it yet?
+青木> 部長[ぶちょう] 。 はい 、 たった 今[いま] 。 | Oh, sir. Yes, just now.
+* wait .6
+* camera in to=boss zoom=1.6 in=.8
+?> 大神 | そう か 。 … 何[なに]か 、 わからない=わかる ところ でも あった=ある かね 。 | I see. ...Was there anything in it that wasn't clear? | 青木
+- right | 恐[おそ]れ入[い]ります=恐れ入る が 、 「 発展的[はってんてき] 解消[かいしょう] 」 と は 、 具体的[ぐたいてき] に どう いう こと でしょうか 。 | I'm sorry to ask, but what does "progressive dissolution" mean, exactly?
+- near | 恐[おそ]れ入[い]ります=恐れ入る が 、 「 発展的[はってんてき] 解消[かいしょう] 」 の 意味[いみ] は 、 部長[ぶちょう] も おわかり でしょうか 。 | I'm sorry to ask, but do you understand what "progressive dissolution" means, sir? | … 私[わたし] の 国語[こくご] の 力[ちから] を 、 心配[しんぱい] して=する いる の か 。 | ...Are you worried about my reading ability?
+- wrong | いいえ 。 いい お知[し]らせ で 、 係長[かかりちょう] が とても 喜[よろこ]んで=喜ぶ います=いる 。 | No, sir. It's good news, and the chief's delighted. | … 喜[よろこ]んで=喜ぶ 、 いる 。 そう か … 。 それ は … 困[こま]った=困る な 。 | ...Delighted. I see... Oh dear. That's... Oh dear.
+[lostoffice mid] Ōgami opens his mouth, closes it again, and looks at the floor.
++ doorway 92 250 150 back
+boss 92 sad specs=up
+ken 250 puzzled
+* wait 1
+大神> … それ は 、 私[わたし] の 口[くち] から は 、 言[い]いかねる=言う 。 | ...That's something I can't quite bring myself to say.
+* mark kaneru
+* wait .8
+大神> 金曜[きんよう] の 説明会[せつめいかい] に 、 来[き]て=来る くれれば=くれる よかった=いい ん だ が 。 | If only you'd come to the meeting on Friday.
+ken shock
+青木> 説明会[せつめいかい] ？ | What meeting?
+* wait .6
+boss offL by=walk
+* sound footsteps
+* wait 1.4
+% 急行便[きゅうこうびん] | Express Delivery
+[corridor wide cut=wipe] The corridor. Maimai has almost reached Lost Property, and is very pleased about it.
+* noise office
+maimai 176 happy from=right by=slide in=4
+* wait .6
+マイマイ> 急行便[きゅうこうびん] で ー す=する 。 | Express deliveryyy!
+ken 72 shock from=left by=run
+青木> マイマイ さん ！ それ 、 いつ 出[で]た=出る 手紙[てがみ] です か 。 | Maimai! When was that letter sent?
+* wait .8
+maimai proud
+マイマイ> 水曜[すいよう] です 。 今回[こんかい] は 、 飛[と]ばしました=飛ぶ よ 。 | Wednesday. I really flew this time.
+[tabletop close] The invitation, close up. There's a date on it, and the date is last Friday.
++ n2invite 170 100 150
+* sound paper
+* wait .8
+* mark invite
+青木> 「 説明会[せつめいかい] の ご案内[あんない] 。 二月[にがつ] 十二日[じゅうににち] 、 十五時[じゅうごじ] 。 遺失物係[いしつぶつがかり] の 今後[こんご] に ついて=つく 」 … 。 | "Invitation to an explanatory meeting. February 12, 3 p.m. Regarding the future of Lost Property"... | off
+[corridor mid] Aoki looks at the sheet, and then at Maimai, who is waiting to be thanked.
+ken 92 sweat hold=paper,both
+maimai 250 happy
+青木> … 今日[きょう] は 、 十五日[じゅうごにち] です 。 | ...Today's the fifteenth.
+* wait 1
+maimai puzzled
+マイマイ> では 、 三日前[みっかまえ] に 、 間[ま]に合[あ]って=間に合う いた=いる はず です ね 。 | Then it should have been in time three days ago.
+* sound rimshot
+* wait .8
+maimai sad
+マイマイ> … 会議室[かいぎしつ] に 、 まだ 明[あ]かり が ついて=つく いました=いる 。 部長[ぶちょう] が お一人[ひとり] で 、 いす を 三[みっ]つ 、 並[なら]べて=並べる 。 | ...The light was still on in the meeting room when I went by. He was in there on his own. He'd put out three chairs.
+* wait 1.2
+?? ペン田[だ] たち は 、 なぜ 説明会[せつめいかい] に 行[い]きません=行く でした か 。 | 案内[あんない] が 、 まだ 届[とど]いて=届く いなかった=いる から です 。 | 行[い]きたくなかった=行く から です 。 | 部長[ぶちょう] が 、 会議[かいぎ] を 中止[ちゅうし] した=する から です 。
+= invite | The invitation left on Wednesday for a meeting on Friday. It arrived on Monday, by express. | Why didn't Penda and Aoki go to the meeting?
+^ 案内[あんない] は 水曜[すいよう] に 出[で]ました が 、 マイマイ が 届[とど]けた の は 、 会議[かいぎ] の 三日後[みっかご] でした 。 部長[ぶちょう] は 、 一人[ひとり] で 待[ま]って いました 。
+% 本当[ほんとう] の 日本語[にほんご] | Real Japanese
+[lostoffice wide cut=fade] Penda has made tea to celebrate. Ponkotsu has turned away from everybody, with a strip of paper hanging from its mouth.
+* noise office
++ desk 280 170 90
++ teabowl 280 146 26
+penda 176 puzzled
+ken 110 sad
+ponkotsu 40 sad face=-1
+* sound pour
+青木> 部長[ぶちょう] 、 いす を 三[みっ]つ 並[なら]べて=並べる 、 待[ま]って=待つ いた=いる そう です 。 | I hear he put out three chairs and waited.
+ペン田> 三[みっ]つ ？ | Three?
+青木> 係長[かかりちょう] と 、 私[わたし] と 、 ポンコツ の 分[ぶん] です 。 | One for you, one for me, and one for Ponkotsu.
+* wait .6
+ポンコツ3号> … 私[わたし] は 、 座[すわ]れません=座る 。 | ...I can't sit down.
+* wait 1
+penda plain
+ペン田> … ポンコツ 。 いい から 、 訳[やく]せ=訳す 。 | Ponkotsu. It's all right. Translate it.
+* wait 1
+ponkotsu sad
+ポンコツ3号> … 「 悲[かな]しい 翻訳[ほんやく] 」 です 。 よろしい です か 。 | ...It's a sad translation. Are you sure?
+* wait .6
+penda proud
+ペン田> 私[わたし] は 、 忘[わす]れ物[もの] の 係長[かかりちょう] だ 。 悲[かな]しい 物[もの] に は 、 慣[な]れて=慣れる いる 。 | I'm the chief of Lost Property. I'm used to sad things.
+* wait .8
+* sound robot-beep
+[tabletop close] The strip of paper. On the left is the long, polite word. On the right are four short letters.
+* noise none
++ n2slipsad 170 96 160
+* sound paper
+* wait 2
+* mark sad
+ポンコツ3号> 三月[さんがつ] 三十一日[さんじゅういちにち] で 、 なくなります=なくなる 。 | It'll be gone on March 31. | off
+* wait 1.6
+[lostoffice close] Penda looks at it for a long time. Their face hardly changes.
+* noise none
+* sound clock-tick
+penda C plain
+* wait 2
+ペン田> … なるほど 。 短[みじか]い な 。 | ...I see. Nice and short.
+青木> ポンコツ … 。 ほか の 意味[いみ] は 、 ない=ある の ？ | Ponkotsu... Couldn't it mean something else? | off
+ポンコツ3号> … 三回[さんかい] 、 確[たし]かめました=確かめる 。 | ...I checked three times. | off
+* wait 1.2
+[lostoffice wide cut=fade time=evening] Evening. Penda stands looking at the stand full of umbrellas. Nobody has touched the tea.
+* clock 17:10
++ desk 290 170 90
++ teabowl 290 146 26
+penda 84 plain face=1
+ken 236 sad from=right by=walk
+青木> 係長[かかりちょう] 。 お茶[ちゃ] 、 冷[さ]めました=冷める よ 。 | Chief. Your tea's gone cold.
+ペン田> … いつも の こと だ 。 | ...It always does.
+* wait .8
+ペン田> ちょうど いい 。 これ で 、 やっと 定時[ていじ] で 帰[かえ]れる=帰る 。 | It's just as well. I'll finally be able to leave on time.
+* wait 1
+* wait .6
+[lostoffice mid time=evening] Penda and Aoki, with the umbrellas between them.
+penda 240 sad
+ken 92 sad
+* camera in to=penda zoom=1.6 in=1
+?> ペン田 | 三百十二本[さんびゃくじゅうにほん] 。 … こいつら は 、 どう なる ん だろう な 。 | Three hundred and twelve of them. ...I wonder what'll become of this lot. | 青木
+- right | 全部[ぜんぶ] 返[かえ]さない=返す こと に は 、 終[お]われません=終わる よ 。 | We can't finish until every one of them has gone home.
+- near | 全部[ぜんぶ] 返[かえ]す まで も なく=ない 、 終[お]われます=終わる よ 。 | We can finish without needing to return them all. | … 返[かえ]す まで も ない=ある 、 か 。 そう か 。 | ...No need to return them. I see.
+- wrong | 次[つぎ] の 係[かかり] の こと を 、 考[かんが]えましょう=考える 。 | Let's think about which section we'll go to next. | … もう 、 次[つぎ] の 話[はなし] か 。 早[はや]い な 。 | ...On to the next thing already. That was quick.
+&= before
+[station mid time=evening] The man in the cardigan, remembering.
+* noise none
+jii 250 plain
+ken 92 plain
+青木> 封筒[ふうとう] を 入[い]れた=入れる あと 、 深[ふか]く=深い 、 頭[あたま] を 下[さ]げて=下げる いた=いる … 。 | They put the envelope in, and then they bowed. Very deeply...
+* wait .6
+[corridor wide time=evening] Ōgami in the corridor with a sheet of paper, looking for the glasses on his own head.
+* noise none
+boss 190 puzzled chin,down hold=paper,r specs=up
+* wait 1.6
+&= good | 三百十二本[さんびゃくじゅうにほん] | Three Hundred and Twelve | 〜ないことには means nothing can happen until this does. 〜までもなく means there's no need to. One puts the umbrellas first, and the other leaves them behind.
+^ 「 〜 ない こと に は 」 は 「 まず それ を しなければ 、 始[はじ]まらない 」 、 「 〜 まで も なく 」 は 「 する 必要[ひつよう] が ない 」 と いう 意味[いみ] です 。
+[lostoffice mid time=evening] Penda turns around. The eyebrows are back where they belong.
+penda 240 shock
+ken 92 proud
+* wait .8
+ペン田> … 一本[いっぽん] 残[のこ]らず=残る 、 か 。 | ...Every last one?
+青木> 一本[いっぽん] 残[のこ]らず=残る 、 です 。 | Every last one.
+* wait .5
+penda proud
+* sound sparkle
+ペン田> 残業[ざんぎょう] に なる ぞ 。 | That'll mean overtime.
+ken laugh
+青木> 知[し]って=知る ます 。 | I know.
+&= oops | 引[ひ]っ越[こ]し=引っ越す 先[さき] | Somewhere for Them to Go | 〜ないことには means nothing can happen until this does. 〜までもなく means there's no need to. Penda heard "leave them behind" and started making other plans.
+^ 「 〜 ない こと に は 」 は 「 まず それ を しなければ 、 始[はじ]まらない 」 、 「 〜 まで も なく 」 は 「 する 必要[ひつよう] が ない 」 と いう 意味[いみ] です 。
+[lostoffice wide time=evening] Penda is trying to carry every umbrella home at once. Two of them have opened.
+penda 150 sweat front,front hold=n2umbrellas,both
+ken 270 shock
+* sound umbrella-open
+ペン田> うち=うつ に 、 全部[ぜんぶ] 入[はい]る だろう か 。 | I wonder if they'll all fit in my apartment.
+* wait .6
+ken sweat
+青木> 入[はい]りません=入る ！ … 返[かえ]しましょう=返す 。 持[も]ち主[ぬし] に 、 全部[ぜんぶ] 。 | They won't! ...Let's give them back. To their owners, all of them.
+* wait .6
+penda shock
+ペン田> … その 手[て] が あった=ある か 。 | ...Why didn't I think of that?
+* sound thump
+&= always
+[lostoffice wide time=evening] A whiteboard now stands against the wall. Aoki has written two numbers on it, one above the other.
+* noise office
+* mark board
++ n2board 192 96 104 back
+ken 34 happy
+penda 300 proud
+ponkotsu 106 plain from=left by=slide
+* sound robot-beep
+ポンコツ3号> ピッ 。 一日[いちにち] に 七本[ななほん] と 、 少[すこ]し 、 返[かえ]す 必要[ひつよう] が あります=ある 。 | Beep. You need to return seven umbrellas a day, and a bit.
+青木> 「 少[すこ]し 」 って 、 何[なん] です か 。 | What's "a bit"?
+* wait .6
+ponkotsu proud
+ポンコツ3号> 折[お]りたたみ傘[がさ] です 。 | A folding umbrella.
+* sound rimshot
+* react ken laugh
+* wait 1
+[lostoffice mid time=evening] Ponkotsu stays behind while Aoki looks for a pen. It speaks a little more quietly than usual.
+ponkotsu 240 sad
+ken 92 happy
+* wait .6
+ポンコツ3号> … 質問[しつもん] が あります=ある 。 | ...I have a question.
+ken plain
+ポンコツ3号> 機械[きかい] も 、 発展的[はってんてき] に 、 解消[かいしょう] されます=する か 。 | Do machines get progressively dissolved as well?
+* wait 1.4
+ken sad
+青木> … しない=する よ 。 翻訳[ほんやく] なし で 、 言[い]うよ=言う 。 | ...No. And you don't need to translate that.
+* react ponkotsu relieved
+* wait 1.2
+[office mid time=night cut=fade] One more office, upstairs. Ōgami sits at his desk in the light of a lamp. It's covered in paper balls.
+* clock 20:15
+* noise none
+* sound clock-tick
+boss 200 tired specs=up
++ desk 190 190 150
++ lamp 262 140 60
++ n2ball 96 162 30
++ n2ball 126 168 24
++ n2ball 304 166 28
+* sound paper
+* wait 1.6
+大神> … 「 発展的[はってんてき] 」 なんて 、 だれ が 考[かんが]えた=考える ん だ 。 | ..."Progressive." Who comes up with these words?
+* wait 1
+[tabletop close time=night] One of the paper balls, smoothed out flat. It's written by hand, and it's very short. Something red lies beside it.
++ n2draft 160 98 140
++ n2redpen 282 110 74
+* sound page-turn
+* wait 1
+* mark draft
+大神> 「 ペン田[だ] 君[きみ] へ 。 すまない 。 三月[さんがつ] で 、 係[かかり] が なくなる 。 止[と]められなかった=止める 」 。 | "Dear Penda. I'm sorry. Your section will be gone in March. I couldn't stop it." | off
+* wait 1.4
+大神> … たった 四行[よんぎょう] が 、 どうして 言[い]えん=言う 。 | ...Four short lines. Why can't I just say them? | off
+* wait 2
+&= next | ポンコツ 、 更新[こうしん] される=する | Ponkotsu Is Updated
+[lostoffice mid] Something tall stands under a white sheet. Penda and Aoki look at it, and then around the room.
+* noise office
++ n2covered 170 150 110
+ken 60 puzzled
+penda 300 puzzled
+青木> 「 最新[さいしん] の システム 」 … ？ | "The latest system"...?
+ペン田> ポンコツ は 、 どこ へ 行[い]った=行く 。 | Where's Ponkotsu?
+? ペン田[だ] は 、 初[はじ]め 、 紙[かみ] の 内容[ないよう] を どう 思[おも]いました=思う か 。 | 係[かかり] に とって=とる 、 いい 知[し]らせ=知らせる だ と 思[おも]いました=思う 。 | 係[かかり] が なくなる と 、 すぐ に わかりました 。 | だれか の いたずら だ と 思[おも]いました=思う 。
+= memo | Penda heard 発展, "progress", and stopped listening. They even measured the wall for a window. | What did Penda think of the sheet at first?
+^ 「 発展[はってん] 」 と いう 言葉[ことば] だけ を 聞[き]いて 、 よく なる 話[はなし] だ と 思[おも]い込[こ]みました 。 窓[まど] まで つける つもり でした 。
+? 大神[おおがみ] 部長[ぶちょう] は 、 なぜ はっきり 言[い]いません=言う でした か 。 | 申[もう]し訳[わけ]なくて=申し訳ない 、 直接[ちょくせつ] 言[い]えなかった=言う から です 。 | 翻訳[ほんやく] の 機能[きのう] を 、 試[ため]したかった=試す から です 。 | 本当[ほんとう] の こと を 、 知[し]らなかった=知る から です 。
+= draft | He wrote it in plain words, again and again, and threw every one away. 言いかねる: he couldn't bring himself to say it. | Why didn't Ōgami say it clearly?
+^ 部長[ぶちょう] は 、 短[みじか]い 手紙[てがみ] を 何度[なんど] も 書[か]いて は 、 捨[す]てて いました 。 「 私[わたし] の 口[くち] から は 、 言[い]いかねる 」 と 話[はな]した とおり です 。
+? 青木[あおき] と ペン田[だ] は 、 三月[さんがつ] の 終[お]わり まで に 、 何[なに] を する つもり です か 。 | 預[あず]かった=預かる 傘[かさ] を 、 全部[ぜんぶ] 持[も]ち主[ぬし] に 返[かえ]します=返す 。 | 新[あたら]しい 窓[まど] を 、 つけて=つける もらいます=もらう 。 | 説明会[せつめいかい] を 、 もう 一度[いちど] 開[ひら]きます=開く 。
+= board | 312 umbrellas in 44 days. That's seven a day, and a bit. | What do Aoki and Penda plan to do by the end of March?
+^ 三百十二本[さんびゃくじゅうにほん] の 傘[かさ] を 、 四十四日[よんじゅうよっか] で 一本[いっぽん] 残[のこ]らず 返[かえ]す と 決[き]めました 。
+~ 〜かねる sounds polite, and means the speaker can't do it, often because it would hurt: 言いかねる, "I can't bring myself to say". Watch out for 〜かねない, which means something bad might well happen.
+^ 「 〜 かねる 」 は 、 気持[きも]ち の 上[うえ] で 「 〜 する こと が できない 」 と いう 、 丁寧[ていねい] な 断[ことわ]り方[かた] です 。 「 〜 かねない 」 は 「 〜 する かもしれない 」 で 、 悪[わる]い こと に 使[つか]います 。
