@@ -34,6 +34,12 @@ const REACT = { happy: 'sway', hop: 'hop', clap: 'shake', cheer: 'hop', nod: 'no
 export const thumb = a => svg(room(a.bg, true) + [[a.star[0], 110, 1], [a.star[1], 235, -1]].filter(x => x[0]).map(([n, x, face]) => { const f = fig1(n, x, 'happy', { face }, 'wide'); return `<g transform="translate(${f.at} ${f.g})">${drawn(f)}</g>`; }).join(''));
 // The vowel of each beat in a line, so a mouth can follow it. Silence where there's a comma or a full stop.
 const ROWS = { a: 'あかがさざただなはばぱまやらわゃぁ', i: 'いきぎしじちぢにひびぴみりぃゐ', u: 'うくぐすずつづぬふぶぷむゆるゅぅゔ', e: 'えけげせぜてでねへべぺめれぇゑ', o: 'おこごそぞとどのほぼぽもよろをょぉ' };
+// The title and everybody in the episode. The cast stays in the lower half and the title above their heads, as large as fits on one line.
+export function titleCard(series, people) {
+  const cast = [...new Set(Object.values(people || {}).map(c => c.figure).filter(Boolean))], k = cast.length > 6 ? .46 : .52, parade = h('div.tvparade', { 'aria-hidden': 'true' }), long = Math.max(8, plain(series.title).length);
+  parade.innerHTML = svg(room('street', true) + cast.map((n, i) => { const f = fig1(n, 0, 'happy', { face: 1 }, 'wide'); return `<g transform="translate(${cast.length === 1 ? 170 : 42 + i * 222 / Math.max(1, cast.length - 1)} 196) scale(${k})"><g class="tvhop" style="--n:${i}">${drawn(f)}</g></g>`; }).join(''));
+  return [parade, h('div', h('h1', { lang: 'ja', style: `--f:${Math.min(6, 62 / long).toFixed(2)}` }, jp(series.title)), h('small.tv-en', series.en))];
+}
 export function mouths(src) {
   const out = []; for (const t of parseTokens(src)) { if (t.punct) { if (/[、。！？!?…]/.test(t.surface)) out.push('-'); continue; }
     for (const c of t.kana.replace(/[ァ-ヶ]/g, x => String.fromCharCode(x.charCodeAt(0) - 96))) { const v = Object.keys(ROWS).find(k => ROWS[k].includes(c)); if (/[ゃゅょぁぃぅぇぉ]/.test(c) && out.length) out[out.length - 1] = v; else out.push(c === 'ー' ? out.at(-1) || '-' : v || 'n'); } }
@@ -208,9 +214,9 @@ export async function watchAnime(id) {
     const skip = h('button.tvskip', { type: 'button', onclick: () => { skipped = true; } }, T('skip')); let skipped = false, over = false; const until = async ms => { for (let t = 0; t < ms && !skipped && !over && me === token; t += 80) await wait(80); }, show = (...x) => fill(cardBox, ...x, skip);
     if (studio) { cardBox.className = 'tvcard c-studio'; show(h('div', h('span.tvlogo', { 'aria-hidden': 'true' }), h('p', { lang: 'ja' }, jp(series.studio.jp)), h('small.tv-en', series.studio.en + ' presents'))); await until(2000); fill(cardBox); cardBox.className = 'tvcard'; return; }
     onScreen(''); // the clock would stand on somebody's feet
+    caption(null); // so would the last line, under the title
     if (me === token) {
-      const sung = song && !muted() && await song.play().then(() => true, () => false); if (song) song.onended = () => { over = true; }; cardBox.className = 'tvcard c-title'; const parade = h('div.tvparade', { 'aria-hidden': 'true' }), cast = [...new Set(Object.values(m.cast || {}).map(c => c.figure).filter(Boolean))];
-      parade.innerHTML = svg(room('street', true) + cast.map((n, i) => { const f = fig1(n, 0, 'happy', { face: 1 }, 'wide'); return `<g transform="translate(${38 + i * 220 / Math.max(1, cast.length - 1)} 196) scale(${cast.length > 6 ? .54 : .62})"><g class="tvhop" style="--n:${i}">${drawn(f)}</g></g>`; }).join('')); show(parade, h('div', h('h1', { lang: 'ja' }, jp(series.title)), h('small.tv-en', series.en))); if (!sung) sfx('jingle'); await until(sung ? 90000 : 4200);
+      const sung = song && !muted() && await song.play().then(() => true, () => false); if (song) song.onended = () => { over = true; }; cardBox.className = 'tvcard c-title'; show(...titleCard(series, m.cast)); if (!sung) sfx('jingle'); await until(sung ? 90000 : 4200);
     }
     if (me === token) { cardBox.className = 'tvcard c-episode'; skipped = false; show(h('div', h('small', T('episode', m.number ?? a.n)), h('h2', { lang: 'ja' }, jp(m.title)), h('small.tv-en', m.en))); await until(2600); }
     if (song) { song.onended = null; song.pause(); } fill(cardBox); cardBox.className = 'tvcard'; if (me === token) onScreen(clock);
