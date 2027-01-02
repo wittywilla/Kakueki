@@ -108,3 +108,5 @@ export const look = raw => parseTokens(raw)[0] || { segs: [], surface: '', kana:
 // Which words are inside the { }.
 export function inGap(ws) { let on = false; return ws.map(w => { if (w.open >= 0) on = true; const r = on; if (w.shut >= 0) on = false; return r; }); }
 export function setGap(ws, from, to) { const out = ws.map((w, i) => ({ ...w, open: i === from ? 0 : -1, shut: i === to ? w.raw.length : -1 })); out.tail = ws.tail; return out; }
+// The same words for different countries, marked the way Kakueki reads them. American and British are always there, and the others only when they're given.
+export const markOf = v => `[[${['us', 'uk', 'ca', 'au', 'nz', 'ie'].filter(k => (v[k] || '').trim() || k === 'us' || k === 'uk').map(k => `${k}: ${(v[k] || '').trim()}`).join('; ')}]]`;

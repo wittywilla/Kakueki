@@ -93,3 +93,9 @@ test('an update that uses the same name for a stop leaves the owner\'s lesson wh
 test('search finds sentences as they\'re read, not as they\'re written', async t => {
   const { a } = await open(t); const r = await a('admin/lesson-find?q=' + encodeURIComponent('私は学生')); assert.ok(r.hits.some(h => h.file === 'grammar.txt'), JSON.stringify(r).slice(0, 300)); assert.equal((await a('admin/lesson-find?q=')).hits.length, 0); const m = await a('admin/lesson-find?q=e'); assert.ok(m.more); assert.equal(m.hits.length, 60);
 });
+test('words that differ by country are kept exactly as written, all the way to learners', async t => {
+  const { markOf } = await import('../client/maker-doc.js'), { a, app } = await open(t), us = markOf({ us: 'an apartment', uk: 'a flat' }), all = markOf({ us: 'trash day', uk: 'bin day', ca: 'garbage day', au: ' ' });
+  assert.equal(us, '[[us: an apartment; uk: a flat]]'); assert.equal(all, '[[us: trash day; uk: bin day; ca: garbage day]]');
+  const text = LESSON.replace('rice cooker\n', us + '\n').replace('There\'s a cat in the kitchen.', `It's ${all}.`); assert.notEqual(text, LESSON); const r = await put(a, text); assert.equal(r.status, 200, r.error);
+  assert.equal(app.content.byId.get('v:炊飯器:すいはんき').en, us); assert.equal(app.content.byId.get('v:猫:ねこ').examples.at(-1).en, `It's ${all}.`); assert.equal((await a('admin/lesson?file=' + FILE)).text, text);
+});

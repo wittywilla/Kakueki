@@ -38,7 +38,9 @@ export const titleOf = (d, n) => { if (n.type === 'part') return ['', `Part ${ma
 const storyUp = n => { while (n.type !== 'story') n = n.up; return n; }, partsOf = n => storyUp(n).kids.filter(x => x.type === 'part');
 const partName = (d, n, name) => { const i = partsOf(n).findIndex(p => d.get(p, 'name') === name); return i < 0 ? 'a part that isn\'t there' : `part ${i + 1}`; };
 export const people = () => S.content?.spoken?.people || {};
-export const faceOf = (who, size = 36) => { const f = people()[who]?.face; return who === YOU || f === 'mike' ? mike('happy', size) : f && f !== 'speaker' ? friendArt(f, size) : h('span.mk-anon', { 'aria-hidden': 'true' }, who ? '…' : '語'); };
+// Head and shoulders, with room for a rabbit's ears.
+const bust = (f, size) => { const a = friendArt(f, size), s = a.querySelector('svg'); a.classList.add('mk-bust'); s.setAttribute('viewBox', '-38 -68 76 96'); return a; };
+export const faceOf = (who, size = 36) => { const f = people()[who]?.face; return who === YOU || f === 'mike' ? mike('happy', size) : f && f !== 'speaker' ? bust(f, size) : h('span.mk-anon', { 'aria-hidden': 'true' }, who ? '…' : '語'); };
 
 // W is the workshop: W.doc, W.edit(change, { draw, key }), W.look(node), W.lex(), W.guess(src), W.seen(key).
 export function field(W, n, [part, label, kind, opt = {}]) {

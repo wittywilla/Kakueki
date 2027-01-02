@@ -21,7 +21,8 @@ const CREDIT = { 里石ユカ: '里石ユカ（つぼみ）' }; // credited diff
 export const RECORDED = 0; // the recorded voice's id. The engine's own ids are left as they are, and 四国めたん's plain style is 2.
 export function createVoice({ ttsUrl, sttUrl, dataDir, recordings }) {
   const cache = join(dataDir, 'voice'), busy = new Map(); let voices = null, checked = 0, own = () => null;
-  const call = async (url, opt = {}, ms = 20000) => { const r = await fetch(url, { ...opt, signal: AbortSignal.timeout(ms) }); if (!r.ok) throw new Error(`Voice engine answered ${r.status}`); return r; };
+  // The voice program can close a connection just as it's used again. Asking once more is safe, and saves the line.
+  const go = (url, opt, ms) => fetch(url, { ...opt, signal: AbortSignal.timeout(ms) }), call = async (url, opt = {}, ms = 20000) => { const r = await go(url, opt, ms).catch(e => { if (e.name !== 'TypeError') throw e; return go(url, opt, ms); }); if (!r.ok) throw new Error(`Voice engine answered ${r.status}`); return r; };
   const list = async () => [...(recordings?.ready() ? [{ id: RECORDED, name: 'Kakueki\'s own voice', credit: CREDITS, recorded: true }] : []), ...(await engineVoices())];
   async function engineVoices() {
     if (!ttsUrl) return []; if (voices && Date.now() - checked < (voices.length ? 30000 : 3000)) return voices; // ask again soon while the engine starts

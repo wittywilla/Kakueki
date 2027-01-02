@@ -1,13 +1,15 @@
 // The preview beside the editor. It's a page of its own, so the app's real lesson code can run there without touching anyone's progress.
 import { h, S, setting, muted } from './core.js';
 
+// The styles come from the learning app's own page, because the server's pages look different and a preview has to look like the real thing.
+let sheets = null; const LINK = /<link rel="stylesheet" href="[^"]+">/g, styles = () => (sheets ??= fetch('/').then(r => (r.ok ? r.text() : '')).catch(() => '').then(t => { const l = t.match(LINK); if (l) return l.join(''); sheets = null; return [...document.querySelectorAll('link[rel=stylesheet]')].map(x => x.outerHTML).join(''); }));
 export function preview(leave) {
   const el = h('iframe.mk-frame', { title: 'Preview: what a learner sees', src: 'about:blank' }); let ready, win = null, last = ''; const up = new Promise(r => (ready = r));
   // Written by hand, because a page with an address of its own isn't allowed inside another one.
-  const start = () => { const d = el.contentDocument; if (!d || win === el.contentWindow && d.getElementById('app')) return; win = el.contentWindow; win.kkReady = ready; const css = [...document.querySelectorAll('link[rel=stylesheet]')].map(l => `<link rel="stylesheet" href="${l.getAttribute('href')}">`).join(''); d.open(); d.write(`<!DOCTYPE html><html lang="en" data-theme="${setting('theme')}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Preview</title><script src="/older.js"></script>${css}</head><body class="mk-inner"><div id="app"></div><div id="sheet-root"></div><div id="toast" role="status" aria-live="polite"></div><script type="module" src="/maker-stage.js"></script></body></html>`); d.close(); win.kkReady = ready; };
+  const start = css => { const d = el.contentDocument; if (!d || win === el.contentWindow && d.getElementById('app')) return; win = el.contentWindow; win.kkReady = ready; d.open(); d.write(`<!DOCTYPE html><html lang="en" data-theme="${setting('theme')}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Preview</title><script src="/older.js"></script>${css}</head><body class="mk-inner"><div id="app"></div><div id="sheet-root"></div><div id="toast" role="status" aria-live="polite"></div><script type="module" src="/maker-stage.js"></script></body></html>`); d.close(); win.kkReady = ready; };
   // what: { view: 'item' | 'lesson' | 'talk' | 'story' | 'line' | 'none', … }, made: what the lesson adds to the course.
   async function show(what, made = {}, { live = false, force = false } = {}) {
-    const m = { items: [], talks: [], journeys: [], ...made }, now = JSON.stringify([what, m, live]); if (now === last && !force) return; last = now; if (!el.isConnected) return; start(); await up; if (now !== last || !el.contentWindow?.kkShow) return;
+    const m = { items: [], talks: [], journeys: [], ...made }, now = JSON.stringify([what, m, live]); if (now === last && !force) return; last = now; const css = await styles(); if (now !== last || !el.isConnected) return; start(css); await up; if (now !== last || !el.contentWindow?.kkShow) return;
     if (live) el.contentWindow.focus(); await el.contentWindow.kkShow({ content: S.content, data: JSON.stringify({ ...S.data, cards: [], reviews: [] }), settings: S.settings, cards: [...S.cards], made: m, what, live, muted: muted(), theme: setting('theme'), leave });
   }
   return { el, show, stop: () => { last = ''; show({ view: 'none' }); } };
