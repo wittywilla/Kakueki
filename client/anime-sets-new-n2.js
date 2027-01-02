@@ -652,7 +652,7 @@ add('xn2grill', b(-58, 8, 116, 30, '#6B6A70', 4, 2.8) + L('M-46 8V-2M46 8V-2M-52
 // A letter that has been out in the rain.
 add('xn2wetletter', p('M-20-10q20 5 40-1q-3 12 2 22q-8 6-14 2q-6 8-12 1q-8 5-14-1q3-12-2-23z', '#B9BCC4', 2.4) + L('M-16-6q14 12 34 2', 1.8, '#7E828C') + L('M-8 22v6M6 20v8M14 18v5', 2.4, '#8FC0DA'), [26, 30], [-16, 0, 60, 0]);
 // The fax. It's longer than anybody expected.
-add('xn2faxstrip', p('M-18-34h36v62q0 18-14 18h-36q-12 0-12 12h52q16 0 16-18v-12', '#FFFDF4', 2.4) + p('M-18-34h36v66q-18 10-36 0z', '#FFFDF4', 2.6) + L('M-11-24h22M-11-15h18M-11-6h22M-11 3h14M-11 12h20', 1.8, '#8A8494'), [48, 62], [0, 2, 70, 0]);
+add('xn2faxstrip', p('M-18-34h36v62q0 18-14 18h-36q-12 0-12 12h52q16 0 16-18v-12', '#FFFDF4', 2.4) + p('M-18-34h36v66q-18 10-36 0z', '#FFFDF4', 2.6) + L('M-11-24h22M-11-15h18M-11-6h22M-11 3h14M-11 12h20', 1.8, '#8A8494'), [32, 43, -12, 8], [0, 2, 70, 0]);
 const officeclock = (h, m) => o(156, 36, 13, 13, '#D9DDEC', 2.4) + `<g transform="rotate(${h % 12 * 30 + m / 2} 156 36)">${L('M156 36v-6', 2.4)}</g><g transform="rotate(${m * 6} 156 36)">${L('M156 36v-9.500', 1.8)}</g>`;
 N2_PLACES.xn2lateofficeten = ward(() => lateoffice() + officeclock(10, 0), '#2C3550');
 // The nurses' desk after somebody has wiped all of it except the part under the envelope.
@@ -685,7 +685,7 @@ add('xn2camcable', p('M0 16Q4-14 22-22Q36-26 38-8L40 14', 'none', 7, INK) + p('M
 // The same dark lake on a night with no moon and no stars.
 N2_PLACES.xn2lakecloudy = wide => { const c = dark().replaceAll('#E8ECF8', '#1E2A4A').replace('#1E2A4A', '#262E48') + [[-10, 2, 1], [110, -8, 1.2], [236, 4, 1.1], [330, -6, 1]].map(([x, y, k]) => `<g transform="translate(${x} ${y}) scale(${k})" opacity=".95">${p('M-60 12q-4-16 16-16q8-16 30-10q16-12 34 2q26-4 26 12q18 4 12 12z', '#3A4362', 0, 'none')}</g>`).join(''); return wide ? c : near(c); };
 // A net for a very large fish, or a very large director.
-add('xn2bignet', L('M0 46L0-8', 5, '#B98F5E') + o(0, -40, 34, 32, 'rgba(255,255,255,.35)', 4) + L('M-24-60L24-18M-32-44L10-10M-10-70L32-32M24-62L-22-16M32-46L-8-10M10-71L-31-34', 1.6, '#6F8F98') , [38, 76], [8, 30, 84, 0]);
+add('xn2bignet', L('M0 46L0-8', 5, '#B98F5E') + o(0, -40, 34, 32, 'rgba(255,255,255,.35)', 4) + L('M-24-60L24-18M-32-44L10-10M-10-70L32-32M24-62L-22-16M32-46L-8-10M10-71L-31-34', 1.6, '#6F8F98') , [36, 61, 0, -13], [0, 30, 84, 0]);
 // A school shirt on a hanger. One of its cuffs is green.
 add('xn2greencuff', L('M0-44q6-6 0-10q-6 0-5 5M0-44L-24-32M0-44L24-32', 2.4, '#8E98A6') + p('M-8-38L-30-28L-40 14l13 4l8-26V36h38V-8l8 26l13-4L30-28L8-38L0-30z', '#FFFFFF', 2.6) + p('M-40 14l13 4l2-9l-13-4z', '#3FA063', 2) + L('M0-30V36', 1.6) + o(4, -12, 1.5, 1.5, INK, 0) + o(4, 4, 1.5, 1.5, INK, 0) + o(4, 20, 1.5, 1.5, INK, 0), [44, 48]);
 // The meeting room with eight chairs, in winter. And the green book, open on the table, with a pen on it.
