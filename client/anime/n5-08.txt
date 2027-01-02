@@ -155,7 +155,7 @@ mike 150 plain
 kumada 250 sad down,hold hold=n5knote,r
 くまだ> 冬[ふゆ] は 、 ずっと 、 寝[ね]ます=寝る 。 春[はる] に は 、 全部[ぜんぶ] 忘[わす]れます=忘れる 。 | In {冬 winter}, (I) {寝ます sleep} {ずっと the whole time}. In {春 spring}, (I) {忘れます forget} {全部 everything}.
 * wait 1
-?> くまだ | ハル さん も 、 わたし を 忘[わす]れますか=忘れる 。 | {ハル Haru}, will (you) {忘れます forget} {わたし me}, {も too}? | ハル
+?> くまだ | ハル さん も 、 わたし を 忘[わす]れますか=忘れる 。 | {ハル Haru}, will (you) {忘れますか forget} {わたし me}, {も too}? | ハル
 - right | いいえ 、 忘[わす]れません=忘れる 。 | No, (I) won't forget.
 - near | いいえ 、 忘[わす]れます=忘れる 。 | No, (I) will forget. | いいえ … ？ でも 、 忘[わす]れます=忘れる … ？ | {いいえ No}...? {でも But} (you) will {忘れます forget}...?
 - wrong | はい 、 忘[わす]れます=忘れる 。 | Yes, (I) will forget. | … じゃあ 、 毎年[まいとし] 、 「 はじめまして 」 です ね 。 | ...{じゃあ Then}, "{はじめまして nice to meet you}" {毎年 every year}, {ね right}?
@@ -173,7 +173,7 @@ mike 142 happy from=left by=run in=1.2
 + n5last7b 170 100 155
 box> いいえ 。 みんな の 猫[ねこ] です 。 | {いいえ No}. {みんな Everyone's} {猫 cat}. | write
 * wait .6
-ハル> … けんぞう さん は 、 どこ に いますか=いる 。 | ...{けんぞう Kenzō}, {どこ where} {います are} (you)? | off
+ハル> … けんぞう さん は 、 どこ に いますか=いる 。 | ...{けんぞう Kenzō}, {どこ where} {いますか are} (you)? | off
 * wait .8
 &= good | ハル さん の ページ | Haru's Page | 好き goes with が: 甘いりんごが好きです. And to 忘れますか you answer はい、忘れます or いいえ、忘れません. Now Haru is in the notebook.
 ^ 「 好[す]き 」 の 前[まえ] は 「 が 」 です 。 「 忘[わす]れますか=忘れる 」 … 「 はい 、 忘[わす]れます=忘れる 」 。 「 いいえ 、 忘[わす]れません=忘れる 」 。

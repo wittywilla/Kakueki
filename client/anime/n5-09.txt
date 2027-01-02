@@ -102,7 +102,7 @@ kid laugh
 kid 300 proud wave,down
 haru 84 happy
 * sound pop
-?> りく | お客[きゃく] さん 、 どこ まで 行[い]きますか=行く 。 | {お客 Passenger}, {どこ where} are (you) {行きます going} {まで to}? | ハル
+?> りく | お客[きゃく] さん 、 どこ まで 行[い]きますか=行く 。 | {お客 Passenger}, {どこ where} are (you) {行きますか going} {まで to}? | ハル
 - right | 終点[しゅうてん] まで 、 行[い]きます=行く 。 | (I) am going to the last stop.
 - near | 終点[しゅうてん] から 、 行[い]きます=行く 。 | (I) am going from the last stop. | 終点[しゅうてん] 「 から 」 … ？ ここ は 、 海[うみ] です よ 。 | "{から From}" {終点 the last stop}...? {ここ This} {です is} {海 the sea}, {よ you know}.
 - wrong | 帰[かえ]ります=帰る 。 | (I) am going home. | えっ 。 もう 帰[かえ]ります=帰る か 。 | {えっ What}? Are (you) {帰ります going home} {もう already}?

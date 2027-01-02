@@ -57,7 +57,7 @@ haru happy
 * mark ask
 ハル> … 大丈夫[だいじょうぶ] です 。 わたし に 、 聞[き]いて=聞く ください 。 | ...(It) {です is} {大丈夫 all right}. {ください Please} {聞いて ask} {わたし me}.
 hina plain
-?> みお | この 電車[でんしゃ] は 、 海[うみ] に 行[い]きますか=行く 。 | Does {この this} {電車 train} {行きます go} to {海 the sea}? | ハル
+?> みお | この 電車[でんしゃ] は 、 海[うみ] に 行[い]きますか=行く 。 | Does {この this} {電車 train} {行きますか go} to {海 the sea}? | ハル
 - right | いいえ 、 行[い]きません=行く 。 あの 電車[でんしゃ] です 。 | No, (it) doesn't go. That train.
 - near | いいえ 、 行[い]きません=行く 。 あれ の 電車[でんしゃ] です 。 | No, (it) doesn't go. That one's train. | あれ の … ？ 「 あの 電車[でんしゃ] 」 、 です か 。 | "{あれ That one's}"...? "{あの That} {電車 train}"?
 - wrong | はい 、 行[い]きます=行く 。 | Yes, (it) goes. | … 本当[ほんとう] です か 。 でも 、 次[つぎ] は 、 「 終点[しゅうてん] 」 です よ 。 | ...{本当 Really}? {でも But} {次 next} {です is} "{終点 the last stop}", {よ you know}.

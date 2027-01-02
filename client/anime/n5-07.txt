@@ -59,7 +59,7 @@ mike shock
 [n5dark close] In the dark, two round white eyes open, and look left and right.
 * sound heartbeat
 + n5eyesharu 76 88 130
-ハル> … みんな 、 いますか=いる 。 | ...{います Is} {みんな everybody} here? | off
+ハル> … みんな 、 いますか=いる 。 | ...{いますか Is} {みんな everybody} here? | off
 * wait .8
 + n5eyesmike 150 128 120
 * sound pop
