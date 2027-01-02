@@ -55,7 +55,7 @@ export function rideSteps({ s, g, set, panel, view, show, live, next, wait, judg
           if (o.v !== answer) { ok = false; b.disabled = true; b.classList.add('near', 'shake'); b.append(h('span.mark', { 'aria-hidden': 'true' }, '△')); oops(o.note); return; }
           done = true; bs.forEach(x => (x.b.disabled = true)); b.classList.add('ok'); if (card) sfx(mine().balance < fare ? 'already' : 'beep'); finish();
         };
-        const bs = spots.map(o => { const b = h('button.gear', { type: 'button' }, picture(o.kind), h('span.gname', J(o.ja, { tap: false })), h('small.tr.keep', { hidden: !english() }, o.en)); b.classList.toggle('long', plain(o.ja).replace(/ /g, '').length > 5); b.onclick = () => go(o, b); return { b, o }; });
+        const bs = spots.map(o => { const b = h('button.gear', { type: 'button' }, picture(o.kind), h('span.gname', J(o.ja, { tap: false })), h('small.tr.keep', { hidden: !english() }, o.en)); const size = plain(o.ja).replace(/ /g, '').length; b.classList.toggle('long', size > 5); b.classList.toggle('longest', size > 8); b.onclick = () => go(o, b); return { b, o }; });
         fill(panel, h('p.cue', ask(prompt)), h('div.gears', { role: 'group', 'aria-label': 'Where to go or tap' }, bs.map(x => x.b)), held, h('p.muted.hint', ask(hint || (card ? { en: 'Drag your card to a reader, or press the one you want.', ja: 'カード を 動[うご]かす か 、 絵[え]を 押[お]してください=押す 。' } : { en: 'Press the one you want.', ja: '絵[え]を 押[お]してください=押す 。' })))); panel.scrollTop = 0; fill(g.foot);
         if (held) draggable(pic, bs.map(x => x.b), (touch, el) => { if (touch && el) { const x = bs.find(y => y.b === el); go(x.o, x.b); } });
       });

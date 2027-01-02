@@ -1,5 +1,5 @@
 // People and words in the quests about visiting and living in Japan, for when the course doesn't teach them.
-export const ABROAD_EN = { フロント: 'Front desk', 係の人: 'Staff', 通りすがりの人: 'Passer-by', 銀行員: 'Bank clerk', 担当者: 'The person helping you', 面接官: 'Interviewer', 先輩: 'A senior colleague', 看護師: 'Nurse', 審査官: 'Immigration officer', 税関の人: 'Customs officer', 相談員: 'Adviser', 担任の先生: 'Class teacher', 獣医さん: 'Vet', 教官: 'Instructor', 試験官: 'Examiner', 管理人さん: 'Building manager', 女将さん: 'Innkeeper', 運転手: 'Driver', 仲間: 'A friend at work' };
+export const ABROAD_EN = { フロント: 'Front desk', 係の人: 'Staff', 通りすがりの人: 'Passer-by', 銀行員: 'Bank clerk', 担当者: 'The person helping you', 面接官: 'Interviewer', 先輩: 'A senior colleague', 看護師: 'Nurse', 審査官: 'Immigration officer', 税関の人: 'Customs officer', 相談員: 'Adviser', 担任の先生: 'Homeroom teacher', 獣医さん: 'Vet', 教官: 'Instructor', 試験官: 'Examiner', 管理人さん: 'Building manager', 女将さん: 'Innkeeper', 運転手: 'Driver', 仲間: 'A friend at work' };
 export const ABROAD_ROLE = { フロント: 'P', 通りすがりの人: 'U', 銀行員: 'T', 面接官: 'C', 先輩: 'B', 看護師: 'T', 審査官: 'U', 税関の人: 'B', 相談員: 'P', 担任の先生: 'P', 獣医さん: 'C', 教官: 'U', 試験官: 'U', 管理人さん: 'C', 女将さん: 'G', 仲間: 'B' };
 export const ABROAD_WORDS = {
   "迷って": "unsure which to choose (from 迷う)",
@@ -678,6 +678,8 @@ export const ABROAD_WORDS = {
   "かかわらず": "regardless of",
   "機関": "organization, system",
   "責め": "blame, responsibility",
+  "苦しそう": "looking in pain, struggling (from 苦しい)",
+  "動けません": "can't move (from 動ける)",
   "帰する": "be due to, be blamed on (formal)",
   "事由": "reason, grounds (legal)",
   "添付": "attaching a file",
@@ -913,6 +915,18 @@ export const ABROAD_WORDS = {
   "ご無理": "overdoing it (polite)",
   "応募者": "applicant",
   "定員": "the number of places",
+  "電磁的": "electronic",
+  "喪失": "loss, no longer having something",
+  "軽減": "reduction (of a cost)",
+  "ローマ字": "Roman letters",
+  "−１，０００円": "minus 1,000 yen",
+  "１７７，０００円": "177,000 yen",
+  "帰り": "the way home",
+  "ハイオク": "premium gas",
+  "用いる": "to use (formal)",
+  "月数": "number of months",
+  "六十か月": "60 months",
+  "差し引かれます": "is taken off (from 差し引く)",
   "満たない": "fall short of (from 満つ, an older form of 満ちる)",
   "抽選": "drawing lots",
   "じゅうにしゅう": "twelve weeks",

@@ -11,7 +11,7 @@ export const GUIDE_SOURCES = {
 export const GUIDE_ON = ON;
 // Who can help in English, from official pages.
 export const GUIDE_HELP = [
-  [j('具合[ぐあい]が 悪[わる]い 時[とき]の ガイド（英語[えいご]）'), 'When you\'re feeling ill: a guide, with a clinic search, in English', '日本政府観光局', 'https://www.jnto.go.jp/emergency/eng/mi_guide.html'],
+  [j('具合[ぐあい]が 悪[わる]い 時[とき]の ガイド（英語[えいご]）'), 'When you\'re feeling sick: a guide, with a clinic search, in English', '日本政府観光局', 'https://www.jnto.go.jp/emergency/eng/mi_guide.html'],
   [j('旅行者[りょこうしゃ]の 電話[でんわ] 相談[そうだん]、24時間[じかん]：050-3816-2787'), 'Japan Visitor Hotline, 24 hours: 050-3816-2787', '日本政府観光局', 'https://www.japan.travel/en/plan/hotline/'],
   [j('救急車[きゅうきゅうしゃ]の 呼[よ]び方[かた]（英語[えいご]）'), 'How to call an ambulance, in English', '消防庁', 'https://www.fdma.go.jp/publication/portal/items/portal001_pamphiet_english.pdf'],
 ];
@@ -19,7 +19,7 @@ const p = (ja, en) => [j(ja), en], x = (id, title, say, signs, names, care, doct
 const sleepy = ['眠[ねむ]く なる ことが あります。飲[の]んだら 運転[うんてん]しません。', 'It can make you sleepy, so no driving after taking it.'];
 const urine = ['緑内障[りょくないしょう]の 人[ひと]や、おしっこが 出[で]にくい 人[ひと]は、先[さき]に 聞[き]きます。', 'Ask first if you have glaucoma or trouble passing urine.'];
 const asthma = ['痛[いた]み止[ど]めや かぜ薬[ぐすり]で ぜんそくが 出[で]た 人[ひと]、妊娠中[にんしんちゅう]の 人[ひと]、胃[い]が 弱[よわ]い 人[ひと]は、先[さき]に 聞[き]きます。', 'Ask first if a painkiller or cold medicine has ever set off asthma, if you\'re pregnant, or if you have stomach trouble.'];
-const mixing = ['かぜ薬[ぐすり]、痛[いた]み止[ど]め、鼻炎[びえん]の 薬[くすり]、酔[よ]い止[ど]めは、同[おな]じ 成分[せいぶん]が 入[はい]って いる ことが あります。一緒[いっしょ]に 飲[の]む 前[まえ]に 聞[き]きます。', 'Cold, pain, allergy and travel sickness medicines often share ingredients. Ask before taking two together.'];
+const mixing = ['かぜ薬[ぐすり]、痛[いた]み止[ど]め、鼻炎[びえん]の 薬[くすり]、酔[よ]い止[ど]めは、同[おな]じ 成分[せいぶん]が 入[はい]って いる ことが あります。一緒[いっしょ]に 飲[の]む 前[まえ]に 聞[き]きます。', 'Cold, pain, allergy and motion sickness medicines often share ingredients. Ask before taking two together.'];
 const twoWeeks = ['二週間[にしゅうかん]ぐらい 使[つか]っても よく ならない 時[とき]、爪[つめ]が 白[しろ]く 厚[あつ]く なった 時[とき]は、皮膚科[ひふか]へ 行[い]きます。', 'See a skin doctor (皮膚科) if it\'s no better after about two weeks, or if a nail has turned thick and white.'];
 export const TROUBLES = [
   x('head', ['頭[あたま]が 痛[いた]い・熱[ねつ]が ある', 'Headache or fever'], ['頭[あたま]が 痛[いた]いんですが、薬[くすり]は ありますか。', 'I have a headache. Do you have anything for it?'],
@@ -76,8 +76,8 @@ export const TROUBLES = [
     [['ポビドンヨード', 'Povidone-iodine'], ['アクリノール', 'Acrinol, also called ethacridine lactate']],
     [['ヨードの アレルギーが ある 人[ひと]は、ポビドンヨードを 使[つか]いません。', 'Don\'t use povidone-iodine if you\'re allergic to iodine.']],
     ['深[ふか]い 傷[きず]、汚[よご]れた 傷[きず]、動物[どうぶつ]に かまれた 傷[きず]、血[ち]が 止[と]まらない 傷[きず]は、医者[いしゃ]に 行[い]きます。', 'See a doctor for a deep or dirty wound, an animal bite, or bleeding that won\'t stop.'], ['text']),
-  x('motion', ['乗[の]り物[もの] 酔[よ]い', 'Travel sickness'], ['バスに 乗[の]ると、気持[きも]ちが 悪[わる]く なります。', 'I feel sick when I ride a bus.'],
-    [['酔[よ]い止[ど]め', 'Travel sickness medicine'], ['乗[の]り物[もの] 酔[よ]い', 'Travel sickness'], ['めまい', 'Dizziness']],
+  x('motion', ['乗[の]り物[もの] 酔[よ]い', 'Motion sickness'], ['バスに 乗[の]ると、気持[きも]ちが 悪[わる]く なります。', 'I feel sick when I ride a bus.'],
+    [['酔[よ]い止[ど]め', 'Motion sickness medicine'], ['乗[の]り物[もの] 酔[よ]い', 'Motion sickness'], ['めまい', 'Dizziness']],
     [['メクリジン', 'Meclizine, also called meclozine'], ['ジメンヒドリナート', 'Dimenhydrinate'], ['スコポラミン', 'Scopolamine, also called hyoscine']],
     [sleepy, mixing, urine], ['乗[の]り物[もの]に 乗[の]って いないのに、何度[なんど]も めまいが する 時[とき]は、医者[いしゃ]に 行[い]きます。', 'See a doctor if you keep getting dizzy when you aren\'t traveling.'], ['text']),
   x('sore', ['筋肉痛[きんにくつう]・腰[こし]が 痛[いた]い', 'Sore muscles or back'], ['歩[ある]きすぎて、足[あし]が 筋肉痛[きんにくつう]です。', 'I walked too much, and my legs are sore.'],
@@ -90,7 +90,7 @@ export const TROUBLES = [
     [['クロモグリク酸[さん]ナトリウム', 'Sodium cromoglicate, also called cromolyn sodium, for allergies'], ['ナファゾリン', 'Naphazoline, for redness']],
     [['コンタクトを したまま 使[つか]えるか、箱[はこ]を 見[み]ます。緑内障[りょくないしょう]の 人[ひと]は 先[さき]に 聞[き]きます。', 'Check the box to see if you can use it with contact lenses in. Ask first if you have glaucoma.']],
     ['目[め]が とても 痛[いた]い 時[とき]や、急[きゅう]に 見[み]えにくく なった 時[とき]は、すぐ 眼科[がんか]へ 行[い]きます。', 'Severe eye pain or a sudden change in your sight: go to an eye doctor (眼科) right away.'], ['text']),
-  x('heat', ['暑[あつ]くて 気分[きぶん]が 悪[わる]い', 'Too much heat'], ['暑[あつ]くて 気分[きぶん]が 悪[わる]いです。涼[すず]しい 所[ところ]は ありますか。', 'I feel ill from the heat. Is there somewhere cool?'],
+  x('heat', ['暑[あつ]くて 気分[きぶん]が 悪[わる]い', 'Too much heat'], ['暑[あつ]くて 気分[きぶん]が 悪[わる]いです。涼[すず]しい 所[ところ]は ありますか。', 'I feel sick from the heat. Is there somewhere cool?'],
     [['熱中症[ねっちゅうしょう]', 'Heat illness'], ['経口[けいこう] 補水液[ほすいえき]', 'Oral rehydration drink'], ['日焼[ひや]け止[ど]め', 'Sunscreen'], ['冷却[れいきゃく]シート', 'Cooling sheets']],
     [], [['薬[くすり]で 治[なお]す ものでは ありません。涼[すず]しい 所[ところ]へ 行[い]って、体[からだ]を 冷[ひ]やして、水分[すいぶん]を 取[と]ります。', 'This isn\'t something medicine fixes. Get somewhere cool, cool your body down and drink.']],
     ['自分[じぶん]で 水[みず]が 飲[の]めない 人[ひと]、返事[へんじ]が おかしい 人[ひと]が いたら、すぐ 119です。休[やす]んでも よく ならない 時[とき]は、病院[びょういん]へ 行[い]きます。', 'If someone can\'t drink by themselves or isn\'t answering normally, call 119 at once. If resting doesn\'t help, go to a hospital.'], ['heat', 'chart']),
@@ -109,7 +109,7 @@ export const NEAR = { head: [['sore', 3], ['period', 6]], cold: [['allergy', 0],
 export const SHOP_ASKS = {
   flu: [[p('箱[はこ]の 漢字[かんじ]が 難[むずか]しくて、飲[の]み方[かた]が 読[よ]めない 時[とき]です。', 'When the kanji on the box are hard, and you can\'t read how to take it.'), p('店[みせ]の 人[ひと]に、一緒[いっしょ]に 読[よ]んで もらいましょう。', 'Ask the staff to read it with you.')], [p('熱[ねつ]の 薬[くすり]が 二[ふた]つ あって、何[なに]が 違[ちが]うか 知[し]りたい 時[とき]です。', 'When there are two fever medicines, and you want to know how they differ.'), p('それは 薬剤師[やくざいし]に 聞[き]けます。', 'That\'s a question for the pharmacist.')]],
   loose: [[p('整腸薬[せいちょうやく]と 下痢止[げりど]めは、何[なに]が 違[ちが]うか 知[し]りたい 時[とき]です。', 'When you want to know how gut medicine and diarrhea medicine differ.'), p('それは 薬剤師[やくざいし]に 聞[き]けます。', 'That\'s a question for the pharmacist.')], [p('経口[けいこう] 補水液[ほすいえき]が どの 棚[たな]に あるか、探[さが]しても 分[わ]からない 時[とき]です。', 'When you\'ve looked for the rehydration drinks and can\'t find the shelf.'), p('店[みせ]の 人[ひと]に 場所[ばしょ]を 聞[き]きましょう。', 'Ask the staff where they are.')]],
-  heat: [[p('日焼[ひや]け止[ど]めと 冷却[れいきゃく]シートが、どの 棚[たな]に あるか 分[わ]からない 時[とき]です。', 'When you can\'t tell which shelf has the sunscreen and cooling sheets.'), p('店[みせ]の 人[ひと]に 場所[ばしょ]を 聞[き]きましょう。', 'Ask the staff where they are.')], [p('旅行[りょこう]の 前[まえ]に、暑[あつ]い 日[ひ]の 準備[じゅんび]に ついて 聞[き]きたい 時[とき]です。', 'When you want advice on getting ready for hot days, before a trip.'), p('今[いま] 具合[ぐあい]が 悪[わる]くないなら、店[みせ]で 相談[そうだん]できます。', 'If nobody feels ill right now, you can ask in the shop.')]],
+  heat: [[p('日焼[ひや]け止[ど]めと 冷却[れいきゃく]シートが、どの 棚[たな]に あるか 分[わ]からない 時[とき]です。', 'When you can\'t tell which shelf has the sunscreen and cooling sheets.'), p('店[みせ]の 人[ひと]に 場所[ばしょ]を 聞[き]きましょう。', 'Ask the staff where they are.')], [p('旅行[りょこう]の 前[まえ]に、暑[あつ]い 日[ひ]の 準備[じゅんび]に ついて 聞[き]きたい 時[とき]です。', 'When you want advice on getting ready for hot days, before a trip.'), p('今[いま] 具合[ぐあい]が 悪[わる]くないなら、店[みせ]で 相談[そうだん]できます。', 'If nobody feels sick right now, you can ask in the shop.')]],
   head: [[p('今[いま] 飲[の]んで いる 薬[くすり]と、一緒[いっしょ]に 飲[の]めるか 知[し]りたい 時[とき]です。', 'When you want to know if it goes with medicine you already take.'), p('買[か]う 前[まえ]に、薬剤師[やくざいし]に 聞[き]きましょう。', 'Ask the pharmacist before you buy.')], [p('箱[はこ]に 書[か]いて ある 成分[せいぶん]の 名前[なまえ]が、読[よ]めない 時[とき]です。', 'When you can\'t read the ingredient names on the box.'), p('店[みせ]の 人[ひと]に、一緒[いっしょ]に 読[よ]んで もらいましょう。', 'Ask the staff to read it with you.')]],
   foot: [[p('水虫[みずむし]の 薬[くすり]を、一日[いちにち]に 何回[なんかい] 塗[ぬ]るか 分[わ]からない 時[とき]です。', 'When you don\'t know how many times a day to put it on.'), p('箱[はこ]の 説明[せつめい]を 見[み]るか、薬剤師[やくざいし]に 聞[き]きましょう。', 'Check the package or ask the pharmacist.')], [p('クリームと スプレーは、何[なに]が 違[ちが]うか 知[し]りたい 時[とき]です。', 'When you want to know how a cream and a spray differ.'), p('それは 薬剤師[やくざいし]に 聞[き]けます。', 'That\'s a question for the pharmacist.')]],
   tummy: [[p('食前[しょくぜん]に 飲[の]むのか、食後[しょくご]に 飲[の]むのか 分[わ]からない 時[とき]です。', 'When you can\'t tell if it\'s taken before or after meals.'), p('箱[はこ]の 説明[せつめい]を 見[み]るか、薬剤師[やくざいし]に 聞[き]きましょう。', 'Check the package or ask the pharmacist.')], [p('粉[こな]の 薬[くすり]が 苦手[にがて]で、錠剤[じょうざい]が あるか 知[し]りたい 時[とき]です。', 'When you don\'t like powders and want to know if it comes as tablets.'), p('それは 店[みせ]の 人[ひと]に 聞[き]けます。', 'You can ask the staff that.')]],

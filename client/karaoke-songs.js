@@ -2,7 +2,7 @@
 // A note is how far up the scale it is, one for each beat of the kana. _ holds it, and . is a rest. Each step is half a beat.
 export const SONGS = [
   { id: 'weather', title: 'はらぺこ 天気[てんき] 予報[よほう]', en: 'Hungry weather forecast', singer: 'ぽかぽか 三人組[さんにんぐみ]', by: 'The Warm Three', first: 'そらは はれ はれ', level: 'NEW', bpm: 76, key: 60, lines: [
-    ['そら は はれ はれ', 'The sky is clear, all clear', '3 3 5 6_ 5 3 2_'], ['おなか は ぺこぺこ', 'And my tummy is empty', '2 2 3 5_ 3 2 3 1_'], ['あめ が ふったら', 'If it should rain', '1 2 3 6_ 5 5 3_'], ['おにぎり ふたつ', 'I\'ll have two rice balls', '5 3 2 2_ 3 2 1_ ']] },
+    ['そら は はれ はれ', 'The sky is clear, all clear', '3 3 5 6_ 5 3 2_'], ['おなか は ぺこぺこ', 'And my stomach is empty', '2 2 3 5_ 3 2 3 1_'], ['あめ が ふったら', 'If it should rain', '1 2 3 6_ 5 5 3_'], ['おにぎり ふたつ', 'I\'ll have two rice balls', '5 3 2 2_ 3 2 1_ ']] },
   { id: 'frog', title: '傘[かさ]を さす カエル', en: 'The frog with an umbrella', singer: 'しずく トリオ', by: 'Trio Droplet', first: 'カエル の 傘[かさ] は 黄色[きいろ]です', level: 'N5', bpm: 84, key: 62, lines: [
     ['カエル の 傘[かさ] は 黄色[きいろ] です', 'The frog\'s umbrella is yellow', '1 3 5 5 6 5 3_ 5 3 2 3 2_'], ['濡[ぬ]れて も いい のに 差[さ]して います', 'He could get wet, but he holds it up', '1 1 2 3 5 5 6 5 3 3 2 3 2 1_'], ['どうして ですか と 聞[き]いたら ね', 'And when I asked him why', '6 6 5 3 5 5 3 2 3 3 5 3 2_'], ['かたつむり の ため でした', 'It was for the snail', '5 5 6 5 3 3 2 3 2 2 1_']] },
   { id: 'stairs', title: '階段[かいだん] あと 九段[きゅうだん]', en: 'Nine more steps', singer: 'マイマイ 急行[きゅうこう]', by: 'Maimai Express', first: 'ベル が 鳴[な]って いる のに', level: 'N4', bpm: 96, key: 64, lines: [

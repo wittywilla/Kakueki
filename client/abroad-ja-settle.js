@@ -236,7 +236,7 @@ You've applied to extend your stay but have no answer yet. What should you do?|�
 Tell the bank you've applied|申[もう]し込[こ]んだ ことを 銀行[ぎんこう]に 知[し]らせる
 Wait for the new card, then tell them|新[あたら]しい カードを 待[ま]ってから 知[し]らせる
 Nothing. The bank already knows|何[なに]も しない。銀行[ぎんこう]は もう 知[し]って いる
-What might happen if you ignore it?|何[なに]も しないと、どう なるかも しれませんか。
+What might happen if you ignore it?|何[なに]も しないと、どう なる ことが ありますか。
 取引を制限 is limiting what you can do with the account.|「取引[とりひき]を 制限[せいげん]」は、口座[こうざ]で できる ことが 少[すく]なく なる、と いう 意味[いみ]です。
 You may not be able to use your account normally|口座[こうざ]が 普通[ふつう]に 使[つか]えなく なるかも しれない
 The bank will extend your visa|銀行[ぎんこう]が 在留[ざいりゅう]期間[きかん]を 延[の]ばして くれる
@@ -945,7 +945,7 @@ The last page of a contract|契約書[けいやくしょ]の 最後[さいご]�
 Read the last page of a contract|契約書[けいやくしょ]の 最後[さいご]の ページを 読[よ]んだ
 Jo has been asked to translate a book about cats. The publisher has sent the contract, and you're reading the last page together.|ジョーさんは、猫[ねこ]の 本[ほん]の 翻訳[ほんやく]を 頼[たの]まれました。出版社[しゅっぱんしゃ]から 契約書[けいやくしょ]が 届[とど]いたので、最後[さいご]の ページを 一緒[いっしょ]に 読[よ]んで います。
 Jo signed, stamped, and started on chapter one. It opens with a yawn.|ジョーさんは 名前[なまえ]を 書[か]いて、判子[はんこ]を 押[お]して、第一章[だいいっしょう]を 始[はじ]めました。猫[ねこ]の あくびから 始[はじ]まる 話[はなし]です。
-How many copies does Jo keep?|ジョーさんの 手元[てもと]には、契約書[けいやくしょ]が いくつ 残[のこ]りますか。
+How many copies does Jo keep?|ジョーさんの 手元[てもと]には、契約書[けいやくしょ]が 何通[なんつう] 残[のこ]りますか。
 二通 are made, and 各一通 means one each.|作[つく]るのは「二通[につう]」ですが、「各[かく] 一通[いっつう]」は 一[ひと]つずつ、と いう 意味[いみ]です。
 One|一[ひと]つ
 None|残[のこ]らない

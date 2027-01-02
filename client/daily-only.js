@@ -459,6 +459,7 @@ Add {} new words to my reviews | 新[あたら]しい言葉[ことば]{1}個[こ
 Stamps: {} of {} | スタンプ：{1} / {2}
 Not found yet | まだ見[み]つけていません
 Have another go. | もう一度[いちど]どうぞ。
+Try again. | もう一度[いちど]どうぞ。
 One more, at your level. | 最後[さいご]に、もう一問[いちもん]。
 One more, at your level: {} | 最後[さいご]に、もう一問[いちもん]。
 That's {} yen. | {1}円[えん]です。
