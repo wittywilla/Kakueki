@@ -22,6 +22,7 @@ const MARKS = { // what's in the middle of each station's stamp, about 24 across
   apple: 'M0-5q-4-4-8-2q-5 3-2 9q3 8 7 7q3-1 3-1t3 1q4 1 7-7q3-6-2-9q-4-2-8 2zM0-5q0-4 3-6M3-8q5-3 6 0q-3 3-6 0',
   shell: 'M0 8q-12-4-11-14q5-4 11-4t11 4q1 10-11 14zM0 8v-17M0 8l-6-15M0 8l6-15M-3 8h6v3h-6z',
   bridge: 'M-12 3h24M-12 6h24M-11 3q11-16 22 0M-6-2v5M0-5v8M6-2v5M-8 6v5M8 6v5',
+  snow: 'M0-11v22M-9.500-5.500l19 11M-9.500 5.500l19-11M-3-10l3 3l3-3M-3 10l3-3l3 3M-9-1l1-4l-4-1M9 1l-1 4l4 1M-9 1l1 4l-4 1M9-1l-1-4l4-1',
   boat: 'M-11 1h22l-4 6h-14zM0 1v-11l8 8h-8M-12 10q3-3 6 0t6 0t6 0t6 0',
 };
 const mark = (x, y, r, c, kind, turn = 0) => `<g transform="translate(${x} ${y}) rotate(${turn})" stroke="${c}" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle r="${r}" stroke-width="2"/><circle r="${r - 3}" stroke-width=".8"/><path transform="scale(${r / 17})" d="${MARKS[kind]}" stroke-width="1.700"/></g>`;
@@ -201,3 +202,27 @@ add('n5snailscarf', p('M-15-6q15 7 30 0l1 9q-16 7-32 0z', '#D9534A', 2.4) + p('M
 SET_PLACES.n5hilltrain = wide => backdrop('carriage', wide).replace(/fill="([^"]+)"/g, (m, c) => `fill="${{ ...PAINT, '#C9C8CC': '#CFE3EC' }[c] || c}"`).replace(/<path d="M64 81V62[^>]*>/, '<path d="M61 72l34-22 26 16 40-26 9 8v33H61zM173 50l26 18 36-26 44 30v9H173z" fill="#A9C4BE" stroke="#1B1B1F" stroke-width="1.4"/>').replace(/<path d="M70 44h40[^>]*>/, '').replace(/(<rect x="58" y="22" width="224" height="62" rx="7" fill=")[^"]+/, '$1#E4EFF3');
 // Episode 11 starts here: the question that gives Grandma her name.
 last(11, fresh(-43, -14, 'ちよさんは、', 12) + fresh(-43, 8, '元気ですか。', 12));
+// A field of snow: white hills, bare trees, a shelter, and a stamp desk somewhere under one of the heaps.
+const ELEVENTH = neat(-44, -20, 'もう、', 12.5) + neat(-44, -4, '帰ります。', 12.5) + rough(-44, 20, 'どうぞ！', 14);
+const rubbed = say(-26, 40, 6.5, 'ごめん', '#CDB894');
+page('11old', '雪の原', 'snow', ELEVENTH + rubbed, false); page(11, '雪の原', 'snow', ELEVENTH + rubbed);
+add('n5erased', p('M-130-62h260v124h-260z', '#F6E7C8', 2.8) + L('M-120 44q120-8 240 0', 1.4, '#C9AE82') + [[-44, 0], [0, 4], [44, -2]].map(([x, y], i) => say(x, y + 14, 44, 'ごめん'[i], '#D9C6A2')).join('') + many(9, i => L(`M${-80 + i * 20} ${-24 + (i * 13) % 30}l16 10`, 3, '#F9EFD8')), [132, 64]);
+last('11b', fresh(-43, -28, 'ちよさんは、', 9.5) + fresh(-43, -14, '元気ですか。', 9.5) + haru(-43, 10, 'はい。', 12) + haru(-43, 28, '元気です。', 12));
+last('11c', fresh(-43, -6, 'よかった', 14) + fresh(-43, 14, 'です。', 14) + o(-22, 30, 6, 5, '#E3CFA4', 0) + o(-58, 34, 3.5, 3, '#E3CFA4', 0));
+SET_PLACES.n5snow = wide => { const k = wide ? 0 : 22; return flat(-60, -260, 460, 480, '#D5E1EB') + p('M-60 120q90-70 190-26t270-10v90H-60z', '#EDF3F7', 2) + [[22, 128, 1], [300, 122, .9], [330, 132, 1.2]].map(([x, y, s]) => at(x, y + k, s, L('M0 0V-62M0-30l-14-14M0-40l15-15M0-52l-9-10M-8-38l-9 1M9-49l9 1', 4.4, '#7A6A66') + L('M-15-45l12 11M15-56l-12 12', 2.4, W))).join('') + p(`M-60 ${134 + k}q110-22 220-4t240-6v140H-60z`, '#FFFFFF', 2.4) + L(`M10 ${166 + k}q20-6 40 0M210 ${158 + k}q20-6 40 0M130 ${184 + k}q16-5 32 0`, 1.8, '#C3D3E0'); };
+const heap = p('M-44 20q2-40 30-42q16-12 34 2q26 6 26 40z', '#FFFFFF', 2.8) + L('M-24 6q8-12 18-10M10-8q12 2 14 12', 1.8, '#C3D3E0');
+add('n5heap', heap, [48, 24]);
+add('n5snowdesk', b(-34, -6, 68, 8, '#C9955F', 2, 2.6) + L('M-28 2v32M28 2v32', 5) + b(-16, 6, 32, 11, '#FFF6E3', 1, 1.8) + say(0, 15, 7.5, 'スタンプ') + b(-12, -20, 24, 14, '#4F86C6', 2, 2.2) + p('M-38-6q-2-10 10-9q6-8 14-3v12zM38-6q2-9-8-9q-6-5-12-1v10z', '#FFFFFF', 2) + p('M-46 36q6-12 20-8q14-6 24 0q16-6 26 0q16-4 22 8z', '#FFFFFF', 2.2), [48, 38]);
+add('n5shovel', L('M0-40V12', 6.5) + L('M0-40V12', 3.4, '#C9955F') + L('M-8-41h16', 5) + p('M-13 10h26v16q0 12-13 16q-13-4-13-16z', '#9FB3C4', 2.8), [16, 46], [0, -10, 110, 0]);
+add('n5capsnow', p('M-34 6q-2-12 12-12q8-10 22-6q16-4 20 6q14 0 14 12q-34 8-68 0z', '#FFFFFF', 2.6) + p('M-46 92q4-12 20-12l8 10zM46 92q-4-12-20-12l-8 10z', '#FFFFFF', 2.4), [48, 96]);
+// Episode 12: the last stop at night. A hill, more stars than anywhere, and one lighted door.
+const starry = many(46, i => o(-40 + (i * 79) % 420, -30 + (i * 47) % 138, [1.1, 1.8, .9][i % 3], [1.1, 1.8, .9][i % 3], ['#FFF6D8', '#FFE7A6', '#DCE6FF'][i % 3], 0)) + p('M-60 20Q120-60 400 40V74Q120-20-60 62z', '#3E4682', 0), night = k => flat(-60, -260, 460, 480, '#2B3166') + starry + p(`M-60 ${132 + k}q90-44 200-26t260-10v90H-60z`, '#38407A', 2) + p(`M-60 ${148 + k}q120-14 240-4t220-4v140H-60z`, '#566A8C', 2.4);
+SET_PLACES.n5stars = wide => night(wide ? 0 : 20);
+SET_PLACES.n5starstop = wide => { const k = wide ? 0 : 20; return night(k) + flat(-60, 152 + k, 460, 130, '#8D93B4') + L(`M-60 ${152 + k}H400`, 2.6) + flat(-60, 158 + k, 460, 7, '#E3BE55') + L(`M-60 ${158 + k}H400M-60 ${165 + k}H400`, 1.2) + L(`M312 ${152 + k}V58`, 5) + p('M298 58h28l-6-14h-16z', '#F4C24D', 2.4) + o(312, 62, 7, 5, '#FFF6D8', 1.6); };
+add('n5starsign', L('M-34 0v56M34 0v56', 5) + b(-50, -28, 100, 32, '#FFFDF6', 3, 2.8) + flat(-48, -3, 96, 5, '#3F8F72') + say(0, -8, 17, '星見台'), [52, 58]);
+const cottage = open => p('M-92 0V-84h184V0z', '#8C6A50', 2.8) + L('M-92-28H92M-92-56H92', 1.4, '#6B4F38') + p('M-108-80L-70-122H70l38 42z', '#4C4A6E', 2.8) + L('M-98-92H98M-86-105H86', 1.4, '#37355A') + b(34, -62, 38, 30, '#FFE7A6', 1, 2.6) + L('M53-62v30M34-47h38', 2) + b(-34, -74, 44, 74, open ? '#FFE7A6' : '#B98352', 1, 2.8) + (open ? p('M10-74l20 8V6L10 0z', '#B98352', 2.6) : L('M-12-74V0', 1.4) + b(-28, -66, 12, 22, '#FFE7A6', 1, 1.6) + o(4, -34, 2.6, 2.6, '#F4C24D', 1.4)) + L('M-46-76v8', 2) + p('M-53-58q0-10 7-10t7 10z', '#F4C24D', 2) + b(-88, -74, 28, 12, '#FFFDF6', 1, 1.8) + say(-74, -65, 8, '終点');
+add('n5house', cottage(false), [110, 124]); add('n5houseopen', p('M-34 0h44l34 26h-112z', '#8E8BA0', 0) + cottage(true), [110, 124]);
+// The carriage at night, with stars going by.
+SET_PLACES.n5startrain = wide => SET_PLACES.n5tunneltrain(wide).replaceAll('#23203A', '#2B3166').replace(/<path d="M76 74l26-30[^>]*>/, many(14, i => o(68 + (i * 31) % 206, 42 + (i * 17) % 36, 1.3, 1.3, '#FFF6D8', 0)));
+// The last page, close: the empty ring, and the words in it.
+add('n5waiting', p('M-120-62h240v124h-240z', '#F6E7C8', 2.8) + say(0, -42, 13, '終点', BROWN) + `<circle cy="8" r="44" fill="none" stroke="#C9AE82" stroke-width="2.4" stroke-dasharray="6 6"/>` + fresh(0, 14, '待っています', 13), [122, 64]);
