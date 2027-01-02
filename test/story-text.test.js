@@ -1,6 +1,6 @@
 // The script format behind manga and anime: what it accepts, what it says when something's wrong, and that nothing in a file can do harm.
 import test from 'node:test'; import { readFileSync } from 'node:fs'; import assert from 'node:assert/strict';
-import { parseStories, parseManga } from '../client/story-text.js'; import * as N from '../client/story-names.js'; import { NAMES } from '../client/manga-art.js';
+import { parseStories, parseManga } from '../client/story-text.js'; import { parseTokens, hasKanji } from '../client/text.js'; import * as N from '../client/story-names.js'; import { NAMES } from '../client/manga-art.js';
 const EPISODE = `# rainy-day | N5 | 雨[あめ]の 日[ひ] | A Rainy Day
 @ kind anime
 @ series my-first-local-train 2
@@ -122,4 +122,10 @@ test('our own manga stop the app if one has a mistake', () => assert.throws(() =
 
 test('the example in the guide works', () => {
   const doc = readFileSync(new URL('../docs/STORIES.md', import.meta.url), 'utf8'), r = parseStories(/```\n([\s\S]*?)```/.exec(doc)[1]); assert.deepEqual(r.problems, []); assert.equal(r.stories[0].endings.length, 2); assert.equal(r.stories[0].asks.length, 1);
+});
+test('〇 takes a reading, as in 二〇三, and needs one', () => {
+  const [t] = parseTokens('二〇三[にまるさん]'); assert.deepEqual([t.segs, t.surface, t.kana, t.punct], [[{ t: '二〇三', r: 'にまるさん' }], '二〇三', 'にまるさん', false]);
+  assert.equal(hasKanji('〇'), true); assert.equal(hasKanji('○'), false);
+  assert.deepEqual(parseStories(swap('ハル> 雨[あめ]ですね', 'ハル> 二〇三[にまるさん]ですね')).problems, []);
+  bad(swap('ハル> 雨[あめ]ですね', 'ハル> 二〇三ですね'), lineOf('ハル> 雨'), /二〇三 needs its reading/);
 });
