@@ -327,8 +327,8 @@ boss puzzled
 * clock none
 * noise crickets
 + futon 170 190 110 back
-kid 150 shock pose=bed face=-1 g=176
-+ n1quilt 170 190 110
+kid 138 shock pose=bed face=-1 g=176
++ n1quilt 180 190 110
 * wait 1.4
 佐々木> 満月[まんげつ] の 晩[ばん] に なる と 、 父[ちち] は 必[かなら]ず 、 夜中[よなか] に 起[お]きた=起きる 。 | On nights with a full moon, he always got up in the middle of the night. | off
 [kitchen wide time=night] A dark kitchen. A man in a night robe stands with his back to us. There's a glass of water on the counter beside him.
@@ -343,7 +343,7 @@ boss 150 plain back=1 wear=yukata
 * wait 1
 佐々木> いつも 、 同[おな]じ 時刻[じこく] に 。 | Always at the same time. | off
 * wait 1
-[room wide time=night] The boy has pulled the covers up to his nose, and shut his eyes tight.
+[room wide time=night] The boy has pulled the covers right up over his face.
 * noise crickets
 + futon 170 190 110 back
 kid 158 angry pose=bed face=-1 g=176

@@ -238,8 +238,8 @@ mike 170 cream g=160 k=.7
 * clock 20:30
 * noise crickets
 + cushion 84 184 76 back
-+ bookshelf 290 168 90 back
-+ n1framedown 290 108 80
++ bookshelf 290 126 70 back
++ n1framedown 290 79 62
 jii 84 sleepy pose=seiza
 mei 226 plain
 + lowtable 140 184 80
@@ -256,8 +256,8 @@ mei puzzled
 [room wide time=night] She takes her hand back without touching it, and folds a blanket over Gen's shoulders instead.
 * noise crickets
 + cushion 84 184 76 back
-+ bookshelf 290 168 90 back
-+ n1framedown 290 108 80
++ bookshelf 290 126 70 back
++ n1framedown 290 79 62
 jii 84 sleepy pose=seiza wear=blanket
 mei 170 plain
 * sound cloth

@@ -15,6 +15,7 @@
 @ word 補助員[ほじょいん] | an assistant
 @ word 遺失物係[いしつぶつがかり] | the lost property section
 @ word 最新型[さいしんがた] | the latest model
+@ word 行[ぎょう] | a line of writing
 @ word 一[いち]キロ | one kilo
 @ word 薄[うす]く | thin
 @ word まいて | scattering
@@ -24,12 +25,14 @@
 @ word お好[この]み焼[や]き | okonomiyaki, a savory pancake
 @ word おきなさい | (て+) get it done
 @ word 抱[かか]えて | carrying in one's arms
+@ word ならず | without (ご覧にならず: without looking)
 @ word お分[わ]かり | know, understand (polite)
 @ word 予測[よそく] | a forecast
 @ word 確率[かくりつ] | the chance of
 @ word 零[れい] | zero
 @ word 処理[しょり] | dealing with something, processing
 @ word 言[い]われます | am told
+@ word 待[ま]った | waited
 @ word 待[ま]たせた | kept somebody waiting
 @ word 来[こ]なかった | didn't come
 @ word 異常[いじょう] | something wrong
@@ -38,6 +41,7 @@
 @ word 四分[よんぷん] | four minutes
 @ word 俺[おれ] | I, casual and often used by men
 @ word 入[はい]れん | can't go in
+@ word 昨夜[さくや] | last night
 @ word 零時十三分[れいじじゅうさんぷん] | thirteen past midnight
 @ word 十七分[じゅうななふん] | seventeen minutes past
 @ word 車輪[しゃりん] | wheels
@@ -84,17 +88,17 @@
 [office mid] Director Sasaki reads a form out loud. Tsukishima stands up very straight.
 * clock 10:15
 * noise office
-boss 92 puzzled down,hold hold=form,r
+boss 92 puzzled down,hold hold=n1loanform,r,46
 mei 256 plain
 + desk 110 200 90
 * wait 1
 佐々木> 「 録音機[ろくおんき] 、 一台[いちだい] 。 写真機[しゃしんき] 、 一台[いちだい] 。 観測[かんそく] 補助員[ほじょいん] 、 一台[いちだい] 。 」 … 一台[いちだい] ？ | "Tape recorder, one. Camera, one. Observation assistant, one unit." ...One unit?
 mei happy
 月島> 遺失物係[いしつぶつがかり] から 、 三日間[みっかかん] 、 借[か]りました=借りる 。 | It's on loan from Lost Property. For three days.
-[office wide] The door opens, and an old gray robot rolls in with a brand-new sticker on its chest.
-mei 84 happy
-boss 200 shock
-ponkotsu 306 plain from=right by=slide in=1.4
+[office wide] An old gray robot rolls in from the right, looking very sure of itself.
+mei 64 happy
+boss 168 shock
+ponkotsu 276 plain from=right by=slide in=1.4
 * sound robot-beep
 * wait .8
 ポンコツ3号> ピッ 。 最新型[さいしんがた] の 、 観測[かんそく] 装置[そうち] です 。 | Beep. I am the latest model of observation device.
@@ -103,7 +107,7 @@ boss puzzled
 佐々木> … 最新[さいしん] 。 | ...Latest.
 [office mid] Sasaki turns the form over, and back again.
 * clock none
-boss 92 puzzled down,hold hold=form,r
+boss 92 puzzled down,hold hold=n1loanform,r,46
 mei 256 plain
 + desk 110 200 90
 * mark flour
@@ -115,7 +119,7 @@ boss plain
 * wait 1
 佐々木> … 領収書[りょうしゅうしょ] は 、 もらって=もらう おきなさい 。 | ...Be sure to keep the receipt.
 * sound stamp-thud
-[n1lineday mid cut=fade] The afternoon. Gen leans in at the window by the old track. Tsukishima has a bag of flour in her hand.
+[n1lineday mid cut=fade] The afternoon. Gen leans in at the window by the old track. Tsukishima is holding a kilo of flour.
 * clock 15:30
 * noise birds
 jii 96 puzzled hat=flat
@@ -136,7 +140,7 @@ jii happy
 * mark habit
 * wait 1
 % 待[ま]つ と いう 処理[しょり] | A Process Called Waiting
-[n1linewax wide time=night cut=fade] Near midnight. The moon isn't quite full. On the sill of the open window sit Tsukishima and Mike, with a tape recorder, a camera and an alarm clock beside them. Ponkotsu stands outside by the track.
+[n1linewax wide time=night cut=fade] Near midnight. The moon isn't quite full. On the sill of the open window sit Tsukishima and Mike, with a tape recorder, a camera and an alarm clock beside them.
 * clock 23:40
 * noise crickets
 + camera 92 138 34
@@ -172,11 +176,11 @@ mei puzzled
 mei laugh
 * wait .8
 月島> … よく 、 そう 言[い]われます 。 | ...So I've been told.
-[n1linewax mid time=night] A gust of wind. Tsukishima has pulled her coat round her. She looks up at the moon.
+[n1linewax mid time=night] The wind has turned cold. Tsukishima has put on her coat. She looks up at the moon.
 * noise wind
 mei 104 plain wear=overcoat
 ponkotsu 236 plain
-ポンコツ3号> 月島[つきしま] さん は 、 だれ か を 待[ま]った=待つ こと が あります=ある か 。 | Have you ever waited for anybody?
+ポンコツ3号> 月島[つきしま] さん は 、 だれ か を 待[ま]った こと が あります=ある か 。 | Have you ever waited for anybody?
 * camera in to=mei zoom=1.9 in=2
 mei sad
 * wait 1
@@ -206,7 +210,7 @@ mei puzzled
 * noise none
 ponkotsu 250 plain g=150 k=.6
 * wait 3.4
-[n1linewax mid time=night] Tsukishima rubs her eyes. The crickets are singing.
+[n1linewax mid time=night] Tsukishima looks worn out. The crickets are singing.
 * clock 0:20
 * noise crickets
 mei 120 sleepy wear=overcoat
@@ -218,7 +222,7 @@ mei tired
 ポンコツ3号> ピッ 。 観測[かんそく] を 終了[しゅうりょう] します=する 。 異常[いじょう] 、 なし 。 | Beep. Observation complete. Nothing unusual.
 * wait 1.2
 % 四分[よんぷん] の 穴[あな] | A Four-Minute Hole
-[library mid cut=fade] The next morning. Tsukishima's head is on the desk beside the tape recorder. Her hair sticks up a little. She's been listening for hours.
+[library mid cut=fade] The next morning. Tsukishima sits at the desk with the tape recorder, chin in hand. She's been listening for hours.
 * clock 8:40
 * noise birds
 mei 130 tired chin
@@ -295,7 +299,7 @@ mei shock
 * wait 1.8
 月島> 車輪[しゃりん] の 跡[あと] は 、 ない 。 ミケ の 足跡[あしあと] だけ 。 ここ で 止[と]まって=止まる 、 … 帰[かえ]って=帰る いる 。 | No wheel marks. Only Mike's. They stopped here... and came back. | think
 * wait 1
-[library mid] Director Sasaki stands at the door. Mike sits in front of him, white with flour up to the knees.
+[library mid] Director Sasaki stands at the door. Mike sits in front of him, looking very pleased.
 * noise office
 + doorway 246 250 150 back
 boss 246 puzzled
@@ -354,7 +358,7 @@ jii laugh
 * wait 1.6
 &= oops | 謝罪[しゃざい] | An Apology | 言い切れない leaves a door open: you can't say so flatly. 言い尽くせない is when words run out. And it's never just a broken machine, when the machine can hear you.
 ^ 「 言[い]い切[き]れない 」 は 断言[だんげん] できない こと 、 「 言[い]い尽[つ]くせない 」 は 言葉[ことば] で は 表[あらわ]しきれない こと です 。 「 断定[だんてい] は できません が 」 と 、 余地[よち] を 残[のこ]す こと も できました 。
-[library mid] The robot has turned its face to the shelves. Tsukishima bows to its back.
+[library mid] The robot looks deeply hurt. Tsukishima is sorry, and says so.
 * noise birds
 mei 104 sad
 ponkotsu 250 sad back=1
@@ -371,7 +375,7 @@ mei laugh
 * clock 17:00
 * noise office
 ponkotsu 92 plain
-mei 246 plain down,hold hold=form,r
+mei 246 plain down,hold hold=n1loanform,r,46
 * wait .8
 ポンコツ3号> ピッ 。 貸出[かしだし] 期間[きかん] が 、 終了[しゅうりょう] します=する 。 | Beep. The loan period is now over.
 mei happy
@@ -393,7 +397,7 @@ mei 228 plain pose=sit g=150 k=.72 wear=overcoat face=-1
 * wait 1.4
 月島> 源[げん] さん は 、 ご覧[らん] に なった=なる こと が ある ん です か 。 あの 列車[れっしゃ] を 。 | Have you ever seen it, Gen? That train?
 * wait 1.6
-[tone close time=night] Gen's pocket notebook, lying open. Both pages are covered with rows and rows of small yellow circles.
+[tone close time=night] A small pocket notebook, lying open. Both sides are covered with rows and rows of small yellow circles.
 * clock none
 * noise crickets
 + n1moonbook 170 100 200
