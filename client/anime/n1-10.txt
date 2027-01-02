@@ -434,9 +434,9 @@ mei 236 sad wear=overcoat
 jii cry
 * wait 3
 &= next | 水[みず] が 引[ひ]いた=引く 日[ひ] | The Day the Water Went Down
-[lake wide time=dawn] Tsukishima stands at the edge of the lake in the early light. She has a phone at her ear.
+[n1lowlake wide time=dawn] Tsukishima stands at the edge of the lake in the early light. There are stone steps where the water was. She has a phone at her ear.
 * noise wind
-mei 150 shock wear=overcoat ear,down hold=phone,l
+mei 90 shock g=184 wear=overcoat ear,down hold=phone,l
 月島> 部長[ぶちょう] 。 … 水[みず] が 、 引[ひ]いて=引く います=いる 。 | {部長 Director}. ...The {水 water} {引いて+います has gone down}.
 ? 佐々木[ささき] が 「 月末[げつまつ] と 言[い]った=言う 」 と 言[い]い張[は]った=言い張る の は なぜ か 。 | 満月[まんげつ] の 列車[れっしゃ] を 気[き] に かけて=かける いる と 、 知[し]られたくなかった から 。 | 本当[ほんとう] に 「 月末[げつまつ] 」 と 言[い]った=言う から 。 | 閉鎖[へいさ] の 日[ひ] を 、 秘密[ひみつ] に して=する おきたかった から 。
 = moonword | He let the moon slip out. His own father used to get up on full-moon nights, so he knows very well what it means. | Why did Sasaki insist that he'd said "the end of the month"?
