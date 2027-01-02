@@ -26,7 +26,7 @@ Nozomi has just started at a small station, and the lost and found is theirs to 
 
 **Running jokes:** Mike answers exactly what was asked. People always leave something else behind. The number on the board is never right for long.
 
-**Facts:** The stand's board always shows the number. · Nozomi's own umbrella is orange. · Nozomi is "they". Ume is "she". The stationmaster, Kuroda and Shirota are "he". · Ume comes on rainy days because nobody visits her then. She leaves her glasses behind on purpose. · Kuroda's umbrella has a sun inside, painted by his daughter. Shirota's has a cat, painted by his grandchild. · The thread is red, and the umbrella that carries it is white.
+**Facts:** The stand's board always shows the number. · Nozomi's own umbrella is orange. They lend it to anybody from episode 6 on. · Nozomi is "they". Ume is "she". The stationmaster, Kuroda and Shirota are "he". · Ume comes on rainy days because nobody visits her then. She leaves her glasses behind on purpose. · Kuroda's umbrella has a sun inside, painted by his daughter. Shirota's has a cat, painted by his grandchild. · The thread is red, and the umbrella that carries it is white.
 
 **Episodes**
 1. **The Small Yellow One:** the biggest customer wants the smallest umbrella.
