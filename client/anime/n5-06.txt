@@ -107,7 +107,7 @@ haru 92 plain
 ponkotsu 244 sad
 ポンコツ3号> … 休[やす]み は 、 難[むずか]しい です 。 | ...{休み Days off} {です are} {難しい hard}.
 * wait .6
-?> ポンコツ3号 | ハル さん は 、 休[やす]み の 日[ひ] に 、 何[なに] を しますか=する 。 | {ハル Haru}, {何 what} do (you) {します do} on {休み days off}? | ハル
+?> ポンコツ3号 | ハル さん は 、 休[やす]み の 日[ひ] に 、 何[なに] を しますか=する 。 | {ハル Haru}, {何 what} do (you) {しますか do} on {休み days off}? | ハル
 - right | 何[なに] も しません=する 。 | (I) do nothing.
 - near | 何[なに] を しません=する 。 | (I) don't do what. | 何[なに] 「 を 」 ？ … 何[なに] 「 も 」 、 です か 。 | "{何 What}"...? ..."{何#2 Nothing}"?
 - wrong | 仕事[しごと] を します=する 。 | (I) work. | ピー ！ 分[わ]かりました=分かる ！ | {ピー Beep}! {分かりました Understood}!

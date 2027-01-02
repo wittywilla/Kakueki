@@ -83,7 +83,7 @@ haru sad
 [class mid cut=cut] Riku stands up at the front, with both eyes shining.
 kid 110 happy
 haru 244 sweat
-?> りく | 先生[せんせい] 、 今日[きょう] は 、 何[なに] を しますか=する 。 | {先生 Teacher}, {何 what} are (we) {します doing} {今日 today}? | ハル
+?> りく | 先生[せんせい] 、 今日[きょう] は 、 何[なに] を しますか=する 。 | {先生 Teacher}, {何 what} are (we) {しますか doing} {今日 today}? | ハル
 - right | 電車[でんしゃ] を 勉強[べんきょう] しましょう=する 。 | Let's study trains.
 - near | 電車[でんしゃ] が 勉強[べんきょう] しましょう=する 。 | Let's have the trains study. | 電車[でんしゃ] 「 が 」 ？ 電車[でんしゃ] は 、 勉強[べんきょう] しません=する よ 。 | "The {電車 trains}"? {電車#2 Trains} {しません don't} {勉強 study}, {よ you know}!
 - wrong | うち へ 帰[かえ]りましょう=帰る 。 | Let's go home. | やった ！ … でも 、 先生[せんせい] 、 今[いま] 、 九時[くじ] です 。 | {やった Hooray}! ...{でも But}, {先生 teacher}, (it) {です is} {九時 nine o'clock} {今 now}.
@@ -210,7 +210,7 @@ haru 120 dizzy feet=slippers
 * sound door-slide
 kid 250 happy from=right by=run in=1 feet=slippers
 りく> うち へ 、 帰[かえ]りました=帰る ！ | (I) {帰りました went} {うち home}!
-りく> 次[つぎ] は 、 何[なに] を しますか=する ！ | {次 Next}, {何 what} will (we) {します do}?!
+りく> 次[つぎ] は 、 何[なに] を しますか=する ！ | {次 Next}, {何 what} will (we) {しますか do}?!
 haru shock
 * wait .6
 [station wide missed=2 time=evening cut=fade] The platform at sunset. Riku jumps up and down. Ms. Mori can hardly stand.
