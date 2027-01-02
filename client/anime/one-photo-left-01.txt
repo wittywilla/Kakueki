@@ -249,7 +249,7 @@ mei puzzled
 &= next | 正直[しょうじき] な パン | Honest Bread
 [xn5cbakery mid] Mei bites into a roll. Mr. Ōta watches her chew, and sweats.
 * noise none
-mei 96 eat
+mei 96 eat hold=xn5cloaf,both,60
 ota 236 sweat wear=apron
 * wait .8
 太田さん> … どう です か 。 | ...Well?
