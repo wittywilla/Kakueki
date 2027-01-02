@@ -1,0 +1,212 @@
+# a-n5-tcs-6 | N5 | 灰色[はいいろ] は どんな 色[いろ] です か | What Kind of Color Is Gray?
+@ kind anime
+@ series the-color-shop 6
+@ subtitles on
+@ about The price of a color is a memory. Nobody has ever paid for gray, because nobody has ever remembered it out loud.
+@ stamp soft double #8C8FA0 #D8434E | 灰色 | GRAY | kitten 38 50 110; heart 68 48 75 ink=2
+@ person redtail animal=cat,gray looks=either top=turtleneck,black legs=longskirt,gray shoes=black accent=tail,red
+@ person koneko animal=cat,white looks=either age=small top=tee,white legs=shorts,cream
+@ person mukashi animal=goat,gray looks=masculine age=adult top=suit,brown,red legs=pants,brown shoes=black
+@ person atarashii animal=cat,white looks=either age=small top=tee,yellow legs=shorts,blue
+@ cast はいいろ haiiro I Gray
+@ cast ヤギさん yagi J Yagi
+@ cast ケロ kero Y Kero
+@ cast ペニー penny M Penny
+@ cast ポンタ ponta R Ponta
+@ cast クロさん kuro U Kuro
+@ word ヤギさん | Yagi (a goat)
+@ word ヤギ | a goat; Yagi
+@ word はいいろ | Gray
+@ word えっ | huh?
+@ word あっ | oh!
+@ word 思[おも]い出[で] | a memory
+@ word 灰色[はいいろ] | gray
+@ word ホシロ先生[せんせい] | Hoshiro
+@ word 四十年前[よんじゅうねんまえ] | forty years ago
+@ word びん | a jar; a bottle
+@ word 雲[くも] | a cloud
+@ word ペニー | Penny
+@ word ポンタ | Ponta
+@ word クロさん | Kuro
+@ word 白[しろ] | white
+@ word 赤[あか] | red
+@ word 初[はじ]めて | for the first time
+@ word いらっしゃいませ | welcome (to a shop or a customer)
+@ word 何色[なにいろ] | what color
+@ word うれしい | happy, glad
+@ word いっぱい | full
+@ word 寒[さむ]かった | it was cold
+@ word 見[み]えませんでした | could not see
+@ word 温[あたた]かかった | it was warm
+@ word あたたかい | warm
+% みんな 、 待[ま]って=待つ います=いる | Everybody's Waiting
+[xn5bcolors wide] The next evening. Kero, Penny, Ponta, Kuro and Hoshiro are all in the shop. The jar in the gap is still empty.
+* noise rain
+haiiro 28 sweat k=.74
+kero 80 plain k=.54
+penny 122 plain k=.74
+ponta 176 happy k=.74
+kuro 222 plain k=.74
+hoshiro 268 puzzled k=.74
+yagi 314 plain k=.74
++ xn5bjarempty 105 98 72
+ケロ> 灰色[はいいろ] 、 あります=ある か ？ | Do (you) {あります have} {灰色 gray}?
+ペニー> ありました=ある か ？ | Did (you) {ありました find} (any)?
+* wait .8
+haiiro plain
+はいいろ> … まだ です 。 これ から です 。 | ...{まだ Not yet}. (It) {です#2 is} {これ+から about to start}.
+* sound knock
+* wait .4
+[xn5bcolors wide] The cat puts an empty jar on the floor, and stands in front of it, very straight.
+* noise rain
+haiiro 100 proud
+yagi 260 puzzled
++ xn5bjarempty 180 182 96
+はいいろ> ヤギ さん 。 目[め] を 、 閉[と]じて=閉じる ください 。 | {ヤギ Yagi}, {閉じて+ください please close} (your) {目 eyes}.
+yagi shock
+* wait .8
+yagi plain
+* wait .6
+* titles
+% 灰色[はいいろ] の 思[おも]い出[で] | A Memory of Gray
+[xn5bcolors mid] Yagi has his eyes shut. It's his own question, and his voice isn't quite steady.
+* noise rain
+haiiro 92 plain
+yagi 250 sleepy
+?> ヤギさん | 灰色[はいいろ] は 、 どんな 色[いろ] です か 。 | {どんな What kind of} {色 color} {です is} {灰色 gray}? | はいいろ
+- right | あたたかい 色[いろ] です 。 | (It) {です is} a {あたたかい warm} {色 color}.
+- near | あたたかい 猫[ねこ] です 。 | (It) {です is} a {あたたかい warm} {猫 cat}. | … はい 。 それ も 、 そう です ね 。 | ...{はい Yes}. {それ That} {です is} {そう true}, {も too}.
+- wrong | わかりません=わかる 。 | (I) {わかりません don't know}. | ゆっくり 、 考[かんが]えて=考える ください 。 | {考えて+ください Please think} {ゆっくり slowly}.
+[xn5bcolors mid missed=1] Kero puts up a hand. The cat shakes their head. They want to do this one by themselves.
+* noise rain
+haiiro 92 plain
+kero 250 happy k=.85 g=212 down,up
+はいいろ> … あたたかい 色[いろ] です 。 | ...(It) {です is} a {あたたかい warm} {色 color}.
+* wait .6
+[xn5bsnowfront wide cut=fade] The snow, forty years ago. This time it's from the kitten's side. There's nothing to see but snow.
+* noise wind
+koneko 220 sad
+はいいろ> 雪[ゆき] の 日[ひ] でした=です 。 何[なに] も 、 見[み]えませんでした=見える 。 | (It) {でした was} a {雪 snowy} {日 day}. (I) {見えませんでした couldn't see} {何+も anything}. | off
+* wait .6
+はいいろ> とても 、 寒[さむ]かった です 。 | (It) {です was} {とても very} {寒かった cold}. | off
+* wait 1
+mukashi 110 happy from=left by=walk in=1.8
+* wait .8
+はいいろ> それ から 、 灰色[はいいろ] が 、 来[き]ました=来る 。 | {それ+から And then} {灰色 gray} {来ました came}. | off
+* mark came
+* wait 1.4
+[xn5bsnowfront mid] The gray goat and the white kitten look at each other in the snow.
+* noise wind
+mukashi 104 happy
+koneko 236 happy g=240
+はいいろ> 初[はじ]めて 見[み]た=見る 色[いろ] は 、 灰色[はいいろ] でした=です 。 | The {初めて first} {色 color} (I) {見た saw} {でした was} {灰色 gray}. | off
+* mark first
+* wait 1.8
+[xn5bcolors mid cut=fade] Yagi's eyes are still shut. There are tears running down into his beard.
+* noise none
+haiiro 92 happy
+yagi 250 cry
+はいいろ> 温[あたた]かかった です 。 | (It) {です was} {温かかった warm}.
+* wait 1.6
+[xn5bcolors wide] The jar on the floor isn't empty anymore. It's full of gray, right up to the top.
+* noise none
+haiiro 80 shock
+yagi 280 cry
++ xn5bjargray 180 182 110
+* sound sparkle
+* wait 1.6
+ヤギさん> … 灰色[はいいろ] です 。 | ...(It) {です is} {灰色 gray}.
+* wait 1
+% 何色[なにいろ] が いい です か | What Color Would (You) Like?
+[xn5bcolors mid] Yagi takes down the cat's own jar of red, and holds it out to the cat.
+* noise rain
+haiiro 92 puzzled
+yagi 250 happy hold,down hold=xn5bjarred,l,70
+ヤギさん> 赤[あか] も 、 どうぞ 。 思[おも]い出[で] は 、 もう 、 聞[き]きました=聞く 。 | {どうぞ Please take} the {赤 red}, {も too}. (I) {もう already} {聞きました heard} (your) {思い出 memory}.
+haiiro shock
+* wait 1
+?> ヤギさん | 今日[きょう] は 、 何色[なにいろ] が いい です か 。 | {何色 What color} would (you) {いい like} {今日 today}? | はいいろ
+- right | 灰色[はいいろ] が 、 いい です 。 | (I) would {いい like} {灰色 gray}.
+- near | 灰色[はいいろ] は 、 いい です 。 | {灰色 Gray}, {いい no thank you}. | 灰色[はいいろ] 「 は 」 、 いりません=要る か ？ | {灰色 Gray} "は"? (You) {いりません don't need} (it)?
+- wrong | 赤[あか] が 、 いい です 。 | (I) would {いい like} {赤 red}. | はい 。 … 赤[あか] も 、 いい 色[いろ] です 。 | {はい Yes}. ...{赤 Red} {です is} a {いい good} {色 color}, {も too}.
+&= good | 灰色[はいいろ] が いい です | (I) Would Like Gray | がいいです picks one: "that's the one I want". はいいです can mean "no, thank you". One small sound, and it's a different answer.
+^ 「 灰色[はいいろ] が いい です 」 は 、 「 灰色[はいいろ] が ほしい です 」 と 同[おな]じ です 。
+[xn5bcolors mid] The cat gives the red jar back, gently, with one gray paw.
+* noise rain
+haiiro 92 happy down,hold hold=xn5bjarred,r,70
+yagi 250 happy
+はいいろ> わたし の 色[いろ] です から 。 | {から Because} (it) {です is} {わたし+の my} {色 color}.
+* wait 1.4
+&= oops for=2 | 赤[あか] も いい です | Red Is Nice, Too | 灰色がいいです is "I'd like gray". 灰色はいいです often means "no gray, thanks". The cat tried the red on once more, just to be sure. It was raining.
+^ 雨[あめ] の 日[ひ] 、 赤[あか] は 、 すぐ 消[き]えます 。
+[xn5bcolorfront wide weather=rain] The cat goes out with a bright red tail, just once.
+* noise heavy-rain
+redtail 90 proud
+* wait 1.6
+[xn5bcolorfront wide weather=rain] Ten steps later. The rain has washed the red off, and the cat is gray again.
+* noise heavy-rain
+haiiro 190 shock
+* wait 1
+haiiro laugh
+* wait 1.2
+&= always
+% 灰色[はいいろ] を どうぞ | Gray, Here You Are
+[xn5bcolorsfull wide] There's a gray jar on the shelf, in the gap between black and white. Kero holds up a drawing of a rain cloud.
+* noise rain
+kero 196 laugh k=.72 hold,down hold=xn5bcloudpic,l,70
+penny 252 happy
+haiiro 302 proud
+hoshiro 60 happy down,hold hold=xn5bgraypencil,r,54
+ケロ> 雲[くも] です ！ | (It) {です is} a {雲 cloud}!
+はいいろ> きれい です ね 。 | (It) {です is} {きれい beautiful}, isn't it?
+* wait .8
+ケロ> 猫[ねこ] さん と 、 同[おな]じ 色[いろ] です ！ | (It) {です is} {同じ the same} {色 color} as (you), {猫 Cat}!
+haiiro shock
+* wait 1
+haiiro happy
+* mark looked
+* wait 1
+[xn5bcolorsfull mid] The shop is quiet. Yagi is looking down at his own beard. The very tip of it is gray.
+* noise rain
+yagi 250 happy
+haiiro 92 happy
++ xn5bbeardtip 250 134 150
+はいいろ> 似合[にあ]います=似合う よ 。 | (It) {似合います suits} (you).
+* wait 1.2
+ヤギさん> … お茶[ちゃ] 、 飲[の]みます=飲む か 。 | ...Will (you) {飲みます drink} some {お茶 tea}?
+はいいろ> 冷[つめ]たい です か ？ | {です Is} (it) {冷たい cold}?
+* wait .8
+ヤギさん> … はい 。 | ...{はい Yes}.
+* sound rimshot
+* wait 1
+[xn5bcolorfront wide] Another night. A very small white kitten is standing outside the shop. The gray cat comes out.
+* noise crickets
+atarashii 230 puzzled
+haiiro 90 happy from=left by=walk in=1.4
+はいいろ> いらっしゃいませ 。 何色[なにいろ] が 、 いい です か 。 | {いらっしゃいませ Welcome}. {何色 What color} would (you) {いい like}?
+* wait 2
+&= before | 灰色[はいいろ] を ください | Gray, Please
+[xn5bcolors wide] Kero and Penny in front of the cat, and a gap on the shelf.
+* noise rain
+haiiro 60 sweat
+kero 166 happy k=.72
+penny 226 happy
+ケロ> 灰色[はいいろ] を 、 ください ！ | {灰色 Gray}, {ください please}!
+はいいろ> … 明日[あした] 、 来[き]て=来る ください 。 | ...{来て+ください Please come} {明日 tomorrow}.
+&= next | また 、 夜[よる] に | (See You) Again at Night
+[xn5bcolorfront wide] The little shop at the end of the alley, with its lights on.
+* noise crickets
+* wait 1
+haiiro 110 happy up,down
+はいいろ> 色[いろ] の 店[みせ] 、 開[あ]いて=開く います=いる よ 。 | The {色 color} {店 shop} {開いて+います is open}.
+? 猫[ねこ] が 初[はじ]めて 見[み]た=見る 色[いろ] は 、 何色[なにいろ] です か 。 | 灰色[はいいろ] | 青[あお] | 赤[あか]
+= first | There was nothing to see but snow, and then gray came. It was Yagi. | What was the first color the cat ever saw?
+^ ヤギ さん の 灰色[はいいろ] です 。 温[あたた]かかった です 。
+? びん は 、 どうして いっぱい に なりました=なる か 。 | 灰色[はいいろ] の 思[おも]い出[で] を 話[はな]した=話す から 。 | 雨[あめ] が 入[はい]った=入る から 。 | ヤギ さん が お茶[ちゃ] を 入[い]れた=入れる から 。
+= came | That's how the shop works. Nobody had ever told it a memory of gray before. | Why did the jar fill up?
+^ この 店[みせ] で は 、 思[おも]い出[で] を 話[はな]す と 、 色[いろ] が できます 。
+? はいいろ は 、 どうして うれしい です か 。 | ケロ が 「 同[おな]じ 色[いろ] 」 と 言[い]いました=言う から 。 | 雨[あめ] が 、 終[お]わりました=終わる から 。 | 赤[あか] に なりました=なる から 。
+= looked | 猫さんと、同じ色です: somebody looked at gray, and liked it. | Why is Gray so happy?
+^ ケロ は 、 灰色[はいいろ] の 猫[ねこ] が 好[す]き です 。
+~ To choose, use が: 灰色がいいです (I'd like gray). With は, いいです turns into "I'm fine without it".
+^ 「 お茶[ちゃ] は いい です 」 は 、 「 いりません 」 です 。

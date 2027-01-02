@@ -43,7 +43,7 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 | 1 | What's This, Koko? | ココ、これは なに？ | A very small robot arrives in a box and asks the name of everything in the house. (Was *What's This?*, a title real works already use.) |
 | 2 | Mike's Lunch | ミケの ひるごはん | Mike wants one fish. Each day, something stands between them and lunch. |
 | 3 | Ten Little Umbrellas | かさが 十本 | Ten lost umbrellas at a station, each with an owner to find. |
-| 4 | Left, Right, Left | みぎ、ひだり、みぎ | Two children deliver one letter on a street where every house looks the same. |
+| 4 | My Left, Your Right | わたしの左、あなたの右 | Two children deliver one letter on a street where every house looks the same. (It was *Left, Right, Left*, but a picture book from 2013 has the Japanese name.) |
 | 5 | Half Past Three | 三時半の 玄関 | A baker who gets up at three and a night guard share a flat, and only ever meet at the door. (Was *Good Morning, Goodnight*, a title real works already use.) |
 | 6 | The Color Shop | いろの みせ | A shop sells colors. A gray cat comes in to buy one. |
 | 7 | My Family Is Big | 大きい かぞく | Nine rabbits, one bathroom. |
