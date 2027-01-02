@@ -1,5 +1,5 @@
 // Find it on the shelf: read the list, pick the aisle from the signs, then the right packet. You can always ask, and asking is never a mistake.
-import { h } from './core.js';
+import { h, jp } from './core.js';
 import { plain } from './text.js';
 import { thing } from './outing-art.js';
 import { AISLES, GOODS, LISTS, aisleOf } from './drug-goods.js';
@@ -19,7 +19,7 @@ export async function shelfGame(k) {
       if (!here) {
         k.scene('aisles'); k.show(h('div.otleft', k.head('think', h('h2', t(['どの 棚[たな]へ 行[い]きますか 。', 'Which aisle will you try?']))), memo(x)), h('div.otside', h('div.otaisles', Object.values(AISLES).map(a => h('button.otsign', { type: 'button', 'data-aisle': a.id, onclick: () => won(['go', a]) }, h('b', { lang: 'ja' }, a.n), h('span', J(a.ja, false), tr(a.en, 'small'))))), staff));
       } else {
-        k.show(h('div.otleft', k.head('think', h('h2', J(here.ja, false)), tr(here.en)), memo(x, true)), h('div.otside', h('div.otgoods', here.goods.map(id => h('button.otgood', { type: 'button', 'data-good': id, onclick: e => won(['take', id, e.currentTarget]) }, pic(id), h('span', J(GOODS[id].ja, false), tr(GOODS[id].en, 'small')), h('b.otprice', `${GOODS[id].yen}円`), here.id === 'medicine' && h('b.otmade', t(['架空[かくう]の 薬[くすり]', 'Made up']))))), h('div.otrow2', h('button.btn', { type: 'button', onclick: () => won(['back']) }, t(['ほかの 棚[たな]へ', 'Another aisle'])), staff)));
+        k.scene('aisles', { at: here.id }); k.show(h('div.otleft', k.head('think', h('h2', J(here.ja, false)), tr(here.en)), memo(x, true)), h('div.otside', h('div.otgoods', here.goods.map(id => h('button.otgood', { type: 'button', 'data-good': id, onclick: e => won(['take', id, e.currentTarget]) }, pic(id), h('span', h('strong', J(GOODS[id].name, false)), GOODS[id].kind && h('span.otkind', J(GOODS[id].kind, false)), tr(GOODS[id].en, 'small')), h('b.otprice', jp(`${GOODS[id].yen} 円[えん]`)), here.id === 'medicine' && h('b.otmade', t(['架空[かくう]の 薬[くすり]', 'Made up']))))), h('div.otrow2', h('button.btn', { type: 'button', onclick: () => won(['back']) }, t(['ほかの 棚[たな]へ', 'Another aisle'])), staff)));
       }
       if (x.slip) { k.tell(k.note(x.slip)); x.slip = null; }
       const [what, v] = await k.live(await act);

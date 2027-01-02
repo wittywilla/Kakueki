@@ -9,7 +9,7 @@ globalThis.document ??= { createElement: el, createElementNS: el, createTextNode
 const { parseTokens, plain, hasKanji, hasJapanese } = await import('../client/text.js');
 const { OUTINGS } = await import('../client/outing-list.js'), { LEVELS, PEOPLE, tell } = await import('../client/outing-talk.js'), { RULES, CARE, NATIVE } = await import('../client/outing-rules.js');
 const { GAMES, STORIES } = await import('../client/outing-games.js'), { SONGS, SINGABLE } = await import('../client/karaoke-songs.js'), { notes, beats, sung, gaps } = await import('../client/karaoke-tune.js');
-const { TROUBLES, GUIDE_NOTE, GUIDE_SOURCES, GUIDE_HELP, GUIDE_ON } = await import('../client/drug-guide-data.js'), { looks } = await import('../client/drug-looks.js'), { AISLES, GOODS, LISTS, aisleOf } = await import('../client/drug-goods.js'), { THINGS } = await import('../client/outing-art.js');
+const { TROUBLES, GUIDE_NOTE, GUIDE_SOURCES, GUIDE_HELP, GUIDE_ON, GUIDE_URGENT, GUIDE_FIRST, GUIDE_SHORT } = await import('../client/drug-guide-data.js'), { looks } = await import('../client/drug-looks.js'), { AISLES, GOODS, LISTS, aisleOf } = await import('../client/drug-goods.js'), { THINGS, SIGNS } = await import('../client/outing-art.js');
 const seen = new Map(), read = (src, at, tap) => { assert.ok(src && typeof src === 'string', `${at}: nothing to read`); if (tap) seen.set(src, at); for (const t of parseTokens(src)) { assert.ok(!/[[\]|]/.test(t.surface), `${at}: stray markup in ${t.surface}`); for (const g of t.segs) if (!g.r) assert.ok(!hasKanji(g.t), `${at}: no reading for ${g.t} in ${plain(src)}`); } };
 const pair = (x, at, en = true, tap = false) => { read(x[0], at, tap); if (en) assert.ok(x[1], `${at}: no English for ${plain(x[0])}`); };
 // Plays a story by choosing at random. Every answer is checked, whether or not it's chosen.
@@ -35,7 +35,13 @@ test('medicine in the stories is made up, and the guide gives names without amou
   for (const lv of LEVELS) for (const s of steps(STORIES['y-label'][lv])) if (s[0] === 'read') assert.ok(s[1].stamp && /しっぽ/.test(plain(s[1].title[0])), lv);
   assert.ok(TROUBLES.length >= 12); for (const id of ['head', 'flu', 'tummy', 'foot', 'period']) assert.ok(TROUBLES.some(x => x.id === id), id);
   for (const x of TROUBLES) { for (const p of [x.title, x.say, ...x.signs, ...x.names, ...x.care, x.doctor]) pair(p, x.id); assert.ok(x.care.length && x.doctor && x.src.length, x.id); for (const k of x.src) assert.match(GUIDE_SOURCES[k][1], /^https:\/\//); assert.ok(!/\d+ ?(mg|ml|tablets?|錠|ミリ)/i.test(JSON.stringify(x)), `${x.id} gives an amount`); assert.ok(!/you should take|best for/i.test(JSON.stringify(x)), x.id); }
+  for (const x of [GUIDE_URGENT, GUIDE_FIRST]) { pair(x.title, 'guide'); x.list.forEach(r => pair(r, 'guide')); } pair(GUIDE_SHORT, 'guide'); assert.match(GUIDE_SHORT[1], /^Not medical advice/); for (const w of ['child', 'pregnant', 'breastfeeding', 'allergic', 'illness', 'other medicine']) assert.ok(GUIDE_FIRST.list.some(r => r[1].includes(w)), w);
+  for (const x of TROUBLES) for (const n of x.names) if (/acetaminophen|paracetamol/i.test(n[1])) assert.match(n[1], /acetaminophen.*paracetamol/i, x.id);
   assert.match(GUIDE_ON, /^20/); for (const x of GUIDE_HELP) { pair(x, 'help'); assert.match(x[3], /^https:\/\//); }
+});
+test('the shelf drawings match the aisles, and every packet keeps its kind apart from its name', () => {
+  assert.deepEqual(SIGNS.map(x => x[0]), Object.keys(AISLES)); Object.values(AISLES).forEach((a, i) => { const pics = SIGNS[i][3]; assert.equal(a.n, i + 1); assert.equal(SIGNS[i][2].join(''), plain(a.ja).replace(/\s/g, '')); assert.deepEqual([...new Set(a.goods.map(g => GOODS[g].pic))].filter(p => !pics.includes(p)), [], a.id); });
+  for (const g of Object.values(GOODS)) { read(g.name, g.id); if (g.kind) { read(g.kind, g.id); assert.ok(plain(g.ja).includes('（'), g.id); } }
 });
 test('the guide\'s practice has one right answer, and none of it is English in Japanese only', async () => {
   for (const lv of LEVELS) for (let i = 0; i < 40; i++) for (const ja of [false, true]) { const k = player(`y-look ${lv}`, lv); k.ja = ja; for (const q of looks(lv, ja)) { assert.equal(q.opts.filter(o => o.tone === 'good').length, 1); assert.equal(q.opts.length, 3); if (ja) q.opts.forEach(o => assert.ok(hasJapanese(o.ja), o.ja)); await k.ask(q.prompt, q.opts); } }

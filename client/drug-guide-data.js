@@ -22,12 +22,12 @@ const twoWeeks = ['二週間[にしゅうかん]ぐらい 使[つか]っても �
 export const TROUBLES = [
   x('head', ['頭[あたま]が 痛[いた]い・熱[ねつ]が ある', 'Headache or fever'], ['頭[あたま]が 痛[いた]いんですが、薬[くすり]は ありますか。', 'I have a headache. Do you have anything for it?'],
     [['解熱[げねつ] 鎮痛薬[ちんつうやく]', 'Fever and pain relief'], ['頭痛[ずつう]', 'Headache'], ['発熱[はつねつ]', 'Fever']],
-    [['アセトアミノフェン', 'Acetaminophen, also called paracetamol'], ['イブプロフェン', 'Ibuprofen'], ['アスピリン', 'Aspirin'], ['ロキソプロフェン', 'Loxoprofen. Tablets are sold only by a pharmacist']],
+    [['アセトアミノフェン', 'Acetaminophen, also called paracetamol'], ['イブプロフェン', 'Ibuprofen'], ['アスピリン', 'Aspirin, also called acetylsalicylic acid'], ['ロキソプロフェン', 'Loxoprofen. Tablets are sold only by a pharmacist']],
     [asthma, ['アスピリンは、子供[こども]に 使[つか]いません。子供[こども]の 薬[くすり]は 必[かなら]ず 聞[き]きます。', 'Aspirin isn\'t for children. Always ask about medicine for a child.']],
     ['急[きゅう]に 今[いま]までに ない 頭痛[ずつう]が した 時[とき]、手足[てあし]が しびれる 時[とき]、意識[いしき]が おかしい 時[とき]は、すぐ 119です。熱[ねつ]が 続[つづ]く 時[とき]は 医者[いしゃ]に 行[い]きます。', 'A sudden headache unlike any before, numbness or confusion: call 119 at once. See a doctor for a fever that won\'t go away.'], ['text', 'first']),
   x('cold', ['かぜを ひいた', 'A cold'], ['かぜを ひいたみたいです。どれが いいか、相談[そうだん]できますか。', 'I think I have a cold. Could you help me choose?'],
     [['かぜ薬[ぐすり]', 'Cold medicine'], ['総合[そうごう] 感冒薬[かんぼうやく]', 'The formal name for all-in-one cold medicine'], ['鼻水[はなみず]・くしゃみ・寒気[さむけ]', 'Runny nose, sneezing, chills']],
-    [['アセトアミノフェン', 'Acetaminophen (paracetamol), for fever and pain'], ['クロルフェニラミンマレイン酸塩[さんえん]', 'Chlorpheniramine, for a runny nose'], ['デキストロメトルファン', 'Dextromethorphan, for a cough'], ['トラネキサム酸[さん]', 'Tranexamic acid, for a sore throat']],
+    [['アセトアミノフェン', 'Acetaminophen, also called paracetamol, for fever and pain'], ['クロルフェニラミンマレイン酸塩[さんえん]', 'Chlorpheniramine, also called chlorphenamine, for a runny nose'], ['デキストロメトルファン', 'Dextromethorphan, for a cough'], ['トラネキサム酸[さん]', 'Tranexamic acid, for a sore throat']],
     [mixing, sleepy], ['四日[よっか] 以上[いじょう] 続[つづ]く 時[とき]や、高[たか]い 熱[ねつ]、ひどい 喉[のど]の 痛[いた]みが ある 時[とき]は、医者[いしゃ]に 行[い]きます。', 'See a doctor if it lasts four days or more, or if you have a high fever or a very sore throat. It may not be a cold.'], ['text']),
   x('flu', ['インフルエンザかもしれない', 'It might be the flu'], ['急[きゅう]に 高[たか]い 熱[ねつ]が 出[で]ました。インフルエンザかもしれません。', 'I suddenly have a high fever. It might be the flu.'],
     [['インフルエンザ', 'Influenza'], ['高熱[こうねつ]', 'High fever'], ['関節痛[かんせつつう]', 'Aching joints'], ['発熱[はつねつ] 外来[がいらい]', 'Fever clinic, a sign at hospitals']],
@@ -56,7 +56,7 @@ export const TROUBLES = [
     ['熱[ねつ]が ある 時[とき]、血[ち]が 出[で]た 時[とき]、水[みず]も 飲[の]めない 時[とき]は、薬[くすり]で 止[と]めないで、早[はや]く 医者[いしゃ]に 行[い]きます。', 'With a fever, blood, or if you can\'t keep water down, don\'t try to stop it with medicine. See a doctor soon.'], ['text']),
   x('stuck', ['便秘[べんぴ]', 'Constipation'], ['旅行[りょこう]を 始[はじ]めてから、便秘[べんぴ]です。', 'I\'ve been constipated since I started my trip.'],
     [['便秘薬[べんぴやく]', 'Constipation medicine'], ['便秘[べんぴ]', 'Constipation']],
-    [['酸化[さんか]マグネシウム', 'Magnesium oxide'], ['ビサコジル', 'Bisacodyl'], ['センノシド', 'Sennosides']],
+    [['酸化[さんか]マグネシウム', 'Magnesium oxide'], ['ビサコジル', 'Bisacodyl'], ['センノシド', 'Sennosides, also called senna']],
     [['妊娠中[にんしんちゅう]の 人[ひと]と、腎臓[じんぞう]の 病気[びょうき]が ある 人[ひと]は、先[さき]に 聞[き]きます。長[なが]く 続[つづ]けて 使[つか]いません。', 'Ask first if you\'re pregnant or have kidney disease. It isn\'t for long use.']],
     ['お腹[なか]が とても 痛[いた]い 時[とき]や、吐[は]いた 時[とき]は、便秘薬[べんぴやく]を 飲[の]まないで 医者[いしゃ]に 行[い]きます。', 'With severe stomach pain or vomiting, don\'t take a laxative. See a doctor.'], ['text']),
   x('foot', ['水虫[みずむし]', 'Athlete\'s foot'], ['足[あし]の 指[ゆび]の 間[あいだ]が かゆいです。水虫[みずむし]かもしれません。', 'It itches between my toes. It might be athlete\'s foot.'],
@@ -66,12 +66,12 @@ export const TROUBLES = [
     twoWeeks, ['text']),
   x('itch', ['虫[むし]さされ・かゆみ', 'Insect bites and itching'], ['虫[むし]に 刺[さ]されて、かゆいです。', 'An insect bit me, and it itches.'],
     [['虫[むし]さされ', 'Insect bites'], ['かゆみ止[ど]め', 'Itch relief'], ['湿疹[しっしん]', 'Eczema or rash'], ['じんましん', 'Hives']],
-    [['ジフェンヒドラミン', 'Diphenhydramine'], ['リドカイン', 'Lidocaine'], ['プレドニゾロン', 'Prednisolone, a steroid']],
+    [['ジフェンヒドラミン', 'Diphenhydramine'], ['リドカイン', 'Lidocaine, also called lignocaine'], ['プレドニゾロン', 'Prednisolone, a steroid']],
     [['ステロイドは、広[ひろ]い 所[ところ]や 水虫[みずむし]に 使[つか]いません。長[なが]く 続[つづ]けません。', 'Steroid creams aren\'t for large areas, athlete\'s foot or long use.']],
     ['じんましんが 出[で]て、息[いき]が 苦[くる]しい 時[とき]や ふらふらする 時[とき]は、すぐ 119です。', 'Hives with trouble breathing or feeling faint: call 119 at once. See a doctor if it spreads or lasts past five days or so.'], ['text']),
   x('cut', ['切[き]り傷[きず]・靴[くつ]ずれ', 'Cuts and blisters'], ['たくさん 歩[ある]いて、靴[くつ]ずれが できました。', 'I walked a lot, and my shoes gave me a blister.'],
     [['ばんそうこう', 'Adhesive bandages'], ['殺菌[さっきん] 消毒薬[しょうどくやく]', 'Antiseptic'], ['切[き]り傷[きず]・すり傷[きず]', 'Cuts and scrapes'], ['靴[くつ]ずれ', 'Sores from shoes']],
-    [['ポビドンヨード', 'Povidone-iodine'], ['アクリノール', 'Acrinol']],
+    [['ポビドンヨード', 'Povidone-iodine'], ['アクリノール', 'Acrinol, also called ethacridine lactate']],
     [['ヨードの アレルギーが ある 人[ひと]は、ポビドンヨードを 使[つか]いません。', 'Don\'t use povidone-iodine if you\'re allergic to iodine.']],
     ['深[ふか]い 傷[きず]、汚[よご]れた 傷[きず]、動物[どうぶつ]に かまれた 傷[きず]、血[ち]が 止[と]まらない 傷[きず]は、医者[いしゃ]に 行[い]きます。', 'See a doctor for a deep or dirty wound, an animal bite, or bleeding that won\'t stop.'], ['text']),
   x('motion', ['乗[の]り物[もの] 酔[よ]い', 'Travel sickness'], ['バスに 乗[の]ると、気持[きも]ちが 悪[わる]く なります。', 'I feel sick when I ride a bus.'],
@@ -85,7 +85,7 @@ export const TROUBLES = [
     ['とても 痛[いた]い 時[とき]、腫[は]れて いる 時[とき]、骨[ほね]が 心配[しんぱい]な 時[とき]は、整形外科[せいけいげか]へ 行[い]きます。', 'If it\'s very painful or swollen, or you\'re worried about a bone, go to orthopedics (整形外科).'], ['text']),
   x('eyes', ['目[め]が 疲[つか]れた・乾[かわ]く', 'Tired or dry eyes'], ['目[め]が 乾[かわ]いて、赤[あか]いです。', 'My eyes are dry and red.'],
     [['目薬[めぐすり]', 'Eye drops'], ['人工[じんこう] 涙液[るいえき]', 'Artificial tears'], ['疲[つか]れ目[め]', 'Tired eyes'], ['充血[じゅうけつ]', 'Red eyes']],
-    [['クロモグリク酸[さん]ナトリウム', 'Sodium cromoglicate, for allergies'], ['ナファゾリン', 'Naphazoline, for redness']],
+    [['クロモグリク酸[さん]ナトリウム', 'Sodium cromoglicate, also called cromolyn sodium, for allergies'], ['ナファゾリン', 'Naphazoline, for redness']],
     [['コンタクトを したまま 使[つか]えるか、箱[はこ]を 見[み]ます。緑内障[りょくないしょう]の 人[ひと]は 先[さき]に 聞[き]きます。', 'Check the box to see if you can use it with contact lenses in. Ask first if you have glaucoma.']],
     ['目[め]が とても 痛[いた]い 時[とき]や、急[きゅう]に 見[み]えにくく なった 時[とき]は、すぐ 眼科[がんか]へ 行[い]きます。', 'Severe eye pain or a sudden change in your sight: go to an eye doctor (眼科) right away.'], ['text']),
   x('heat', ['暑[あつ]くて 気分[きぶん]が 悪[わる]い', 'Too much heat'], ['暑[あつ]くて 気分[きぶん]が 悪[わる]いです。涼[すず]しい 所[ところ]は ありますか。', 'I feel ill from the heat. Is there somewhere cool?'],
@@ -95,9 +95,15 @@ export const TROUBLES = [
   x('period', ['生理[せいり] 用品[ようひん]・生理痛[せいりつう]', 'Period products and period pain'], ['生理[せいり] 用品[ようひん]は どこに ありますか。', 'Where are the period products?'],
     [['ナプキン', 'Pads'], ['昼用[ひるよう]・普通[ふつう]の 日用[ひよう]', 'Daytime, regular flow'], ['夜用[よるよう]・多[おお]い 日用[ひよう]', 'Overnight or heavy flow. These are longer'], ['羽[はね]つき・羽[はね]なし', 'With wings, without wings'], ['おりものシート', 'Panty liners'], ['タンポン', 'Tampons'], ['生理痛[せいりつう]', 'Period pain, printed on painkillers']],
     [['イブプロフェン', 'Ibuprofen'], ['アセトアミノフェン', 'Acetaminophen, also called paracetamol']],
-    [['レジで 中[なか]の 見[み]えない 袋[ふくろ]に 入[い]れて くれる 店[みせ]も あります。要[い]らない 時[とき]は「そのままで いいです」と 言[い]います。', 'Some shops put them in a bag you can\'t see through. If you don\'t need one, say そのままでいいです.'], asthma],
+    [['必要[ひつよう]な 人[ひと]なら、だれでも 買[か]えます。ほかの 人[ひと]の ために 買[か]っても 大丈夫[だいじょうぶ]です。', 'They\'re an everyday purchase, for anyone who needs them or is shopping for someone else.'], ['レジで 中[なか]の 見[み]えない 袋[ふくろ]に 入[い]れて くれる 店[みせ]も あります。要[い]らない 時[とき]は「そのままで いいです」と 言[い]います。', 'Some shops put them in a bag you can\'t see through. If you don\'t need one, say そのままでいいです.'], asthma],
     ['タンポンを 使[つか]って いて、急[きゅう]に 高[たか]い 熱[ねつ]や 発疹[はっしん]が 出[で]たら、外[はず]して すぐ 医者[いしゃ]に 行[い]きます。痛[いた]みが だんだん ひどく なる 時[とき]も 相談[そうだん]します。', 'If you get a sudden high fever or a rash while using a tampon, take it out and see a doctor at once. See one, too, if the pain gets worse over time.'], ['pads', 'tampon', 'text']),
 ];
 export const GUIDE_NOTE = { ja: j('これは 医学的[いがくてき]な アドバイスでは ありません。言葉[ことば]の ガイドです。本当[ほんとう]に ある 成分[せいぶん]の 名前[なまえ]が 出[で]ますが、どの 薬[くすり]を 飲[の]むか、どのくらい 飲[の]むかは 書[か]いて いません。買[か]う 前[まえ]に、薬剤師[やくざいし]か 医者[いしゃ]に 聞[き]いて ください。'), en: 'This is not medical advice. It\'s a guide to the words. The ingredient names are real, but nothing here tells you which medicine to take or how much. Ask a pharmacist or doctor before you buy or take anything.' };
 // Practice: which sign to look for, then which ingredient name is which, then when it's no longer a job for the shop.
 export const LOOKS = { NEW: { signs: ['head', 'tummy', 'foot', 'period'], names: ['head'], doctor: [] }, N5: { signs: ['cold', 'itch', 'cut', 'period'], names: ['head'], doctor: ['flu'] }, N4: { signs: ['motion', 'loose', 'sore', 'eyes'], names: ['allergy', 'foot'], doctor: ['flu'] }, N3: { signs: ['throat', 'allergy', 'foot'], names: ['cold', 'sore'], doctor: ['loose', 'heat'] }, N2: { signs: ['throat', 'stuck', 'loose'], names: ['tummy', 'itch'], doctor: ['head', 'foot'] }, N1: { signs: ['cold', 'eyes', 'loose'], names: ['motion', 'cut'], doctor: ['tummy', 'period'] } };
+// Shown before anything else, whoever is looking. It never needs a connection, and never a PIN.
+export const GUIDE_URGENT = { title: p('すぐ 119に 電話[でんわ]する 時[とき]', 'Call 119 right away'), list: [p('息[いき]が 苦[くる]しい', 'Trouble breathing'), p('急[きゅう]に 胸[むね]や 頭[あたま]が とても 痛[いた]い', 'Sudden, severe chest pain or headache'), p('意識[いしき]が おかしい、返事[へんじ]が ない', 'Confusion, or not responding'), p('急[きゅう]に 手足[てあし]が 動[うご]かない、うまく 話[はな]せない', 'Sudden weakness in an arm or leg, or trouble speaking')], src: '消防庁 119番緊急通報', url: 'https://www.fdma.go.jp/mission/enrichment/kyukyumusen_kinkyutuhou/119.html' };
+// Who should talk to somebody before buying, as the handbook for medicine sellers lists them.
+export const GUIDE_FIRST = { title: p('先[さき]に 薬剤師[やくざいし]か 医者[いしゃ]に 聞[き]く 人[ひと]', 'Ask a pharmacist or doctor first if it\'s for'), list: [p('子供[こども]、お年寄[としよ]り', 'A child or an older person'), p('妊娠中[にんしんちゅう]、または 妊娠[にんしん]して いるかもしれない 人[ひと]', 'Anyone who is or might be pregnant'), p('授乳中[じゅにゅうちゅう]の 人[ひと]', 'Anyone breastfeeding'), p('薬[くすり]や 食[た]べ物[もの]で アレルギーが 出[で]た ことが ある 人[ひと]', 'Anyone who has had an allergic reaction to medicine or food'), p('病気[びょうき]が ある 人[ひと]、医者[いしゃ]に かかって いる 人[ひと]', 'Anyone with an illness or seeing a doctor'), p('ほかの 薬[くすり]を 飲[の]んで いる 人[ひと]', 'Anyone taking other medicine')] };
+// On every entry.
+export const GUIDE_SHORT = p('医学的[いがくてき]な アドバイスでは ありません。使[つか]い方[かた]は、箱[はこ]の 説明[せつめい]と 薬剤師[やくざいし]の 話[はなし]に 従[したが]います。', 'Not medical advice. Follow the package and what the pharmacist tells you.');
