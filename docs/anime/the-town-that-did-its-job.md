@@ -38,7 +38,7 @@ Kuze looks after contracts at the town hall. The bus leaves on the dot, with som
 @ person ogawa hair=bald,gray skin=4 looks=masculine age=older top=jacket,olive,white legs=pants,brown shoes=charcoal
 ```
 
-**From episode 2:** Kuze crossed out その他、必要な業務 in April for everybody, themselves included, and called what people did 余計. · The mayor used that line for weeding on Sundays and for night phone calls. · The list of what was in "other" has 42 lines. Number 43, 自分を責めないこと, is in green on the back: Tachikawa wrote it when she copied the list. Nobody knows that until episode 6. · Hamano knows 63 children by name. · The dog turns up in every episode.
+**From episode 2:** Kuze crossed out その他、必要な業務 in April for everybody, themselves included, and called what people did 余計. · The mayor used that line for weeding on Sundays and for night phone calls. · The list of what was in "other" has 42 lines. Number 43, 自分を責めないこと, is in green on the back: Tachikawa wrote it when she copied the list. Nobody knows that until episode 6. · Hoshino's contract is `xn2contractbus` (from 8:00, driving the town's bus). · Hamano knows 63 children by name. · The mayor's loudspeaker joke has been used twice, and shouldn't come back. · The dog turns up in every episode.
 
 **Level:** natural speed, and close to N1. What people say isn't what they mean. From N2: 〜ざるを得ない, 〜にすぎない, 〜限り, 〜にもかかわらず, 〜からといって, 〜たところで, 〜ようがない, 〜に越したことはない, 〜てからというもの, 〜次第, 〜わけではない.
 

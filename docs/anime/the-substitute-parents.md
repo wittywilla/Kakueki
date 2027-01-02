@@ -22,9 +22,9 @@ N2, step 16. **This page gives away the ending.** The rules are in [ANIME.md](..
 
 **Shape:** Season 1 (1 to 8), from May to the end of the summer. 2, whose handwriting? 4, the sports day lunch. 6, Teruko comes home. 7, one of them means to resign. 8, parents' evening again.
 
-**Facts:** 委任状 is a letter that lets somebody act for you. · A real school checks who's coming: Nishio rings Teruko in episode 2, and she says yes to both. · Elementary school has six grades, and Ritsu's in the fifth. · Hozumi is "she", Shibasaki and Nishio are "he", Ritsu is "they".
+**Facts:** 委任状 is a letter that lets somebody act for you. · A real school checks who's coming: Nishio rings Teruko in episode 2, and she says yes to both, because they're both people Ritsu chose. · Elementary school has six grades, and Ritsu's in the fifth. · Hozumi is "she", Shibasaki and Nishio are "he", Ritsu is "they".
 
-**From episode 2:** Shibasaki knew the handwriting by its ink: washable green, on the same sleeve every week. · Teruko told the teacher that she'd asked both of them, and she's waiting for Ritsu to say it themselves. She hopes to be home by summer. · Nishio has read the essay. · Ritsu's second essay (May tenth) says that there are three people at home. · Hozumi now calls Ritsu by name. · When Hozumi drives, she's on the left of the picture with the wheel in front of her (`xn2wheel`), and Ritsu's seat is on the right.
+**From episode 2:** Shibasaki knew the handwriting by its ink: washable green, on the same sleeve every week. · Teruko told the teacher that she'd asked both of them, and she's waiting for Ritsu to say it themselves. She hopes to be home by summer. · Nishio has read the essay. · Ritsu's second essay (May tenth) says that there are three people at home. · Hozumi now calls Ritsu by name. · The days: Hozumi's day off comes the day after the parents' evening, and she drives again the day after that. In the evenings Teruko's younger sister stays with Ritsu, who is never alone at night. · Hozumi wears her cap whenever she's driving. · When Hozumi drives, she's on the left of the picture with the wheel in front of her (`xn2wheel`), and Ritsu's seat is on the right.
 
 **Level:** natural speed, and nobody says what they mean. From N2: 〜ないことはない, 〜のは山々だが, 〜わけにはいかない, 〜次第, 〜ものか, 〜きれない.
 

@@ -38,7 +38,15 @@
 @ word ころ | the time when
 @ word じいちゃん | Grandpa
 @ word 仕事中[しごとちゅう] | while at work
-[xn2damoffice wide] The dam office, on Monday morning. Through the window the lake is full again, as if there had never been anything under it.
+@ word いく | (うまくいく) goes (well)
+@ word くしゃみ | a sneeze
+@ word どなた | who (polite)
+@ word いらっしゃいました | came (honoring the person)
+@ word 生[は]えて | (生えていた) was growing
+@ word 水草[みずくさ] | water plants
+@ word 信[しん]じて | (信じている) believes
+@ word はじめた | began
+[xn2damoffice wide] The dam office, on Monday morning. Through the window there's only water again, as if there had never been anything under it.
 * clock 8:30
 * noise office
 numata 90 plain
@@ -54,21 +62,21 @@ numata sweat
 沼田> … それ より 、 昨日[きのう] は 、 お疲[つか]れさま でした=です 。 | ...{それ+より More importantly}, {お疲れさま+でした good work} {昨日 yesterday}.
 * mark moon
 沼田> … 夜[よる] は 、 寝[ね]て=寝る ください=くださる 。 | ...(Please) {寝て+ください sleep} {夜+は at night}.
-永瀬> 沼田[ぬまた]さん は ？ | (What about) {沼田さん you}?
+永瀬> 所長[しょちょう] は ？ | (What about) {所長 you}?
 沼田> … 私[わたし] は 、 昼[ひる] に 寝[ね]ます=寝る 。 仕事中[しごとちゅう] に 。 | ...{私 I} {寝ます sleep} {昼+に in the daytime}. {仕事中+に At work}.
-永瀬> … 聞[き]かなかった=聞く こと に します=する 。 | ...(I) {聞かなかった+こと+に+します didn't hear} (that).
+永瀬> … 聞[き]かなかった=聞く こと に します=する 。 | ...(I) will {こと+に+します pretend} (I) {聞かなかった didn't hear} (that).
 * titles
 % 今度[こんど] は 、 壁[かべ] が ある | This Time, There Are Walls
 [xn2hillvillage wide cut=wipe] The new village, up the hill. Three houses in a row. Hisada, Sugimori... Nagase knows the order already.
-* clock 10:30
+* clock 15:30
 * noise birds
-mio 130 puzzled
+mio 290 puzzled
 永瀬> 久田[ひさだ]さん 、 杉森[すぎもり]さん … 。 湖[みずうみ] の 底[そこ] と 、 同[おな]じ 順番[じゅんばん] だ 。 | {久田さん Hisada}, {杉森さん Sugimori}... (It) {だ is} the {同じ same} {順番 order} as at the {底 bottom} of the {湖 lake}. | think
 * mark order
 mio sad
-永瀬> … 今日[きょう] こそ 、 言[い]わない=言う と 。 | (I) {言わない+と have to say} (it) {今日 today}, {こそ of all days}. | think
+永瀬> … 今日[きょう] こそ 、 言[い]わない=言う と 。 | ...(I) {言わない+と have to say} (it) {今日 today}, {こそ for sure}. | think
 * wait 1
-[room mid] Hisada's real house. It has walls, a ceiling, and a kettle that boils.
+[xn2hisada mid] Hisada's real house. It has walls, a ceiling, and a window.
 fumi 92 happy
 mio 248 plain from=right by=walk
 * noise none
@@ -76,13 +84,18 @@ mio 248 plain from=right by=walk
 * mark enter
 ?> 久田 | どうぞ 、 上[あ]がって=上がる 、 上[あ]がって=上がる ！ | {どうぞ Please}, {上がって come in}, {上がって#2 come in}! | 永瀬
 - right | おじゃまします 。 今日[きょう] は 、 玄関[げんかん] から 参[まい]りました=参る 。 | {おじゃまします Thank you for having me}. (I) {参りました came} {から by} the {玄関 front door} {今日 today}.
-- near | おじゃましました=お邪魔します 。 今日[きょう] は 、 玄関[げんかん] から 参[まい]りました=参る 。 | {おじゃましました Thank you for having had me}. (I) {参りました came} {から by} the {玄関 front door} {今日 today}. | あら 、 もう 帰[かえ]る の ？ 早[はや]い わ ねえ 。 | {あら Oh}, (you're) {帰る+の leaving} {もう already}? (That's) {早い quick}.
+- near | おじゃまします 。 今日[きょう] は 、 玄関[げんかん] から いらっしゃいました=いらっしゃる 。 | {おじゃまします Thank you for having me}. (Somebody honored) {いらっしゃいました came} {から by} the {玄関 front door} {今日 today}. | あら 、 どなた が ？ | {あら Oh}, {どなた+が who}?
 - wrong | 壁[かべ] が ある と 、 狭[せま]い です ね 。 | {と When} {ある there are} {壁 walls}, (it) {です is} {狭い small}. | そう な の よ 。 下[した] の 家[いえ] の ほう が 、 広[ひろ]かった=広い 。 | {そう+な+の+よ It is}. The {家 house} {下+の down there} {広かった was bigger}.
 * wait .6
-[room wide] The two of them at a low table. Hisada nods at the window.
+[xn2hisada wide] The two of them at a low table, with tea. Through the window you can see the neighbor's wall.
 + lowtable 170 178 90
++ xn2yunomi 144 154 70
++ xn2yunomi 196 154 70
 fumi 80 plain pose=seiza
 mio 250 plain pose=seiza
+永瀬> お隣[となり] 、 近[ちか]い です ね 。 | The {お隣 neighbors} {です are} {近い close}, {ね aren't they}?
+久田> 隣[となり] の 人[ひと] が くしゃみ を する と 、 私[わたし] が 返事[へんじ] を する の 。 | {と When} the {人 person} {隣+の next door} {くしゃみ+を+する sneezes}, {私 I} {返事+を#2+する#2 answer}.
+* wait .6
 久田> この 家[いえ] は ね 、 窓[まど] が ある の に 、 山[やま] が 見[み]えない=見える の 。 | {この This} {家 house} {ある has} a {窓 window}, {の+に and yet} (you) {見えない can't see} the {山 mountains}.
 mio happy
 永瀬> 下[した] の お宅[たく] は 、 窓[まど] が なくて=ない も 、 見[み]えました=見える ね 。 | At the {お宅 house} {下+の down there}, (I) {見えました could see} (them) {なくて+も even without} a {窓 window}.
@@ -90,6 +103,7 @@ fumi laugh
 久田> そう でしょう ！ | {そう+でしょう Right}?!
 * mark window
 * wait .6
+fumi plain
 mio sweat
 永瀬> … あの 、 久田[ひさだ]さん 。 実[じつ] は 、 来年[らいねん] から … 。 | ...{あの Um}, {久田さん Hisada}. {実+は The truth is}, {から from} {来年 next year}...
 * sound door-slide
@@ -109,17 +123,17 @@ rikukun 248 proud hold=xn2onearmfish,both
 [tabletop close] The drawing, in crayon: a large blue fish with a shining eye, and one arm.
 + xn2onearmfish 170 106 166
 リク> 掃除[そうじ] を する 魚[さかな] は ね 、 手[て] が 一本[いっぽん] ある 。 だって 、 手[て] が なきゃ=ない 、 掃除[そうじ] できない=できる もん 。 | The {魚 fish} that {掃除+を+する does the cleaning} {ある has} {一本 one} {手 arm}. {だって Because} {なきゃ without} {手#2 arms} (it) {できない couldn't} {掃除#2 clean}. | off
-永瀬> … それ は 、 正[ただ]しい ね 。 | ...{それ That} (is) {正しい right}. | off
+永瀬> … それ は 、 そう だ ね 。 | ...{それ That} {だ is} {そう true}, {ね isn't it}? | off
 * mark logic
 * wait .6
-[tabletop close] A jar with a tuft of stiff blue hairs in it. The label says "Fish whiskers".
+[tabletop close] A jar with some stiff blue hairs in it. The label says "Fish whiskers".
 + xn2bristle 170 112 140
 リク> 石段[いしだん] の 、 新[あたら]しい 石[いし] の 横[よこ] に 、 はさまって=はさまる た 。 魚[さかな] の ひげ 。 | (They were) {はさまって+た stuck} {横 beside} the {新しい new} {石 stone} in the {石段 steps}. {魚+の Fish} {ひげ whiskers}. | off
 * mark hair
 永瀬> … リク 、 これ 、 いつ 見[み]つけた=見つける の ？ | ...{リク Riku}, {いつ when} did (you) {見つけた find} {これ this}? | off
 リク> 昨日[きのう] 。 去年[きょねん] は 、 なかった=ない 。 だって 、 去年[きょねん] は 、 石段[いしだん] 、 壊[こわ]れて=壊れる た もん 。 | {昨日 Yesterday}. (They) {なかった weren't there} {去年 last year}. {だって Because} the {石段 steps} {壊れて+た were broken} {去年#2 last year}. | off
 * wait 1
-[xn2hillvillage mid] Nagase holds the jar up to the sun, and turns it around.
+[xn2hillvillage mid] Nagase is holding the jar. Riku beams.
 mio 92 puzzled hold=xn2bristle,r
 rikukun 248 happy
 永瀬> 青[あお]い … 。 とても 硬[かた]い し 、 全部[ぜんぶ] 、 同[おな]じ 長[なが]さ だ 。 | (They're) {青い blue}... {し And} (they're) {とても very} {硬い stiff}, and (they're) {全部 all} the {同じ same} {長さ length}.
@@ -132,38 +146,37 @@ sugimori 248 plain from=right by=walk
 杉森> … ほう 。 立派[りっぱ] な ひげ だ 。 | ...{ほう Oh}. (They) {だ are} {立派+な splendid} {ひげ whiskers}.
 永瀬> 杉森[すぎもり]さん 。 これ 、 ブラシ の 毛[け] じゃ ない です か 。 | {杉森さん Sugimori}. {じゃ+ない+です+か Aren't} {これ these} {毛 bristles} from a {ブラシ brush}?
 * wait 1
-杉森> 永瀬[ながせ]さん 。 世[よ]の中[なか] に は 、 魚[さかな] だ と 思[おも]って=思う いた=いる ほう が 、 うまく いく=いい こと も ある 。 | {永瀬さん Nagase}. In the {世の中 world}, {ある there are} {こと things} that {うまく+いく go better} {ほう+が if} (you) {思って+いた think} (it) {だ is} a {魚 fish}.
+杉森> 永瀬[ながせ]さん 。 世[よ]の中[なか] に は 、 魚[さかな] だ と 思[おも]って=思う いた=いる ほう が 、 うまく いく=いく こと も ある 。 | {永瀬さん Nagase}. In the {世の中 world}, {ある there are} {こと things} that {うまく+いく go better} {ほう+が if} (you) {思って+いた think} (it) {だ is} a {魚 fish}.
 * mark better
 mio plain
 * wait .8
-永瀬> … 杉森[すぎもり]さん は 、 ご存[ぞん]じ な ん です ね 。 | ...{杉森さん You} {ご存じ know}, {ね don't you}?
-杉森> … 知[し]らない=知る こと に して=する いる 。 | ...(I) {こと+に+して+いる act as if} (I) {知らない don't know}.
+永瀬> … 「 知[し]らない=知る こと に して=する いる 」 ん です ね 。 | ..."(I) {こと+に+して+いる act as if} (I) {知らない don't know}", {ね right}?
 sugimori offR by=walk
 リク> じいちゃん 、 絶対[ぜったい] 、 知[し]って=知る る よ ね 。 | {じいちゃん Grandpa} {絶対 definitely} {知って+る knows}, {ね right}? | off
 永瀬> … 何[なに] を ？ | ...{何 What}?
 リク> 魚[さかな] の 名前[なまえ] 。 | The {魚+の fish's} {名前 name}. | off
 永瀬> … 名前[なまえ] が ある の ？ | ...(Does it) {ある have} a {名前 name}?
-リク> ある 。 でも 、 じいちゃん 、 教[おし]えて=教える くれない=くれる 。 「 大人[おとな] の 話[はなし] だ 」 って 。 | (It) {ある does}. {でも But} {じいちゃん Grandpa} {教えて+くれない won't tell} (me). "(It)'s {大人+の a grown-up} {話 matter}," {って he says}. | off
+リク> ある 。 でも 、 じいちゃん 、 教[おし]えて=教える くれない=くれる 。 「 大人[おとな] の 話[はなし] だ 」 って 。 | (It) {ある does}. {でも But} {じいちゃん Grandpa} {教えて+くれない won't tell} (me). "(It) is {大人+の a grown-up} {話 matter}," {って he says}. | off
 * wait 1
-?? 瓶[びん] の 中[なか] の 青[あお]い 毛[け] は 、 何[なん] だ と 考[かんが]えられます=考える か 。 | 石段[いしだん] を 掃除[そうじ] した=する 、 ブラシ の 毛[け] です 。 | 湖[みずうみ] に いる 、 大[おお]きい 魚[さかな] の ひげ です 。 | 久田[ひさだ]さん の 、 昔[むかし] の 着物[きもの] の 糸[いと] です 。
+?? 瓶[びん] の 中[なか] の 青[あお]い 毛[け] は 、 何[なん] だ と 考[かんが]えられます=考える か 。 | 石段[いしだん] を 掃除[そうじ] した=する 、 ブラシ の 毛[け] です 。 | 湖[みずうみ] に いる 、 大[おお]きい 魚[さかな] の ひげ です 。 | 石段[いしだん] に 生[は]えて=生える いた=いる 、 水草[みずくさ] です 。
 = hair | Blue, stiff, and all the same length. That isn't a fish. It's a brush. | What are the blue hairs in the jar, most likely?
 ^ 青[あお]くて 、 硬[かた]くて 、 全部[ぜんぶ] 同[おな]じ 長[なが]さ の 毛[け] は 、 ブラシ の 毛[け] です 。 だれ か が 、 ブラシ で 石段[いしだん] を 掃除[そうじ] して いる の です 。
 % 夜間[やかん] 点検[てんけん] | Night Inspection
-[xn2damoffice wide cut=fade] The dam office, late in the afternoon. Nagase is alone. She was looking for a stapler, and she's found something else.
-* clock 16:50
+[xn2damoffeve wide cut=fade] The dam office, and it's getting dark outside. Nagase is alone. She was looking for a stapler, and she's found something else.
+* clock 17:20
 * noise none
-mio 150 puzzled hold=openbook,r
+mio 150 puzzled hold=xn2logbook,both
 * sound page-turn
 [tabletop close] The inspection log. Every single night has the same entry, in the same neat handwriting: "Night inspection, once. Numata."
 + xn2damlog 170 108 170
 * mark log
 永瀬> 夜間[やかん] 点検[てんけん] 、 一回[いっかい] 。 沼田[ぬまた] 。 … 毎晩[まいばん] ？ | {夜間 Night} {点検 inspection}, {一回 once}. {沼田 Numata}. ...{毎晩 Every night}? | off
-永瀬> 昨日[きのう] も … 。 水[みず] が 、 ちょうど 戻[もど]った=戻る ころ だ 。 | {昨日 Yesterday}, {も too}... (It) {だ is} {ちょうど just} {ころ when} the {水 water} {戻った came back}. | off
+永瀬> 昨日[きのう] も … 。 水[みず] が 、 戻[もど]り=戻る はじめた=はじめる ころ だ 。 | {昨日 Yesterday}, {も too}... (It) {だ is} {ころ when} the {水 water} {はじめた began} {戻り to come back}. | off
 永瀬> そんな 決[き]まり=決まる 、 ない はず だ けど … 。 | {そんな That kind} of {決まり rule} {ない+はず+だ shouldn't exist}, {けど though}... | off
 * wait 1
-[xn2damoffice mid] Numata is standing right behind her, with a cup of tea. His left sleeve is rolled up.
+[xn2damoffeve mid] Numata is standing right behind her, with a cup of tea.
 mio 92 shock
-numata 248 plain hold=tea,r
+numata 232 plain down,hold hold=xn2yunomi,r
 沼田> … ホチキス なら 、 右[みぎ] の 引[ひ]き出[だ]し です 。 | ...{なら If} (you want) the {ホチキス stapler}, (it) {です is} in the {右+の right} {引き出し drawer}.
 永瀬> あ 、 ありがとう ございます 。 … 所長[しょちょう] 。 倉庫[そうこ] に は 、 何[なに] が あります=ある か 。 | {あ Ah}, {ありがとう+ございます thank you}. ...{所長 Director}. {何 What} {あります is} in the {倉庫 storeroom}?
 * wait .8
@@ -178,11 +191,11 @@ numata plain
 * mark unread
 ?> 沼田 | それ より 、 永瀬[ながせ]さん 。 お知[し]らせ は 、 もう 読[よ]んだ=読む の です か 。 | {それ+より More to the point}, {永瀬さん Nagase}. Have (you) {読んだ read out} the {お知らせ notice} {もう yet}? | 永瀬
 - right | 読[よ]もう=読む と は した=する ものの 、 言[い]い出[だ]せません=言い出す でした 。 | {ものの Although} (I) {した tried} {読もう to read} (it), (I) {言い出せません+でした couldn't bring} (it) {言い出せません up}.
-- near | 読[よ]もう=読む と した=する ばかり に 、 言[い]い出[だ]せません=言い出す でした 。 | {ばかり+に Just because} (I) {した tried} {読もう to read} (it), (I) {言い出せません+でした couldn't bring} (it) {言い出せません up}. | 読[よ]もう=読む と しなければ=する 、 言[い]えた=言う の です か 。 | (You) {言えた could have said} (it) {しなければ if (you) hadn't tried} {読もう to read} (it)?
+- near | 読[よ]もう=読む と した=する ばかり に 、 言[い]い出[だ]せません=言い出す でした 。 | {ばかり+に Just because} (I) {した tried} {読もう to read} (it), (I) {言い出せません+でした couldn't bring} (it) {言い出せません up}. | 読[よ]もう=読む と しなければ=する 、 言[い]えた=言う の です か 。 | (You) {言えた could have said} (it) {しなければ if not} (for) {読もう trying to read} (it)?
 - wrong | はい 。 みなさん 、 喜[よろこ]んで=喜ぶ いました=いる 。 | {はい Yes}. {みなさん Everybody} {喜んで+いました was pleased}. | … それ は 、 ない でしょう 。 | ...{それ That} {ない+でしょう can't be}.
 &= good | 言[い]い出[だ]せなかった 二人[ふたり] | Two People Who Couldn't Say It | 〜ものの admits both halves: I tried, and I failed. Numata knows that sentence. He's been saying it for forty years.
 ^ 「 〜 ものの 」 は 、 「 〜 けれど 、 思[おも]った よう に は ならなかった 」 と いう とき に 使[つか]います 。 「 〜 ばかり に 」 は 、 「 それ だけ が 理由[りゆう] で 、 悪[わる]い 結果[けっか] に なった 」 と いう 意味[いみ] です 。
-[xn2damoffice mid] Numata doesn't scold her. He turns to the window, and looks at the water.
+[xn2damoffeve mid] Numata doesn't scold her. He looks sad.
 mio 92 sad
 numata 248 sad
 * wait .8
@@ -190,30 +203,38 @@ numata 248 sad
 * wait 1
 &= oops | 喜[よろこ]ぶ 人[ひと] は いない=いる | Nobody Would Be Pleased | 〜ばかりに puts the blame on the trying. What she meant was 〜ものの: I did try, but.
 ^ 「 読[よ]もう と は した ものの 」 なら 、 「 がんばった けれど 、 できなかった 」 と いう 気持[きも]ち が 伝[つた]わります 。
-[xn2damoffice mid] Numata puts his cup down in front of Nagase instead of in front of himself.
+[xn2damoffeve mid] There's a cup of tea in front of Nagase. It was Numata's.
 mio 92 sweat
 numata 248 plain
++ xn2counterfront 110 210 130
++ xn2yunomi 150 150 130
 * sound clack
 * wait .8
-沼田> … 来週[らいしゅう] まで に 。 お茶[ちゃ] を 、 どうぞ 。 | ...{まで+に By} {来週 next week}. {どうぞ Please have} (some) {お茶 tea}.
+沼田> … お茶[ちゃ] を 、 どうぞ 。 | ...{どうぞ Please have} (some) {お茶 tea}.
 * wait .8
 &= always
+[xn2damoffeve mid] Numata is the director again.
+mio 92 plain
+numata 248 plain
+沼田> … お知[し]らせ は 、 来週[らいしゅう] まで に 。 | ...The {お知らせ notice}, {まで+に by} {来週 next week}.
+mio sad
+* wait 1
 % 倉庫[そうこ] の 中[なか] | Inside the Storeroom
-[xn2damofficenight wide cut=fade] Nearly midnight. Nagase has come back for her umbrella. The steel door of the storeroom is standing open.
+[xn2damofficenight wide cut=fade] Nearly midnight. Nagase has come back for her phone. The steel door of the storeroom is standing open.
 * clock 23:50
 * noise none
 mio 90 puzzled from=left by=walk
 * sound door
 永瀬> … 所長[しょちょう] ？ | ...{所長 Director}?
 * wait 1
-[xn2damnight wide] On top of the dam, somebody is standing at the railing. A thin cable runs from their hands down into the dark water.
+[xn2damnight wide] On top of the dam, somebody is standing at the railing. In their hand is a small screen, and a cable runs from it over the railing and down into the dark water.
 * noise wind
 numata 220 plain back=1
-+ xn2cable 250 104 40
++ xn2camcable 256 120 84
 mio 60 shock from=left by=walk
 * mark cable
 * wait 1.2
-沼田> … 石段[いしだん] は 、 終[お]わり 。 次[つぎ] は 、 お隣[となり] だ 。 | ...The {石段 steps} {だ are} {終わり done}. {次 Next} is {お隣 next door}.
+沼田> … 石段[いしだん] は 、 終[お]わり 。 次[つぎ] は 、 お隣[となり] だ 。 | ...The {石段 steps} (are) {終わり done}. {次 Next} {だ is} {お隣 next door}.
 * wait 1
 沼田> … ゆっくり 、 ゆっくり 。 そこ は 、 久田[ひさだ]さん の 台所[だいどころ] だ 。 | ...{ゆっくり Slowly}, {ゆっくり#2 slowly}. {そこ That} {だ is} {久田さん+の Hisada's} {台所 kitchen}.
 * wait 1
@@ -243,23 +264,23 @@ mio 92 shock
 sugimori 248 plain
 永瀬> だれ か が 、 直[なお]して=直す いる 、 と いう こと です か 。 水[みず] の 中[なか] で ？ | {です Is} (it) {こと that} {だれ+か somebody} {いる is} {直して repairing} (it)? {中 In} the {水 water}?
 リク> 魚[さかな] だ よ 。 | (It) {だ is} a {魚 fish}. | off
-[xn2lakenight wide] That night, deep under the water, a light.
+[xn2lakecloudy wide] That night, deep under the water, a light.
 + xn2glow 180 150 90
 永瀬> 光[ひか]って=光る いる … 。 | (It) {光って+いる is shining}... | off
 &= next | リク の 魚[さかな] | Riku's Fish
-[xn2hillvillage mid] Riku has put on boots, a helmet and a very large net.
+[xn2hillvillage mid] Riku has put on a helmet, and is holding a very large net.
 * noise none
-rikukun 92 proud hat=hardhat
+rikukun 92 proud hat=hardhat down,hold hold=xn2bignet,r
 mio 248 sweat
 リク> 今夜[こんや] 、 つかまえる 。 永瀬[ながせ]さん も 、 来[く]る よ ね ？ | (I) will {つかまえる catch} (it) {今夜 tonight}. {永瀬さん You} will {来る come}, {も too}, {ね right}?
 ? 沼田[ぬまた]さん の 「 月[つき] でしょう 」 が おかしい の は 、 なぜ です か 。 | 昨夜[ゆうべ] は 曇[くも]り=曇る で 、 月[つき] は 見[み]えなかった=見える から です 。 | 昨夜[ゆうべ] は 、 湖[みずうみ] に 水[みず] が なかった=ない から です 。 | 沼田[ぬまた]さん は 、 月[つき] を 見[み]た=見る こと が ない から です 。
 = moon | It was cloudy. So he offered her the moon on a cloudy day. He isn't used to lying. | What's odd about Numata's "It was probably the moon"?
 ^ 曇[くも]り の 夜[よる] に は 、 月[つき] は 湖[みずうみ] に 映[うつ]りません 。 沼田[ぬまた]さん は 、 本当[ほんとう] の こと を 言[い]いたく ない の です 。
-? 杉森[すぎもり]さん は 、 「 魚[さかな] だ と 思[おも]って=思う いた=いる ほう が 、 うまく いく=いい 」 と 言[い]って=言う 、 何[なに] を 伝[つた]えたかった=伝える の でしょう か 。 | 本当[ほんとう] の こと を 知[し]って=知る も 、 言[い]わない=言う ほう が いい と いう こと です 。 | 湖[みずうみ] で 、 魚[さかな] を たくさん 釣[つ]る ほう が いい と いう こと です 。 | リク に 、 もっと 勉強[べんきょう] させる=する ほう が いい と いう こと です 。
+? 杉森[すぎもり]さん は 、 「 魚[さかな] だ と 思[おも]って=思う いた=いる ほう が 、 うまく いく=いく 」 と 言[い]って=言う 、 何[なに] を 伝[つた]えたかった=伝える の でしょう か 。 | 本当[ほんとう] の こと を 知[し]って=知る も 、 言[い]わない=言う ほう が いい と いう こと です 。 | 杉森[すぎもり]さん も 、 魚[さかな] が 掃除[そうじ] した=する と 信[しん]じて=信じる いる と いう こと です 。 | リク に 、 もっと 勉強[べんきょう] させる=する ほう が いい と いう こと です 。
 = better | He's known for years. If nobody says who it is, then nobody has to stop. | What did Sugimori mean by saying that some things go better if you think it's a fish?
 ^ だれ が 掃除[そうじ] して いる か わかったら 、 その 人[ひと] は 続[つづ]けにくく なる かもしれません 。 だから 、 「 知[し]らない こと に して いる 」 の です 。
 ? 沼田[ぬまた]さん は 、 なぜ 機械[きかい] を ゆっくり 動[うご]かして=動かす いた=いる の です か 。 | 今[いま] は ない 家[いえ] の 壁[かべ] を 、 大切[たいせつ] に して=する いる から です 。 | 機械[きかい] が 古[ふる]くて=古い 、 速[はや]く=速い 動[うご]かない=動く から です 。 | 永瀬[ながせ]さん に 、 音[おと] を 聞[き]かれたくない=聞く から です 。
 = walls | There are no walls down there, and he steers around them anyway. He's the politest visitor the village has. | Why was Numata moving the machine so slowly?
 ^ 「 そこ は 、 久田[ひさだ]さん の 台所[だいどころ] だ 」 と 言[い]って 、 壁[かべ] の あった 所[ところ] を よけて いました 。 村[むら] の 人[ひと] たち と 、 同[おな]じ 気持[きも]ち な の です 。
-~ 〜ものの: although I did. 〜ばかりに: just because of that, with a bad result. おじゃまします when you come in, おじゃましました when you leave. And ことにしている is something a person has decided to act as if.
+~ 〜ものの: although I did. 〜ばかりに: just because of that, with a bad result. 参りました is for yourself, and いらっしゃいました is for somebody you respect. And 〜ことにしている: you've decided to act as if it's so (知らないことにしている), or you make it a rule.
 ^ 「 知[し]らない こと に して いる 」 は 、 本当[ほんとう] は 知[し]って いて も 、 「 知[し]らない 」 と 決[き]めて いる と いう 意味[いみ] です 。

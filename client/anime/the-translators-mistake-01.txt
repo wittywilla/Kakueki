@@ -98,7 +98,7 @@ ogawara sweat
 * sound rimshot
 * wait .6
 % 二[ふた]つ の 言葉[ことば] | Two Words
-[corridor wide cut=wipe] A corridor in the town hall, ten minutes later. Shirase is alone, flipping through a little blue notebook.
+[xn2hall wide cut=wipe] A corridor in the town hall, ten minutes later. Shirase is alone, flipping through a little blue notebook.
 shirase 150 sweat hold=xn2notebook,r
 * sound page-turn
 * wait .4
@@ -111,20 +111,20 @@ shirase 150 sweat hold=xn2notebook,r
 * mark words
 * sound record-scratch
 * wait 1.5
-[corridor close] All the color has gone out of Shirase's face.
+[xn2hall close] All the color has gone out of Shirase's face.
 shirase C shock
 白瀬> … 「 恥[はじ] 」 だ 。 「 あの 鐘[かね] は 、 あなた の 町[まち] の 恥[はじ] です 」 … 。 | ...(It) {だ is} "{恥 shame}." "{あの That} {鐘 bell} {です is} {あなた your} {町 town's} {恥#2 shame}"...
 * sound thump
 * wait .8
 白瀬> 訂正[ていせい] しなければ=する 。 通訳[つうやく] が 間違[まちが]えたら=間違える 、 すぐ に 訂正[ていせい] する 。 一番[いちばん] 最初[さいしょ] に 習[なら]う こと だ 。 | (I) {訂正+しなければ have to correct} (it). When an {通訳 interpreter} {間違えたら makes a mistake}, {訂正#2 a correction} comes {すぐ right away}. {一番+最初 The very first} {こと thing} to {習う learn}.
 * wait .5
-[corridor wide] Sawatari, the mayor's secretary, comes round the corner at great speed. He's smiling for what looks like the first time this year.
+[xn2hall wide] Sawatari, the mayor's secretary, comes round the corner at great speed. He's smiling for what looks like the first time this year.
 shirase 90 sweat hold=xn2notebook,r
 sawatari 250 happy from=right by=run
 沢渡> 白瀬[しらせ]さん ！ いや あ 、 助[たす]かりました ！ 正直[しょうじき] に 言[い]う と 、 今朝[けさ] まで 、 もう だめ だ と 思[おも]って=思う いた=いる ん です 。 | {白瀬さん Shirase}! {いや Oh}, {助かりました what a relief}! To be {正直 honest}, {まで until} {今朝 this morning} (I) {思って+いた thought} (it) {だ was} {もう already} {だめ hopeless}.
 白瀬> あの 、 沢渡[さわたり]さん 、 その こと な ん です が … 。 | {あの Um}, {沢渡さん Sawatari}, about {その+こと that}...
 沢渡> 町長[ちょうちょう] が 、 泣[な]いた=泣く ん です よ 。 二十年[にじゅうねん] お仕[つか]え して いて=いる 、 初[はじ]めて です 。 | The {町長 mayor} {泣いた cried}. In {二十年 twenty years} of {お仕え serving} (him), (it) {です#2 is} the {初めて first time}.
-[corridor mid] Sawatari stops. He tilts his head a very little, and goes on smiling.
+[xn2hall mid] Sawatari stops. He tilts his head a very little, and goes on smiling.
 shirase 92 sweat
 sawatari 248 plain
 沢渡> それ に して も … 。 | {それ+して+も Even so}...
@@ -135,7 +135,7 @@ sawatari 248 plain
 - wrong | そう です か ？ 優[やさ]しい お顔[かお]=顔 でした よ 。 | {です Is} {そう that so}? (It) {でした was} a {優しい kind} {お顔 face}. | 指[ゆび] を 、 こう … 鐘[かね] に 向[む]けて 、 です か 。 そう です か 。 優[やさ]しい … 。 | A {指 finger}, {こう like this}... {向けて pointing} at the {鐘 bell}? {です#2 Is} {そう that so}? {優しい Kind}...
 * wait .5
 * sound door-open
-[corridor wide] The mayor bursts in, and everything else has to wait.
+[xn2hall wide] The mayor bursts in, and everything else has to wait.
 shirase 60 shock
 sawatari 160 sweat
 ogawara 270 laugh from=right by=run
@@ -152,7 +152,7 @@ ogawara 270 laugh from=right by=run
 ?? 町長[ちょうちょう] は 、 なぜ 急[きゅう] に 、 こんな に 喜[よろこ]んで=喜ぶ いる の です か 。 | エルダさん が 「 家族[かぞく] だ 」 と 言[い]った=言う と 、 思[おも]い込[こ]んで=思い込む いる から です 。 | エルダさん が 、 鐘[かね] を 直[なお]す お金[かね] を くれた=くれる から です 。 | エルダさん が 、 怒[おこ]った=怒る こと を 謝[あやま]った=謝る から です 。
 = words | 思い込む is to be quite sure of something that isn't so. She said "shame". He heard "family", because that's what he was told. | Why is the mayor suddenly so happy?
 ^ 本当[ほんとう] は 、 エルダさん は 「 恥[はじ] 」 と 言[い]いました 。 でも 、 白瀬[しらせ]さん が 「 家族[かぞく] 」 と 訳[やく]した ので 、 町長[ちょうちょう] は それ を 信[しん]じて います 。
-[corridor wide] Further along the corridor there are old pictures on show. Elda has been standing in front of one of them for a long time. The other two look at her from a distance.
+[xn2hall wide] Further along the corridor there are old pictures on show. Elda has been standing in front of one of them for a long time. The other two look at her from a distance.
 elda 284 happy back=1
 sawatari 60 puzzled
 shirase 150 puzzled
@@ -164,7 +164,7 @@ shirase 150 puzzled
 * mark photo
 沢渡> いいえ 。 鐘[かね] と 、 近所[きんじょ] の 子[こ]ども です 。 説明[せつめい] も 、 日本語[にほんご] だけ です し 。 | {いいえ No}. (It) {です is} the {鐘 bell} and {近所 neighborhood} {子ども children}. {し And} the {説明 caption} {です#2 is} {だけ only} in {日本語 Japanese}, {も too}. | off
 * wait .5
-[corridor mid] Sawatari folds his arms. Shirase is too worried to think about old pictures.
+[xn2hall mid] Sawatari folds his arms. Shirase is too worried to think about old pictures.
 sawatari 92 puzzled cross
 shirase 248 sweat
 沢渡> … 読[よ]んで=読む いる よう に 、 見[み]える ん です が ねえ 。 | ...(It) {見える looks} {よう as if} (she) is {読んで+いる reading}, {が though}.
@@ -215,7 +215,7 @@ shirase 110 tired hold=papers,both
 * sound rimshot
 &= always
 % 廊下[ろうか] の 声[こえ] | A Voice in the Corridor
-[corridor wide cut=fade] The same evening, in an empty corridor of the town hall. Shirase is practicing an apology to the wall.
+[xn2hall wide cut=fade] The same evening, in an empty corridor of the town hall. Shirase is practicing an apology to the wall.
 * clock 19:40
 * noise none
 shirase 100 sad
@@ -224,7 +224,7 @@ shirase 100 sad
 * wait .8
 elda 260 plain from=right by=walk
 * wait .6
-[corridor mid] Elda has stopped just behind Shirase. She looks at the blue notebook in their hand.
+[xn2hall mid] Elda has stopped just behind Shirase. She looks at the blue notebook in their hand.
 shirase 92 shock hold=xn2notebook,l
 elda 248 plain
 * wait 1
@@ -232,11 +232,11 @@ elda 248 plain
 エルダ> 「 恥[はじ] 」 と 「 家族[かぞく] 」 。 … よく 、 間違[まちが]えられる=間違える ん です 。 その 二[ふた]つ は 。 | "{恥 Shame}" and "{家族 family}." ...(They) are {よく often} {間違えられる mixed up}. {その+二つ Those two}.
 * sound record-scratch
 * wait 1
-[corridor close] Shirase opens their mouth. Nothing comes out.
+[xn2hall close] Shirase opens their mouth. Nothing comes out.
 shirase C shock
 白瀬> … に 、 日本語[にほんご] … ！ ？ | ...{に J}-{日本語 Japanese}...?!
 エルダ> 祖母[そぼ] が 、 この 町[まち] の 生[う]まれ=生まれる な ん です 。 | (My) {祖母 grandmother} {です is} {生まれ a native} of {この this} {町 town}. | off
-[corridor mid] For the first time today, there's something like a smile at the corner of Elda's mouth.
+[xn2hall mid] For the first time today, there's something like a smile at the corner of Elda's mouth.
 shirase 92 sweat
 elda 248 smug
 白瀬> で 、 では 、 最初[さいしょ] から 、 全部[ぜんぶ] … ？ | {で S}-{では so}, {から from} the {最初 beginning}, {全部 everything}...?

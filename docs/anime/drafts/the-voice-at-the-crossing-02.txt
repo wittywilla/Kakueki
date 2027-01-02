@@ -38,6 +38,11 @@
 @ word きしむ | to creak
 @ word 自転車屋[じてんしゃや] | a bicycle shop
 @ word きしんで | creaking
+@ word ヒグラシ | the higurashi, an evening cicada
+@ word 一匹[いっぴき] | one (small animal)
+@ word 二十秒[にじゅうびょう] | twenty seconds
+@ word 日[ひ]にち | the date
+@ word おきます | (取っておきます) keep, for later
 [office close] Nagasawa, late at night, with closed eyes, listening to something very faint.
 * clock 21:40
 * noise cicadas
@@ -50,32 +55,32 @@ nagasawa shock
 長沢> 三匹[さんびき] いる ！ | There {いる are} {三匹 three}!
 * titles
 % 何[なに] か が 、 きしむ | Something Is Creaking
-[office wide] The railroad's office at night. Nagasawa plays the same two seconds again. The section chief would like to go home.
+[office wide] The railroad's office at night. Nagasawa plays the same piece again, all twenty seconds of it. The section chief would like to go home.
 * noise none
 * mark cicada
 + desk 210 168 90
 + laptop 210 148 60
 nagasawa 120 happy
 boss 290 tired
-長沢> 「 本日[ほんじつ] は 」 の 後[うし]ろ で 、 違[ちが]う セミ が 三匹[さんびき] 、 鳴[な]いて=鳴く います=いる 。 つまり 、 夏[なつ] の 夕方[ゆうがた] です 。 | {三匹 Three} {違う different} {セミ cicadas} {います are} {鳴いて singing} {後ろ+で behind} "{本日 today}". {つまり In other words}, (it) {です is} a {夏 summer} {夕方 evening}.
+長沢> 「 本日[ほんじつ] は 」 の 後[うし]ろ で 、 セミ が 三匹[さんびき] 、 鳴[な]いて=鳴く います=いる 。 一匹[いっぴき] は 、 ヒグラシ です 。 つまり 、 夏[なつ] の 夕方[ゆうがた] です 。 | {三匹 Three} {セミ cicadas} {います are} {鳴いて singing} {後ろ+で behind} "{本日 today}". {一匹 One} (of them) {です is} a {ヒグラシ higurashi}. {つまり In other words}, (it) {です#2 is} a {夏 summer} {夕方 evening}.
 課長> … 君[きみ] は 、 家[いえ] に 帰[かえ]った=帰る ほう が いい 。 | ...{君 You} {ほう+が+いい had better} {帰った go} {家 home}.
 * wait .5
-[tabletop close] The first piece of the sound, much larger. Far below the cicadas there's a small bump, and then another, and another, all the same distance apart.
+[tabletop close] The end of the first piece of sound, much larger. Far below the cicadas there's a small bump, and then another, and another, all the same distance apart.
 + xn2creakwave 170 104 182
 * mark creak
-長沢> それに 、 もう 一[ひと]つ 。 四秒[よんびょう] おき に 、 何[なに] か が きしんで いる ん です 。 | {それに And} {もう+一つ one more thing}. {おき+に Every} {四秒 four seconds}, {何+か something} {いる is} {きしんで creaking}. | off
+長沢> それに 、 もう 一[ひと]つ 。 「 本日[ほんじつ] は 」 の 後[あと] も 、 二十秒[にじゅうびょう] 、 録音[ろくおん] が 続[つづ]いて=続く います=いる 。 四秒[よんびょう] おき に 、 何[なに] か が きしんで=きしむ いる ん です 。 | {それに And} {もう+一つ one more thing}. The {録音 recording} {続いて+います goes on} for {二十秒 twenty seconds} {後 after} "{本日 today}", {も too}. {おき+に Every} {四秒 four seconds}, {何+か something} {いる is} {きしんで creaking}. | off
 * sound squeak
 * wait 1.2
 * sound squeak
 * wait .8
 [office mid] The section chief is on his way out. He stops and points at Nagasawa.
-nagasawa 92 plain
-boss 248 plain down,point
+nagasawa 248 plain
+boss 92 plain down,point
 * mark report
 ?> 課長 | 原因[げんいん] は まだ 、 わからない=わかる の か ね 。 報告[ほうこく] は 、 いつ だ 。 | Do (you) {まだ still} {わからない not know} the {原因 cause}? {いつ When} {だ is} the {報告 report}? | 長沢
 - right | わかり=わかる 次第[しだい] 、 ご報告[ほうこく] します=する 。 | (I) will {ご報告+します report} {次第 as soon as} (I) {わかり know}.
 - near | わかった=わかる とたん 、 ご報告[ほうこく] します=する 。 | {とたん The very instant} (I) {わかった know}, (I) will {ご報告+します report}. | 夜中[よなか] の 三時[さんじ] に 、 電話[でんわ] して=する くる なよ 。 | {なよ Don't} {電話+して+くる call} (me) at {三時 three} {夜中 in the middle of the night}.
-- wrong | わかり=わかる かねます=かねる 。 | (I) {わかり+かねます am unable to know}. | … わかる=わかる まで 、 調[しら]べ=調べる なさい 。 | ...{調べ+なさい Investigate} {まで until} (you) {わかる know}.
+- wrong | わかり=わかる かねます=かねる 。 | (I) {わかり+かねます couldn't say}. | … わかる=わかる まで 、 調[しら]べ=調べる なさい 。 | ...{調べ+なさい Investigate} {まで until} (you) {わかる know}.
 * wait .6
 boss sweat
 課長> … ところ で 、 そろそろ 、 布団[ふとん] を 干[ほ]したい=干す ん だ が 。 明日[あした] の 天気[てんき] は ？ | ...{ところ+で By the way}, (I) {干したい would like to air} (my) {布団 futon} {そろそろ soon}. {明日+の Tomorrow's} {天気 weather}?
@@ -89,7 +94,7 @@ akari 190 happy wear=summer
 nagasawa 280 plain
 * sound crossing
 * wait .8
-声> … 海[うみ] は 。 晴[は]れ=晴れる 。 風[かぜ] は 。 ありません=ある 。 | ...The {海 sea}. {晴れ Clear}. {風 Wind}. {ありません None}. | off
+声> … 海[うみ] は 。 晴[は]れ=晴れる 。 南[みなみ] の 風[かぜ] 。 弱[よわ]く=弱い 。 | ...The {海 sea}. {晴れ Clear}. {南+の South} {風 wind}. {弱く Light}. | off
 * wait .5
 akari shock
 * sound record-scratch
@@ -106,7 +111,7 @@ nagasawa happy
 長沢> … 駅[えき] なら 、 調[しら]べる 価値[かち] が あります=ある ね 。 | ...{なら If} (it) was a {駅 station}, (it) {あります is} {価値 worth} {調べる looking into}.
 * mark sea
 * wait .6
-[xn2bikeshop mid] Outside the bicycle shop. Nomura was whistling until a moment ago.
+[xn2bikeshop mid] In the bicycle shop. Nomura was whistling until a moment ago.
 nomura 248 happy
 nagasawa 60 plain
 akari 146 happy wear=summer
@@ -136,7 +141,7 @@ nomura plain
 akari 110 happy pose=sit wear=summer
 nagasawa 220 plain pose=sit
 長沢> 千佳[ちか]さん は 、 放送部[ほうそうぶ] でした=です ね 。 | {千佳さん Chika}, (you) {でした are} in the {放送部 broadcasting club}, {ね right}?
-千佳> はい ！ 今度[こんど] 、 昼[ひる] の 放送[ほうそう] で 、 あの 声[こえ] の 特集[とくしゅう] を する ん です 。 | {はい Yes}! {今度 Soon} (we)'ll {する do} a {特集 feature} on {あの that} {声 voice}, in the {昼+の lunchtime} {放送 broadcast}.
+千佳> はい ！ 今度[こんど] 、 昼[ひる] の 放送[ほうそう] で 、 あの 声[こえ] の 特集[とくしゅう] を する ん です 。 | {はい Yes}! {今度 Soon} (we) will {する do} a {特集 feature} on {あの that} {声 voice}, in the {昼+の lunchtime} {放送 broadcast}.
 長沢> それ は 、 千佳[ちか]さん が 読[よ]む ん です か 。 | Will {千佳さん you} {読む read} {それ that}?
 akari sweat
 千佳> いえ いえ ！ 私[わたし] は 、 機械[きかい] を 動[うご]かす 係[かかり] です 。 声[こえ] は … ちょっと 。 | {いえ No}, {いえ#2 no}! {私 I} {です am} the {係 one} who {動かす runs} the {機械 machines}. (My) {声 voice} is... {ちょっと well}.
@@ -149,7 +154,7 @@ akari happy
 [tabletop close] The map of the line: six stops, from Aoba to Matsugahama, by the sea. The second one is called Nagasawa.
 + xn2linemap 170 106 168
 * noise train-ride
-千佳> あ 、 「 長沢[ながさわ] 」 ！ 名前[なまえ] を 呼[よ]ばれた=呼ぶ の は 、 この 駅[えき] の おかげ です ね 。 | {あ Oh}, "{長沢 Nagasawa}"! {おかげ Thanks} to {この this} {駅 station}, (your) {名前 name} {呼ばれた was called}. | off
+千佳> あ 、 「 長沢[ながさわ] 」 ！ 名前[なまえ] を 呼[よ]んで=呼ぶ もらえた=もらう の は 、 この 駅[えき] の おかげ です ね 。 | {あ Oh}, "{長沢 Nagasawa}"! {おかげ Thanks} to {この this} {駅 station}, (your) {名前 name} {呼んで+もらえた got called}. | off
 * sound terminus
 * wait .8
 [xn2beachstop wide cut=wipe] Matsugahama. The sea, one platform, and nobody at all. A name board hangs from two chains. Chika is already running about.
@@ -169,7 +174,7 @@ akari sad
 * sound squeak
 nagasawa puzzled
 * wait .8
-[xn2beachstop mid] Nagasawa raises one finger, and looks at their watch.
+[xn2beachstop mid] Nagasawa holds out a hand for quiet, and counts.
 * noise waves
 nagasawa 92 plain down,point
 akari 248 puzzled wear=summer
@@ -180,7 +185,7 @@ akari shock
 長沢> 一[いち] 、 二[に] 、 三[さん] 、 四[し] 。 | {一 One}, {二 two}, {三 three}, {四 four}.
 * sound squeak
 * wait .8
-[xn2beachstop close] The name board, moving gently in the wind from the sea. One of its chains is rusty.
+[xn2beachstop close] The name board, between two wooden posts, moving gently in the wind from the sea. One of its chains is rusty.
 * noise waves
 + xn2stopsign 170 120 130
 * sound squeak
@@ -204,9 +209,9 @@ nagasawa 150 plain
 akari 248 sad down,hold hold=phone,r wear=summer
 nagasawa 92 plain
 * mark own
-?> 千佳 | うわ … 。 私[わたし] の 声[こえ] 、 変[へん] です よ ね 。 消[け]します=消す ね 。 | {うわ Ugh}... {私+の My} {声 voice} {です is} {変 weird}, {よ+ね isn't it}? (I)'ll {消します delete} (it). | 長沢
+?> 千佳 | うわ … 。 私[わたし] の 声[こえ] 、 変[へん] です よ ね 。 消[け]します=消す ね 。 | {うわ Ugh}... {私+の My} {声 voice} {です is} {変 weird}, {よ+ね isn't it}? (I) will {消します delete} (it). | 長沢
 - right | 変[へん] だ とは 思[おも]いません=思う 。 はっきり 聞[き]こえて=聞こえる 、 海[うみ] に 合[あ]う 声[こえ] です 。 | (I) {とは+思いません don't think} (it) {だ is} {変 weird}. (It) {です is} a {声 voice} that {聞こえて comes through} {はっきり clearly}, and {合う suits} the {海 sea}.
-- near | 変[へん] で ない=ある こと も ない=ある です が … 。 | {こと+も+ない It isn't} that (it) {で+ない isn't} {変 weird}, {が but}... | … つまり 、 変[へん] な ん です ね 。 | ...{つまり In other words}, (it) is {変 weird}.
+- near | 変[へん] じゃ ない=ある こと も ない=ある です が … 。 | {こと+も+ない It isn't} that (it) {じゃ+ない isn't} {変 weird}, {が but}... | … つまり 、 変[へん] な ん です ね 。 | ...{つまり In other words}, (it) is {変 weird}.
 - wrong | そう です ね 。 消[け]しましょう=消す 。 | {そう+です+ね Yes}. {消しましょう Let's delete} (it). | … です よ ね 。 はい 。 消[け]しました=消す 。 | ...{です+よ+ね Right}. {はい Yes}. (I) {消しました deleted} (it).
 &= good | 海[うみ] に 合[あ]う 声[こえ] | A Voice That Suits the Sea | 〜とは思いません says no firmly and kindly. Then Nagasawa gives a reason she can check for herself, and that's worth more than "it's fine".
 ^ 「 変[へん] だ とは 思[おも]いません 」 と はっきり 否定[ひてい] して 、 理由[りゆう] も 伝[つた]えて います 。 「 大丈夫[だいじょうぶ] 」 と だけ 言[い]う より 、 信[しん]じやすい です 。
@@ -214,11 +219,11 @@ nagasawa 92 plain
 akari 248 plain wear=summer
 nagasawa 92 happy
 * wait .8
-千佳> … じゃあ 、 一応[いちおう] 、 取[と]って=取る おきます=起きる 。 一応[いちおう] です よ ！ | ...{じゃあ Then} (I)'ll {取って+おきます keep} (it), {一応 just in case}. {一応#2 Just in case}, {よ mind you}!
+千佳> … じゃあ 、 一応[いちおう] 、 取[と]って=取る おきます=おく 。 一応[いちおう] です よ ！ | ...{じゃあ Then} (I) will {取って+おきます keep} (it), {一応 just in case}. {一応#2 Just in case}, {よ mind you}!
 akari happy
 * wait .6
 &= oops | 先[さき] に 、 私[わたし] が | Me First | ないこともない is two negatives, and people hear the "weird". 変だとは思いません is a clear no.
-^ 「 変[へん] で ない こと も ない 」 は 、 「 少[すこ]し 変[へん] だ 」 と 聞[き]こえます 。 はっきり 否定[ひてい] したい とき は 、 「 変[へん] だ とは 思[おも]いません 」 と 言[い]います 。
+^ 「 変[へん] じゃ ない こと も ない 」 は 、 「 少[すこ]し 変[へん] だ 」 と 聞[き]こえます 。 はっきり 否定[ひてい] したい とき は 、 「 変[へん] だ とは 思[おも]いません 」 と 言[い]います 。
 [xn2beachstop mid] Nagasawa is holding the phone now, as stiff as a board, and bright red.
 nagasawa 92 sweat down,hold hold=phone,r
 akari 248 puzzled wear=summer
@@ -230,11 +235,11 @@ akari happy
 * wait .8
 &= always
 % 写真[しゃしん] の 外[そと] の 人[ひと] | The Person Outside the Picture
-[xn2beachstop wide] Before the train comes. On the back of the name board, in a cracked frame, Chika has found an old photograph.
+[xn2beachstop wide] Before the train comes. Chika is beside the name board, pointing at something on the back of it.
 * clock 12:30
 * noise waves
 + xn2stopsign 64 132 66 back
-akari 150 shock down,point face=-1 wear=summer
+akari 150 shock point,down wear=summer
 nagasawa 250 plain
 千佳> 長沢[ながさわ]さん ！ こっち ！ 写真[しゃしん] が あります=ある ！ | {長沢さん Nagasawa}! {こっち Over here}! There {あります is} a {写真 photo}!
 [tabletop close] An old photograph: a woman laughing at a microphone. At the edge, somebody's arm holds a tape recorder. The rest of them isn't in the picture.
@@ -299,9 +304,9 @@ nagasawa C shock wear=blanket
 nomura 170 sweat down,hold hold=gift,r
 * wait .6
 野村> こ 、 これ は … 部品[ぶひん] だ 。 自転車[じてんしゃ] の 、 部品[ぶひん] ！ | {こ Th}-{これ this} {だ is}... a {部品 part}. A {自転車+の bicycle} {部品#2 part}!
-? 「 本日[ほんじつ] は 」 が 夏[なつ] の 夕方[ゆうがた] に 録音[ろくおん] された=する こと は 、 何[なに] から わかりました=わかる か 。 | 言葉[ことば] の 後[うし]ろ で 、 セミ が 三匹[さんびき] 鳴[な]いて=鳴く いた=いる こと です 。 | テープ に 、 日[ひ] に ち が 書[か]いて=書く あった こと です 。 | 波[なみ] の 音[おと] が 、 とても 静[しず]か だった=だ こと です 。
-= cicada | Three different cicadas at once. In Japan, that's an evening in August. | What showed that "today" had been recorded on a summer evening?
-^ セミ が 鳴[な]く の は 夏[なつ] です 。 種類[しゅるい] に よって 鳴[な]く 時間[じかん] が 違[ちが]い 、 三[さん]種類[しゅるい] の 声[こえ] が 重[かさ]なる の は 、 夕方[ゆうがた] です 。
+? 「 本日[ほんじつ] は 」 が 夏[なつ] の 夕方[ゆうがた] に 録音[ろくおん] された=する こと は 、 何[なに] から わかりました=わかる か 。 | 言葉[ことば] の 後[うし]ろ で 、 ヒグラシ が 鳴[な]いて=鳴く いた=いる こと から です 。 | テープ に 、 日[ひ]にち が 書[か]いて=書く あった=ある こと から です 。 | 波[なみ] の 音[おと] が 、 とても 静[しず]か だった=だ こと から です 。
+= cicada | One of the three is a higurashi, the cicada that people connect with summer evenings. | What showed that "today" had been recorded on a summer evening?
+^ ヒグラシ は 、 夏[なつ] の 朝早[あさはや]く や 夕方[ゆうがた] に よく 鳴[な]きます 。 だから 、 夕方[ゆうがた] だ と 考[かんが]えました 。
 ? 「 お二人様[ふたりさま] 、 ご乗車[じょうしゃ] ありがとう ございました 」 を 流[なが]した=流す の は 、 だれ だ と 考[かんが]えられます=考える か 。 | 行[い]き先[さき] を 聞[き]いて=聞く いた=いる 、 自転車屋[じてんしゃや] の 野村[のむら]さん です 。 | 布団[ふとん] を 干[ほ]したかった=干す 、 課長[かちょう] です 。 | 電車[でんしゃ] を 運転[うんてん] して いた=いる 人[ひと] です 。
 = two | They'd told one person where they were going, and he dropped something when he heard. | Who probably played the message for the "two passengers"?
 ^ 松ヶ浜[まつがはま] に 行[い]く こと は 、 野村[のむら]さん に しか 話[はな]して いません 。 野村[のむら]さん は 、 それ を 聞[き]いて とても 慌[あわ]てて いました 。

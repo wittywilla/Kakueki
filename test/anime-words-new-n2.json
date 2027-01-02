@@ -359,12 +359,13 @@
     "photo": "xn2oldphoto",
     "children": "xn2oldphoto",
     "apron": "apron",
-    "wall": "corridor",
+    "wall": "corridor xn2hall xn2hallnight",
     "door": "corridor",
     "Shirase": "shirase",
     "Elda": "elda",
     "Ōgawara": "ōgawara",
-    "Sawatari": "sawatari"
+    "Sawatari": "sawatari",
+    "corridor": "xn2hall xn2hallnight"
   },
   "the-editor-and-the-liar": {
     "books": "xn2editroom xn2bookpile xn2bookpile xn2memoir",
@@ -414,11 +415,11 @@
     "glass": "xn2schoolhall"
   },
   "minutes-of-the-meeting": {
-    "chairs": "xn2minutes7 xn2minutes6 xn2minutes6night",
-    "chair": "xn2minutes7 xn2minutes6 xn2minutes6night",
-    "chart": "xn2minutes7 xn2minutes6 xn2minutes6night",
+    "chairs": "xn2minutes7 xn2minutes6 xn2minutes6night xn2minutes8",
+    "chair": "xn2minutes7 xn2minutes6 xn2minutes6night xn2minutes8",
+    "chart": "xn2minutes7 xn2minutes6 xn2minutes6night xn2minutes8",
     "wall chart": "xn2minutes7",
-    "wall": "xn2minutes7 xn2minutes6 xn2minutes6night",
+    "wall": "xn2minutes7 xn2minutes6 xn2minutes6night xn2minutes8",
     "motto": "xn2minutes6 xn2minutes6night xn2minutes7",
     "table": "xn2minutes7",
     "pen": "pen",

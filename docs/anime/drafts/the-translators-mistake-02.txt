@@ -45,8 +45,11 @@
 @ word 一言[ひとこと]も | not a single word
 @ word 何年[なんねん]ぶり | for the first time in how many years
 @ word 炭[すみ] | charcoal
+@ word 席順[せきじゅん] | a seating plan
+@ word 入[い]れ直[なお]して | make (tea) again
+@ word 虫[むし] | a bug, an insect
 [xn2reception wide] The reception room, with the two flags. The mayor and Sawatari are both wearing aprons. Only one of them is enjoying it.
-* clock 7:55
+* clock 8:55
 * noise none
 ogawara 76 laugh wear=apron
 sawatari 180 tired wear=apron
@@ -55,14 +58,14 @@ shirase 284 sweat
 白瀬> 私[わたし] は 、 通訳[つうやく] です が … 。 | {が But} {私 I} {です am} the {通訳 interpreter}...
 大河原> では 、 通訳[つうやく] の できる=する 孫[まご] だ ！ | {では Then} (you) {だ are} a {孫 grandchild} who {できる can} {通訳 interpret}!
 * wait .5
-[tabletop close] The seating plan, in beautiful handwriting. Father: the mayor. Mother: a question mark. Daughter: Elda. Uncle: Sawatari. Grandchild: Shirase.
+[tabletop close] The seating plan, in slanting blue handwriting with a long curl at the end. Father: the mayor. Mother: a question mark. Daughter: Elda. Uncle: Sawatari. Grandchild: Shirase.
 + xn2seatplan 170 106 166
 * mark plan
 沢渡> … お母[かあ]さん 役[やく] は 、 昨夜[ゆうべ] 、 最後[さいご] まで 決[き]まりません=決まる でした 。 | ...The {お母さん+役 mother} {決まりません+でした wasn't decided} {昨夜 last night}, {最後+まで even by the end}. | off
 * titles
 % 訳[やく]さなくて=訳す いい | Don't Translate That
 [xn2reception wide cut=wipe] Elda comes in. She looks at the aprons, and says one short sentence in her own language.
-* clock 8:00
+* clock 9:00
 * noise none
 ogawara 76 happy wear=apron
 sawatari 156 plain wear=apron
@@ -82,6 +85,7 @@ elda C smug
 白瀬> … 楽[たの]しんで=楽しむ いらっしゃる 。 絶対[ぜったい] に 、 楽[たの]しんで=楽しむ いらっしゃる 。 | ...(She) is {楽しんで+いらっしゃる enjoying} (it). (She) is {絶対+に definitely} {楽しんで+いらっしゃる#2 enjoying} (it). | think
 * wait .8
 [tabletop close] Breakfast. In the middle of the table lies a fish that's as black as a shoe. It's still smoking.
++ xn2cloth 170 100 100 back
 + xn2burntfish 170 108 140
 * sound fry
 大河原> … 沢渡[さわたり]くん 。 少[すこ]し 、 焦[こ]げた=焦げる かな 。 | ...{沢渡くん Sawatari}. {かな I wonder if} (it) {焦げた burned} {少し a little}. | off
@@ -97,8 +101,8 @@ shirase 248 sweat
 * wait .6
 ogawara puzzled
 大河原> … エルダさん が 、 魚[さかな] を 見[み]て=見る いる 。 焦[こ]げた=焦げる こと が 、 ばれた=ばれる かな 。 | ...{エルダさん Elda} is {見て+いる looking} at the {魚 fish}. {かな I wonder if} (she) {ばれた found out} (that it) {焦げた burned}.
-沢渡> 炭[すみ] だ と 思[おも]って=思う いただく ほう が 、 安全[あんぜん] です 。 | (It) {ほう+が+安全+です would be safer} (if she) {思って+いただく thinks} (it)'s {炭 charcoal}. | off
-白瀬> … 目[め] が 、 あります=ある から 。 | ...{から Because} (she) {あります has} {目 eyes}.
+白瀬> … 見[み]れば=見る 、 わかる と 思[おも]います=思う 。 | ...(I) {思います think} (she) will {わかる know} {見れば if (she) looks}.
+沢渡> 炭[すみ] だ と 思[おも]って=思う いただく ほう が 、 安全[あんぜん] です 。 | (It) {ほう+が+安全+です would be safer} (if she) {思って+いただく thinks} (it) is {炭 charcoal}. | off
 * wait .8
 [xn2reception close] Elda puts a piece of the fish in her mouth. She chews for a long time. Then she says something, slowly and clearly.
 elda C tired
@@ -115,6 +119,7 @@ shirase 248 sweat
 * wait .8
 % コロコロ | Korokoro
 [tabletop close] A bowl of soup, with small white dumplings bobbing in it.
++ xn2cloth 170 100 100 back
 + xn2dumplingsoup 170 116 140
 * sound steam
 大河原> では 、 汁[しる] を どうぞ 。 この 町[まち] で しか 、 作[つく]らない=作る 汁[しる] です 。 | {では Then} {どうぞ please have} the {汁 soup}. (It) {です is} a {汁#2 soup} that (people) {しか+作らない make only} in {この this} {町 town}. | off
@@ -152,8 +157,8 @@ shirase 92 sweat
 sawatari 248 plain wear=apron
 * mark how
 ?> 沢渡 | エルダさん は 、 どうして それ を 、 ご存[ぞん]じ な ん でしょう 。 | {どうして How} does {エルダさん Elda} {ご存じ know} {それ that}, {でしょう I wonder}? | 白瀬
-- right | 私[わたし] から は 、 お答[こた]え しかねます=しかねる 。 | (It's something) {私 I} {お答え+しかねます am not able to answer}.
-- near | 私[わたし] から は 、 お答[こた]え しかねません=しかねる 。 | (It's something) {私 I} {お答え+しかねません could well answer}. | ほう 。 答[こた]えて=答える しまいそう な ん です ね 。 | {ほう Oh}? (You) {しまいそう might end up} {答えて answering}, {ね right}?
+- right | 私[わたし] から は 、 お答[こた]え しかねます=しかねる 。 | {私 I} {お答え+しかねます am afraid (I) can't answer} (that).
+- near | 私[わたし] から は 、 お答[こた]え しかねません=しかねる 。 | {私 I} {お答え+しかねません might well answer} (that). | ほう 。 答[こた]えて=答える しまいそう な ん です ね 。 | {ほう Oh}? (You) {しまいそう might end up} {答えて answering}, {ね right}?
 - wrong | 偶然[ぐうぜん] でしょう 。 | (It's) {でしょう probably} a {偶然 coincidence}. | 偶然[ぐうぜん] 、 です か 。 便利[べんり] な 言葉[ことば] です ね 。 | A {偶然 coincidence}? (It) {です#2 is} a {便利+な convenient} {言葉 word}, {ね isn't it}?
 &= good | お答[こた]え しかねます | I'm Not Able to Answer | 〜かねます refuses very politely, and it's honest: there is an answer, and it isn't Shirase's to give.
 ^ 「 お答[こた]え しかねます 」 は 、 「 答[こた]える こと が できません 」 の 丁寧[ていねい] な 言[い]い方[かた] です 。 「 しかねません 」 は 、 反対[はんたい] に 、 「 する かもしれません 」 と いう 意味[いみ] に なります 。
@@ -166,7 +171,7 @@ sawatari 248 smug wear=apron
 * wait .6
 &= oops | 便利[べんり] な 言葉[ことば] | A Convenient Word | しかねません means "might well do it". And 偶然 is what people say when they've run out of explanations.
 ^ 「 〜 かねない 」 は 、 悪[わる]い こと が 起[お]こる かもしれない とき に 使[つか]います 。 丁寧[ていねい] に 断[ことわ]りたい とき は 、 「 〜 かねます 」 が 正[ただ]しい 言[い]い方[かた] です 。
-[xn2reception close] Shirase has a dumpling in each cheek, so as not to have to say anything else.
+[xn2reception close] Shirase has nothing else to say, and a good deal to sweat about.
 shirase C sweat
 * wait .8
 白瀬> … 今日[きょう] は 、 一言[ひとこと]も 、 間違[まちが]えたくない=間違える … 。 | ...(I) {間違えたくない don't want to get} {一言も a single word} {間違えたくない wrong} {今日 today}... | think
@@ -174,7 +179,7 @@ shirase C sweat
 &= always
 % 髪[かみ] に 、 虫[むし] が | There's a Bug in Your Hair
 [xn2reception wide] The mayor has run off to fetch a camera. The other three are drinking tea. It's very quiet.
-* clock 8:40
+* clock 9:50
 * noise none
 sawatari 80 plain wear=apron
 shirase 180 tired pose=sit
@@ -186,7 +191,7 @@ elda 270 plain pose=sit
 elda shock up,down
 * sound whoosh
 * wait 1.5
-[xn2reception close] Elda's hand is in her hair. Nobody has translated anything.
+[xn2reception close] Elda's hand has flown up to her hair. Nobody has translated anything.
 elda C shock up,down
 * mark bug
 * sound record-scratch
@@ -199,7 +204,7 @@ shirase 248 shock
 白瀬> … いました=いる か 、 虫[むし] は 。 | ...{いました+か Was there} a {虫 bug}?
 沢渡> いいえ 。 … でも 、 よく わかりました=わかる 。 | {いいえ No}. ...{でも But} (I) {わかりました understood} {よく very well}.
 * wait 1
-沢渡> … お茶[ちゃ] を 、 入[い]れて=入れる まいります=まいる 。 | ...(I) {まいります will go} and {入れて make} (some) {お茶 tea}.
+沢渡> … お茶[ちゃ] を 、 入[い]れ直[なお]して=入れ直す まいります=まいる 。 | ...(I) {まいります will go} and {入れ直して make fresh} {お茶 tea}.
 sawatari offL by=walk
 * wait 1
 [xn2reception wide] The mayor is back, with a camera. He notices nothing whatsoever.
@@ -213,57 +218,58 @@ ogawara sweat
 * mark avoid
 * sound camera-shutter
 * wait 1.5
-% 同[おな]じ 字[じ] | The Same Handwriting
-[corridor mid cut=fade] The corridor, later. There's nobody else there. Elda is speaking Japanese again, very quietly.
-* clock 11:30
+% 一枚[いちまい] の 葉書[はがき] | One Postcard
+[xn2hall mid cut=fade] The corridor, later. There's nobody else there. Elda is speaking Japanese again, very quietly.
+* clock 10:20
 * noise none
 shirase 92 plain
 elda 248 sad
 白瀬> … コロコロ は 、 おばあ様[さま] の 言葉[ことば] です か 。 | ...{です Is} {コロコロ korokoro} (your) {おばあ様+の grandmother's} {言葉 word}?
-エルダ> ええ 。 冬[ふゆ] に なる と 、 作[つく]って=作る くれました=くれる 。 … 二十年[にじゅうねん]ぶり です 。 | {ええ Yes}. {と When} (it) {なる became} {冬 winter}, (she) {作って+くれました made} (it for me). ...(It) {です is} {二十年ぶり the first time in twenty years}.
+エルダ> ええ 。 冬[ふゆ] に なる と 、 作[つく]って=作る くれました=くれる 。 … 二十年[にじゅうねん]ぶり です 。 | {ええ Yes}. {冬+に+なる+と Every winter} (she) {作って+くれました made} (it for me). ...(It) {です is} {二十年ぶり the first time in twenty years}.
 * mark winter
-白瀬> … 沢渡[さわたり]さん に は 、 もう 、 気[き]づかれました=気づく 。 | ...{沢渡さん Sawatari} has {もう already} {気づかれました noticed}.
+白瀬> … 沢渡[さわたり]さん に は 、 もう 、 気[き]づかれて=気づく しまいました=しまう 。 | ...{沢渡さん Sawatari} {気づかれて+しまいました has found (us) out} {もう already}.
 elda happy
-エルダ> ええ 。 あの 虫[むし] は 、 上手[じょうず] でした=です ね 。 | {ええ Yes}. {あの That} {虫 bug} {でした was} {上手 skillful}, {ね wasn't it}?
+エルダ> ええ 。 虫[むし] と は 、 考[かんが]えました=考える ね 。 | {ええ Yes}. {虫 A bug}: (that) {考えました was clever}, {ね wasn't it}?
 白瀬> 町長[ちょうちょう] に は … 。 | The {町長 mayor}...
 エルダ> あの 方[かた] は 、 あと 百年[ひゃくねん] 、 大丈夫[だいじょうぶ] です 。 | {あの+方 He} {です will be} {大丈夫 fine} for {あと another} {百年 hundred years}.
 * sound rimshot
 * wait 1
 elda plain
 エルダ> 祖母[そぼ] に は 、 毎年[まいとし] 、 この 町[まち] から 、 葉書[はがき] が 届[とど]いて=届く いました=いる 。 | {葉書 Postcards} {届いて+いました used to come} to (my) {祖母 grandmother} {毎年 every year}, {から from} {この this} {町 town}.
-[tabletop close] One of the postcards: the bell under its little roof. "How are you? The bell here is well, too. From your family."
+[tabletop close] One of the postcards: the bell under its little roof, and slanting blue handwriting with a long curl at the end. "How are you? The bell here is well, too. From your family."
 + xn2bellcard 170 106 166
-エルダ> 「 家族[かぞく] より 」 。 … ですから 、 あなた の 間違[まちが]い は 、 少[すこ]し 、 正[ただ]しかった=正しい ん です 。 | "{より From} (your) {家族 family}". ...{ですから So} {あなた+の your} {間違い mistake} {正しかった was} {少し a little} {正しかった right}. | off
+エルダ> 「 家族[かぞく] より 」 。 … ですから 、 白瀬[しらせ]さん の 間違[まちが]い は 、 少[すこ]し 、 正[ただ]しかった=正しい ん です 。 | "{より From} (your) {家族 family}". ...{ですから So} {白瀬さん+の your} {間違い mistake} {正しかった was} {少し a little} {正しかった right}. | off
 * mark card
 * wait 1.5
-[corridor mid] Shirase bends closer to the card. Then they take the seating plan out of their pocket.
+[xn2hall mid] Shirase bends closer to the card. Then they take the seating plan out of their pocket.
 shirase 92 puzzled hold=paper,r
 elda 248 puzzled
 白瀬> … エルダさん 。 この 字[じ] 、 今朝[けさ] 、 見[み]ました=見る 。 | ...{エルダさん Elda}. (I) {見ました saw} {この this} {字 handwriting} {今朝 this morning}.
 * wait 1
 elda shock
-エルダ> … 席[せき] を 書[か]いた=書く の は 、 だれ です か 。 | ...{だれ Who} {です is} the one who {書いた wrote} the {席 seating}?
+エルダ> … 席順[せきじゅん] を 書[か]いた=書く の は 、 だれ です か 。 | ...{だれ Who} {です is} the one who {書いた wrote} the {席順 seating plan}?
 * sound heartbeat
 * wait 1
-[corridor wide] At the far end of the corridor, Sawatari comes around the corner with a pot of tea. He sees the card. He stops.
+[xn2hall wide] At the far end of the corridor, Sawatari comes around the corner with a tray of tea. He sees the card. He stops.
 elda 120 shock
 shirase 50 shock
 sawatari 290 shock hold=xn2teatray,both
 * sound clack
 * wait 2
 &= before
-[xn2reception close] Shirase, in the middle, with the mayor in tears on one side.
+[xn2reception close] Shirase, in the middle, with their eyes wide open.
 * noise none
 shirase C shock
 白瀬> か 、 「 家族[かぞく] 」 です ！ 「 あの 鐘[かね] は 、 家族[かぞく] です 」 と 、 おっしゃって=おっしゃる います=いる ！ | (It) {です is} "{家族 f-family}"! (She) {おっしゃって+います says}, "{あの That} {鐘 bell} {です#2 is} {家族#2 family}"!
-[corridor mid] The corridor, that evening.
+[xn2hall mid] The corridor, that evening.
 shirase 92 shock hold=xn2notebook,l
 elda 248 plain
 エルダ> 「 恥[はじ] 」 と 「 家族[かぞく] 」 。 … よく 、 間違[まちが]えられる=間違える ん です 。 その 二[ふた]つ は 。 | "{恥 Shame}" {と and} "{家族 family}". ...{その Those} {二つ two} {間違えられる are} {よく often} {間違えられる mixed up}.
 &= next | 四十年[よんじゅうねん] の 葉書[はがき] | Forty Years of Postcards
 [xn2reception mid] The mayor is standing in front of a big cupboard, with his arms spread wide, so that nobody can open it.
++ xn2cupboard 170 112 112 back
 * noise none
-ogawara 92 sweat
+ogawara 92 sweat up,up
 sawatari 248 plain
 沢渡> 町長[ちょうちょう] 。 葉書[はがき] を 、 お見[み]せ しましょう=する 。 | {町長 Mayor}. {しましょう Let's} {お見せ show} (her) the {葉書 postcards}.
 大河原> わ 、 私[わたし] は 、 何[なに]も 隠[かく]して=隠す いない=いる ぞ ！ | {私 I} {何も+隠して+いない am not hiding anything}!

@@ -37,8 +37,11 @@
 @ word ころ | the time when
 @ word どっと | all at once, in a rush
 @ word なくなって | disappearing
-@ word お帰[かえ]り | going home (polite)
 @ word 九分[きゅうふん] | nine minutes
+@ word 届[とど]け | (届けに) to deliver
+@ word 寝不足[ねぶそく] | too little sleep
+@ word 忘[わす]れ物[もの] | something left behind
+@ word 一度[いちど]も | not even once
 [xn2lateoffice close] Kinoshita, very pale in the moonlight, looks at something round and red. He looks at it for a long time.
 * clock 22:00
 * noise none
@@ -47,12 +50,12 @@ kinoshita C puzzled down,hold hold=tomato,r
 木下> … 私[わたし] が 、 トマト を ？ | ...{私 I}... {トマト tomatoes}?
 * titles
 % もう 一人[ひとり] の 私[わたし] | The Other Me
-[xn2lateoffice mid cut=fade] The dark office. Asahina is holding out a tomato. Kinoshita has both hands behind his back, as if it were a bill.
+[xn2lateoffice mid cut=fade] The dark office. Asahina is holding out a tomato. Kinoshita looks at it as if it were a bill.
 * noise none
 asahina 92 happy down,hold hold=tomato,r
 kinoshita 248 puzzled
 + xn2wisps 248 60 110 back
-朝比奈> 二駅[ふたえき] 先[さき] に 、 畑[はたけ] が ある そう です 。 毎朝[まいあさ] 、 五時[ごじ] に 起[お]きて=起きる いる と か 。 | {ある There is} a {畑 vegetable plot} {二駅 two stations} {先 along}, {そう+です apparently}. (He) {起きて gets up} at {五時 five} {毎朝 every morning}, {と+か or so they say}.
+朝比奈> 七十歳[ななじゅっさい] で 、 二駅[ふたえき] 先[さき] に 、 畑[はたけ] を 持[も]って=持つ いる そう です 。 毎朝[まいあさ] 、 五時[ごじ] に 起[お]きて=起きる いる と か 。 | (He) is {七十歳 seventy} and {持って+いる has} a {畑 vegetable plot} {二駅 two stations} {先 along}, {そう+です apparently}. (He) {起きて+いる gets up} at {五時 five} {毎朝 every morning}, {と+か or so they say}.
 木下> 五時[ごじ] ！ ？ … 何[なに] の 締[し]め切[き]り です か 。 | {五時 Five}?! ...{何+の What} {締め切り deadline} {です is} (it)?
 朝比奈> トマト です 。 | (It) {です is} {トマト tomatoes}.
 * wait .6
@@ -76,7 +79,7 @@ asahina happy
 木下> 「 まず 、 」 の 後[あと] に 、 何[なに] を 書[か]く つもり だった=だ の か 。 | {何 What} (I) {つもり+だった was going} to {書く write} {後 after} "{まず First of all}". | off
 * mark favor
 * wait .8
-[xn2lateoffice mid] Typing. Kinoshita has gone back to work. Asahina looks at the clock on the wall, and then at him.
+[xn2lateofficeten mid] Typing. Kinoshita has gone back to work. Asahina looks at the clock on the wall, and then at him.
 asahina 92 puzzled
 kinoshita 248 plain
 + xn2wisps 248 60 110 back
@@ -102,8 +105,8 @@ minoru 248 happy hat=sun
 minoru puzzled
 * mark polite
 ?> 実 | それ で 、 今日[きょう] は 、 どんな ご用[よう] です か 。 | {それ+で So}, {どんな what} {ご用 business} {です is} (it) {今日 today}? | 朝比奈
-- right | 木下[きのした]さん が 昔[むかし] お書[か]き に なった=なる 、 報告書[ほうこくしょ] の こと で 、 伺[うかが]いました=伺う 。 | (I) {伺いました have come} {こと+で about} a {報告書 report} that {木下さん you} {お書き+なった wrote} {昔 long ago}.
-- near | 木下[きのした]さん が 昔[むかし] お書[か]き した=する 、 報告書[ほうこくしょ] の こと で 、 伺[うかが]いました=伺う 。 | (I) {伺いました have come} {こと+で about} a {報告書 report} that {木下さん you} {お書き+した humbly wrote for me} {昔 long ago}. | あれ ？ 私[わたし] 、 あなた の ため に 書[か]いた=書く ん です か 。 | {あれ Huh}? Did {私 I} {書いた write} (it) {ため+に for} {あなた you}?
+- right | 木下[きのした]さん が 昔[むかし] お書[か]き に なった=なる 報告書[ほうこくしょ] の こと で 、 伺[うかが]いました=伺う 。 | (I) {伺いました have come} {こと+で about} a {報告書 report} that {木下さん you} {お書き+なった wrote} {昔 long ago}.
+- near | 木下[きのした]さん が 昔[むかし] お書[か]き した=する 報告書[ほうこくしょ] の こと で 、 伺[うかが]いました=伺う 。 | (I) {伺いました have come} {こと+で about} a {報告書 report} that {木下さん you} {お書き+した humbly wrote for me} {昔 long ago}. | あれ ？ 私[わたし] 、 あなた の ため に 書[か]いた=書く ん です か 。 | {あれ Huh}? Did {私 I} {書いた write} (it) {ため+に for} {あなた you}?
 - wrong | 木下[きのした]さん に 、 頼[たの]まれて=頼む 来[き]ました=来る 。 | {木下さん Kinoshita} {頼まれて asked} (me) and (I) {来ました came}. | 木下[きのした] は 、 私[わたし] です が 。 | {私 I} {です am} {木下 Kinoshita}, {が though}.
 * wait .6
 [xn2tomatoplot mid] Minoru has taken off the worried look. He holds out a basket of tomatoes, warm from the sun.
@@ -115,6 +118,7 @@ asahina laugh
 * wait .6
 % 十時[じゅうじ] の 疲[つか]れ=疲れる | Tired at Ten
 [xn2tomatoplot wide] The two of them sit in the shade at the edge of the plot, on a bench, with the basket between them.
++ xn2shadetree 170 92 100 back
 * clock 11:00
 * noise cicadas
 + bench 170 170 120 back
@@ -132,7 +136,7 @@ minoru puzzled
 実> 報告書[ほうこくしょ] の 、 締[し]め切[き]り の 日[ひ] だ 。 … それ が ね 、 覚[おぼ]えて=覚える いない=いる ん です よ 。 | (It) {だ was} the {日 day} the {報告書 report} was {締め切り due}. ...{それ+が+ね The thing is}, (I) {覚えて+いない don't remember}.
 実> 最後[さいご] の 一行[いちぎょう] で 、 手[て] が 止[と]まって=止まる … 。 気[き]が ついたら=つく 、 家[いえ] で 、 靴[くつ] を 脱[ぬ]いで=脱ぐ いた=いる 。 | (My) {手 hand} {止まって stopped} at the {最後 last} {一行 line}... {気が+ついたら The next thing I knew}, (I) {いた was} at {家 home}, {脱いで taking off} (my) {靴 shoes}.
 * wait 1
-[xn2tomatoplot close] Minoru rubs his shoulder, and laughs at himself.
+[xn2tomatoplot close] Minoru laughs at himself, a little embarrassed.
 minoru C sweat hat=sun
 実> それ 以来[いらい] 、 毎晩[まいばん] 十時[じゅうじ] に なる と 、 急[きゅう] に 、 どっと 疲[つか]れる ん です 。 何[なに]も して いない=いる のに 。 | {以来 Since} {それ then}, {毎晩 every night} {なる+と when it gets} to {十時 ten}, (I) {急+に suddenly} {疲れる get tired}, {どっと all at once}. {のに Even though} (I) {何も+して+いない haven't done anything}.
 [xn2tomatoplot close] Asahina has stopped with a tomato halfway to her mouth.
@@ -142,7 +146,7 @@ asahina C shock wear=summer down,hold hold=tomato,r
 朝比奈> … 十時[じゅうじ] ？ | ...{十時 Ten}? | think
 実> 医者[いしゃ] は 、 どこ も 悪[わる]くない=悪い と 言[い]う し ね 。 もう 、 四十年[よんじゅうねん] 近[ちか]く だ 。 | And the {医者 doctor} {言う says} {どこ+も+悪くない nothing is wrong}. (It) {だ is} {近く nearly} {四十年 forty years} {もう now}. | off
 * wait .8
-?? 実[みのる]さん が 毎晩[まいばん] 十時[じゅうじ] に 疲[つか]れる の は 、 なぜ だ と 考[かんが]えられます=考える か 。 | 会社[かいしゃ] に 残[のこ]った=残る 自分[じぶん] が 、 十時[じゅうじ] に 仕事[しごと] を 始[はじ]める から です 。 | 毎朝[まいあさ] 五時[ごじ] に 、 走[はし]って=走る いる から です 。 | トマト を 、 食[た]べすぎて=食べる いる から です 。
+?? 実[みのる]さん が 毎晩[まいばん] 十時[じゅうじ] に 疲[つか]れる の は 、 なぜ だ と 考[かんが]えられます=考える か 。 | 会社[かいしゃ] に 残[のこ]った=残る 自分[じぶん] が 、 十時[じゅうじ] に 仕事[しごと] を 始[はじ]める から です 。 | 毎朝[まいあさ] 五時[ごじ] に 起[お]きて=起きる 、 寝不足[ねぶそく] だ から です 。 | トマト を 、 食[た]べすぎて=食べる いる から です 。
 = ten | Two stations away, at ten o'clock, he sits down to work. That would tire anybody. | Why is Minoru probably tired at ten every night?
 ^ 会社[かいしゃ] の 木下[きのした]さん は 、 毎晩[まいばん] 十時[じゅうじ] に 仕事[しごと] を 始[はじ]めます 。 実[みのる]さん が 疲[つか]れる 時間[じかん] と 、 同[おな]じ です 。
 [xn2tomatoplot mid] Minoru looks at Asahina from under his straw hat. He's noticed something.
@@ -155,7 +159,8 @@ minoru 248 puzzled hat=sun
 - wrong | 大丈夫[だいじょうぶ] です ！ 何[なに] か 、 運[はこ]びましょう=運ぶ か 。 | (I) {です am} {大丈夫 fine}! {運びましょう+か Shall I carry} {何+か something}? | おお 、 頼[たの]もしい 。 では 、 あれ を 全部[ぜんぶ] 。 | {おお Oh}, {頼もしい what a help}. {では Then} {あれ those}, {全部 all} of them.
 &= good | 日陰[ひかげ] の 一時間[いちじかん] | An Hour in the Shade | 実は opens the door to the truth, and 休ませてもらってもいいですか asks for what you need. It's the same Asahina who said 大丈夫です in episode 1.
 ^ 「 実[じつ] は 」 は 、 本当[ほんとう] の こと を 話[はな]し始[はじ]める とき に 使[つか]います 。 「 休[やす]ませて もらって も いい です か 」 は 、 自分[じぶん] が 休[やす]む 許可[きょか] を 、 丁寧[ていねい] に 求[もと]める 言[い]い方[かた] です 。
-[xn2tomatoplot wide] Asahina is asleep on the bench, with the straw hat over her eyes. Minoru waters the plants on tiptoe.
+[xn2tomatoplot wide] Asahina is asleep on the bench, with the straw hat over her eyes. Minoru stands by, and doesn't wake her.
++ xn2shadetree 170 92 100 back
 * noise cicadas
 + bench 110 170 110 back
 asahina 110 sleepy pose=sit wear=summer hat=sun
@@ -184,7 +189,7 @@ asahina 92 plain wear=summer
 minoru 248 puzzled hat=sun down,hold hold=tomato,r
 実> 「 まず 、 」 の 後[あと] 、 ね 。 … さあ 。 でも 、 どうして あなた が 、 あの 報告書[ほうこくしょ] を ？ | {後 After} "{まず First of all}"... {さあ I wonder}. {でも But} {どうして why} do {あなた you} have {あの that} {報告書 report}?
 asahina puzzled
-実> 机[つくえ] に 置[お]いた=置く まま 、 次[つぎ] の 日[ひ] に は 、 なくなって=なくなる いた=いる ん です 。 だれ も 、 何[なに]も 言[い]わなかった=言う 。 | (I) {置いた left} (it) on (my) {机 desk}, and the {次 next} {日 day} (it) {なくなって+いた was gone}. {だれ+も+言わなかった Nobody said} {何も anything}.
+実> 机[つくえ] に 置[お]いて=置く 帰[かえ]った=帰る はず な の に 、 次[つぎ] の 日[ひ] に は 、 なくなって=なくなる いた=いる ん です 。 だれ も 、 何[なに]も 言[い]わなかった=言う 。 | (I) {はず must} have {置いて left} (it) on (my) {机 desk} when (I) {帰った went home}, {な+の+に but} the {次 next} {日 day} (it) {なくなって+いた was gone}. {だれ+も+言わなかった Nobody said} {何も anything}.
 * mark gone
 * wait 1
 朝比奈> … 判子[はんこ] が 、 三[みっ]つ も 押[お]して=押す あった=ある のに ？ | ...{のに Even though} {三つ three} {判子 seals} had been {押して+あった put} (on it)? | think
@@ -194,17 +199,16 @@ minoru happy
 asahina happy
 朝比奈> … はい 。 一人[ひとり] 、 います=いる 。 | ...{はい Yes}. There {います is} {一人 one person}.
 * wait 1
-[xn2lateoffice wide cut=fade] Monday night. The dark office again. Asahina has her bag over her arm already. Kinoshita is standing at his old word processor, ready to begin.
+[xn2lateofficeten wide cut=fade] Monday night. The dark office again. Asahina has come in with her bag over her arm. Kinoshita is standing at his old word processor, ready to begin.
 * clock 21:58
 * noise none
+kinoshita 292 plain
 + desk 236 170 76
 + xn2wapuro 236 163 64
-kinoshita 292 plain
-+ xn2mist 292 184 84
 asahina 90 plain hold=bag,l
-木下> おや 、 もう お帰[かえ]り です か 。 | {おや Oh}, are (you) {お帰り going home} {もう already}?
+木下> おや 、 忘[わす]れ物[もの] です か 。 | {おや Oh}, did (you) {忘れ物 forget something}?
 asahina proud
-朝比奈> はい 。 今日[きょう] は 、 課長[かちょう] に 、 先[さき] に 「 お先[さき] に 」 と 言[い]いました=言う 。 | {はい Yes}. {今日 Today} (I) {言いました said} "{お先+に I'm off}" to the {課長 section chief} {先+に first}.
+朝比奈> いいえ 。 今日[きょう] は 、 課長[かちょう] より 先[さき] に 帰[かえ]りました=帰る 。 これ を 届[とど]け=届ける に 、 戻[もど]った=戻る だけ です 。 | {いいえ No}. {今日 Today} (I) {帰りました went home} {先+に ahead} {より of} the {課長 section chief}. (I) {戻った came back} {だけ only} {届け+に to deliver} {これ this}.
 kinoshita shock
 木下> 課長[かちょう] より 、 先[さき] に ！ ？ | {先+に Ahead} {より of} the {課長 section chief}?!
 asahina plain
@@ -215,7 +219,7 @@ kinoshita shock
 木下> 休[やす]む ！ ？ 締[し]め切[き]り 前[まえ] に ！ ？ | {休む Rest}?! {前+に Before} a {締め切り deadline}?!
 * sound rimshot
 * wait .5
-[xn2lateoffice mid] Asahina holds up one finger, and then the tomato.
+[xn2lateofficeten mid] Asahina holds out the tomato.
 asahina 92 happy down,hold hold=tomato,r
 kinoshita 248 sweat
 + xn2wisps 248 60 110 back
@@ -227,24 +231,24 @@ kinoshita plain
 木下> では … 十分[じゅっぷん] だけ 。 九分[きゅうふん] でも 、 かまいません 。 | {では Then}... {だけ just} {十分 ten minutes}. {九分 Nine}, {でも+かまいません would be fine, too}.
 朝比奈> 十分[じゅっぷん] です 。 | (It) {です is} {十分 ten}.
 * wait 1
-[xn2lateoffice wide] Kinoshita has stepped away from the machine. The two little lights stop moving. It's ten o'clock, and for once nobody is typing.
+[xn2lateofficeten wide] Kinoshita has stepped away from the machine. The two little lights stop moving. It's ten o'clock, and for once nobody is typing.
 * clock 22:00
++ xn2mist 170 184 84
 + desk 236 170 76
 + xn2wapuro 236 163 64
 kinoshita 170 plain
-+ xn2mist 170 184 84
 asahina 70 happy
 * mark rest
 * sound clock-strike
 * wait 1.5
-[nightroom mid cut=fade] Two stations away, at the same moment. Minoru, in pajamas, puts a hand to his shoulder, and waits. Nothing happens.
+[nightroom mid cut=fade] Two stations away, at the same moment. Minoru, in pajamas, is waiting for something. Nothing happens.
 * clock 22:00
 * noise crickets
 minoru 170 puzzled wear=pajamas
 * wait 1.5
 実> … おや 。 | ...{おや Oh}?
 minoru happy
-実> 今日[きょう] は 、 疲[つか]れない=疲れる な 。 | {今日 Today} (I)'m {疲れない not tired}.
+実> 今日[きょう] は 、 疲[つか]れない=疲れる な 。 | {今日 Today} (I) am {疲れない not tired}.
 * sound wind-chime
 * wait 1.5
 [xn2lateoffice mid] Kinoshita looks up at the ceiling, as if somebody had taken a heavy bag off his shoulders.
@@ -273,18 +277,18 @@ asahina 80 shock
 sakaki 240 happy hat=cap hold=xn2tomatoes,both
 榊> 木下[きのした]さん ？ 元気[げんき] だ よ 。 今朝[けさ] も 、 この トマト を くれた=くれる 。 | {木下さん Kinoshita}? (He) {だ is} {元気 fine}. (He) {くれた gave} (me) {この these} {トマト tomatoes} {今朝 this morning}.
 &= next | ファックス | The Fax
-[xn2lateoffice mid] Kinoshita has a long strip of paper in his hands, and his hair is standing on end.
-kinoshita 170 shock hold=paper,both
+[xn2lateoffice mid] Kinoshita has a long strip of paper in his hands, and his eyes are very wide.
+kinoshita 170 shock hold=xn2faxstrip,both
 + xn2wisps 170 56 110 back
 木下> 朝比奈[あさひな]さん ！ 本物[ほんもの] の 、 ファックス です ！ | {朝比奈さん Asahina}! (It) {です is} a {本物+の real} {ファックス fax}!
 ? 木下[きのした]さん が 朝比奈[あさひな]さん に 頼[たの]んだ=頼む こと は 、 何[なん] です か 。 | 報告書[ほうこくしょ] の 続[つづ]き を 、 もう 一人[ひとり] の 自分[じぶん] に 聞[き]く こと です 。 | 報告書[ほうこくしょ] を 、 代[か]わり に 書[か]く こと です 。 | 榊[さかき]さん に 、 トマト の お礼[れい] を 言[い]う こと です 。
 = favor | He can't remember what came after "First of all". So he asks himself, by messenger. | What did Kinoshita ask Asahina to do?
 ^ 「 聞[き]いて きて いただけません か 」 は 、 「 行[い]って 、 聞[き]いて 、 帰[かえ]って きて ほしい 」 と いう 丁寧[ていねい] な お願[ねが]い です 。
-? 実[みのる]さん の 話[はなし] で 、 おかしい=おかしい の は どこ です か 。 | だれ も 読[よ]んだ=読む と 言[い]わない=言う 報告書[ほうこくしょ] に 、 判子[はんこ] が ある こと です 。 | 報告書[ほうこくしょ] を 、 家[いえ] に 持[も]って=持つ 帰[かえ]った=帰る こと です 。 | 報告書[ほうこくしょ] を 、 一度[いちど] も 書[か]かなかった=書く こと です 。
+? 実[みのる]さん の 話[はなし] を 聞[き]いて=聞く 、 朝比奈[あさひな]さん は 何[なに] を おかしい と 思[おも]いました=思う か 。 | だれ も 何[なに]も 言[い]わなかった=言う のに 、 判子[はんこ] が 押[お]して=押す あった=ある こと です 。 | 報告書[ほうこくしょ] を 、 家[いえ] に 持[も]って=持つ 帰[かえ]った=帰る こと です 。 | 報告書[ほうこくしょ] を 、 一度[いちど]も 書[か]かなかった=書く こと です 。
 = gone | It vanished from his desk, nobody said a word about it, and yet three bosses had put their seals on it. | What's strange about Minoru's story?
 ^ 報告書[ほうこくしょ] は 次[つぎ] の 日[ひ] に なくなり 、 だれ も 何[なに]も 言[い]いません でした 。 それなのに 、 判子[はんこ] が 三[みっ]つ 押[お]して あります 。
 ? この 日[ひ] の 十時[じゅうじ] に 、 実[みのる]さん が 疲[つか]れなかった=疲れる の は 、 なぜ です か 。 | 会社[かいしゃ] の 木下[きのした]さん が 、 休[やす]んで=休む いた=いる から です 。 | 昼[ひる] に 、 長[なが]く=長い 寝[ね]て=寝る いた=いる から です 。 | 医者[いしゃ] に 、 薬[くすり] を もらった=もらう から です 。
 = rest | One of them took a break, and the other one felt it. | Why wasn't Minoru tired at ten that night?
 ^ いつも は 十時[じゅうじ] に 仕事[しごと] を 始[はじ]めます が 、 この 日[ひ] は 休[やす]みました 。 それ で 、 実[みのる]さん も 疲[つか]れません でした 。
-~ 〜以来 is "ever since". 〜まま leaves something just as it was. お書きになった raises the other person, and お書きした lowers you, so mixing them up changes who did the writing. And 実は is how the truth gets started.
-^ 「 お 〜 に なる 」 は 相手[あいて] の こと に 、 「 お 〜 する 」 は 自分[じぶん] の こと に 使[つか]います 。 「 〜 まま 」 は 、 「 その 状態[じょうたい] を 変[か]えない で 」 と いう 意味[いみ] です 。
+~ 〜以来 is "ever since". 〜はず is what ought to have been so. お書きになった raises the other person, and お書きした lowers you, so mixing them up changes who did the writing. And 実は is how the truth gets started.
+^ 「 お 〜 に なる 」 は 相手[あいて] の こと に 、 「 お 〜 する 」 は 自分[じぶん] の こと に 使[つか]います 。 「 〜 はず な の に 」 は 、 思[おも]って いた こと と 、 本当[ほんとう] の こと が 違[ちが]う とき に 使[つか]います 。

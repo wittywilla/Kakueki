@@ -7,6 +7,7 @@
 @ person ayase hair=lowbun,black skin=2 looks=feminine glasses=square top=shirt,teal legs=pants,charcoal shoes=black
 @ person mayama hair=thinning,gray skin=3 looks=masculine beard=moustache top=cardigan,beige,white legs=pants,brown shoes=brown
 @ person emoto hair=spiky,brown skin=3 looks=either top=blazer,orange,white legs=pants,navy shoes=white
+@ person youngmayama hair=side,black skin=3 looks=masculine top=shirt,sky legs=pants,navy shoes=white
 @ cast 綾瀬 ayase P Ayase
 @ cast 真山 mayama K Mayama
 @ cast 江本 emoto A Emoto
@@ -33,19 +34,32 @@
 @ word 初[はじ]め | the beginning
 @ word 八十万部[はちじゅうまんぶ] | 800,000 copies
 @ word 一度[いちど]も | not even once
-@ word 二回目[にかいめ] | the second time
 @ word 三通[さんつう] | three letters
 @ word 探偵[たんてい] | a detective
 @ word おきながら | (売っておきながら) although one has done it (with blame)
-[xn2editroom mid] Ayase and Emoto stand on either side of a white envelope. Neither of them wants to be the one to pick it up.
-* clock 15:30
+@ word 旬[しゅん] | the season when a food is at its best
+@ word 社長[しゃちょう] | the company president
+@ word 言[い]わないで | (言わないでください) please don't tell
+@ word いらない | don't need
+@ word 言[い]われました | was told
+@ word 二通目[につうめ] | the second (letter)
+@ word 封筒[ふうとう] | an envelope
+@ word 聞[き]かれる | be asked
+@ word かもしれない | might
+[xn2editroom mid] Ayase and Emoto, side by side. Emoto is sweating.
+* clock 16:40
 * noise office
 ayase 92 plain
 emoto 248 sweat
 江本> いたずら です よ 、 いたずら ！ いたずら に 決[き]まって=決まる います=いる ！ | (It) {です is} an {いたずら prank}, an {いたずら#2 prank}! (It's) {に+決まって+います bound to be} an {いたずら#3 prank}!
 * wait .6
+[tabletop close] The front of the envelope. The stamp is perfectly straight.
++ xn2letterfront 170 106 166
 綾瀬> … いたずら を する 人[ひと] は 、 切手[きって] を 、 こんな に まっすぐ 貼[は]りません=貼る 。 | ...{人 People} who {する play} {いたずら pranks} {貼りません don't stick} (on) {切手 stamps} {こんな+に this} {まっすぐ straight}.
 * mark stamp
+[xn2editroom mid] Emoto stares.
+ayase 92 plain
+emoto 248 puzzled
 emoto shock
 * titles
 % 雪[ゆき] か 、 雨[あめ] か | Snow or Rain
@@ -58,8 +72,8 @@ emoto shock
 江本> 去年[きょねん] は 、 「 猫[ねこ] の 探偵[たんてい] は 、 うち の 猫[ねこ] です 」 と いう の が 、 三通[さんつう] 。 | {去年 Last year}, {三通 three letters} {と+いう+の saying} "The {猫+の cat} {探偵 detective} {です is} {うち+の our} {猫#2 cat}." | off
 江本> 名前[なまえ] だけ なら 、 だれ でも 書[か]けます=書く よ 。 | {だれ+でも Anybody} {書けます can write} {なら if} (it's) {だけ just} a {名前 name}. | off
 * wait .6
-[xn2editroom mid] Ayase has the book open at one page. There's a slip of paper in it.
-ayase 92 puzzled hold=xn2memoir,r
+[xn2editroom mid] Ayase is holding the book. Emoto has begun to sweat.
+ayase 92 puzzled down,hold hold=xn2memoir,r
 emoto 248 sweat
 綾瀬> では 、 この 「 雪[ゆき] 」 は ？ 本[ほん] に は 、 「 雨[あめ] 」 と 書[か]いて=書く あります=ある 。 | {では Then} (what about) {この this} "{雪 snow}"? In the {本 book}, "{雨 rain}" {書いて+あります is written}.
 emoto puzzled
@@ -73,15 +87,15 @@ ayase tired
 綾瀬> … 私[わたし] です 。 | ...{私 Me}.
 * mark check
 江本> … 何[なに] を 、 確認[かくにん] した=する ん です か 。 | ...{何 What} did (you) {確認+した check}?
-綾瀬> 駅[えき] の 名前[なまえ] 。 魚[さかな] の 季節[きせつ] 。 灯台[とうだい] の 高[たか]さ 。 | The {駅+の station's} {名前 name}. The {季節 season} for the {魚 fish}. The {高さ height} of the {灯台 lighthouse}.
+綾瀬> 駅[えき] の 名前[なまえ] 。 魚[さかな] の 旬[しゅん] 。 灯台[とうだい] の 高[たか]さ 。 | The {駅+の station's} {名前 name}. The {旬 season} for the {魚 fish}. The {高さ height} of the {灯台 lighthouse}.
 * wait 1
-[xn2editroom close] Ayase doesn't look at Emoto. She's looking at the book.
+[xn2editroom close] Ayase, close up. She isn't angry with Emoto.
 ayase C sad
 綾瀬> 灯[ひ] の 油[あぶら] の 値段[ねだん] まで 、 調[しら]べた=調べる の に 。 … 「 だれ の 話[はなし] です か 」 と は 、 聞[き]かなかった=聞く 。 | (I) {調べた checked} {まで even} the {値段 price} of {灯+の lamp} {油 oil}, {の+に and yet}... (I) {聞かなかった never asked} "{だれ+の Whose} {話 story} {です is} (it)?"
 * sound clock-tick
 * wait 1.2
 % 二百[にひゃく]八十[はちじゅう] ページ 目[め] | Page Two Hundred and Eighty
-[xn2editroomnight wide cut=fade] Nearly midnight. Emoto is still there, reading, with red eyes.
+[xn2editroomnight wide cut=fade] Nearly midnight. Emoto is still there with the book, in tears.
 * clock 23:30
 * noise none
 emoto 110 cry hold=xn2memoir,r
@@ -92,24 +106,26 @@ ayase plain
 綾瀬> … 二百[にひゃく]八十[はちじゅう] ページ です ね 。 | ...(You're) {です on} {ページ page} {二百八十 two hundred and eighty}, {ね right}?
 * mark read
 * wait .8
-[xn2editroomnight mid] Emoto blows their nose, and looks at the cover with the yellow band as if they'd never seen it before.
+[xn2editroomnight mid] Emoto has stopped crying, and is holding the book.
 ayase 92 plain
-emoto 248 sad hold=xn2memoir,r
+emoto 248 sad hold,down hold=xn2memoir,l
 江本> 私[わたし] 、 八十万部[はちじゅうまんぶ] 売[う]って=売る おきながら=おく 、 一度[いちど]も 、 読[よ]んで=読む いません=いる でした 。 | {私 I} {売って+おきながら sold} {八十万部 eight hundred thousand copies}, (and) (I) {一度も never once} {読んで+いません+でした read} (it).
-綾瀬> 知[し]って=知る います=いる 。 | (I) {知って+います know}.
-emoto shock
-江本> 知[し]って=知る いた=いる ん です か ！ | (You) {知って+いた knew}?!
+綾瀬> 今[いま] まで 、 読[よ]んで=読む いなかった=いる ん です か ！ | (You) {読んで+いなかった hadn't read} (it) {今+まで until now}?!
+ayase shock
+emoto sweat
+江本> … 社長[しゃちょう] に は 、 言[い]わないで=言う ください=くださる 。 | ...{言わないで+ください Please don't tell} the {社長 company president}.
 * sound rimshot
 * wait .6
 emoto puzzled
-江本> … あの 、 綾瀬[あやせ]さん 。 この 、 最初[さいしょ] の ページ な ん です けど 。 | ...{あの Um}, {綾瀬さん Ayase}. (It) {です is} {この this} {最初+の first} {ページ page}, {けど but}...
+ayase plain
+江本> … あの 、 綾瀬[あやせ]さん 。 この 、 最初[さいしょ] の ページ な ん です けど 。 | ...{あの Um}, {綾瀬さん Ayase}. (About) {この this} {最初+の first} {ページ page}...
 [tabletop close] The very first page of the book. There are just two characters on it, and a lot of white.
 + xn2hamae 170 108 166
 * mark hamae
 江本> 「 浜[はま] へ 」 って 、 ここ 、 どこ の 浜[はま] です か 。 | "{へ To} (the) {浜 beach}". {ここ Here}, {どこ+の+浜 which beach} {です is} (it)? | off
 * wait 1.2
-[xn2editroomnight mid] Ayase takes the white envelope out of her folder. She lays it next to the page, and doesn't breathe.
-ayase 92 shock hold=letter,l
+[xn2editroomnight mid] Ayase has the white envelope in her hand. She doesn't breathe.
+ayase 92 shock down,hold hold=letter,r
 emoto 248 puzzled hold=xn2memoir,r
 綾瀬> … 場所[ばしょ] じゃ 、 ない 。 | ...(It) {じゃ+ない isn't} a {場所 place}.
 * sound heartbeat
@@ -122,7 +138,7 @@ emoto shock
 = hamae | It isn't a place. It's a person. The name had been there on the first page the whole time. | What does 浜へ probably really mean?
 ^ 「 浜[はま] 」 は 「 海[うみ] の 浜[はま] 」 と いう 意味[いみ] です が 、 名字[みょうじ] で も あります 。 手紙[てがみ] を 書[か]いた 人[ひと] は 、 浜[はま] ともし さん です 。
 % 答[こた]えない=答える 質問[しつもん] | The Question He Won't Answer
-[cafe wide cut=wipe] The quiet café, the next morning. Mayama has a slice of cake. Ayase has the letter.
+[cafe wide cut=wipe] The quiet café, the next morning. Mayama has a slice of cake. Ayase is sitting across from him.
 * clock 10:00
 * noise cafe
 + table 170 170 90
@@ -135,22 +151,27 @@ ayase 262 plain pose=sit
 真山> ええ 。 | {ええ Yes}.
 綾瀬> 「 浜[はま] へ 」 は 、 浜[はま]さん の こと です か 。 | {です Is} "{浜+へ To Hama}" {こと about} {浜さん+の Hama}?
 真山> ええ 。 やっと 、 聞[き]いて=聞く くださいました=くださる ね 。 | {ええ Yes}. (You) {やっと finally} {聞いて+くださいました asked}.
-綾瀬> … なぜ 、 言[い]って=言う くださらなかった=くださる ん です か 。 | ...{なぜ Why} {言って+くださらなかった didn't (you) say so}?
-真山> 聞[き]かれません=聞く でした から 。 | {から Because} (I) {聞かれません+でした wasn't asked}.
+真山> 「 『 さん 』 は いらない=いる 」 と 、 言[い]われました=言う から 。 | {から Because} (I) {言われました was told}, "(You) {いらない don't need} the {さん 'san'}".
 * wait .8
-[cafe mid] Ayase slides the white letter across the table. Mayama puts down his fork very slowly.
-mayama 92 shock hold=letter,l
+[cafe mid] Mayama has the white letter in his hand. He's stopped smiling.
+mayama 92 shock down,hold hold=letter,r
 ayase 248 plain
-綾瀬> 昨日[きのう] 、 ご本人[ほんにん] から 、 届[とど]きました=届く 。 | (It) {届きました came} {昨日 yesterday}, {から from} {ご本人 (Hama) herself}.
+綾瀬> 昨日[きのう] 、 ご本人[ほんにん] から 、 届[とど]きました=届く 。 | (It) {届きました came} {昨日 yesterday}, {から from} {ご本人 herself}.
 * wait 1
 * mark angry
-?> 真山 | … 怒[おこ]って=怒る いました=いる か 。 浜[はま]さん は 。 | ...{怒って+いました+か Was} {浜さん Hama} {怒って angry}? | 綾瀬
+?> 真山 | … 怒[おこ]って=怒る いました=いる か 。 浜[はま]さん は 。 | ...{いました+か Was} {浜さん Hama} {怒って angry}? | 綾瀬
 - right | 怒[おこ]って=怒る いる わけ で は ない と 、 書[か]いて=書く ありました=ある 。 | (It) {書いて+ありました said} that (it) {で+は+ない isn't} {わけ that} (she) {いる is} {怒って angry}.
-- near | 怒[おこ]って=怒る いない=いる と は 限[かぎ]らない と 、 書[か]いて=書く ありました=ある 。 | (It) {書いて+ありました said} that (she) {と+は+限らない isn't necessarily} {いない not} {怒って angry}. | … それ は … 、 怒[おこ]って=怒る いる ん です ね 。 | ...{それ That}... (means she) {いる is} {怒って angry}, {ね doesn't it}?
+- near | 怒[おこ]って=怒る いない=いる と は 限[かぎ]らない と 、 書[か]いて=書く ありました=ある 。 | (It) {書いて+ありました said} that (she) {と+は+限らない isn't necessarily} {いない not} {怒って angry}. | … それ は … 、 怒[おこ]って=怒る いる かもしれない 、 と いう こと です ね 。 | ...{それ That}... {と+いう+こと means} (she) {かもしれない might} {いる be} {怒って angry}, {ね doesn't it}?
 - wrong | はい 。 とても 。 | {はい Yes}. {とても Very}. | … そう です か 。 … 当[あ]たり前[まえ] です ね 。 | ...{そう+です+か I see}. ...(It) {です#2 is} {当たり前 only natural}.
 * wait .6
 mayama sad
 * wait .8
+[cafe mid missed=1] Mayama is very quiet. Ayase has gone red.
+mayama 92 sad
+ayase 248 sweat
+綾瀬> … すみません 。 「 怒[おこ]って=怒る いる わけ で は ない 」 と 、 書[か]いて=書く ありました=ある 。 | ...{すみません Sorry}. (It) {書いて+ありました said}, "(It) {で+は+ない isn't} {わけ that} (I) {いる am} {怒って angry}".
+mayama plain
+* wait .6
 [cafe mid] Ayase puts her finger on the last line of the letter.
 mayama 92 sad
 ayase 248 puzzled
@@ -166,27 +187,30 @@ mayama C sad
 * wait 1.5
 [cafe wide] There's one thing left on the table besides the cake: a sheet of writing paper. It's for the reply.
 + table 170 170 90
++ cake 110 158 34
++ xn2sheetflat 204 162 90
 mayama 80 sad pose=sit
 ayase 262 plain pose=sit hold=pen,l
 * mark reply
 ?> 真山 | … 返事[へんじ] に は 、 何[なん] と 書[か]く ん です か 。 | ...{何+と What} will (you) {書く write} in the {返事 reply}? | 綾瀬
-- right | 「 お話[はなし] を 、 伺[うかが]わせて=伺う いただけない=いただく でしょう か 」 。 | "{いただけない+でしょう+か Would} (you) {伺わせて let (us) hear} (your) {お話 story}?"
+- right | 「 お話[はなし] を 、 伺[うかが]わせて=伺う いただけない=いただく でしょう か 」 。 | "{いただけない+でしょう+か Could} (we) {伺わせて hear} (your) {お話 story}?"
 - near | 「 お話[はなし] を 、 聞[き]いて=聞く いただけない=いただく でしょう か 」 。 | "{いただけない+でしょう+か Would} (you) {聞いて listen} to (our) {お話 story}?" | … 浜[はま]さん が 、 聞[き]く ほう に なります=なる ね 。 | ...{浜さん Hama} {なります becomes} the one who {聞く listens}, {ね then}.
 - wrong | 「 感想[かんそう] を 、 ありがとう ございました 」 。 | "{ありがとう+ございました Thank you} for (your) {感想 comments}". | … 感想[かんそう] じゃ 、 ありません 。 | ...(It) {じゃ+ありません isn't} {感想 comments}.
 &= good | 聞[き]かせて=聞く ください | Please Let Us Listen | 伺わせて makes us the ones who listen. This time, somebody finally asks.
 ^ 「 伺[うかが]わせて いただけない でしょう か 」 は 、 「 私[わたし] が 聞[き]いて も いい です か 」 と いう 意味[いみ] です 。 「 聞[き]いて いただけない でしょう か 」 だ と 、 相手[あいて] が 聞[き]く こと に なります 。
-[cafe mid] Mayama reads the line twice. Then he gives her back her pen, which he's been sitting on the whole time.
+[cafe mid] Mayama thinks about the line. Then, slowly, he smiles.
 mayama 92 happy
 ayase 248 plain
 * wait .6
-真山> … いい 手紙[てがみ] です 。 浜[はま]さん は 、 聞[き]かれる=聞く の を 、 待[ま]つ 人[ひと] です から 。 | ...(It) {です is} a {いい good} {手紙 letter}. {から Because} {浜さん Hama} {です#2 is} a {人 person} who {待つ waits} {聞かれる+の to be asked}.
+真山> … いい 手紙[てがみ] です 。 浜[はま]さん は 、 聞[き]かれる=聞く まで 、 待[ま]つ 人[ひと] です から 。 | ...(It) {です is} a {いい good} {手紙 letter}. {から Because} {浜さん Hama} {です#2 is} a {人 person} who {待つ waits} {まで until} (she) {聞かれる is asked}.
 * sound sparkle
 * wait .8
-&= oops | 聞[き]く の は 、 だれ ？ | Who's Listening? | いただけない asks the other person to do something. 聞いて asks her to listen, and she's the one with the story.
+&= oops | 聞[き]く の は 、 だれ ？ | Who's Listening? | 聞いていただけない asks her to do the listening, and she's the one with the story. 伺わせていただけない asks her to let us listen.
 ^ 「 お話[はなし] を 伺[うかが]わせて いただけない でしょう か 」 なら 、 話[はな]す の は 浜[はま]さん 、 聞[き]く の は 綾瀬[あやせ]さん たち です 。
-[xn2editroomnight wide] Ayase is writing the reply for the eleventh time.
+[xn2editroomnight wide] Ayase is at her desk with a pen and a sheet of paper, writing the reply for the eleventh time.
 + desk 220 170 90
 ayase 130 tired hold=pen,r
++ xn2sheetflat 196 154 100
 * sound page-turn
 * wait .8
 綾瀬> … 謝[あやま]る の が 、 先[さき] 。 聞[き]く の は 、 その 後[あと] 。 | {謝る+の Saying sorry} (comes) {先 first}. {聞く+の Asking} (comes) {その+後 after that}. | think
@@ -201,7 +225,7 @@ emoto 270 puzzled from=right by=walk hold=letter,both
 江本> 綾瀬[あやせ]さん 。 浜[はま]さん から 、 お返事[へんじ] です 。 … たぶん 。 | {綾瀬さん Ayase}. (It) {です is} an {お返事 answer} {から from} {浜さん Hama}. ...{たぶん I think}.
 綾瀬> たぶん ？ | {たぶん You think}?
 * wait .8
-[tabletop close] The two letters, side by side. The handwriting is the same. So is every word of them, except for one line at the very end.
+[tabletop close] The two letters, side by side. The handwriting is the same.
 * noise none
 + xn2twoletters 170 108 176
 * mark two
@@ -209,7 +233,7 @@ emoto 270 puzzled from=right by=walk hold=letter,both
 江本> … 同[おな]じ です 。 一週間[いっしゅうかん] 前[まえ] の と 、 一字[いちじ]も 、 違[ちが]わない=違う 。 | ...(It) {です is} {同じ the same}. (It) {違わない doesn't differ} by {一字も a single character} from {の the one} {一週間 a week} {前 ago}. | off
 * wait 1.2
 [xn2editroom mid] Emoto looks at Ayase. Ayase is reading the last line.
-ayase 92 sad hold=letter,r
+ayase 92 sad
 emoto 248 puzzled
 江本> まるで 、 初[はじ]めて 書[か]いた=書く みたい に … 。 | {みたい+に As} {まるで if} (she'd) {書いた written} {初めて for the first time}...
 * wait 1
@@ -220,7 +244,7 @@ emoto 248 puzzled
 * mark beautiful
 * sound heartbeat
 * wait 1.5
-[xn2editroom mid] Ayase puts both letters in her bag, and reaches for her coat.
+[xn2editroom mid] Ayase has put the letters away. Emoto stares at her.
 ayase 92 plain
 emoto 248 shock
 江本> … これ 、 どういう こと です か 。 | ...{どういう+こと What} {です does} {これ this} (mean)?
@@ -229,13 +253,14 @@ emoto sad
 綾瀬> でも 、 雪[ゆき] の こと は 、 覚[おぼ]えて=覚える いらっしゃる 。 | {でも But} (she) {覚えて+いらっしゃる remembers} {こと about} the {雪 snow}.
 * mark snow
 * wait .5
-江本> … 二回目[にかいめ] の ほう が 、 いい 手紙[てがみ] です 。 | ...The {二回目+の second} {ほう+が one} {です is} the {いい better} {手紙 letter}.
+江本> … 二通目[につうめ] の ほう が 、 いい 手紙[てがみ] です 。 | ...The {二通目+の second} {ほう+が one} {です is} the {いい better} {手紙 letter}.
 綾瀬> ええ 。 私[わたし] も 、 そう 思[おも]います=思う 。 | {ええ Yes}. {私 I} {思います think} {そう so}, {も too}.
 * wait 1
-綾瀬> 江本[えもと]さん 。 会[あ]い=会う に 行[い]きます=行く 。 … 忘[わす]れられない=忘れる うち に 。 | {江本さん Emoto}. (I) {行きます am going} {会い+に to see} (her). ...{うち+に Before} (it's) {忘れられない forgotten}.
+綾瀬> 江本[えもと]さん 。 会[あ]い=会う に 行[い]きます=行く 。 … 覚[おぼ]えて=覚える いらっしゃる うち に 。 | {江本さん Emoto}. (I) {行きます am going} {会い+に to see} (her). ...{うち+に While} (she still) {覚えて+いらっしゃる remembers}.
+綾瀬> ホーム に は 、 もう 、 電話[でんわ] しました=する 。 | (I) have {もう already} {電話+しました called} the {ホーム home}.
 * wait 1.5
 &= before
-[cafe mid] The café, a day earlier.
+[cafe mid] The café, that morning.
 * noise none
 mayama 92 plain
 ayase 248 angry
@@ -244,18 +269,19 @@ ayase 248 angry
 + xn2readerletter 170 106 166
 浜> 「 父[ちち] が いなくなった 日[ひ] は 、 雨[あめ] で は ありません 。 雪[ゆき] でした=です 」 。 | "On the {日 day} {父 Father} {いなくなった disappeared}, (it) {で+は+ありません wasn't} {雨 rain}. (It) {でした was} {雪 snow}". | off
 &= next | 夜勤[やきん] | The Night Shift
-[corridor wide] A long corridor at night, with one light on. Mayama, years younger, is pushing a cart as quietly as he can.
+[xn2carehall wide] A long corridor at night, with one light on. Mayama, years younger, is pushing a cart.
 * noise none
-mayama 170 plain
+youngmayama 150 plain down,hold
++ xn2carecart 220 158 92
 浜> … 起[お]きて=起きる います=いる よ 。 今夜[こんや] は 、 波[なみ] が 、 うるさい から 。 | ...(I) {起きて+います am awake}. {から Because} the {波 waves} (are) {うるさい noisy} {今夜 tonight}. | off
-? 綾瀬[あやせ]さん は 、 なぜ 手紙[てがみ] が いたずら で は ない と 思[おも]った=思う の です か 。 | 切手[きって] が 、 とても 丁寧[ていねい] に 貼[は]って=貼る あった=ある から です 。 | 手紙[てがみ] に 、 写真[しゃしん] が 入[はい]って=入る いた=いる から です 。 | 江本[えもと]さん が 、 書[か]いた=書く 人[ひと] を 知[し]って=知る いた=いる から です 。
+? 綾瀬[あやせ]さん は 、 なぜ 手紙[てがみ] が いたずら で は ない と 思[おも]った=思う の です か 。 | 切手[きって] が 、 とても 丁寧[ていねい] に 貼[は]って=貼る あった=ある から です 。 | 封筒[ふうとう] に 、 名前[なまえ] が 書[か]いて=書く あった=ある から です 。 | 江本[えもと]さん が 、 書[か]いた=書く 人[ひと] を 知[し]って=知る いた=いる から です 。
 = stamp | It's an editor's proof. A person who's joking doesn't line up the stamp. | Why didn't Ayase think that the letter was a prank?
 ^ 切手[きって] が まっすぐ 貼[は]って ある こと から 、 書[か]いた 人[ひと] の 真剣[しんけん] な 気持[きも]ち が わかりました 。
 ? 真山[まやま]さん が 答[こた]えなかった=答える の は 、 どんな 質問[しつもん] です か 。 | 浜[はま]さん の 話[はなし] を 、 だれ から 聞[き]いた=聞く か です 。 | 本[ほん] は 、 だれ の 話[はなし] か です 。 | 本[ほん] が 、 何部[なんぶ] 売[う]れた=売れる か です 。
-= refuse | He'll say whose life it is. He won't say who told him, because that would mean saying that she's forgotten. | Which question did Mayama refuse to answer?
+= refuse | He'll say whose life it is. He won't say who told him. He seems to think that isn't his to tell. | Which question did Mayama refuse to answer?
 ^ 真山[まやま]さん は 、 聞[き]かれた こと に は 何[なん] でも 答[こた]えます 。 でも 、 この 質問[しつもん] だけ は 、 「 お答[こた]え できません 」 と 言[い]いました 。
 ? 二通目[につうめ] の 手紙[てがみ] から 、 どんな こと が 考[かんが]えられます=考える か 。 | 浜[はま]さん は 、 一度[いちど] 書[か]いた=書く こと を 、 忘[わす]れて=忘れる いる の かもしれません 。 | 浜[はま]さん は 、 本[ほん] を 読[よ]んで=読む いない=いる の かもしれません 。 | 浜[はま]さん は 、 綾瀬[あやせ]さん の 返事[へんじ] に 怒[おこ]って=怒る いる の かもしれません 。
 = two | The same letter, word for word, as if for the first time. But the snow was still beautiful. | What does the second letter suggest?
-^ 同[おな]じ 文章[ぶんしょう] を 、 もう 一度[いちど] 、 初[はじ]めて の よう に 書[か]いて います 。 だから 、 綾瀬[あやせ]さん は 「 忘[わす]れられない うち に 」 と 言[い]いました 。
+^ 同[おな]じ 文章[ぶんしょう] を 、 もう 一度[いちど] 、 初[はじ]めて の よう に 書[か]いて います 。 だから 、 綾瀬[あやせ]さん は 「 覚[おぼ]えて いらっしゃる うち に 」 と 言[い]いました 。
 ~ 〜わけではない: it isn't that... 〜とは限らない: not necessarily. 〜ておきながら: having done that, and yet. And to ask politely whether you may do something yourself, 〜させていただけないでしょうか.
 ^ 「 売[う]って おきながら 、 読[よ]んで いない 」 は 、 「 売[う]った の に 、 読[よ]んで いない 。 それ は おかしい 」 と いう 気持[きも]ち を 表[あらわ]します 。

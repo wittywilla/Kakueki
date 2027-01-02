@@ -39,11 +39,15 @@
 @ word 七枚[ななまい] | seven (flat things)
 @ word 裏返[うらがえ]ったら | if they are turned over
 @ word おしまい | the end
+@ word 二人[ふたり]とも | both people
+@ word こと | (ことはない) there's no need to
+@ word いく | (〜ていく) go on doing, leave (something) done
 [tabletop close] The board with the seven tags. The last one, the one without a name, is still bright red.
 * clock 15:50
 * noise none
 + xn2tagsred 170 108 176
-ナギ> おばあちゃん 。 この 札[ふだ] 、 だれ の ？ | {おばあちゃん Grandma}. {だれ+の Whose} is {この this} {札 tag}? | off
+ナギ> おばあちゃん 。 ゆうべ 、 お風呂[ふろ] に 、 まだ だれ か いた=いる よ ね 。 | {おばあちゃん Grandma}. {だれ+か Somebody} {いた was} {まだ still} in the {お風呂 bath} {ゆうべ last night}, {ね right}? | off
+ナギ> この 札[ふだ] 、 だれ の ？ | {だれ+の Whose} is {この this} {札 tag}? | off
 弓削> さあ 。 年[とし] を 取[と]る と 、 忘[わす]れっぽくて ね 。 | {さあ Who knows}? (I) {忘れっぽくて forget things} {と when} (I) {年+を+取る get old}. | off
 * wait .8
 [xn2bathlobbyone mid] Nagi has their arms folded. Yuge is polishing a spot that's already clean.
@@ -63,7 +67,7 @@ yuge sweat
 nagi 92 plain
 madoka 248 puzzled cross
 まどか> コーヒー牛乳[ぎゅうにゅう] か 、 フルーツ牛乳[ぎゅうにゅう] か 。 | {コーヒー牛乳 Coffee milk} {か or} {フルーツ牛乳 fruit milk}?
-ナギ> いつも 、 コーヒー じゃ ない です か 。 | {です Is}{じゃ+ない n't} (it) {いつも always} {コーヒー coffee}?
+ナギ> いつも 、 コーヒー じゃ ない です か 。 | {じゃ+ない+です Isn't} (it) {いつも always} {コーヒー coffee}?
 madoka happy down,down
 まどか> … 今日[きょう] は 、 両方[りょうほう] ！ | {両方 Both}, {今日 today}!
 * sound coin
@@ -74,10 +78,10 @@ nagi puzzled
 [xn2bathlobbyone mid] Madoka holds a bottle in each hand. She says it quickly, as you'd pull off a bandage.
 nagi 92 plain
 madoka 248 happy hold=xn2twomilks,both
-まどか> 来週[らいしゅう] から 、 昼間[ひるま] の 仕事[しごと] に 変[か]わる の 。 隣[となり] の 市[し] で 。 | (I'm) {変わる changing} to a {昼間+の daytime} {仕事 job}, {から from} {来週 next week}. In the {隣+の next} {市 city}.
+まどか> 来週[らいしゅう] から 、 昼間[ひるま] の 仕事[しごと] に 変[か]わる の 。 隣[となり] の 市[し] で 。 | (I) am {変わる changing} to a {昼間+の daytime} {仕事 job}, {から from} {来週 next week}. In the {隣+の next} {市 city}.
 nagi shock
 ナギ> え … 。 じゃあ 、 ここ に は … 。 | {え Oh}... {じゃあ Then} {ここ here}, (you'll)...
-まどか> お給料[きゅうりょう]=給料 も 上[あ]がる し 、 夜[よる] は 寝[ね]られる=寝る し 。 いい に 決[き]まって=決まる いる でしょう 。 | The {お給料 pay} {上がる goes up}, and (I) {寝られる can sleep} at {夜 night}. (It's) {に+決まって+いる bound to} be {いい good}.
+まどか> お給料[きゅうりょう]=給料 も 上[あ]がる し 、 夜[よる] は 寝[ね]られる=寝る し 。 いい に 決[き]まって=決まる いる でしょう 。 | The {お給料 pay} {上がる goes up}, and (I) {寝られる can sleep} at {夜 night}. (It) is {に+決まって+いる bound to} be {いい good}.
 * mark surely
 * wait .6
 madoka plain
@@ -87,14 +91,15 @@ madoka plain
 - near | 困[こま]らない=困る わけ で は ありません けど 。 | (It) {ありません isn't} {わけ+で+は that} (we) {困らない wouldn't mind}, {けど though}. | … やさしい ね 。 そういう 言[い]い方[かた] 。 | ...(It's) {やさしい kind}, {そういう that} {言い方 way of putting it}.
 - wrong | そう です ね 。 お客[きゃく]さん は 、 ほか に も います=いる し 。 | {そう+です+ね Right}. There {います are} {ほか+に+も other} {お客さん customers}, {も too}. | … そう 。 だ よ ね 。 | ...{そう Yes}. {だ+よ+ね Right}.
 * wait .8
-[xn2bathlobbyone wide] Tomizawa puts his head around the curtain of the men's side, pink in the face.
-tomizawa 262 angry from=right by=walk
-madoka 180 sweat
-nagi 76 plain
+[xn2bathlobbyone wide] Tomizawa's head has come out around the curtain of the men's side, pink in the face.
+tomizawa 262 angry feet=socks
++ xn2menscurtain 300 112 92
+madoka 180 sweat feet=socks
+nagi 76 plain feet=socks
 富沢> おい 、 タクシー ！ 石[せっ]けん を 、 返[かえ]して=返す いけ=いく ！ | {おい Hey}, {タクシー taxi}! {返して+いけ Give back} the {石けん soap} (before you go)!
 まどか> あ 、 明日[あした] 、 返[かえ]します=返す ！ | {あ Oh}, (I) will {返します return} (it) {明日 tomorrow}!
 富沢> 毎日[まいにち] 、 そう 言[い]う な ！ | {な Don't} {言う say} {そう that} {毎日 every day}!
-tomizawa offR by=walk
+tomizawa offR
 * wait .6
 madoka sad
 まどか> … 明日[あした] 、 か 。 | ...{明日 Tomorrow}, {か huh}.
@@ -119,12 +124,15 @@ nagi 170 puzzled hold=xn2milkfruit,r
 [xn2bathfrontnight wide] A taxi has stopped in front of the bath. Nagi runs out with the bottle.
 * noise crickets
 + taxi 232 130 124 back
++ xn2taxidriver 246 110 104
 nagi 60 plain from=left by=run hold=xn2milkfruit,r
 ナギ> まどかさん ！ 牛乳[ぎゅうにゅう] ！ | {まどかさん Madoka}! (Your) {牛乳 milk}!
-まどか> ああ 、 それ 。 … 乗[の]る ？ お金[かね] は 、 いい から 。 | {ああ Oh}, {それ that}. ...{乗る Want to get in}? The {お金 money} is {いい fine}. | off
+まどか> ああ 、 それ 。 … 乗[の]る ？ お金[かね] は 、 いい から 。 | {ああ Oh}, {それ that}. ...{乗る Want to get in}? The {お金 fare}? {いい Never mind}. | off
 * sound door-close
 * wait .8
 [xn2taxi mid] Inside the taxi. The lights of the town slide by behind them. Madoka drives without hurrying.
++ xn2belts 170 158 100
++ xn2wheel 92 170 130
 * noise motor
 madoka 92 happy
 nagi 248 plain
@@ -139,14 +147,16 @@ madoka plain
 * wait .8
 [xn2taxi close] Madoka smiles at the road.
 madoka C happy
-まどか> ケーキ屋[や]さん 。 看護師[かんごし]さん 。 けんか した=する 帰[かえ]り の 人[ひと] 。 … みんな 、 少[すこ]し ずつ 、 話[はな]して=話す いく=いい 。 | {ケーキ屋さん Bakers}. {看護師さん Nurses}. {人 People} {帰り+の on the way home} from {けんか+した fighting}. ...{みんな Everybody} {話して+いく talks}, {少し+ずつ a little each}.
+まどか> ケーキ屋[や]さん 。 看護師[かんごし]さん 。 けんか した=する 帰[かえ]り の 人[ひと] 。 … みんな 、 少[すこ]し ずつ 、 話[はな]して=話す いく=いく 。 | {ケーキ屋さん Bakers}. {看護師さん Nurses}. {人 People} {帰り+の on the way home} from {けんか+した fighting}. ...{みんな Everybody} {話して+いく talks}, {少し+ずつ a little each}.
 * wait 1
 [xn2taxi mid] Nagi looks at the bottle on their lap.
++ xn2belts 170 158 100
++ xn2wheel 92 170 130
 madoka 92 plain
 nagi 248 puzzled hold=xn2milkfruit,r,46
 ナギ> これ 、 飲[の]まない=飲む ん です か 。 | {飲まない+ん+です+か Won't (you) drink} {これ this}?
 madoka smug
-まどか> それ は 、 私[わたし] の じゃ ない の 。 … 見[み]せて=見せる あげる 。 | {それ That} {じゃ+ない isn't} {私+の mine}. ...(I)'ll {見せて+あげる show} (you).
+まどか> それ は 、 私[わたし] の じゃ ない の 。 … 見[み]せて=見せる あげる 。 | {それ That} {じゃ+ない isn't} {私+の mine}. ...(I) will {見せて+あげる show} (you).
 * mark milk
 * sound car-pass
 * wait 1
@@ -164,17 +174,18 @@ nagi 248 shock
 まどか> 毎晩[まいばん] 、 この 時間[じかん] に ね 。 だれ か が 、 明日[あした] の お湯[ゆ] の 準備[じゅんび] を して=する くれて=くれる いる の 。 | {毎晩 Every night}, at {この this} {時間 time}. {だれ+か Somebody} {準備+を+して+くれて+いる gets} {明日+の tomorrow's} {お湯 hot water} {準備 ready}.
 ナギ> だれ か って … 。 聞[き]いた=聞く こと 、 ない ん です か 。 | {だれ+か Somebody}... {聞いた+こと+ない Haven't (you) ever asked}?
 madoka happy
-まどか> 聞[き]いたら=聞く 、 いなく なり=なる そう で 。 だから 、 牛乳[ぎゅうにゅう] だけ 、 置[お]いて=置く いく=いい の 。 | (I) feel {聞いたら if (I) asked}, (they) {なり+そう might} {いなく disappear}. {だから So} (I) {だけ just} {置いて+いく leave} the {牛乳 milk}.
+まどか> 聞[き]いたら=聞く 、 いなく なり=なる そう で 。 だから 、 牛乳[ぎゅうにゅう] だけ 、 置[お]いて=置く いく=いく の 。 | (I) feel {聞いたら if (I) asked}, (they) {なり+そう might} {いなく disappear}. {だから So} (I) {だけ just} {置いて+いく leave} the {牛乳 milk}.
 * mark ask
 * wait 1.2
-[tabletop close] The bottle of fruit milk, standing on a wooden box in the dark.
-+ xn2milkfruit 170 120 150
-* sound clack
+[xn2bathback wide] The bottle of fruit milk, standing on a crate by the little lit door.
++ xn2milkcrate 240 156 62
 * wait 1.2
 ?? まどかさん が 、 フルーツ牛乳[ぎゅうにゅう] を 買[か]った=買う の は 、 なぜ です か 。 | 夜中[よなか] に お湯[ゆ] の 準備[じゅんび] を する 人[ひと] へ の 、 お礼[れい] です 。 | コーヒー牛乳[ぎゅうにゅう] が 、 売[う]り切[き]れて=売り切れる いた=いる から です 。 | 夜[よる] の お客[きゃく]さん に 、 売[う]る ため です 。
 = milk | One for herself, and one for somebody she's never met. | Why did Madoka buy the fruit milk?
 ^ まどかさん は 、 夜中[よなか] に 釜場[かまば] で だれ か が 働[はたら]いて いる こと を 、 知[し]って いました 。 でも 、 聞[き]かず に 、 牛乳[ぎゅうにゅう] だけ を 置[お]いて いました 。
 [xn2taxi mid] Back in the taxi. The engine is running, but they aren't moving.
++ xn2belts 170 158 100
++ xn2wheel 92 170 130
 * noise motor
 madoka 92 sad
 nagi 248 plain
@@ -183,12 +194,12 @@ nagi 248 plain
 madoka tired
 * mark congrats
 ?> まどか | … みんな 、 「 おめでとう 」 って 言[い]う の 。 ナギちゃん も 、 そう 思[おも]う ？ | ...{みんな Everybody} {言う says} "{おめでとう congratulations}". Do {ナギちゃん you} {思う think} {そう so}, {も too}? | ナギ
-- right | お給料[きゅうりょう]=給料 が いい から と いって 、 無理[むり] に 変[か]わらなくて=変わる も いい と 思[おも]います=思う 。 | {から+と+いって Just because} the {お給料 pay} is {いい good}, (I) {思います think} (you) {変わらなくて+も+いい don't have to change} {無理+に against your will}.
-- near | お給料[きゅうりょう]=給料 が いい から こそ 、 無理[むり] に 変[か]わらなくて=変わる も いい と 思[おも]います=思う 。 | {から+こそ Precisely because} the {お給料 pay} is {いい good}, (I) {思います think} (you) {変わらなくて+も+いい don't have to change} {無理+に against your will}. | いい から 、 変[か]わらない=変わる の ？ … 眠[ねむ]い ん でしょう 、 ナギちゃん 。 | {変わらない+の I don't change} {から because} (it's) {いい good}? ...(You're) {眠い sleepy}, {でしょう aren't you}, {ナギちゃん Nagi}?
+- right | お給料[きゅうりょう]=給料 が いい から と いって 、 無理[むり] に 変[か]わる こと は ない と 思[おも]います=思う 。 | {から+と+いって Just because} the {お給料 pay} is {いい good}, (I) {思います think} (you) {こと+は+ない don't need to} {変わる change} {無理+に against your will}.
+- near | お給料[きゅうりょう]=給料 が いい から こそ 、 無理[むり] に 変[か]わる こと は ない と 思[おも]います=思う 。 | {から+こそ Precisely because} the {お給料 pay} is {いい good}, (I) {思います think} (you) {こと+は+ない don't need to} {変わる change} {無理+に against your will}. | いい から 、 変[か]わらない=変わる の ？ … 眠[ねむ]い ん でしょう 、 ナギちゃん 。 | {変わらない+の I don't change} {から because} (it's) {いい good}? ...(You're) {眠い sleepy}, {でしょう aren't you}, {ナギちゃん Nagi}?
 - wrong | はい 。 おめでとう ございます 。 | {はい Yes}. {おめでとう+ございます Congratulations}. | … ありがとう 。 | ...{ありがとう Thank you}.
 &= good | いい から と いって | Just Because It's Good | 〜からといって cuts the rope between a good reason and the thing it's supposed to prove. Good pay doesn't make it her job.
 ^ 「 〜 から と いって 」 は 、 「 〜 と いう 理由[りゆう] だけ で は 、 そう は ならない 」 と いう とき に 使[つか]います 。 「 〜 から こそ 」 は 、 理由[りゆう] を 強[つよ]く 言[い]う 言葉[ことば] です 。
-[xn2taxi close] Madoka doesn't say anything for a whole street. Then she begins to laugh.
+[xn2taxi close] Madoka doesn't say anything for a long moment. Then she begins to laugh.
 madoka C happy
 * wait 1
 まどか> … それ 、 だれ か に 言[い]って=言う ほしかった=ほしい の よ ね 。 | ...(I) {言って+ほしかった wanted} {だれ+か somebody} {言って to say} {それ that}.
@@ -197,8 +208,10 @@ madoka C happy
 &= oops | おめでとう の 重[おも]さ | The Weight of Congratulations | Everybody had told her it was good. She was hoping that somebody would notice she hadn't said so herself.
 ^ まどかさん は 、 「 いい に 決[き]まって いる 」 と 言[い]いました が 、 「 うれしい 」 と は 、 一度[いちど]も 言[い]って いません 。
 [xn2taxi mid] Nagi is fast asleep with their head against the seat. Madoka drives them home the long way around.
++ xn2belts 170 158 100
++ xn2wheel 92 170 130
 madoka 92 sad
-nagi 248 tired
+nagi 248 sleepy
 * wait 1
 まどか> … 「 いい 」 と 、 「 したい=する 」 は 、 違[ちが]う の に ね 。 | ..."{いい Good}" and "{したい I want to}" {違う are different}, {の+に though}. | think
 * wait 1
@@ -208,14 +221,16 @@ nagi 248 tired
 * clock 15:40
 * noise birds
 + taxi 234 130 124 back
++ xn2taxidriver 248 110 104
 nagi 60 shock
 * sound door-close
 * wait .8
 [xn2bathfront wide] Out of it come Genzō and Fumi, and last of all Madoka, with three washtubs in her arms.
 * noise birds
++ taxi 292 128 90 back
 genzo 300 happy
 fumi 236 happy
-madoka 150 happy from=right by=walk hold=xn2washtub,both
+madoka 150 happy from=right by=walk hold=xn2tubstack,both
 nagi 60 shock
 フミ> まあ 、 懐[なつ]かしい 。 煙突[えんとつ] 、 まだ ある の ね 。 | {まあ Oh}, (this) {懐かしい takes (me) back}. The {煙突 chimney} {ある is} {まだ still} (here).
 * wait .6
@@ -223,7 +238,7 @@ nagi 60 shock
 nagi 92 puzzled
 madoka 248 happy
 まどか> 昼間[ひるま] に 、 一度[いちど] 、 走[はし]って=走る みた=みる の 。 病院[びょういん] の 前[まえ] で 、 お二人[ふたり] を 乗[の]せて=乗せる ね 。 | (I) {みた tried} {走って driving} {昼間+に in the daytime} {一度 once}. (I) {乗せて picked up} {お二人 these two} in {前 front} of the {病院 hospital}.
-まどか> 「 どちら まで 」 って 聞[き]いたら=聞く 、 「 家[いえ] に 帰[かえ]って=帰る も 、 だれ も いない=いる 」 って 。 | {聞いたら When (I) asked} "{どちら+まで Where to}?", (they) {って said}, "{だれ+も+いない There's nobody} {も even if} (we) {帰って go} {家 home}".
+まどか> 「 どちら まで 」 って 聞[き]いたら=聞く 、 二人[ふたり]とも 、 「 家[いえ] に 帰[かえ]って=帰る も 、 だれ も いない=いる 」 って 。 | {聞いたら When (I) asked} "{どちら+まで Where to}?", {二人とも both} {って said}, "{だれ+も+いない There's nobody} {も even if} (I) {帰って go} {家 home}".
 * mark nobody
 * wait .8
 nagi happy
@@ -232,8 +247,8 @@ nagi happy
 * sound sparkle
 * wait 1
 [xn2bathlobbytwo wide] In the lobby, Madoka stands very straight in front of Yuge and the board with the tags.
-yuge 90 plain
-madoka 230 sweat
+yuge 90 plain feet=socks
+madoka 230 sweat feet=socks
 * noise hall
 まどか> 弓削[ゆげ]さん 。 昼間[ひるま] の 仕事[しごと] 、 断[ことわ]りました=断る 。 … 札[ふだ] 、 戻[もど]して=戻す も いい です か 。 | {弓削さん Yuge}. (I) {断りました turned down} the {昼間+の daytime} {仕事 job}. ...{いい+です+か May} (I) {戻して turn back} (my) {札 tag}?
 yuge puzzled
@@ -243,6 +258,10 @@ yuge puzzled
 yuge happy
 * wait .8
 弓削> … 四百[よんひゃく]八十[はちじゅう]円[えん] 。 | ...{四百八十円 Four hundred and eighty yen}.
+[tabletop close] Yuge's hand has turned Madoka's tag over again. Her name is showing, in black.
++ xn2tagsred 170 108 176
+* sound clack
+* wait 1.2
 * sound coin
 * wait 1
 [xn2baths wide] The baths, from above the steam. There are more voices than usual.

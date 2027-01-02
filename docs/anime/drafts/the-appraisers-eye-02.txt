@@ -14,7 +14,6 @@
 @ word 九条[くじょう]先生[せんせい] | Kujō (with 先生)
 @ word 瓜生[うりゅう]さん | Uryū (with さん)
 @ word 茶碗[ちゃわん] | a tea bowl
-@ word 鑑定[かんてい] | an expert's judgment of whether something is real
 @ word 本心[ほんしん] | what somebody really thinks
 @ word 壺[つぼ] | a jar
 @ word 二冊目[にさつめ] | the second book
@@ -44,6 +43,18 @@
 @ word 書[か]けない | can’t write
 @ word 三秒[さんびょう] | three seconds
 @ word 缶[かん] | a can
+@ word 偽物[にせもの] | a fake
+@ word お値段[ねだん] | a price
+@ word わり | (〜のわりには) for, considering
+@ word はっきり | plainly
+@ word ふち | a rim
+@ word 欠[か]けて | (欠けている) is chipped
+@ word ひっくり返[かえ]したら | when (the cat) knocked it over
+@ word 合[あ]わせる | (合わせる顔がない) can't face someone
+@ word 顔[かお] | a face
+@ word 誤解[ごかい] | a misunderstanding
+@ word 何時[なんじ] | what time
+@ word できて | (よくできている) is well made
 [xn2appraisal mid] Kujō is reading aloud from a small notebook. Uryū stands in front of him, wishing to be a pot on a shelf.
 * clock 9:30
 * noise none
@@ -54,7 +65,7 @@ uryu 248 shock feet=slippers
 [tabletop close] Two columns, in small, neat writing. On the left, "what he says". On the right, in red, "what he really thinks".
 + xn2notepage 170 106 172
 * mark page
-九条> 「 『 勉強[べんきょう] に なりました=なる 』 。 本心[ほんしん] ： 見[み]たくなかった=見る 」 。 … 正[ただ]しい 。 | "'(It's) {なりました been} (very) {勉強+に educational}.' (What he) {本心 really thinks}: '(I) {見たくなかった didn't want to see} (it).'" ...{正しい Correct}. | off
+九条> 「 『 勉強[べんきょう] に なりました=なる 』 。 本心[ほんしん] ： 見[み]たくなかった=見る 」 。 … 正[ただ]しい 。 | "'(It) was {勉強+に+なりました instructive}.' (What he) {本心 really thinks}: '(I) {見たくなかった didn't want to see} (it).'" ...{正しい Correct}. | off
 九条> 「 『 珍[めずら]しい もの です ね 』 。 本心[ほんしん] ： 二[ふた]つ と いらない=いる 」 。 … これ は 、 惜[お]しい 。 | "'(It) {です is} a {珍しい rare} {もの thing}, {ね isn't it}?' (What he) {本心 really thinks}: '(I) {いらない don't need} {二つ+と two} (of them).'" ...{これ This one} is {惜しい close}. | off
 瓜生> 惜[お]しい … ？ | {惜しい Close}...? | off
 九条> 一[ひと]つ も 、 いらない=いる 。 | (I) {いらない don't need} {一つ+も even one}. | off
@@ -77,20 +88,20 @@ uryu shock
 * sound doorbell
 * wait .8
 [xn2appraisal wide cut=wipe] The next customer has a cloth bundle on her knees, and a smile from ear to ear. Kujō has sat down in the corner, as still as one of the pots.
-+ xn2lowdesk 180 198 84
++ xn2lowtable 180 198 84
 kujo 46 plain pose=seiza
 uryu 132 sweat pose=seiza
-emi 256 happy pose=seiza
+emi 256 happy pose=seiza hold=xn2jarbundle,both
 * clock 10:00
 客> すごい 先生[せんせい] が いらっしゃる と 聞[き]いて=聞く 、 来[き]ました=来る ！ | (I) {聞いて heard} (that) {いらっしゃる there's} an {すごい amazing} {先生 expert} (here), (so I) {来ました came}!
-瓜生> 先生[せんせい] は 、 本日[ほんじつ] 、 その … 、 お休[やす]み で 。 | The {先生 expert} is {お休み off} {本日 today}, {その um}...
-九条> 起[お]きて=起きる いる 。 | (I)'m {起きて+いる awake}.
+瓜生> 先生[せんせい] は 、 本日[ほんじつ] 、 その … 、 お休[やす]み で 。 | The {先生 expert} is {お休み resting} {本日 today}, {その um}...
+九条> 起[お]きて=起きる いる 。 | (I) am {起きて+いる awake}.
 瓜生> … だ そう です 。 | ...{だ+そう+です apparently}.
 * wait .6
 客> 江戸[えど] 時代[じだい] の 壺[つぼ] です ！ 朝市[あさいち] で 、 三万円[さんまんえん] でした=です 。 | (It) {です is} a {壺 jar} from the {江戸 Edo} {時代 period}! (It) {でした was} {三万円 thirty thousand yen} {で at} the {朝市 morning market}.
 瓜生> … 拝見[はいけん] いたします=いたす 。 | ...(I) will {拝見+いたします take a look}.
 * wait .6
-[tabletop close] A jar, as blue as the sea, with three rows of waves running around it.
+[tabletop close] A jar, as blue as the sea, with two rows of waves running around it.
 + xn2bluejar 170 106 110
 * mark jar
 瓜生> … 一秒[いちびょう] 、 二秒[にびょう] 、 三[さん] … 。 … たぶん 、 去年[きょねん] 。 | ...{一秒 One second}, {二秒 two seconds}, {三 three}... ...{たぶん Probably} {去年 last year}. | think
@@ -122,23 +133,23 @@ emi C plain
 kujo 92 plain pose=seiza
 uryu 248 shock pose=seiza
 瓜生> … 聞[き]かれた=聞く 。 本当[ほんとう] に 、 聞[き]かれた=聞く 。 | ...(I) {聞かれた was asked}. (I) was {本当+に really} {聞かれた#2 asked}. | think
-九条> … 聞[き]かれた=聞く から に は 、 答[こた]えなければ=答える なりません=なる 。 | ...{から+に+は Now that} (you) {聞かれた have been asked}, (you) {答えなければ+なりません have to answer}.
+九条> … 聞[き]かれた=聞く から に は 、 答[こた]えなければ=答える ならない=なる 。 | ...{から+に+は Now that} (you) {聞かれた have been asked}, (you) {答えなければ+ならない have to answer}.
 * mark mustanswer
 瓜生> … 三年[さんねん] 、 かかる の に … 。 | ...(But it) {かかる takes} {三年 three years}... | think
 * wait .8
 [xn2appraisal mid] The customer, waiting. The jar, on the table between them.
-+ xn2lowdesk 170 204 62
-+ xn2bluejar 170 149 44
++ xn2lowtable 170 204 62
++ xn2bluejar 170 162 44
 uryu 92 plain pose=seiza
 emi 248 puzzled pose=seiza
 ?> 客 | … 本物[ほんもの] じゃ 、 ない ん です ね 。 | ...(It) {じゃ+ない isn't} {本物 real}, {ね is it}? | 瓜生
 - right | 新[あたら]しい もの です 。 でも 、 古[ふる]くない=古い から と いって 、 価値[かち] が ない わけ で は ありません 。 | (It) {です is} a {新しい new} {もの thing}. {でも But} {から+と+いって just because} (it) {古くない isn't old}, {わけ+で+は+ありません that doesn't mean} (it) {ない has no} {価値 value}.
-- near | 新[あたら]しい もの です 。 古[ふる]くない=古い から 、 価値[かち] が ない わけ です 。 | (It) {です is} a {新しい new} {もの thing}. (It) {古くない isn't old}, {から so} {わけ+です naturally} (it) {ない has no} {価値 value}. | … 価値[かち] 、 ない ん です か 。 | ...(Does it) {ない have no} {価値 value}?
+- near | 偽物[にせもの] です 。 でも 、 お値段[ねだん] の わり に は 、 よく できて=できる います=いる 。 | (It) {です is} a {偽物 fake}. {でも But} (it) is {よく well} {できて+います made} {わり+に+は for} the {お値段 price}. | … 偽物[にせもの] … 。 はっきり 、 おっしゃる ん です ね 。 | ...(A) {偽物 fake}... (You) {おっしゃる say} (it) {はっきり plainly}, {ね don't you}?
 - wrong | たいへん 、 個性的[こせいてき] です ね 。 | (It) {です is} {たいへん very} {個性的 original}, {ね isn't it}? | … それ 、 ほめて=ほめる ません よ ね 。 | ...{それ That} {ほめて+ません isn't praise}, {ね is it}?
 * wait 1
 [xn2appraisal mid] The customer turns the jar around until the waves catch the light from the window.
-+ xn2lowdesk 170 204 62
-+ xn2bluejar 170 149 44
++ xn2lowtable 170 204 62
++ xn2bluejar 170 162 44
 uryu 92 plain pose=seiza
 emi 248 plain pose=seiza
 客> … 実[じつ] は 、 古[ふる]さ=古い は 、 どう で も よくて=よい 。 | ...{実+は To tell you the truth}, the {古さ age} {どう+で+も+よくて doesn't matter} (to me).
@@ -158,17 +169,17 @@ emi happy
 瓜生> 裏[うら] に 、 書[か]いて=書く ございます 。 | (It's) {書いて+ございます written} {裏+に on the underside}.
 * wait 1
 % 猫[ねこ] の 茶碗[ちゃわん] | The Cat's Bowl
-[xn2oldhall wide cut=wipe] The corridor. The customer has wrapped the jar up again, and has remembered something on her way to the door.
+[xn2oldhall wide cut=wipe] The corridor. The customer is hugging the jar, wrapped up again, in both arms. She has remembered something on her way to the door.
 uryu 110 happy feet=slippers
-emi 250 happy feet=slippers hold=bag,r
+emi 250 happy feet=slippers hold=xn2jarbundle,both
 * clock 10:40
 客> そう いえば 、 あの お店[みせ]=店 、 猫[ねこ] が いて=いる 。 … すごく=すごい いい 茶碗[ちゃわん] で 、 水[みず] を 飲[の]んで=飲む た ん です よ 。 | {そう+いえば That reminds me}: (at) {あの that} {お店 stall} {いて there was} a {猫 cat}. ...(It) {飲んで+た was drinking} {水 water} {で from} a {すごく really} {いい good} {茶碗 tea bowl}.
 瓜生> 猫[ねこ] が 、 です か 。 | A {猫 cat}, {です+か really}?
-[tabletop close] The customer's memory: an orange cat, and a black bowl with a thin line of gold down one side.
-+ xn2catbowl 170 108 176
+[tabletop close] The customer's memory: an orange cat, and a black bowl with a chip in the rim.
++ xn2catbowlchip 170 108 176
 * mark cat
 * sound cat-meow
-客> 黒[くろ]くて=黒い 、 金[きん] の 線[せん] が 入[はい]って=入る いて=いる 。 裏[うら] に 、 何[なに]か 、 下手[へた] な 字[じ] が 。 | (It was) {黒くて black}, {入って+いて with} a {金+の gold} {線 line}. {裏+に On the underside}, {何か some} {下手+な bad} {字 writing}. | off
+客> 黒[くろ]くて=黒い 、 ふち が 、 少[すこ]し 欠[か]けて=欠ける いて=いる 。 猫[ねこ] が ひっくり返[かえ]したら=ひっくり返す 、 裏[うら] に 、 何[なに]か 、 下手[へた] な 字[じ] が 。 | (It was) {黒くて black}, and the {ふち rim} {欠けて+いて was chipped} {少し a little}. {ひっくり返したら When} the {猫 cat} knocked (it) over, (there was) {何か some} {下手+な bad} {字 writing} {裏+に on the underside}. | off
 * wait 1
 [xn2oldhall mid] Something falls in the next room. It sounds like a man who has stood up too fast.
 uryu 170 shock
@@ -177,13 +188,13 @@ uryu 170 shock
 瓜生> … 先生[せんせい] ？ | ...{先生 Sir}?
 * wait 1
 [xn2appraisaldusk wide cut=fade] Evening. Kujō puts the notebook back on the table, open at the last page.
-+ xn2lowdesk 170 198 100
++ xn2lowtable 170 198 100
 kujo 90 plain pose=seiza
 uryu 250 puzzled pose=seiza
 * clock 17:30
 九条> 今日[きょう] の お客[きゃく] だ が 。 … 帰[かえ]る とき 、 壺[つぼ] を 両手[りょうて] で 抱[だ]いて=抱く いた=いる 。 | {今日+の Today's} {お客 customer}... {とき When} (she) {帰る left}, (she) {抱いて+いた was hugging} the {壺 jar} {で with} {両手 both arms}.
 瓜生> はい 。 | {はい Yes}.
-九条> 来[き]た=来る とき は 、 膝[ひざ] の 上[うえ] に 置[お]いて=置く いた=いる だけ だ 。 … 上出来[じょうでき] だ 。 | {とき When} (she) {来た came}, (she) {だけ just} {置いて+いた had} (it) {膝+の+上+に on (her) lap}. ...(It)'s {上出来 well done}.
+九条> 来[き]た=来る とき は 、 膝[ひざ] の 上[うえ] に 置[お]いて=置く いた=いる だけ だ 。 … 上出来[じょうでき] だ 。 | {とき When} (she) {来た came}, (she) {だけ just} {置いて+いた had} (it) {膝+の+上+に on (her) lap}. ...(It) is {上出来 well done}.
 uryu laugh
 瓜生> 先生[せんせい] 。 今[いま] の は 、 翻訳[ほんやく] する と ？ | {先生 Sir}. (What's) {今+の that one} {と if} (I) {翻訳+する translate} (it)?
 * wait .8
@@ -194,7 +205,7 @@ uryu laugh
 kujo 92 plain pose=seiza
 uryu 248 plain pose=seiza
 瓜生> … 静江[しずえ]さん に は 、 いつ おっしゃる ん です か 。 作[つく]った=作る の は 、 ご自分[じぶん] だ と 。 | ...{いつ When} will (you) {おっしゃる tell} {静江さん Shizue}? That (it was) {ご自分 you} (who) {作った made} (it)?
-九条> 七[なな]つ 、 全部[ぜんぶ] 見[み]つかって=見つかる から だ 。 … 謝[あやま]る なら 、 一度[いちど] に 謝[あやま]りたい=謝る 。 | {から After} {全部 all} {七つ seven} {見つかって are found}. ...{なら If} (I'm going to) {謝る apologize}, (I) {謝りたい want to apologize} {一度+に all at once}.
+九条> 七[なな]つ 、 全部[ぜんぶ] 見[み]つからない=見つかる こと に は 、 合[あ]わせる 顔[かお] が ない 。 … 謝[あやま]る なら 、 一度[いちど] に 謝[あやま]りたい=謝る 。 | {こと+に+は Unless} {全部 all} {七つ seven} {見つからない are found}, (I) {合わせる+顔+が+ない can't face} (her). ...{なら If} (I'm going to) {謝る apologize}, (I) {謝りたい want to apologize} {一度+に all at once}.
 瓜生> 謝[あやま]って=謝る ほしい 人[ひと] なんて 、 いません=いる よ 。 お礼[れい] を 言[い]いたい=言う 人[ひと] なら 、 いました=いる けど 。 | {いません There's nobody} (who) {謝って+ほしい wants (you) to apologize}. {けど But} {いました there was} {人#2 somebody} (who) {言いたい wanted to say} {お礼 thank you}.
 * mark thanks
 * wait 1.2
@@ -235,26 +246,26 @@ uryu 248 sad pose=seiza
 &= always
 % 探[さが]しもの | Things to Find
 [xn2appraisal wide cut=fade] The next morning. The room is empty. On the low table lies Uryū's notebook.
-+ xn2lowdesk 180 198 84
++ xn2lowtable 180 198 84
 uryu 60 puzzled from=left by=walk feet=slippers
 * clock 9:00
 * noise birds
 瓜生> おはよう ございます 。 … 先生[せんせい] ？ | {おはよう+ございます Good morning}. ...{先生 Sir}?
 * sound page-turn
 * wait .8
-[tabletop close] A new page, in handwriting that isn't Uryū's. "Things to find." Numbers from one to seven. Next to "one", a name. Next to "two", a question mark.
+[tabletop close] A new page, in handwriting that isn't Uryū's. "Things to find." Numbers from one to seven. Next to "one", a name. Next to "two", the word "cat" and a question mark.
 * noise none
 + xn2sevenlist 170 106 140
 * mark list
 瓜生> 一[いち] 、 静江[しずえ]さん 。 二[に] 、 … 猫[ねこ] ？ | {一 One}, {静江さん Shizue}. {二 Two}, ...a {猫 cat}? | off
 * wait 1
-九条> 瓜生[うりゅう]さん 。 朝市[あさいち] は 、 何時[なんじ] から だ ？ | {瓜生さん Uryū}. {何時+から What time} does the {朝市 morning market} {だ start}? | off
-[xn2oldhall mid] Kujō is standing in the corridor in a raincoat and a hat. He's holding a can of cat food.
-kujo 92 plain down,hold wear=raincoat hat=beanie hold=xn2catcan,r
+九条> 瓜生[うりゅう]さん 。 朝市[あさいち] は 、 何時[なんじ] まで だ ？ | {瓜生さん Uryū}. {何時+まで Until what time} {だ is} the {朝市 morning market} (open)? | off
+[xn2oldhall mid] Kujō is standing in the corridor in a coat and a flat cap. He's holding a can of cat food.
+kujo 92 plain down,hold wear=trench hat=flat hold=xn2catcan,r
 uryu 248 shock
 * wait 1
 瓜生> その 缶[かん] は … 。 | {その That} {缶 can}...
-九条> 代金[だいきん] だ 。 | (It)'s {代金 payment}.
+九条> 代金[だいきん] だ 。 | (It) is {代金 payment}.
 瓜生> … 先生[せんせい] 。 まさか 、 猫[ねこ] に 、 「 大切[たいせつ] に なさって=なさる ください=くださる 」 と … 。 | ...{先生 Sir}. {まさか You're not going to} (tell) {猫+に the cat}, "{大切+に+なさって+ください Please take good care of it}"...
 九条> … 猫[ねこ] は 、 聞[き]かない=聞く から 、 いい 。 | ...The {猫 cat} is {いい fine}, {から because} (it) {聞かない doesn't ask}.
 * mark catasks
@@ -262,7 +273,7 @@ uryu 248 shock
 &= before
 [xn2appraisal wide] Evening. Kujō, sitting at the low table, looking at his hands.
 * noise none
-+ xn2lowdesk 170 198 100
++ xn2lowtable 170 198 100
 kujo 90 sad pose=seiza
 uryu 250 puzzled pose=seiza
 九条> … 下手[へた] な 字[じ] だろう 。 | ...(It's) {下手+な bad} {字 writing}, {だろう right}?
@@ -270,17 +281,17 @@ uryu 250 puzzled pose=seiza
 &= next | 猫[ねこ] の 茶碗[ちゃわん] | A Bowl for the Cat
 [tabletop close] An orange cat, drinking from a black bowl. It doesn't look as if it means to sell.
 * noise none
-+ xn2catbowl 170 108 176
++ xn2catbowlchip 170 108 176
 九条> … おいくら=いくら です か 。 | ...{おいくら How much} {です is} (it)? | off
 * sound cat-meow
-? 九条[くじょう]先生[せんせい] は 、 なぜ 、 手帳[てちょう] を 見[み]て=見る 「 困[こま]って=困る いる 」 と 言[い]いました=言う か 。 | 書[か]いて=書く ある 本心[ほんしん] が 、 正[ただ]しかった=正しい から です 。 | 瓜生[うりゅう]さん の 字[じ] が 、 読[よ]めなかった=読む から です 。 | お客[きゃく]さん が 、 手帳[てちょう] を 読[よ]んだ=読む から です 。
+? 九条[くじょう]先生[せんせい] は 、 なぜ 、 手帳[てちょう] を 見[み]て=見る 「 困[こま]って=困る いる 」 と 言[い]いました=言う か 。 | 書[か]いて=書く ある 本心[ほんしん] が 、 正[ただ]しかった=正しい から です 。 | 瓜生[うりゅう]さん が 、 先生[せんせい] の 言葉[ことば] を 誤解[ごかい] して=する いる から です 。 | お客[きゃく]さん が 、 手帳[てちょう] を 読[よ]んだ=読む から です 。
 = page | He corrects only one entry, and only to make it worse. Uryū has read him very well. | Why was Kujō "in trouble" after reading the notebook?
 ^ 九条[くじょう]先生[せんせい] は 、 「 正[ただ]しい 」 「 惜[お]しい 」 と 言[い]いました 。 瓜生[うりゅう]さん は 、 先生[せんせい] の 本心[ほんしん] を 、 よく わかって います 。
 ? 瓜生[うりゅう]さん が 「 この 青[あお] は 、 本物[ほんもの] です 」 と 言[い]った=言う の は 、 なぜ です か 。 | お客[きゃく]さん に とって の 、 大事[だいじ] な 思[おも]い出[で] の 色[いろ] だ から です 。 | 江戸[えど] 時代[じだい] に 、 よく 使[つか]われた=使う 青[あお] だ から です 。 | 壺[つぼ] が 、 とても 高[たか]かった=高い から です 。
 = sea | The jar's new. But the blue is the sea in front of her family's house, and nobody can call that a fake. | Why did Uryū say that the blue was real?
 ^ お客[きゃく]さん は 、 実家[じっか] の 前[まえ] の 海[うみ] と 同[おな]じ 青[あお] だ と 言[い]いました 。 古[ふる]い 物[もの] で は なくて も 、 その 気持[きも]ち は 本物[ほんもの] です 。
 ? 九条[くじょう]先生[せんせい] は 、 なぜ 朝市[あさいち] へ 行[い]こう=行く と して いる の だ と 考[かんが]えられます=考える か 。 | 猫[ねこ] が 使[つか]って=使う いる 茶碗[ちゃわん] が 、 自分[じぶん] の 作[つく]った=作る もの かもしれない から です 。 | 青[あお]い 壺[つぼ] を 、 もう 一[ひと]つ 買[か]いたい=買う から です 。 | 壺[つぼ] を 売[う]った=売る 人[ひと] を 、 しかりたい=しかる から です 。
-= cat | A black bowl with a line of gold, and some bad writing underneath. He knows that writing. | Why is Kujō going to the morning market, most likely?
+= cat | A black bowl, and some bad writing underneath. He knows that writing. | Why is Kujō going to the morning market, most likely?
 ^ 黒[くろ]い 茶碗[ちゃわん] の 裏[うら] に 、 下手[へた] な 字[じ] が あった と 、 お客[きゃく]さん が 話[はな]しました 。 九条[くじょう]先生[せんせい] が 探[さが]して いる 茶碗[ちゃわん] と 、 よく 似[に]て います 。
-~ 〜からといって is "just because", and it nearly always has わけではない at the end: just because it isn't old, that doesn't mean it's worth nothing. 〜ないことには is "not unless". And 〜からには is "now that", with a duty after it.
+~ 〜からといって is "just because", and a negative follows it: わけではない, or とは限らない. Just because it isn't old, that doesn't mean it's worth nothing. 〜ないことには is "not unless". And 〜からには is "now that", with a duty after it.
 ^ 「 〜 から に は 」 の 後[あと] に は 、 「 〜 なければ ならない 」 の よう な 、 強[つよ]い 言[い]い方[かた] が よく 来[き]ます 。 「 約束[やくそく] した から に は 、 守[まも]らなければ なりません 」 。

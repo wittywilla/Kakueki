@@ -44,9 +44,10 @@
 @ word 長[なが]すぎる | to be too long
 @ word だいじょうぶ | all right, fine
 @ word スパイ | a spy
-@ word 郵便[ゆうびん] | mail
 @ word ました | (polite past)
 @ word いっぱい | (after a time) until the end of
+@ word 郵便屋[ゆうびんや]さん | the mail carrier
+@ word 茶色[ちゃいろ]くて | brown and
 [xn2sweetfront wide] The sweet shop, early in the morning. Mr. Mori is standing very close to the blue curtain. Anybody could see him.
 * clock 8:20
 * noise birds
@@ -68,10 +69,10 @@ mori sweat
 * mark third
 ?> 森 | な 、 何[なん] だ 。 通[とお]っちゃ=通る いけない の か 。 | {な W}-{何 what}? {いけない Is there a rule against} {通っちゃ passing by}? | 颯太
 - right | いいえ 。 ちょうど お茶[ちゃ] を 入[い]れた=入れる ところ です 。 よろしければ 、 中[なか] へ どうぞ 。 | {いいえ No}. (I) have {ちょうど just} {入れた made} {お茶 tea}. {どうぞ Please} come {中+へ inside}, {よろしければ if you like}.
-- near | いいえ 。 でも 、 たまたま に して は 、 よく いらっしゃいます=いらっしゃる ね 。 | {いいえ No}. {でも But} {いらっしゃいます you come} {よく rather often} {に+して+は for} "{たまたま by chance}". | … う 。 帰[かえ]る 。 道[みち] を 間違[まちが]えた=間違える だけ だ ！ | ...{う Ugh}. (I)'m {帰る going home}. (I) {だけ just} {間違えた took the wrong} {道 street}!
-- wrong | レシピ を 、 盗[ぬす]み=盗む に 来[き]た=来る ん です か 。 | Have (you) {来た come} {盗み+に to steal} the {レシピ recipe}? | ぬ 、 盗[ぬす]む ！ ？ この 森[もり] が ！ ？ | {ぬ St}-{盗む steal}?! {この+森 Me, Mori}?!
+- near | いいえ 。 でも 、 たまたま に して は 、 よく いらっしゃいます=いらっしゃる ね 。 | {いいえ No}. {でも But} {いらっしゃいます you come} {よく rather often} {に+して+は for} "{たまたま by chance}". | … う 。 帰[かえ]る 。 道[みち] を 間違[まちが]えた=間違える だけ だ ！ | ...{う Ugh}. (I) am {帰る going home}. (I) {だけ just} {間違えた took the wrong} {道 street}!
+- wrong | レシピ を 、 盗[ぬす]み=盗む に 来[き]た=来る ん です か 。 | Have (you) {来た come} {盗み+に to steal} the {レシピ recipe}? | ぬ=塗る 、 盗[ぬす]む ！ ？ この 森[もり] が ！ ？ | {ぬ St}-{盗む steal}?! {この+森 Me, Mori}?!
 * wait .8
-[xn2sweetroom mid] The workshop. Chitose is washing beans, and doesn't turn a hair.
+[xn2sweetroom mid] The workshop, later. Mr. Mori has gone. Chitose doesn't turn a hair.
 chitose 92 plain wear=apron
 sota 248 puzzled wear=apron
 * noise kitchen
@@ -82,7 +83,7 @@ sota 248 puzzled wear=apron
 颯太> じゃあ 、 スパイ に して は 、 長[なが]すぎる ね 。 | {じゃあ Then} (it) is {長すぎる too long} {に+して+は for} a {スパイ spy}.
 千歳> スパイ なら 、 もう 少[すこ]し 、 上手[じょうず] に 隠[かく]れる でしょう 。 | {なら If} (he) were a {スパイ spy}, (he) {でしょう would surely} {隠れる hide} {もう+少し a little} {上手+に better}.
 chitose happy
-千歳> おじいちゃん も 、 おじいちゃん で ね 。 お菓子[かし] を 出[だ]す とき は 、 必[かなら]ず 、 「 たまたま 余[あま]った=余る 」 。 | And {おじいちゃん Grandpa} was {おじいちゃん#2 Grandpa}. {とき When} (he) {出す served} {お菓子 sweets}, (it) was {必ず always} "(they) {たまたま happened} to be {余った left over}".
+千歳> おじいちゃん も 、 おじいちゃん で ね 。 お菓子[かし] を 出[だ]す とき は 、 必[かなら]ず 、 「 たまたま 余[あま]った=余る 」 。 | And {おじいちゃん+も Grandpa}, {おじいちゃん#2+で for his part}. {とき When} (he) {出す served} {お菓子 sweets}, (it) was {必ず always} "(they) {たまたま happened} to be {余った left over}".
 * wait .6
 * sound phone-buzz
 chitose shock
@@ -96,23 +97,24 @@ chitose sweat
 * wait .8
 % 二十五個目[にじゅうごこめ] | Number Twenty-Five
 [xn2sweetroom close] Something small and brown is toasting over the heat. Sōta watches it with narrowed eyes.
++ xn2grill 170 190 76
 * noise kitchen
-* clock 14:10
+* clock 10:10
 sota C puzzled wear=apron
 * sound fry
-颯太> 二十五回目[にじゅうごかいめ] 。 今度[こんど] は 、 焼[や]いて=焼く みる 。 | {二十五回目 Number twenty-five}. {今度 This time}, (I)'ll {みる try} {焼いて toasting} (it). | think
+颯太> 二十五回目[にじゅうごかいめ] 。 今度[こんど] は 、 焼[や]いて=焼く みる 。 | {二十五回目 Number twenty-five}. {今度 This time}, (I) will {みる try} {焼いて toasting} (it). | think
 颯太> ピンク 、 白[しろ] 、 緑[みどり] 。 まだ 、 あった=ある の かもしれない 。 | {ピンク Pink}, {白 white}, {緑 green}. {かもしれない Maybe} there {あった were} {まだ more}. | think
 * sound thunder
 * wait .8
 [xn2sweetfrontrain wide weather=rain] Outside, it's pouring. The postal carrier is running for the roof with the mail bag held tight under a raincoat.
 * noise heavy-rain
-hayato 250 tired from=right by=run wear=raincoat
+hayato 250 tired from=right by=run wear=raincoat hat=cap
 * wait 1
 hayato 170 tired by=run
 * wait .6
-[xn2sweetshop mid] The postal carrier stands just inside the door, dripping, and holds out two dry letters.
+[xn2sweetshop mid] The postal carrier stands just inside the door, soaked through, and holds out a dry letter.
 * noise rain
-hayato 92 tired wear=raincoat hold=letter,r down,hold
+hayato 92 tired wear=raincoat hat=cap hold=letter,r down,hold
 sota 248 shock wear=apron
 配達員> … お手紙[てがみ] です 。 濡[ぬ]れて=濡れる いません=いる 。 手紙[てがみ] は 。 | ...(These) {です are} (your) {お手紙 letters}. (They) {いません aren't} {濡れて wet}. The {手紙 letters}, (that is).
 颯太> 配達員[はいたついん]さん は 、 びしょびしょ じゃ ない です か ！ | But {配達員さん you} are {びしょびしょ soaked}!
@@ -120,7 +122,7 @@ sota 248 shock wear=apron
 配達員> だいじょうぶ です 。 あと 、 百軒[ひゃっけん] だけ です から 。 | (I) {です am} {だいじょうぶ fine}. (It) is {だけ only} {百軒 a hundred} {あと more houses}.
 * wait .5
 [xn2sweetshop mid] Sōta has a small dish in one hand. On it, still hot, is one brown Nagori.
-hayato 92 tired wear=raincoat
+hayato 92 tired wear=raincoat hat=cap
 sota 248 plain wear=apron hold=xn2nagoribrown,both
 * mark offer
 ?> 配達員 | 仕事中[しごとちゅう] です ので 、 どうぞ 、 お気遣[きづか]い なく 。 | (I) {です am} {仕事中 working}, {ので so} {どうぞ please} {お気遣い+なく don't go to any trouble}. | 颯太
@@ -130,7 +132,7 @@ sota 248 plain wear=apron hold=xn2nagoribrown,both
 &= good | たまたま 、 焼[や]けた=焼ける | It Just Happened to Be Ready | たまたま makes a present light enough to take. わざわざ says how much work it was, and then it's heavy.
 ^ 「 たまたま 」 は 、 相手[あいて] の 負担[ふたん] を 軽[かる]く します 。 「 わざわざ 」 を 自分[じぶん] の こと に 使[つか]う と 、 「 あなた の ため に 、 大変[たいへん] だった 」 と 聞[き]こえます 。
 [xn2sweetshop mid] The postal carrier looks at the dish, at the rain, and at the dish again.
-hayato 92 sweat wear=raincoat
+hayato 92 sweat wear=raincoat hat=cap
 sota 248 happy wear=apron hold=xn2nagoribrown,both
 * noise rain
 配達員> … 味見[あじみ] 、 です か 。 それ なら 、 仕事[しごと] です ね 。 | ...(It) {です is} {味見 a tasting}? {それ+なら In that case} (it) {です#2 is} {仕事 work}, {ね isn't it}?
@@ -142,10 +144,10 @@ sota 248 happy wear=apron hold=xn2nagoribrown,both
 * noise rain
 + xn2sweetcase 250 168 84
 sota 250 sad wear=apron under=1
-hayato 110 tired wear=raincoat
+hayato 110 tired wear=raincoat hat=cap
 mori 50 plain from=left by=walk
 * wait .6
-森> おい 、 郵便[ゆうびん] の 人[ひと] 。 一[ひと]つ 、 余[あま]って=余る いる ぞ 。 食[た]べて=食べる やれ=やる 。 | {おい Hey}, {郵便+の+人 mail person}. There {いる is} {一つ one} {余って left over}. {食べて+やれ Be kind and eat} (it).
+森> おい 、 郵便屋[ゆうびんや]さん 。 一[ひと]つ 、 余[あま]って=余る いる ぞ 。 食[た]べて=食べる やれ=やる 。 | {おい Hey}, {郵便屋さん mail carrier}. There {いる is} {一つ one} {余って left over}. {食べて+やれ Be kind and eat} (it).
 hayato puzzled
 配達員> … 余[あま]って=余る いる ん です か 。 それ なら 。 | ...(It) {いる is} {余って left over}? {それ+なら In that case}.
 * wait .6
@@ -153,7 +155,7 @@ hayato puzzled
 % 最初[さいしょ] の 日[ひ] の 雨[あめ] | The Rain on the First Day
 [xn2sweetshop close] The postal carrier takes a bite. There's a small, crisp sound. Then their face changes.
 * noise rain
-hayato C plain wear=raincoat
+hayato C plain wear=raincoat hat=cap
 * sound snap
 * wait 1
 hayato shock
@@ -162,13 +164,13 @@ hayato shock
 * wait 1
 [xn2sweetfrontrain wide weather=rain cut=fade] Seven years ago, in the same heavy rain. A very young postal carrier stands under the edge of the roof, holding a letter that has turned to soup.
 * noise heavy-rain
-hayato 150 sad wear=raincoat
+hayato 150 sad wear=raincoat hat=cap down,hold hold=xn2wetletter,r
 * wait .6
 配達員> 七年[ななねん] 前[まえ] 、 最初[さいしょ] の 日[ひ] です 。 道[みち] に 迷[まよ]って=迷う 、 手紙[てがみ] を 一通[いっつう] 、 だめ に して=する しまって=しまう 。 | {七年 Seven years} {前 ago}, on (my) {最初 first} {日 day}. (I) {迷って got lost}, and {だめ+に+して+しまって ruined} {一通 one} {手紙 letter}. | off
 配達員> その 手紙[てがみ] が 、 こちら の おじい様[さま] 宛[あ]て でした=です 。 | {その That} {手紙 letter} {でした was} {宛て addressed} to (your) {おじい様 grandfather} {こちら here}. | off
 * wait .8
 [xn2sweetshop mid] Back in the shop. Everybody has forgotten about the rain.
-hayato 92 plain wear=raincoat
+hayato 92 plain wear=raincoat hat=cap
 sota 248 plain wear=apron
 * noise rain
 颯太> … 祖父[そふ] は 、 怒[おこ]りました=怒る か 。 | ...Did (my) {祖父 grandfather} {怒りました get angry}?
@@ -187,7 +189,7 @@ sota C shock wear=apron
 * sound heartbeat
 * wait 1
 [xn2sweetshop mid] The postal carrier stares at the last bite.
-hayato 92 shock wear=raincoat
+hayato 92 shock wear=raincoat hat=cap
 sota 248 happy wear=apron
 配達員> … 二十三個[にじゅうさんこ] も 、 いただいた=いただく のに 。 全然[ぜんぜん] 、 気[き]づきません=気づく でした 。 | ...{のに Even though} (I) have {いただいた had} {二十三個 twenty-three}. (I) {全然 never} {気づきません+でした noticed}.
 颯太> だから いつも 、 「 おせんべい 」 って … 。 | {だから So that's why} (it) was {いつも always} "{おせんべい rice crackers}"...
@@ -198,7 +200,7 @@ hayato sweat
 配達員> … いえ 。 たまたま 、 です 。 たまたま 、 この 道[みち] から 、 始[はじ]める だけ で 。 | ...{いえ No}. (It) {です is} {たまたま by chance}. (I) {だけ just} {たまたま#2 happen} to {始める start} {から from} {この this} {道 street}.
 * wait .6
 hayato happy
-配達員> では 、 残[のこ]り の 百軒[ひゃっけん] 、 行[い]って=行く きます=来る 。 | {では Well then}, (I)'m {行って+きます off} to the {残り+の remaining} {百軒 hundred houses}.
+配達員> では 、 残[のこ]り の 百軒[ひゃっけん] 、 行[い]って=行く きます=来る 。 | {では Well then}, (I) am {行って+きます off} to the {残り+の remaining} {百軒 hundred houses}.
 颯太> あの ！ 明日[あした] も 、 たまたま 、 焼[や]ける と 思[おも]います=思う 。 | {あの Um}! (I) {思います think} (one) {たまたま happens} to {焼ける be toasted} {明日 tomorrow}, {も too}.
 配達員> … 楽[たの]しみ です 。 | ...(I) {です am} {楽しみ looking forward} to (it).
 * wait 1
@@ -216,9 +218,9 @@ sota 262 puzzled from=right by=walk wear=apron
 mori shock
 * sound clack
 * wait .8
-[xn2sweetfront mid] They look at each other. They both look at the broom.
-mori 92 sweat hold=xn2broom,l
-sota 248 puzzled wear=apron
+[xn2sweetfront wide] They look at each other. They both look at the broom.
+mori 130 sweat hold=xn2broom,r
+sota 262 puzzled wear=apron
 * mark sweep
 森> … たまたま 、 ほうき を 、 持[も]って=持つ いた=いる だけ だ 。 | ...(I) {だけ just} {たまたま happened} to {いた be} {持って holding} a {ほうき broom}.
 * wait .8
@@ -250,12 +252,13 @@ sota 248 happy wear=apron
 颯太> おせんべい も 、 あります=ある 。 たまたま 。 | There {あります are} {おせんべい rice crackers}, {も too}. {たまたま By chance}.
 * sound sparkle
 * wait 1.5
-[xn2sweetshop wide cut=fade] Sōta comes in for the teacups. Chitose is standing in the dark shop with her back to the door, and the telephone at her ear.
+[xn2sweetshop wide cut=fade] Later that morning. Sōta comes back in with the empty teacups. Chitose is standing in the dark shop, with the telephone at her ear.
 * noise none
+* clock 9:10
 + xn2sweetcase 250 168 84
 chitose 180 sad down,ear hold=phone,r wear=apron
 sota 60 happy from=left by=walk wear=apron
-千歳> … はい 。 銀行[ぎんこう] へ は 、 私[わたし] が 伺[うかが]います=伺う 。 … 今月[こんげつ] いっぱい 、 です ね 。 … いえ 、 子供[こども] に は 、 まだ 。 | ...{はい Yes}. {私 I} will {伺います go} to the {銀行 bank}. ...{いっぱい Until the end} of {今月 this month}, {ね right}. ...{いえ No}, {まだ not yet}, to (my) {子供 child}.
+千歳> … はい 。 では 、 銀行[ぎんこう] の ほう へ 、 私[わたし] が 伺[うかが]います=伺う 。 … 今月[こんげつ] いっぱい 、 です ね 。 … いえ 、 子供[こども] に は 、 まだ 。 | ...{はい Yes}. {では Then} {私 I} will {伺います go} to the {銀行+の+ほう+へ bank}. ...{いっぱい Until the end} of {今月 this month}, {ね right}. ...{いえ No}, {まだ not yet}, to (my) {子供 child}.
 * mark bank
 sota puzzled
 * wait 2
@@ -279,8 +282,8 @@ mori 248 sad
 ? 森[もり]さん が 、 朝早[あさはや]く 店[みせ] の 前[まえ] を 掃[は]いて=掃く いた=いる の は 、 なぜ だ と 考[かんが]えられます=考える か 。 | 颯太[そうた] の 祖父[そふ] が 、 昔[むかし] 同[おな]じ こと を して=する くれた=くれる から です 。 | 颯太[そうた] に 、 掃除[そうじ] を 頼[たの]まれた=頼む から です 。 | 名残[なごり] の レシピ を 、 探[さが]して=探す いた=いる から です 。
 = sweep | For thirty years somebody swept as far as Mr. Mori's door. Now it's his turn, by chance. | Why was Mr. Mori probably sweeping in front of the shop?
 ^ 颯太[そうた] の 祖父[そふ] は 、 三十年[さんじゅうねん] 、 森[もり]さん の 店[みせ] の 前[まえ] まで 掃[は]いて いました 。 森[もり]さん は 、 その お返[かえ]し を して いる の です 。
-? 千歳[ちとせ] が 電話[でんわ] で 隠[かく]そう=隠す と して=する いた=いる こと は 、 何[なん] です か 。 | 「 豆屋[まめや]さん 」 で は なく 、 銀行[ぎんこう] と 話[はな]して=話す いる こと です 。 | 子供[こども] が 、 もう 一人[ひとり] いる こと です 。 | 森[もり]さん の 店[みせ] で 、 働[はたら]く こと です 。
-= bank | It was never the bean seller. She's going to the bank, and she hasn't told her child. | What was Chitose hiding, on the phone?
+? 千歳[ちとせ] が 、 颯太[そうた] に 隠[かく]して=隠す いる こと は 、 何[なん] です か 。 | 「 豆屋[まめや]さん 」 で は なく 、 銀行[ぎんこう] と 話[はな]して=話す いる こと です 。 | 豆[まめ] が 、 今月[こんげつ] いっぱい で 買[か]えなくなる=買う こと です 。 | 森[もり]さん の 店[みせ] で 、 働[はたら]く こと です 。
+= bank | It was never the bean seller. She's going to the bank, and she hasn't told her child. | What is Chitose hiding from Sōta?
 ^ 「 子供[こども] に は 、 まだ 」 の 後[あと] に は 、 「 話[はな]して いません 」 が 隠[かく]れて います 。
-~ たまたま is "by chance". わざわざ is "going to the trouble". 〜ついでに is "while I'm at it". And お気遣いなく is "please don't go to any trouble", which very often means "I'd love some tea".
+~ たまたま is "by chance". わざわざ is "going to the trouble". 〜ついでに is "while I'm at it". And お気遣いなく is a polite "please don't go to any trouble".
 ^ 「 〜 に して は 」 は 、 「 〜 と 考[かんが]える と 、 意外[いがい] に 」 と いう 意味[いみ] です 。 「 お気遣[きづか]い なく 」 は 、 丁寧[ていねい] に 遠慮[えんりょ] する 言[い]い方[かた] です 。
