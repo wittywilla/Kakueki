@@ -196,3 +196,23 @@ add('xn5binvite', b(-44, -46, 88, 92, '#FFFEFA', 2, 2.4) + ruby(0, -18, 15, [['�
 add('xn5bshellbig', o(0, 0, 62, 56, '#F2934A', 3) + L('M2-14q-8-5-3-12t19-3t10 23t-27 15t-35-22t21-34t48 3t18 44', 3.6) + `<g transform="translate(0 27) scale(1.100)">${shellDoor(0)}</g>`, [126, 114]);
 add('xn5bletters', [[-16, 6, -14], [14, 5, 10], [-12, -6, 6], [16, -7, -8], [0, 2, -3], [2, -13, 4]].map(([x, y, r]) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(.8)">${SET_PROPS.xn5bletter}</g>`).join(''), [72, 48]);
 add('xn5bmailbox', L('M0 0v-34', 9, '#8C8B92') + b(-20, -84, 40, 52, '#D8434E', 5, 2.6) + b(-13, -74, 26, 6, '#4A2230', 2, 1.6) + b(-12, -58, 24, 16, '#FFFEFA', 1, 1.6) + L('M-8-53H8M-8-48H4', 1.6), [44, 86]);
+
+// ---------- The last episodes of My Left, Your Right, The Color Shop and My Family Is Big ----------
+add('xn5bpole', L('M0 70V-60', 7) + L('M0 70V-60', 3.6, '#DDAA70') + p('M2-60Q16-68 28-58T52-58V-32Q38-24 28-32T2-32z', '#FFD045', 2.6), [56, 136]);
+const straw = p('M-46 8Q-44-4-22-6Q-22-30 0-30T22-6Q44-4 46 8Q0 22-46 8z', '#F6E3B4', 2.6) + p('M-22-6Q0 4 22-6V-13Q0-3-22-13z', '#3A3648', 2);
+add('xn5bstrawhat', straw, [94, 50]);
+// The inside of the hat, with a name in it in the same hand as the letter.
+add('xn5bhatinside', o(0, 0, 66, 50, '#F6E3B4', 3) + o(0, 0, 40, 30, '#DDB867', 2.4) + b(-24, -12, 48, 24, '#FFFEFA', 2, 1.8) + say(0, 7, 19, 'もも', INK), [134, 102]);
+// From Momo's window: two houses across the street, and the one on the right has a green umbrella stand outside. Everything inside is dark against the light.
+const acrossHouse = (x, c) => p(`M${x - 46} 78L${x} 46L${x + 46} 78z`, '#5A8FB8', 2.4) + b(x - 36, 78, 72, 52, '#F7E7C8', 0, 2.4) + b(x - 28, 88, 20, 18, '#CDEBF7', 1, 1.8) + b(x + 6, 90, 20, 40, '#C9A063', 0, 2) + c;
+const swing = x => L(`M${x - 12} 130L${x - 8} 108M${x + 12} 130L${x + 8} 108M${x - 9} 109h18`, 2.4) + o(x, 120, 6, 6, '#FFD045', 1.8);
+const windowView = all('#EBD8E4') + b(44, 14, 252, 132, '#CDE9F4', 2, 4) + flat(46, 118, 248, 26, '#A6CF8A') + flat(46, 130, 248, 14, '#D9D1C4') + acrossHouse(110, '') + acrossHouse(230, swing(276)) + L('M170 14V146', 4) + L('M44 146H296', 7) + p('M30 6Q50 80 34 150H8V6z', '#F59AB5', 2.6) + p('M310 6Q290 80 306 150H332V6z', '#F59AB5', 2.6);
+SET_PLACES.xn5bmomoroom = wide => wide ? windowView + floor('#D9B48A') : near(windowView);
+add('xn5bmomoletter', b(-60, -42, 120, 84, '#FFFEFA', 2, 2.6) + ruby(0, -10, 17, [['友', 'とも'], ['達', 'だち'], ['に']]) + say(0, 14, 13, 'なって ください', INK) + `<g transform="translate(-4 32) scale(.24)">${straw}</g>` + say(28, 34, 11, 'もも', INK), [122, 86]);
+// The front of the color shop on a snowy night forty years ago.
+const snowFront = wide => SET_PLACES.xn5bcolorfront(wide) + many(34, i => o((i * 53) % 350 - 5, (i * 31) % 150, 2.2, 2.2, W, 0)) + (wide ? flat(-60, 168, 460, 50, '#F4F8FC') : '');
+SET_PLACES.xn5bsnowfront = snowFront;
+add('xn5bcloudpic', b(-40, -30, 80, 60, '#FFFEFA', 2, 2.4) + p('M-24 2q-4-12 8-13q6-12 19-5q13-3 14 9q9 3 4 11q-24 5-45-2z', '#9FA3B2', 2.2) + L('M-14 10l-3 10M-2 10l-3 10M10 10l-3 10', 2, '#6C9BD2'), [82, 62], [0, 20, 62, 0]);
+add('xn5bbeardtip', p('M-4-4Q0 9 4-4z', '#9FA3B2', 1.4), [10, 14]);
+// The post where the family marks how tall everybody is.
+add('xn5bheights', b(-38, -94, 76, 188, '#D9A870', 1, 3) + L('M-26-94V94M22-94V94', 1.2, '#BD8750') + [['いちこ', -70], ['じろう', -48], ['みつ', -12], ['よつば', 8], ['ごま', 44], ['ポン', 70]].map(([t, y], i) => L(`M-38 ${y}h22`, 3, i === 5 ? RED : K) + say(8, y + 5, 15, t, i === 5 ? RED : INK)).join(''), [80, 192]);

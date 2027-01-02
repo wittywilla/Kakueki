@@ -1,0 +1,200 @@
+# a-n5-tcs-5 | N5 | 灰色[はいいろ] を ください | Gray, Please
+@ kind anime
+@ series the-color-shop 5
+@ subtitles on
+@ about Everybody wants gray today, and it's the one color the shop hasn't got. Hoshiro knows where it went.
+@ stamp soft double #8C8FA0 #3A3648 | 灰色 | GRAY, PLEASE | xn5bjarempty 50 54 130
+@ person koneko animal=cat,white looks=either age=small top=tee,white legs=shorts,cream
+@ person mukashi animal=goat,gray looks=masculine age=adult top=suit,brown,red legs=pants,brown shoes=black
+@ cast はいいろ haiiro I Gray
+@ cast ヤギさん yagi J Yagi
+@ cast ケロ kero Y Kero
+@ cast ペニー penny M Penny
+@ cast ホシロ先生 hoshiro D Hoshiro
+@ word ヤギさん | Yagi (a goat)
+@ word ヤギ | a goat; Yagi
+@ word はいいろ | Gray
+@ word えっ | huh?
+@ word あっ | oh!
+@ word 思[おも]い出[で] | a memory
+@ word 灰色[はいいろ] | gray
+@ word ホシロ先生[せんせい] | Hoshiro
+@ word 四十年前[よんじゅうねんまえ] | forty years ago
+@ word びん | a jar; a bottle
+@ word 雲[くも] | a cloud
+@ word ペニー | Penny
+@ word 石[いし] | a stone
+@ word うれしい | happy, glad
+@ word かきたい | want to draw
+@ word ホシロ | Hoshiro
+@ word 白[しろ] | white
+@ word 子猫[こねこ] | a kitten
+% 灰色[はいいろ] の 日[ひ] | A Gray Day
+[xn5bcolors wide] The shop. Kero the small frog is standing in front of Gray, on tiptoe.
+* noise rain
+kero 166 happy
+haiiro 60 happy
+yagi 276 plain
+はいいろ> いらっしゃいませ ！ 緑[みどり] です か ？ | Welcome! Is it green?
+ケロ> いいえ 。 | No.
+haiiro puzzled
+はいいろ> … 赤[あか] です か ？ | ...Is it red?
+ケロ> いいえ 。 雨[あめ] の 雲[くも] を 、 かきたい=かく です 。 | No. I want to draw a rain cloud.
+* wait .6
+[xn5bcolors mid] Kero looks up at the shelves, and then straight at the cat.
+* noise rain
+haiiro 92 plain
+kero 250 happy
+?> ケロ | 灰色[はいいろ] を 、 ください ！ | I'd like gray, please! | はいいろ
+- right | すみません 。 灰色[はいいろ] は 、 ありません=ある 。 | I'm sorry. We haven't got any gray.
+- near | すみません 。 灰色[はいいろ] は 、 いません=いる 。 | I'm sorry. Gray isn't here. | えっ ？ 灰色[はいいろ] の 猫[ねこ] は 、 います=いる よ ！ | Huh? There's a gray cat right here!
+- wrong | はい 、 どうぞ ！ | Yes, here you are! | … この びん は 、 空[から] です よ 。 | ...This jar's empty.
+[xn5bcolors mid missed=1] Kero points at the cat. The cat looks behind them to see who's there.
+* noise rain
+haiiro 92 puzzled
+kero 250 laugh out,down
+ケロ> ここ です ！ 灰色[はいいろ] ！ | Right here! Gray!
+* wait .6
+[xn5bcolors wide] Penny the penguin has come in, too, and Hoshiro the owl. They're all soaked.
+* noise rain
+haiiro 36 shock k=.8
+kero 104 plain k=.8
+penny 164 happy k=.8
+hoshiro 226 happy k=.8
+yagi 296 sad k=.8
+ペニー> 灰色[はいいろ] を 、 ください ！ 石[いし] の 色[いろ] です 。 | Gray, please! It's for a stone.
+ホシロ先生> わたし も 、 灰色[はいいろ] を 、 ください 。 鉛筆[えんぴつ] の 色[いろ] です 。 | I'd like gray, too, please. The color of a pencil.
+* mark everybody
+* wait .6
+[xn5bcolors mid] Yagi puts down a cup of cold tea. He doesn't look at anybody.
+* noise rain
+haiiro 92 puzzled
+yagi 250 sad
++ tea 176 182 50
+ヤギさん> … 灰色[はいいろ] は 、 ありません=ある 。 | ...We haven't got any gray.
+* wait 1
+haiiro plain
+はいいろ> どうして です か 。 | Why not?
+* wait 1.2
+ヤギさん> … お茶[ちゃ] が 、 冷[つめ]たい です ね 。 | ...The tea's cold, isn't it?
+yagi 300 sad by=walk in=1
+yagi offR by=walk in=1
+* wait .6
+* titles
+% 四十年前[よんじゅうねんまえ] | Forty Years Ago
+[xn5bcolors mid] Hoshiro waits until Yagi has gone into the back. Then they speak very quietly.
+* noise rain
+haiiro 92 plain
+hoshiro 250 plain
+ホシロ先生> 四十年前[よんじゅうねんまえ] 、 ヤギ さん は 、 灰色[はいいろ] でした=です 。 | Forty years ago, Yagi was gray.
+はいいろ> はい 。 写真[しゃしん] を 、 見[み]ました=見る 。 | Yes. I saw the photo.
+* wait .6
+ホシロ先生> 雪[ゆき] の 日[ひ] でした=です 。 | It was a snowy day.
+[xn5bsnowfront wide cut=fade] Forty years ago, at night, in the snow. In front of the shop there's a kitten, so white that there's hardly any kitten there.
+* noise wind
+koneko 200 sad
+* wait 1.4
+mukashi 76 shock from=left by=walk in=1.6
+ホシロ先生> 店[みせ] の 前[まえ] に 、 子猫[こねこ] が 、 いました=いる 。 | There was a kitten in front of the shop. | off
+ホシロ先生> 色[いろ] が 、 ありませんでした=ある 。 | It didn't have any color. | off
+* mark kitten
+* wait 1
+[xn5bsnowfront wide] The gray goat kneels in the snow. He puts a jar down in front of the kitten. It's full of gray.
+* noise wind
+mukashi 116 happy pose=kneel
+koneko 236 puzzled
++ xn5bjargray 180 184 84
+* wait 1.2
+ホシロ先生> ヤギ さん は 、 灰色[はいいろ] を 、 全部[ぜんぶ] 、 あげました=あげる 。 | Yagi gave it his gray. All of it. | off
+* mark gave
+* sound sparkle
+* wait 1.6
+[xn5bsnowfront wide] The goat is white. The kitten is gray, and fast asleep on their feet.
+* noise wind
+yagi 110 happy
+haiiro 220 sleepy k=.58 wear=blanket
+* wait 2.2
+% わたし の 色[いろ] | My Color
+[xn5bcolors mid cut=fade] The cat looks at their own two gray paws for a very long time.
+* noise rain
+haiiro 120 shock front,front
+* wait 2
+はいいろ> … わたし です か 。 | ...Is it me?
+* wait 1
+ホシロ先生> はい 。 | Yes. | off
+* wait 1
+haiiro cry
+* wait 1.4
+[xn5bcolors mid] Yagi comes back with hot tea. He stops.
+* noise rain
+haiiro 92 cry
+yagi 250 shock
++ tea 176 182 50
+* wait 1
+?> ヤギさん | … どうして 、 泣[な]いて=泣く います=いる か 。 | ...Why are you crying? | はいいろ
+- right | うれしい です から 。 | Because I'm happy.
+- near | 楽[たの]しい です から 。 | Because I'm having fun. | 楽[たの]しい ？ … でも 、 泣[な]いて=泣く います=いる よ 。 | Fun? ...But you're crying.
+- wrong | お茶[ちゃ] が 、 冷[つめ]たい です から 。 | Because the tea's cold. | 今日[きょう] は 、 温[あたた]かい です よ 。 | It's hot today.
+&= good | うれしい です | Happy | うれしい is being happy about something that's happened. 楽しい is having a good time. This was the first one.
+^ 「 うれしい 」 は 、 今[いま] の 気持[きも]ち です 。
+[xn5bcolors mid] Yagi looks at the cat, and then at the place where the owl was standing. He understands.
+* noise rain
+haiiro 92 cry
+yagi 250 sweat
+ヤギさん> … ホシロ 先生[せんせい] です ね 。 | ...Hoshiro told you, didn't they?
+* wait .8
+haiiro laugh
+はいいろ> はい 。 | Yes.
+yagi happy
+* wait 1
+&= oops | 温[あたた]かい お茶[ちゃ] | Hot Tea | 楽しい is having a good time, and うれしい is being happy about something. You can cry from うれしい. Nobody cries from cold tea.
+^ 泣[な]く 時[とき] は 、 「 うれしい 」 です 。 「 楽[たの]しい 」 じゃ ない です 。
+[xn5bcolors mid] Yagi gives the cat a cup of tea. It's the first hot one anybody's ever had in this shop.
+* noise rain
+haiiro 92 sad
+yagi 250 happy
++ tea 158 182 62
+はいいろ> … 温[あたた]かい です 。 | ...It's warm.
+haiiro cry
+yagi sweat
+ヤギさん> えっ ！ また です か ！ | What! Again?!
+* wait .8
+&= always
+% 空[から] の びん | The Empty Jar
+[xn5bcolors wide] Night. The shop is closed. The cat takes an empty jar and puts it in the gap on the shelf.
+* noise rain
+haiiro 240 plain
++ xn5bjarempty 105 98 72
+はいいろ> 明日[あした] 、 みんな 、 また 、 来[き]ます=来る 。 | Everybody's coming back tomorrow.
+* wait .8
+はいいろ> 灰色[はいいろ] の 思[おも]い出[で] … 。 | A memory of gray...
+* mark jar
+haiiro puzzled
+* wait 1.4
+haiiro proud
+* wait 1
+&= before | 何[なに] も ありません=ある | There's Nothing in This Jar
+[tabletop close] An old photo. A young goat, in a brown jacket. And the goat is gray.
+* noise none
++ xn5bgoatphoto 170 100 190
+はいいろ> … この ヤギ さん は 、 灰色[はいいろ] です 。 | ...This goat is gray. | off
+* wait 1
+ヤギさん> 昔[むかし] です 。 | That was a long time ago. | off
+&= next | 灰色[はいいろ] は どんな 色[いろ] です か | What Gray Is For
+[xn5bcolors wide] The cat is standing in front of an empty jar, with their eyes shut. Everybody's waiting.
+haiiro 80 sleepy
+kero 200 puzzled k=.8
+penny 250 puzzled k=.8
++ xn5bjarempty 140 180 90
+はいいろ> 灰色[はいいろ] は … 。 | Gray is...
+? ケロ は 、 どうして 灰色[はいいろ] が ほしい です か 。 | 雨[あめ] の 雲[くも] を かきたい=かく から 。 | 石[いし] を かきたい=かく から 。 | 猫[ねこ] に なりたい=なる から 。
+= | 雨の雲を、かきたいです: Kero wants to draw a rain cloud. Penny wanted gray for a stone. | Why does Kero want gray?
+^ 雨[あめ] の 雲[くも] は 、 灰色[はいいろ] です 。
+? ヤギ さん は 、 だれ に 灰色[はいいろ] を あげました=あげる か 。 | 子猫[こねこ] に | ホシロ 先生[せんせい] に | ケロ に
+= gave | To a kitten in the snow with no color at all. He gave it everything he had. | Who did Yagi give his gray to?
+^ 雪[ゆき] の 日[ひ] 、 店[みせ] の 前[まえ] に 子猫[こねこ] が いました 。
+? その 子猫[こねこ] は 、 今[いま] 、 どこ に います=いる か 。 | この 店[みせ] に います=いる 。 | 雪[ゆき] の 中[なか] に います=いる 。 | わかりません=わかる 。
+= kitten | わたしですか: the cat who wanted to get rid of gray was wearing Yagi's. | Where's that kitten now?
+^ 灰色[はいいろ] の 猫[ねこ] です 。 毎日[まいにち] 、 この 店[みせ] で 働[はたら]いて います 。
+~ あげます is "give", away from you or between other people. The one who gets it takes に: 子猫に、あげました.
+^ 「 だれ に 」 「 何[なに] を 」 「 あげました 」 。
