@@ -8,6 +8,11 @@
 @ cast おばあさん gran G Grandma
 @ cast ハル haru B Haru
 @ cast ニニ kid P Nini
+@ word ごはん | a meal, rice
+@ word つぎ | next
+@ word じゅう | ten
+@ word サン | San, like the number three
+@ word ろく | six
 @ word いち | one
 @ word に | two
 @ word さん | three
@@ -53,6 +58,8 @@ mike plain
 + x0kittenpeek 90 130 110
 + x0bush 90 192 105
 mike 220 shock hold=lantern,r
+// Nini is a drawing, and not one of the figures. This speck behind the bush is where the voice comes from.
+kid 90 plain k=.2 g=188
 * mark ears
 * wait .8
 ?> ニニ | … もう いい よ … | ...Ready... | ミケ

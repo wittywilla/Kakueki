@@ -6,6 +6,13 @@
 @ stamp scallop beads #2F7D5B #B3352B | よん ご | ろく | x0duck 30 74 62; x0kittenduck 68 78 66
 @ cast ミケ mike n Mike
 @ cast ハル haru B Haru
+@ word はち | eight
+@ word きゅう | nine
+@ word じゅう | ten
+@ word つぎ | next
+@ word かさ | an umbrella
+@ word さかな | fish
+@ word なな | seven
 @ word いち | one
 @ word に | two
 @ word さん | three

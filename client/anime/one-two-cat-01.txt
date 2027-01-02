@@ -6,6 +6,10 @@
 @ stamp soft double #0B6291 #B3352B | いち に | ねこ | x0kitten 50 74 92
 @ cast ミケ mike n Mike
 @ cast おばあさん gran G Grandma
+@ word よん | four
+@ word ふたつ | two things
+@ word ご | five
+@ word ろく | six
 @ word いち | one
 @ word に | two
 @ word さん | three

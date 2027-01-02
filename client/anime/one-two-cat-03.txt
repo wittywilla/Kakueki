@@ -8,6 +8,13 @@
 @ cast ハル haru B Haru
 @ cast マイマイ maimai T Maimai
 @ cast ニニ kid P The kitten
+@ word ま | the first sound of まあ だ だ よ
+@ word はやい | quick, fast
+@ word あした | tomorrow
+@ word つぎ | next
+@ word なに | what
+@ word ろく | six
+@ word よん | four
 @ word いち | one
 @ word に | two
 @ word さん | three
