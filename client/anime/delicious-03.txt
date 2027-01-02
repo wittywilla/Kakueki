@@ -32,7 +32,7 @@
 @ word ケーキ | a cake
 @ word アイス | ice cream
 % あつい 、 つめたい 、 からい 、 あまい | Hot, Cold, Spicy, Sweet
-[street wide time=night] Inoue is out. Ponkotsu stands behind the counter with a wide smile, and drops one thing after another into a bowl.
+[street wide time=night] Inoue is out. Ponkotsu stands behind the stall with a wide smile, and drops one thing after another into a bowl.
 * noise crickets
 + x0stallback 170 192 100 back
 ponkotsu 170 proud under=1 g=176

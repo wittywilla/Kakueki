@@ -168,3 +168,26 @@ add('x0strangebowl', bowl('#8F7BB5', noodles + p('M-12-22q-1-12 7-14q2-7 7-3q8 1
 // Shaved ice, in a glass dish.
 add('x0ice', p('M-16-20h32q-2 12-11 15v3h6v2h-22v-2h6v-3q-9-3-11-15z', '#DDF0F8', 2.2) + p('M-17-20q1-10 7-12q1-10 10-11q9 1 10 11q6 2 7 12z', W, 2.2) + p('M-12-29q3-13 12-14q9 1 12 14q-4 5-8 1q-4 5-8 0q-4 4-8-1z', '#E5483F', 1.6) + L('M12-34l12-12', 2.6) + o(25, -47, 3, 4, '#DCE6EE', 1.6), [29, 52], [-14, -2, 20, 0]);
 add('x0oilcan', p('M-15-20h22v20h-22z', '#5FAE6B', 2.2) + p('M-15-20q11-12 22 0z', '#5FAE6B', 2.2) + L('M-4-26l22-10', 3.4) + L('M-15-16q-9 2-8 8q2 5 8 4', 2.6) + p('M-4-15q6 7 0 10q-6-3 0-10z', '#FFD04A', 1.4), [24, 37], [-18, 2, 30, 0]);
+
+// ---------- Big Bench, Small Bench ----------
+// An elephant and a mouse. The elephant is far taller than the bench, and sits with its back to nobody: seen from the side, facing right.
+const HIDE = '#A9B4C4', EARS = '#C7B3C0';
+const elephant = ({ eye = 'open', trunk = 'down', ears = 0, y = 0, blush = 0 }) => `<g transform="translate(0 ${y})">` + p('M-62-38q-16-4-14-22', 'none', 7) + p('M-62-38q-16-4-14-22', 'none', 2.6, HIDE)
+  + p('M-64 0v-40q-4-52 46-56q34-2 42 30v66h-26v-20h-34v20z', HIDE, 2.8) + L('M-60-3h20M4-3h18', 1.6)
+  + p({ down: 'M44-100q20 6 20 34q0 26-2 50q-1 9-9 9t-8-9q3-26 0-44q-4-8-14-10', up: 'M42-104q20 4 30-14q6-14-2-26q-5-7 2-11t13 4q12 20 2 42q-14 26-44 30', out: 'M44-100q16 10 42 8q14-2 18 6t-6 14q-36 10-62-4' }[trunk], HIDE, 2.8)
+  + p('M-6-88q-2-38 30-40q32-2 34 32q0 30-30 32q-32 0-34-24z', HIDE, 2.8)
+  + p(ears ? 'M4-122q-34-20-46 4q-8 30 12 46q20 10 34-10z' : 'M4-118q-26-12-36 8q-6 26 6 44q14 14 28-6q6-22 2-46z', EARS, 2.6)
+  + (eye === 'open' ? o(34, -102, 3.2, 4.2, K, 0) + o(35.2, -103.6, 1.1, 1.1, W, 0) : eye === 'shut' ? L('M28-101q5 4 11 0', 2.2) : eye === 'glad' ? L('M28-100q5-7 11 0', 2.4) : o(34, -101, 3, 4, K, 0) + L('M27-110l11-3', 2) + p('M38-94q6 9 0 12q-6-3 0-12z', '#9BD4EE', 1.3))
+  + (blush ? o(40, -91, 5, 2.6, '#F39CA6', 0) : '') + p('M44-82q8 4 13-3', 'none', 2) + p('M40-80q3 9 12 8q-3-5-4-10z', W, 1.8) + '</g>';
+const mouse = ({ eye = 'open', arms = 'down', more = '' }) => L('M-9-4q-14 2-14-7t8-6', 2.4) + p('M-10 0q-3-18 9-20q13 1 11 20z', '#C9A27C', 2) + o(-9, -35, 7, 7.5, '#C9A27C', 2) + o(-9, -35, 4, 4.4, '#F3C5B8', 0) + o(10, -36, 7, 7.5, '#C9A27C', 2) + o(10, -36, 4, 4.4, '#F3C5B8', 0) + p('M-10-24q0-11 11-11q12 1 12 10q-1 8-12 8t-11-7z', '#C9A27C', 2)
+  + (eye === 'open' ? o(-3, -26, 1.6, 2.1, K, 0) + o(6, -26, 1.6, 2.1, K, 0) : eye === 'glad' ? L('M-6-26q3-4 6 0M3-26q3-4 6 0', 1.6) : eye === 'shut' ? L('M-6-26q3 2 6 0M3-26q3 2 6 0', 1.6) : L('M-6-29l5 2M9-29l-5 2', 1.5) + o(-3, -25, 1.5, 2, K, 0) + o(6, -25, 1.5, 2, K, 0)) + o(1.5, -22, 1.7, 1.3, '#3B3346', 0) + L('M-1-20q2.5 2 5 0', 1.2)
+  + L({ down: 'M-7-13l-4 6M8-13l4 6', up: 'M-7-14l-8-8M8-14l8-8', out: 'M-7-13l-5 5M8-13l11-3' }[arms], 2.6) + o(-4, -1, 4.5, 2.2, '#F3C5B8', 1.4) + o(5, -1, 4.5, 2.2, '#F3C5B8', 1.4) + more;
+for (const [n, a] of Object.entries({ x0elephant: {}, x0elephantglad: { eye: 'glad', trunk: 'up', blush: 1 }, x0elephantsad: { eye: 'sad' }, x0elephantout: { trunk: 'out' }, x0elephantsleep: { eye: 'shut', ears: 1 }, x0elephantears: { ears: 1, trunk: 'out' } })) add(n, elephant(a), [108, 162]);
+for (const [n, a] of Object.entries({ x0mouse: {}, x0mouseglad: { eye: 'glad', arms: 'up' }, x0mousecross: { eye: 'cross' }, x0mousesleep: { eye: 'shut' }, x0mouseout: { arms: 'out' } })) add(n, mouse(a), [24, 44]);
+// The bench: as it is, bent by somebody heavy, and broken. Its seat is at y=-34.
+const legs = L('M-70-30v30M70-30v30M-70-12h12M58-12h12', 5) ;
+add('x0bench', legs + b(-84, -38, 168, 9, '#C49A5A', 3, 2.4), [86, 40]);
+add('x0benchbent', L('M-72-32l4 32M72-32l-4 32', 5) + p('M-86-42q86 30 172 0l2 8q-88 32-176 0z', '#C49A5A', 2.4), [90, 44]);
+add('x0benchbroken', L('M-72-28l-8 28M72-28l8 28', 5) + p('M-86-36l84 30l-4 8l-84-29zM86-36l-82 30l5 8l80-29z', '#C49A5A', 2.4) + L('M-8-6l5-4l4 5l4-6', 2), [90, 40]);
+add('x0smallbench', L('M-16-12v12M16-12v12', 3.4) + b(-21, -16, 42, 5, '#E4C08A', 2, 2), [23, 18]);
+add('x0bigbench', L('M-104-44v44M104-44v44M0-44v44', 9) + b(-122, -56, 244, 15, '#A9784A', 4, 2.8) + L('M-110-49h80M10-49h90', 1.4), [124, 58]);
