@@ -1,5 +1,7 @@
 # Can You Swim? (およげますか)
 
+Watch: in order
+
 N5, step 12. Season 1 has 6 episodes. **This page gives away the ending.**
 
 **The question:** Who in the beginners' class is telling the truth about swimming?
@@ -28,9 +30,13 @@ Penda is a penguin, and can't swim. At work they've said so many times that they
 - Penda is "they". The company is the one with the lost property, but this isn't that story.
 - The event is the pool's fortieth birthday.
 - The swim is on August 30th at two o'clock. Episode 4 is two weeks before it. The notice: このクラスは なつで おわります。 Kai has taught there for twenty years.
-- The office's trip to the sea is a month after episode 1. Emi has told everybody at work about the poster, and the president is coming.
+- The office's trip to the sea was to be a month after episode 1. In episode 4 Emi sees the poster and changes it: everybody goes to the pool instead, and the president is coming.
 - Shizu has known that Penda can't swim since the first day: それは、ペンダさんの話ですから. She's making a hundred rice balls.
-- "The girl on TV" (テレビの人) is how Shizu, Penda and Noa talk about Noa's swimming without saying so.
+- "The person on TV" (テレビの人) is how Shizu, Penda and Noa talk about Noa's swimming without saying so.
 - Kai has put his whistle away (episode 2). Penda told him that Penda was the one who's scared of it.
 - Episode 4 ends with a woman's voice (I) at the pool door: ノア？ It's Noa's old coach.
 - The island: three trees, and nobody there.
+- Noa's old coach is 森コーチ (Coach Mori, "she", voice I, red tracksuit). She can't swim either, and joins the class. Noa has her whistle now, and blows it very softly (ぴっ).
+- Penda did three meters at most before the day. On the day they float on their back, feet first, and take eleven minutes: the slowest in the pool's history. Emi, the president and a good part of the town can't swim either.
+- The class goes on in fall and winter, with thirty new pupils. Kai lost his voice on the day.
+- Shizu gets to the island with all five of them, with Kai and Mori in the boat. She'd left her light on so that she could see her window from there (`xn5cfromisland`).

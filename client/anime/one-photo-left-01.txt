@@ -11,6 +11,8 @@
 @ cast ユウ yu A Yū
 @ cast 太田さん ota R Mr. Ōta
 @ cast 男の人 - S A delivery driver
+@ word おじいちゃん | Grandpa
+
 @ word あと | left, remaining
 @ word 二十三枚[にじゅうさんまい] | twenty-three (flat things)
 @ word 二十四枚[にじゅうよんまい] | twenty-four (flat things)
@@ -28,6 +30,7 @@
 @ word いらっしゃいませ | welcome (said in shops)
 @ word いらっしゃい | welcome (said in small shops)
 @ word 変[へん] | strange
+@ word 一枚目[いちまいめ] | the first (photo)
 [xn5cmeiroom wide] Mei works at a laptop in a tidy, quiet room. There are parcels in the corner. The doorbell rings, and she jumps.
 * noise none
 + chair 132 190 90 back
@@ -36,16 +39,16 @@ mei 132 tired pose=sit face=-1 feet=slippers
 * sound doors
 mei shock
 * wait .5
-男の人> お荷物[にもつ] です 。 | Delivery. | off
+男の人> お荷物[にもつ] です 。 | {お荷物 A package}. | off
 * wait .8
 mei sweat
 * mark quiet
-メイ> … 。 … は 、 はい 。 | ...Y-Yes.
-男の人> ここ に 置[お]きます=置く ね 。 | I'll {置きます leave} it {ここ here}. | off
+メイ> … 。 … は 、 はい 。 | ...Y-{はい Yes}.
+男の人> ここ に 置[お]きます=置く ね 。 | (I) {置きます will leave} (it) {ここ here}, {ね OK}? | off
 * sound drop
 * wait .7
 mei sad
-メイ> 二週間[にしゅうかん] 、 この 人[ひと] と だけ 話[はな]しています=話す 。 | For {二週間 two weeks}, that's the {だけ only} {人 person} I've talked to. | think
+メイ> 二週間[にしゅうかん] 、 この 人[ひと] と だけ 話[はな]しています=話す 。 | For {二週間 two weeks}, (I) {話しています have talked} {だけ only} {と with} {この this} {人 person}. | think
 * wait .8
 * sound doors
 mei shock
@@ -55,24 +58,24 @@ mei shock
 jii 234 plain hold,down hold=xn5cfilmcam,l feet=slippers
 mei 116 puzzled feet=slippers
 * wait .6
-おじいさん> メイ は 、 毎日[まいにち] 、 家[いえ] に います=いる ね 。 | You're at {家 home} {毎日 every day}, {メイ Mei}.
-メイ> 仕事[しごと] です から 。 | It's where I {仕事 work}.
+おじいさん> メイ は 、 毎日[まいにち] 、 家[いえ] に いる ね 。 | {メイ Mei}, (you) {いる are} at {家 home} {毎日 every day}, {ね right}?
+メイ> 仕事[しごと] です から 。 | (That) {です is} {から because} of {仕事 work}.
 * wait .5
-おじいさん> … いい 天気[てんき] です よ 。 はい 、 これ 。 | ...It's a beautiful day out. {はい Here}, take {これ this}.
-メイ> … カメラ ？ 誰[だれ] の です か 。 | ...A {カメラ camera}? {誰 Whose} is it?
+おじいさん> … いい 天気[てんき] だ よ 。 はい 、 これ 。 | ...(It) {だ is} {いい nice} {天気 weather}. {はい Here}, (take) {これ this}.
+メイ> … カメラ ？ 誰[だれ] の です か 。 | ...A {カメラ camera}? {誰 Whose} {です is} (it)?
 * camera in to=jii zoom=1.7 in=0
 jii sweat
 * mark grandpa
 * wait 1
-おじいさん> … 知[し]りません=知る 。 | ...{知りません No idea}.
+おじいさん> … 知[し]らない=知る 。 | ...{知らない No idea}.
 * wait .6
 jii plain
-おじいさん> あと 一枚[いちまい] です 。 | There's {一枚 one photo} {あと left}.
+おじいさん> あと 一枚[いちまい] だ よ 。 | {一枚 One} (photo) {あと left}.
 * camera home in=0
 mei puzzled hold,down hold=xn5cfilmcam,l
 jii plain down,down hold=none
 * wait .5
-メイ> あと 一枚[いちまい] ？ … おじいさん ？ | {一枚 One} {あと left}? ...{おじいさん Grandpa}?
+メイ> あと 一枚[いちまい] ？ … おじいちゃん ？ | {一枚 One} (photo) {あと left}? ...{おじいちゃん Grandpa}?
 jii offR by=run
 * sound door-close
 * wait .9
@@ -86,7 +89,7 @@ mei 130 sweat down,hold hold=xn5cfilmcam,r from=left by=walk in=1.4
 メイ> … こんにちは 。 こんにちは ？ … こんにちは ！ | ...{こんにちは Hello}. {こんにちは#2 Hello}? ...{こんにちは#3 Hello}! | whisper
 * wait .7
 mei puzzled
-メイ> … 練習[れんしゅう] です 。 | ...I'm {練習 practicing}.
+メイ> … 練習[れんしゅう] です 。 | ...(This) {です is} {練習 practice}.
 * wait .8
 mei happy
 メイ> こんにちは 。 | {こんにちは Hello}.
@@ -106,35 +109,39 @@ mei 84 sweat down,hold hold=xn5cfilmcam,r from=left by=walk in=1.3
 yu happy
 ユウ> あ 、 いらっしゃいませ ！ | {あ Oh}, {いらっしゃいませ welcome}!
 * wait .8
-メイ> … こ 、 こ … こんにちは 。 | ...H-H...{こんにちは Hello}.
+メイ> … こ 、 こ … こんにちは 。 | ...{こ H}-{こ#2 H}...{こんにちは Hello}.
 * wait .5
-ユウ> 古[ふる]い カメラ です ね 。 … 誰[だれ] の です か 。 | That's an {古い old} {カメラ camera}. ...{誰 Whose} is it?
+ユウ> 古[ふる]い カメラ です ね 。 … 誰[だれ] の です か 。 | (That) {です is} an {古い old} {カメラ camera}, {ね isn't it}? ...{誰 Whose} {です#2 is} (it)?
 mei plain
-メイ> わかりません=わかる 。 | I {わかりません don't know}.
+メイ> わかりません=わかる 。 | (I) {わかりません don't know}.
+ユウ> お名前[なまえ] は ？ | (Your) {お名前 name}?
+メイ> メイ です 。 | (I) {です am} {メイ Mei}.
 [tabletop close] The top of the camera, close up. In its little window is the number 23.
 * noise none
 + xn5ccounter 170 100 190
 * sound pick
 * wait .7
-ユウ> 二十三枚[にじゅうさんまい] 、 もう 撮[と]りました=撮る ね 。 | {二十三枚 Twenty-three} have {もう already} been {撮りました taken}. | off
-ユウ> この フィルム は 、 全部[ぜんぶ] で 二十四枚[にじゅうよんまい] です 。 | {この This} {フィルム film} holds {二十四枚 twenty-four}. | off
-メイ> だから 、 あと 一枚[いちまい] … 。 | {だから So}, {一枚 one} {あと left}... | off
+ユウ> 二十三枚[にじゅうさんまい] 、 もう 撮[と]りました=撮る ね 。 | {二十三枚 Twenty-three} (photos), {もう already} {撮りました taken}, {ね right}? | off
+ユウ> この フィルム は 、 全部[ぜんぶ] で 二十四枚[にじゅうよんまい] です 。 | {この This} {フィルム film} {です is} {二十四枚 twenty-four} (photos) {全部+で in all}. | off
+メイ> だから 、 あと 一枚[いちまい] … 。 | {だから So}, {一枚 one} (photo) {あと left}... | off
 * wait .6
 [xn5cphotoshop mid] Mei and Yū look at each other over the counter. Yū is trying not to look too excited.
 * noise none
 yu 232 love
++ xn5cshopcounter 252 188 100
 mei 104 puzzled
 * wait .5
-ユウ> フィルム を 、 切[き]りましょうか=切る 。 二十三枚[にじゅうさんまい] は 今[いま] 、 見[み]ます=見る 。 一枚[いちまい] は 、 まだ カメラ の 中[なか] です 。 | Shall I cut the {フィルム film}? You'd {見ます see} {二十三枚 twenty-three} {今 now}. {一枚 One} would stay {中 in} the {カメラ camera}.
+ユウ> フィルム を 、 切[き]りましょう=切る か 。 二十三枚[にじゅうさんまい] は 、 すぐ 写真[しゃしん] に なります=なる 。 一枚[いちまい] は 、 まだ カメラ の 中[なか] です 。 | Shall (I) {切りましょう cut} the {フィルム film}? {二十三枚 Twenty-three} {なります will become} {写真 photos} {すぐ right away}. {一枚 One} {です is} {まだ still} {中 inside} the {カメラ camera}.
+ユウ> … 難[むずか]しい です 。 でも 、 できます=できる ！ | ...{難しい Difficult}. {でも But} (I) {できます can do} (it)!
 * wait .5
 yu puzzled
-?> ユウ | どう します=する か 。 | What would you like to {します do}? | メイ
-- right | お願[ねが]いします=お願いする 。 あと 一枚[いちまい] は 、 後[あと] で 撮[と]ります=撮る 。 | Yes, {お願いします please}. I'll {撮ります take} the last {一枚 one} {あと later}.
-- near | あと 一枚[いちまい] 、 撮[と]りたい=撮る です 。 | I {撮りたい want to take} the last photo. | はい 、 一枚[いちまい] は 撮[と]ります=撮る 。 二十三枚[にじゅうさんまい] も 、 見[み]たい=見る です か 。 | {はい Sure}, you can {撮ります take} that {一枚 one}. Would you {見たい like to see} the {二十三枚 twenty-three}, {も too}?
-- wrong | 新[あたら]しい カメラ を ください=くださる 。 | I'd like a {新しい new} {カメラ camera}, {ください please}. | えっ 、 これ は 、 とても いい カメラ です よ ！ | {えっ What}? But {これ this is} a {とても really} {いい good} one!
+?> ユウ | どう します=する か 。 | {どう What} will (you) {します do}? | メイ
+- right | お願[ねが]いします=お願いする 。 あと 一枚[いちまい] は 、 後[あと] で 撮[と]ります=撮る 。 | {お願いします Please}. (I) {撮ります will take} the {あと+一枚 last one} {後+で later}.
+- near | あと 一枚[いちまい] 、 撮[と]りたい=撮る です 。 | (I) {撮りたい want to take} {一枚 one} {あと more}. | はい 、 一枚[いちまい] は 撮[と]ります=撮る 。 二十三枚[にじゅうさんまい] も 、 見[み]たい=見る です か 。 | {はい Yes}, (you) {撮ります will take} the {一枚 one}. Do (you) {見たい want to see} the {二十三枚 twenty-three}, {も too}?
+- wrong | 新[あたら]しい カメラ を ください=くださる 。 | A {新しい new} {カメラ camera}, {ください please}. | えっ 、 これ は 、 とても いい カメラ です よ ！ | {えっ Huh}? {これ This} {です is} a {とても very} {いい good} {カメラ camera}!
 mei happy
 yu happy
-ユウ> じゃあ 、 明日[あした] 、 また 来[き]て=来る ください=くださる 。 | {じゃあ Then} {ください please} {来て come} back {明日 tomorrow}.
+ユウ> じゃあ 、 フィルム を 切[き]ります=切る ね 。 明日[あした] 、 また 来[き]て=来る ください=くださる 。 | {じゃあ Then} (I) {切ります will cut} the {フィルム film}, {ね all right}? {ください Please} {来て come} {また again} {明日 tomorrow}.
 * sound steam
 yu sweat
 ユウ> … 明後日[あさって] 。 | ...{明後日 The day after tomorrow}.
@@ -145,28 +152,29 @@ yu sweat
 + xn5cspread 170 100 118
 * sound paper
 * wait 1.2
-メイ> … 変[へん] な 写真[しゃしん] です ね 。 | ...What {変 strange} {写真 photos}. | off
+メイ> … 変[へん] な 写真[しゃしん] です ね 。 | ...(These) {です are} {変 strange} {写真 photos}, {ね right}? | off
 ユウ> 靴[くつ] 、 パン 、 自転車[じてんしゃ] 、 駅[えき] 、 雨[あめ] … 。 | {靴 Shoes}, {パン bread}, a {自転車 bicycle}, a {駅 station}, {雨 rain}... | off
 * wait .7
-メイ> 人[ひと] の 顔[かお] が 、 ありません=ある 。 | There are {ありません no} {顔 faces}. | off
+メイ> 人[ひと] の 顔[かお] が 、 ありません=ある 。 | {ありません There are no} {人 people's} {顔 faces}. | off
 * mark faces
 * wait .8
 [xn5cphotoshop mid] Mei holds one of the photos up in both hands. Yū leans over to see it, too.
 * noise none
 mei 112 puzzled hold=xn5cphshoes,both,74
 yu 236 puzzled
++ xn5cshopcounter 252 188 100
 * wait .6
-ユウ> 一番[いちばん] は 、 靴[くつ] です 。 | {一番 Number one} is the {靴 shoes}.
-メイ> この 靴[くつ] … 白[しろ]い 粉[こな] が あります=ある 。 | {この These} {靴 shoes}... {あります There's} {白い white} powder on them.
+ユウ> 一枚目[いちまいめ] は 、 靴[くつ] です 。 | {一枚目 The first} (photo) {です is} {靴 shoes}.
+メイ> この 靴[くつ] … 白[しろ]い 粉[こな] が あります=ある 。 | {この These} {靴 shoes}... {あります There is} {白い white} {粉 powder} (on them).
 * wait .5
-ユウ> この 床[ゆか] も 、 見[み]た=見る こと が あります=ある 。 白[しろ] と 黒[くろ] です 。 | I've {見た seen} {この this} {床 floor} before. It's {黒 black} {と and} {白 white}.
+ユウ> この 床[ゆか] も 、 見[み]た=見る こと が あります=ある 。 白[しろ] と 黒[くろ] です 。 | (I) {見た+あります have seen} {この this} {床 floor}, {も too}. (It) {です is} {白 white} {と and} {黒 black}.
 * wait .7
 mei plain
 yu plain
-ユウ> メイ さん は 、 この 町[まち] の 人[ひと] です か 。 | Are you from around here, {メイ Mei}?
-メイ> いいえ 。 … 四歳[よんさい] の 時[とき] 、 一年[いちねん] だけ 、 ここ に いました=いる 。 | {いいえ No}. ...I lived {ここ here} for {だけ just} {一年 one year}, {時 when} I was {四歳 four}.
+ユウ> メイ さん は 、 この 町[まち] の 人[ひと] です か 。 | {メイ Mei}, {です are} (you) from {この this} {町 town}?
+メイ> いいえ 。 … 四歳[よんさい] の 時[とき] 、 一年[いちねん] だけ 、 ここ に いました=いる 。 | {いいえ No}. ...(I) {いました was} {ここ here} for {だけ just} {一年 one year}, {時 when} (I) was {四歳 four}.
 mei puzzled
-メイ> でも 、 何[なに]も 覚[おぼ]えていません=覚える 。 | {でも But} I {覚えていません don't remember} any of it.
+メイ> でも 、 何[なに]も 覚[おぼ]えていません=覚える 。 | {でも But} (I) {覚えていません don't remember} {何も anything}.
 * mark four
 * wait .8
 [tabletop close] The first photo, close up: brown shoes, a long apron, a black and white floor, and the tip of a dog's tail.
@@ -177,35 +185,36 @@ mei puzzled
 * noise none
 mei 112 puzzled hold=xn5cphshoes,both,74
 yu 236 happy
++ xn5cshopcounter 252 188 100
 * wait .5
-?> ユウ | この 人[ひと] の 仕事[しごと] は 、 何[なん] でしょう=だ か 。 | I wonder {何 what} {この this} {人 person} does for a living. | メイ
-- right | パン屋[や] さん です か 。 | Maybe a {パン屋 baker}?
-- near | お店[みせ] の 人[ひと] です か 。 | Somebody who works in a {お店 shop}? | はい 。 白[しろ]い 粉[こな] を 使[つか]う お店[みせ] です 。 | {はい Right}. A {お店 shop} that uses {白い white} powder.
-- wrong | 駅[えき] の 人[ひと] です か 。 | Somebody at the {駅 station}? | 駅[えき] の 床[ゆか] も 、 白[しろ] と 黒[くろ] です ね … 。 | Well, the {駅 station} {床 floor} is {黒 black} {と and} {白 white}, {も too}...
+?> ユウ | この 人[ひと] の 仕事[しごと] は 、 何[なん] でしょう=だ か 。 | {でしょう I wonder} {何 what} {この this} {人 person's} {仕事 job} is. | メイ
+- right | パン屋[や] さん です か 。 | A {パン屋 baker}?
+- near | お店[みせ] の 人[ひと] です か 。 | {人 Somebody} from a {お店 shop}? | はい 。 白[しろ]い 粉[こな] を 使[つか]う お店[みせ] です 。 | {はい Yes}. A {お店 shop} that {使う uses} {白い white} {粉 powder}.
+- wrong | 駅[えき] の 人[ひと] です か 。 | {人 Somebody} from the {駅 station}? | 隣[となり] の 町[まち] の 駅[えき] の 床[ゆか] も 、 白[しろ] と 黒[くろ] です ね … 。 | The {床 floor} of the {駅 station} in the {隣 next} {町 town} {です is} {白 white} {と and} {黒 black}, {も too}...
 &= good | パン の におい | The Smell of Bread | White powder, a long apron, a black and white floor. Nobody said "bakery", but all three were in the picture.
 ^ 「 粉[こな] 」 と 「 エプロン 」 と 「 床[ゆか] 」 を 見[み]て 、 パン屋[や] さん だ と わかりました 。
 [street wide] A street of small shops. Mei stops, closes her eyes and smells the air.
 * noise crowd
 mei 150 happy from=left by=walk in=1.4
 * wait .6
-メイ> … パン の におい です 。 | ...I {におい smell} {パン bread}.
+メイ> … パン の におい です 。 | ...The {におい smell} of {パン bread}.
 * wait .7
 mei love
 * wait .7
-&= oops | 駅[えき] の 靴[くつ] | Shoes at the Station | 駅 is "station". Mei looked at a great many shoes that afternoon. Nobody minded, but everybody wondered.
+&= oops for=2 | 駅[えき] の 靴[くつ] | Shoes at the Station | 駅 is "station". Mei looked at a great many shoes that afternoon. Nobody minded, but everybody wondered.
 ^ 駅[えき] に は 、 靴[くつ] が たくさん あります 。 でも 、 白[しろ]い 粉[こな] は ありません でした 。
-[station wide] The station. Mei crouches on the floor with the photo in her hand, looking at a stranger's shoes.
+[station wide] The big station in the next town. Mei crouches on the floor with the photo in her hand, looking at a stranger's shoes.
 * noise train
 mei 130 puzzled pose=crouch hold=xn5cphshoes,r,56
 clerk 236 shock
 * wait .9
-メイ> … すみません 。 靴[くつ] だけ です 。 | ...{すみません Sorry}. It's {だけ just} your {靴 shoes}.
+メイ> … すみません 。 靴[くつ] だけ です 。 | ...{すみません Sorry}. {だけ Just} the {靴 shoes}.
 clerk sweat
 * wait .9
-メイ> … 違[ちが]います=違う 。 黒[くろ]い 靴[くつ] です 。 | ...{違います No}. They're {黒い black}.
+メイ> … 違[ちが]います=違う 。 黒[くろ]い 靴[くつ] です 。 | ...(They) {違います are different}. (They) {です are} {黒い black} {靴 shoes}.
 * wait .7
 &= always
-% 一番[いちばん] の 写真[しゃしん] | Photo Number One
+% 一枚目[いちまいめ] の 写真[しゃしん] | Photo Number One
 [xn5cbakery wide] A small bakery with a black and white floor. There's a big empty space behind the counter, and nobody's there.
 * noise none
 * sound door-open
@@ -221,7 +230,7 @@ mei plain
 mei 110 puzzled pose=crouch hold=xn5cphshoes,r,56
 * mark crouch
 * wait .8
-メイ> … もっと 、 下[した] です ね 。 | ...Lower than that.
+メイ> … もっと 、 下[した] です ね 。 | ...{もっと+下 Lower}.
 * wait .8
 [xn5cbakeryfloor close] Down by the floor, under the counter. A pair of brown shoes walks in and stops, just like in the photo.
 * noise none
@@ -240,7 +249,7 @@ ota 244 plain wear=apron
 + xn5cloaf 318 120 80
 * sound place
 ota happy
-太田さん> 遅[おそ]かった=遅い です ね 。 | You're {遅かった late}.
+太田さん> 遅[おそ]かった=遅い です ね 。 | (You) {遅かった+です are late}.
 * mark late
 * wait 1.2
 mei puzzled
@@ -252,16 +261,16 @@ mei puzzled
 mei 96 eat hold=xn5cloaf,both,60
 ota 236 sweat wear=apron
 * wait .8
-太田さん> … どう です か 。 | ...Well?
+太田さん> … どう です か 。 | ...{どう How} {です is} (it)?
 * wait .8
-? カメラ の 中[なか] に は 、 今[いま] 、 何枚[なんまい] ありますか=ある 。 | 一枚[いちまい] です 。 | 二十三枚[にじゅうさんまい] です 。 | 二十四枚[にじゅうよんまい] です 。
+? フィルム は 、 あと 何枚[なんまい] です か 。 | 一枚[いちまい] です 。 | 二十三枚[にじゅうさんまい] です 。 | 二十四枚[にじゅうよんまい] です 。
 = | The film holds twenty-four, and twenty-three have been cut off and developed. あと一枚 means there's one to go. | How many photos are left in the camera?
 ^ フィルム は 二十四枚[にじゅうよんまい] です 。 二十三枚[にじゅうさんまい] は 、 もう 見[み]ました 。
 ? おじいさん は 、 本当[ほんとう]に カメラ の こと を 知[し]りません=知る か 。 | いいえ 、 何[なに]か 知[し]っています=知る 。 | はい 、 知[し]りません=知る 。 | いいえ 、 これ は おじいさん の 仕事[しごと] です 。
 = grandpa | He didn't know whose it was, but he knew exactly how many were left. Then he ran. | Does Grandpa really know nothing about the camera?
-^ おじいさん は 、 「 あと 一枚[いちまい] です 」 と 言[い]いました 。 知[し]らない 人[ひと] は 、 それ を 言[い]いません 。
+^ おじいさん は 、 「 あと 一枚[いちまい] だ よ 」 と 言[い]いました 。 知[し]らない 人[ひと] は 、 それ を 言[い]いません 。
 ? パン屋[や] さん は 、 メイ さん に 何[なん] と 言[い]いました=言う か 。 | 「 遅[おそ]かった=遅い です ね 。 」 | 「 はじめまして 。 」 | 「 お元気[げんき] で 。 」
 = late | 遅かったですね is what you say to somebody you've been waiting for. Mei has never met him. Has she? | What did Mr. Ōta say to Mei?
 ^ 「 遅[おそ]かった です ね 」 は 、 待[ま]って いた 人[ひと] に 言[い]います 。 太田[おおた] さん は 、 誰[だれ] を 待[ま]って いました か 。
 ~ あと goes in front of what's left: あと一枚 (one photo), あと二日 (two days), あと少し (a little more).
-^ 「 あと 」 の 後[あと] は 、 残[のこ]り の 数[かず] です 。 「 あと 一枚[いちまい] 」 は 、 「 残[のこ]り は 一枚[いちまい] 」 の 意味[いみ] です 。
+^ 「 あと 一枚[いちまい] 」 は 、 「 まだ 一枚[いちまい] ある 」 の 意味[いみ] です 。
