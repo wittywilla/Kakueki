@@ -151,8 +151,8 @@ jii happy
 * wait .6
 [nightroom wide time=night cut=iris] Night. Oki sits with the orange in front of him. He's crying, and he's very happy.
 * noise crickets
-+ lowtable 200 176 90
-+ x0mikan 200 156 110
++ lowtable 200 194 90
++ x0mikan 200 173 110
 jii 96 cry pose=sit
 * wait .8
 オオキ> … おいしい 。 | ...It's good.

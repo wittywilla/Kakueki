@@ -35,7 +35,7 @@ export const PROPS = w(`
   van rearmirror alarm alarmring coffee chest devil devilsad devilhold water oldphoto kingcat diagram classphoto resignation track clockfive clockeight oldticket
   pawold pawpage lastpage openbook stampbook sketchbook memo rejected lakemap finger finger2 form formsealed formblank formflat formblankflat formsealedflat namelist trainplan resignback papercup papercuphot inkpad hanko taiyaki taiyakibag mailbag envelopebag tray ruler redpencil lamp ledgers slippers mailslot envelope lowtable stampdesk armchair doorway shutdoor stand stall trainopen trainshut lasttrain lasttrainopen lasttrainwindow traininside traindoors console
   x0news x0newssnow x0newslap x0quilt x0quiltsnow x0folded x0mikan x0peel x0snowcat x0moon x0scarf x0scarfon x0foldquilt
-  x0counter x0counterback x0crate x0cratebits x0stool x0stoolbits x0steps x0stepsquilt x0stepswonky x0rule x0rulefold x0saw x0coins x0coinhill x0tower x0closed x0cushions x0undercloth x0stepstall x0ball x0spill x0cap
+  x0counter x0counterback x0crate x0cratebits x0stool x0stoolbits x0steps x0stepsquilt x0stepswonky x0rule x0rulefold x0saw x0coins x0coinhill x0tower x0closed x0cushions x0undercloth x0stepstall x0ball x0spill x0cap x0kittencap x0twobowls x0onebowl
   x0kitten x0kittenglad x0kittensad x0kittensleep x0kittenpeek x0kittentail x0plate x0fishplate x0duck x0duckb x0kittenduck x0bush
   n3redumbrella n3redheld n3shoe n3rackone n3rack n3racksign n3racksignone n3signdown n3sign n3handle
   n3notes n3mikan n3mikanbag n3case n3casemikan n3futons n3spill

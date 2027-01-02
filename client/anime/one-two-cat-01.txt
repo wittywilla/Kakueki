@@ -1,0 +1,185 @@
+# a-one-two-cat-1 | NEW | いち 、 に 、 ねこ | One, Two, Cat
+@ kind anime
+@ series one-two-cat 1
+@ subtitles on
+@ about Three fish on the table. Mike counts them. Mike counts them again. Something isn't right.
+@ stamp soft double #0B6291 #B3352B | いち に | ねこ | x0kitten 50 74 92
+@ cast ミケ mike n Mike
+@ cast おばあさん gran G Grandma
+@ word いち | one
+@ word に | two
+@ word さん | three
+@ word ねこ | a cat
+@ word さかな | fish
+@ word いくつ | how many
+@ word なに | what
+% さかな | Fish
+[kitchen wide] Grandma's kitchen. There are three fish on the low table, each on its own plate. Mike is looking at them very hard.
+* sound put-down
++ lowtable 120 190 150
++ x0fishplate 64 155 90
++ x0fishplate 120 155 90
++ x0fishplate 176 155 90
+mike 246 love
+gran 302 happy
+おばあさん> さかな です 。 | It's fish.
+mike happy
+ミケ> さかな ！ | Fish!
+おばあさん> いくつ ？ | How many?
+* wait .4
+mike proud
+ミケ> いち … | One...
+* sound pop
+ミケ> に … | Two...
+* sound pop
+ミケ> さん ！ | Three!
+* sound sparkle
+gran laugh
+おばあさん> はい 、 さん ！ | Yes, three!
+gran offR by=walk in=1.3
+% に ？ | Two?
+[kitchen wide cut=wipe] Mike has turned around to wash both paws. Behind Mike, two gray ears come up at the end of the table.
++ x0kittenpeek 26 148 100 id=ears back
++ lowtable 120 190 150
++ x0fishplate 64 155 90 id=fish
++ x0fishplate 120 155 90
++ x0fishplate 176 155 90
+mike 262 happy back=1
+* sound water-tap
+* mark ears
+* wait .7
+* sound slide-up
+* move fish -30 155 in=.5
+* move ears -30 150 in=.5
+* hide fish
++ x0plate 64 155 90
+* wait .5
+mike happy back=0
+ミケ> いち … に … | One... two...
+mike puzzled
+* wait .5
+ミケ> … に ？ | ...Two?
+mike shock
+ミケ> に ！ ？ | TWO?!
+[kitchen wide cut=wipe] One plate is empty now. Grandma is back. She looks at the plates, and then at Mike.
++ lowtable 120 190 150
++ x0plate 64 155 90
++ x0fishplate 120 155 90
++ x0fishplate 176 155 90
+mike 232 sweat
+gran 298 puzzled
+?> おばあさん | … いくつ ？ | ...How many? | ミケ
+- right | … に 。 | ...Two.
+- near | さん ！ | Three! | さん ？ いち … に … いくつ ？ | Three? One... two... How many?
+- near | いち ！ | One! | いち ？ いち … に … いくつ ？ | One? One... two... How many?
+gran plain chin,down
+おばあさん> ミケ さん … | Mike...
+mike shock
+ミケ> いいえ ！ いいえ ！ | No! No!
+* wait .6
+% いち 、 に … | One, Two...
+[kitchen wide cut=wipe] Mike is alone, and counts once more with both eyes half shut. Somebody small and gray is sitting on the first plate.
++ lowtable 120 190 150
++ x0plate 64 155 90
++ x0kitten 64 155 84 id=cat
++ x0fishplate 120 155 90
++ x0fishplate 176 155 90
+mike 246 sleepy
+ミケ> いち … | One...
+* sound pop
+ミケ> に … | Two...
+* sound pop
+* wait .6
+mike plain
+ミケ> … ねこ 。 | ...cat.
+* mark kitten
+* wait 1
+* sound record-scratch
+mike shock
+ミケ> ねこ ！ ？ | CAT?!
+* camera in to=64 zoom=1.5 in=.5
+* sound cat-meow
+* wait 1
+[kitchen wide] Grandma comes back with her chopsticks, and bends down to the kitten on the plate.
++ lowtable 120 190 150
++ x0kitten 64 155 84
++ x0fishplate 120 155 90
++ x0fishplate 176 155 90
+mike 226 shock
+gran 292 puzzled down,hold hold=chopsticks,r
+?> おばあさん | ミケ さん 、 これ 、 なに ？ | Mike, what's this? | ミケ
+- right | ねこ です ！ | It's a cat!
+- near | いち 、 に 、 さん ！ | One, two, three! | さん ？ … これ 、 なに ？ | Three? ...What's this?
+- wrong | さかな です ！ | It's fish! | さかな ？ | Fish?
+&= good | ねこ です ！ | It's a Cat! | You can count to three now: いち, に, さん. And いくつ？ asks "how many?" The third one was a ねこ, a cat.
+^ いち 、 に … 三[みっ]つ 目[め] は 、 ねこ でした 。
+[kitchen wide] Grandma laughs. The kitten is eating a fish, and looks delighted.
++ lowtable 120 190 150
++ x0kittenglad 64 155 84
++ x0fishplate 120 155 90
+mike 226 happy
+gran 292 laugh
+おばあさん> ねこ ！ はい 、 どうぞ ！ | A cat! Here you are!
+* sound munch
+* wait .7
+mike love
+&= oops | さかな です … ？ | It's... Fish? | さかな is "fish", and ねこ is "cat". On a plate, it matters.
+^ 「 さかな 」 と 「 ねこ 」 。 大事[だいじ] な ちがい です 。
+[kitchen wide] Grandma has sat down at the table with her chopsticks. The kitten looks up at her.
++ lowtable 120 190 150
++ x0kittensad 64 155 84
++ x0fishplate 120 155 90
++ x0fishplate 176 155 90
+gran 244 happy front,front hold=chopsticks,r
+mike 308 shock
+おばあさん> さかな ！ いただきます 。 | Fish! Let's eat.
+* sound record-scratch
+mike cry
+ミケ> いいえ ！ ！ ねこ ！ ねこ ！ | NO!! Cat! CAT! | shout
+gran shock
+おばあさん> ねこ ！ ？ | A CAT?!
+&= always
+% … さん ？ | ...Three?
+[street wide time=night cut=iris] Night. Mike walks home along a quiet street, counting. A long way behind, somebody small and gray is walking, too.
+* noise crickets
++ x0kitten 40 190 72 id=cat
+mike 130 happy
+ミケ> いち 、 に … | One, two...
+mike 190 happy by=walk in=1.4
+* move cat 90 190 in=1.4
+ミケ> いち 、 に … | One, two...
+mike 240 plain by=walk in=1.2
+* move cat 140 190 in=1.2
+* sound knock
+* wait .4
+ミケ> … さん ？ | ...Three?
+[street wide time=night] Mike has turned around. The street is empty.
+mike 240 puzzled face=-1
++ x0kittentail 60 192 80 id=tail
+* hide tail
+* wait 1
+ミケ> … ？ | ...?
+mike offR by=walk in=1.4
++ x0kitten 60 190 72
+* sound cat-meow
+* mark street
+* wait .8
+&= next | よん 、 ご 、 ろく | Four, Five, Six
+[park wide] A row of ducks on the grass. The last one has a very strange beak.
++ x0duck 60 180 90
++ x0duckb 130 180 90
++ x0duck 200 180 90
++ x0kittenduck 280 184 80
+mike 320 plain
+ミケ> よん ！ | Four!
+? 「 いくつ ？ 」 … さかな が ふたつ あります=ある 。 | に 。 | さん 。 | ねこ 。
+= | One fish had gone. Mike counted いち, に, and stopped. Two! | "How many?" There are two fish. What do you say? | Two. | Three. | Cat.
+^ さかな が 一[ひと]つ なく なりました=なる 。 いち 、 に 。
+? だれ が さかな を 食[た]べました=食べる か 。 | ねこ | ミケ | おばあさん
+= ears | Two gray ears, one fish, no fish. It was the kitten all along. | Who ate the first fish? | The cat | Mike | Grandma
+^ ミケ が 手[て] を 洗[あら]って いる とき 、 ねこ が 食[た]べました 。
+? 三[みっ]つ 目[め] は 、 なに でした か 。 | ねこ | さかな | みかん
+= kitten | いち、に … ねこ！ The kitten was sitting on the third plate. | One, two... and what was number three? | A cat | A fish | An orange
+^ お皿[さら] の 上[うえ] に 、 ねこ が いました 。
+~ いち, に, さん is one, two, three. いくつ？ is how many? And ねこ is a cat.
+^ 「 いち 、 に 、 さん 」 。 「 いくつ ？ 」 と 聞[き]いて 、 数[かぞ]えます=数える 。

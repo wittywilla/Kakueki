@@ -42,3 +42,8 @@
 @ theme yes-no
 @ season 1 4 | ユウ の みせ | Yu's Shop
 @ about A very small shopkeeper, a very fussy customer, and two words. He says no to everything in the shop, except whatever the shopkeeper is standing on.
+## one-two-cat | NEW | いち 、 に 、 ねこ | One, Two, Cat
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme one-two-cat
+@ season 1 4 | もう ひとり の ねこ | The Other Cat
+@ about Mike counts fish, ducks and friends. The number is never right, and the reason is small, gray and always hungry.

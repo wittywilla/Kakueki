@@ -1,0 +1,174 @@
+# a-one-two-cat-2 | NEW | よん 、 ご 、 ろく | Four, Five, Six
+@ kind anime
+@ series one-two-cat 2
+@ subtitles on
+@ about Five ducks live by the lake. Mike is sure of it. Haru counts six.
+@ stamp scallop beads #2F7D5B #B3352B | よん ご | ろく | x0duck 30 74 62; x0kittenduck 68 78 66
+@ cast ミケ mike n Mike
+@ cast ハル haru B Haru
+@ word いち | one
+@ word に | two
+@ word さん | three
+@ word よん | four
+@ word ご | five
+@ word ろく | six
+@ word とり | a bird
+@ word ねこ | a cat
+@ word いくつ | how many
+@ word なに | what
+@ word パン | bread
+@ word がー | quack
+% よん 、 ご | Four, Five
+[park wide] A sunny morning in the park. Five ducks are sitting in a row on the grass. Mike walks past them, nodding at each one.
+* noise birds
++ x0duck 30 184 80
++ x0duckb 88 186 80
++ x0duck 146 184 80
++ x0duckb 204 186 80
++ x0duck 262 184 80
+mike 320 happy
+ミケ> とり ！ | Birds!
+mike proud
+* sound pop
+ミケ> いち 、 に 、 さん … | One, two, three...
+* sound pop
+ミケ> … よん 、 ご ！ | ...four, five!
+* sound sparkle
+* mark ducks
+* wait .5
+[park wide cut=wipe] Haru comes along with some bread, and looks around. Mike holds their head high.
+mike 60 proud
+haru 250 happy down,front hold=bread,r from=right by=walk in=1.5
+ハル> とり ！ いくつ ？ | Birds! How many?
+ミケ> ご ！ | Five!
+haru puzzled
+ハル> … ご ？ | ...Five?
+haru plain
+* wait .4
+ハル> ろく です 。 | It's six.
+* sound record-scratch
+mike shock
+ミケ> ろく ！ ？ | SIX?!
+% ご ！ ろく ！ | Five! Six!
+[park wide cut=wipe] The ducks again. There's one more at the end of the row now. It has ears, and its beak is on crooked.
++ x0duck 26 184 80
++ x0duckb 80 186 80
++ x0duck 134 184 80
++ x0duckb 188 186 80
++ x0duck 242 184 80
++ x0kittenduck 300 190 76
+* mark six
+* wait 1.2
+ミケ> いち 、 に 、 さん … | One, two, three... | off
+ミケ> よん 、 ご … | Four, five... | off
+* wait .6
+ミケ> … ろく ？ | ...Six? | off
+[park wide] Mike and Haru stare at the row. The sixth duck stares back.
++ x0kittenduck 300 190 80
+mike 60 puzzled
+haru 150 puzzled
+?> ハル | いくつ ？ | How many? | ミケ
+- right | … ろく 。 | ...Six.
+- near | ご ！ | Five! | ご ？ … いち 、 に 、 さん 、 よん 、 ご … いくつ ？ | Five? ...One, two, three, four, five... How many?
+- near | に ！ | Two! | に ？ … いち 、 に 、 さん 、 よん 、 ご … いくつ ？ | Two? ...One, two, three, four, five... How many?
+haru proud
+ハル> はい 、 ろく ！ | Yes, six!
+mike sad
+* wait .5
+% これ 、 とり ？ | Is This a Bird?
+[park wide cut=wipe] The five ducks get up and waddle off, one by one. The sixth one doesn't know what to do.
++ x0duck 242 184 80 id=e
++ x0duckb 188 186 80 id=d
++ x0duck 134 184 80 id=c
++ x0kittenduck 70 190 80 id=cat
+* sound whistle
+* move e 400 184 in=1.2
+ミケ> いち … | One... | off
+* move d 400 186 in=1.4
+ミケ> に … | Two... | off
+* move c 400 184 in=1.6
+ミケ> さん 、 よん 、 ご … | Three, four, five... | off
+* wait 1
+* move cat 86 190 in=.5
+* sound cat-meow
+* wait .7
+[park wide] Only the sixth duck is left on the grass. Haru kneels down and holds out the bread.
++ x0kittenduck 96 190 90
+haru 200 puzzled down,front hold=bread,r
+mike 290 puzzled
+* wait .6
+?> ハル | これ 、 とり です か ？ | Is this a bird? | ミケ
+- right | いいえ 、 ねこ です ！ | No, it's a cat!
+- near | いいえ 、 ご です ！ | No, it's five! | ご ？ … これ 、 とり です か ？ | Five? ...Is this a bird?
+- wrong | はい 、 とり です ！ | Yes, it's a bird! | とり … はい 。 | A bird... All right.
+&= before
+[kitchen wide] Yesterday. Mike counts the fish on the low table: one, two... and a kitten on a plate.
++ lowtable 120 190 150
++ x0kitten 64 155 84
++ x0fishplate 120 155 90
++ x0fishplate 176 155 90
+mike 246 shock
+ミケ> いち 、 に 、 ねこ ！ ？ | One, two, CAT?!
+* wait .4
+&= good | いいえ 、 ねこ です ！ | No, It's a Cat! | Four, five, six is よん, ご, ろく. There really were five とり, birds. Mike was right, and so was Haru, nearly.
+^ とり は ご 、 ねこ は いち 。 二人[ふたり] とも 、 正[ただ]しい です 。
+[park wide] The paper beak has come off. The kitten is eating the bread Haru brought, very happily.
+* sound pop
++ x0kittenglad 96 190 84
++ bread 140 182 34
+haru 200 laugh
+mike 290 proud
+ハル> ねこ ！ | It's a cat!
+ミケ> とり は 、 ご ！ | The birds make five!
+* sound munch
+&= oops | がー ！ | Quack! | いいえ is "no". The kitten heard とり, "bird", and did its very best.
+^ 「 とり です 」 と 言[い]いました 。 だから 、 ねこ は がんばりました 。
+[park wide] The kitten with the paper beak sits up straight. Haru gives it a piece of bread.
++ x0kittenduck 96 190 90
+haru 200 happy down,front hold=bread,r
+mike 290 puzzled
+ハル> とり さん 、 どうぞ 。 | Here you are, birdie.
+* wait .5
+* sound char-puzzled
+! ガー ？
+* wait .5
+mike shock
+haru shock
+ハル> … ねこ ？ | ...A cat?
+&= always
+% … どうぞ 。 | ...Here You Are.
+[street wide weather=rain time=evening cut=iris] Evening, and it's raining. Mike walks home under an umbrella. Something small is hiding behind the box at the side of the street.
+* noise rain
++ x0kittenpeek 70 152 80
++ x0crate 70 192 90
+mike 240 plain hold=umbrella,r
+ミケ> いち 、 に … | One, two...
+* wait .5
+mike puzzled face=-1
+* sound cat-meow
+* wait .8
+mike happy
+ミケ> … こんばんは 。 | ...Good evening.
+* wait .6
+[street wide weather=rain time=evening] Nobody else is here now. The umbrella is standing open, with the kitten sitting dry underneath it.
++ x0kitten 120 192 76
++ umbrella 120 140 120
+* mark umbrella
+ミケ> どうぞ ！ | Here you are! | off
+* wait 1
+&= next | なな 、 はち 、 きゅう 、 じゅう | Seven, Eight, Nine, Ten
+[park wide] Mike stands by a tree with both eyes shut, counting out loud.
++ tree 60 100 90 back
+mike 110 sleepy
+ミケ> … はち 、 きゅう 、 じゅう ！ | ...eight, nine, ten!
+? 「 よん 、 ご … 」 つぎ は なに です か 。 | ろく | さん | いち
+= six | よん, ご, ろく: four, five, six. Six was the one with the crooked beak. | "Four, five..." What comes next? | Six | Three | One
+^ いち 、 に 、 さん 、 よん 、 ご 、 ろく 。
+? とり は 、 いくつ いました=いる か 。 | ご | ろく | よん
+= ducks | There were only ever five birds. The sixth was the kitten again! | How many real birds were there? | Five | Six | Four
+^ とり は 、 ご 。 ろく は 、 ねこ でした 。
+? ミケ は 、 なに を あげました=あげる か 。 | かさ | パン | さかな
+= umbrella | Mike left かさ, the umbrella, and walked home in the rain. | What did Mike leave for the kitten? | The umbrella | Bread | A fish
+^ 雨[あめ] でした 。 ミケ は 、 ねこ に かさ を あげました 。
+~ よん is four, ご is five and ろく is six. とり is a bird.
+^ 「 よん 、 ご 、 ろく 」 。 とり は ご 、 ねこ は いち 。
