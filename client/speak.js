@@ -74,7 +74,8 @@ async function hear({ secs, level, ended, deaf }) {
   // A headset can change the sound rate after the first recording, and Firefox won't join two rates. A new context has the right one.
   const join = () => { src = c.createMediaStreamSource(stream); an = c.createAnalyser(); an.fftSize = 1024; src.connect(an); try { tap = c.createScriptProcessor(4096, 1, 1); tap.onaudioprocess = e => raw.push(new Float32Array(e.inputBuffer.getChannelData(0))); src.connect(tap); tap.connect(c.destination); } catch { tap = null; } };
   try { join(); } catch { try { c.close().catch(() => {}); c = ctx = new AudioContext({ sampleRate: track.getSettings?.().sampleRate || undefined }); c.resume().catch(() => {}); join(); } catch { an = null; } }
-  try { rec = new MediaRecorder(stream); rec.ondataavailable = e => e.data.size && bits.push(e.data); rec.start(); } catch { rec = null; }
+  // Where MP4 can't be made, as in the Flatpak, WebKit's own choice fails at once, but WebM works.
+  for (const how of [{}, { mimeType: 'audio/webm;codecs=opus' }]) try { rec = new MediaRecorder(stream, how); rec.ondataavailable = e => e.data.size && bits.push(e.data); rec.start(); break; } catch { rec = null; }
   if (!rec && !an) { stream.getTracks().forEach(t => t.stop()); throw new DOMException('Nothing here can record', 'NotSupportedError'); }
   const finish = drop => { stream.getTracks().forEach(t => t.stop()); src?.disconnect(); if (tap) { tap.disconnect(); tap.onaudioprocess = null; } if (!drop) ended(rec && bits.length ? new Blob(bits, { type: rec.mimeType }) : null, () => to16k(raw, c.sampleRate)); };
   const stop = drop => { if (over) return; over = true; clearInterval(timer); if (rec?.state === 'recording') { rec.onstop = () => finish(drop); rec.stop(); } else finish(drop); };

@@ -3,7 +3,7 @@
 // --prepare only writes the recipe, which any system can do. AppImages have a script of their own, appimage.mjs.
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { chmodSync, cpSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { chmodSync, copyFileSync, cpSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
@@ -25,7 +25,7 @@ if (!o.prepare) console.log(`${file}  ${(statSync(file).size / 1e6).toFixed(1)} 
 
 function deb() {
   // "a | b" takes whichever this release has. WebKitGTK brings GTK, libsoup and the rest. Ubuntu 22.04's C library is the oldest it runs on, because that's where it's built.
-  const needs = ['libc6 (>= 2.35)', 'libwebkit2gtk-4.1-0 (>= 2.38)', 'libgtk-3-0t64 | libgtk-3-0', 'gstreamer1.0-plugins-base', 'gstreamer1.0-plugins-good', 'gstreamer1.0-plugins-bad', 'gstreamer1.0-pulseaudio | gstreamer1.0-pipewire', 'xdg-utils'];
+  const needs = ['libc6 (>= 2.35)', 'libwebkit2gtk-4.1-0 (>= 2.38)', 'libgtk-3-0t64 | libgtk-3-0', 'gstreamer1.0-plugins-base', 'gstreamer1.0-plugins-good', 'gstreamer1.0-plugins-bad', 'gstreamer1.0-pulseaudio | gstreamer1.0-pipewire', 'ca-certificates', 'xdg-utils'];
   const old = a.replaces.deb; mkdirSync(join(files, 'DEBIAN'));
   writeFileSync(join(files, 'DEBIAN/control'), `Package: ${a.crate}
 Version: ${versionFor('deb')}
@@ -57,8 +57,8 @@ License: ${a.licence.replaceAll(' AND ', ' and ')}
 
 function rpm() {
   // The "bad" plugins are for recording: without them WebKitGTK says it has no MediaRecorder.
-  // rpm adds the libraries by looking at the program. GStreamer's parts are asked for by what they do, because Fedora and openSUSE use different package names but the same words for these.
-  const does = ['decoder-audio/mpeg)(mpegversion=1)(layer=3', 'element-scaletempo', 'element-opusenc', 'element-webmmux', 'element-pulsesink', 'element-pulsesrc'].map(x => `gstreamer1(${x})()(64bit)`);
+  // rpm adds the libraries by looking at the program. GStreamer's parts are asked for by what they do, because Fedora and openSUSE use different package names but the same words for these. The last four are for recording, and openSUSE has transcodebin in a package of its own.
+  const does = ['decoder-audio/mpeg)(mpegversion=1)(layer=3', 'element-scaletempo', 'element-opusenc', 'element-webmmux', 'element-pulsesink', 'element-pulsesrc', 'element-transcodebin', 'element-opusparse', 'element-mp4mux', 'element-fdkaacenc'].map(x => `gstreamer1(${x})()(64bit)`);
   const paths = [`/usr/bin/${a.crate}`, `"/usr/lib/${a.product}"`, `/usr/share/applications/${a.id}.desktop`, `/usr/share/metainfo/${a.id}.metainfo.xml`, `/usr/share/icons/hicolor/*/apps/${a.id}.png`, `/usr/share/doc/${a.crate}`];
   const spec = join(work, `${a.crate}.spec`); writeFileSync(spec, `# The program is already built and stripped, so rpm leaves it alone.
 %global debug_package %{nil}
@@ -76,7 +76,8 @@ URL: ${SITE}
 Vendor: ${WHO}
 Packager: ${CONTACT}
 ${does.map(d => `Requires: ${d}`).join('\n')}
-Requires: (gstreamer1-plugins-bad-free or gstreamer-plugins-bad)
+Requires: ca-certificates
+Requires: (ca-certificates-mozilla if zypper)
 Requires: xdg-utils
 Requires: hicolor-icon-theme
 
@@ -91,7 +92,7 @@ cp -a "${files}/usr" %{buildroot}/
 ${paths.join('\n')}
 `);
   run('rpmbuild', ['-bb', '--target', `${machine}-linux`, '--define', `_topdir ${join(work, 'rpm')}`, '--define', `_rpmdir ${join(work, 'done')}`, '--define', '_rpmfilename package.rpm', spec]);
-  if (!o.prepare) renameSync(join(work, 'done/package.rpm'), file);
+  if (!o.prepare) copyFileSync(join(work, 'done/package.rpm'), file);
 }
 
 function arch() {
@@ -103,7 +104,7 @@ pkgdesc='${a.summary}'
 arch=('x86_64' 'aarch64')
 url='${SITE}'
 license=(${a.licence.split(' AND ').map(l => `'${l}'`).join(' ')})
-depends=('glibc' 'gcc-libs' 'gtk3' 'webkit2gtk-4.1' 'gst-plugins-base' 'gst-plugins-good' 'gst-plugins-bad' 'hicolor-icon-theme' 'xdg-utils')
+depends=('glibc' 'gcc-libs' 'gtk3' 'webkit2gtk-4.1' 'gst-plugins-base' 'gst-plugins-good' 'gst-plugins-bad' 'ca-certificates' 'hicolor-icon-theme' 'xdg-utils')
 options=('!strip' '!debug')
 
 package() {
@@ -113,7 +114,7 @@ package() {
 }
 `);
   run('makepkg', ['--force', '--nodeps'], { env: { ...process.env, CARCH: machine, PKGDEST: join(work, 'done'), PACKAGER: CONTACT, PKGEXT: '.pkg.tar.zst' } });
-  if (!o.prepare) renameSync(join(work, 'done', readdirSync(join(work, 'done')).find(f => f.endsWith('.pkg.tar.zst'))), file);
+  if (!o.prepare) copyFileSync(join(work, 'done', readdirSync(join(work, 'done')).find(f => f.endsWith('.pkg.tar.zst'))), file);
 }
 
 function flatpak() {

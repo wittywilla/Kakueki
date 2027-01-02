@@ -17,7 +17,7 @@ pkgdesc='${a.summary}'
 arch=('x86_64' 'aarch64')
 url='${SITE}'
 license=(${a.licence.split(' AND ').map(l => `'${l}'`).join(' ')})
-depends=('glibc' 'gcc-libs' 'gtk3' 'webkit2gtk-4.1' 'gst-plugins-base' 'gst-plugins-good' 'gst-plugins-bad' 'hicolor-icon-theme' 'xdg-utils')
+depends=('glibc' 'gcc-libs' 'gtk3' 'webkit2gtk-4.1' 'gst-plugins-base' 'gst-plugins-good' 'gst-plugins-bad' 'ca-certificates' 'hicolor-icon-theme' 'xdg-utils')
 provides=("${a.crate}=$pkgver")
 conflicts=('${a.crate}')
 options=('!strip' '!debug')

@@ -41,7 +41,7 @@ for build in release test; do
     node "$here/released.mjs" --app "$run" --data "$where" --title "$title" $lite
   else
     mkdir -p "$tests"
-    if [ -z "$lite" ]; then TMPDIR=$tests node "$repo/rust/test/smoke.mjs" --app "$run"; TMPDIR=$tests node "$here/lesson.mjs" --app "$run" --home "$tests"
+    if [ -z "$lite" ]; then node "$here/recorder.mjs" --app "$run" --home "$tests"; TMPDIR=$tests node "$repo/rust/test/smoke.mjs" --app "$run"; TMPDIR=$tests node "$here/lesson.mjs" --app "$run" --home "$tests"
     else TMPDIR=$tests node "$repo/rust/lite/test/window.mjs" --app "$run"; fi
     # Files have to go through the system's own "Save" box, because the sandbox can't see Downloads.
     if grep -rqs KAKUEKI_TEST_CHOOSER "$repo/rust/$([ -z "$lite" ] && echo app || echo lite)/src"; then

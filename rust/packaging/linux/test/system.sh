@@ -102,6 +102,7 @@ for build in release test; do
     # shellcheck disable=SC2086
     as_person node $here/released.mjs --app "$program" --data "$where" --title "$title" $lite
   elif [ -z "$lite" ]; then
+    as_person node $here/recorder.mjs --app "$program"
     as_person node /kakueki/rust/test/smoke.mjs --app "$program"; as_person node $here/lesson.mjs --app "$program"
   else as_person node /kakueki/rust/lite/test/window.mjs --app "$program"; fi
   if [ "$kind" = appimage ]; then rm "$home/usb/Kakueki.AppImage"
