@@ -19,7 +19,7 @@ export function notebook(page, part = '', arg = '') {
 
 function cover(page) {
   const all = allStamps(), n = all.filter(s => have(s.id)).length, name = h('span.bookname', bookName()), design = S.settings.bookCover in COVERS ? S.settings.bookCover : 'navy';
-  const book = h('a.cover3', { href: '#/stamps/front', 'data-cover': design, 'aria-label': `Open ${bookName()}`, onclick: e => { sfx('page'); if (still()) return; e.preventDefault(); book.classList.add('opening'); setTimeout(() => go('#/stamps/front'), 420); } }, h('span.coverpages'), h('span.coverfront', h('span.covertitle', { lang: 'ja' }, 'スタンプ', h('ruby', '帳', h('rt', 'ちょう'))), h('span.coverart', mike('conductor', 120)), h('span.covername', name), h('small', 'KAKUEKI')));
+  const book = h('a.cover3', { href: '#/stamps/front', 'data-cover': design, 'aria-label': `Open ${bookName()}`, onclick: e => { sfx('page-turn'); if (still()) return; e.preventDefault(); book.classList.add('opening'); setTimeout(() => go('#/stamps/front'), 420); } }, h('span.coverpages'), h('span.coverfront', h('span.covertitle', { lang: 'ja' }, 'スタンプ', h('ruby', '帳', h('rt', 'ちょう'))), h('span.coverart', mike('conductor', 120)), h('span.covername', name), h('small', 'KAKUEKI')));
   add(page, h('h1.vh', bookName()), h('div.coverwrap', book, h('div.coverside', h('p.lead', n ? `${n.toLocaleString()} ${n === 1 ? 'stamp' : 'stamps'} inside.` : 'Empty for now, and every stop on the map has a stamp for it.'), h('a.btn.main.wide', { href: '#/stamps/front' }, 'Open the book'), h('button.btn.quiet.wide', { type: 'button', onclick: change }, 'Change the cover'))));
   function change() {
     const input = h('input.type', { maxlength: 40, value: S.settings.bookName || '', placeholder: bookName(), 'aria-label': 'Name on the cover' }); let pick = design;
@@ -78,7 +78,7 @@ function open(page, part, at, see) {
     fill(nav, leaves.length > step() && [b(-1, '‹ Back', first === 0), h('span', { role: 'status' }, last - first > 1 ? `Pages ${first + 1} and ${last} of ${leaves.length}` : `Page ${first + 1} of ${leaves.length}`), b(1, 'Next ›', first + step() >= leaves.length)]); const s = jump.querySelector('select'); if (s) s.value = leaves[first].g;
   }
   function turn(to, quiet) {
-    to = Math.max(0, Math.min(to, leaves.length - 1)); if (size.two) to -= to % 2; if (to === first) return; const on = document.activeElement?.dataset?.step, dir = to > first ? 1 : -1, old = [...book.children]; first = to; stamp = null; sfx('page');
+    to = Math.max(0, Math.min(to, leaves.length - 1)); if (size.two) to -= to % 2; if (to === first) return; const on = document.activeElement?.dataset?.step, dir = to > first ? 1 : -1, old = [...book.children]; first = to; stamp = null; sfx('page-turn');
     const sheetOf = !still() && old[dir > 0 ? old.length - 1 : 0]?.cloneNode(true); draw(); if (sheetOf) { sheetOf.classList.add('turning', dir > 0 ? 'fwd' : 'back'); sheetOf.setAttribute('aria-hidden', 'true'); sheetOf.querySelectorAll('button').forEach(b => (b.disabled = true)); book.append(sheetOf); setTimeout(() => sheetOf.remove(), 480); }
     if (on && !quiet) (nav.querySelector(`[data-step="${on}"]:not(:disabled)`) || nav.querySelector('button:not(:disabled)'))?.focus({ preventScroll: true });
     if (!search) history.replaceState(null, '', `#/stamps/${part}/${first + 1}`);

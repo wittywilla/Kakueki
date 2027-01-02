@@ -19,6 +19,6 @@ function show(body, href, label, shiny) {
   const close = () => { clearTimeout(end); slip?.remove(); slip = null; timer = setTimeout(next, 350); }; let end = 0; const wait = () => { clearTimeout(end); end = setTimeout(close, 9000); };
   slip = h('aside.slip' + (shiny ? '.shiny' : ''), { 'aria-label': 'New stamp', onpointerenter: () => clearTimeout(end), onpointerleave: wait, onfocusin: () => clearTimeout(end), onfocusout: wait, onkeydown: e => e.key === 'Escape' && close() }, h('div', { role: 'status' }), h('a.btn', { href, onclick: close }, label), h('button.slipx', { type: 'button', 'aria-label': 'Close', onclick: close }, '×'));
   document.body.append(slip); requestAnimationFrame(() => slip?.firstChild.append(body)); // into a region that's already there, so screen readers say it
-  sfx(shiny ? 'stampgold' : 'stamp'); wait();
+  sfx(shiny ? 'stamp-gold' : 'stamp-thud'); wait();
 }
 document.addEventListener('visibilitychange', next);
