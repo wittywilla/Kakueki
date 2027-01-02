@@ -4,7 +4,7 @@ import { h, shuffle, sayBtn } from './core.js';
 import { plain } from './text.js';
 import { sfx } from './sound.js';
 import { ROLE } from './cast.js';
-import { animal } from './art.js';
+import { folk } from './daily-art.js';
 import { P, SAY, choose, useMachine, signList, easyAt, NOW } from './vending-kit.js';
 import { DRINKS, drinkSvg } from './vending-goods.js';
 import { makeMachine, sum, slotSpot, W, H, coinPic, machineSvg, panelSvg, markSvg } from './vending-machine.js';
@@ -33,7 +33,7 @@ export const wanting = (x, hands) => { const left = [...x.want], odd = []; for (
 export const bought = (x, m, hands, spilled = 0) => { const { left, odd } = wanting(x, hands); return !left.length && !odd.length && !m.credit && !m.tray.length && !m.flap.length && !(x.exact && spilled); };
 export function hintFor(x, m, hands, card, tried) {
   const { left } = wanting(x, hands); if (m.flap.length) return P('Your drink is waiting. Take it from the flap at the bottom left.', '左下[ひだりした] の 取[と]り出[だ]し口[ぐち] から 、 飲[の]み物[もの] を 取[と]って ください 。');
-  if (m.tray.length) return P('There\'s money in the tray at the bottom right. Take it.', '右下[みぎした] の つり銭[せん] の 口[くち] に 、 お金[かね] が あります 。 取[と]って ください 。');
+  if (m.tray.length) return P('There\'s money in the tray at the bottom right. Take it.', '右下[みぎした] の おつり口[ぐち] に 、 お金[かね] が あります 。 取[と]って ください 。');
   if (!left.length) return P('Turn the lever to get the rest of your money back.', 'レバー を 回[まわ]して 、 残[のこ]り の お金[かね] を 取[と]りましょう=取る 。');
   const i = m.slots.findIndex(s => fits(left[0], s, DRINKS[s.id])), s = m.slots[i], n = drinkName(s.id);
   if (card && !m.credit && (card.balance >= s.price || !tried) && x.path.some(p => p[0] === 'tap')) return m.picked === i ? P('Now touch your card to the reader.', 'カード を タッチ して ください 。') : P(`Press the button for the ${n.en.toLowerCase()}.`, `${n.ja} の ボタン を 押[お]して ください 。`);
@@ -48,7 +48,7 @@ async function playBuy(k) {
       const { m, purse, card } = startBuy(x); let spilled = 0, tried = false;
       const use = useMachine(k, m, { purse, card, box: true, on: e => {
         if (e.type === 'no' && e.why === 'low') tried = true; if (m.bought && m.tray.length) spilled = 1;
-        if (e.type === 'took' && wanting(x, use.hands).odd.length) { clean = false; use.tell(P('That isn\'t the one. It happens! Start over and have another go.', 'ほか の 飲[の]み物[もの] でした ね 。 最初[さいしょ] から やり直[なお]しましょう 。')); }
+        if (e.type === 'took' && wanting(x, use.hands).odd.length) { clean = false; use.tell(P('That isn\'t the one. It happens! Start over and try again.', 'ほか の 飲[の]み物[もの] でした ね 。 最初[さいしょ] から やり直[なお]しましょう 。')); }
         else if (x.exact && spilled) { clean = false; use.tell(P('Some change came out. Start over, and try to make it come out even.', 'お釣[つ]り が 出[で]ました=出る 。 最初[さいしょ] から やり直[なお]しましょう 。')); }
         else if (bought(x, m, use.hands, spilled)) { use.stop(); k.g.after(() => ok(true), calm() ? 0 : 500); }
       } });
@@ -76,7 +76,7 @@ async function playRead(k) {
 // What's left to do, from how things stand, so a hint always fits.
 export function payHint(x, m) {
   const i = m.slots.findIndex(s => s.id === x.want), n = drinkName(x.want), s = m.slots[i], way = x.path.find(p => p[0] === 'use' || p[0] === 'scan'); if (m.flap.length) return P('Your drink is waiting. Take it from the flap at the bottom left.', '左下[ひだりした] の 取[と]り出[だ]し口[ぐち] から 、 飲[の]み物[もの] を 取[と]って ください 。');
-  if (way && !m.credit) { const tag = TAG[way[1]]; return way[0] === 'use' && m.picked !== i ? P(`Press the button for the ${n.en.toLowerCase()} first.`, `先[さき] に 、 ${n.ja} の ボタン を 押[お]して ください 。`) : P(`Use this one: ${tag.en.replace(/^(?!IC|QR|E-)./, c => c.toLowerCase())}.`, `これ を 使[つか]って ください ： ${tag.ja} 。`); }
+  if (way && !m.credit) { const tag = TAG[way[1]]; return way[0] === 'use' && m.picked !== i ? P(`Press the button for the ${n.en.toLowerCase()} first.`, `先[さき] に 、 ${n.ja} の ボタン を 押[お]して ください 。`) : P(`Use this one: ${tag.en.replace(/^(?!IC|E-)./, c => c.toLowerCase())}.`, `これ を 使[つか]って ください ： ${tag.ja} 。`); }
   return m.credit >= s.price ? P(`Press the button for the ${n.en.toLowerCase()}.`, `${n.ja} の ボタン を 押[お]して ください 。`) : P(`The ${n.en.toLowerCase()} is ¥${s.price}. Put in ¥${s.price - m.credit} more, in something the signs allow.`, `${n.ja} は ${s.price}円[えん] です 。 あと ${s.price - m.credit}円[えん] 、 使[つか]える お金[かね] で 入[い]れて ください 。`);
 }
 export const startPay = (x, item = payItem) => ({ m: makeMachine({ slots: x.slots, pay: mix(x.mix) }), purse: coins(x.purse), items: x.items.map(i => item(i)) });
@@ -89,7 +89,7 @@ async function playPay(k) {
       // Each machine is shown by the part where you pay, and the button says what its signs say.
       const opts = [x.is, ...x.others].map(id => { const q = mix(id), m = makeMachine({ slots: [], pay: q }); return { t: signLine(q), art: panelSvg(m), panel: 1, ok: id === x.is, id, note: whyNot(q, x.have) }; });
       k.fill(k.pic); const { missed } = await choose(k, { heading: x.ask, opts, top: () => [top, h('ul.vmhave', x.have.map(id => h('li', havePic(id), h('span', k.t(HAVE[id])))))] }); if (!missed) right++;
-      const m = makeMachine({ slots: [], pay: mix(x.is) }); await well(k, { body: signList(k, m), fact: { coins: 'coinsonly', cash: 'newnotes', ic: 'ways', scan: 'qrscan', touch: 'card', noBill: 'abroad', slot: 'card', app: 'card', oldE: 'ways' }[x.is], pic: h('div.vmpanel.big', k.draw(panelSvg(m))) });
+      const m = makeMachine({ slots: [], pay: mix(x.is) }); await well(k, { body: signList(k, m), fact: { coins: 'coinsonly', cash: 'newnotes', ic: 'ways', scan: 'qrscan', touch: 'card', noBill: 'abroad', app: 'card', oldE: 'ways' }[x.is], pic: h('div.vmpanel.big', k.draw(panelSvg(m))) });
     } else if (x.type === 'what') {
       const sign = h('div.vmsign', k.draw(signPic(x.sign))); k.fill(k.pic, sign);
       const { missed } = await choose(k, { heading: x.ask, opts: x.opts, top: () => [top, x.text && h('p', k.t(x.text))] }); if (!missed) right++; await well(k, { fact: { NEW: 'coinsonly', N5: 'coins', N4: 'card', N3: 'abroad', N2: 'nochange', N1: 'abroad' }[k.lv] });
@@ -99,14 +99,14 @@ async function playPay(k) {
         const { m, purse, items } = startPay(x), done = () => use.hands.includes(x.want) && !m.credit && !m.tray.length && !m.flap.length;
         const use = useMachine(k, m, { purse, items, box: true, on: e => {
           if (e.type === 'refused' || (e.type === 'no' && !['short', 'choose', 'pick', 'cash', 'low'].includes(e.why))) clean = false;
-          if (e.type === 'took' && e.id !== x.want) { clean = false; use.tell(P('That isn\'t the one. It happens! Start over and have another go.', 'ほか の 飲[の]み物[もの] でした ね 。 最初[さいしょ] から やり直[なお]しましょう 。')); }
+          if (e.type === 'took' && e.id !== x.want) { clean = false; use.tell(P('That isn\'t the one. It happens! Start over and try again.', 'ほか の 飲[の]み物[もの] でした ね 。 最初[さいしょ] から やり直[なお]しましょう 。')); }
           else if (done()) { use.stop(); k.g.after(() => ok(true), calm() ? 0 : 500); } else if (e.type === 'took' && (m.credit || m.tray.length)) use.tell(P('Got it. Now get your change, too.', '取[と]りました=取る 。 お釣[つ]り も 取[と]って ください 。'));
         } });
         k.show(k.head('happy', top, h('h2', k.t(x.goal))), use.note, h('div.vmtools', use.lookBtn, h('button.btn.quiet', { type: 'button', 'data-do': 'hint', onclick: () => { clean = false; use.tell(use.hands.includes(x.want) ? P('Turn the lever if there\'s money left in the machine, and take your change from the tray.', 'レバー を 回[まわ]して 、 お釣[つ]り を 取[と]って ください 。') : payHint(x, m)); } }, k.t(ASK.hint)), h('button.btn.quiet', { type: 'button', 'data-do': 'restart', onclick: () => { use.stop(); ok(false); } }, k.t(ASK.restart))));
         k.fill(k.pic, use.el); k.fill(k.g.foot, use.purseBox); use.tell(P('Look at the signs before you pay. Trying the wrong thing costs nothing.', '払[はら]う 前[まえ] に 、 表示[ひょうじ] を 見[み]ましょう=見る 。 間違[まちが]えて も 大丈夫[だいじょうぶ] です 。'));
       }).then(k.live);
       if (clean) right++; sfx('right'); const m = makeMachine({ slots: [], pay: mix(x.mix) });
-      await well(k, { body: signList(k, m), fact: { coins: 'coinsonly', cashless: 'cashless', noBill: 'coinsonly', scan: 'qrscan', old: 'newnotes', touch: 'card', down: 'card', ic: 'ways', full: 'qrshow', oldApp: 'newnotes', tapOnly: 'cashless', oldSlot: 'ways' }[x.mix], pic: h('div.vmpeople', view(k, drinkPic(x.want), '.can')) });
+      await well(k, { body: signList(k, m), fact: { coins: 'coinsonly', cashless: 'cashless', noBill: 'coinsonly', scan: 'qrscan', old: 'newnotes', touch: 'card', down: 'card', ic: 'ways', full: 'qrshow', oldApp: 'newnotes', tapOnly: 'cashless', oldIc: 'ways' }[x.mix], pic: h('div.vmpeople', view(k, drinkPic(x.want), '.can')) });
     }
   }
   return { end: k.lv, right, of: list.length };
@@ -126,7 +126,7 @@ async function playExact(k) {
       };
       const check = paid => {
         if (paid === x.n && !(x.not && tray.some(c => c.n === x.not))) { sfx('right'); return ok(); }
-        missed = true; sfx('nearly'); k.fill(note, h('p.nearnote', k.t(paid === x.n ? P('The amount\'s right, but listen again: there\'s a coin you were asked not to use.', '金額[きんがく] は 合[あ]って います 。 でも 、 使[つか]わない=使う 硬貨[こうか] が あります 。') : paid < x.n ? P(`That's ¥${paid}. It isn't enough yet. Listen again.`, `${paid}円[えん] です 。 まだ 足[た]りません=足りる 。 もう 一度[いちど] 聞[き]いて ください 。`) : P(`That's ¥${paid}. It's too much, and this machine has no change. Listen again.`, `${paid}円[えん] です 。 多[おお]すぎます=多い 。 お釣[つ]り は 出[で]ません=出る 。`))));
+        missed = true; sfx('nearly'); k.fill(note, h('p.nearnote', k.t(paid === x.n ? P('The amount\'s right, but listen again: there\'s a coin you were asked not to use.', '金額[きんがく] は 合[あ]って います 。 でも 、 使[つか]わない=使う 硬貨[こうか] が あります 。') : paid < x.n ? P(`That's ¥${paid}. It isn't enough yet. Listen again.`, `${paid}円[えん] です 。 まだ 足[た]りません=足りる 。 もう 一度[いちど] 聞[き]いて ください 。`) : P(`That's ¥${paid}. It's too much, and the shop has no change. Listen again.`, `${paid}円[えん] です 。 多[おお]すぎます=多い 。 お釣[つ]り が ありません 。`))));
       };
       const top = () => { k.show(k.head('happy', count(k, n + 1, list.length), h('h2', k.t(P('Pay the exact amount.', 'ちょうど の お金[かね] を 出[だ]して ください 。')))), words ? k.line(null, x.say) : h('div.vmhear', h('button.btn', { type: 'button', onclick: () => k.hearIt(null, x.say[0]) }, k.t('hear')), h('button.btn.quiet', { type: 'button', onclick: () => { words = true; top(); } }, k.t(ASK.words))), note); };
       top(); draw(); k.hearIt(null, x.say[0]);
@@ -137,8 +137,11 @@ async function playExact(k) {
 }
 
 // ---- What does everyone want? ----
-const LOOK = { ハル: 'shiba', メイ: 'rabbit', 佐藤: 'bear', 鈴木: 'penguin', 部長: 'tanuki', おばあさん: 'rabbit', 子供: 'shiba', ケン: 'redpanda', 店員: 'bear', 電話: 'penguin' };
-const portrait = (k, who, size = '') => h('div.vmwho' + size, k.draw(`<svg viewBox="-36 -70 72 130" aria-hidden="true">${animal(LOOK[plain(who.ja)] || 'bear', 0, 0, plain(who.ja) === '子供' ? .8 : 1)}</svg>`));
+const LOOK = { ハル: 'shiba', メイ: 'rabbit', 佐藤: 'bear', 鈴木: 'penguin', 部長: 'tanuki', おばあさん: 'sheep', 子供: 'hedgehog', ケン: 'redpanda', 店員: 'bear', 電話: 'penguin', お客様: 'owl', 田中: 'fox', 山本: 'cat' };
+// Two people in the same game never share a face. The elderly lady has glasses and a shawl, and the child is small.
+const GLASSES = '<g fill="#FFFFFF22" stroke="#F2C14E" stroke-width="1.8"><circle cx="-10" cy="-5" r="7"/><circle cx="10" cy="-5" r="7"/><path d="M-3-5q3-2 6 0" fill="none"/></g>';
+export const person = name => folk(LOOK[name] || 'bear', 0, name === '子供' ? 11 : 0, name === '子供' ? .8 : 1, { sit: true, ...(name === 'おばあさん' && { on: GLASSES, coat: '#9A78B5' }) });
+const portrait = (k, who, size = '') => h('div.vmwho' + size, k.draw(`<svg viewBox="-36 -70 72 130" aria-hidden="true">${person(plain(who.ja))}</svg>`));
 async function playOrder(k) {
   const x = ORDERS[k.lv], n = x.list.length, shown = ['NEW', 'N5'].includes(k.lv) || k.silent(); let right = 0;
   for (const [i, o] of x.list.entries()) {
@@ -146,7 +149,7 @@ async function playOrder(k) {
   }
   for (const [i, o] of x.list.entries()) {
     // Somebody already put the money in, so this one is all about listening.
-    const m = makeMachine({ slots: x.slots, many: true, pay: mix({ NEW: 'cash', N5: 'icE', N4: 'old', N3: 'touch', N2: 'full', N1: 'oldSlot' }[k.lv]) }); m.credit = 1000; let missed = false, peek = false;
+    const m = makeMachine({ slots: x.slots, many: true, pay: mix({ NEW: 'cash', N5: 'icE', N4: 'old', N3: 'touch', N2: 'full', N1: 'oldE' }[k.lv]) }); m.credit = 1000; let missed = false, peek = false;
     await new Promise(ok => {
       const again = h('div'), note = h('div', { role: 'status' });
       const use = useMachine(k, m, { on: e => {
@@ -154,7 +157,7 @@ async function playOrder(k) {
         if (fits(o.want, { ...s, state: '' }, DRINKS[e.id])) { use.stop(); return k.g.after(ok, calm() ? 0 : 400); }
         missed = true; m.credit = 1000; use.redraw(); sfx('nearly'); k.fill(note, h('p.nearnote', k.t(P('That\'s kind, but it isn\'t what they asked for. You can keep that one. Listen again.', 'ありがとう 。 でも 、 ちょっと 違[ちが]います=違う 。 もう 一度[いちど] 聞[き]いて ください 。'))));
       } });
-      k.show(k.head('happy', count(k, i + 1, n), h('h2', k.t(P(`Buy a drink for ${o.who.en === 'Your boss' ? 'your boss' : o.who.en === 'A child' ? 'the child' : o.who.en}.`, `${o.who.ja}${['子供', '部長', 'おばあさん'].includes(plain(o.who.ja)) ? '' : ' さん'} の 飲[の]み物[もの] を 買[か]って ください 。`)))), use.note, note, again, h('div.vmtools', h('button.btn.quiet', { type: 'button', onclick: () => { k.hearIt(o.who, o.say[0]); if (peek || k.silent()) k.fill(again, k.line(o.who, o.say)); peek = true; } }, k.t('hear')), use.lookBtn));
+      k.show(k.head('happy', count(k, i + 1, n), h('h2', k.t(P(`Buy a drink for ${o.who.en.replace(/^Your /, 'your ').replace(/^An? /, 'the ')}.`, `${o.who.ja}${['子供', '部長', 'おばあさん', 'お客様'].includes(plain(o.who.ja)) ? '' : ' さん'} の 飲[の]み物[もの] を 買[か]って ください 。`)))), use.note, note, again, h('div.vmtools', h('button.btn.quiet', { type: 'button', onclick: () => { k.hearIt(o.who, o.say[0]); if (peek || k.silent()) k.fill(again, k.line(o.who, o.say)); peek = true; } }, k.t('hear')), use.lookBtn));
       k.fill(k.pic, use.el); k.fill(k.g.foot); use.tell(P('The money\'s already in. Press a button, then take the drink.', 'お金[かね] は もう 入[はい]って います 。 ボタン を 押[お]して 、 飲[の]み物[もの] を 取[と]って ください 。'));
     }).then(k.live);
     if (!missed) right++; sfx('right'); k.fill(k.pic, h('div.vmpeople', portrait(k, o.who, '.big'), view(k, drinkPic(x.slots.find(s => fits(o.want, s, DRINKS[s.id])).id), '.can'))); k.hearIt(o.who, o.thanks[0]);
@@ -172,7 +175,7 @@ async function playStock(k) {
   await new Promise(ok => {
     const art = h('div.vmart'), wrap = h('div.vmmachine', { role: 'group', 'aria-label': k.ja ? '自動販売機の棚' : 'Shelves of the machine' }), rack = h('div.vmpurse.vmrack', { role: 'group', 'aria-label': k.ja ? '飲み物' : 'Drinks to put in' }), clues = h('ol.vmclues'), note = h('p.vmnow', { role: 'status' });
     const spots = Array.from({ length: size }, (_, i) => { const [a, b, w, hh] = slotSpot(i); return h('button.vmhit', { type: 'button', style: `left:${a / W * 100}%;top:${b / H * 100}%;width:${w / W * 100}%;height:${hh / H * 100}%`, onclick: () => put(i) }); });
-    const check = h('button.btn.main', { type: 'button', onclick: () => { const bad = x.clues.filter(c => !holds(c.rule, where, x.hot)); marks.clear(); x.clues.forEach(c => marks.set(c, !bad.includes(c))); draw(); if (!bad.length) { sfx('right'); return ok(); } missed = true; sfx('nearly'); k.fill(note, k.t(P('Nearly. The notes marked △ don\'t fit yet.', 'もう 少[すこ]し です 。 △ の メモ を もう 一度[いちど] 読[よ]んで ください 。'))); } }, k.t('check'));
+    const check = h('button.btn.main', { type: 'button', onclick: () => { const bad = x.clues.filter(c => !holds(c.rule, where, x.hot)); marks.clear(); x.clues.forEach(c => marks.set(c, !bad.includes(c))); draw(); if (!bad.length) { sfx('right'); return ok(); } missed = true; sfx('nearly'); k.fill(note, k.t(P('Almost there. The notes marked △ don\'t fit yet.', 'もう 少[すこ]し です 。 △ の メモ を もう 一度[いちど] 読[よ]んで ください 。'))); } }, k.t('check'));
     function put(i) {
       const d = at(i); if (d && x.fixed?.[d] !== undefined) return k.fill(note, k.t(P('That one\'s already in the right place.', 'それ は もう 正[ただ]しい 場所[ばしょ] に あります 。')));
       if (!held && !d) return k.fill(note, k.t(P('Choose a drink first.', '先[さき] に 飲[の]み物[もの] を 選[えら]んで ください 。')));
@@ -258,7 +261,7 @@ async function playTicket(k) {
         h('div.vmtakes', marks.map(w => k.draw(markSvg(w), '.vmmark')), h('p', k.J(sign), !k.ja && h('small.tr', { hidden: !k.en }, en))),
         h('div.vmpayrow', h('output', { 'aria-label': k.ja ? '金額' : 'Amount' }, `${x.first === 'choose' && !credit ? total() : credit}円`), h('button.btn.quiet', { type: 'button', 'data-id': 'back', onclick: back }, k.t(ASK.cancel))), h('div.vmslips', tickets.map(b => h('span.vmslip', { lang: 'ja' }, h('small', '食券'), k.J(b.name[0], { tap: false }), ` ${b.price}円`)), tickets.length > 0 && h('button.btn.main', { type: 'button', 'data-id': 'hand', onclick: hand }, k.t(ASK.hand))));
       const groups = new Map(); for (const c of purse) { const id = c.n + (c.fresh ? 'f' : ''); groups.set(id, [...(groups.get(id) || []), c]); }
-      k.fill(k.g.foot, h('div.vmpurse', { role: 'group', 'aria-label': k.say('purse') }, [...groups].map(([id, cs]) => { const { n, fresh } = cs[0], b = h('button.vmmoney', { type: 'button', 'data-id': 'm' + id, 'aria-label': k.ja ? `${fresh ? '新しい' : ''}${n}円、${cs.length}${n >= 1000 ? '枚' : '個'}` : `${fresh ? 'New ' : ''}${n} yen, ${cs.length} left`, onclick: () => pay(cs[0]) }); b.innerHTML = coinPic(n, 40); b.append(h('span', h('b', `${n}円`), h('small', `×${cs.length}`), fresh && h('small', k.ja ? '新しい' : 'new'))); return b; }),
+      k.fill(k.g.foot, h('div.vmpurse', { role: 'group', 'aria-label': k.say('purse') }, [...groups].map(([id, cs]) => { const { n, fresh } = cs[0], b = h('button.vmmoney', { type: 'button', 'data-id': 'm' + id, 'aria-label': k.ja ? `${fresh ? '新しい' : ''}${n}円、${cs.length}枚` : `${fresh ? 'New ' : ''}${n} yen, ${cs.length} left`, onclick: () => pay(cs[0]) }); b.innerHTML = coinPic(n, 40); b.append(h('span', h('b', `${n}円`), h('small', `×${cs.length}`), fresh && h('small', k.ja ? '新しい' : 'new'))); return b; }),
         items.map(c => h('button.vmmoney', { type: 'button', 'data-id': c.kind, 'aria-label': k.say(TAG[c.kind]) + (c.balance < Infinity ? (k.ja ? `、${c.balance}円` : `, ${c.balance} yen on it`) : ''), onclick: () => card(c) }, itemPic(c), h('span', c.balance < Infinity && h('b', `${c.balance}円`), h('small', k.t(TAG[c.kind], { tap: false }))))), !purse.length && !items.length && h('p.muted', k.t('empty'))));
       if (was) document.querySelector(`.player [data-id="${was}"]`)?.focus({ preventScroll: true });
     };

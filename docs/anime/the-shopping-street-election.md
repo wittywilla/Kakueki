@@ -27,7 +27,7 @@ Hibari Street has had the same president for thirty years. He's retired, and for
 
 **Set in episode 2:** salt was bought four times: Ōmori twice, Hanai once, Shibata once. The mother's accounts book says 「だれも、悪くない」. The handwriting on the votes differs, but the ink is the same. The mother came to Rumi every month to have her bangs cut.
 
-**Facts:** The street is Hibari Street. It has fourteen shops, and each has one vote. · The election is on the last Sunday of the month. · The practice vote was 4, 4, 3, 3, and one for Eguchi. · Koga was president for thirty years, and was never opposed. · Hanai, Ōmori, Rumi and Shibata are "she", "he", "she" and "he". Eguchi is "they". · Eguchi came back in spring. Their mother ran the shop. · Rumi has been here for eleven years. · The curry trouble was at the summer festival twelve years ago.
+**Facts:** The street is Hibari Street. It has fourteen shops, and each has one vote. · The election is on the last Sunday of the month. · The practice vote was Ōmori 4, Shibata 3, Hanai 4, Rumi 3, and one for Eguchi. Since then, names are always read and written in あいうえお order: 大森, 柴田, 花井, ルミ. · Tofu is counted in 丁. · Koga was president for thirty years, and was never opposed. · Hanai, Ōmori, Rumi and Shibata are "she", "he", "she" and "he". Eguchi is "they". · Eguchi came back in spring. Their mother ran the shop. · Rumi has been here for eleven years. · The curry trouble was at the summer festival twelve years ago, the year before Rumi came, so she only knows it from others.
 
 **Voices:** Eguchi A · Hanai G · Ōmori C · Rumi n · Shibata J · announcements P.
 

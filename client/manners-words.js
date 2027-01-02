@@ -61,7 +61,6 @@ export const MANNERS_WORDS = Object.fromEntries(`
 小さな|small
 表示|sign; notice
 ブログ|blog
-表紙|cover
 ご自由|freely
 活動して|active
 ネット|the internet
@@ -74,7 +73,6 @@ export const MANNERS_WORDS = Object.fromEntries(`
 公開する|make public
 ご自分|yourself
 かまいません|it's fine
-かまいませんが|it's fine, but
 載せる|post; publish
 載せたい|want to post
 載せて|posting
@@ -214,8 +212,7 @@ export const MANNERS_WORDS = Object.fromEntries(`
 示されて|shown
 腕章|armband
 協議会|council
-結婚する|get married
-町並み|row of old houses; townscape
+町並み|townscape; rows of houses
 前撮り|photo shoot before the day
 当たって|when doing
 軽く|lightly
@@ -230,7 +227,6 @@ export const MANNERS_WORDS = Object.fromEntries(`
 ただ|only; but
 お願いして|asking
 手順|steps; procedure
-お引き受け|taking on (polite)
 伺って|asking (humble)
 プロ|professional
 分けて|dividing
@@ -250,7 +246,6 @@ export const MANNERS_WORDS = Object.fromEntries(`
 館|museum (building)
 ごと|each
 決められて|decided
-作品によって|depending on the work
 によって|depending on
 異なります|differs
 東京国立博物館|Tokyo National Museum
@@ -401,7 +396,6 @@ JR西日本|JR West
 110番|110 (the police)
 急がない|not urgent
 #9110|police advice line
-撮ろうと|trying to photograph
 こと|thing; matter
 丸|circle
 走らないで|don't run
@@ -435,7 +429,6 @@ OK|OK
 立入|entry
 撮影して|filming; photographing
 向けた|pointed at
-見にくく|hard to see
 明るく|brightly
 なりすぎる|become too…
 向けて|pointing at
@@ -468,11 +461,9 @@ OK|OK
 規定|regulation
 独自|one's own
 認められて|being allowed
-ビデオ通話|video call
 そのまま|as it is
 前後|before and after
 分かれて|divided
-上映中|while it's being shown
 録画・録音|recording video and sound
 処罰|punishment
 曲|song; tune
@@ -484,7 +475,6 @@ OK|OK
 許される|be allowed
 まさに|exactly
 否定して|denying
-上映される|be shown (a film)
 専用|for that purpose only
 当路地|this lane
 除き|except for
@@ -516,8 +506,6 @@ OK|OK
 寺|temple
 消して|deleting; turning off
 しなくて|not doing
-故人|the person who died
-しのぶ|to remember fondly
 カフェ|cafe
 サキ|Saki (a name)
 ケン|Ken (a name)
@@ -572,7 +560,6 @@ OK|OK
 先日|the other day
 差し支えない|all right; no problem
 お気遣い|consideration (polite)
-伏せて|keeping hidden
 いただける|could you… (polite)
 良い|good
 念|(just in case)
@@ -763,17 +750,10 @@ OK|OK
 された|was done
 見当たりません|can't be found
 間違って|being wrong
-こわばらせて|stiffening
 見知らぬ|unknown
 不自然|unnatural
-密着して|standing pressed against
-乗務員|train crew
-取り押さえ|holding down
-問い詰める|to question hard
 おそれ|risk
-気づかいましょう|let's think of (them)
 黙って|silently
-声かけ|speaking to someone
 自動販売機|vending machine
 カン|can
 奈良|Nara
@@ -833,12 +813,11 @@ OK|OK
 極端|extreme
 表現|expression
 お知らせ|notice
-過料|charge set by a bylaw
+過料|fine that isn't a criminal penalty
 語|word
 注意すべき|should be careful about
 者|person (formal)
 二万円|20,000 yen
-処する|to impose (a penalty)
 区別する|to tell apart
 全く|completely
 実際|actually
@@ -864,8 +843,6 @@ OK|OK
 そろえる|to line up
 段差|step
 境目|border
-裸足|bare feet
-くつろいで|relaxing
 はきやすい|easy to put on
 宿|inn
 そろえて|lining up
@@ -883,7 +860,6 @@ OK|OK
 散らかって|being untidy
 お上がり|come in (polite)
 お邪魔いたします|(said when entering a home)
-脱がず|without taking off
 用件|business
 済ませる|to finish
 お招き|invitation (polite)
@@ -925,7 +901,6 @@ OK|OK
 お葬式|funeral
 似て|being like
 皿|plate
-ずるずる|(slurping sound)
 立てなければ|must make (a sound)
 みそ汁|miso soup
 やって|doing
@@ -933,7 +908,6 @@ OK|OK
 しません|don't do
 渡して|handing over
 冷めて|getting cold
-恥ずかしく|embarrassing
 持ち方|way of holding
 夢中|absorbed in
 いきます|go; keep on
@@ -1027,7 +1001,7 @@ OK|OK
 言い回し|phrase
 お互い|each other
 さま|(the same for everyone)
-訪問先|the home you're visiting
+訪問先|the place you're visiting
 手土産|gift you bring on a visit
 包み|wrapping
 開けず|without opening
@@ -1106,7 +1080,6 @@ SNS|social media
 響いて|carrying (sound)
 お気づき|noticing (polite)
 しれない|(might)
-聴きたい|want to listen
 真|truth (taken seriously, in this phrase)
 受けられて|being taken
 逃げ道|a way out
@@ -1137,7 +1110,7 @@ SNS|social media
 明細|itemized bill
 品|item
 二度|twice
-計上されて|being charged
+計上されて|being entered (on a bill)
 出せ|bring out! (rough)
 土下座|kneeling to apologize
 請求|charge; bill
@@ -1284,4 +1257,27 @@ SNS|social media
 贈らない|don't give
 ハム|ham
 公務員|public official
+トップ画像|main picture at the top of a page
+挙げる|to hold (a ceremony)
+ひら|palm (of a hand)
+少なくて|few; not many
+祈り|prayer
+持ち主|owner
+読まれて|being read by someone
+面識|having met someone
+尋ねよう|a way to ask
+差し替えます|I'll replace it
+言われて|being said
+喫煙された|smoked (polite)
+科されます|is imposed (a penalty)
+はだし|bare feet
+食べにくい|hard to eat
+されます|is done to you
+されません|isn't done to you
+楽しませて|being allowed to enjoy
+請求された|was charged
+十か国語|ten languages
+乗務員|train crew
+問い詰める|to question hard
+伏せて|keeping hidden
 `.trim().split('\n').map(l => l.split('|')));

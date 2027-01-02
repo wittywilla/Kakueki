@@ -125,7 +125,7 @@
         "危験"
       ],
       "answer": 2,
-      "explain": "きけん, danger, is 危険. 検, 験 and 剣 all share the right side or the left side with 険, and they're all けん. 検 is for checking and 験 is for tests."
+      "explain": "きけん, danger, is 危険. 検, 験 and 剣 all have the same right side as 険, and they're all けん. 検 is for checking and 験 is for tests."
     },
     {
       "id": "n3d-l-10",
@@ -192,10 +192,10 @@
         "注文",
         "食欲",
         "材料",
-        "えいよう"
+        "栄養"
       ],
       "answer": 3,
-      "explain": "What vegetables give you is えいよう, nutrition. 材料 are ingredients, the things you cook with."
+      "explain": "What vegetables give you is 栄養 (えいよう), nutrition. 材料 are ingredients, the things you cook with."
     },
     {
       "id": "n3d-l-15",
@@ -247,11 +247,11 @@
       "options": [
         "満足",
         "集中",
-        "じゅうたい",
+        "渋滞",
         "遅刻"
       ],
       "answer": 2,
-      "explain": "Cars stuck in a line on a road is じゅうたい, a traffic jam. 集中 is concentrating, or gathering in one place."
+      "explain": "Cars stuck in a line on a road is 渋滞 (じゅうたい), a traffic jam. 集中 is concentrating, or gathering in one place."
     },
     {
       "id": "n3d-l-19",
@@ -265,7 +265,7 @@
         "しまった"
       ],
       "answer": 2,
-      "explain": "Bringing different opinions together as one is まとめる. ならべる is to put things in a row, and then there'd still be many of them."
+      "explain": "Bringing different opinions together as one is まとめる. ならべる is to put things in a line, and then there'd still be many of them."
     },
     {
       "id": "n3d-l-20",
@@ -313,15 +313,15 @@
       "id": "n3d-l-23",
       "section": "language",
       "type": "paraphrase",
-      "stem": "一日中歩いて、<u>くたくただ</u>。",
+      "stem": "昨日の映画館は、<u>がらがらだった</u>。",
       "options": [
-        "とてもおなかがすいた",
-        "とても楽しかった",
-        "とても足が速くなった",
-        "とても疲れた"
+        "とても寒かった",
+        "とてもうるさかった",
+        "とても新しかった",
+        "とてもすいていた"
       ],
       "answer": 3,
-      "explain": "くたくた is worn out. ぺこぺこ is the word for being very hungry. They sound like the same kind of word, so learn them as a pair."
+      "explain": "がらがら is for a place with hardly anyone in it: a train, a restaurant, a movie theater. It sounds noisy, and it can also describe a rattling sound, but a place that's がらがら is usually quiet."
     },
     {
       "id": "n3d-l-24",
@@ -341,29 +341,29 @@
       "id": "n3d-l-25",
       "section": "language",
       "type": "usage",
-      "stem": "<u>らんぼう</u>",
+      "stem": "<u>乱暴</u>",
       "options": [
-        "今日は風がらんぼうなので、船は出ません。",
-        "本を投げるようならんぼうなことをしてはいけない。",
-        "彼はらんぼうに勉強して、一番で合格した。",
-        "この料理は味がらんぼうで、水が飲みたくなる。"
+        "今日は風が乱暴なので、船は出ません。",
+        "本を投げるような乱暴なことをしてはいけない。",
+        "彼は乱暴に勉強して、一番で合格した。",
+        "この料理は味が乱暴で、水が飲みたくなる。"
       ],
       "answer": 1,
-      "explain": "らんぼう is rough, for what people do and say. Strong wind is 強い, studying hard is 一生懸命 and a strong taste is こい or 辛い."
+      "explain": "乱暴 (らんぼう) is rough, for what people do and say. Strong wind is 強い, studying hard is 一生懸命 and a strong taste is こい or 辛い."
     },
     {
       "id": "n3d-l-26",
       "section": "language",
       "type": "usage",
-      "stem": "<u>引き返す</u>",
+      "stem": "<u>追いつく</u>",
       "options": [
-        "店員に、おつりを千円引き返してもらった。",
-        "借りていた本を、図書館に引き返した。",
-        "何度も引き返して、漢字を覚えた。",
-        "忘れ物に気がついて、駅から家に引き返した。"
+        "急いで走ったので、会議の時間に追いついた。",
+        "毎日練習して、一人で料理に追いついた。",
+        "みんなの意見が追いついて、話し合いが終わった。",
+        "先に出た友達に、駅の前でやっと追いついた。"
       ],
       "answer": 3,
-      "explain": "引き返す is to turn round and go back the way you came. Giving a book back is 返す, and doing something again and again is くり返す."
+      "explain": "追いつく is to catch up with someone who's ahead of you. Being in time for a meeting is 間に合う, learning to do something is できるようになる, and when everyone's opinions come together, it's まとまる."
     },
     {
       "id": "n3d-l-27",
@@ -383,15 +383,15 @@
       "id": "n3d-l-28",
       "section": "language",
       "type": "grammar",
-      "stem": "日本に住んでいるからといって、日本語が上手だ（　）。",
+      "stem": "弟は、私が部屋に入ると、寝ている（　）をした。",
       "options": [
-        "ほかない",
-        "に違いない",
-        "とは限らない",
-        "しかない"
+        "まま",
+        "とおり",
+        "ふり",
+        "ところ"
       ],
       "answer": 2,
-      "explain": "からといって, \"just because\", leads to \"it doesn't always follow\": とは限らない. に違いない is \"it must be\", and it's the very idea this sentence doubts."
+      "explain": "〜ふりを する is to pretend: he wasn't really asleep. まま means staying in the same state, and it doesn't go with を する."
     },
     {
       "id": "n3d-l-29",
@@ -419,7 +419,7 @@
         "うちに"
       ],
       "answer": 2,
-      "explain": "かわりに is \"instead\": no hike, so a film. たびに is \"every time\", and this happened once."
+      "explain": "かわりに is \"instead\": no hike, so a movie. たびに is \"every time\", and this happened once."
     },
     {
       "id": "n3d-l-31",
@@ -481,15 +481,15 @@
       "id": "n3d-l-35",
       "section": "language",
       "type": "grammar",
-      "stem": "カメラが壊れてしまって、もう直し（　）。",
+      "stem": "それは何かの間違いだよ。あの正直な森さんが、うそをつく（　）。",
       "options": [
-        "ようがない",
-        "っぱなしだ",
-        "がちだ",
-        "たてだ"
+        "わけがない",
+        "つもりだ",
+        "ことにした",
+        "ばかりだ"
       ],
       "answer": 0,
-      "explain": "ようがない after the ます-form is \"there's no way to\". がちだ is for things that tend to happen, such as 忘れがちだ."
+      "explain": "わけがない is \"there's no way\": 森さん is honest, so this must be a mistake. つもりだ and ことにした would both mean that 森さん is going to lie, and ばかりだ would mean things are only getting worse."
     },
     {
       "id": "n3d-l-36",
@@ -640,7 +640,7 @@
       "section": "reading",
       "type": "short-passage",
       "stem": "このお知らせを読んだ学生が、見学の前の日までにすることは何か。",
-      "passage": "クラスの皆さんへ\n\n来週の金曜日は、町の消防署（しょうぼうしょ）を見学します。集合は九時、場所は学校ではなく、消防署の前です。動きやすい服と靴で来てください。\n写真は撮ってもかまいませんが、働いている人の顔が入らないようにしてください。また、見学のあとで短い作文を書いてもらいますので、質問したいことを、前の日までに二つ考えておいてください。\n\n森本",
+      "passage": "クラスの皆さんへ\n\n来週の金曜日は、町の消防署（しょうぼうしょ）を見学します。集合は九時、場所は学校ではなく、消防署の前です。動きやすい服と靴で来てください。\n写真は撮ってもかまいませんが、働いている人の顔が入らないようにしてください。\n見学では、消防署の方に質問する時間があります。質問したいことを、前の日までに二つ考えておいてください。また、見学のあとで短い作文を書いてもらいます。\n\n森本",
       "options": [
         "消防署の前で写真を撮る。",
         "短い作文を書く。",
@@ -718,7 +718,7 @@
       "passage": "私の会社に、毎週水曜日、花を持ってくる人がいる。花屋ではない。経理の高木さんだ。庭で育てた花を一本だけ、受付の小さなびんにさしていく。\n\n初め、私は気がつかなかった。気がついたのは、花がなかった水曜日だ。受付の前を通ったとき、何かが足りないような気がして足を止めた。びんが空だった。その日、高木さんはかぜで休んでいたのだ。\n\n次の週、花が戻ってきたとき、私は思わず「お帰り」と言ってしまった。すると、隣にいた営業の人が、「私も、先週さびしかったんです」と言った。今まで話したこともない人だった。聞いてみると、受付の人も、社長も、花がない日のことを覚えていた。\n\n高木さんに話すと、驚いて、「だれも見ていないと思っていました」と笑った。いつもそこにあるものは、なくなって初めて見えるようになる。それからは、水曜日に、高木さんに「今日の花は何ですか」と聞く人が増えた。",
       "options": [
         "会社には、もっとたくさん花を置いたほうがいい。",
-        "知らない人には、自分から話しかけるべきだ。",
+        "知らない人とも仲よくなれるように、自分から話しかけるべきだ。",
         "いつもある物の大切さには、なくなってから気づくものだ。",
         "毎日同じ仕事を続けるのは、とても大変なことだ。"
       ],
@@ -748,9 +748,9 @@
       "passage": "ある町の図書館が、「読まなくてもいい日」を作った。毎月最後の日曜日、図書館の一階では、本を読まなくてもかまわない。話しても、あみものをしても、昼寝をしてもいい。\n\n「図書館は静かにする所だという人からは、反対の手紙も来ました」と館長は言う。それでも始めたのは、数字を見て驚いたからだ。この町には二万人が住んでいるが、一年に一度でも図書館に来る人は、四人に一人しかいなかった。来ない人に理由を聞くと、「本が苦手だから、自分が行く所ではないと思う」という答えが多かったという。\n\n始めてから一年、日曜日に来る人は三倍になった。おもしろいのは、昼寝に来た人やあみものをしに来た人が、帰りに本を借りていくことだ。あみものの本、よく眠るための本。「読め」と言われなければ、読みたくなるのかもしれない。\n\n二階は、今も静かに本を読む部屋だ。反対の手紙を書いた人も、毎週そこに座っている。先月、その人は館長に言ったそうだ。「下がにぎやかなのも、悪くないね」と。",
       "options": [
         "本を読みに来たのではない人も、本を借りるようになった。",
-        "本を返さない人が、三倍になった。",
-        "静かに本を読む人が、来なくなった。",
-        "二階でも、自由に話せるようになった。"
+        "借りた本を返さない人が、前の三倍になった。",
+        "二階で静かに本を読む人が、だんだん来なくなった。",
+        "二階の部屋でも、自由に話したり眠ったりできるようになった。"
       ],
       "answer": 0,
       "explain": "People who came to knit or nap went home with books. Upstairs is still quiet, and the person who complained still comes every week."
@@ -768,7 +768,7 @@
         "「読まなくてもいい日」を増やしてほしいと思っている。"
       ],
       "answer": 0,
-      "explain": "悪くないね, \"not bad\", is a quiet way to say they've come round to it. They don't ask for more days like this."
+      "explain": "悪くないね, \"not bad\", is a quiet way to say they've come around to it. They don't ask for more days like this."
     },
     {
       "id": "n3d-r-10",
@@ -828,7 +828,7 @@
         "Ｄ"
       ],
       "answer": 0,
-      "explain": "ダニさん wants to talk to people at the weekend, so A, showing visitors around, fits best. B is the art class, C is weekdays only and D is looking after plants."
+      "explain": "ダニさん wants to talk to people on the weekend, so A, showing visitors around, fits best. B is the art class, C is weekdays only and D is looking after plants."
     },
     {
       "id": "n3d-r-14",
@@ -843,7 +843,7 @@
         "申し込みは、七月十日までにすればいい。"
       ],
       "answer": 2,
-      "explain": "You have to come to the briefing on 10 July: 出られない方は、活動できません. The closing date is 30 June, and travel is paid up to 500 yen a day."
+      "explain": "You have to come to the briefing on July 10: 出られない方は、活動できません. The closing date is June 30, and travel is paid up to 500 yen a day."
     },
     {
       "id": "n3d-h-01",
@@ -1163,7 +1163,7 @@
         "お客さんの喜ぶ顔が見られるところ"
       ],
       "answer": 3,
-      "explain": "They mend shoes now and hand them back in person, so they see how pleased people are. The pay's a bit lower and the holidays are the same."
+      "explain": "They repair shoes now and hand them back in person, so they see how pleased people are. The pay's a bit lower and the days off are the same."
     },
     {
       "id": "n3d-h-08",
@@ -1221,27 +1221,27 @@
         },
         {
           "voice": "A",
-          "text": "すみません。昨日買ったこのセーター、返したいんですが。"
+          "text": "すみません。昨日買ったこのセーター、返したいんですが。父へのプレゼントだったのに、父も昨日、自分で同じものを買ってきてしまって。"
         },
         {
           "voice": "B",
-          "text": "はい。サイズが合いませんでしたか。"
+          "text": "そうでしたか。別の色に換えることもできますが。"
         },
         {
           "voice": "A",
-          "text": "いえ、サイズはちょうどいいんです。"
+          "text": "色は、父の好きな色なんです。サイズもちょうどいいんですけど、二枚はいらないと思うので。"
         },
         {
           "voice": "B",
-          "text": "では、どこか汚れや穴がありましたか。"
+          "text": "わかりました。汚れや穴はありませんか。"
         },
         {
           "voice": "A",
-          "text": "いえ、きれいです。実は、父へのプレゼントだったんですが、父が昨日、自分で同じものを買ってきたんです。うれしそうに見せてくれて。"
+          "text": "ええ、一度も着ていません。"
         },
         {
           "voice": "B",
-          "text": "そうでしたか。レシートがあれば、大丈夫ですよ。"
+          "text": "では、レシートがあれば大丈夫ですよ。"
         },
         {
           "voice": "N",
@@ -1255,7 +1255,7 @@
         "サイズが合わなかったから"
       ],
       "answer": 2,
-      "explain": "Their father came home with the very same jumper. The size was fine and there was nothing wrong with it."
+      "explain": "Their father went out and bought the very same sweater, so now there are two. The color and the size were both fine, and it's never been worn, so it can't be dirty."
     },
     {
       "id": "n3d-h-10",
@@ -1269,19 +1269,27 @@
         },
         {
           "voice": "A",
-          "text": "今年から、バスが明るい黄色になりましたね。前の緑も人気がありましたが。"
+          "text": "今年から、バスが明るい黄色になりましたね。"
         },
         {
           "voice": "B",
-          "text": "はい。残念だという声もいただきました。実は、目の悪いお客様から、緑だと、木や建物の色と区別しにくいという話がありまして。"
+          "text": "はい。視力の弱いお客様から、緑だと木や建物の色と区別しにくいという声をいただいたんです。調べてみると、黄色がいちばん見つけやすいという結果が出ました。"
         },
         {
           "voice": "A",
-          "text": "なるほど。遠くからでもわかるように、ということですね。"
+          "text": "でも、前の緑も人気がありましたよね。"
         },
         {
           "voice": "B",
-          "text": "そうなんです。黄色がいちばん見やすいという結果が出たので、決めました。ペンキのお金は、前より少し高くなりましたが。"
+          "text": "ええ、残念だという声もいただきました。"
+        },
+        {
+          "voice": "A",
+          "text": "ペンキのお金もかかったでしょう。"
+        },
+        {
+          "voice": "B",
+          "text": "前より少し高くなりました。でも、若いお客様が写真を撮ってくださるようになって、それはうれしい驚きでしたね。"
         },
         {
           "voice": "N",
@@ -1290,12 +1298,12 @@
       ],
       "options": [
         "前の色に人気がなかったから",
-        "遠くからでも見やすくするため",
+        "バスを見つけやすくするため",
         "お金がかからないようにするため",
         "若い客を増やすため"
       ],
       "answer": 1,
-      "explain": "Passengers with poor sight found it hard to pick out a green bus among trees and buildings. The old colour was popular, and the new paint costs more."
+      "explain": "Passengers with poor eyesight found it hard to pick out a green bus among trees and buildings. The old color was popular, the new paint costs more, and the young people taking photos came as a surprise (うれしい驚き)."
     },
     {
       "id": "n3d-h-11",
@@ -1472,14 +1480,14 @@
       "script": [
         {
           "voice": "A",
-          "text": "来週の飲み会、来られそう？"
+          "text": "来週の食事会、来られそう？"
         }
       ],
       "spokenOptions": true,
       "options": [
         "行きたいんだけど、まだわからないんだ。",
         "ううん、昨日は行かなかったよ。",
-        "うん、みんなでたくさん飲んで楽しかったね。"
+        "うん、みんなでたくさん食べて楽しかったね。"
       ],
       "answer": 0,
       "explain": "It's next week, so the two replies about the past can't be right. 来られそう asks if it looks like you can make it."
@@ -1542,7 +1550,7 @@
         "じゃあ、今夜行ってみよう。"
       ],
       "answer": 1,
-      "explain": "閉店 is a shop closing, and 〜ちゃった here means for good, so you can't go tonight. のに shows that you're sorry about it."
+      "explain": "閉店しちゃった: it's closed down, and the speaker's sorry about it. So you can't go tonight. のに shows that you're sorry about it too."
     },
     {
       "id": "n3d-h-22",

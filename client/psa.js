@@ -44,11 +44,11 @@ export function notice(x) {
   fill(el, h('div.pnhead', h('h2', { tabindex: -1 }, t(x.title, { tap: false })), flip), h('div.pnbody', h('figure.pnfig', pic.el, h('figcaption.vh', t(x.alt, { tap: false }))), h('div.pntext', lines, question(v.ask, k), x.facts.length > 0 && h('details.pnwhy', h('summary', t('source')), x.facts.map(f => factCard(f, k)), advice(k)))));
   return { el, stop: () => stop() };
 }
-// Nothing is lost by a wrong answer: it's crossed out, and you can try again or leave it.
+// Nothing is lost by a wrong answer: it's crossed out, it says why, and you can try again or leave it.
 function question(a, k) {
   const { t, J, ja, lv } = k, out = h('div', { role: 'status' }), easy = lv === 'NEW' && !ja, list = shuffle(a.o.map((o, i) => ({ o, ok: !i }))), help = [];
   const bs = list.map(({ o, ok }) => { const en = !ja && !easy && h('span.tr', { hidden: !k.en }, o[1]); if (en) help.push(en); const b = h('button.opt', { type: 'button', onclick: () => {
-    if (!ok) { b.disabled = true; b.classList.add('near'); b.append(h('span.mark', { 'aria-hidden': 'true' }, '△')); sfx('nearly'); return void fill(out, h('p.nearnote', t('near'))); }
+    if (!ok) { b.disabled = true; b.classList.add('near'); b.append(h('span.mark', { 'aria-hidden': 'true' }, '△')); sfx('nearly'); return void fill(out, h('p.nearnote', o[2] ? t({ en: o[2], ja: o[3] }) : t('near'))); } // each wrong answer has a reason of its own
     bs.forEach(x => (x.disabled = true)); b.classList.add('ok'); help.forEach(x => { x.hidden = false; x.classList.remove('tr'); x.classList.add('pnen'); }); sfx('good'); fill(out, h('div.pnyes', h('strong', t('yes')), h('p', t(a.why)))); } }, easy ? h('span', o[1]) : h('span', J(o[0], { tap: false }), en)); return b; });
   // In Japanese at N5 and above, the question itself is in Japanese too, with English if it's asked for.
   return h('section.pnask', h('h3', easy || ja ? t(a.q, { tap: false }) : [J(a.q.ja, { tap: false }), k.tr(a.q.en)]), h('div.opts', bs), out);

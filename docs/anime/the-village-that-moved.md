@@ -24,7 +24,7 @@ Nagase is new at the dam office. She's been sent down with a notice: from next y
 
 **Shape:** Season 1 (1 to 6). 1 the day itself. 2 and 3 who sweeps. 4 why Sugimori signed. 5 Numata. 6 the next year, and how they keep the day.
 
-**Facts:** The day is the first Sunday in November, when the dam is inspected. The siren goes at four, and everybody is up the steps by then. · The dam is forty years old. · Houses are marked with their own foundation stones. You come in by the front door. · When people leave, they say 行ってきます, never さようなら. · Sugimori is "he", Hisada and Nagase are "she", Numata is "he", Riku is "they". · Nobody swims, and nobody goes down alone.
+**Facts:** The day is the first Sunday in November, when the dam is inspected. The siren goes at four, and everybody is up the steps by then. · The dam is forty years old. · Houses are marked with their own foundation stones. You come in by the front door. · When people leave, they say 行ってきます, never さようなら. · Sugimori is "he", Hisada and Nagase are "she", Numata is "he", Riku is "they". · Nobody swims, and nobody goes down alone. · Until Nagase has read the notice out, nobody else sees the writing: in her hands, draw its back (`xn2dryback`).
 
 **Voices:** Nagase W · Hisada D · Sugimori K · Riku F · Numata R.
 

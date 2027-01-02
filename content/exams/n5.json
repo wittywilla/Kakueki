@@ -162,12 +162,12 @@
       "stem": "わたしの へやは 八かいですから、（　）で 上に いきます。",
       "options": [
         "エレベーター",
-        "ハンカチ",
-        "レストラン",
-        "テーブル"
+        "エアコン",
+        "テレビ",
+        "ラジオ"
       ],
       "answer": 0,
-      "explain": "You take the エレベーター (lift) up to the eighth floor. The other words are a handkerchief, a restaurant and a table, and none of those will get you up there."
+      "explain": "You take the エレベーター, the elevator, up to the eighth floor. The others are an air conditioner, a TV and a radio. They all run on electricity too, but they won't take you anywhere."
     },
     {
       "id": "n5-l-13",
@@ -195,35 +195,35 @@
         "かぶって"
       ],
       "answer": 3,
-      "explain": "A hat goes on your head, so you need かぶります. Use きます for shirts and coats, はきます for shoes and trousers, and かけます for glasses."
+      "explain": "A hat goes on your head, so you need かぶります. Use きます for shirts and coats, はきます for shoes and pants, and かけます for glasses."
     },
     {
       "id": "n5-l-15",
       "section": "language",
       "type": "paraphrase",
-      "stem": "<u>けさ、シャワーを あびました。</u>",
+      "stem": "<u>この みせは まいにち あいて います。</u>",
       "options": [
-        "きのうの あさ、シャワーを あびました。",
-        "きょうの あさ、シャワーを あびました。",
-        "きのうの よる、シャワーを あびました。",
-        "きょうの よる、シャワーを あびました。"
+        "この みせは 日よう日が 休みです。",
+        "この みせは 休みの 日が ありません。",
+        "この みせは あさだけ あいて います。",
+        "この みせは きょう 休みです。"
       ],
       "answer": 1,
-      "explain": "けさ is this morning, so it means the same as きょうの あさ. きのうの あさ is yesterday morning."
+      "explain": "まいにち is every day, so this store is never closed. まいにち tells you about the days, not the hours, so あさだけ, only in the morning, isn't the same."
     },
     {
       "id": "n5-l-16",
       "section": "language",
       "type": "paraphrase",
-      "stem": "<u>この まちには ゆうびんきょくが あります。</u>",
+      "stem": "<u>えきの まえに きっさてんが あります。</u>",
       "options": [
-        "この まちには くすりを かう ところが あります。",
-        "この まちには えいがを みる ところが あります。",
-        "この まちには きってや はがきを かう ところが あります。",
-        "この まちには ほんを かりる ところが あります。"
+        "えきの まえに くすりを かう ところが あります。",
+        "えきの まえに えいがを みる ところが あります。",
+        "えきの まえに コーヒーや おちゃを のむ ところが あります。",
+        "えきの まえに ほんを かりる ところが あります。"
       ],
       "answer": 2,
-      "explain": "A ゆうびんきょく is a post office, so you can buy stamps and postcards there. ほんを かりる ところ, a place to borrow books, is a library (としょかん)."
+      "explain": "A きっさてん is a café, so you can have coffee or tea there. ほんを かりる ところ, a place to borrow books, is a library (としょかん)."
     },
     {
       "id": "n5-l-17",
@@ -335,7 +335,7 @@
         "はは"
       ],
       "answer": 2,
-      "explain": "これは はは が つくった ケーキ です。 \"This is a cake my mum made.\" はは が つくった tells you which cake, so it goes in front of ケーキ. That puts つくった on the star."
+      "explain": "これは はは が つくった ケーキ です。 \"This is a cake my mom made.\" はは が つくった tells you which cake, so it goes in front of ケーキ. That puts つくった on the star."
     },
     {
       "id": "n5-l-25",
@@ -394,14 +394,14 @@
         "おかあさんに でんわを します。"
       ],
       "answer": 1,
-      "explain": "まず means \"first\", and it's next to closing the windows. The milk comes after that (それから), and Mum's making dinner herself."
+      "explain": "まず means \"first\", and it's next to closing the windows. The milk comes after that (それから), and Mom's making dinner herself."
     },
     {
       "id": "n5-r-03",
       "section": "reading",
       "type": "short-passage",
       "stem": "「わたし」の いまの へやは どれですか。",
-      "passage": "わたしは 先月、あたらしい へやに きました。まえの へやは ひろかったですが、えきから あるいて 三十分 かかりました。いまの へやは えきから 五分です。とても べんりです。でも、まえの へやより せまいですから、大きい つくえは ありません。",
+      "passage": "わたしは 先月から、あたらしい へやに すんで います。まえの へやは ひろかったですが、えきから あるいて 三十分 かかりました。いまの へやは えきから 五分です。とても べんりです。でも、まえの へやより せまいですから、大きい つくえは ありません。",
       "options": [
         "えきから とおくて、ひろい へや",
         "えきから とおくて、せまい へや",
@@ -484,7 +484,7 @@
         "パン"
       ],
       "answer": 1,
-      "explain": "Fruit is cheap on Wednesday. Eggs are Monday, fish is Friday, and bread is only cheap at the weekend."
+      "explain": "Fruit is cheap on Wednesday. Eggs are Monday, fish is Friday, and bread is only cheap on the weekend."
     },
     {
       "id": "n5-h-01",
@@ -546,7 +546,7 @@
         },
         {
           "voice": "A",
-          "text": "みなさん、あしたは動物園へ行きます。朝九時に駅へ来てください。昼ごはんはレストランで食べますから、お弁当はいりません。飲み物は持ってきてください。写真は私がカメラで撮ります。あしたは天気がいいですから、傘はいりません。"
+          "text": "みなさん、あしたは動物園へ行きます。朝九時に駅へ来てください。昼ごはんはレストランで食べますから、お弁当はいりません。飲み物は動物園で買います。写真は私がカメラで撮ります。あしたは午後から雨が降りますから、傘を持ってきてください。"
         },
         {
           "voice": "N",
@@ -559,8 +559,8 @@
         "カメラ",
         "かさ"
       ],
-      "answer": 1,
-      "explain": "The teacher asks everyone to bring a drink. Lunch is at a restaurant and the teacher's bringing the camera. The weather will be good, so nobody needs an umbrella."
+      "answer": 3,
+      "explain": "It's going to rain in the afternoon, so the teacher asks everyone to bring an umbrella. They'll eat at a restaurant and buy drinks at the zoo, and the teacher's bringing the camera."
     },
     {
       "id": "n5-h-03",
@@ -604,7 +604,7 @@
         "四時"
       ],
       "answer": 1,
-      "explain": "The film starts at three, and they're meeting an hour before for coffee. That makes it two o'clock. Three is when the film starts."
+      "explain": "The movie starts at three, and they're meeting an hour before for coffee. That makes it two o'clock. Three is when the movie starts."
     },
     {
       "id": "n5-h-04",
@@ -688,7 +688,7 @@
         "電車が 来ませんでしたから"
       ],
       "answer": 0,
-      "explain": "This person's fine. It was their child who was ill, so they went to the hospital together. The cold is only the other person's guess."
+      "explain": "This person's fine. It was their child who was sick, so they went to the hospital together. The cold is only the other person's guess."
     },
     {
       "id": "n5-h-06",
