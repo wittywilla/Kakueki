@@ -341,7 +341,7 @@ mike 318 plain g=186 k=.7
 * wait 1.4
 月島> あの 列車[れっしゃ] は 、 奥様[おくさま] を 迎[むか]え=迎える に 行[い]った=行く ん です ね 。 | So {あの that} {列車 train} {行った went} to {迎え pick up} {奥様 your wife}.
 jii happy
-源> うち=内 に 着[つ]いた=着く とき 、 あいつ は 、 紙包[かみづつ]み を 一[ひと]つ 、 抱[かか]えて いた=いる 。 中[なか] は 、 冷[さ]めた たい焼[や]き だ 。 | {とき When} (she) {着いた arrived} at {うち my place}, {あいつ she} {抱えて+いた was hugging} {一つ one} {紙包み paper parcel}. {中 Inside} {だ was} {冷めた cold} {たい焼き taiyaki}.
+源> うち=家 に 着[つ]いた=着く とき 、 あいつ は 、 紙包[かみづつ]み を 一[ひと]つ 、 抱[かか]えて いた=いる 。 中[なか] は 、 冷[さ]めた たい焼[や]き だ 。 | {とき When} (she) {着いた arrived} at {うち my place}, {あいつ she} {抱えて+いた was hugging} {一つ one} {紙包み paper parcel}. {中 Inside} {だ was} {冷めた cold} {たい焼き taiyaki}.
 月島> 村[むら] に も 、 たい焼[や]き が あった=ある ん です か 。 | {あった There was} {たい焼き taiyaki} in the {村 village}, {も too}?
 源> トメ さん の 、 手製[てせい] だ 。 … 鯛[たい] と いう より 、 鮒[ふな] だった=です が な 。 | {トメ Tome}'s, {手製 homemade}. ...More {鮒 crucian carp} {より than} {鯛 sea bream}, though.
 mei happy
