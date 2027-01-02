@@ -142,6 +142,6 @@ node server/index.js
 
 ## Still stuck
 
-Open **Settings > Help > Report an issue**. Say what you did, what you expected, and what happened. You see everything before it's sent. [Where your report goes](GUIDE.md#report-a-problem)
+Press the speech bubble at the top of the screen, **Report a problem**. Say what you did, what you expected, and what happened. You see everything before it's sent. [Where your report goes](GUIDE.md#report-a-problem)
 
 If you can't open Kakueki at all, [ask on GitHub](https://github.com/wittywilla/Kakueki/issues). You need a free GitHub account, and what you write there is public.

@@ -1,4 +1,4 @@
-# The anime lineup: 110 series
+# The anime lineup: 111 series
 
 Twenty series for each level, and ten for people who are new to Japanese. Within a level they go from easiest to hardest: number 1 is for somebody who has just arrived at that level, and number 20 leads into the next one. The rules for episodes are in [ANIME.md](ANIME.md), and the script format is in [STORIES.md](STORIES.md).
 
@@ -85,6 +85,7 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 | 18 | The Island Ferry | 島の 船 | Two boats a day. Everybody on the island has a reason to stay or to leave. |
 | 19 | Who Ate the Cake? | ケーキを 食べたのは だれ？ | Six people, one fridge, and a mystery told six ways. |
 | 20 | The Year We Were Sixteen | 十六歳の 一年 | A class fills a time capsule, and one member asks to be left out of it. |
+| 21 | One Stop at a Time | 一駅ずつ | Two separate stories about people having a hard time, and the people sitting next to them. The second is N3. |
 
 ## N3
 

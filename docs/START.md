@@ -81,9 +81,9 @@ You can make a lesson of your own, or fix a word in one of ours, without writing
    ```
 
    That's the word, how to say it, what kind of word it is, and what it means. Keep the `|` marks.
-3. Choose **Check and save**. If there's a mistake, Kakueki says where it is, and nothing changes until you fix it.
+3. Choose **Check and publish**. If there's a mistake, Kakueki says where it is, and nothing changes until you fix it.
 
-Your change shows up the next time someone opens Kakueki. **Undo last save** takes it back.
+Your change shows up the next time someone opens Kakueki. **Go back to the version before** takes it back.
 
 When you want to do more, [Write lessons](CONTENT.md) explains grammar, stories, conversations and manga.
 

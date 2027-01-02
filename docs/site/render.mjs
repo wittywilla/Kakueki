@@ -36,6 +36,8 @@ function inline(s, at, to) {
     else if ((m = /^<(https?:\/\/[^<>\s]+)>/.exec(rest))) { put(to.link(m[1], esc(m[1]), at)); i += m[0].length; }
     else if ((m = /^<ruby>([^<>&]+)<rt>([^<>&]+)<\/rt><\/ruby>/.exec(rest))) { put(`<ruby lang="ja">${esc(m[1])}<rt>${esc(m[2])}</rt></ruby>`); i += m[0].length; }
     else if ((m = /^<img ([^<>]*)>/.exec(rest))) { put(to.picture(attrs(m[1], at), at)); i += m[0].length; }
+    else if ((m = /^<span lang="ja">([^<>&]+)<\/span>/.exec(rest))) { put(`<span lang="ja">${esc(m[1])}</span>`); i += m[0].length; }
+    else if (rest.startsWith('<br>')) { put('<br>'); i += 4; }
     else if (/^<[a-z/!?]/i.test(rest)) halt(at, `${rest.slice(0, 20)}… isn't a tag the guides use. Put it in \`code\` marks to show it as text`);
     else if (/^&(?:#\w+|\w+);/.test(rest)) halt(at, 'write the character itself, not its code');
     else if (/^https?:\/\//.test(rest)) halt(at, 'put < and > around an address, or make it a link');
@@ -55,7 +57,7 @@ function attrs(s, at) {
 }
 
 // ---- Blocks ----
-const ALERT = { NOTE: 'Note', TIP: 'Tip', IMPORTANT: 'Important', WARNING: 'Take care' }, LANG = ['', 'bash', 'sh', 'json', 'text', 'js'];
+const ALERT = { NOTE: 'Note', TIP: 'Tip', IMPORTANT: 'Important', WARNING: 'Take care' }, LANG = ['', 'sql', 'bash', 'sh', 'json', 'text', 'js'];
 const START = /^(?:#{1,6}\s|```|>|\||[-*+]\s|\d+[.)]\s|-{3,}$|<(?:details|\/details|summary|br|img|p|table|picture|div|!))/;
 function row(t, at) { if (!/^\|.*[^\\]\|$/.test(t)) halt(at, 'a table row starts and ends with |'); const out = ['']; for (let i = 1; i < t.length - 1; i++) { if (t[i] === '\\' && t[i + 1] === '|') { out[out.length - 1] += '|'; i++; } else if (t[i] === '|') out.push(''); else out[out.length - 1] += t[i]; } return out.map(x => x.trim()); }
 function blocks(lines, to) {
@@ -100,7 +102,7 @@ function blocks(lines, to) {
   }
   return out.join('\n');
 }
-export const markdown = (text, to, file = 'text') => blocks(text.replace(/\r\n?/g, '\n').split('\n').map((t, i) => ({ t: t.replace(/\s+$/, x => (x.includes('  ') ? '  ' : '')), n: i + 1, file })).map(l => (l.t.trim() ? l : { ...l, t: '' })), to);
+export const markdown = (text, to, file = 'text') => blocks(text.replace(/\r\n?/g, '\n').split('\n').map((t, i) => ({ t: t.replace(/^<!-- (?:end [\w -]+|[\w -]+: made by [^<>]*) -->$/, '').replace(/\s+$/, x => (x.includes('  ') ? '  ' : '')), n: i + 1, file })).map(l => (l.t.trim() ? l : { ...l, t: '' })), to);
 
 // ---- Every guide together ----
 const WHERE = f => (f === 'README.md' ? '' : f.replace(/\.md$/, '').toLowerCase() + '/');
@@ -115,7 +117,7 @@ function order(text, known) {
   const groups = []; let level = null;
   text.split('\n').forEach((t, k) => {
     let m; if ((m = /^## (.*)$/.exec(t))) level = ['New here', 'Go deeper'].includes(m[1]) ? m[1] : null; else if (level && (m = /^### (.*)$/.exec(t))) groups.push({ level, name: m[1], guides: [] });
-    else if (level && (m = /^- \*\*\[([^\]]+)\]\(([A-Z-]+\.md)\)\*\*: (.+)$/.exec(t))) { if (!known.includes(m[2])) halt({ file: 'README.md', n: k + 1 }, `there's no guide called ${m[2]}`); if (!groups.length || groups.at(-1).level !== level) groups.push({ level, name: '', guides: [] }); groups.at(-1).guides.push({ file: m[2], name: m[1], about: m[3] }); }
+    else if (level && (m = /^- \*\*\[([^\]]+)\]\(([A-Z0-9-]+\.md)\)\*\*: (.+)$/.exec(t))) { if (!known.includes(m[2])) halt({ file: 'README.md', n: k + 1 }, `there's no guide called ${m[2]}`); if (!groups.length || groups.at(-1).level !== level) groups.push({ level, name: '', guides: [] }); groups.at(-1).guides.push({ file: m[2], name: m[1], about: m[3] }); }
   });
   const listed = groups.flatMap(g => g.guides.map(x => x.file)), twice = listed.find((f, i) => listed.indexOf(f) !== i), lost = known.find(f => f !== 'README.md' && !listed.includes(f));
   if (twice || lost) halt({ file: 'README.md', n: 1 }, twice ? `${twice} is listed twice` : `${lost} isn't on the contents page`); return groups;
@@ -145,6 +147,7 @@ export function build({ dir = DOCS, version = '', home = { href: '/', name: 'Kak
           if (/^(?:https?:\/\/|mailto:)[^\s"'<>\\]+$/i.test(url)) return hidden(url) ? plain(url, html) : `<a href="${esc(url)}" rel="noopener"${/^https?:\/\/localhost/.test(url) ? '' : ' class="out"'}>${html}</a>`;
           if (!/^(?:\.\.\/)?[\w./-]*(?:#[\p{L}\p{N}_-]+)?$/u.test(url) || /^\/|\.\.\/.*\.\.|^\.\.$/.test(url)) halt(at, `the address ${url} isn't allowed`); const [p, id] = url.split('#');
           if (p.startsWith('../')) { if (!existsSync(join(dir, p))) halt(at, `${url} leads nowhere`); const web = `${REPO}/blob/${branch}/${p.slice(3)}${id ? '#' + id : ''}`; return quiet ? html : `<a href="${esc(web)}" rel="noopener" class="out">${html}</a>`; }
+          if (p.includes('/')) { if (!existsSync(join(dir, p))) halt(at, `${url} leads nowhere`); const web = `${REPO}/blob/${branch}/docs/${p}${id ? '#' + id : ''}`; return quiet ? html : `<a href="${esc(web)}" rel="noopener" class="out">${html}</a>`; } // notes in a folder of docs/ aren't guides
           const f = p || file; if (!heads[f]) halt(at, `there's no guide called ${p}`); if (id && !heads[f].some(h => h.id === id)) halt(at, `${f} has no heading for #${id}`); if (!stops.some(s => s.file === f)) return html;
           return `<a href="${p ? up + WHERE(f) || './' : ''}${id ? '#' + esc(id) : ''}">${html}</a>`;
         },

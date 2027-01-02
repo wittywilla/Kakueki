@@ -46,7 +46,14 @@ For running a server, writing lessons, and working on Kakueki itself.
 - **[Write lessons](CONTENT.md)**: how words, kanji, grammar, stories, conversations and manga are written
 - **[Change the course safely](COURSE-UPDATES.md)**: edit and rename things without losing anyone's progress
 - **[Write about LGBTQ+ people](INCLUSION.md)**: what we follow, and who we learned it from
-- **[Write a manga](STORIES.md)** or **[an anime](ANIME.md)**: the script format, with its [people](PEOPLE.md), [voices](VOICES.md), [sounds](SOUNDS.md) and [hands](HANDS.md). [Every series](ANIME-SERIES.md) has its own plan
+- **[Write a manga](STORIES.md)**: the script format, and the editor for it
+- **[Write an anime](ANIME.md)**: how an episode is written, drawn and checked
+- **[Every anime series](ANIME-SERIES.md)**: the plan for each level, from easiest to hardest
+- **[Facts behind the N1 anime](ANIME-FACTS-N1.md)**: what was checked, and where
+- **[People](PEOPLE.md)**: who can be in a story, how they look and how they sound
+- **[Voices](VOICES.md)**: every voice, and what its maker asks for
+- **[Sounds](SOUNDS.md)**: every sound effect, and where it came from
+- **[Hands](HANDS.md)**: drawing hands that look right
 
 ### How each part works
 
@@ -55,7 +62,11 @@ For running a server, writing lessons, and working on Kakueki itself.
 - **[My Room](ROOM.md)**: how things are earned, saved and placed, and how to add an object
 - **[Around Japan](GEOGRAPHY.md)**: how places are written, and where the map and facts come from
 - **[Life in Japan](LIFE.md)**: where the facts about living and traveling there come from
-- **[Gestures](GESTURES.md)**, **[colors](COLOURS.md)**, **[the vending machine](VENDING.md)** and **[public service messages](PSA.md)**: how they're written, and how to add more
+- **[Symbols and gestures](GESTURES.md)**: what the marks and hand signs mean, and how to add one
+- **[Color trains](COLOURS.md)**: the color game, level by level
+- **[The vending machine](VENDING.md)**: use the machine in other scenes, and add drinks
+- **[Town notices](PSA.md)**: posters and announcements about everyday life, and how to add one
+- **[How are you, really?](MENTAL-HEALTH.md)**: lessons and stories about mental health, the one list of support lines, and the rules for writers
 
 ### Work on Kakueki
 
@@ -64,5 +75,5 @@ For running a server, writing lessons, and working on Kakueki itself.
 - **[Server API](API.md)**: every address the app asks, and what comes back
 - **[Build the apps](BUILD.md)**: the desktop, iPhone, iPad and Android apps, and getting them into stores
 - **[Release channels](RELEASE-CHANNELS.md)**: how a change travels from testing to a release
-| <img src="images/stop-7.svg" width="40" alt=""> | **[How are you, really?](MENTAL-HEALTH.md)**: lessons and stories about mental health, the one list of support lines, and the rules for writers | Lesson writers |
+- **[Release notes](RELEASE-NOTES.md)**: the template for each release, with every voice's terms
 - **[Donations and app stores](DONATIONS.md)**: where the donate buttons appear, and why

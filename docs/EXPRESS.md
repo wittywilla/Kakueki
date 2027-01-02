@@ -2,7 +2,7 @@
 
 Express challenges are optional timed races through lessons you've already finished. This page sets out the rules in full, for anyone who wants to know how they work, and for anyone building another version of Kakueki that has to match.
 
-Normal lessons never have a clock. Nothing in the course waits for a challenge, no streak depends on one, and you can hide them all in **Settings → Express**.
+Normal lessons never have a clock. Nothing in the course waits for a challenge, no streak depends on one, and you can hide them all in **Settings > Express**.
 
 The rules live in one file, [`client/express-rules.js`](../client/express-rules.js). Starting, finishing and saving live in [`client/express-host.js`](../client/express-host.js). The page, the server and the phone app all run the same code.
 
@@ -36,10 +36,10 @@ The par of a race is the sum of its questions' pars.
 
 | Train | Time allowed | Right answers | Points, once |
 |---|---|---|---|
-| 快速 (かいそく) Rapid | 250% of par | 70% | 5 |
-| 急行 (きゅうこう) Express | 140% of par | 80% | 5 |
-| 特急 (とっきゅう) Limited Express | 80% of par | 90% | 10 |
-| 新幹線 (しんかんせん) Bullet Train | 40% of par | all | 15 |
+| <ruby>快速<rt>かいそく</rt></ruby> Rapid | 250% of par | 70% | 5 |
+| <ruby>急行<rt>きゅうこう</rt></ruby> Express | 140% of par | 80% | 5 |
+| <ruby>特急<rt>とっきゅう</rt></ruby> Limited Express | 80% of par | 90% | 10 |
+| <ruby>新幹線<rt>しんかんせん</rt></ruby> Bullet Train | 40% of par | all | 15 |
 
 Catching a fast train also counts for every slower one. Trains on a whole line are worth twice as many points.
 

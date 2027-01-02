@@ -122,7 +122,7 @@ Open **My Station** from the map to see what everyone in town is doing. Trains c
 
 - **Tap someone** to stop for a short chat at your level, or choose them from **Who's here** under the picture. Tap any word for its meaning. **English** shows the translation.
 - **New to Japanese?** Choose that under **Level**. The chats are very short, with the sounds in English letters and the English shown from the start.
-- **Japanese only** turns off English on this page, at any level. Tap a word and choose 英語で見る if you get stuck.
+- **Japanese only** turns off English on this page, at any level. Tap a word and choose <ruby>英語<rt>えいご</rt></ruby>で<ruby>見<rt>み</rt></ruby>る if you get stuck.
 - **Nobody minds what you answer.** There are no wrong answers and no scores. People may remember something you told them.
 - **Now and then, someone says hello first.** Chat, choose **Not now**, or just leave it.
 - At the end of a chat, you can add its new words to your reviews.
@@ -145,7 +145,7 @@ Open **Read** for:
 - **Anime**, short cartoons where you answer for the characters. Press the big button at the top to start, or to go on from where you stopped. Each series has its own page, where you can mark an episode as watched or not watched. Marking never changes your points or stamps. A series that tells one story shows its episodes as stops on a line, with the next one marked. If you can watch a series in any order, it says so. Nothing is locked, so you can always jump around.
 - **Side quests**, where you get something done in Japanese, such as buying lunch, catching a train, reporting a lost umbrella or talking to your boss. Fourteen are animated, with more than one ending.
 - **Your stamp book**, with a stamp for every stop, line, story, conversation, manga, article and side quest ending, and for days of study. See below.
-- **Visiting and living in Japan**, 41 topics for a trip, a move or everyday life, such as hotels, clinics, finding a home and work contracts. Search, or choose a level. Each topic has phrases, scenes to practice with made-up details, and facts with a link to check the latest. Every topic has a scene for newcomers and for each level from N5 to N1, and a **日本語だけ** switch that puts the explanations in Japanese too. It teaches the language and what to expect. It isn't legal, tax, immigration or medical advice.
+- **Visiting and living in Japan**, 41 topics for a trip, a move or everyday life, such as hotels, clinics, finding a home and work contracts. Search, or choose a level. Each topic has phrases, scenes to practice with made-up details, and facts with a link to check the latest. Every topic has a scene for newcomers and for each level from N5 to N1, and a **<ruby>日本語<rt>にほんご</rt></ruby>だけ** switch that puts the explanations in Japanese too. It teaches the language and what to expect. It isn't legal, tax, immigration or medical advice.
 
 **Tap any word** to see its reading and meaning, hear it, or add it to your reviews. **English** shows the translation.
 
@@ -162,7 +162,7 @@ Open it from the map, from your IC card page, or with the **Stamps** tab in Read
 - Choose any stamp to see it large, with its story, the words in it, and a link to where it came from.
 - **Silver, gold and shimmering ink** are for the harder ones, such as a whole line or a hundred days of study, and for some surprises. None of them depend on luck. The ones for a date come round again every year.
 - **Every anime episode has a stamp**, whichever way it ends. You have to watch to the end: marking an episode as watched doesn't count. A whole season earns a gold stamp, and a whole series earns a big one in **rainbow foil**. If more episodes are still coming, the book says so, and the stamp waits for the last one.
-- **日本語だけ (Japanese only)** at the top turns the whole book into easy Japanese.
+- **<ruby>日本語<rt>にほんご</rt></ruby>だけ (Japanese only)** at the top turns the whole book into easy Japanese.
 - You keep a stamp for good once you have it. Stamps for things you did before the book existed are already inside.
 - **Change the cover** to pick a colour and a name.
 - Your stamps go wherever your progress goes: **Export my data**, backups, and a new device.
@@ -428,7 +428,7 @@ The report already says where you are and what device you use. Open **What's sen
 
 - **With a server:** the server's owner, privately. They see your name. If the problem is in Kakueki itself, you can choose Kakueki's developer instead.
 - **Without a server:** Kakueki's developer. It opens [GitHub](https://github.com/wittywilla/Kakueki/issues) with everything filled in, and you press the button there. You need a free GitHub account, and anyone can read it.
-- **With parental controls:** only the server's owner. Without a server, the report waits for a parent, who can send it to us, open **Settings > Manage Kakueki > Problems** and choose **Post to GitHub**.
+- **With parental controls:** only the server's owner. Without a server, the report waits for a parent, who can send it to us, from **Your reports** in Settings.
 
 On a server or a computer, you can include technical details, which help a lot: your browser, your screen size, the PIN.
 

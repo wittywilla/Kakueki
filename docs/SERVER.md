@@ -88,13 +88,13 @@ Your lessons are in the server's [backups](#backups). Drafts aren't, because the
 
 1. Choose a file, such as **N5 words**.
 2. Find a word and edit its line. **How lines are written** shows the format.
-3. Choose **Check and save**.
+3. Choose **Check and publish**.
 
 Kakueki checks the whole course before anything changes. If there's a mistake, it tells you what and where, and learners keep the version that works. If you rename or remove a word that people have studied, it shows where their progress will go and asks you first.
 
-- **Undo last save** goes back a step. The last 20 versions of each file are kept.
+- **Go back to the version before** goes back a step. The last 20 versions of each file are kept.
 - **Use the original** takes out your changes to that file.
-- Updates never overwrite your changes. If the original has improved since, the list says **Newer original available**.
+- Updates never overwrite your changes. If the original has improved since, Kakueki shows both, and you choose **Keep this one** or **Use the other one**.
 
 You can edit words, kanji, grammar, daily life, Tokyo speech, pitch accent and stories. Practice tests, manga and games can't be edited here yet.
 
@@ -159,7 +159,7 @@ This works when you use the start file. With Docker, systemd or a Git checkout, 
 
 **To remove someone,** choose **Remove**, then type their name to show that you mean it. This deletes their account and progress. Kakueki makes a backup first, so you can [bring them back](#bring-one-person-back).
 
-**When people want to start again or leave,** they can do it in their own Settings. You choose how, separately for **resetting progress** and **deleting an account**:
+**When people want to start again or leave,** they can do it in their own Settings. You choose how, separately for resetting progress and for deleting an account:
 
 | Choice | What happens |
 |---|---|

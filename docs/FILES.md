@@ -24,7 +24,7 @@ It's `data` in the Kakueki folder, unless you set [`DATA_DIR`](SERVER.md#setting
 | `lessons/` | The lesson files the owner has changed, whole |
 | `lessons-own/` | Lessons the owner has made, one file each |
 | `lessons.json` | Which original each of those started from |
-| `lessons-history/` | Up to 20 earlier versions of each, for **Undo last save** |
+| `lessons-history/` | Up to 20 earlier versions of each, for **Go back to the version before** |
 | `lessons-live/` | The built-in course with those changes on top. It's made again whenever it's needed |
 | `last-good-course.json` | The last course that had no mistakes, in case an edit breaks the next one |
 | `imported.json` | Word and kanji lists added with `npm run import` |

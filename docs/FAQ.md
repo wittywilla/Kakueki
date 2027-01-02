@@ -92,7 +92,7 @@ No. There's no tracking, no statistics and no adverts.
 
 ### I found a mistake in a lesson
 
-Thank you! Open **Settings > Help > Report an issue** and choose **A mistake in a lesson**.
+Thank you! Press the speech bubble at the top of the screen, **Report a problem**, while the lesson is open, so the report says where you were.
 
 ### I'd like to help, but I can't code
 

@@ -118,29 +118,29 @@ Each place's own site, or its city, prefecture or archive. The story links to th
 
 | Place | Page |
 |---|---|
-| Meiji Jingu, Tokyo (shrine) | https://www.meijijingu.or.jp/hatsumoude/ |
-| Naritasan Shinshōji, Chiba (temple) | https://www.naritasan.or.jp/about/qa/ |
-| Hie Shrine, Tokyo (shrine) | https://www.hiejinja.net/gokigan-guide/shitigosan/ |
-| Tōdai-ji, Nara (temple) | https://www.todaiji.or.jp/event/ |
-| Shitennō-ji, Osaka (temple) | https://www.shitennoji.or.jp/event/3/ |
-| Zōjō-ji, Tokyo (temple) | https://www.zojoji.or.jp/event/ev_urabone.html |
-| Shitennō-ji, Osaka (temple) | https://www.shitennoji.or.jp/event/8/ |
-| Chion-in, Kyoto (temple) | https://www.chion-in.or.jp/special/joya |
-| Kitano Tenmangū, Kyoto (shrine) | https://kitanotenmangu.or.jp/sanpai-gokito/gokito/ |
-| Dazaifu Tenmangū, Fukuoka (shrine) | https://www.dazaifutenmangu.or.jp/faq |
-| Nishiarai Daishi, Tokyo (temple) | https://www.nishiaraidaishi.or.jp/yakuyoke/ |
-| Cabinet Office, public holidays | https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html |
-| Sapporo Snow Festival, Hokkaido | https://www.snowfes.com/about/history/ |
-| Aomori Nebuta, Tohoku | https://www.nebuta.jp/know/origin/origin.html |
-| Takayama Festival, Gifu | https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000915/1000941.html |
-| Gion Festival, Kyoto | https://www.yasaka-jinja.or.jp/event/gion/ |
-| Kangen-sai, Hiroshima | https://www.itsukushimajinja.jp/jp/event.html |
-| Awa Odori, Tokushima | https://www.city.tokushima.tokushima.jp/smph/kankou/awaodori/index.html |
-| Hakata Gion Yamakasa, Fukuoka | https://www.hakatayamakasa.com/61840.html |
-| Nanjō City, Sēfa Utaki, Okinawa | https://www.city.nanjo.okinawa.jp/kanko_bunka/bunka/1627607421/ |
-| Okinawa Prefectural Archives, Shīmī | https://www.archives.pref.okinawa.jp/news/that_day/1027 |
-| Okinawa Prefectural Archives, Kyūbon | https://www.archives.pref.okinawa.jp/news/that_day/4946 |
-| Okinawa Zentō Eisā Festival | https://www.zentoeisa.com/about-eisa.html |
+| Meiji Jingu, Tokyo (shrine) | <https://www.meijijingu.or.jp/hatsumoude/> |
+| Naritasan Shinshōji, Chiba (temple) | <https://www.naritasan.or.jp/about/qa/> |
+| Hie Shrine, Tokyo (shrine) | <https://www.hiejinja.net/gokigan-guide/shitigosan/> |
+| Tōdai-ji, Nara (temple) | <https://www.todaiji.or.jp/event/> |
+| Shitennō-ji, Osaka (temple) | <https://www.shitennoji.or.jp/event/3/> |
+| Zōjō-ji, Tokyo (temple) | <https://www.zojoji.or.jp/event/ev_urabone.html> |
+| Shitennō-ji, Osaka (temple) | <https://www.shitennoji.or.jp/event/8/> |
+| Chion-in, Kyoto (temple) | <https://www.chion-in.or.jp/special/joya> |
+| Kitano Tenmangū, Kyoto (shrine) | <https://kitanotenmangu.or.jp/sanpai-gokito/gokito/> |
+| Dazaifu Tenmangū, Fukuoka (shrine) | <https://www.dazaifutenmangu.or.jp/faq> |
+| Nishiarai Daishi, Tokyo (temple) | <https://www.nishiaraidaishi.or.jp/yakuyoke/> |
+| Cabinet Office, public holidays | <https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html> |
+| Sapporo Snow Festival, Hokkaido | <https://www.snowfes.com/about/history/> |
+| Aomori Nebuta, Tohoku | <https://www.nebuta.jp/know/origin/origin.html> |
+| Takayama Festival, Gifu | <https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000915/1000941.html> |
+| Gion Festival, Kyoto | <https://www.yasaka-jinja.or.jp/event/gion/> |
+| Kangen-sai, Hiroshima | <https://www.itsukushimajinja.jp/jp/event.html> |
+| Awa Odori, Tokushima | <https://www.city.tokushima.tokushima.jp/smph/kankou/awaodori/index.html> |
+| Hakata Gion Yamakasa, Fukuoka | <https://www.hakatayamakasa.com/61840.html> |
+| Nanjō City, Sēfa Utaki, Okinawa | <https://www.city.nanjo.okinawa.jp/kanko_bunka/bunka/1627607421/> |
+| Okinawa Prefectural Archives, Shīmī | <https://www.archives.pref.okinawa.jp/news/that_day/1027> |
+| Okinawa Prefectural Archives, Kyūbon | <https://www.archives.pref.okinawa.jp/news/that_day/4946> |
+| Okinawa Zentō Eisā Festival | <https://www.zentoeisa.com/about-eisa.html> |
 
 Left out because no official page could be opened: Hokkaidō Jingū's festival (the site's certificate had expired). There's no festival from Kanto beyond the Tokyo and Chiba visits.
 

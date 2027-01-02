@@ -104,6 +104,7 @@ Other devices can't connect to this app. Your phone can have [its own Kakueki](M
 ## 6. If something goes wrong
 
 - **Something else is wrong, or a lesson has a mistake.** Press the speech bubble at the top of the screen. [How reports work](GUIDE.md#report-a-problem).
+
 Look for what you see in [Fix a problem](TROUBLESHOOTING.md).
 
 ### If you lose your password and your code

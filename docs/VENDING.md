@@ -23,8 +23,8 @@ m.insert(100); m.insert(10); m.press(0);   // { ok: true, id: 'mizu', change: []
 m.takeDrink(); m.lever(); m.takeChange();
 ```
 
-- `slots` has up to 12 places, four to a row. `state` is `'out'` (売切) or `'soon'` (準備中). Drinks are in `client/vending-goods.js`.
-- `pay` is what it takes: `{ coins, bills, ways, down }`. See below. `box` is the coins it has for change. With too few, the つり銭切れ lamp comes on.
+- `slots` has up to 12 places, four to a row. `state` is `'out'` (<ruby>売切<rt>うりきれ</rt></ruby>) or `'soon'` (<ruby>準備中<rt>じゅんびちゅう</rt></ruby>). Drinks are in `client/vending-goods.js`.
+- `pay` is what it takes: `{ coins, bills, ways, down }`. See below. `box` is the coins it has for change. With too few, the <ruby>つり銭切れ<rt>つりせんぎれ</rt></ruby> lamp comes on.
 - When something can't be done, the answer is `{ ok: false, why }`. The reasons are in `NOW` in `client/vending-kit.js`, with words for each.
 - It has no drawing and no clock in it, so it can be tested on its own.
 

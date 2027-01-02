@@ -43,7 +43,7 @@ test('places kept on one device move to the account, and a reset leaves nothing 
   a.off = true; await a.use(false); W.mark(['a-n4-1'], true); await a.leave(); kept.clear(); for (const [k, v] of a.disk) kept.set(k, v); S.data = { ...structuredClone(a.state), watched: {}, scenes: {}, era: 'new-era' }; assert.equal(W.stateOf('a-n4-1'), 'new'); assert.equal(W.stateOf('a-n5-1'), 'new');
 });
 test('every series has its step, and the order is the plan\'s', async () => {
-  const { orderFrom, watchFrom } = await import('../scripts/anime-order.js'); assert.deepEqual(WATCH, watchFrom(), '@ watch or @ after changed in client/anime/series.txt. Run: node scripts/anime-order.js'); assert.deepEqual(ORDER, orderFrom(), 'run: node scripts/anime-order.js'); assert.deepEqual(Object.values(ORDER).map(x => x.length), [10, 20, 20, 20, 20, 20]);
+  const { orderFrom, watchFrom } = await import('../scripts/anime-order.js'); assert.deepEqual(WATCH, watchFrom(), '@ watch or @ after changed in client/anime/series.txt. Run: node scripts/anime-order.js'); assert.deepEqual(ORDER, orderFrom(), 'run: node scripts/anime-order.js'); assert.deepEqual(Object.values(ORDER).map(x => x.length), [10, 20, 21, 20, 20, 20]);
   for (const a of ANIME) assert.ok(shelf.standing(a), `${a.show} isn't in docs/ANIME-SERIES.md. If its title changed, change it there too, then run: node scripts/anime-order.js`);
   for (const l of shelf.LEVELS) { const steps = shelf.seriesIn(l).filter(s => s.level === l).map(s => s.at.step); assert.deepEqual(steps, [...steps].sort((a, b) => a - b)); } assert.deepEqual([1, 5, 6, 11, 16, 20].map(step => shelf.hardness({ step, of: 20 })), ['easy', 'easy', 'medium', 'tricky', 'hard', 'hard']);
 });

@@ -64,6 +64,7 @@ console.log(await (await fetch(at + 'export', { headers: { cookie } })).json());
 | `POST /api/login` | Signs in: `name`, `key` |
 | `POST /api/recover` | Sets a new password with a recovery or reset code: `name`, `code`, `salt`, `key`, `recovery` |
 | `POST /api/logout` | Signs this device out |
+| `POST /api/join/arrive` | Finishes moving progress from a device to a new account here |
 
 ## For anyone signed in
 
@@ -90,6 +91,24 @@ console.log(await (await fetch(at + 'export', { headers: { cookie } })).json());
 | `POST /api/listen` | Sends a WAV recording of up to 3 MB to be recognised. It isn't kept |
 | `GET /api/listening` | Whether the files for sound-by-sound listening are here |
 | `GET /api/listening/…` | One of those files |
+| `POST /api/watched` | Marks anime episodes as watched, or keeps your place: `rows` |
+| `GET /api/stamps` | Your stamp book, with any stamps you just earned |
+| `POST /api/stamps/picture` | The picture for a stamp this server's owner made, by `id` |
+| `POST /api/gifts` | Gives you anything for My Room that you've earned but don't have yet |
+| `POST /api/room` | Saves how a room is arranged |
+| `POST /api/express/start` | Starts a timed challenge |
+| `POST /api/express/finish` | Marks a timed challenge, and gives its points |
+| `GET /api/express/board` | The fastest times for a `scope`, if you chose to be on the board |
+| `GET /api/graded` | The graded tests for a `level`, and how you did |
+| `POST /api/graded/start` | Starts a graded test, or picks it up again |
+| `POST /api/graded/save` | Saves your answers so far |
+| `POST /api/graded/next` | Goes on to the next part |
+| `POST /api/graded/finish` | Hands the test in, and marks it |
+| `GET /api/graded/result` | One result by `id`, with every question |
+| `GET /api/reports/mine` | The reports you sent, and the owner's replies |
+| `POST /api/sync` | Sends what a device studied, and gets what it's missing: `copy`, `now`, `events`, `pull` |
+| `POST /api/carry` | Only in the apps: passes a request on to the server they're connected to |
+| `POST /api/remote` | Only in the apps: turns connecting from away from home on or off |
 
 ## For the owner
 
@@ -103,14 +122,23 @@ These work only for the first account. The second table also needs the password 
 | `GET /api/admin/nearby` | The address a phone at home could use |
 | `GET /api/admin/voice` | Which voices are here, and how downloads are going |
 | `GET /api/admin/lesson` | One lesson `file` |
+| `GET /api/admin/lessons` | Your lessons and changes. With a `key`, one of them next to the original |
+| `GET /api/admin/lesson-find` | Looks for `q` in every lesson |
+| `POST /api/admin/lesson-check` | Checks a lesson without saving it |
+| `GET /api/admin/lesson-voice` | What in a lesson `file` has a recording, and what doesn't |
+| `POST /api/admin/lesson-voice-look` | The same, for a lesson that isn't saved yet |
+| `GET /api/admin/lesson-clip` | One recording from a lesson, by `file` and `key` |
 | `GET /api/admin/reports` | Issue reports |
 | `GET /api/admin/issue` | One report by `id`, with private details hidden, ready to post |
+| `GET /api/admin/report-picture` | The picture sent with a report, by `id` |
+| `GET /api/admin/erasures` | Who is waiting to reset their progress or delete their account |
 | `POST /api/admin/report` | Marks a report as done, or removes it |
 | `POST /api/admin/check-update` | Asks GitHub for a newer version |
 | `POST /api/admin/get-voice` | Starts downloading the voice |
 | `POST /api/admin/get-listening` | Starts downloading sound-by-sound listening |
 | `POST /api/admin/get-extra` | Starts downloading a `part`: `voices` or `speech` |
 | `POST /api/admin/unlock` | Confirms the password for 15 minutes: `key` |
+| `POST /api/admin/controls` | Changes parental controls for the account with this `id` |
 
 **Changing**
 
@@ -119,6 +147,10 @@ These work only for the first account. The second table also needs the password 
 | `POST /api/admin/settings` | `channel`, `signup`, `autoBackup`, `home` |
 | `POST /api/admin/lesson` | Checks and saves a lesson file, or undoes the last save |
 | `POST /api/admin/user` | Makes a reset code for someone, or removes them |
+| `POST /api/admin/erasure` | Answers a request to reset progress or delete an account |
+| `POST /api/admin/lessons` | Turns a changed lesson on or off, or brings back the original or an earlier one |
+| `POST /api/admin/lesson-voice` | Makes, fixes or swaps the recordings for a lesson |
+| `POST /api/admin/remote` | Changes how people connect from away from home |
 | `POST /api/admin/backup` | Makes, restores or deletes a backup |
 | `GET /api/admin/backup` | Downloads a backup by `name` |
 | `POST /api/admin/install-update` | Tries the new version, then installs it |
