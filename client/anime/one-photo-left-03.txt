@@ -16,6 +16,7 @@
 @ word 空気[くうき] | air
 @ word お店[みせ] | a shop
 @ word うしろ | behind
+@ word いません | is not there
 @ word メ | me (the katakana)
 @ word スミ | Sumi (a name)
 @ word メグ | Meg (a name)
@@ -283,7 +284,7 @@ mei 132 puzzled front,front pose=sit face=-1 feet=slippers
 mei sad
 メイ> … わたし は 、 何[なに] を 忘[わす]れました=忘れる か 。 | ...What did I forget? | think
 * wait 1.2
-&= next | 誰[だれ]も いません=いる | Nobody on the Platform
+&= next | 誰[だれ]も いません | Nobody on the Platform
 [tabletop close] The next photo: an empty platform, a long time ago. Two shadows lie on the ground. One is tall, and one is very small.
 * noise none
 + xn5cphplatform 170 98 185

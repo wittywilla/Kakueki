@@ -10,9 +10,10 @@ Mei has moved back to the town where she spent one year as a small child. She wo
 | --- | --- | --- | --- | --- | --- |
 | **Mei** | mei, T | To solve it without talking to anyone | That she's lonely | Being a bother | Becomes who she was when she was four |
 | **Grandpa** (おじいさん), "he" | jii, C | Mei to go outside | He knows exactly who took them | That she'll think he's interfering | Gets in the picture |
-| **Ōta** (太田さん), the baker, "he" | boss, U | Somebody to taste the new bread | He's waited twenty years for an opinion as honest as one he once had | | |
-| **Ms. Sumi** (スミさん), at the bicycle shop, "she" | gran, G | To give back a small red bicycle | | | |
-| **Yū** (ユウ), at the photo shop, "they" | haru, B | To learn how to develop film before the machine breaks | They opened the back of the camera for a second, and haven't said so | | |
+| **Ōta** (太田さん), the baker, "he" | built (`@ person ota`), R | Somebody to taste the new bread | He's waited twenty years for an opinion as honest as one he once had | | |
+| **Ms. Sumi** (スミさん), at the bicycle shop, "she" | built (`@ person sumi`), G | To give back a small red bicycle | | | |
+| **Yū** (ユウ), at the photo shop, "they" | built (`@ person yu`), A | To learn how to develop film before the machine breaks | They opened the back of the camera for a second, and haven't said so | | |
+| **Koga** (古賀さん), at the station, "he" | built (`@ person koga`), J | To see those two on his platform again | He thinks he knows who Mei is | | |
 
 **What really happened:** Mei took them. She was four, and as tall as a shop counter. That year she carried the camera everywhere and talked to everybody, and Grandpa walked three steps behind. On the last day she wanted a photo of everyone together. It rained, her mother came early, and the twenty-fourth was never taken. Grandpa kept the film in for twenty-two years.
 
@@ -25,6 +26,12 @@ Mei has moved back to the town where she spent one year as a small child. She wo
 **Shape:** 1 One Photo Left · 2 Honest Bread · 3 The Red Bicycle · 4 Nobody on the Platform · 5 A Meter off the Ground · 6 Number Twenty-Four
 
 **Facts**
+- Copy the `@ person` lines from episodes 1, 3 and 4 into every episode that uses them.
+- Mei and Yū know from episode 3 that a child took the photos. Mei says in episode 4 that the child isn't like her at all.
+- In episode 3 Mei rides a bicycle, and has no idea where she learned. Ms. Sumi has worked out who she is, and says nothing.
+- Every Sunday at five, Grandpa and the child met a train. Her mother was on it. Grandpa hasn't said so yet: the train drowned him out.
+- In episode 2 Mei tells Mr. Ōta his bread is too salty. Yū was two when the photos were taken, and is 24.
+- Photo 23 is a window at Grandpa's house.
 - The film has 24 photos. 23 have been taken. They cut it, develop the 23, and leave the last piece in the dark of the camera: Yū's teacher shows them how.
 - Mei is "she" and 26. She works for a company, from home. Grandpa is alive and well, and lives up the hill.
 - Mei's mother is fine, and lives abroad.
