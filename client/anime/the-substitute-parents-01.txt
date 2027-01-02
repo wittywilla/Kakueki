@@ -57,6 +57,7 @@
 @ word 遅[おく]らせました | made (something) late
 @ word よかった | was good, would have been good
 @ word 描[か]く | to draw
+@ word できない | cannot do
 [xn2schoolgate wide] The gate of an elementary school in the early evening. Shibasaki stands there with a sheet of paper, looking at the building as if it owed him money. Hozumi walks up, checking the time.
 * clock 18:28
 * noise birds

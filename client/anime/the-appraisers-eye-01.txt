@@ -1,4 +1,4 @@
-# a-n2-appraiser-1 | N2 | 大切[たいせつ] に なさって=なさる ください | Please Take Good Care of It
+# a-n2-appraiser-1 | N2 | 大切[たいせつ] に なさって ください | Please Take Good Care of It
 @ kind anime
 @ series the-appraisers-eye 1
 @ subtitles off
@@ -51,6 +51,7 @@
 @ word 二冊目[にさつめ] | the second (book)
 @ word 個性的[こせいてき] | having its own character, unusual
 @ word だまされて | being fooled, and...
+@ word なさって | do, doing (of somebody respected)
 [xn2appraisal wide] A quiet room with paper windows and a shelf of old pots. A customer is leaning forward with shining eyes. Kujō, the appraiser, is holding a small bowl up to the light.
 * noise none
 + xn2lowdesk 170 198 100
