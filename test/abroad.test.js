@@ -87,5 +87,5 @@ test('every emergency phrase and call can be kept for offline', async () => {
 test('no practice form or call takes real details', () => { for (const f of ['client/abroad-tools.js', 'client/abroad-kit.js', 'client/abroad.js', 'client/abroad-path.js']) assert.ok(!/type: '(?!button|search)[a-z]+'|h\('textarea/.test(text(f)), f); });
 test('the path you choose is saved by the server and by the phone app, and every file is kept for offline', () => {
   for (const f of ['server/index.js', 'mobile/inside/study.js']) assert.match(text(f), /\bpath: 'string'/, f);
-  const shell = text('client/sw.js'); for (const f of ['', '-art', '-facts', '-help', '-kit', '-only', '-links', '-ja-ui', '-ja-help', '-life', '-path', '-quests', '-settle', '-stamps', '-tools', '-topics', '-trip', '-visit', '-words']) assert.ok(shell.includes(`'/abroad${f}.js'`), f); assert.ok(shell.includes("'/abroad.css'"));
+  const shell = text('client/sw.js'); for (const f of ['', '-art', '-facts', '-help', '-kit', '-only', '-settle-more', '-ja-settle', '-life-more', '-ja-life', '-visit-more', '-ja-visit', '-links', '-ja-ui', '-ja-help', '-life', '-path', '-quests', '-settle', '-stamps', '-tools', '-topics', '-trip', '-visit', '-words']) assert.ok(shell.includes(`'/abroad${f}.js'`), f); assert.ok(shell.includes("'/abroad.css'"));
 });

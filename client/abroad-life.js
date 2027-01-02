@@ -185,7 +185,7 @@ quest('v-licence', '免', '運転[うんてん] 免許[めんきょ]', 'Behind t
     say('係の人', '証明[しょうめい] できる もの は あります=ある か。', 'Do you have anything that shows it?'),
     ask('What do you hand over?', yes('古[ふる]い パスポート です。', 'Here\'s my old passport.'), hmm('写真[しゃしん] が あります=ある。', 'I have photos.', 'Lovely holiday, but stamps in a passport are what they need.')),
     say('係の人', '次[つぎ] は 視力[しりょく] 検査[けんさ] です。', 'Next is an eye test.')),
-  signs: part('N3', 'street', 'shiba', 'Know your road signs', 'You\'re in the practice car. The examiner says nothing and holds a clipboard.', 'Read the road signs', ['sign:止まれ', 'car', 'tick'], ['左側通行', 'Keep left', 'proud', 'You turned on the wipers only twice.'],
+  signs: part('N3', 'street', 'shiba', 'Know your road signs', 'You\'re in the practice car. The examiner says nothing and holds a clipboard.', 'Read the road signs', ['sign:止まれ', 'tick', 'car'], ['左側通行', 'Keep left', 'proud', 'You turned on the wipers only twice.'],
     either([gap('A red triangle, pointing down.', '「 止[と]まれ=止まる 」 の 標識[ひょうしき] で は、必[かなら]ず ＿＿。', ['止[と]まります=止まる', '走[はし]ります=走る', '曲[ま]がります=曲がる'], 'You must stop at a stop sign.|Stop completely, even if nobody\'s coming.')], [gap('A white bar on a red circle.', 'ここ は 進入[しんにゅう] ＿＿ です。', ['禁止[きんし]', '歓迎[かんげい]', '無料[むりょう]'], 'No entry here.|進入禁止 is no entry. 駐車禁止 is no parking.')]),
     say('教官', '次[つぎ] の 信号[しんごう] を 左[ひだり] に 曲[ま]がって=曲がる ください。', 'Turn left at the next lights.'),
     order('What do you do?', [['ミラー を 見[み]る', 'Check your mirrors'], ['ウインカー を 出[だ]す', 'Indicate'], ['自転車[じてんしゃ] を 確認[かくにん] する', 'Check for bicycles'], ['ゆっくり 曲[ま]がる', 'Turn slowly']], 'Bicycles often come up on your left. Look over your shoulder before you turn.'),
