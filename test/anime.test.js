@@ -1,5 +1,5 @@
 // Every anime episode: that it loads, can be read and tapped, and can be played to both of its endings.
-import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync, readdirSync } from 'node:fs';
+import test from 'node:test'; import assert from 'node:assert/strict'; import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { ANIME } from '../client/anime-list.js'; import { parseStories } from '../client/story-text.js'; import { parseTokens, hasKanji } from '../client/text.js'; import { CAST } from '../client/cast.js'; 
 const file = f => readFileSync(new URL('../client/anime/' + f, import.meta.url), 'utf8'), load = a => parseStories(file(a.file)), { series, problems } = parseStories(file('series.txt'));
 const scenes = m => [...m.scenes, ...(m.endings || []).flatMap(e => e.scenes), ...['before', 'always', 'next'].flatMap(k => m[k]?.scenes || [])], lines = m => scenes(m).flatMap(x => x.steps.filter(t => t.t === 'say' || t.t === 'talk'));
@@ -52,6 +52,12 @@ test('a character has the same voice everywhere, and one that suits how they loo
   for (const a of ANIME) for (const [name, c] of Object.entries(load(a).stories[0].cast)) { const v = c.voice === '-' ? 'n' : c.voice, en = c.en ?? c.english ?? c.name; assert.ok(en, `${a.id}: ${name} has no English name`); if (ALWAYS[en]) assert.equal(v, ALWAYS[en], `${a.id}: ${en}`); if (SUITS[c.figure]) assert.ok(SUITS[c.figure].includes(v), `${a.id}: ${name} is drawn as ${c.figure} but has voice ${v}`); }
   for (const [ja, en] of Object.entries({ ミケ: 'Mike', ハル: 'Haru', メイ: 'Mei', ケン: 'Ken', おばあさん: 'Grandma', ミミ: 'Mimi', マイマイ: 'Maimai', くまだ: 'Kumada', ペン田: 'Penda', ポンコツ3号: 'Ponkotsu No. 3' })) assert.equal(ROLE[ja] || 'n', ALWAYS[en], ja);
   for (const [who, fig] of Object.entries(WHO)) if (SUITS[fig] && who in ROLE) assert.ok(SUITS[fig].includes(ROLE[who] || 'n'), `${who} is drawn as ${fig} but has voice ${ROLE[who]}`);
+});
+// The list of parts and the checker for a design come with the stamps. Until both are in the app, there's nothing to compare with.
+test('every anime stamp can be drawn: its parts exist, and its ink is dark enough to read', async t => {
+  const dir = new URL('../client/', import.meta.url); if (!['stamp-parts.js', 'stamp-format.js'].every(f => existsSync(new URL(f, dir)))) return t.skip('the stamps are not in yet');
+  const { ANIME_STAMPS } = await import('../client/stamp-anime.js'), { PARTS } = await import(new URL('stamp-parts.js', dir)), { checkDesign } = await import(new URL('stamp-format.js', dir));
+  for (const s of ANIME_STAMPS) { for (const p of s.design.parts) assert.ok(Object.hasOwn(PARTS, p.part), `${s.id}: there's no stamp part called "${p.part}"`); assert.doesNotThrow(() => checkDesign(s.design, { ours: true }), undefined, s.id); }
 });
 test('English can be marked to light up with the Japanese, and a mistake is explained', () => {
   const src = en => `# t-1 | N5 | 猫[ねこ] | Cat\n@ kind anime\n@ cast ミケ mike n Mike\n[park wide] Mike sits.\nmike C happy\nミケ> 駅[えき] の 猫[ねこ] です=だ 。 駅[えき] ！ | ${en}`, said = en => parseStories(src(en)), line = r => r.stories[0]?.scenes[0].steps.find(t => t.t === 'say'), why = en => said(en).problems.map(p => p.message).join(' ');
