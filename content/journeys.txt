@@ -171,7 +171,7 @@
 -> flower
 :flower
 > けん=:Ken の かばん の 中[なか] に 、 白[しろ]い 花[はな] が 一[ひと]つ ありました=ある 。|And in Ken's bag, there was a single white flower.
-@ q-konbini | quest | コンビニ クリア | コンビニ クリア | Clear the konbini checkout | 1 | Konbini, Nakano |
+@ q-konbini | quest | コンビニ で 買[か]い物[もの] | コンビニ で かいもの | Clear the konbini checkout | 1 | Konbini, Nakano |
 :start
 > Buy a bento and a drink without using a word of English.|
 店員> いらっしゃいませ=:welcome 。 お次[つぎ]=:next の 方[かた]=:person (polite) どうぞ=:please go ahead 。|Hello! Next, please.
