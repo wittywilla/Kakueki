@@ -260,7 +260,7 @@ ken 92 happy
 penda 246 proud hold=paper,both
 青木> 「 お名前[なまえ]=名前 は 、 いりません=いる 」 … 。 | "{お名前 Name} {いりません not needed}"...
 * wait .6
-ペン田> お預[あず]かり口[ぐち] は 、 こちら から も 、 物[もの] を 出[だ]せる=出す 。 | {お預かり口 The slot} can {出せる put} {物 things} {出せる out} {から from} {こちら this side} {も too}.
+ペン田> お預[あず]かり口[ぐち] は 、 こちら から も 、 物[もの] を 出[だ]せる=出す 。 | (At) {お預かり口 the slot}, (we) can {出せる put} {物 things} {出せる out} {から from} {こちら this side} {も too}.
 * wait .6
 青木> … 係長[かかりちょう] 。 それ 、 規則[きそく] に あります=ある か 。 | ...{係長 Chief}. Is {それ that} {あります in} {規則+に the rules}?
 * wait .5
@@ -427,8 +427,8 @@ ken 92 shock
 ^ 最後[さいご] の 線[せん] が 長[なが]く 曲[ま]がる 書[か]き方[かた] が 、 手紙[てがみ] の 「 待[ま]って ください 」 と 、 そっくり でした 。
 ? おととし の 忘年会[ぼうねんかい] に ついて=つく 、 正[ただ]しい の は どれ です か 。 | みんな 来[く]る つもり だった が 、 返事[へんじ] が 届[とど]かなかった=届く 。 | みんな 、 来[こ]ない=来る と 返事[へんじ] を した=する 。 | ペン田[だ] が 、 案内[あんない] を 出[だ]す の を 忘[わす]れた=忘れる 。
 = yes | Everybody had written 出席. The replies took two years to get there, and Penda had called the party off. | Which is true of the party two years ago?
-^ 全員[ぜんいん] が 「 出席[しゅっせき] 」 と 返事[へんじ] を 書[か]いて いました 。 しかし 、 急行便[きゅうこうびん] が 届[とど]いた の は 二年[にねん] 後[ご] で 、 ペン田[だ] は 会[かい] を やめて しまいました 。
+^ 全員[ぜんいん] が 「 出席[しゅっせき] 」 と 返事[へんじ] を 書[か]いて いました 。 しかし 、 急行便[きゅうこうびん] が 届[とど]いた の は 二年[にねん] 後[ご] で 、 ペン田[だ] は もう 、 会[かい] を やめて しまって いました 。
 ~ 声が出るようになった is a polite fiction, and everybody in the room knows it. Penda's それはよかったです plays along. Letting a person keep face this way is a real office skill.
-^ 相手[あいて] が 恥[は]ずかしい 思[おも]い を しない よう に 、 わかって いて も 、 気[き]づかない ふり を する こと が あります 。 これ を 「 相手[あいて] の 顔[かお] を 立[た]てる 」 と 言[い]います 。
+^ 相手[あいて] が 恥[は]ずかしい 思[おも]い を しない よう に 、 わかって いて も 、 気[き]づかない ふり を する こと が あります 。 これ も 、 「 相手[あいて] の 顔[かお] を 立[た]てる 」 こと の 一[ひと]つ です 。
 ~ 〜ことなく means "without doing", a little formal. 〜までもなく means "there's no need even to": it's already clear. One keeps a secret, and the other lets it out.
 ^ 「 〜 こと なく 」 は 「 〜 しない で 」 、 「 〜 まで も なく 」 は 「 〜 しなくて も 、 もう わかって いる 」 と いう 意味[いみ] です 。

@@ -1,6 +1,6 @@
 // Props for Section Chief Penda Works Late, in the same form as anime-sets.js. Their names start with n2. All original.
 import { K, W, G, M, p, o, b } from './manga-props.js';
-import { SET_HOLDS, SET_PROPS, SET_GRIPS, SET_DIMS } from './anime-sets.js';
+import { SET_HOLDS, SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES } from './anime-sets.js';
 const L = (d, w = 2, s = K) => p(d, 'none', w, s), many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
 const say = (x, y, size, s, fill = '#2A2433', more = '') => `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" text-anchor="middle" fill="${fill}" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif" ${more}>${s}</text>`;
 const flat = (x, y, w, h, f, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${more}/>`;
@@ -190,6 +190,10 @@ add('n2tomorrow', `<g transform="rotate(1)">${b(-90, -58, 180, 116, '#FFFFFF', 1
 add('n2doornote', b(-92, -66, 184, 132, '#7FA9C9', 1, 2.8) + b(-62, -44, 124, 84, '#FFFFFF', 1, 2.4) + hand(-23.500, -18, 13, '大神部長') + hand(0, 2, 11, '明日の朝、七時に、') + hand(-5.500, 20, 11, '公園で待ちます。') + hand(34, 35, 10, 'ペン田') + [[-62, -44, -42], [62, -44, 42], [-62, 40, 42], [62, 40, -42], [0, -46, 3], [-64, 0, 88], [64, -4, 92], [4, 42, -4]].map(([x, y, t]) => `<rect x="-15" y="-5" width="30" height="10" fill="#F6E6A8" fill-opacity=".85" stroke="${INK}" stroke-width="1.4" transform="translate(${x} ${y}) rotate(${t})"/>`).join(''), [96, 70]);
 
 // ---------- The park at seven ----------
+// The park behind the office in February: bare trees, pale grass, and a low hedge that stays green.
+const bare = (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k} ${Math.abs(k)})">` + [[9, K], [5, '#A67B58']].map(([more, c]) => L('M0 0V-62', 7 + more / 2, c) + L('M0-50L-20-84M0-58L18-92M0-60L-2-104', 2.5 + more / 2, c)).join('') + L('M-20-84L-38-98M-20-84L-20-110M-11-69L-34-74M18-92L36-102M18-92L16-118M10-76L34-80M-2-104L-10-126M-2-104L6-128', 2.4) + L('M-38-98l-10-2M-38-98l-4-11M-20-110l-6-9M-20-110l6-10M36-102l10-3M36-102l3-11M16-118l7-9M34-80l9-5M-34-74l-9 4', 1.6) + '</g>';
+const winterpark = () => flat(-60, -260, 460, 420, '#E6EDF2') + p('M-60 112q50-18 110-8t120-6t110 8t120-4V160H-60z', '#CBD3D6', 1.2, M) + L('M120 152V74', 4) + p('M110 54h20l-4 20h-12z', W, 2) + p('M106 54l14-10l14 10z', K, 1.6) + b(115, 146, 10, 6, W, 0, 1.6) + p('M-60 152V138q12-9 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0V152z', '#8FAE84', 1.8) + bare(30, 154, 1.05) + bare(312, 154, -1);
+SET_PLACES.n2park = wide => wide ? winterpark() + flat(-60, 152, 460, 110, '#DCD3AE') + L('M-60 152H400', 2.2) + p('M112 208Q150 178 178 163Q192 156 198 152h12Q214 160 236 178Q256 194 282 208z', '#EBD9B8', 1.6) + [[20, 170], [62, 188], [96, 163], [300, 168], [262, 160], [322, 192]].map(([x, y]) => L(`M${x} ${y}l-3-6M${x + 3} ${y}v-7M${x + 6} ${y}l3-6`, 1.3, '#9A8C5E')).join('') : `<g transform="translate(-59.500 -15) scale(1.350)">${winterpark()}</g>` + flat(-60, 190, 460, 70, '#DCD3AE') + L('M-60 190H400', 2.2);
 add('n2badge', b(-17, -11, 34, 22, '#FFFFFF', 4, 2.2) + b(-17, -11, 34, 7, '#3E6FA8', 3, 1.6) + say(0, 7.5, 9, '大神') + b(-5, -14, 10, 5, '#B9BEC9', 1, 1.4), [20, 15], [0, 13, 84, 0]);
 add('n2hedge', p('M-84 24v-22q-4-12 8-14q2-14 16-11q6-10 18-4q10-9 20-1q12-9 22 1q12-8 20 2q14-5 18 7q14-2 14 11q10 3 6 14v17z', '#7DB86A', 2.6) + L('M-60-2q6-6 12 0M-24 6q6-6 12 0M12-4q6-6 12 0M48 6q6-6 12 0M-44 14q6-6 12 0M30 14q6-6 12 0', 1.8, '#4F8A46'), [88, 30]);
 const kv = (y, k, v, c = '#2A2433') => say(-50, y, 10, k, '#6B6478') + L(`M-26 ${y + 5}H76`, 1.2, M) + hand(24, y, 13, v, c);

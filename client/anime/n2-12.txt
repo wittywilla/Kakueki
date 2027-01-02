@@ -47,15 +47,15 @@
 @ word お預[あず]かり口[ぐち] | the slot where lost things are handed in
 @ word だまって | keeping quiet
 @ word 二歩[にほ] | two steps
-[park wide time=dawn] The park behind the office, just after sunrise. Penda is standing very straight, all alone.
-* clock 6:10
+[n2park wide time=dawn] The park behind the office, just after sunrise. Penda is standing very straight, all alone.
+* clock 6:20
 * noise birds
 penda 236 plain hip,hip
 * wait 1.6
 ペン田> … 早[はや]く=早い 、 来[き]すぎた=来すぎる 。 | ...(I) {来すぎた came too} {早く early}.
 * sound rimshot
 * wait 1
-[park wide time=dawn cut=fade] Seven in the morning. Ōgami walks up the path and stops, a good three meters away.
+[n2park wide time=dawn cut=fade] Seven in the morning. Ōgami walks up the path and stops, a good three meters away.
 * clock 7:00
 * noise birds
 penda 262 plain hip,hip
@@ -72,7 +72,7 @@ boss 86 sad specs=up from=left by=walk
 * wait 1.6
 * titles
 % 返[かえ]したい=返す もの | {もの Something} (I) {返したい Want to Return}
-[park wide time=dawn] A little way off, something is rustling behind a bush. It hums.
+[n2park wide time=dawn] A little way off, something is rustling behind a bush. It hums.
 * noise birds
 ken 120 puzzled
 ponkotsu 226 plain
@@ -86,7 +86,7 @@ ponkotsu 226 plain
 青木> … 聞[き]こえる ？ | ...Can (you) {聞こえる hear}? | whisper
 ポンコツ3号> ピッ 。 「 寒[さむ]い な 」 「 はい 」 。 以上[いじょう] です 。 | {ピッ Beep}. "(It's) {寒い cold}, {な isn't it}?" "{はい Yes}." {以上+です That is all}. | whisper
 * wait .8
-[park mid time=dawn] Ōgami and Penda. Neither of them has heard a thing.
+[n2park mid time=dawn] Ōgami and Penda. Neither of them has heard a thing.
 * noise birds
 boss 92 sad specs=up
 penda 250 plain
@@ -102,7 +102,7 @@ youngogami 150 puzzled
 * sound paper
 大神> … 開[あ]けた=開ける 。 | ...(I) {開けた opened} (it). | off
 * wait 1.4
-[park mid time=dawn] Back in the park. Penda's eyebrows have gone up.
+[n2park mid time=dawn] Back in the park. Penda's eyebrows have gone up.
 * noise birds
 boss 92 sad specs=up
 penda 250 shock
@@ -121,7 +121,7 @@ penda sad
 ペン田> … 私[わたし] も 、 書[か]いた=書く こと が ありません=ある 。 | ...{私 I} {こと+が+ありません have never} {書いた written} (any) {も either}.
 * wait 1.6
 % 却下[きゃっか] の 理由[りゆう] | {理由 The Reason} for {却下 "Rejected"}
-[park mid time=dawn] Penda takes one step closer.
+[n2park mid time=dawn] Penda takes one step closer.
 * noise birds
 boss 92 plain specs=up
 penda 246 plain
@@ -144,7 +144,7 @@ penda 120 plain reach,down face=-1
 penda happy down,hold hold=n2badge,r face=1
 ペン田> あった=ある 。 … もう 、 なくす な よ 。 名前[なまえ] は 、 大事[だいじ] だ 。 | (It) {あった was here}. ...{なくす+な Don't lose} (it) {もう again}. {名前 A name} {だ is} {大事 important}.
 * wait 1.6
-[park mid time=dawn] In the palm of Ōgami's hand is a small plastic badge, with the corners worn round.
+[n2park mid time=dawn] In the palm of Ōgami's hand is a small plastic badge, with the corners worn round.
 * noise birds
 boss 92 plain hold=n2badge,both specs=up
 penda 250 shock
@@ -158,9 +158,9 @@ penda 250 shock
 penda puzzled
 ペン田> … なぜ 、 今[いま] に なって=なる 、 返[かえ]して=返す くれる ん です か 。 | ...{なぜ Why} are (you) {返して+くれる+ん+です+か returning} (it) {今+に+なって now, after all this time}?
 * wait .8
-大神> 三月[さんがつ] で 、 係[かかり] が なくなる 。 … 持[も]った=持つ まま で は 、 終[お]われなかった=終わる 。 | {係 The section} {なくなる will be gone} {三月+で in March}. ...(I) {終われなかった couldn't let} (it) {終われなかった end} {まま+で+は while still} {持った holding} (this).
+大神> 三月[さんがつ] で 、 係[かかり] が なくなる 。 … 持[も]った=持つ まま で は 、 終[お]われない=終わる 。 | {係 The section} {なくなる will be gone} {三月+で in March}. ...(I) {終われない can't let} (it) {終われない end} {まま+で+は while still} {持った holding} (this).
 * wait 1.6
-[park mid time=dawn] Penda is looking at the ground. Ōgami waits, and doesn't look away this time.
+[n2park mid time=dawn] Penda is looking at the ground. Ōgami waits, and doesn't look away this time.
 boss 92 sad specs=up
 penda 250 sad
 * noise birds
@@ -169,7 +169,7 @@ penda 250 sad
 - right | はい 。 腹[はら] が 立[た]って=立つ なりません=なる 。 | {はい Yes}. (I'm) {なりません unbearably} {腹+が+立って angry}.
 - near | はい 。 腹[はら] を 立[た]てて=立てる は なりません=なる 。 | {はい Yes}. (You) {は+なりません must not} {腹+を+立てて get angry}. | … 私[わたし] に 、 言[い]って=言う いる の か ？ | ...Are (you) {言って+いる+の+か saying} (that) {に to} {私 me}?
 - wrong | いいえ 。 まったく 、 怒[おこ]って=怒る いません=いる 。 | {いいえ No}. (I) am {怒って+いません not angry} {まったく at all}. | … 眉毛[まゆげ] が 、 怒[おこ]って=怒る いる ぞ 。 | ...(Your) {眉毛 eyebrows} are {怒って+いる angry}.
-[park mid time=dawn] Penda's eyebrows are pointing straight at Ōgami.
+[n2park mid time=dawn] Penda's eyebrows are pointing straight at Ōgami.
 * noise birds
 boss 92 sweat specs=up
 penda 250 angry
@@ -188,7 +188,7 @@ penda shock
 大神> だから 、 行[い]けなかった=行く 。 … 十四枚目[じゅうよんまいめ] に 、 名前[なまえ] を 書[か]く 欄[らん] が あった=ある 。 | {だから So} (I) {行けなかった couldn't go}. ...{十四枚目+に On sheet fourteen}, {あった there was} {欄 a box} to {書く write} (my) {名前 name}.
 * sound rimshot
 * wait 1.2
-[park mid time=dawn] For a moment, nobody breathes. Then Penda makes a very strange noise. It's a laugh.
+[n2park mid time=dawn] For a moment, nobody breathes. Then Penda makes a very strange noise. It's a laugh.
 * noise birds
 boss 92 puzzled specs=up
 penda 250 laugh
@@ -197,18 +197,18 @@ penda 250 laugh
 * wait .8
 boss laugh
 * wait 1.6
-[park wide time=dawn] They've both stopped laughing. Ōgami bows, and stays down.
+[n2park wide time=dawn] They've both stopped laughing. Ōgami bows, and stays down.
 * noise birds
 boss 66 sad pose=bow specs=up
 penda 262 plain hip,hip
 * wait .6
-大神> … あの 朝[あさ] 、 手紙[てがみ] と 一緒[いっしょ] に 、 言[い]う はず だった 。 … すまなかった=すまない 。 | ...(I) {はず+だった was supposed} to {言う say} (this) {一緒+に together with} {手紙 the letter}, {あの that} {朝 morning}. ...{すまなかった I'm sorry}.
+大神> … あの 朝[あさ] 、 手紙[てがみ] を 返[かえ]して=返す 、 言[い]う はず だった 。 … すまなかった=すまない 。 | ...{あの That} {朝 morning}, (I) {はず+だった was supposed} to {返して return} {手紙 the letter} (and) {言う say} (this). ...{すまなかった I'm sorry}.
 * wait 2
 penda happy hip,hip
 ペン田> … 確[たし]か に 、 受[う]け取[と]りました=受け取る 。 | ...(I have) {確か+に duly} {受け取りました received} (it).
 * sound sparkle
 * wait 1.2
-[park wide time=dawn] The bush is making a noise like somebody trying not to cry.
+[n2park wide time=dawn] The bush is making a noise like somebody trying not to cry.
 * noise birds
 ken 120 cry
 ponkotsu 226 puzzled
@@ -231,7 +231,7 @@ ponkotsu shock
 ponkotsu 92 love
 penda 250 plain
 * sound robot-beep
-ポンコツ3号> ピッ 。 二月[にがつ] 九日[ここのか] 、 手紙[てがみ] 一通[いっつう] 。 … 拾[ひろ]った=拾う 人[ひと] 、 判明[はんめい] 。 記録[きろく] を 、 完成[かんせい] します=する 。 | {ピッ Beep}. {二月+九日 February 9}, {手紙 letter}, {一通 one}. ...{人 Person} who {拾った found} (it): {判明 identified}. (I) will {完成+します complete} {記録 the record}.
+ポンコツ3号> ピッ 。 二月[にがつ] 九日[ここのか] 、 手紙[てがみ] 一通[いっつう] 。 … 拾[ひろ]った=拾う 人[ひと] 、 判明[はんめい] 。 記録[きろく] を 、 完成[かんせい] させます=する 。 | {ピッ Beep}. {二月+九日 February 9}, {手紙 letter}, {一通 one}. ...{人 Person} who {拾った found} (it): {判明 identified}. (I) will {完成+させます complete} {記録 the record}.
 * wait .6
 penda puzzled
 ペン田> … その 日[ひ] の 記録[きろく] は 、 故障[こしょう] で 消[き]えた=消える の で は 。 | ...Wasn't {その that} {日+の day's} {記録 record} {消えた lost} {故障+で in a breakdown}?

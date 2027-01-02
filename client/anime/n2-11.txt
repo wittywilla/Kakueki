@@ -79,7 +79,7 @@ ponkotsu 288 plain
 * clock 21:20
 maimai 190 proud
 * sound slide-down
-マイマイ> もう 、 すぐ でーす=です 。 | {もう Almost} {すぐ there}!
+マイマイ> もうすぐ でーす=です 。 | {もうすぐ Almost} (there)!
 * sound rimshot
 * wait .8
 * titles
@@ -228,7 +228,7 @@ ken cry
 ?? 二通[につう] 目[め] の 手紙[てがみ] を 、 ペン田[だ] は なぜ 今[いま] まで 読[よ]んで=読む いなかった=いる の です か 。 | マイマイ が 、 届[とど]けて=届ける いなかった=いる から です 。 | 読[よ]む の が 、 怖[こわ]かった=怖い から です 。 | 字[じ] が 、 読[よ]めなかった=読む から です 。
 = two | Two letters had been at the bottom of Maimai's bag for eleven years. This was the other one. | Why hadn't Penda read the second letter until now?
 ^ 二通[につう] とも 、 マイマイ の かばん の 底[そこ] に 、 十一年[じゅういちねん] 、 残[のこ]って いました 。
-[park wide time=dawn cut=fade] Eleven years ago, seven in the morning. Ōgami stands in the park behind the office, with something white in his hand.
+[n2park wide time=dawn cut=fade] Eleven years ago, seven in the morning. Ōgami stands in the park behind the office, with something white in his hand.
 * clock 7:00
 * noise birds
 youngogami 130 plain hold=letter,r
@@ -236,7 +236,7 @@ youngogami 130 plain hold=letter,r
 * wait 1.6
 大神> … 。 | ... | off
 * wait .6
-[park wide cut=fade] Ten past nine. He's still there. Once in a while there are footsteps, and none of them stop.
+[n2park wide cut=fade] Ten past nine. He's still there. Once in a while there are footsteps, and none of them stop.
 * clock 9:10
 * noise birds
 youngogami 130 sad hold=letter,r
@@ -244,7 +244,7 @@ youngogami 130 sad hold=letter,r
 * wait 1.6
 大神> … 来[こ]ない=来る か 。 … 当然[とうぜん] だ な 。 | ...(They're) {来ない not coming}, {か huh}? ...(It) {だ is} {当然 only natural}. | off
 * wait 1
-大神> … 会[あ]い=会う に 行[い]けば=行く 、 いい だけ な の に な 。 | ...{だけ All} (I have to do) is {行けば go} {会い+に to see} (them), {の+に and yet}... | off
+大神> … 会[あ]い=会う に 行[い]けば=行く いい だけ な の に な 。 | ...{だけ All} (I have to do) is {行けば go} {会い+に to see} (them), {の+に and yet}... | off
 * wait 1
 youngogami offR by=walk
 * sound footsteps
@@ -338,7 +338,7 @@ boss sad
 大神> … 七時[しちじ] 、 か 。 | ...{七時 Seven o'clock}, {か huh}? | whisper
 * wait 2
 &= next | 赤[あか]い 字[じ] | {赤い Red} {字 Writing}
-[park wide time=dawn] Seven in the morning. Ōgami and Penda face each other in the park.
+[n2park wide time=dawn] Seven in the morning. Ōgami and Penda face each other in the park.
 * clock 7:00
 * noise birds
 boss 110 sad specs=up
@@ -350,8 +350,8 @@ penda 250 plain hip,hip
 ? 十一年前[じゅういちねんまえ] の 朝[あさ] に ついて=つく 、 正[ただ]しい の は どれ です か 。 | 一人[ひとり] は 待[ま]って=待つ いて=いる 、 もう 一人[ひとり] は 知[し]らなかった=知る 。 | 二人[ふたり] とも 、 約束[やくそく] の 時間[じかん] を 間違[まちが]えた=間違える 。 | ペン田[だ] が 、 わざと 行[い]かなかった=行く 。
 = note | The note said seven o'clock. It was still in Maimai's bag at seven o'clock. | Which is true about that morning eleven years ago?
 ^ 手紙[てがみ] を 書[か]いた 人[ひと] は 、 二時間[にじかん] 以上[いじょう] 待[ま]ちました が 、 ペン田[だ] に は その 手紙[てがみ] が 届[とど]いて いません でした 。
-? ペン田[だ] は 、 部長[ぶちょう] へ の 案内[あんない] を 、 どう やって=やる 知[し]らせました=知らせる か 。 | 部長[ぶちょう] の 部屋[へや] の ドア に 、 自分[じぶん] で 貼[は]りました=貼る 。 | 社内便[しゃないびん] で 、 送[おく]りました=送る 。 | 青木[あおき] に 、 届[とど]けて=届ける もらいました=もらう 。
-= tape | This time Penda took no chances. | How did Penda let Ōgami know?
+? ペン田[だ] は 、 部長[ぶちょう] へ の 案内[あんない] を 、 どう やって=やる 届[とど]けました=届ける か 。 | 部長[ぶちょう] の 部屋[へや] の ドア に 、 自分[じぶん] で 貼[は]りました=貼る 。 | 社内便[しゃないびん] で 、 送[おく]りました=送る 。 | 青木[あおき] に 、 届[とど]けて=届ける もらいました=もらう 。
+= tape | This time Penda took no chances. | How did Penda get the invitation to Ōgami?
 ^ 社内便[しゃないびん] に 頼[たの]まず 、 自分[じぶん] で ドア に 貼[は]って きました 。
 ~ 差出人 is the sender of a letter and 宛名 is the name it's addressed to. An envelope with no 差出人 can't be sent back, so it just keeps traveling.
 ^ 手紙[てがみ] に は 、 受[う]け取[と]る 人[ひと] の 名前[なまえ] だけ で なく 、 自分[じぶん] の 名前[なまえ] も 書[か]く の が 普通[ふつう] です 。
