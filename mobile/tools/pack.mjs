@@ -42,7 +42,7 @@ function putCourse(to, contentDir) {
   put('course.json', { ...slim(c, moves), examInfo: { ...Object.fromEntries(LEVELS.map(l => [l, {}])), ...slim(c, moves).examInfo } });
   put('stamps.json', { list: catalogue(c), stations: c.stations.map(({ line, name, own, items }) => ({ line, name, ...(own && { own }), items })) });
   // The server's own code, as it is. What it takes from files that only run in Node comes from these two instead.
-  for (const f of ['fsrs.js', 'progress.js', 'exam.js', 'follow.js', 'progress-file.js']) put('server/' + f, text('server/' + f));
+  for (const f of ['fsrs.js', 'progress.js', 'exam.js', 'follow.js', 'progress-file.js', 'overall.js']) put('server/' + f, text('server/' + f));
   put('server/carried.js', ['shop.js', 'express-rules.js', 'watched-rules.js'].reduce((t, f) => swap('carried.js', t, `'../client/${f}'`, `'../../${f}'`), text('server/carried.js')));
   put('server/content.js', `// Made by mobile/tools/pack.mjs from server/content.js.\nexport const LEVELS = ${JSON.stringify(LEVELS)}, REFERENCE = ${JSON.stringify(REFERENCE)};\n`);
   put('server/recordings.js', `// Made by mobile/tools/pack.mjs from server/recordings.js.\nexport const voiceKey = ${voiceKey};\n`);

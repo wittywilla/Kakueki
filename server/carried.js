@@ -2,12 +2,17 @@
 // A server uses this, and so does the app that carries everything, so both always agree. server/JOINING.md describes it exactly.
 import { LEVELS } from './content.js';
 import { review } from './fsrs.js';
+import { ALL } from './overall.js';
 import { SHOP, WORN, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../client/shop.js';
 import { TIERS, LINE_TIMES, RUN_POINTS, RUNS_A_DAY } from '../client/express-rules.js';
 import { rowOf, MOST_WATCHED } from '../client/watched-rules.js';
 export const FORMAT = 1;
 const str = (v, max = 200) => typeof v === 'string' && v.length > 0 && v.length <= max, num = Number.isFinite, int = (v, lo = 0, hi = 1e9) => Number.isInteger(v) && v >= lo && v <= hi, thing = v => !!v && typeof v === 'object' && !Array.isArray(v), time = v => num(v) && v >= 0 && v < 8.64e15, skill = v => v === 'recognise' || v === 'produce', orNull = (v, ok) => v === null || ok(v);
 const part = p => thing(p) && str(p.name) && num(p.score) && num(p.max) && num(p.min), estimate = e => thing(e) && num(e.score) && num(e.need) && typeof e.pass === 'boolean' && Array.isArray(e.parts) && e.parts.every(part);
+// A graded test's result has more to it. The overall test's level is ALL.
+const LETTERS = ['A', 'B', 'C', 'D', 'E', null], graded = g => thing(g) && str(g.id, 64) && ['full', 'short'].includes(g.length) && ['on', 'off', 'over'].includes(g.timer) && [1, 1.5, 2].includes(g.extra) && typeof g.out === 'boolean' && [null, 'finish', 'pass', 'top'].includes(g.stamp) && int(g.bonus, 0, 20) && LETTERS.includes(g.grade) && num(g.started) && ['read', 'heard', 'answered'].every(k => int(g[k])) && ['low', 'high'].every(k => orNull(g[k], int)) && Array.isArray(g.left) && g.left.every(x => str(x));
+const order = o => Array.isArray(o) && o.length > 1 && o.length < 9 && o.every(n => int(n, 0, o.length - 1)) && new Set(o).size === o.length, test = r => r.graded === undefined || (graded(r.graded) && int(r.points, 0, 40) && r.points >= r.graded.bonus && r.detail.every(d => order(d.order) && int(d.answer, 0, d.order.length - 1) && orNull(d.given, n => int(n, 0, d.order.length - 1))));
+const level = l => l === null || LEVELS.includes(l), overall = o => thing(o) && level(o.level) && typeof o.known === 'boolean' && ['sure', 'rounds', 'kind', 'time', 'left'].includes(o.end) && int(o.rounds, 1, 99) && ['pass', 'score'].every(k => Array.isArray(o[k]) && [0, 5].includes(o[k].length) && o[k].every(n => int(n, 0, 180))) && Array.isArray(o.skills) && [0, 3].includes(o.skills.length) && o.skills.every(level);
 const OK = {
   cards: c => str(c.item) && skill(c.skill) && num(c.s) && c.s > 0 && num(c.d) && c.d >= 1 && c.d <= 10 && time(c.last) && time(c.due) && int(c.reps) && int(c.lapses) && int(c.rating, 1, 4),
   reviews: r => str(r.id, 64) && str(r.item) && skill(r.skill) && int(r.rating, 1, 4) && time(r.ts) && orNull(r.gap, g => num(g) && g >= 0) && orNull(r.source, s => typeof s === 'string' && s.length <= 20),
@@ -18,7 +23,7 @@ const OK = {
   wallet: w => str(w.key) && /^(tap|goal|streak|gift|buy|scene|express):./.test(w.key) && int(w.amount, -1e6, 1e6) && time(w.ts),
   express: x => str(x.scope, 60) && int(x.tier, -1, 3) && int(x.runs, 1) && time(x.last) && ['even', 'final', 'par', 'board'].every(k => orNull(x[k], int)) && orNull(x.splits, s => Array.isArray(s) && s.length > 0 && s.length < 50 && s.every(n => int(n))) && (x.even === null) === (x.splits === null) && (x.even === null || (x.final !== null && x.par > 0)),
   rooms: r => str(r.place, 20) && typeof r.name === 'string' && r.name.length <= 40 && thing(r.look) && Array.isArray(r.things) && r.things.length <= 300 && time(r.ts),
-  exams: e => LEVELS.includes(e.level) && time(e.ts) && int(e.seconds, -2147483648, 2147483647) && thing(e.result) && int(e.result.right) && int(e.result.count) && orNull(e.result.estimate, estimate) && Array.isArray(e.result.detail) && e.result.detail.every(d => thing(d) && str(d.id) && typeof d.ok === 'boolean'),
+  exams: e => [...LEVELS, ALL].includes(e.level) && time(e.ts) && int(e.seconds, -2147483648, 2147483647) && thing(e.result) && int(e.result.right) && int(e.result.count) && orNull(e.result.estimate, estimate) && Array.isArray(e.result.detail) && e.result.detail.every(d => thing(d) && str(d.id) && typeof d.ok === 'boolean') && test(e.result) && (e.result.points === undefined || int(e.result.points, 0, 40)) && (e.level === ALL) === (e.result.overall !== undefined) && (e.level !== ALL || overall(e.result.overall)),
 };
 export const FIELDS = { cards: 'item skill s d last due reps lapses rating', reviews: 'id item skill rating ts gap source', journeys: 'id best total times last', scenes: 'id ending times last', watched: 'id what v ts', writing: 'item stage clean tries ts', wallet: 'key amount ts', express: 'scope tier even final par splits board runs last', rooms: 'place name look things ts', exams: 'id level ts seconds result' };
 export const ID = { cards: r => r.item + '\n' + r.skill, reviews: r => r.id, journeys: r => r.id, scenes: r => r.id + '\n' + r.ending, watched: r => r.id + '\n' + r.what, writing: r => r.item, wallet: r => r.key, express: r => r.scope, rooms: r => r.place, exams: r => r.id };
@@ -53,7 +58,7 @@ export function readBackup(text, fail) {
 }
 
 // ---- combining ----
-export const KNOWN = { furigana: 'string', course: 'number', courseAsked: 'number', follow: 'string', typing: 'string', speaking: 'string', theme: 'string', serverLook: 'string', romaji: 'boolean', goal: 'number', retention: 'number', vox: 'number', level: 'string', line: 'string', voice: 'string', rate: 'number', kanjiKana: 'boolean', tour: 'boolean', bookName: 'string', bookCover: 'string', express: 'boolean', expressBoard: 'boolean', expressClock: 'boolean', expressPace: 'number', lessons: 'string', bookName: 'string', bookCover: 'string', express: 'boolean', expressBoard: 'boolean', expressClock: 'boolean', expressPace: 'number', path: 'string' };
+export const KNOWN = { furigana: 'string', course: 'number', courseAsked: 'number', start: 'string', follow: 'string', typing: 'string', speaking: 'string', theme: 'string', serverLook: 'string', romaji: 'boolean', goal: 'number', retention: 'number', vox: 'number', level: 'string', line: 'string', voice: 'string', rate: 'number', kanjiKana: 'boolean', tour: 'boolean', bookName: 'string', bookCover: 'string', express: 'boolean', expressBoard: 'boolean', expressClock: 'boolean', expressPace: 'number', lessons: 'string', bookName: 'string', bookCover: 'string', express: 'boolean', expressBoard: 'boolean', expressClock: 'boolean', expressPace: 'number', path: 'string' };
 export const allowed = body => Object.entries(body).filter(([k, v]) => Object.hasOwn(KNOWN, k) && KNOWN[k] === typeof v && String(v).length < 200);
 // Which of two rows stays: the first of these that differs decides, and the higher one wins. So the order they come in never matters.
 const RANK = {
@@ -80,7 +85,7 @@ const realDay = (key, now) => { const d = key.replace(/^(tap|goal|express:day):|
 // Points for a challenge need the challenge itself, and a day has only so many.
 const raced = (key, rows, now) => { const day = /^express:day:([\d-]+):(\d+)$/.exec(key); if (day) return realDay('tap:' + day[1], now) && day[2] >= 1 && day[2] <= RUNS_A_DAY; const t = TIERS.findIndex(t => key.endsWith(':' + t.id)); return t >= 0 && rows.some(x => x.tier >= t && key === `express:${x.scope}:${TIERS[t].id}`); };
 const unearned = ({ journeys, brought = [] }) => { const b = new Set(brought); return b.size && journeys.filter(j => b.has(markOf.journeys(j))).length; };
-export const pointsOf = rows => rows.reviews.length * EARN.answer + (rows.journeys.length - unearned(rows)) * EARN.journey + rows.exams.length * EARN.exam + rows.wallet.reduce((n, w) => n + w.amount, 0);
+export const pointsOf = rows => rows.reviews.length * EARN.answer + (rows.journeys.length - unearned(rows)) * EARN.journey + rows.exams.reduce((n, e) => n + (e.result.points ?? EARN.exam), 0) + rows.wallet.reduce((n, w) => n + w.amount, 0);
 
 // mine: what's here. theirs: what readBackup made of the file. moves: this course's renames. Gives back everything there should be afterwards, and changes nothing itself.
 export function combine(mine, theirs, { moves = new Map(), now = Date.now() } = {}) {

@@ -482,7 +482,7 @@ add('xn5qshirts', many(4, i => at(i % 2 ? 2 : -2, 8 - i * 11, 1, qshirt(['#F7FAF
 add('xn5qspoon', L('M0 22V-10', 4.4) + L('M0 22V-10', 2, '#C98F55') + o(0, -16, 6, 8, '#C98F55', 2), [8, 26], [0, 8, 100, 0]); SET_HOLDS.xn5qspoon = 'long';
 add('xn5qsuit', o(0, 0, 4, 4, '#A9743F', 1.6) + `<g transform="translate(0 58)">${qcoat('#2E3340', p('M-10-54L0-28L10-54', '#FFFDF5', 2) + p('M-2-48h4l2 16l-4 5l-4-5z', '#A8323A', 1.3))}</g>`, [36, 84], [0, -1, 90, 0]); SET_HOLDS.xn5qsuit = 'hang'; SET_DIMS.xn5qsuit = [32, 44, 0, 38];
 add('xn5qkgloves', at(4, -2, 1, qglove('#3A3F4C').replaceAll(QFLUFF, '#6A7078'), 14) + at(-5, 0, 1, qglove('#4A4F60').replaceAll(QFLUFF, '#6A7078')), [20, 24], [0, 12, 100, 0]);
-add('xn5qpen', L('M0 12L0-9', 4.2) + L('M0 12L0-9', 2, '#3F6F9F') + L('M0 12v4', 1.8), [4, 18], [0, 2, 100, 20]);
+add('xn5qpen', L('M0 12L0-9', 4.2) + L('M0 12L0-9', 2, '#3F6F9F') + L('M0 12v4', 1.8) + L('M1.8-7v7', 1.1), [4, 18], [0, 2, 100, 20]);
 add('xn5qsheets', at(-16, 0, 1, p('M-12-2l20-5l7 5l-20 5z', QPAPER, 1.6) + L('M-5-2l11-3', 1.1, QPEN)) + at(12, 2, 1, p('M-12-2l20-5l7 5l-20 5z', QPAPER, 1.6) + L('M-5-2l11-3', 1.1, QPEN)), [32, 10]);
 add('xn5qphoneside', b(-3, -18, 6, 34, '#3A3F4C', 2, 2) + L('M3-15V13', 1.6, '#9FD3E8'), [6, 20], [0, 4, 100, -8]);
 // Only the receiver: one end at the ear, the other by the mouth, and the cord going down.

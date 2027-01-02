@@ -252,8 +252,9 @@ const nextLessons = st => st.lessons.map((ids, i) => ({ ids, i, left: ids.filter
 const arrived = id => !card(id) && (S.content.course.since[id] || 1) > (setting('course') || 1);
 export function stationState(st) { const due = st.items.filter(id => !arrived(id)), n = due.filter(id => card(id)).length, done = due.length > 0 && n === due.length; return { n, total: done ? due.length : st.items.length, done, fresh: st.items.length - due.length, all: due.length === 0 }; }
 export function nextStop(line) {
-  const sts = S.content.stations.filter(s => s.line === line), at = sts.findLastIndex(s => s.items.some(id => card(id)));
-  return sts.find((s, i) => { const x = stationState(s); return !x.done && !(x.all && i < at); }) || sts.find(s => stationState(s).all); // a brand-new stop behind you can wait
+  const sts = S.content.stations.filter(s => s.line === line), at = sts.findLastIndex(s => s.items.some(id => card(id))), from = sts.findIndex(s => s.items.includes(setting('start')));
+  // Someone who was placed further along carries on from there. Anything left open before it can wait.
+  return sts.slice(Math.max(0, from)).find(s => !stationState(s).done && !stationState(s).all) || sts.find((s, i) => { const x = stationState(s); return !x.done && !(x.all && i < at); }) || sts.find(s => stationState(s).all); // a brand-new stop behind you can wait
 }
 
 // limit keeps a short lesson to its first few new things. next is a button for whatever comes after, used by Today.

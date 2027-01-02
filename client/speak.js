@@ -6,6 +6,7 @@ import { parseTokens, plain, hasKanji } from './text.js';
 import { normKana, toRomaji } from './kana.js';
 import { mike } from './mascot.js';
 import { sfx } from './sound.js';
+import { stateOf, request, refused } from './permissions.js';
 
 // ---- what to say ----
 export const beatsOf = kana => [...String(kana).replace(/[\s、。！？「」…・]/g, '')].reduce((a, c) => { if (/[ゃゅょぁぃぅぇぉャュョァィゥェォ]/.test(c) && a.length) a[a.length - 1] += c; else a.push(c); return a; }, []);
@@ -58,6 +59,7 @@ async function compareWith(l) {
 let ctx = null; const audio = () => (ctx && ctx.state !== 'closed' ? ctx : (ctx = new AudioContext()));
 // Asks for the microphone. Some browsers turn down the detailed request, so a plain one goes in after it.
 async function microphone() {
+  if (globalThis.kakuekiDevice) { let s = await stateOf('microphone'); if (s === 'ask') s = await request('microphone'); if (s === 'denied') throw Object.assign(new Error('Refused'), { name: 'NotAllowedError' }); }
   try { return await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: true, autoGainControl: true } }); }
   catch (e) { if (['NotAllowedError', 'SecurityError', 'NotFoundError'].includes(e.name)) throw e; return navigator.mediaDevices.getUserMedia({ audio: true }); }
 }
@@ -117,7 +119,7 @@ const same = (a, b) => { a = [...normKana(a)]; b = [...normKana(b)]; if (!a.leng
 const mac = () => /Mac/.test(navigator.platform) && !navigator.maxTouchPoints;
 // A desktop app has no site settings. Mac and Windows have a switch for it, and most Linux systems only have sound settings.
 const inApp = () => (mac() ? 'Turn Kakueki on in System Settings > Privacy & Security > Microphone' : /Win/.test(navigator.platform) ? 'In Settings > Privacy & security > Microphone, turn on microphone access for desktop apps' : 'Check in your computer\'s sound settings that the microphone is on');
-export const blocked = () => (S.user?.inside ? 'The microphone is blocked. Allow Kakueki to use it in your device\'s settings, then open Kakueki again.' : S.user?.desktop ? `The microphone is blocked. ${inApp()}, then open Kakueki again.` : ['The microphone is blocked here. ', h('strong', 'If you said no'), ', allow it for this site in your browser\'s settings, then try again. ', mac() && [h('strong', 'On a Mac'), ', also check that your browser is turned on in System Settings > Privacy & Security > Microphone. '], h('strong', 'If you weren\'t asked'), ', you may be in a browser inside another app. Open this page in Safari, Chrome or Firefox instead.']);
+export const blocked = () => (globalThis.kakuekiDevice ? refused('microphone') : S.user?.inside ? 'The microphone is blocked. Allow Kakueki to use it in your device\'s settings, then open Kakueki again.' : S.user?.desktop ? `The microphone is blocked. ${inApp()}, then open Kakueki again.` : ['The microphone is blocked here. ', h('strong', 'If you said no'), ', allow it for this site in your browser\'s settings, then try again. ', mac() && [h('strong', 'On a Mac'), ', also check that your browser is turned on in System Settings > Privacy & Security > Microphone. '], h('strong', 'If you weren\'t asked'), ', you may be in a browser inside another app. Open this page in Safari, Chrome or Firefox instead.']);
 // One "Say this" screen, in a lesson or a game. o: { stage, foot, alive(), next(result), rest() }.
 export function sayThis(l, { stage, foot, alive, next, rest }) {
   let stop = null, pcm = null, tries = 0, result = null, playing = null, busy = false; const ready = compareWith(l).catch(() => null), slot = h('div.hearoffer'); wake();

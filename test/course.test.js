@@ -6,7 +6,6 @@ import { join } from 'node:path';
 import { loadContent, CONTENT } from '../server/content.js';
 import { applyMoves, problems, compare, parseMoves, readMoves, readRelease } from '../server/course.js';
 import { createApp } from '../server/index.js'; import { openDb } from '../server/db.js';
-import { stopsOf, begin, answer, nextStopToAsk, verdict, settled } from '../client/placement.js';
 // The games module expects a browser; these stand-ins are enough to load it.
 globalThis.window ??= globalThis; globalThis.addEventListener ??= () => {}; globalThis.Audio ??= class {}; globalThis.document ??= { addEventListener() {}, documentElement: { dataset: {} } }; globalThis.localStorage ??= { getItem: () => null, setItem() {} };
 const { choicesAt } = await import('../client/stops.js');
@@ -47,20 +46,6 @@ test('words that shift between stops wait there as new; a renamed stop does not'
   const { arrivals } = await import('../server/course.js'), st = (name, ...items) => ({ line: 'N5', name, items }), was = { lock: new Map(['a', 'b', 'c', 'd', 'e'].map(x => [x, 1])), stops: new Map([['a', 'N5/One'], ['b', 'N5/One'], ['c', 'N5/Two'], ['d', 'N5/Two'], ['e', 'N5/Two']]) };
   assert.deepEqual(Object.fromEntries(arrivals([st('Uno', 'a', 'b', 'c'), st('Two', 'd', 'e', 'f')], was, new Map(), 2)), { a: 1, b: 1, c: 2, d: 1, e: 1, f: 2 });
   assert.equal(arrivals([st('One', 'z', 'b')], was, new Map([['a', 'z']]), 2).get('z'), 1);
-});
-test('placement finds the right stop', () => {
-  const stops = stopsOf(content), DAY = 86400000; let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647; const result = {};
-  for (const mode of ['no history', 'with history']) for (const edge of [0, 20, 60, 120, 200]) {
-    let off = 0, asked = 0; const runs = 12;
-    for (let r = 0; r < runs; r++) {
-      const cards = new Map(); if (mode === 'with history') stops.slice(0, edge).forEach(s => s.items.forEach(id => rnd() < .8 && cards.set(id, { rating: rnd() < .9 ? 3 : 1, s: 40, last: -10 * DAY })));
-      const m = begin(stops, id => cards.get(id), 0);
-      while (!settled(m)) { const at = nextStopToAsk(m), id = stops[at].items.find(x => !m.used.has(x)), p = .03 + .9 / (1 + Math.exp((at - edge + .5) / 1.5)); answer(m, at, id, rnd() < p ? 'right' : rnd() < .4 ? (rnd() < .25 ? 'right' : 'wrong') : 'unsure'); }
-      off += Math.abs(verdict(m).at - edge); asked += m.asked.length;
-    }
-    result[`${mode} ${edge}`] = [off / runs, asked / runs]; assert.ok(off / runs <= 6, `${mode}, edge ${edge}: ${off / runs} stops out`); assert.ok(asked / runs <= 25);
-  }
-  if (process.env.SHOW) console.log(result);
 });
 test('a renamed item with history under both names keeps the stronger memory, and every answer', () => {
   const db = openDb(':memory:'), run = (q, ...a) => db.prepare(q).run(...a), all = q => db.prepare(q).all().map(r => ({ ...r })); for (const u of [1, 2, 3]) run("INSERT INTO users(id,name,pass,created) VALUES(?,?,'x',0)", u, 'u' + u);

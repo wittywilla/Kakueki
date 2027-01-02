@@ -14,9 +14,9 @@ const inside = () => !!S.user.inside,
   // The full app keeps progress here, and may be connected to a server that has it too. Resetting then starts on the server, and this device takes the empty copy, so nothing can come back. A deletion is one place at a time, and each button names its place.
   server = () => (canSync() ? linked() : null), called = l => l.name || l.url.replace(/^https?:\/\/|\/$/g, ''), here = () => (S.user.desktop ? 'this computer' : inside() ? 'this device' : 'this server');
 // What this browser keeps for one person. Everything else it remembers is about the device, such as sound being off.
-const MINE = ['kk-anime', 'kk-state', 'kk-content', 'kk-deck'], drop = k => { try { localStorage.removeItem(k); } catch {} };
+const MINE = ['kk-anime', 'kk-code-unsaved', 'kk-state', 'kk-content', 'kk-deck'], drop = k => { try { localStorage.removeItem(k); } catch {} };
 // Pictures on stamps go too: they can be a present with somebody's name on it.
-const forget = name => { try { indexedDB.deleteDatabase('kakueki-stamps'); } catch {} for (const k of [...MINE, ...['queue', 'writing', 'today', 'later', 'express', 'ghosts', 'lesson-notes', 'reports', 'watched', 'food-card', 'psa', 'rooms', 'station'].map(x => `kk-${x}-${name.toLowerCase()}`)]) drop(k); };
+const forget = name => { try { indexedDB.deleteDatabase('kakueki-stamps'); } catch {} for (const k of [...MINE, ...['queue', 'writing', 'today', 'later', 'express', 'ghosts', 'lesson-notes', 'reports', 'watched', 'food-card', 'psa', 'rooms', 'station', 'place'].map(x => `kk-${x}-${name.toLowerCase()}`)]) drop(k); try { for (const k of Object.keys(localStorage)) if (k.startsWith('kk-graded-')) drop(k); } catch {} };
 // Lessons someone was writing and hadn't published. They aren't progress, so a reset leaves them, and only deleting the account takes them.
 const dropDrafts = name => { try { for (const k of Object.keys(localStorage)) if (k.startsWith(`kk-draft:${name.toLowerCase()}:`)) drop(k); } catch {} };
 // Nobody is signed in here any more, so the copy kept for studying offline goes. Answers that are still waiting stay, for when they sign in again.

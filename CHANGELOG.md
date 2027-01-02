@@ -2,6 +2,12 @@
 
 ## 0.2.0-alpha
 
+- **Graded tests for every level**, in **Tests**. Each one is a new mix, short or full length, with an estimated grade from A to E, what to work on, and a history of your scores.
+- **Which level am I?** One test from N5 to N1 that works out which level you'd probably pass now.
+- **An optional clock for graded tests**, with extra time if you'd like it, and 16 stamps for timed finishes.
+- **A clearer first visit.** You can go back a step, choose your level yourself or take a fairer quiz, leave the quiz and carry on later, and change the result before you use it.
+- The recovery code screen is harder to miss, and the map reminds you if you never said you'd saved it.
+- **Settings > Permissions** shows what Kakueki may use on this device, and has a button to fix it.
 - **A stamp for every anime episode**, whichever way it ends. It lands on the end screen, and episodes you finished before are already in your book. Finish a whole season for a gold stamp, and a whole series for a big one in rainbow foil. They wait until the last planned episode is out, and the book shows how far along you are.
 - **The stamp book looks and feels like a real one**, with stitched paper pages that turn, colored tabs, washi tape, and ink that's pressed a little unevenly. Every empty place says how to fill it, and the whole book can be read in Japanese only.
 - **Report a problem from any screen** with the speech bubble at the top. It knows where you are, so one tap and **Send** is enough. You always see who will read it, and whether it will be public. [How it works](docs/GUIDE.md#report-a-problem).

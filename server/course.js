@@ -3,6 +3,8 @@ import { carryStamps } from './stamps.js';
 import { readFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { QUESTS } from '../client/quests.js';
+import { paperInfo } from './exam.js';
+import { gradedInfoOf } from './overall.js';
 import { MANGA } from '../client/manga-data.js';
 import { ANIME } from '../client/anime-list.js';
 import { STATION_SCENES } from '../client/stamp-station.js';
@@ -15,7 +17,7 @@ export const slim = (c, moves, at = new Map(c.items.map((i, n) => [i.id, n]))) =
   rooms: { kinds: c.journeys.map(j => j.kind), stations: c.stations.map(s => [s.line, s.items.map(i => at.get(i))]), quests: QUESTS.map(q => q.id), talks: spokenIds(c) }, // what My Room counts. Stops name their words by number, which is much shorter
   etag: c.etag, version: c.course.version, complete: c.complete, items: c.items.map(({ id, kind, level, script }) => ({ id, kind, level, script })), lessons: c.stations.flatMap(s => s.lessons), places: c.places.map(p => p.id), stops: c.stations.map(({ id, line, items }) => ({ id, line, items })), journeys: c.journeys.map(j => j.id), moves: [...moves],
   endings: { ...Object.fromEntries(ANIME.map(a => [a.id, ['good', 'oops']])), ...Object.fromEntries(MANGA.map(m => [m.id, m.pick ? m.pick.options.map(o => o.end) : ['read']])), ...Object.fromEntries(spokenIds(c).map(id => [id, ['done']])), ...Object.fromEntries(QUESTS.map(q => [q.id, Object.keys(q.endings)])) },
-  examInfo: Object.fromEntries(Object.entries(c.exams).map(([l, qs]) => [l, qs.reduce((a, x) => { const p = (a[x.paper] ??= {}); p[x.section] = (p[x.section] || 0) + 1; return a; }, {})])),
+  examInfo: Object.fromEntries(Object.entries(c.exams).map(([l, qs]) => [l, paperInfo(qs)])), gradedInfo: gradedInfoOf(c.exams),
 });
 export const spokenIds = c => [...(c.spoken?.talks || []), ...(c.spoken?.radio || []), ...(c.spoken?.news || []), ...(c.spoken?.briefs || [])].map(t => t.id).concat(c.spoken?.station?.length ? STATION_SCENES : []);
 export const nameOf = i => i.word || i.phrase || i.char || i.title;

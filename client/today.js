@@ -27,7 +27,8 @@ export function startTricky(next) {
   practise(shuffle(list), { title: 'Tricky ones', source: 'lesson', rate: false, onDone: done => { for (const r of done) if (!r.almost) noteGame(r.item.id, r.skill, !r.misses, 'tricky'); summary({ title: 'That\'s the tricky ones faced', jpTitle: 'よくがんばりました', sound: 'arrived', list: done, more: [next] }); } });
 }
 
-const lineNow = () => { const l = setting('line') || (S.data.progress.other.hiragana.learned ? setting('level') : 'KANA'); return LINES[l] ? l : 'N5'; };
+// A beginner stays on the Kana line until they know their hiragana, unless they've already started on their level.
+export const lineNow = () => { const { other: { hiragana: h }, levels } = S.data.progress, level = setting('level'), l = setting('line') || (h.learned && (h.learned >= h.total || levels[level]?.learned) ? level : 'KANA'); return LINES[l] ? l : 'N5'; };
 const recent = n => [...S.cards.values()].filter(c => c.skill === 'recognise' && S.items.has(c.item)).sort((a, b) => b.last - a.last).slice(0, n).map(c => S.items.get(c.item));
 // The stops of today's trip, in order.
 export function today(size) {

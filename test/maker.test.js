@@ -3,7 +3,9 @@ import test from 'node:test'; import assert from 'node:assert/strict'; import { 
 import { Doc, kindOf, words, join, mates, write } from '../client/maker-doc.js'; import { CONTENT, loadContent } from '../server/content.js'; import { parsePeople } from '../server/talks.js'; import { plain } from '../client/text.js'; import { EDITABLE } from '../server/lessons.js';
 import { check } from '../client/maker-check.js'; import { STARTS, readShared } from '../client/maker-start.js'; import { align, findWord, joinWord, lexicon, reread, retype, romajiOf, search, splitWord } from '../client/maker-words.js';
 const files = readdirSync(CONTENT).filter(f => EDITABLE.test(f)), read = f => readFileSync(at(CONTENT, f), 'utf8');
-test('every course file can be opened, except the list of renames that looks after itself and the facts behind the map', () => assert.deepEqual(readdirSync(CONTENT).filter(f => f.endsWith('.txt') && !EDITABLE.test(f)).sort(), ['course.lock.txt', 'places-pitch.txt', 'places.txt']));
+// What's said at My Station has its own format, and isn't part of any lesson.
+const STATION = ['first', 'n1', 'n2', 'n3', 'n4', 'n5', 'new', 'words'].map(x => `station-${x}.txt`);
+test('every course file can be opened, except the list of renames that looks after itself, the facts behind the map and My Station', () => assert.deepEqual(readdirSync(CONTENT).filter(f => f.endsWith('.txt') && !EDITABLE.test(f)).sort(), ['course.lock.txt', 'places-pitch.txt', 'places.txt', ...STATION]));
 test('every line of every course file is understood, and nothing changes by looking', () => {
   for (const f of files) { const t = read(f), d = new Doc(kindOf(f), t); assert.equal(d.text, t, f); assert.deepEqual(d.odd.map(i => d.lines[i]).slice(0, 3), [], f); assert.ok(d.all.length || f === 'moves.txt', f);
     for (const n of d.all) { const was = d.lines[n.at]; assert.equal(n.bits.map(b => b.join('')).join('') + n.tail, was); for (const k of n.def[2]) { const v = d.get(n, k); if (n.def[4] && k === 'wrong') d.setList(n, k, d.list(n, k)); else if (v) d.set(n, k, v); } assert.equal(d.lines[n.at], was, f); }
