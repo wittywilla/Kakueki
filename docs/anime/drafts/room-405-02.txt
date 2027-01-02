@@ -23,6 +23,10 @@
 @ word ぬれたくない | don't want to get wet
 @ word 聞[き]こえる | can be heard
 @ word もう一回[いっかい] | one more time
+@ word 四階[よんかい] | the fourth floor
+@ word ザー | Shaa! (heavy rain)
+@ word にんじん | a carrot
+@ word 十一足[じゅういっそく] | eleven pairs (of shoes)
 @ word もも | Momo, a name
 @ word しげる | Shigeru, a name
 @ word ぼたん | Botan, a name
@@ -118,7 +122,7 @@ botan 244 smug
 もも> 馬[うま] が 、 みかん を くれました=くれる ！ | The {馬 horse} {くれました gave} (me) a {みかん mandarin orange}!
 &= good | 手[て] が 、 豆[まめ] で … | Hands, Beans... | When you tell people what somebody said, put と before 言いました. ましょうか offers help: 持ちましょうか, "shall I carry it?"
 ^ 「 と 言[い]いました 」 の 前[まえ] は 、 ほか の 人[ひと] の 言葉[ことば] です 。
-[xn5rhall wide] Everybody in the corridor thinks as hard as they can. Shigeru has closed the umbrella.
+[xn5rhall wide] Everybody in the corridor thinks as hard as they can. The rain has stopped.
 shigeru 206 puzzled
 botan 110 puzzled chin,down
 momo 290 puzzled wear=pajamas chin,down

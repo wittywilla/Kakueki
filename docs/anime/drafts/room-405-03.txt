@@ -20,6 +20,15 @@
 @ word くれる | to give (to me)
 @ word たこ | an octopus
 @ word けが | an injury
+@ word 九人[きゅうにん] | nine people
+@ word 二十二[にじゅうに] | twenty-two
+@ word わあああ | Aaaah!
+@ word ベル | a bell
+@ word こわい | scary, scared
+@ word にんじん | a carrot
+@ word きらい | not like, hate
+@ word ピンポーン | Ding-dong
+@ word できない | can't do
 @ word もも | Momo, a name
 @ word しげる | Shigeru, a name
 @ word ぼたん | Botan, a name
@@ -46,7 +55,7 @@ shigeru 196 tired wear=pajamas
 * sound running
 * wait .5
 shigeru shock
-しげる> … 十人[じゅうにん] ですか … 。 | ...{十人 Ten people}...?
+しげる> … 十人[じゅうにん] です か … 。 | ...{十人 Ten people}...?
 [xn5rplate close] The door of Room 405. There's one name on it: Otowa.
 * wait .8
 * mark door

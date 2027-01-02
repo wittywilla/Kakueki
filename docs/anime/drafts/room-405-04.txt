@@ -21,6 +21,16 @@
 @ word ただいま | I'm home
 @ word 聞[き]こえる | can be heard
 @ word もう一回[いっかい] | one more time
+@ word パカ | clip-clop
+@ word にんじん | a carrot
+@ word 足音[あしおと] | footsteps
+@ word 八人[はちにん] | eight people
+@ word かぎ | a key
+@ word 十二足目[じゅうにそくめ] | the twelfth pair
+@ word 子[こ]ども | a child
+@ word はきましょう | let's put on (shoes)
+@ word はきました | put on (shoes)
+@ word みなさん | everybody
 @ word もも | Momo, a name
 @ word しげる | Shigeru, a name
 @ word ぼたん | Botan, a name
@@ -78,7 +88,7 @@ momo happy
 もも> … じゃあ 、 馬[うま] は 、 音羽[おとは] さん です ね 。 | ...{じゃあ Then} the {馬 horse} {です is} {音羽 Otowa}, isn't it?
 * wait .5
 % 雨[あめ] を 作[つく]る | Making Rain
-[xn5rstudio wide] Botan looks into every box. Otowa gives Momo a wooden tray full of brown beans, and the microphone stands between them.
+[xn5rstudio wide] Botan looks at everything twice. Otowa gives Momo a wooden tray full of brown beans, and the microphone stands between them.
 botan 54 puzzled feet=slippers
 + xn5rmic 190 190 100 back
 momo 130 proud feet=slippers hold,hold hold=xn5rtrayh,both,100
@@ -105,7 +115,7 @@ takumi 250 gentle wear=knit
 もも> … わたし の 雨[あめ] ！ | ...{わたし+の My} {雨 rain}!
 &= oops | たくさん の 雨[あめ] | A Lot of Rain | 豆を作ります is a farmer's job. で says what you use, so 豆で作ります is "make it with beans".
 ^ 「 豆[まめ] を 作[つく]ります 」 は 、 畑[はたけ] の 仕事[しごと] です 。
-[xn5rstudio wide] The tray is empty. There are beans all over the floor, and nobody dares to move.
+[xn5rstudio wide] There are beans all over the floor, and nobody dares to move.
 momo 130 shock feet=slippers up,up
 botan 54 shock feet=slippers
 takumi 256 shock wear=knit feet=slippers
@@ -126,7 +136,7 @@ momo 100 puzzled
 もも> … 何[なん] の 音[おと] です か ？ | {何+の What} {音 sound} {です is} (it)?
 * mark house
 音羽> 家[いえ] に 、 帰[かえ]る 音[おと] です 。 | (It) {です is} the {音 sound} (of) {帰る going home} {に to} (a) {家 house}.
-[xn5rfilm close] The film on the screen. A house in the dark, with a yellow door. There isn't any sound at all.
+[xn5rfilm close] The film on the screen. A house in the dark, with a yellow door. It has no sound at all.
 * wait 1.4
 音羽> ドア の 音[おと] は 、 できます=できる 。 足音[あしおと] も 、 できます=できる 。 でも … 。 | (I) {できます can do} the {ドア+の door's} {音 sound}. (I) {できます#2 can do} the {足音 footsteps}, {も too}. {でも But}... | off
 [xn5rstudio2 mid] Otowa looks at the screen, and not at the others.
@@ -178,7 +188,7 @@ takumi 308 plain wear=knit feet=slippers up,down
 ぼたん> おかえり ！ ご飯[はん] です よ ！ | {おかえり Welcome home}! (It) {です is} {ご飯 dinner}! | off
 つばさ> おかえり 。 | {おかえり Welcome home}. | off
 * wait .8
-[xn5rstudio2 close] Otowa stands in front of the microphone. He has forgotten that it's his turn.
+[xn5rstudio2 close] Otowa stands alone in front of the screen. He has forgotten that it's his turn.
 takumi 170 gentle wear=knit
 * wait 1.4
 音羽> … ただいま 。 | ...(I'm) {ただいま home}.

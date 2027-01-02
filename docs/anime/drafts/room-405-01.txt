@@ -22,6 +22,13 @@
 @ word 押[お]しましょうか | shall we press it?
 @ word 荷物[にもつ] | a parcel
 @ word 夜中[よなか] | the middle of the night
+@ word 四階[よんかい] | the fourth floor
+@ word しー | Shh!
+@ word やさしい | kind, gentle
+@ word ベル | a bell
+@ word ほんとう | really, the truth
+@ word もう一回[いっかい] | one more time
+@ word ヒヒーン | Neigh! (a horse)
 @ word もも | Momo, a name
 @ word しげる | Shigeru, a name
 @ word ぼたん | Botan, a name
