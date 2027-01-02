@@ -46,3 +46,8 @@ test('a character has the same voice everywhere, and one that suits how they loo
   for (const [ja, en] of Object.entries({ ミケ: 'Mike', ハル: 'Haru', メイ: 'Mei', ケン: 'Ken', おばあさん: 'Grandma', ミミ: 'Mimi', マイマイ: 'Maimai', くまだ: 'Kumada', ペン田: 'Penda', ポンコツ3号: 'Ponkotsu No. 3' })) assert.equal(ROLE[ja] || 'n', ALWAYS[en], ja);
   for (const [who, fig] of Object.entries(WHO)) if (SUITS[fig] && who in ROLE) assert.ok(SUITS[fig].includes(ROLE[who] || 'n'), `${who} is drawn as ${fig} but has voice ${ROLE[who]}`);
 });
+
+test('the Japanese-only class on the page restyles nothing but the words', () => {
+  const dir = new URL('../client/', import.meta.url);
+  for (const f of readdirSync(dir).filter(x => x.endsWith('.css') && x !== 'anime.css')) assert.ok(!/(^|[\s,{}])\.onlyja\b/.test(readFileSync(new URL(f, dir), 'utf8')), `${f} styles .onlyja, which the anime player puts on the whole page`);
+});
