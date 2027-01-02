@@ -29,6 +29,8 @@ add('xn5notea', note(['パンです。', 'どうぞ。'], '#C4581E', '#FFF6D8'),
 add('xn5noteb', note(['パンが', 'ありません。'], '#2C4E86', '#F4F8FA'), [46, 33]);
 add('xn5notec', note(['いつも、', 'おいしいです。'], '#7A4FA0', '#F3ECFA').replaceAll('font-size="12.5"', 'font-size="11"'), [46, 33]);
 add('xn5slip', b(-9, -6, 18, 12, '#FFFDF2', 1, 1.6) + L('M-5-2h10M-5 2h7', 1.2, '#C4581E'), [10, 7], [0, 5, 100, 0]);
+add('xn5slipb', b(-9, -6, 18, 12, '#EEF5FB', 1, 1.6) + L('M-5-2h10M-5 2h7', 1.2, '#2F5FA8'), [10, 7], [0, 5, 100, 0]);
+add('xn5notepad', b(-10, -15, 20, 26, '#3F5F8C', 2, 2) + b(-8, -12, 16, 21, '#FFFDF2', 1, 1.4) + L('M-5-7h10M-5-3h10M-5 1h6', 1.2, '#55504C') + L('M-6-17v4M-2-17v4M2-17v4M6-17v4', 1.6), [11, 18], [0, 8, 100, 0]);
 add('xn5slipc', b(-9, -6, 18, 12, '#EADDF6', 1, 1.6) + L('M-5-2h10M-5 2h7', 1.2, '#7A4FA0'), [10, 7], [0, 5, 100, 0]);
 // Aoi's notes, in thin violet letters. The long one is for both of them.
 const violet = (lines, size = 11, w = 88, h = 62) => b(-w / 2, -h / 2 + 1, w, h, '#F3ECFA', 2, 2.4) + lines.map((s, i) => say(0, (i - (lines.length - 1) / 2) * (size + 7) + size * .4 + 1, size, s, '#7A4FA0')).join('');
@@ -98,11 +100,16 @@ SET_PLACES.xn5under = () => under();
 const gen = o(0, 2, 12, 13, '#F4CBA6', 1.8) + p('M-10 6q-1 18 10 20q11-2 10-20q-4 4-10 3q-6 1-10-3z', '#F4F1EC', 1.8) + L('M-7 0q2-3 4 0M3 0q2-3 4 0', 1.6) + L('M-3 9q3 2.500 6 0', 1.4) + o(-12, 3, 2.4, 3.4, '#F4CBA6', 1.4) + o(12, 3, 2.4, 3.4, '#F4CBA6', 1.4);
 const frame = `<g>${b(-23, -25, 46, 54, '#8A5A3A', 2, 2.4) + b(-18, -20, 36, 44, '#DCE8E4', 1, 1.6)}<clipPath id="xn5gen"><rect x="-17" y="-19" width="34" height="42"/></clipPath><g clip-path="url(#xn5gen)">${p('M-20 30q2-14 20-14t20 14z', '#8C9460', 1.8) + gen}</g></g>`;
 add('xn5photogen', frame, [24, 30]);
-const living = () => all('#F6E6C8') + many(12, i => flat(-50 + i * 38, -260, 2, 412, '#EEDBB6')) + flat(-60, 140, 460, 12, '#E2C79A') + L('M-60 140H400', 1.6)
+// The clock tells the right time: morning, just before three, three, evening and night.
+const clock5 = (h, m) => { const at5 = (turn, r) => `${(236 + r * Math.sin(turn * 6.2832)).toFixed(1)} ${(42 - r * Math.cos(turn * 6.2832)).toFixed(1)}`; return o(236, 42, 17, 17, '#FFFDF5', 2.6) + L(`M236 42L${at5(m / 60, 12)}M236 42L${at5((h % 12 + m / 60) / 12, 8)}`, 2.2) + o(236, 42, 1.6, 1.6); };
+const living = (h, m) => all('#F6E6C8') + many(12, i => flat(-50 + i * 38, -260, 2, 412, '#EEDBB6')) + flat(-60, 140, 460, 12, '#E2C79A') + L('M-60 140H400', 1.6)
   + b(14, 22, 66, 62, '#FFFDF5', 2, 2.6) + flat(18, 26, 58, 54, '#BFE3F2') + p('M18 70q14-12 28-5t30-4v19h-58z', '#9CCB8A', 0) + L('M47 22v62M14 53h66', 2.2) + L('M10 86h74', 3.4)
-  + at(170, 46, 1, frame) + o(236, 42, 17, 17, '#FFFDF5', 2.6) + L('M236 42V30M236 42h8', 2.2) + o(236, 42, 1.6, 1.6)
+  + at(170, 46, 1, frame) + clock5(h, m)
   + b(272, 74, 90, 78, WOOD, 3, 2.8) + b(278, 80, 78, 30, '#FFF6E2', 2, 2) + b(278, 114, 37, 32, '#E8BC84', 2, 1.8) + b(319, 114, 37, 32, '#E8BC84', 2, 1.8) + o(310, 130, 2, 2, '#FFE39A', 1.2) + o(324, 130, 2, 2, '#FFE39A', 1.2);
-SET_PLACES.xn5living = wide => wide ? living() + floor('#D9B383') + L('M-60 170H400M-60 190H400M30 152v18M150 152v18M260 152v18M90 170v20M210 170v20M320 170v20', 1, '#B98E5E') : near(living());
+const livingAt = (h, m) => wide => wide ? living(h, m) + floor('#D9B383') + L('M-60 170H400M-60 190H400M30 152v18M150 152v18M260 152v18M90 170v20M210 170v20M320 170v20', 1, '#B98E5E') : near(living(h, m));
+Object.assign(SET_PLACES, { xn5living: livingAt(15, 0), xn5livingam: livingAt(9, 10), xn5livingpre: livingAt(14, 52), xn5livingtwo: livingAt(14, 58), xn5livingeve: livingAt(18, 20), xn5livingnight: livingAt(20, 45) });
+// Koko's chest or back, filling the picture.
+SET_PLACES.xn5kokoskin = () => all('#FFF4DC') + L('M-60 22H400M-60 182H400', 1.6, '#D8C8A2') + many(2, i => o(16 + i * 308, 22, 4, 4, '#E4D6B4', 1.6) + o(16 + i * 308, 182, 4, 4, '#E4D6B4', 1.6));
 // Koko's box: shut, and open. The open one is drawn in front of whoever is inside.
 add('xn5parcel', b(-38, -50, 76, 50, '#D9A868', 2, 2.6) + flat(-7, -49, 14, 48, '#EFD3A0') + L('M-38-36h76', 1.4, '#A97A42') + b(14, -30, 18, 13, '#FFFDF5', 1, 1.4) + L('M17-26h12M17-22h8', 1, '#7A6A5A'), [40, 52], [0, -25, 90, 0]);
 add('xn5openbox', p('M-38-42l-16 12 4 5 14-9zM38-42l16 12-4 5-14-9z', '#C89452', 2.2) + b(-38, -42, 76, 42, '#D9A868', 2, 2.6) + b(14, -28, 18, 13, '#FFFDF5', 1, 1.4) + L('M17-24h12M17-20h8', 1, '#7A6A5A'), [55, 44]);
@@ -126,7 +133,50 @@ add('xn5heartopen', heart('#FFD98A', `<g class="f-steam">${L('M-78-40l-14-8M78-4
 // A tall mirror on a stand. What's in it is drawn by the scene, in front.
 add('xn5mirror', b(-36, -112, 72, 108, '#A56F4B', 6, 2.8) + b(-30, -106, 60, 96, '#D6EAF0', 4, 1.8) + L('M-22-84l18-18M-22-70l30-30', 1.6, '#FFFFFF') + L('M-30-4l-8 6M30-4l8 6', 4), [40, 114]);
 // Koko, as the mirror shows it: a leaf, a round face behind glass, and a heart.
-const twin = (mouth) => p('M-7-46q-3 20 0 40M7-46q3 20 0 40', 'none', 5, '#C9D2D6') + p('M-9-44q9-4 18 0q5 9 4 18q-13 6-26 0q-1-9 4-18z', '#FFF4DC', 2) + at(0, -30, .55, p('M0 5q-7-4.500-7-9a3.500 3.500 0 0 1 7-1.500a3.500 3.500 0 0 1 7 1.500q0 4.500-7 9z', '#F0827A', 1.6)) + p('M-12-4h10v4h-10zM2-4h10v4h-10z', '#7CC6A4', 1.8) + L('M0-76v-5', 1.8) + p('M0-80q-6 0-7-5q5-2 7 5zM0-80q5 0 7-5q-5-2-7 5z', '#7CC6A4', 1.6) + b(-15, -76, 30, 27, '#FFF4DC', 9, 2.2) + b(-12, -72, 24, 19, '#FFFFFF', 7, 1.6) + mouth;
-add('xn5mirrorkoko', SET_PROPS.xn5mirror + at(0, -18, .86, twin(o(-5, -65, 2.6, 3, '#FFF', 1.4) + o(5, -65, 2.6, 3, '#FFF', 1.4) + o(-5, -65, .9, .9) + o(5, -65, .9, .9) + o(0, -58, 2, 2.6, '#8C2F3C', 1.2))), [40, 114]);
-add('xn5mirrorwave', SET_PROPS.xn5mirror + at(0, -18, .86, p('M-10-40L-20-54', 'none', 5) + p('M-10-40L-20-54', 'none', 3, '#C9D2D6') + twin(L('M-7-64q2-3 4 0M3-64q2-3 4 0', 1.6) + L('M-3-58q3 3 6 0', 1.5))), [40, 114]);
+const limb = d => L(d, 7) + L(d, 3.6, '#C9D2D6'), glove5 = (x, y) => o(x, y, 3.6, 3.6, '#7CC6A4', 1.8), eyes5 = (d, w = 1.6, c = K) => L(d, w, c);
+const twin = (face, l = [-15, -20], r = [15, -20], more = '', lean = 0) => limb('M-5-22L-6-6M5-22L6-6') + p('M-12-5h10v5h-10zM2-5h10v5h-10z', '#7CC6A4', 1.8) + at(0, -22, 1, at(0, 22, 1, limb(`M-9-42Q-16-32 ${l[0]} ${l[1]}M9-42Q16-32 ${r[0]} ${r[1]}`) + p('M-9-46q9-3 18 0q3 14 0 24q-9 4-18 0q-3-10 0-24z', '#FFF4DC', 2.2) + at(0, -33, .6, p('M0 5q-7-4.500-7-9a3.500 3.500 0 0 1 7-1.500a3.500 3.500 0 0 1 7 1.500q0 4.500-7 9z', '#F0506E', 0)) + glove5(...l) + glove5(...r)
+  + L('M0-76v-6', 1.8) + p('M0-81q-6 0-7-5q5-2 7 5zM0-81q5 0 7-5q-5-2-7 5z', '#7CC6A4', 1.6) + b(-18, -70, 4, 12, '#4F8F7C', 1, 1.6) + b(14, -70, 4, 12, '#4F8F7C', 1, 1.6) + b(-15, -77, 30, 29, '#FFF4DC', 9, 2.4) + b(-11.5, -73, 23, 20, '#FFFFFF', 7, 1.8) + face + more), lean);
+const shutEyes = L('M-7-64q2-3 4 0M3-64q2-3 4 0', 1.6), openEyes = o(-5, -64, 1.3, 1.8) + o(5, -64, 1.3, 1.8), smile5 = L('M-3-59q3 3 6 0', 1.5), love5 = x => at(x, -64, .5, p('M0 5q-7-4.500-7-9a3.500 3.500 0 0 1 7-1.500a3.500 3.500 0 0 1 7 1.500q0 4.500-7 9z', '#F0506E', 0));
+for (const [name, art] of Object.entries({
+  koko: twin(o(-5, -65, 2.8, 3.2, '#FFF', 1.4) + o(5, -65, 2.8, 3.2, '#FFF', 1.4) + o(-5, -65, .9, .9) + o(5, -65, .9, .9) + o(0, -58, 1.8, 2.4)), wave: twin(shutEyes + smile5, [-21, -56]), plain: twin(openEyes + L('M-2-58h4', 1.5)),
+  book: twin(shutEyes + smile5, [-21, -52], undefined, b(-29, -64, 13, 17, '#5B8FC9', 1, 1.8) + glove5(-21, -50)), love: twin(love5(-5) + love5(5) + smile5), sad: twin(openEyes + L('M-3-57q3-3 6 0M-8-69l4-1M8-69l-4-1', 1.4)), bow: twin(shutEyes + smile5, undefined, undefined, '', -34),
+})) add('xn5mirror' + name, SET_PROPS.xn5mirror + at(0, -18, .86, art), [40, 114]);
+// The label on Koko's back from a few steps away, and the soft light from its heart.
+add('xn5tag', b(-9, -5.5, 18, 11, '#FFFDF5', 1, 1.6) + say(0, 2.8, 6, 'よね へ', '#4B5A3A'), [10, 7]);
+add('xn5heartglow', `<g class="f-steam"><circle r="44" fill="#FFE08A" opacity=".22"/><circle r="26" fill="#FFE9A8" opacity=".35"/></g>` + at(0, 2, .9, p('M0 7q-9-6-9-12a4.500 4.500 0 0 1 9-2a4.500 4.500 0 0 1 9 2q0 6-9 12z', '#FFF3B8', 1.4, '#F0B53C')), [45, 45]);
 add('xn5heartlights', heart('#F0708A', o(0, -26, 7, 7, '#5A2436', 1.6) + p('M-4-22h8l4 20h-16z', '#5A2436', 1.6) + o(-20, 10, 6, 6, '#FFE58A', 2) + o(0, 14, 6, 6, '#8C3A52', 2) + o(20, 10, 6, 6, '#8C3A52', 2)), [64, 62]);
+
+// ---------- The Bento on My Desk ----------
+// An office in what used to be a primary school: the blackboard, the wooden wall and the big windows have stayed.
+const office5 = () => all('#F3EBD3') + flat(-60, 104, 460, 48, '#C99A62') + many(23, i => L(`M${-50 + i * 20} 104v48`, 1, '#A97B48')) + L('M-60 104H400', 2.4)
+  + many(2, i => b(-40 + i * 54, 14, 50, 82, '#FFFDF5', 1, 2.4) + flat(-36 + i * 54, 18, 42, 74, '#C4E4F0') + L(`M${-15 + i * 54} 14v82M${-40 + i * 54} 52h50`, 2)) + b(86, 16, 176, 78, '#A9743F', 2, 2.8) + b(92, 22, 164, 64, '#3F6B57', 1, 1.6) + flat(86, 88, 176, 6, '#8A5A30') + L('M86 88h176', 1.6)
+  + say(174, 42, 10, 'きょうの よてい', '#F4F4E8') + say(150, 60, 9, '1:00 かいぎ', '#F4F4E8') + say(154, 76, 9, '3:00 でんわ', '#F7D98A') + b(206, 84, 14, 5, '#FFFDF5', 1, 1.2) + b(224, 84, 10, 4, '#F0A0A8', 1, 1.2) + o(296, 36, 16, 16, '#FFFDF5', 2.6) + L('M296 36V25M296 36h8', 2.2);
+SET_PLACES.xn5office = wide => wide ? office5() + floor('#D7AC74') + L('M-60 166H400M-60 182H400M10 152v14M90 152v14M170 152v14M250 152v14M50 166v16M130 166v16M210 166v16M290 166v16M10 182v40M90 182v40M170 182v40M250 182v40', 1, '#B3854E') : near(office5());
+// The old school stairs, seen from below, and the room where the lunchboxes sleep.
+const stairs5 = () => all('#F3EBD3') + flat(-60, 70, 460, 90, '#C99A62') + L('M-60 70H400', 2.2) + b(216, 8, 84, 54, '#FFFDF5', 1, 2.4) + flat(220, 12, 76, 46, '#C4E4F0') + L('M258 8v54', 2) + many(5, i => b(-70, 88 + i * 24, 480, 26, ['#D9B07A', '#DDB683', '#E1BC8B', '#E5C294', '#E9C89C'][i], 0, 2) + L(`M-60 ${93 + i * 24}H400`, 1, '#B3854E'));
+SET_PLACES.xn5stairs = wide => wide ? stairs5() : near(stairs5());
+const store5 = () => all('#D9CBB0') + many(3, r => b(-20, 30 + r * 42, 380, 8, WOOD, 1, 2.2) + many(11, i => at(6 + i * 33, 30 + r * 42, .58, b(-22, -20, 44, 20, ['#F4C24D', '#7FA6CC', '#F2A0B4', '#8CBF8A', '#E8846A', '#B79AD0'][(i * 5 + r * 2) % 6], 5, 2.6) + b(-10, -15, 20, 9, '#FFFDF5', 1, 1.6)))) + L('M-16 20v132M356 20v132', 5);
+SET_PLACES.xn5store = wide => wide ? store5() + floor('#B99A72') : near(store5());
+// A desk from the front, with room for somebody behind it, and a laptop seen from behind.
+add('xn5desk', b(-48, -42, 96, 7, WOOD, 1, 2.6) + b(-44, -35, 88, 22, '#E8BC84', 0, 2.2) + L('M-40-13V0M40-13V0', 5) + L('M-40-13V0M40-13V0', 2, '#8C9AA4'), [50, 44]);
+add('xn5laptop', b(-17, -22, 34, 22, '#A7B2BC', 2, 2.2) + o(0, -11, 2.6, 2.6, '#FFFDF5', 1) + b(-20, -3, 40, 4, '#8C98A4', 1, 1.8), [20, 24]);
+// Children's lunchboxes, each with a name in a child's big letters. Shut, and in the hand.
+const lunch = (word, c, mark) => b(-25, -22, 50, 22, c, 7, 2.4) + L('M-25-13h50', 1.8) + b(-15, -20, 30, 14, '#FFFDF5', 2, 1.6) + say(0, -9.5, word.length > 3 ? 7 : 8.6, word) + (mark || '');
+for (const [name, word, c] of [['kuroda', 'くろだ', '#F7D257'], ['goro', 'ごろう', '#7FB2E0'], ['sakura', 'さくら', '#F5AEC0'], ['aoki', 'あおき', '#8CC78A']]) add('xn5b' + name, lunch(word, c), [26, 23], [0, -11, 80, 0]);
+add('xn5bbig', b(-34, -20, 68, 20, '#9C5A3C', 4, 2.4) + L('M-34-11h68', 1.8) + p('M-8-20q8-10 16 0z', '#F4EBDD', 1.8), [35, 26], [0, -10, 80, 0]);
+// Open lunches, seen from above: rolled egg and a little sausage, plain rice with a pickled plum, one with nothing in it, and Aoki's own.
+const tray5 = (c, more) => b(-62, -36, 124, 72, c, 14, 3) + b(-55, -29, 110, 58, '#FFFDF5', 9, 2) + L('M4-29v58', 1.8) + more, rice5 = p('M-50-20q0-5 5-5h42v49h-42q-5 0-5-5z', '#FFFFFF', 1.4) + many(14, i => L(`M${-44 + (i * 17) % 38} ${-18 + (i * 11) % 38}l3 1`, 1.2, '#D9D9D2'));
+const egg5 = (x, y) => b(x, y, 20, 14, '#FFD65C', 4, 2) + L(`M${x + 5} ${y + 7}q5-6 9 0q-2 5-6 2`, 1.4, '#E0A52E'), saus = (x, y) => p(`M${x} ${y}q-7 2-7 9l3 7l3-4l3 5l3-5l3 4l3-7q0-7-11-9z`, '#E8735A', 1.8) + o(x - 2, y + 7, 1, 1) + o(x + 4, y + 7, 1, 1), green5 = (x, y) => o(x, y, 8, 7, '#6DAA5A', 1.8) + o(x - 4, y - 3, 3, 3, '#86C072', 0);
+add('xn5lunchegg', tray5('#F7D257', rice5 + egg5(9, -24) + egg5(31, -24) + egg5(9, -7) + saus(42, -5) + green5(18, 18) + green5(36, 20)), [64, 38]);
+add('xn5lunchplum', tray5('#7FB2E0', rice5 + o(-24, 0, 7, 7, '#C8394A', 2) + egg5(9, -24) + p('M34-24l12 20h-20z', '#FFFFFF', 1.8) + b(29, -11, 10, 8, '#2F3A34', 1, 1.2) + green5(16, 8) + saus(40, 4)), [64, 38]);
+add('xn5lunchempty', b(-62, -36, 124, 72, '#F5AEC0', 14, 3) + b(-55, -29, 110, 58, '#FFFDF5', 9, 2) + L('M4-29v58', 1.8), [64, 38]);
+add('xn5lunchaoki', tray5('#8CC78A', rice5 + p('M9-22q10-6 18 0q8 4 18-2l2 16q-16 7-38 0z', '#E8B53C', 2) + o(18, -16, 3, 2, '#5A3A22', 0) + o(34, -12, 4, 2.4, '#5A3A22', 0) + p('M12 8l30-2l-4 14l-24 2z', '#4A332A', 2) + green5(44, 20)), [64, 38]);
+// What the notes say, in pencil, in a round and careful hand.
+const pencil5 = (lines, size = 12) => b(-62, -32, 124, 66, '#FFFDF2', 2, 2.4) + many(3, i => L(`M-54 ${-10 + i * 18}h108`, .8, '#C8D4DC')) + lines.map((t, i) => say(0, -14 + i * 18 + (lines.length < 3 ? 9 : 0), size, t, '#55504C')).join('');
+add('xn5bnote', pencil5(['ひとりで', 'たべないで ください。']), [64, 35]);
+add('xn5bnotemake', pencil5(['きょうは、', 'つくって ください。']), [64, 35]);
+add('xn5bnotelast', pencil5(['はなえさんへ', 'ひとりで', 'たべないで ください。'], 11), [64, 35]);
+add('xn5bslip', b(-10, -7, 20, 14, '#FFFDF2', 1, 1.6) + L('M-6-3h12M-6 2h9', 1.2, '#55504C'), [11, 8], [0, 5, 100, 0]);
+// A yellow rubber glove on a blue sleeve: somebody who cleans.
+add('xn5glove', p('M-70-12h44v24h-44z', '#6C9BD2', 2.4) + b(-30, -15, 12, 30, '#F2C230', 3, 2.2) + p('M-19-12q14-4 26-3q20 0 22 5q1 4-8 4q10 1 9 6q-2 4-12 3q4 4-2 6q-14 4-35 0z', '#FFD94A', 2.4), [72, 18]);
+add('xn5bucket', p('M-15-26h30l-4 26h-22z', '#7FA6CC', 2.4) + o(0, -26, 15, 3.6, '#DCEFF8', 2) + L('M-15-26q15-22 30 0', 2), [17, 40], [0, -38, 80, 0]);

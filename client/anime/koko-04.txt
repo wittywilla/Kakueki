@@ -18,10 +18,11 @@
 @ word しずか | quiet
 @ word いっぱい | full, lots
 % 紙[かみ] | A Piece of Paper
-[xn5living wide] Evening. Koko sits by the open box. Daichi has found a piece of paper at the bottom of it. Gran comes closer.
+[xn5livingeve wide] Evening. Koko stands by the open box. Daichi has found a piece of paper at the bottom of it. Gran looks over.
+* noise home
 * light evening
 + xn5openbox 284 190 90
-daichi 226 puzzled feet=slippers hold=paper,l
+daichi 226 puzzled feet=slippers out,down hold=xn5slip,l,110
 mame 150 plain
 yone 60 plain feet=slippers
 * sound paper
@@ -35,9 +36,9 @@ yone puzzled
 だいち> 「 もの ： ロボット 」 。 | "Item: robot." | off
 * mark slip
 だいち> 「 名前[なまえ] ： … 」 。 | "Name:..." | off
-[xn5living mid] Daichi holds the piece of paper out to Gran.
+[xn5livingeve mid] Daichi holds the piece of paper out to Gran.
 * light evening
-daichi 250 puzzled hold=paper,l
+daichi 250 puzzled out,down hold=xn5slip,l,110
 yone 90 shock
 ?> だいち | 名前[なまえ] は 、 だれ の 名前[なまえ] です か 。 | The name here... whose is it? | おばあちゃん
 - right | げん さん の 名前[なまえ] です 。 | It's Gen's name.
@@ -57,7 +58,7 @@ yone happy
 おばあちゃん> … わたし の 箱[はこ] です 。 | ...It's my box.
 * titles
 % 鍵[かぎ] | The Key
-[xn5living mid] Koko stands up straight, and points at the pink heart on its chest.
+[xn5livingeve mid] Koko stands up straight, and points at the pink heart on its chest.
 * light evening
 yone 90 plain
 mame 240 proud belly,down
@@ -67,24 +68,28 @@ yone puzzled
 ココ> これ は … わたし です 。 | This is... me.
 * camera in to=mame zoom=1.8 in=1
 * wait .8
-[tabletop close] The heart, very close up. In the middle of it there's a tiny keyhole.
+[xn5kokoskin close] The heart, very close up. In the middle of it there's a tiny keyhole.
 + xn5heart 170 100 130
 * sound heartbeat
 * wait 1.4
-[xn5living wide] Gran gets up so fast that she bumps into the table. She comes back with a small key in one hand.
+[xn5livingeve wide] Gran gets up so fast that she bumps into the table. She comes back with a small key in one hand.
+* light evening
 + lowtable 110 178 90
 yone 60 shock feet=slippers
 * sound thump
 yone plain
-yone 196 plain hold=xn5key,l by=walk in=1.4
+yone 186 plain hold,down hold=xn5key,l,100 by=walk in=1.4
 daichi 300 shock feet=slippers
-mame 250 plain
+mame 244 plain
 だいち> おばあちゃん 、 それ … ！ | Gran, is that...!
 おばあちゃん> はい 。 鍵[かぎ] です 。 | Yes. It's the key.
 だいち> だれ の 鍵[かぎ] です か 。 | Whose key?
 おばあちゃん> げん さん の 鍵[かぎ] です 。 | Gen's key.
-[xn5living mid] Koko looks up at Gran. The key is in Gran's hand.
-yone 96 plain hold=xn5key,r
+だいち> コップ の 鍵[かぎ] です か ！ | The key from the cup!
+おばあちゃん> はい 。 あれ です 。 | Yes. That one.
+[xn5livingeve mid] Koko looks up at Gran. The key is in Gran's hand.
+* light evening
+yone 96 plain down,hold hold=xn5key,r,110
 mame 236 plain
 ?> ココ | 鍵[かぎ] は 、 どれ です か 。 | Which one is the key? | おばあちゃん
 - right | これ です 。 | This one, here.
@@ -98,8 +103,9 @@ mame 250 puzzled
 おばあちゃん> わたし です 。 | That's me.
 &= good | しずか に | Quietly | You had the right name, and the right key. の joins two things: げんさんの名前 is "Gen's name".
 ^ 「 の 」 の 前[まえ] は 、 だれ の 物[もの] か です 。 「 げん さん の 名前[なまえ] 」 、 「 わたし の 鍵[かぎ] 」 。
-[xn5living mid] Gran holds the key, and her hand shakes. Koko puts its own hand out to her.
-yone 100 sad hold=xn5key,r
+[xn5livingeve mid] Gran holds the key, and her hand shakes. Koko puts its own hand out to her.
+* light evening
+yone 100 sad down,hold hold=xn5key,r,110
 mame 236 plain out,down
 * wait 1
 ココ> おばあちゃん 。 どうぞ 。 | Gran. Go ahead.
@@ -107,14 +113,15 @@ yone happy
 おばあちゃん> … はい 。 | ...Okay.
 &= oops | 鍵[かぎ] が いっぱい | So Many Keys | これ is the one in my own hand. あれ is far from us both. So Koko went to look for it, all over the house.
 ^ 鍵[かぎ] は 、 おばあちゃん の 手[て] に あります 。 だから 、 「 これ です 」 。
-[xn5living wide] Koko has come back with a whole box full of things: an alarm clock, an umbrella, a spoon and a shoe. Gran still has the key in her hand.
-+ xn5openbox 236 190 100
-+ alarm 218 140 40
-+ umbrella 250 128 46
-+ spoon 262 142 50
-+ n2shoe 232 146 40
-yone 80 puzzled feet=slippers hold=xn5key,r
-daichi 20 sweat feet=slippers
+[xn5livingeve wide] Koko has come back with a whole box full of things: an alarm clock, an umbrella, a spoon and a shoe. Gran still has the key in her hand.
+* light evening
++ alarm 216 150 46
++ umbrella 250 132 50
++ spoon 268 144 60
++ n2shoe 238 152 46
++ xn5openbox 240 190 100
+yone 108 puzzled feet=slippers down,hold hold=xn5key,r,100
+daichi 34 sweat feet=slippers
 mame 166 proud down,up face=1
 ココ> 鍵[かぎ] です か 。 これ です か 。 | Is it the key? Is it this?
 * wait .8
@@ -123,7 +130,7 @@ mame shock
 ココ> あ 。 | Oh.
 &= always
 % げん さん の 「 あれ 」 | What Gen Meant
-[tabletop close cut=fade] The heart, close up. The key turns in the lock, and light comes out.
+[xn5kokoskin close cut=fade] The heart, close up. The key turns in the lock, and light comes out.
 * noise none
 + xn5heart 170 100 130 id=h
 + xn5key 170 84 130 id=k
@@ -136,11 +143,11 @@ mame shock
 + xn5heartopen 170 100 110
 * sound music-box
 * wait 2
-[xn5living wide time=night] The room is dark, and the light from Koko's heart is on Gran's face. Koko stands very still, with its eyes shut.
+[xn5livingnight wide time=night] The room is dark, and the light from Koko's heart is on Gran's face. Koko stands very still, with its eyes shut.
 yone 90 plain feet=slippers
 daichi 290 plain feet=slippers
 mame 180 sleepy
-+ xn5glow 180 176 90
++ xn5heartglow 180 158 70
 * wait 1
 げん> … よね 。 | ...Yone. | off
 yone shock
@@ -149,13 +156,14 @@ yone shock
 * wait .6
 げん> よね 。 あれ … 。 あれ です 。 | Yone. That... You know. That. | off
 * wait 1
-[xn5living mid time=night] Gran laughs, with tears in her eyes.
+[xn5livingnight mid time=night] Gran has tears in her eyes.
 yone 170 cry
 おばあちゃん> げん さん … 「 あれ 」 は 、 何[なん] です か 。 | Gen... what's "that"?
 * wait 1.5
-[xn5living mid time=night] The photo on the wall is between them. Koko's eyes are still shut.
+[xn5livingnight mid time=night] The photo on the wall is between them. Koko's eyes are still shut.
 yone 90 sad
 mame 250 sleepy
++ xn5heartglow 250 158 90
 げん> … ありがとう 。 | ...Thank you. | off
 * mark thanks
 * wait 1.5
@@ -166,6 +174,11 @@ mame 250 sleepy
 yone cry
 おばあちゃん> … はい 。 げん さん 。 | ...Yes. Gen.
 * wait 1.4
+mame plain
+ココ> … おばあちゃん ？ | ...Gran?
+yone happy
+おばあちゃん> はい 。 よね です 。 | Yes. I'm Yone.
+* wait 1
 [xn5living wide cut=fade] The next day, three o'clock. There are two teacups on the table, a red one and a blue one. Gran looks at the photo on the wall.
 * noise birds
 * clock 15:00
@@ -182,17 +195,24 @@ daichi puzzled
 だいち> お茶[ちゃ] です か 。 | The tea?
 yone laugh
 おばあちゃん> いいえ 。 「 ありがとう 」 です 。 | No. I mean "thank you".
+mame puzzled
+ココ> 「 あれ 」 は 、 「 ありがとう 」 です か 。 | So "that" is "thank you"?
+yone happy
+おばあちゃん> はい 。 げん さん の 「 あれ 」 は 、 それ です 。 | Yes. That's what Gen's "that" was.
+mame love
 * wait 1.2
 [xn5living wide] Koko runs around the room, and bows to everybody and everything.
 * clock none
 + lowtable 120 176 90
++ xn5redcup 92 158 80
++ xn5bluecup 148 158 80
 yone 40 happy feet=slippers
 daichi 292 happy feet=slippers
 mame 222 happy
 ココ> だいち さん 、 ありがとう ！ | Thank you, Daichi!
 mame happy pose=bow
 * wait .5
-mame 170 happy pose=none by=run
+mame 196 happy pose=none by=run
 ココ> げん さん 、 ありがとう ！ | Thank you, Gen!
 mame 236 happy by=run up,up
 ココ> 時計[とけい] さん 、 ありがとう ！ | Thank you, Mr. Clock!
@@ -206,7 +226,7 @@ mame 170 puzzled belly,down
 * sound wood-tap
 ココ> 一[いち] … 。 | One...
 * wait .8
-[tabletop close] The heart, very close up. Under the keyhole there are three small lights. One is on. Two are dark.
+[xn5kokoskin close] The heart, very close up. Under the keyhole there are three small lights. One is on. Two are dark.
 + xn5heartlights 170 100 130
 * sound ding
 * wait 1

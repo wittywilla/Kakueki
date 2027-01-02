@@ -53,7 +53,7 @@ mei shock
 なつみ> あ ！ | Oh!
 [xn5dining mid] Natsumi goes closer to the door in the middle. Tsutomu takes out a small notebook, like a guard with a report to write.
 mei 112 plain wear=apron
-clerk 246 plain wear=uniform hold=memo,l
+clerk 246 plain wear=uniform hold,down hold=xn5notepad,l,110
 なつみ> だれ です か 。 お化[ば]け です か 。 | Who is it? Are you a ghost?
 * wait 1
 つとむ> お名前[なまえ] は ？ | May I have your name?

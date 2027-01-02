@@ -106,7 +106,7 @@ clerk puzzled face=1
 * clock 19:00
 + xn5table 170 196 100
 + xn5plate 150 125 100
-mei 250 plain wear=apron feet=slippers hold=memo,r
+mei 250 plain wear=apron feet=slippers down,hold hold=xn5slipb,r,130
 なつみ> 「 パン が ありません 。 」 | "There's no bread."
 mei love
 * react mei hop
