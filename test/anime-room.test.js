@@ -28,3 +28,7 @@ test('a clock stays where it is for as long as it can', () => { const head = (l,
 test('the player uses these rules, and the buttons are off the picture', () => {
   const js = read('anime.js'), css = read('anime.css'); for (const k of ['headsIn(stage.scene)', 'aim(t, from, figs)', 'labelSpot(', 'comingUp(live()', 'spot(sizes, heads, wantNote']) assert.ok(js.includes(k), k); assert.match(js, /fill\(sub, skip\)/); assert.doesNotMatch(css, /\.tvskip\{position:absolute/); assert.match(css, /\.reading \.tvfig\{visibility:hidden\}/);
 });
+test('the player imports every drawing helper it calls', async () => { // one that's missing only shows when an episode reaches it, such as the credits at the end
+  const js = read('anime.js'), code = js.replace(/^import .*$/gm, '').replace(/\/\/ .*$/gm, ''), imported = new Set([...js.matchAll(/import \{([^}]*)\}/g)].flatMap(m => m[1].split(',').map(x => x.trim().split(' as ').pop())));
+  for (const f of ['manga-art', 'anime-room', 'anime-art', 'anime-sound', 'anime-steps']) for (const name of Object.keys(await import(`../client/${f}.js`))) if (new RegExp(`(?<![.\\w'-])${name}\\(`).test(code) && !new RegExp(`(const|let|function|,) ${name}\\b`).test(code)) assert.ok(imported.has(name), `${name} from ${f}.js`);
+});

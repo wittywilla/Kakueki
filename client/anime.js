@@ -9,7 +9,7 @@ import { parseStories, litTogether, endingOf, deciderOf } from './story-text.js'
 import { ANIME } from './anime-list.js';
 import { MANGA_WORDS } from './manga-words.js';
 import { spoken as extra } from './talks.js';
-import { placed } from './manga-art.js'; import { headsIn, aim, labelSpot, spot, comingUp, covers, NOTE, SFX, wantNote, wantSfx } from './anime-room.js';
+import { placed, headOf } from './manga-art.js'; import { headsIn, aim, labelSpot, spot, comingUp, covers, NOTE, SFX, wantNote, wantSfx } from './anime-room.js';
 import { cel, thing, place, wallOf, PATTERNS } from './anime-art.js';
 import { pace as own } from './art.js';
 import { sfx, ambience, prepare, stopSounds } from './sound.js'; import { noiseAt, footstep, rolls, reaction, rustle, covered, LEVELS } from './anime-sound.js'; import { firstQuestion } from './anime-steps.js';
