@@ -399,4 +399,28 @@ boss 280 happy pose=walk face=-1; ken 190 laugh pose=walk face=-1; haru 90 happy
 ? ロボット は なぜ 「 空気[くうき] が 読[よ]めない=読む 」 と 言[い]えます=言う か 。 | みんな が 黙[だま]って いた=いる こと を 口[くち] に した=する から 。 | 分析[ぶんせき] を 間違[まちが]えた=間違える から 。 | だれ と も 話[はな]さなかった=話す から 。
 ? 結果[けっか] 、 どう なりました=なる か 。 | 全員[ぜんいん] が 定時[ていじ] に 帰[かえ]った=帰る 。 | ロボット が 首[くび] に なった=なる 。 | 部長[ぶちょう] が 一人[ひとり] で 残[のこ]った=残る 。
 ~ 空気を読む is to sense what everyone feels without being told. Adding さ to 帰りたい makes a noun: 帰りたさ, how much you want to go home.
+
+# m-n2-kouritsu | N2 | 効率化[こうりつか] | Improving efficiency
+[office wide] Penda, a penguin in a tie, sits behind a stack of paper. Ponkotsu the robot rolls up.
+ponkotsu R happy; penda L tired
+ポンコツ3号> ピッ 。 係長[かかりちょう] の 仕事[しごと] を 、 半分[はんぶん] に 減[へ]らす 方法[ほうほう] が あります=ある 。|Beep. There's a way to cut your work in half, Chief.
+ペン田> ほう 。 聞[き]こう=聞く じゃない か 。|Oh? Let's hear it.
+[office mid] The robot prints a long strip of paper. Penda reads it, and holds it up to the light.
+ponkotsu R proud; penda L puzzled hold=paper,l
+ポンコツ3号> まず 、 現状[げんじょう] を 調[しら]べる 書類[しょるい] を 、 二十枚[にじゅうまい] 書[か]いて=書く ください 。|First, please fill in twenty forms about how you work now.
+ペン田> … 増[ふ]えて=増える いる が 。|...That's more work.
+[office wide] The stack is now twice as tall. Penda is writing furiously.
+ponkotsu R happy; penda L sweat; + papers 50 176 150
+ポンコツ3号> 次[つぎ] に 、 その 書類[しょるい] を 減[へ]らす ため の 会議[かいぎ] を 開[ひら]きます=開く 。|Next, we'll hold a meeting on reducing those forms.
+ペン田> だれ が 出[で]る ん だ 。|And who's going to be at it?
+[flash close] The robot's screen shows one word.
+ponkotsu C! love lcd=係長
+ポンコツ3号> 係長[かかりちょう] です 。|You are, Chief.
+[office wide] Late at night. The stack is gone. Penda drinks tea, and the robot is asleep, switched off at the wall.
+penda R proud hold=teabowl,r; ponkotsu L sleepy
+box> その 夜[よる] 。|That night.
+ペン田> 電気[でんき] を 一[ひと]つ 消[け]したら=消す 、 仕事[しごと] が 半分[はんぶん] に なった=なる 。|I turned off one machine, and my work was cut in half.
+? 仕事[しごと] が 増[ふ]えた=増える の は 、 なぜ です か 。 | 減[へ]らす ため の 書類[しょるい] と 会議[かいぎ] が 必要[ひつよう] に なった=なる から です 。 | 社員[しゃいん] が 半分[はんぶん] に 減[へ]った=減る から です 。 | ロボット が 故障[こしょう] した=する から です 。
+? ペン田[だ] は 、 最後[さいご] に 何[なに] を しました=する か 。 | ロボット の 電源[でんげん] を 切[き]りました=切る 。 | 会議[かいぎ] を 開[ひら]きました=開く 。 | 書類[しょるい] を 二十枚[にじゅうまい] 書[か]きました=書く 。
+~ 減らす is to cut something down, and 減る is for it to go down by itself. 増える is to go up. 現状 is how things stand now.
 `;

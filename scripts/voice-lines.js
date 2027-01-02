@@ -1,8 +1,11 @@
 // Every line the app can say out loud, worked out from the course. scripts/record-voice.js records them.
 import { readFileSync } from 'node:fs';
 import { letter, parseTokens, plain } from '../client/text.js'; import { QUESTS, FARES, GOODS } from '../client/quests.js'; import { MANGA } from '../client/manga-data.js'; import { conjugate } from '../client/conj.js'; import { LINES_ON_BOARD, nextStopText } from '../client/announce.js';
-import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/cast.js'; import { questLines } from './quest-lines.js';
-import { voiceKey } from '../server/recordings.js';
+import { hereLine } from '../client/geo-lines.js';
+import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/cast.js'; import { spoken } from '../client/colour-data.js'; import { questLines } from './quest-lines.js'; import { litterLines } from './litter-lines.js'; import { outingLines } from './outing-lines.js';
+import { spokenRounds } from '../client/ride-rounds.js';
+import { vendingLines } from './vending-lines.js';
+import { voiceKey } from '../server/recordings.js'; import { ANIME } from '../client/anime-list.js'; import { parseStories } from '../client/story-text.js';
 const ja = s => /[ぁ-ヶ一-龠]/.test(s || '');
 export const toKata = s => s.replace(/[ぁ-ゖ]/g, x => String.fromCharCode(x.charCodeAt(0) + 96));
 export async function voiceLines(c) {
@@ -15,25 +18,33 @@ export async function voiceLines(c) {
   if (i.kind === 'kana') { put(i.char, { read: i.char }); put(letter(i.char)); } else if (i.kind === 'kanji') { put(i.kun[0] || i.on[0], {}); }
   else if (i.kind === 'grammar') for (const e of i.examples) marked(e.jp); else { put(i.word || i.phrase, { read: i.kana }); for (const e of i.examples || []) marked(e.jp); }
   }
+  // Around Japan: every name, and the lines heard on the way. The facts are only ever read.
+  for (const p of c.places || []) { put(p.word, { read: p.kana }); if (p.quiet) continue; if (p.type === 'city' || p.type === 'pref') marked(hereLine(p)[0]); }
   for (const j of c.journeys) for (const s of Object.values(j.scenes)) for (const l of s.steps) { if (l.jp) marked(l.jp); for (const o of l.choices || []) marked(o.jp); }
   // Conversations, in each speaker's own voice. Wrong answers are only ever read, so they aren't recorded.
   for (const t of [...(c.spoken?.talks || []), ...(c.spoken?.radio || [])]) { for (const l of t.lines) marked(l.jp, voiceOf(c, l.who)); for (const a of t.also || []) marked(a.jp); for (const a of t.ask) for (const x of [a.q, a.right, ...a.wrong]) if (ja(x) && !/[a-z]{2}/i.test(x)) for (const k of parseTokens(x)) tapped(k); }
+  vendingLines(marked);
   // The short exchanges in lessons. Either side can be the one you hear.
   for (const t of TALKS) { marked(t.a); marked(t.b); }
   // The newspaper, read out by whoever wrote each article.
   for (const t of c.spoken?.news || []) { for (const l of t.lines) marked(l.jp, voiceOf(c, t.by)); for (const x of [t.talk, ...t.talk.say]) marked(x.jp); for (const x of [t.title, ...t.heads.map(x => x.jp), ...(t.chart ? [t.chart.jp, ...t.chart.rows.map(r => r.jp)] : []), ...t.ask.flatMap(a => [a.q, a.right, ...a.wrong])]) for (const k of parseTokens(x)) tapped(k); }
   for (const t of c.spoken?.briefs || []) for (const l of t.lines) marked(l.jp, voiceOf(c, 'アオイ'));
   for (const m of MANGA) { const all = [...m.panels, ...(m.pick?.options || m.pick || []).flatMap?.(o => o.panels || []) || []]; for (const p of all) for (const l of p.say || []) marked(l[2], ROLE[l[1]]); for (const o of m.pick?.options || (Array.isArray(m.pick) ? m.pick : [])) if (o.jp) marked(o.jp); }
+  // Anime, each part in the voice its cast list gives. Answers are spoken as well, and so are the replies to them.
+  for (const a of ANIME) { const m = parseStories(readFileSync(new URL('../client/anime/' + a.file, import.meta.url), 'utf8')).stories[0], voice = who => { const v = m.cast?.[who]?.voice; return !who ? 'P' : v === '-' || !v ? 'n' : v; }; if (m.next) marked('次回[じかい] 、 「 ' + m.next.jp + ' 」 。', 'P'); for (const x of [...m.scenes, ...(m.endings || []).flatMap(e => e.scenes), ...['before', 'always', 'next'].flatMap(k => m[k]?.scenes || [])]) for (const t of x.steps) if ((t.t === 'say' || t.t === 'talk') && t.how !== 'write') { marked(t.jp, voice(t.who)); for (const o of t.options || []) { if (t.asHow !== 'write') marked(o.jp, voice(t.as)); if (o.back) marked(o.back.jp, voice(t.who)); } } }
   for (const q of exams) for (const l of q.script || []) put(l.text, { who: l.voice === 'B' ? 'B' : 'n' });
   for (const q of exams.filter(q => q.spokenOptions)) q.options.forEach((o, i) => put(`${['いち', 'に', 'さん', 'よん'][i]}。${o}`));
-  for (const [a] of [['赤い'], ['青い'], ['緑の'], ['黄色い'], ['白い'], ['黒い'], ['茶色の']]) put(`${a}電車に乗ってください。`);
+  for (const t of spoken()) marked(t); // Colour trains
   for (const t of ['いってらっしゃい', '次は、各駅。各駅です。', 'こんにちは', 'あ']) put(t);
   for (const g of Object.values(GOODS)) marked(g[0]);
   // Announcements and prices the games make up as they go
   for (let h = 5; h <= 12; h++) for (const m of [0, 5, 10, 15, 20, 30, 40, 45, 50]) put(`次の電車は、${h}時${m === 30 ? '半' : m ? m + '分' : ''}です。`);
   for (let p = 1; p <= 14; p++) put(`電車は${p}番線から出ます。`); for (let n = 12; n <= 98; n++) for (const x of [10, 100]) put(`${n * x}円になります。`);
   for (const p of c.pitch || []) { const b = [...toKata(p.kana + 'が')]; b.splice(p.accent || b.length, 0, "'"); put(p.word + 'が', { kana: b.join('') }); }
-  await questLines({ QUESTS, FARES, GOODS, ROLE, put, marked });
+  await questLines({ QUESTS, FARES, GOODS, ROLE, put, marked }); litterLines({ marked });
+  // The getting-around games: stops, gates and how each bus works.
+  for (const [t, who] of spokenRounds()) marked(t, ROLE[who]);
+  outingLines((t, w) => marked(t, ROLE[w]));
   // Switch the track has its own sentences, written with the particle in braces.
   const track = /^const P = (\[.*\]);$/m.exec(readFileSync(new URL('../client/games.js', import.meta.url), 'utf8')); if (!track) throw new Error('No sentences found for Switch the track'); for (const [t] of new Function('return ' + track[1])()) { const x = t.replace(/[{}]/g, ''); put(x, { read: x.replace(/ /g, '') }); }
   for (let p = 1; p <= 14; p++) { put(`${p}番線`); put(`${p}番線で待ちます。`); }

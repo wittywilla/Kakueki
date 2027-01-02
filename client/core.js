@@ -72,7 +72,7 @@ export async function loadAll() {
 }
 function useContent(c) {
   if (S.content === c) return;
-  S.content = c; S.items = new Map(c.items.map(i => [i.id, i])); S.byWord = new Map();
+  S.content = c; S.items = new Map([...c.items, ...(c.places || [])].map(i => [i.id, i])); S.byWord = new Map();
   for (const i of c.items) if (i.kind === 'vocab') for (const w of [i.word, i.kana]) if (!S.byWord.has(w)) S.byWord.set(w, i);
 }
 function useState(d) {
@@ -188,14 +188,15 @@ function follow(el, mode) {
 }
 export async function speak(text, opt = {}) {
   reading?.end(); if (muted() && !opt.asked) return false;
-  const me = opt.el && opt.mode && opt.mode !== 'off' ? (reading = follow(opt.el, opt.mode)) : null;
+  let me = opt.el && opt.mode && opt.mode !== 'off' ? (reading = follow(opt.el, opt.mode)) : null;
+  if (opt.frac) { const lit = me; me = reading = { frac(f) { lit?.frac(f); opt.frac(f); }, end() { lit?.end(); if (reading === me) reading = null; } }; } // a cartoon's mouth keeps time with the recording
   try { return await speakNow(text, { ...opt, me }); } finally { me?.end(); }
 }
 const once = new Set(), tell = t => { if (!once.has(t)) { once.add(t); toast(t); } };
 async function speakNow(text, opt) {
-  if (!vox.voices.length) { tell(S.user?.inside ? 'This copy of Kakueki doesn\'t have its voice.' : S.user?.owner ? `${S.user.desktop ? 'Kakueki\'s voice isn\'t here yet' : 'The voice isn\'t on your server yet'}. You can add it in Settings.` : 'The voice isn\'t on this server yet. Its owner can add it.'); return false; }
+  if (!vox.voices.length) { if (!opt.quiet) tell(S.user?.inside ? 'This copy of Kakueki doesn\'t have its voice.' : S.user?.owner ? `${S.user.desktop ? 'Kakueki\'s voice isn\'t here yet' : 'The voice isn\'t on your server yet'}. You can add it in Settings.` : 'The voice isn\'t on this server yet. Its owner can add it.'); return false; }
   if (!/[\p{L}\p{N}]/u.test(text)) return true; /* "…" is a silence, not a missing line */ if (text.length > 400) return false; const r = await speakVox(text, { rate: 1, ...opt }); if (r !== 'failed') return r;
-  tell(navigator.onLine || S.user?.inside ? 'This line can\'t be read aloud yet.' : 'You\'re offline. Only lines you\'ve heard before can be read aloud.'); return false;
+  if (!opt.quiet) tell(navigator.onLine || S.user?.inside ? 'This line can\'t be read aloud yet.' : 'You\'re offline. Only lines you\'ve heard before can be read aloud.'); return false;
 }
 export const hush = () => { reading?.end(); stopPlayer?.(false); };
 // The recording of one line, for comparing with what someone says.
@@ -238,7 +239,7 @@ export function jp(text, { tap, more } = {}) {
     group.say.chars += t.surface.length; group.say.beats += t.punct ? (/[。！？…]/.test(t.surface) ? 3 : 1.5) : t.kana.replace(/[ゃゅょぁぃぅぇぉャュョァィゥェォ]/g, '').length; open = opens;
     const kids = t.segs.map(s => s.r && !hideReading(s, t.lemma) ? h('ruby', s.t, h('rt', s.r)) : s.t);
     const info = tap && !t.punct && (lookup(t) || more?.(t));
-    group.append(info ? h('button.word', { type: 'button', class: 'word' + (info.item ? (known(info.item.id) ? ' known' : ' new') : ''), onclick: () => tap(info, t) }, kids) : h('span', kids));
+    group.append(info ? h('button.word', { type: 'button', class: 'word' + (info.item ? (known(info.item.id) ? ' known' : ' new') : ''), onclick: () => tap(info, t) }, kids) : h(opens ? 'span.opens' : 'span', kids)); // .opens keeps the bracket on the line of the word after it, even when that word is a button
   }
   return wrap;
 }

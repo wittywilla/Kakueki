@@ -1,5 +1,6 @@
 // Exercise types for lessons and reviews, and a useful sentence for every wrong answer.
 // Each maker returns a question for the player in learn.js, or null when it can't be made for that item.
+import { placeForms } from './geo-ask.js';
 import { S, h, add, shuffle, pick, card, known, silent, setting, speak, say, speaker, jp, wordFace, face, PARTICLES } from './core.js';
 import { parseTokens, plain, hasKanji, hasJapanese } from './text.js';
 import { toRomaji, toHira, toKata, normKana } from './kana.js';
@@ -179,7 +180,7 @@ export function forms(item, stage, ctx = {}, type) {
   } else if (item.kind === 'grammar') {
     if (stage === 'check') { f(4, 'cloze', one1('cloze')); f(s > 0 ? 3 : .5, 'fix', d('fix')); f(s > 1 && typed ? 2 : 0, 'typeGap', one1('typeGap')); }
     else { f(typed ? (type ? 9 : 3) : 0, 'typeGap', () => { const e = choose(item, ctx); return e && M.typeGap(one(item, e), { help: step < 2 && s < 2 }); }); f(typed && step > 1 && s > 1 ? 2 : 0, 'typeSentence', one1('typeSentence')); if (!type) { f(3, 'fix', d('fix')); f(3, 'sentence', d('sentence')); f(1, 'cloze', one1('cloze')); } }
-  }
+  } else if (item.kind === 'place') for (const x of placeForms(item, s)) f(...x);
   return out;
 }
 // Picks an exercise, keeping away from the kinds that have just been used and the one already waiting next.

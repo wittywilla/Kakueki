@@ -1,0 +1,176 @@
+# The anime: story bibles
+
+For anyone writing an episode. **This page gives away every ending.** The script format is in [STORIES.md](STORIES.md).
+
+150 episodes in five series, one for each level:
+
+| Level | Series | Episodes | Seasons | Length |
+| --- | --- | --- | --- | --- |
+| N5 | My First Local Train | 36 | 3 of 12 | 3 to 5 min |
+| N4 | The Next Platform Over | 36 | 3 of 12 | 4 to 6 min |
+| N3 | Five Minutes to the Last Train | 26 | 2 of 13 | 5 to 8 min |
+| N2 | Section Chief Penda Works Late | 26 | 2 of 13 | 6 to 10 min |
+| N1 | The Moonlit Timetable | 26 | 2 of 13 | 8 to 12 min, or more |
+
+My First Local Train also has an **episode 0**, for somebody who knows no Japanese yet. It tells the opening again in its own few words, with the sounds in English letters, and isn't counted in the 36.
+
+## Rules for every episode
+
+1. **Write the story first.** Would somebody who already speaks Japanese keep watching? If not, change the story, then fit the language to the level.
+2. **Each episode has its own plot:** somebody wants something, something's in the way, a turn nobody saw coming, and an ending that opens the next door.
+3. **Show it.** If a face, a prop or a silence can say it, cut the line.
+4. **One thing at a time.** Change the picture every two or three lines: a cut, a close-up, somebody moving. Never more than four lines of two people standing still.
+5. **Questions belong to the scene.** The learner answers when a character really has to, and the answer matters to that character.
+6. **The good and the funny ending meet again.** `&= always` plays after both, and holds everything later episodes rely on. Never mention in a later episode which ending somebody saw.
+7. **Nobody is ever mocked** for their Japanese, body, age, job or who they love. Jokes come from what people want.
+8. **The same troupe plays in every series.** Studio Norikoshi has a small company of actors, so Haru in one series isn't Haru in another. Only Mike is always the station cat, and no series ever explains it.
+9. People are "they" in English unless the story says otherwise.
+10. Before you finish, add new facts to that series' list below.
+
+---
+
+## N5: My First Local Train (はじめての各駅)
+
+**The question:** Who's waiting at the last stop, and will Haru get there?
+
+Haru's grandmother has an old stamp book. It has room for the stamps of twelve stations on the local line, and the last page was never filled. She asks Haru to finish it. Haru has never managed to take a train alone.
+
+| Who | Wants | Hides | Is afraid of | Changes |
+| --- | --- | --- | --- | --- |
+| **Haru** | To do one thing alone | That they've turned back at the gate, again and again | Getting lost with nobody to ask | From asking Mike everything to being the one others ask |
+| **Mike**, the station cat | The cap to mean something | How old he is, and that he isn't the first Mike | Being forgotten | Gives the cap away |
+| **Grandma (Chiyo)** | The book finished | Why she never went to the last stop | That she left it too late | Gets on a train again |
+| **Maimai**, a snail | To ride an express, once | They've never been on time for anything | Being left behind | Finds out who was waiting for them |
+| **Ponkotsu No. 3**, at the gate | To beep correctly | It was due to be replaced years ago | The new gate | Gets a name for its wrong beep |
+| **Kenzō**, at the last stop | To say sorry | That he writes to the book | That she won't come | Stops waiting and goes to meet her |
+
+**What really happened:** Fifty years ago, Chiyo and Kenzō were best friends, collecting the stamps together. One stop before the end they argued, over something so small that they remember it differently. Chiyo went home. Kenzō went on, and stayed: he looks after the last station, Hoshimidai. Station cats have always carried small things up and down the line. That's how his message got into the book.
+
+**Mike's age:** the paw in the old book belongs to Mike's grandmother. "Mike" is what every cat with the cap is called.
+
+**Running jokes:** when a question is awkward, Mike says ニャー and pretends to be an ordinary cat. Maimai asks whether each train is an express. Ponkotsu beeps wrongly in a new way. Haru says 一人で, and Mike counts himself.
+
+**Shape:** Season 1, out to the last stop (1 to 12). It ends as Kenzō opens the door and Haru doesn't know what to say. Season 2, the way back (13 to 24): bringing the two together, who remember two different arguments. Season 3, Haru's own book (25 to 36): a new line, a new traveller who keeps turning back at the gate, and the cap.
+
+**Facts:** The line has twelve stops. 1 Kōen-mae, 2 Toshokan-mae, 3 Ichiba, 4 Kawa, 5 Gakkō-mae, 6 Onsen, 7 Tonneru, 8 Ringo-yama, 9 Umi, 10 Hashi, 11 Yuki-no-hara, 12 Hoshimidai. · Haru gave up on Monday, Tuesday and Wednesday, and left on a Thursday. · The stamp at Kōen-mae is a cat's paw. · Cats ride free. · The last page says 待っています, in new ink. · The old book is fifty years old. · Maimai's sign says 急行. · Haru calls their grandmother おばあちゃん. Her name isn't heard until episode 11.
+
+**Episodes:** 1 The Stamp Book · 2 The Quiet One at the Library: nobody may speak, so everything is mimed · 3 Three Hundred Yen: one stall, two things Haru wants · 4 The River Has No Bridge: the stamp is on the other bank · 5 Haru Is a Teacher Today, by mistake · 6 Hot Water: Ponkotsu on holiday · 7 The Long Tunnel, in the dark, by voices only · 8 Apples for a Bear: Kumada, who forgets he's been introduced · 9 The Sea, Again · 10 Maimai Is Early · 11 Snow, and Grandma's name · 12 The Last Stop · 13 The Man with the Key · 14 Two Stories · 15 A Letter by Cat · 16 The Wrong Birthday · 17 Grandma Turns Back · 18 Ponkotsu's Last Day, part one · 19 Part two · 20 The Express · 21 What Kenzō Forgot · 22 Halfway · 23 Both Platforms · 24 The Twelfth Stamp · 25 A New Line · 26 The Girl at the Gate · 27 Mike Is Missing · 28 The First Mike · 29 A Very Small Festival · 30 Haru Gets Lost on Purpose · 31 The Map Is Wrong · 32 Night Train · 33 Kumada Wakes Up · 34 Everyone's Book · 35 The Cap · 36 My First Local Train
+
+---
+
+## N4: The Next Platform Over (となりのホーム)
+
+**The question:** Will Mimi and Mei ever stand on the same platform, and will they still be friends when they can hear each other?
+
+Every morning they wait on opposite platforms for trains going opposite ways. They have four minutes. Mimi's long ears hear everything; Mei hears nothing of Mimi's small voice. So Mimi writes signs.
+
+| Who | Wants | Hides | Is afraid of | Changes |
+| --- | --- | --- | --- | --- |
+| **Mimi**, a rabbit who mends hats | One friend who knows about the ears | That they hear everything | Every friend left when they found out | Learns to ask instead of listen |
+| **Mei** | To be seen as fine | She lost her job. She talks to nobody on a phone that isn't on | Her mother's pity | Says it aloud, first to Mimi |
+| **Ken**, station staff | To be a comedian | He practises at night to an empty platform | Silence after a joke | Gets one real laugh, then more |
+| **Sora**, a schoolchild | Four minutes of quiet | Why they take the long way to school | Being asked about it | Is the first to shout across |
+| **Mei's mother** | To be told the truth | She's known since the first week | Saying so | Comes to the station |
+
+**Running jokes:** signs that can be misread. Ken's announcements, which nearly become jokes. A hat that always blows to the wrong side. Curry.
+
+**Shape:** Season 1 (1 to 12), signs across the tracks: Mimi knows something, and can't say how. It ends when a sign is held up to Mimi: 聞こえていたの？ Season 2 (13 to 24), an empty platform: Mei is gone, and Mimi has to go looking, by asking strangers. Season 3 (25 to 36), the same side: a hat shop, a stage, and the last day of the old station.
+
+**Facts:** Mimi waits on platform 1, for the 8:12. Mei is on platform 2, for the 8:16 to the city. · They've had four minutes each weekday since the hat blew off. · Mei is "she". · Mei says she works at a company, and that her boss is funny. · There's no voice at the other end of Mei's phone. Mimi knows from episode 1, and hasn't said so. · On the morning in episode 1, Mei doesn't get on. She eats her packed lunch at 8:20. · Mimi carries a sketchbook.
+
+**Episodes:** 1 The Woman on the Phone · 2 The Morning I Didn't Get On · 3 Bench Number Seven · 4 Ken Tells a Joke · 5 The Hat on the Other Side · 6 Rain on One Platform · 7 Sora's Long Way Round · 8 What Mimi Heard in Third Grade · 9 A Sign Nobody Wrote · 10 Mei's Birthday Cake for One · 11 Typhoon, with no trains · 12 You Could Hear Me · 13 Platform 2 Is Empty · 14 Lost Property · 15 Asking People · 16 The Mother · 17 Ken's Empty Theatre · 18 A Hat for Somebody's Head · 19 Sora Shouts · 20 Wrong Town, part one · 21 Part two · 22 The Interview · 23 The Phone Rings · 24 The Stairs · 25 The Same Bench · 26 Too Close to Talk · 27 Earmuffs · 28 Hats Mended Here · 29 The First Customer · 30 Ken's Real Theatre · 31 Mimi Says No · 32 Mei's First Day · 33 Two Different Trains · 34 The Station Will Close · 35 The Last 8:12 · 36 The Next Platform Over
+
+---
+
+## N3: Five Minutes to the Last Train (終電まであと五分)
+
+**The question:** Who is the second cup for, and why does the last train always leave ten seconds late?
+
+Kumada runs a drinks stand on the platform. Each episode starts at 23:55, with somebody new who has five minutes to say something. The clock on the screen is real.
+
+| Who | Wants | Hides | Is afraid of | Changes |
+| --- | --- | --- | --- | --- |
+| **Kumada**, a bear | A certain customer to come back | That he should have said something that night | Winter: he'll sleep, and miss him | Closes the stand one night, by choice |
+| **Nagi**, who drives the last train | To find their father | That they wait ten seconds, every night | Being reported. Finding nothing | Gets off the train |
+| **Tadokoro**, platform staff | A quiet shift | The ten seconds aren't in the log | Having to choose between rules and people | Writes it in the log |
+| **The man with the second cup (Shūichi)** | To go home | He lost everything at work, and told Kumada only "I'll be back for the last train" | His child's face | Is found in the second-to-last episode, one stop away |
+
+Five years ago Nagi's father drank his coffee here, said he'd be back for the last train, and never came. Kumada sets out a cup each night. Nagi holds the doors. Neither knows about the other.
+
+**Running jokes:** Kumada offers the wrong drink, and it's the right one. Tadokoro's lost arguments with the vending machine. Somebody always forgets their shoes, ticket, or whole reason for being there.
+
+**Shape:** Each episode is a small play that also stands alone. Each adds one clue. Season 1 (1 to 13) ends with Kumada and Nagi finding out that they're waiting for the same man. Season 2 (14 to 26) is the search, as winter comes and Kumada gets sleepier.
+
+**Facts:** The last train is at 0:00. It leaves ten seconds after that. · Kumada's stand is next to bench 3. He's had it eleven years. · Haru and Ken have been together for three years. Ken is away for three months, somewhere cold. Whether Haru got on is never said again. · Haru was in slippers. · They met here, when Ken called Haru back over a dropped ticket and both missed the last train. · The second cup is coffee with two sugars. · Nobody has ever seen Nagi off the train. Nagi thinks of him as お父さん.
+
+**Episodes:** 1 The Second Cup · 2 The Umbrella Thief · 3 Encore: a busker with one listener · 4 Wrong Number, Right Person · 5 The Boss Cries · 6 Two Tickets to the Sea · 7 The Quarrel About the Rice Cooker · 8 Exam Tomorrow · 9 Ten Seconds · 10 Somebody Else's Birthday · 11 The Woman Who Came to Shout · 12 Power Cut · 13 Two Sugars · 14 What the Log Says · 15 Kumada Yawns · 16 The Photo on the Fridge · 17 The Other Stand · 18 A Ghost at 23:58 · 19 Ken's Postcard · 20 Snow on the Line, part one · 21 Part two · 22 Nagi Off Duty · 23 The Night Nobody Came · 24 One Stop Away · 25 Closed Tonight · 26 The Last Train
+
+---
+
+## N2: Section Chief Penda Works Late (ペン田係長の残業)
+
+**The question:** Who kept Penda's resignation letter for eleven years, and why send it back now?
+
+Penda runs Lost Property, which the company will close at the end of March. Every night Penda says 今日こそ定時で. Every night something comes in at 17:29.
+
+| Who | Wants | Hides | Is afraid of | Changes |
+| --- | --- | --- | --- | --- |
+| **Penda**, a penguin | To leave on time | Eleven years ago they wrote a resignation letter and lost it on the train. They stay late in case it's handed in | That it was the best thing they ever wrote | Hands in the right letter |
+| **Aoki**, just transferred | To be somewhere that matters | They asked for this post. Something of theirs was lost, too | Becoming like Penda. Then, not being like Penda | Stays |
+| **Ponkotsu No. 3**, "the latest system" | To be efficient | It's the same machine as eleven years ago, with a new sticker | The off switch | Keeps one file it was told to delete |
+| **Maimai**, internal mail | To deliver express | Two letters, never delivered | Asking for directions | Delivers them |
+| **Department head Ōgami** | The closure to go smoothly | It was his signature, and his red pen | Being thanked | Admits it |
+
+**What really happened:** Ōgami, then a junior, found the letter on a seat. He knew the office couldn't manage without Penda, wrote 却下 on it, meant to give it back the next day, and was too ashamed to. Now that the section is closing, he can't keep it any longer.
+
+**Running jokes:** Penda's tea goes cold at the exact moment it's ready. Forms to request forms. Maimai's 急行便, measured in days. Ōgami's reading glasses, which are on his head. Ponkotsu's forecasts.
+
+**Shape:** Each lost thing is a small mystery about its owner. Season 1 (1 to 13): who sent it? It ends with Penda leaving at 17:30 and not knowing where to go. Season 2 (14 to 26): saving the section, or ending it properly.
+
+**Facts:** The office shuts at 17:30. · Penda has worked there for fourteen years, and last left on time eleven years ago. · The section closes on 31 March. Only Ōgami knows, until episode 4. · The letter is dated eleven years before episode 1, to the day. Aoki has seen the date, and hasn't said so. · On it in red: 却下。もう少し、待ってください。 · Maimai covers thirty centimetres in ten minutes, and needs until the next day to reach Personnel, ten metres away. · Penda tells Aoki that the owner is unknown. · Nobody has asked Aoki why they came.
+
+**Episodes:** 1 Owner Unknown · 2 A Form to Request a Form · 3 The Left Shoe · 4 For Your Information · 5 Ponkotsu Is Updated · 6 The Umbrella That Came Back Nine Times · 7 Working from Home · 8 The Year-End Party · 9 A False Tooth, a Real Smile · 10 Aoki's Box · 11 Maimai's Two Letters · 12 Red Ink · 13 On Time · 14 What Do People Do at Six? · 15 The Consultant · 16 An Urn on the Yamate Side, part one · 17 Part two · 18 Influenza · 19 The Counter-Proposal · 20 Ōgami's Glasses · 21 Everything Must Go · 22 The Auction · 23 Delete This File · 24 30 March · 25 31 March · 26 Left Behind
+
+---
+
+## N1: The Moonlit Timetable (月下の時刻表)
+
+**The question:** Who is the 0:13 still running for?
+
+Tsukishima has a month to clear out a railway's records office. In the old working timetable is a line drawn by hand, in red, with no train number. It stops for four minutes at a place where there's no station.
+
+| Who | Wants | Hides | Is afraid of | Changes |
+| --- | --- | --- | --- | --- |
+| **Tsukishima**, archivist | Everything filed, nothing left over | She left home after a quarrel, and hasn't called her mother in two years | Being somebody who throws things away | Keeps one thing that can't be filed |
+| **Gen**, retired, who used to draw the timetables | To correct one mistake | He's losing his memory, and knows it | Forgetting the only person who remembers | Lets somebody else hold the pen |
+| **Sumiko**, his late wife | | She was the last to leave the village | | We come to know her through what Gen gets wrong |
+| **The conductor** | A full train | There's one passenger missing from the list | The line being erased | Punches the last ticket |
+| **Director Sasaki** | The office empty by the deadline | His father signed for the dam | The names in the ledger | Reads them aloud |
+
+**What really happened:** Fifty years ago the village of Tsukimizawa was to be flooded for a dam. The last day for moving out was set, and the last train with it. Sumiko stayed behind for her father, who wouldn't leave. Gen drew an extra train into the timetable, without permission, to fetch them: one line, one night. Sumiko came. Her father didn't. Nobody was punished, because the train was made not to have existed.
+
+**How strange is it?** The train is real to those who've left something unsaid. Nothing in the series proves it either way. It never frightens, never harms, and never brings anyone back.
+
+**Gen's memory** is treated with respect. He's funny, sharp and proud. His mix-ups are clues, never jokes.
+
+**Running threads:** tea that trembles. Mike, who looks at the track a minute too early. Gen's taiyaki, always one too many. Red pencil.
+
+**Shape:** Season 1 (1 to 13), the line on the paper: it ends with Tsukishima at the edge of the lake at 0:13. Season 2 (14 to 26), the passengers: each full moon is one person from the village, until the one who's missing turns out to be Tsukishima's grandmother.
+
+**Facts:** The red train passes the office at 0:13, when the moon is full. · It doesn't stop at the office: it only passes. · It has no number. The papers say 欠番. · It left Tsukishima a ticket, freshly punched and still warm. · Mike spoke to her once, and she isn't sure she heard it. · Her mother has been calling for two years. · It stops for four minutes between Narasawa and Hiiragi, 11.4 km from Narasawa. · That place is now the bottom of a lake. · The office closes in a month. · Tsukishima is "she". Gen is "he". · Gen calls her 澄子 when he's tired. She hasn't asked who that is. · He drew timetables for forty years. In Japanese he's a スジ屋, a "line man". · Tsukishima's mother comes from a place she won't name.
+
+**Episodes:** 1 The Missing Number · 2 Four Minutes · 3 Ruler and Red Pencil · 4 The Director's Father · 5 A Village in Eleven Boxes · 6 Waxing · 7 The Conductor's List · 8 Taiyaki for Three · 9 The Mother Who Hung Up · 10 What Gen Said Twice · 11 Low Water · 12 The School Bell · 13 The Edge of the Lake · 14 First Passenger: the Teacher · 15 Second: the Boy with the Radio · 16 Third: Nobody's Dog · 17 The Ferry Woman, part one · 18 Part two · 19 Gen's Bad Day · 20 Sumiko's Father · 21 The Hearing · 22 Names, Read Aloud · 23 The Pen Changes Hands · 24 Waning · 25 The 0:13 · 26 A Number for the Train
+
+---
+
+## What an episode takes
+
+| Level | Spoken lines | Story questions | Quiz |
+| --- | --- | --- | --- |
+| N5 | 50 to 60 | 2 | 3 |
+| N4 | 40 to 60 | 2 | 3 |
+| N3 | 60 to 80 | 2 or 3 | 4, one at the break |
+| N2 | 70 to 95 | 2 or 3 | 4, one at the break |
+| N1 | 65 to 110 | 2 or 3 | 5, one at the break |
+
+A script is 10 to 30 KB of text. The pictures come from code that's shared, so they add nothing. Recorded voices are by far the largest part.

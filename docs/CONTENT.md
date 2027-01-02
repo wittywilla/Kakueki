@@ -58,7 +58,7 @@ Lines that start with `//` are comments. Japanese is written as in the grammar f
 |---|---|
 | `@` | id, stop (`level/English name`), Japanese title, English title, goal, picture. The goal follows "You can", so leave those words out. The picture is a room from `client/art.js`. If the stop is renamed or removed, the conversation stays in Read and only loses its link. |
 | `&` | Gives someone another description in this conversation only. |
-| `Name>` | A spoken line, then its English. `ミケ>` is always the learner's part. |
+| `Name>` | A spoken line, then its English. `ミケ>` is always the learner's part. You can add how they feel as a third part, such as `surprised` or `worried`. The names are at the top of `client/react.js`. Without one it's picked from the English, and `none` stops that. |
 | `-` | A wrong choice for the learner's line above, its English, and why it doesn't fit. N5 lines need two. |
 | `+` | Another answer to accept when the learner types the line above. |
 | `!` | `expression\|tip`. In free answers (N2 and N1), using any one of these counts. |
@@ -110,7 +110,7 @@ Words the course doesn't teach go in `content/news-words.txt` and `content/brief
 
 ## Manga
 
-Stories run from two panels to sixteen. Older four-panel ones are in `client/manga-data.js`. New ones go in `client/manga-long.js`, or in the file for their level, `client/manga-n5.js` to `manga-n1.js`, as plain text. Every level has at least thirty, and each one has a question or a choice:
+Stories run from two panels to sixteen. Older four-panel ones are in `client/manga-data.js`. New ones go in `client/manga-long.js`, or in the file for their level, `client/manga-n5.js` to `manga-n1.js`, as plain text. Every level has at least thirty, and each one has a question or a choice. [STORIES.md](STORIES.md) describes the whole format, line by line, for manga and anime together. Five characters with their own shapes can star as well: `penda`, `ponkotsu`, `maimai`, `mimi` and `kumada`. This is a short one:
 
 ```
 # m-l-ame | N5 | 雨[あめ] | Rain
