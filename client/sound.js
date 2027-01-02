@@ -104,6 +104,8 @@ let resting = 0;
 const wake = () => { clearTimeout(resting); if (ctx.state === 'suspended') ctx.resume(); end.gain.cancelScheduledValues(ctx.currentTime); end.gain.setTargetAtTime(1, ctx.currentTime, .02); };
 const rest = () => { end.gain.cancelScheduledValues(ctx.currentTime); end.gain.setTargetAtTime(0, ctx.currentTime, .02); clearTimeout(resting); resting = setTimeout(() => ctx.suspend(), 120); };
 // The same sound again within a moment is skipped, and a new recording fades out the one before it.
+// For a tune that's worked out as it goes, such as a guide melody. It passes through the same guard as everything else.
+export const play = f => { if (ready()) f(ctx, out); };
 export function sfx(name) {
   if (!FX[name] || !ready()) return; const now = ctx.currentTime; if (now - (recent.get(name) ?? -1) < .09) return; recent.set(name, now);
   if (CLIPS[name] && loaded.get(CLIPS[name][0])) { for (const { s, g } of live) { g.gain.setTargetAtTime(0, now, .06); try { s.stop(now + .4); } catch {} } const g = ctx.createGain(); g.connect(out); const s = clip(name, g); live = [{ s, g }]; return; }

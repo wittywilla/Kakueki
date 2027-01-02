@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { QUESTS, GOODS, TRIPS, yen } from '../client/quests.js';
+import { QUESTS as ALL, GOODS, TRIPS, yen } from '../client/quests.js';
+const QUESTS = ALL.filter(q => q.play); // the rest have a page and tests of their own
 import { parseTokens, plain, hasJapanese, hasKanji } from '../client/text.js';
 import { dailyPlayer } from '../scripts/daily-player.js';
 import { dailyChecks } from './daily-kit.js';

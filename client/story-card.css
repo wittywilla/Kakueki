@@ -1,0 +1,15 @@
+/* The story card: upright, pale and bound like a book, where every personal card is wide with a dark band along the bottom. Nothing here depends on telling colours apart. */
+.story-card{position:relative;flex:none;box-sizing:border-box;width:136px;height:212px;margin:0 auto;padding:10px 8px 8px 24px;display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;text-align:center;line-height:1.2;color:#2B1B2E;background:#F7C9B4;border:3px solid #2B1B2E;border-radius:5px 16px 16px 5px;box-shadow:0 0 0 2px #FFFDF5,0 8px 18px -6px #0009}
+.story-card::before{content:"";position:absolute;inset:0 auto 0 0;width:14px;border-right:3px solid #2B1B2E;background:repeating-linear-gradient(#2B1B2E 0 3px,#FFFDF5 3px 17px)}
+.story-card small{color:inherit}.sc-name{display:grid}.sc-name span{font-size:1.25rem;letter-spacing:.04em}.sc-name small{font-size:.8rem;font-weight:600}
+.sc-book svg{display:block;width:78px;height:auto;margin:0 auto}
+.sc-plate{display:grid;gap:1px;padding:3px 2px 5px;background:#FFFDF5;border:2px dashed #2B1B2E;border-radius:8px}.sc-plate small{font-size:.8rem;line-height:1.7}.story-card .sc-plate rt{color:inherit;font-size:.65rem}.sc-yen{font-size:1.4rem;font-variant-numeric:tabular-nums;line-height:1}
+.sc-mark{display:grid;font-size:.72rem;font-weight:700}.sc-mark small{font-size:.75rem}
+.storygate{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;max-width:460px;width:auto;margin:10px auto 0;padding:16px}
+.storygate .reader{width:100%;margin:0;box-sizing:border-box}.storygate .rd-screen{min-height:86px;justify-content:center;text-align:center;line-height:1.7}.storygate .rd-screen .tr{display:block;color:#C9D3D8;font-weight:500}.storygate .rd-screen .tr[hidden]{display:none}.storygate .rd-pad{height:72px}.storygate .rd-pad b{font-size:1.4rem;letter-spacing:.06em}
+.storygate.refused .reader{--led:#FF9C8F}.storygate.lit .rd-pad{background:#6FE8BC;color:#05090C}
+.story-card.drag{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;z-index:3;transition:translate .35s cubic-bezier(.2,1.2,.4,1),transform .3s}.story-card.held{cursor:grabbing;transition:none;z-index:5}.story-card:focus-visible{outline:3px solid #FFD34D;outline-offset:4px}
+.storygate.go .story-card{transform:translateX(56px) rotate(3deg)}
+.storynow{display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap;margin:10px 0}.storynow p{margin:0;font-size:1.15rem}
+@media(max-width:359px){.storygate{gap:8px;padding:10px}.storygate .rd-screen{padding:4px 6px}}
+@media(prefers-reduced-motion:reduce){.story-card.drag{transition:none}.storygate.go .story-card{transform:none}}

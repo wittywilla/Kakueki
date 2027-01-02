@@ -3,6 +3,7 @@
 import { ERRANDS } from './errands.js';
 import { PEOPLE } from './people.js';
 import { JOURNEYS } from './journey.js';
+import { OUTINGS } from './outing-list.js';
 import { DAILY } from './daily.js';
 export const GOODS = {
   onigiri: ['お握[にぎ]り', 'rice ball', 160], sando: ['サンドイッチ', 'sandwich', 320], bento: ['お弁当[べんとう]', 'boxed lunch', 560], nikuman: ['肉[にく]まん', 'steamed pork bun', 180], melonpan: ['メロンパン', 'melon bread', 150],
@@ -351,7 +352,7 @@ export const QUESTS = [
       return kind ? 'kind' : lunch ? 'lunch' : to.v;
     },
   },
-  ...JOURNEYS, ...ERRANDS, ...PEOPLE, ...DAILY,
+  ...JOURNEYS, ...ERRANDS, ...PEOPLE, ...DAILY, ...OUTINGS,
 ];
 // Lessons that lead straight into a trip, with the part that practises them.
 export const TRIPS = {

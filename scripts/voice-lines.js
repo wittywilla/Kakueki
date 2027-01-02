@@ -1,7 +1,7 @@
 // Every line the app can say out loud, worked out from the course. scripts/record-voice.js records them.
 import { readFileSync } from 'node:fs';
 import { letter, parseTokens, plain } from '../client/text.js'; import { QUESTS, FARES, GOODS } from '../client/quests.js'; import { MANGA } from '../client/manga-data.js'; import { conjugate } from '../client/conj.js'; import { LINES_ON_BOARD, nextStopText } from '../client/announce.js';
-import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/cast.js'; import { questLines } from './quest-lines.js';
+import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/cast.js'; import { questLines } from './quest-lines.js'; import { outingLines } from './outing-lines.js';
 import { voiceKey } from '../server/recordings.js';
 const ja = s => /[ぁ-ヶ一-龠]/.test(s || '');
 export const toKata = s => s.replace(/[ぁ-ゖ]/g, x => String.fromCharCode(x.charCodeAt(0) + 96));
@@ -34,6 +34,7 @@ export async function voiceLines(c) {
   for (let p = 1; p <= 14; p++) put(`電車は${p}番線から出ます。`); for (let n = 12; n <= 98; n++) for (const x of [10, 100]) put(`${n * x}円になります。`);
   for (const p of c.pitch || []) { const b = [...toKata(p.kana + 'が')]; b.splice(p.accent || b.length, 0, "'"); put(p.word + 'が', { kana: b.join('') }); }
   await questLines({ QUESTS, FARES, GOODS, ROLE, put, marked });
+  outingLines((t, w) => marked(t, ROLE[w]));
   // Switch the track has its own sentences, written with the particle in braces.
   const track = /^const P = (\[.*\]);$/m.exec(readFileSync(new URL('../client/games.js', import.meta.url), 'utf8')); if (!track) throw new Error('No sentences found for Switch the track'); for (const [t] of new Function('return ' + track[1])()) { const x = t.replace(/[{}]/g, ''); put(x, { read: x.replace(/ /g, '') }); }
   for (let p = 1; p <= 14; p++) { put(`${p}番線`); put(`${p}番線で待ちます。`); }
