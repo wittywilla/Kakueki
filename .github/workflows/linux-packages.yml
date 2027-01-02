@@ -3,6 +3,9 @@
 name: linux-packages
 on:
   workflow_dispatch:
+  push:
+    branches: ["claude/linux-packages-*"]
+    paths: ["rust/packaging/linux/**", ".github/workflows/linux-packages.yml"]
   pull_request:
     paths: ["rust/packaging/linux/**", ".github/workflows/linux-packages.yml"]
 
