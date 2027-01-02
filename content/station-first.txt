@@ -130,7 +130,7 @@
 @ akari-first3 | akari | N3, N2, N1 | first
 > こんにちは 。 各駅停車[かくえきていしゃ] の 運転士[うんてんし] を して いる アカリ です 。|Hello. I’m Akari. I drive the train that stops at every station.
 - 運転[うんてん] で 一番[いちばん] 難[むずか]しい こと は 何[なん] です か 。|What’s the hardest part of driving?
-= 止[と]まる こと です 。 目標[もくひょう] は 、 いつも 十[じっ]センチ 以内[いない] 。|Stopping. I always aim to be within ten centimetres.
+= 止[と]まる こと です 。 目標[もくひょう] は 、 いつも 十[じっ]センチ 以内[いない] 。|Stopping. I always aim to be within ten centimeters.
 - いつも 乗[の]って います 。 ありがとう ございます 。|I’m always on your train. Thank you.
 = そう 言[い]って もらえる と 、 早起[はやお]き した かい が あります 。|Hearing that makes getting up early worth it.
 

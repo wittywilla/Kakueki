@@ -5,7 +5,7 @@ import { SHOP } from './shop.js';
 import { buy, costLine, owns, ruby, mixed, said, J } from './collect.js';
 import { goodPic } from './good-pic.js';
 import { onlyJa } from './station-ja.js';
-const TABS = [['hat', 'Hats'], ['outfit', 'Clothes'], ['glasses', 'Glasses'], ['neck', 'Round the neck'], ['bag', 'Bags']], POSES = ['happy', 'wave', 'conductor', 'cheer', 'yum', 'proud', 'think', 'love', 'sing', 'surprised', 'excited', 'sleepy'];
+const TABS = [['hat', 'Hats'], ['outfit', 'Clothes'], ['glasses', 'Glasses'], ['neck', 'Around the neck'], ['bag', 'Bags']], POSES = ['happy', 'wave', 'conductor', 'cheer', 'yum', 'proud', 'think', 'love', 'sing', 'surprised', 'excited', 'sleepy'];
 export function wardrobePage(page, part) {
   page.classList.add('wardrobe'); let open = matchMedia('(min-width:900px)').matches, tab = TABS.some(t => t[0] === part) ? part : 'hat', pose = 0, trying = null; const first = { hat: 'cap' }, on = t => S.settings[t] || first[t] || 'bare-' + t;
   const look = h('div.wr-mike'), info = h('div.wr-info', { role: 'status' }), about = h('div'), tabs = h('div.cl-tabs', { role: 'group', 'aria-label': 'Kinds of clothes' }), grid = h('div.cl-grid');

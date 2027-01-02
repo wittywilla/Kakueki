@@ -1,6 +1,6 @@
 # My Room: how it works
 
-My Room is a small Japanese house to look round and decorate. Everything in it teaches its own word. This page sets out how things are earned, saved and placed, for anyone who wants to know, for server owners who'd like to add objects, and for anyone building another version of Kakueki that has to match.
+My Room is a small Japanese house to look around and decorate. Everything in it teaches its own word. This page sets out how things are earned, saved and placed, for anyone who wants to know, for server owners who'd like to add objects, and for anyone building another version of Kakueki that has to match.
 
 Nothing in the course depends on My Room. Points come only from studying and can't be bought. Nothing is random, nothing runs out, nothing is taken back after a break, and things that suit a season can be had all year.
 
@@ -118,7 +118,7 @@ A backup comes back exactly as it was. One from an older server has no wallet, s
 | `days` | Days tapped in, in total. Gaps don't matter |
 | `answers` | Answers, right or wrong |
 | `stories`, `quests`, `endings`, `talks` | Finished at least once. `endings` counts different ones |
-| `exams`, `writing` | Practice tests taken, characters practised |
+| `exams`, `writing` | Practice tests taken, characters practiced |
 | `people` | 1 after talking to somebody at My Station, 12 after meeting everybody |
 | `stops`, with or without `of` | Finished stops, on one line or on all of them |
 | `line`, with `of` | 1 once every stop on that line is finished |
@@ -157,4 +157,4 @@ Drawings have to be original. Real brands, railways, cards and characters can't 
 
 ## Adding clothes
 
-Mike is drawn in a 200 by 200 square. The body is between 65 and 135 across and 140 and 195 down, and the eyes are at 73 and 127 across, 108 down. Clothes live in [`client/wear.js`](../client/wear.js). Each has a `shape`, which gets Mike's outline, and a `detail` on top. An outfit's `sleeve` is a colour: the sleeves are drawn along the arms, wherever they are, so they fit every pose.
+Mike is drawn in a 200 by 200 square. The body is between 65 and 135 across and 140 and 195 down, and the eyes are at 73 and 127 across, 108 down. Clothes live in [`client/wear.js`](../client/wear.js). Each has a `shape`, which gets Mike's outline, and a `detail` on top. An outfit's `sleeve` is a color: the sleeves are drawn along the arms, wherever they are, so they fit every pose.

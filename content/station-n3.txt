@@ -87,7 +87,7 @@
 @ maimai3-speed | maimai | N3
 > 昨日[きのう] 、 つい スピード を 出[だ]しすぎて … 葉[は]っぱ を 一枚[いちまい] 、 追[お]い越[こ]して しまいました 。|Yesterday I got carried away and went too fast… I overtook a leaf.
 - 危[あぶ]ない です よ 。|That’s dangerous!
-= 反省[はんせい] して います 。 葉[は]っぱ に も 、 ちゃんと 謝[あやま]りました 。|I’ve learnt my lesson. I apologised to the leaf too.
+= 反省[はんせい] して います 。 葉[は]っぱ に も 、 ちゃんと 謝[あやま]りました 。|I’ve learned my lesson. I apologized to the leaf too.
 - 調子[ちょうし] が いい んです ね 。|You must be in good form.
 = はい 。 この 調子[ちょうし] なら 、 秋[あき] まで に 売店[ばいてん] へ 行[い]けそう です 。|I am. At this rate, I should reach the kiosk by autumn.
 
@@ -200,7 +200,7 @@
 > うち は 、 料理[りょうり] は ナオ 、 皿洗[さらあら]い は 僕[ぼく] 、 と いう 決[き]まり な んです 。|At home, the rule is that Nao cooks and I wash up.
 - うまく 分担[ぶんたん] して います ね 。|That’s a good way to share it.
 = 最初[さいしょ] は 交代[こうたい] だった んです が 、 僕[ぼく] の 当番[とうばん] の 日[ひ] だけ 、 なぜ か 外食[がいしょく] に なって 。|We used to take turns, but whenever it was my day, we somehow ended up eating out.
-- ナオさん の 料理[りょうり] は 何[なに] が 好[す]き です か 。|What’s your favourite of Nao’s dishes?
+- ナオさん の 料理[りょうり] は 何[なに] が 好[す]き です か 。|What’s your favorite of Nao’s dishes?
 = 失敗[しっぱい] した 日[ひ] の チャーハン です 。 あれ は 、 お店[みせ] で は 食[た]べられません から 。|The fried rice, on days it goes wrong. You can’t get that one at the diner.
 
 @ sato3-friday | sato | N3 | time:evening
@@ -222,7 +222,7 @@
 - プロ でも 焦[こ]がす んです ね 。|So even professionals burn things.
 = 焦[こ]がした 数[かず] なら 、 誰[だれ] に も 負[ま]けません よ 。 だから プロ な んです 。|Nobody’s burnt more than I have. That’s what makes me a professional.
 - 何[なに] を 作[つく]って いた んです か 。|What were you making?
-= プリン の カラメル です 。 常連[じょうれん] の 駅長[えきちょう] に は 、 「 大人[おとな] の 味[あじ] 」 と 言[い]って おきます 。|Caramel for the puddings. I’ll tell Mike it’s “a flavour for grown-ups”.
+= プリン の カラメル です 。 常連[じょうれん] の 駅長[えきちょう] に は 、 「 大人[おとな] の 味[あじ] 」 と 言[い]って おきます 。|Caramel for the puddings. I’ll tell Mike it’s “a flavor for grown-ups”.
 
 @ nao3-sea | nao | N3 | knows:sea
 > 海[うみ] が 好[す]き だ って 聞[き]きました よ 。 うみねこ の 市場[いちば]=:market 、 朝[あさ] 六時[ろくじ] が おすすめ です 。|I hear you like the sea. The market at Umineko is best at six in the morning.
@@ -290,8 +290,8 @@
 @ sora3-sky | sora | N3 | time:evening
 > 夕方[ゆうがた] の 空[そら] って 、 誰[だれ] が 塗[ぬ]って いる の か な 。|I wonder who paints the evening sky.
 - きっと すごく 急[いそ]いで 塗[ぬ]って いる よ 。|They must paint very fast.
-= だから 色[いろ] が 混[ま]ざっちゃう んだ 。 ソラ と 同[おな]じ だ 。|That’s why the colours get mixed up. Same as me.
-- ソラちゃん なら 何色[なにいろ] に する ？|What colour would you make it?
+= だから 色[いろ] が 混[ま]ざっちゃう んだ 。 ソラ と 同[おな]じ だ 。|That’s why the colors get mixed up. Same as me.
+- ソラちゃん なら 何色[なにいろ] に する ？|What color would you make it?
 = 紫[むらさき] と 、 メロンソーダ ！|Purple, and melon soda!
 
 @ haru3-came | haru | N3 | came

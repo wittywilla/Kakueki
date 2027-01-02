@@ -11,8 +11,8 @@ test('no shop row, gift or card drawing is the story card', () => {
   assert.doesNotMatch(file('card.css'), /\.ic-story/); assert.doesNotMatch(file('card.js'), /コトコト|Kotokoto|^ {2}story:/m);
 });
 test('the story card never reads or changes points', () => { assert.doesNotMatch(file('story-card.js').replace(/^\/\/.*$/gm, ''), /wallet|points|\bapi\b|\bS\./); });
-test('stories never show the personal card', () => {
-  for (const n of readdirSync(new URL('../client/', import.meta.url)).filter(x => x.endsWith('.js') && !['card.js', 'app.js', 'ride-play.js', 'ride-rounds.js'].includes(x))) assert.doesNotMatch(file(n), /icCard|NyaPass|ニャパス/, n);
+test('stories never show the personal card', () => { // good-pic.js is the collection, where card designs are chosen
+  for (const n of readdirSync(new URL('../client/', import.meta.url)).filter(x => x.endsWith('.js') && !['card.js', 'good-pic.js', 'app.js', 'ride-play.js', 'ride-rounds.js'].includes(x))) assert.doesNotMatch(file(n), /icCard|NyaPass|ニャパス/, n);
 });
 test('the only thing a story saves is its ending, once, for the reward', () => {
   const calls = file('scenes.js').match(/\b(?:api|send)\('[^)]*/g); assert.equal(calls.length, 1); assert.match(calls[0], /^send\('scenes', \{ id, ending/);

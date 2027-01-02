@@ -1,7 +1,7 @@
 // My Station, N2. Every answer is a good answer. The format is explained in docs/CONTENT.md.
 
 @ mike2-delay | mike | N2
-> 遅延[ちえん] の お詫[わ]び を する たび に 、 待[ま]って くださる 方[かた] の 優[やさ]しさ に 救[すく]われて います 。|Every time I apologise for a delay, I’m saved by how kind people are about waiting.
+> 遅延[ちえん] の お詫[わ]び を する たび に 、 待[ま]って くださる 方[かた] の 優[やさ]しさ に 救[すく]われて います 。|Every time I apologize for a delay, I’m saved by how kind people are about waiting.
 - 怒[おこ]る 人[ひと] も いる でしょう 。|Some people must get angry.
 = ええ 。 でも 、 怒[おこ]って いる 方[かた] ほど 、 急[いそ]ぐ 理由[りゆう] が ある もの です 。 まず 伺[うかが]う こと に して います 。|They do. But the angrier someone is, the better their reason for hurrying tends to be. So I start by listening.
 - 安全[あんぜん] の ため なら 仕方[しかた] が ない です よ 。|It can’t be helped if it’s for safety.
@@ -52,7 +52,7 @@
 @ penda2-walk | penda | N2
 > 健康診断[けんこうしんだん] で 「 もっと 歩[ある]く よう に 」 と 言[い]われまして 。 足[あし] の 長[なが]さ も 考慮[こうりょ] して ほしい もの です 。|At my check-up, they told me to walk more. I do wish they’d take the length of my legs into account.
 - 歩数[ほすう] なら 負[ま]けない の では ？|Surely you’d win on number of steps?
-= そこ に 気[き] が つく と は 。 確[たし]か に 昨日[きのう] だけ で 三万歩[さんまんぽ] でした 。 進[すす]んだ の は 二[に]キロ です が 。|How clever of you to notice. I did thirty thousand yesterday alone. It was only two kilometres, mind you.
+= そこ に 気[き] が つく と は 。 確[たし]か に 昨日[きのう] だけ で 三万歩[さんまんぽ] でした 。 進[すす]んだ の は 二[に]キロ です が 。|How clever of you to notice. I did thirty thousand yesterday alone. It was only two kilometers, mind you.
 - 一緒[いっしょ] に 歩[ある]きましょう か 。|Shall we walk together?
 = ぜひ 。 ホーム の 端[はし] まで なら 、 仕事[しごと] の 範囲内[はんいない] です 。|Please. As far as the end of the platform counts as work.
 
@@ -115,7 +115,7 @@
 @ mimi2-trend | mimi | N2
 > 新[あたら]しい おにぎり 、 具[ぐ] を 何[なに] に する か で 、 三日[みっか] も 迷[まよ]って る んだ よ ね 。|I’ve been going back and forth for three days over what to put in our new rice ball.
 - 鮭[さけ] は どう です か 。|How about salmon?
-= やっぱり 鮭[さけ] か な 。 定番[ていばん] に は 、 定番[ていばん] に なる だけ の 理由[りゆう] が ある もん ね 。|Maybe salmon after all. Favourites are favourites for a reason.
+= やっぱり 鮭[さけ] か な 。 定番[ていばん] に は 、 定番[ていばん] に なる だけ の 理由[りゆう] が ある もん ね 。|Maybe salmon after all. Favorites are favorites for a reason.
 - カレー は どう です か 。|How about curry?
 = それ 、 ナオさん に 相談[そうだん] して みる ！ 食堂[しょくどう] と 一緒[いっしょ] に 作[つく]れたら 、 面白[おもしろ]い か も 。|I’ll ask Nao about that! It could be fun to make one together with the diner.
 
@@ -142,7 +142,7 @@
 
 @ kumada2-season | kumada | N2
 > 旬[しゅん] の もの を 食[た]べる と 、 カレンダー を 見[み]なくて も 季節[きせつ] が 分[わ]かります 。 舌[した] が 覚[おぼ]えて いる んです ね 。|When you eat what’s in season, you can tell the time of year without a calendar. Your tongue remembers.
-- 一番[いちばん] 好[す]き な 季節[きせつ] は いつ です か 。|What’s your favourite season?
+- 一番[いちばん] 好[す]き な 季節[きせつ] は いつ です か 。|What’s your favorite season?
 = 秋[あき] … と 言[い]いたい ところ です が 、 正直[しょうじき] 、 目[め] の 前[まえ] に ある 季節[きせつ] に 弱[よわ]い です 。|I’d like to say autumn… but honestly, I fall for whichever one’s on my plate.
 - ぜいたく な カレンダー です ね 。|That’s a luxurious calendar.
 = ええ 。 ただ 、 めくる たび に 体重[たいじゅう] も 増[ふ]える の が 難点[なんてん] です 。|It is. The one drawback is that I put on weight with every page.
@@ -166,7 +166,7 @@
 - 何[なん]皿[さら] 食[た]べた んです か 。|How many plates did you have?
 = 数[かぞ]えない の が 礼儀[れいぎ] か と 思[おも]いまして 。 お互[たが]い の ため に 。|I felt it was more polite not to count. For everyone’s sake.
 - 遠慮[えんりょ] は した んです か 。|Did you hold back at all?
-= もちろん 。 デザート の 列[れつ] で は 、 二回[にかい] ほど 順番[じゅんばん] を 譲[ゆず]りました 。|Of course. I let people go ahead of me twice in the dessert queue.
+= もちろん 。 デザート の 列[れつ] で は 、 二回[にかい] ほど 順番[じゅんばん] を 譲[ゆず]りました 。|Of course. I let people go ahead of me twice in the dessert line.
 
 @ akari2-brake | akari | N2
 > 雨[あめ] の 日[ひ] は レール が 滑[すべ]る ので 、 早[はや]め に ブレーキ を かける んです 。 人付[ひとづ]き合[あ]い と 似[に]て います よね 。|The rails get slippery when it rains, so I brake early. It’s a bit like dealing with people.
@@ -199,7 +199,7 @@
 @ sato2-remote | sato | N2
 > 在宅勤務[ざいたくきんむ] の 日[ひ] も 、 つい この 駅[えき] まで 来[き]て しまう んです 。 体[からだ] が 勝手[かって] に 。|Even on days I work from home, I end up coming to this station. My body does it on its own.
 - 習慣[しゅうかん] って 怖[こわ]い です ね 。|Habits are powerful.
-= でも 、 改札[かいさつ] で 引[ひ]き返[かえ]す だけ で 、 仕事[しごと] に 行[い]った 気[き] に なれる んです よ 。|But turning round at the gates is enough to feel like I’ve gone to work.
+= でも 、 改札[かいさつ] で 引[ひ]き返[かえ]す だけ で 、 仕事[しごと] に 行[い]った 気[き] に なれる んです よ 。|But turning around at the gates is enough to feel like I’ve gone to work.
 - 散歩[さんぽ] だ と 思[おも]えば いい んです よ 。|Just think of it as a walk.
 = なるほど 、 交通費[こうつうひ] も かからない し 。 前向[まえむ]き に 検討[けんとう] … いや 、 採用[さいよう] します 。|I see, and there’s no fare to pay. I’ll give it due consider… No, I’ll take it on.
 
@@ -227,7 +227,7 @@
 @ haruko2-change | haruko | N2
 > 終点[しゅうてん] まで 乗[の]る 楽[たの]しみ は 、 目的[もくてき] が ない こと に 尽[つ]きる と 思[おも]う んです 。|For me, the joy of riding to the end of the line is simply that there’s no reason to go.
 - 着[つ]いたら 、 何[なに] を する んです か 。|What do you do when you get there?
-= 駅[えき] の 周[まわ]り を 一周[いっしゅう] して 、 一番[いちばん] 立派[りっぱ] な 木[き] を 決[き]めて 、 帰[かえ]って きます 。|I walk once round the station, decide which tree is the finest, and come home.
+= 駅[えき] の 周[まわ]り を 一周[いっしゅう] して 、 一番[いちばん] 立派[りっぱ] な 木[き] を 決[き]めて 、 帰[かえ]って きます 。|I walk once around the station, decide which tree is the finest, and come home.
 - 忙[いそが]しい 人[ひと] ほど 、 必要[ひつよう] かも しれません ね 。|The busier you are, the more you might need that.
 = ええ 。 ペン田[だ]さん に も 、 一度[いちど] 勧[すす]めて みました 。 会議[かいぎ] が 入[はい]った そう です 。|Yes. I suggested it to Penda once. Apparently a meeting came up.
 
@@ -262,7 +262,7 @@
 @ sora2-adult | sora | N2
 > 大人[おとな] って 、 「 また 今度[こんど] 」 って 言[い]う けど 、 今度[こんど] って 何曜日[なんようび] ？|Grown-ups always say “another time”. What day is another time?
 - … 耳[みみ] が 痛[いた]い です 。|…That’s hit home.
-= 痛[いた]い の ？ 大丈夫[だいじょうぶ] ？ 絆創膏[ばんそうこう] 、 ある よ 。 電車[でんしゃ] の やつ 。|Does it hurt? Are you okay? I’ve got a plaster. It’s got trains on.
+= 痛[いた]い の ？ 大丈夫[だいじょうぶ] ？ 絆創膏[ばんそうこう] 、 ある よ 。 電車[でんしゃ] の やつ 。|Does it hurt? Are you okay? I’ve got a bandage. It’s got trains on.
 - じゃあ 、 今[いま] 遊[あそ]ぼう か 。|How about we play right now, then?
 = やった ！ じゃあ 、 影[かげ]踏[ふ]み ！ ミケ駅長[えきちょう] の 影[かげ] は 、 帽子[ぼうし] も 入[い]れて いい よ ！|Yay! Shadow tag! And if you step on Mike’s shadow, the hat counts too!
 

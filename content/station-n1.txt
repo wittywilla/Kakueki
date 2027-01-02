@@ -78,23 +78,23 @@
 = 学会[がっかい] に 報告[ほうこく] す べき でしょう か 。 ただ 、 証拠[しょうこ] は よだれ … いえ 、 オイル だけ です 。|Should I report it to the academics? The only evidence is some drool… I mean, oil.
 
 @ ponkotsu1-obsolete | ponkotsu | N1
-> 「 時代遅[じだいおく]れ 」 と 言[い]われる こと も あります が 、 流行[りゅうこう] は 巡[めぐ]る もの 。 あと 一周[いっしゅう] で 最先端[さいせんたん] です 。|Some call me outdated, but fashions come round again. One more lap and I’ll be cutting edge.
+> 「 時代遅[じだいおく]れ 」 と 言[い]われる こと も あります が 、 流行[りゅうこう] は 巡[めぐ]る もの 。 あと 一周[いっしゅう] で 最先端[さいせんたん] です 。|Some call me outdated, but fashions come around again. One more lap and I’ll be cutting edge.
 - その 前向[まえむ]き さ 、 見習[みなら]いたい です 。|I want to be that positive.
 = 後[うし]ろ を 向[む]く 機能[きのう] が 、 もとより 備[そな]わって おりません 。 首[くび] が 回[まわ]らない ので 。|I was never built to look back. My neck doesn’t turn.
 - 昔[むかし] の もの に は 味[あじ] が あります 。|Old things have character.
-= 味[あじ] … 。 先日[せんじつ] なめて みた ところ 、 鉄[てつ] と 、 かすか な 哀愁[あいしゅう] でした 。|Character has a flavour? I licked myself the other day. Iron, with a hint of melancholy.
+= 味[あじ] … 。 先日[せんじつ] なめて みた ところ 、 鉄[てつ] と 、 かすか な 哀愁[あいしゅう] でした 。|Character has a flavor? I licked myself the other day. Iron, with a hint of melancholy.
 
 @ maimai1-philosophy | maimai | N1
-> 「 急[いそ]がば 回[まわ]れ 」 と 申[もう]します が 、 私[わたし] の 場合[ばあい] 、 回[まわ]って いる 間[あいだ] に 季節[きせつ] が 一[ひと]つ 終[お]わって しまいます 。|“More haste, less speed: take the long way round,” they say. In my case, a whole season ends while I’m going round.
+> 「 急[いそ]がば 回[まわ]れ 」 と 申[もう]します が 、 私[わたし] の 場合[ばあい] 、 回[まわ]って いる 間[あいだ] に 季節[きせつ] が 一[ひと]つ 終[お]わって しまいます 。|“More haste, less speed: take the long way round,” they say. In my case, a whole season ends while I’m going around.
 - その 分[ぶん] 、 多[おお]く の 季節[きせつ] を 道連[みちづ]れ に できます ね 。|Then you get to travel in the company of more seasons.
-= … しばらく 、 その お言葉[ことば] を 噛[か]みしめさせて ください 。 夕方[ゆうがた] まで 。|…Please let me savour those words for a while. Until this evening.
+= … しばらく 、 その お言葉[ことば] を 噛[か]みしめさせて ください 。 夕方[ゆうがた] まで 。|…Please let me savor those words for a while. Until this evening.
 - まっすぐ 行[い]った 方[ほう] が いい です よ 。|You’d better go straight, then.
 = ええ 。 ところが 、 まっすぐ 進[すす]んだ つもり で 、 なぜ か 渦[うず] を 描[えが]いて しまう の です 。 家柄[いえがら] でしょう か 。|I should. But even when I mean to go straight, I somehow trace a spiral. It must run in the shell.
 
 @ maimai1-express | maimai | N1 | do:wait,watch,board
 > あの 轟音[ごうおん] と ともに 通過[つうか] して いく 一瞬[いっしゅん] 。 風圧[ふうあつ] に 耐[た]えて こそ 、 真[しん] の 愛好家[あいこうか] と いう もの です 。|That one thundering moment as it goes by. A true enthusiast must withstand the wind.
 - 飛[と]ばされた こと は ありません か 。|Have you ever been blown away?
-= 一度[いちど] だけ 。 あれ は 私[わたし] の 生涯[しょうがい] における 、 最高速度[さいこうそくど] でした 。|Just once. It was the fastest I’ve ever travelled in my life.
+= 一度[いちど] だけ 。 あれ は 私[わたし] の 生涯[しょうがい] における 、 最高速度[さいこうそくど] でした 。|Just once. It was the fastest I’ve ever traveled in my life.
 - その 情熱[じょうねつ] に は 敬服[けいふく] します 。|I admire your passion.
 = 遅[おそ]い 者[もの] の 情熱[じょうねつ] は 、 冷[さ]める の も 遅[おそ]い の です 。|When you’re slow, your passions are slow to cool as well.
 
@@ -180,7 +180,7 @@
 - 一度[いちど] 始発[しはつ] に 乗[の]って みます 。|I’ll have to try the first train.
 = ぜひ 。 進行方向[しんこうほうこう] 右側[みぎがわ] へ 。 ただし 、 寝過[ねす]ごして も 責任[せきにん] は 負[お]いかねます 。|Do. Sit on the right, facing forward. But I can’t accept responsibility if you sleep through it.
 - 毎朝[まいあさ] 恨[うら]んで いる んです ね 。|So you do hold a grudge every morning.
-= 目覚[めざ]まし三台[さんだい] に 対[たい]して は 、 根深[ねぶか]い もの が あります 。|My feelings towards those three alarm clocks run deep.
+= 目覚[めざ]まし三台[さんだい] に 対[たい]して は 、 根深[ねぶか]い もの が あります 。|My feelings toward those three alarm clocks run deep.
 
 @ akari1-crew | akari | N1
 > 指差[ゆびさ]し確認[かくにん] が 身[み] に 染[し]み付[つ]いて しまって 、 先日[せんじつ] 、 喫茶店[きっさてん] で 「 ケーキ 、 よし 」 と 。|Pointing and calling is so ingrained in me that the other day, in a café, I went, “Cake, check!”
@@ -208,7 +208,7 @@
 - 研[と]いで おけ 、 と いう こと です ね 。|So keep them sharp.
 = ええ 。 研[と]いで 、 めったに 抜[ぬ]かない 。 それ が 一番[いちばん] いい 。|Yes. Keep them sharp, and hardly ever draw them. That’s best.
 - 含蓄[がんちく] が あります 。|There’s a lot in that.
-= と 、 指[ゆび] に 絆創膏[ばんそうこう] を 巻[ま]いた 男[おとこ] が 申[もう]して おります 。|So says the man with a plaster on his finger.
+= と 、 指[ゆび] に 絆創膏[ばんそうこう] を 巻[ま]いた 男[おとこ] が 申[もう]して おります 。|So says the man with a bandage on his finger.
 
 @ nao1-recipe | nao | N1
 > 祖母[そぼ] の レシピ 、 「 塩[しお] 、 適量[てきりょう] 」 「 火[ひ] 、 いい 頃合[ころあ]い で 」 ばかり で 。 暗号解読[あんごうかいどく] に 十年[じゅうねん] かかりました 。|My grandmother’s recipes all say “salt, as needed” and “heat until it’s about right”. It took me ten years to crack the code.
@@ -246,7 +246,7 @@
 = 有意義[ゆういぎ] に しよう と した 瞬間[しゅんかん] 、 無駄[むだ] は 効[き]かなく なる 。 … これ 、 われながら 名言[めいげん] じゃ ない ？|The moment you try to make it worthwhile, wasted time stops working. …That’s rather quotable, if I say so myself.
 
 @ haru1-playlist | haru | N1 | do:music,phone,sit,wait
-> 機械[きかい] に 薦[すす]められる 曲[きょく] が 的確[てきかく] すぎて 、 自分[じぶん] の 底[そこ] の 浅[あさ]さ を 思[おも]い知[し]らされる んだ よね 。|The songs it recommends are so spot on that it makes me realise how shallow I am.
+> 機械[きかい] に 薦[すす]められる 曲[きょく] が 的確[てきかく] すぎて 、 自分[じぶん] の 底[そこ] の 浅[あさ]さ を 思[おも]い知[し]らされる んだ よね 。|The songs it recommends are so spot on that it makes me realize how shallow I am.
 - たまに は 裏[うら] を かいて みたら ？|Why not throw it off the scent now and then?
 = やった 。 民謡[みんよう] と 鯨[くじら] の 声[こえ] を 交互[こうご] に 流[なが]したら 、 今[いま] や 「 鯨[くじら]民謡[みんよう] 」 を 薦[すす]めて くる 。 しかも 良[い]い 。|I tried. I alternated folk songs and whale song, and now it recommends whale folk. And it’s good.
 - 好[この]み が はっきり して いる だけ だ よ 。|You just know what you like.

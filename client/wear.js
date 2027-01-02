@@ -1,6 +1,6 @@
 // Mike's clothes. Every piece is drawn on the same 200 x 200 cat as mascot.js, whose body runs from x 65 to 135 and y 140 to 195, with the eyes at 73 and 127, 108.
 // Each has a shape (outlined, and also drawn in white as the sticker edge) and details on top. Fixed markup only, and no ids.
-// Arms move from pose to pose, so an outfit only names its sleeve colour and mascot.js draws the sleeve along whichever arm there is.
+// Arms move from pose to pose, so an outfit only names its sleeve color and mascot.js draws the sleeve along whichever arm there is.
 const INK = '#4A353B', GOLD = '#FFCB4D', RED = '#E9575A', NAVY = '#34456B', WHITE = '#FFFDF8', STRAW = '#EBCB7E';
 const p = (d, f, more = '') => `<path d="${d}" fill="${f}" ${more}/>`, ln = (d, c = INK, w = 3) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}"/>`, c = (x, y, r, f, more = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${more}/>`, r = (x, y, w, h, f, q = 2, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${q}" fill="${f}" ${more}/>`;
 const ink = w => `stroke="${INK}" stroke-width="${w}"`, at = (x, y, a, k, body) => `<g transform="translate(${x} ${y}) rotate(${a}) scale(${k})">${body}</g>`, each = (list, f) => list.map(f).join('');

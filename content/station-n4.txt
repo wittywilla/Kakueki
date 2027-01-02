@@ -64,7 +64,7 @@
 = 本当[ほんとう] です ね ！ もう 三十年[さんじゅうねん] 、 読[よ]んで いません 。|You’re right! I haven’t read it for thirty years.
 
 @ ponkotsu4-joke | ponkotsu | N4
-> 新[あたら]しい 冗談[じょうだん] を 覚[おぼ]えました 。 聞[き]いて くれます か 。|I’ve learnt a new joke. Will you listen to it?
+> 新[あたら]しい 冗談[じょうだん] を 覚[おぼ]えました 。 聞[き]いて くれます か 。|I’ve learned a new joke. Will you listen to it?
 - はい 、 聞[き]かせて ください 。|Yes, let’s hear it.
 = 切符[きっぷ] が 一枚[いちまい] 、 切符[きっぷ] が 二枚[にまい] … 終[お]わり です 。 どう でした か 。|One ticket, two tickets… The end. How was it?
 - 短[みじか]い の を お願[ねが]いします 。|A short one, please.
@@ -85,18 +85,18 @@
 = ここ です 。 一番[いちばん] いい 駅[えき] の 、 一番線[いちばんせん] です 。|Right here. Platform one of the number one station.
 
 @ maimai4-house | maimai | N4
-> 家[いえ] を 持[も]って 旅行[りょこう] する の は … とても 便利[べんり] です 。|Travelling with your house… is very handy.
+> 家[いえ] を 持[も]って 旅行[りょこう] する の は … とても 便利[べんり] です 。|Traveling with your house… is very handy.
 - 重[おも]く ありません か 。|Isn’t it heavy?
 = 重[おも]い です 。 だから 、 家具[かぐ] は いす 一[ひと]つ だけ に しました 。|It is. So I only have one piece of furniture, a chair.
 - ホテル が いらない んです ね 。|So you don’t need a hotel.
 = はい 。 でも 、 朝[あさ]ご飯[はん] は 付[つ]いて いません 。|No. But breakfast isn’t included.
 
 @ maimai4-missed | maimai | N4
-> 昨日[きのう] 、 急行[きゅうこう] に 乗[の]れません でした 。 あと 三十[さんじゅっ]センチ でした 。|I didn’t catch the express yesterday. I was thirty centimetres away.
+> 昨日[きのう] 、 急行[きゅうこう] に 乗[の]れません でした 。 あと 三十[さんじゅっ]センチ でした 。|I didn’t catch the express yesterday. I was thirty centimeters away.
 - 残念[ざんねん] でした ね 。|What a shame.
 = いいえ 。 近[ちか]く で 見[み]られて 、 うれしかった です 。|Not at all. I was happy to see it so close up.
 - 次[つぎ] は 、 きっと 乗[の]れます よ 。|I’m sure you’ll catch the next one.
-= はい 。 もう 並[なら]んで います 。 明日[あした] の 急行[きゅうこう] に 。|Yes. I’m already in the queue. For tomorrow’s.
+= はい 。 もう 並[なら]んで います 。 明日[あした] の 急行[きゅうこう] に 。|Yes. I’m already in line. For tomorrow’s.
 
 @ maimai4-cabbage | maimai | N4 | do:eat,sit,order
 > 白菜[はくさい] は 、 半分[はんぶん] は 食[た]べて 、 半分[はんぶん] は 布団[ふとん] に します 。|With a cabbage leaf, I eat half, and use half as a blanket.
@@ -166,7 +166,7 @@
 - じゃあ 、 半分[はんぶん] ずつ に しましょう 。|Then let’s go halves.
 = いい んです か ！ 大[おお]きい 方[ほう] を どうぞ 。|Really? You take the bigger half.
 - 三人[さんにん] なら 三種類[さんしゅるい] です ね 。|With three people, it’s three kinds.
-= すごい 計算[けいさん] です 。 友[とも]だち を 増[ふ]やしましょう 。|What brilliant maths. Let’s make more friends.
+= すごい 計算[けいさん] です 。 友[とも]だち を 増[ふ]やしましょう 。|What brilliant math. Let’s make more friends.
 
 @ akari4-stop | akari | N4
 > 電車[でんしゃ] が 止[と]まる 時[とき] 、 お客[きゃく]さん が 起[お]きない と 、 うれしい んです 。|When I stop and nobody wakes up, I feel so proud.
@@ -197,7 +197,7 @@
 = よかった 。 僕[ぼく] だけ だ と 思[おも]って いました 。|That’s a relief. I thought it was just me.
 
 @ sato4-curry | sato | N4
-> 昨日[きのう] 、 僕[ぼく] が カレー を 作[つく]りました 。 ナオ は 「 新[あたら]しい 味[あじ] 」 と 言[い]いました 。|I made curry last night. Nao said it was “a new kind of flavour”.
+> 昨日[きのう] 、 僕[ぼく] が カレー を 作[つく]りました 。 ナオ は 「 新[あたら]しい 味[あじ] 」 と 言[い]いました 。|I made curry last night. Nao said it was “a new kind of flavor”.
 - 何[なに] を 入[い]れた んです か 。|What did you put in it?
 = 砂糖[さとう] と 塩[しお] を 間違[まちが]えた だけ です 。|I just mixed up the sugar and the salt.
 - 優[やさ]しい です ね 。|Nao’s kind.
@@ -208,7 +208,7 @@
 - お帰[かえ]りなさい 。|Welcome home.
 = ただいま 。 あ 、 いい におい 。 今夜[こんや] は シチュー です ね 。|Thanks, it’s good to be home. Oh, that smell. It’s stew tonight.
 - 今日[きょう] は どう でした か 。|How was your day?
-= 会議[かいぎ] が 三[みっ]つ 。 でも 、 一[ひと]つ は お菓子[かし] が 出[で]ました 。|Three meetings. But one of them had biscuits.
+= 会議[かいぎ] が 三[みっ]つ 。 でも 、 一[ひと]つ は お菓子[かし] が 出[で]ました 。|Three meetings. But one of them had cookies.
 
 @ nao4-new | nao | N4
 > 新[あたら]しい メニュー を 考[かんが]えて いる んです 。 卵[たまご] と 豆腐[とうふ] なら 、 どっち を 食[た]べたい です か 。|I’m thinking up a new dish. Which would you rather eat, egg or tofu?
@@ -255,7 +255,7 @@
 @ haru4-essay | haru | N4
 > レポート を 書[か]かなければ ならない のに 、 部屋[へや] の 掃除[そうじ] を して しまいました 。|I had to write an essay, and I ended up cleaning my room instead.
 - よく 分[わ]かります 。|I know exactly what you mean.
-= 本棚[ほんだな] まで 色[いろ] の 順番[じゅんばん] に 並[なら]べました 。 とても きれい です 。|I even put my books in order of colour. It looks great.
+= 本棚[ほんだな] まで 色[いろ] の 順番[じゅんばん] に 並[なら]べました 。 とても きれい です 。|I even put my books in order of color. It looks great.
 - いつ まで です か 。|When’s it due?
 = 明日[あした] です 。 … 今[いま] から 帰[かえ]ります 。 たぶん 。|Tomorrow. …I’m going home now. Probably.
 

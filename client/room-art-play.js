@@ -1,7 +1,7 @@
 import { P, R, C, E, p, r, c, e, ln, tx, down, many, at, ring, shine, dots, smile, blush, steam, INK } from './room-draw.js';
 const RED = '#D9483B', GOLD = '#F2C14E', WOOD = '#B97B4A', WOOD2 = '#96603A', PALE = '#E8C48C', IRON = '#55585E', STEEL = '#DCE3E4', NAVY = '#34456B', PAPER = '#FFFBEF';
 const crane = (x, y, k, f, f2) => at(x, y, P('M-6 0L-28-26L-6-16L4-4z', f2, 2 / k) + P('M-14-4L8-14L14 0H-4z', f, 2 / k) + P('M2-4L14-30L16-4z', f, 2 / k) + P('M12-2L26-22L30-18L24-18L16 0z', f, 2 / k) + P('M-10-2L-26-12L-6-10z', f, 2 / k), k);
-// A model of the train that runs on each line, in that line's colour.
+// A model of the train that runs on each line, in that line's color.
 const model = f => R(-54, -6, 108, 5, WOOD2, 2) + [-38, -24, 24, 38].map(x => C(x, -9, 4.400, IRON)).join('') + P('M-48-12V-32Q-48-38-42-38H34Q48-36 51-20V-12z', f) + r(-46, -18, 95, 4, '#fff') + many(4, i => R(-40 + i * 16, -33, 11, 11, '#CDEBF6', 2)) + P('M30-33h6q8 2 11 11H30z', '#CDEBF6', 2) + C(46, -16, 2.400, GOLD) + ln('M-22-38l6-3 6 3', INK, 2);
 const dial = (x, y, q) => C(x, y, q, PAPER) + ring(12, i => r(-1.200, -q + 3.400, 2.400, i % 3 ? 4 : 7, '#33242A')).replace(/^/, `<g transform="translate(${x} ${y})">`) + '</g>' + ln(`M${x} ${y}V${y - q * .7}`, '#33242A', 3) + ln(`M${x} ${y}l${q * .4} ${q * .26}`, '#33242A', 4) + c(x, y, 3, RED);
 export default {

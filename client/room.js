@@ -1,4 +1,4 @@
-// My Room: a small Japanese house to look round, learn from and decorate. The picture is room-scene.js, the rules are room-rules.js, what's built in is house.js, and what there is to put in it is things.js.
+// My Room: a small Japanese house to look around, learn from and decorate. The picture is room-scene.js, the rules are room-rules.js, what's built in is house.js, and what there is to put in it is things.js.
 import { h, add, fill, S, api, toast, sheet, era, ours } from './core.js';
 import { THINGS, thingOf } from './things.js';
 import { roomScene, loadArt, picture, calm } from './room-scene.js';
@@ -47,7 +47,7 @@ export function roomPage(page, part, sub) {
   const change = (next, words, nextLook) => { undo.push([things, look]); if (undo.length > 60) undo.shift(); things = next; if (nextLook) look = nextLook; draw(); save(); tools(); drawTray(); if (words) said.textContent = words; };
   const back = () => { if (hand) return drop(false); const u = undo.pop(); if (!u) return; [things, look] = u; draw(); save(); tools(); drawTray(); said.textContent = 'Undone.'; };
 
-  // ---- going round the house ----
+  // ---- going around the house ----
   function go(id, focus = true) { if (id === room) return; if (hand) drop(true); stopCard(''); room = id; if (!groupsIn(id).some(g => g[0] === group) && !(id === 'tatami' && LOOKS.includes(group))) group = groupsIn(id)[0][0]; history.replaceState(null, '', '#/room' + (id === 'tatami' ? '' : '/' + id)); draw(); tools(); drawTray(); drawDoors(); said.textContent = ''; if (focus) doors.querySelector('[aria-current]')?.focus({ preventScroll: true }); }
   function drawDoors() { fill(doors, ROOMS.map(r => h('a', { href: '#/room/' + r.id, 'aria-current': r.id === room ? 'page' : null, onclick: e => { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); go(r.id); } }, h('strong', ruby(r.ja)), !ja && h('span', r.name)))); fill(about, ja ? ruby(noteJa(room)) : mixed(roomOf(room).about)); const on = doors.querySelector('[aria-current]'); if (on) doors.scrollLeft = on.offsetLeft - doors.clientWidth / 2 + on.offsetWidth / 2; }
   const stopCard = words => { if (!card) return; card = null; page.classList.remove('guiding'); fill(guide); scene.show(null); bar.hidden = false; about.hidden = false; tools(); fill(said, words || ''); };
@@ -119,4 +119,4 @@ export function roomPage(page, part, sub) {
   gifts().then(got => { if (!alive || !got.length) return; const n = got.map(thingOf).filter(Boolean); said.textContent = n.length === 1 ? `Something new for you: ${n[0].name}. It's in your collection.` : `${n.length} new things for you. They're in your collection.`; });
   const hide = () => flush(), leave = () => { alive = false; flush(); scene.stop(); document.body.classList.remove('at-room'); for (const k of ['hashchange', 'rm-again']) removeEventListener(k, leave); removeEventListener('pagehide', hide); }; addEventListener('pagehide', hide); addEventListener('rm-again', leave); setTimeout(() => alive && addEventListener('hashchange', leave));
 }
-export const roomLink = () => h('a.tile.rm-link', { href: '#/room' }, h('span', h('strong', 'My Room'), h('span', 'Look round a Japanese home and make it yours')));
+export const roomLink = () => h('a.tile.rm-link', { href: '#/room' }, h('span', h('strong', 'My Room'), h('span', 'Look around a Japanese home and make it yours')));

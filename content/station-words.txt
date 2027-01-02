@@ -56,7 +56,7 @@
 かい|worth doing
 つり革|hanging strap on a train
 身内|family, one’s own people
-びいき|favouring, being biased towards
+びいき|favoring, being biased toward
 きます|come (来る)
 いいます|be called, say (言う)
 待合室|waiting room
@@ -153,7 +153,7 @@
 オイル|oil
 時代遅れ|out of date
 流行|fashion, trend
-巡る|to come round
+巡る|to come around
 一周|one lap
 最先端|cutting edge
 前向き|positive, forward-looking
@@ -165,8 +165,8 @@
 みた|tried (みる)
 鉄|iron
 急がば|if you’re in a hurry (old form)
-道連れ|travelling companion
-噛みしめさせて|let me savour
+道連れ|traveling companion
+噛みしめさせて|let me savor
 渦|spiral
 家柄|family line
 轟音|thundering roar
@@ -261,12 +261,12 @@
 夜明け|dawn
 格別|something special
 数分|a few minutes
-帳消し|cancelling out
+帳消し|canceling out
 みます|try (みる)
 進行方向|the direction of travel
 負いかねます|cannot accept (formal)
 目覚まし三台|three alarm clocks
-対して|towards (対する)
+対して|toward (対する)
 根深い|deep-rooted
 指差し確認|pointing and calling, a railway safety check
 染み付いて|ingrained (染み付く)
@@ -285,13 +285,13 @@
 人波|a wave of people
 揉まれながら|while being jostled (揉む)
 豚汁|pork miso soup
-時差出勤|travelling to work off-peak
+時差出勤|traveling to work off-peak
 熟睡|sound sleep
 研いで|sharpening (研ぐ)
 おけ|keep it so (おく)
 抜かない|not draw, not pull out (抜く)
 含蓄|depth of meaning
-絆創膏|plaster for a cut
+絆創膏|bandage for a cut
 レシピ|recipe
 適量|the right amount
 頃合い|just the right time
@@ -409,7 +409,7 @@
 歩数|number of steps
 つく|to attach, 気がつく is to notice
 三万歩|thirty thousand steps
-二キロ|two kilometres
+二キロ|two kilometers
 範囲内|within the limits
 急須|teapot
 ふた|lid
@@ -535,7 +535,7 @@
 日なた|sunny spot
 ご乗車|boarding (polite)
 されたく|want to be (される)
-おふくろ|mum. おふくろの味 is the taste of home
+おふくろ|mom. おふくろの味 is the taste of home
 ほこり|dust
 機嫌|mood
 替えて|changing (替える)
@@ -582,7 +582,7 @@
 おけない|can’t leave
 車内アナウンス|announcement on the train
 お昼前|just before lunch
-お気に入り|favourite
+お気に入り|favorite
 子ども|child
 交じって|mixing in with (交じる)
 けっこう|quite a few
@@ -590,7 +590,7 @@
 切り替えます|start afresh, switch (切り替える)
 会釈|a nod, a slight bow
 大事件|a big event
-皿洗い|washing up
+皿洗い|doing the dishes
 チャーハン|fried rice
 お店|shop, restaurant (polite)
 焦がした|burnt (焦がす)
@@ -602,7 +602,7 @@
 おまけ|a little extra for free
 窓側|window side
 抜こう|going to pull out (抜く)
-おとなりさん|the neighbour
+おとなりさん|the neighbor
 大冒険|great adventure
 懐|inside one’s coat
 カイロ|hand warmer
@@ -619,7 +619,7 @@
 仲間入り|joining the group
 とうもろこし|corn
 混ざっちゃう|get mixed up (混ざる)
-何色|what colour
+何色|what color
 紫|purple
 メロンソーダ|melon soda
 二駅|two stations
@@ -638,7 +638,7 @@
 百点|a hundred points
 一番線|platform one
 いす|chair
-三十センチ|thirty centimetres
+三十センチ|thirty centimeters
 白菜|Chinese cabbage
 すく|おなかがすく: to get hungry
 夕日|setting sun
@@ -689,7 +689,7 @@
 えらい|good for you
 すきました|おなかがすきました: I’m hungry
 たまご|egg
-三センチ|three centimetres
+三センチ|three centimeters
 こもれび|Komorebi, a stop in the hills. It means sunlight through leaves
 お水|water
 がんばって|good luck, do your best
@@ -716,7 +716,7 @@
 独特|unique, all its own
 折り返し|turning back the way it came
 終着駅|the last station on a line
-定番|a standard, an old favourite
+定番|a standard, an old favorite
 日陰|shade
 渇く|to get dry, as in being thirsty
 しまいません|don’t end up doing. The しまう after て means something happens that you didn’t plan

@@ -29,7 +29,7 @@ const aloud = () => RECORDED && engine().voices.length > 0;
 export const talksHere = () => S.content.spoken?.station || []; // a course kept from an older version has none
 
 // ---- what they remember ----
-// Kept on this device, one for each person who signs in. Only small things: who you've met, what you've talked about, and the odd favourite.
+// Kept on this device, one for each person who signs in. Only small things: who you've met, what you've talked about, and the odd favorite.
 const KEY = () => 'kk-station-' + (S.user?.name || '').toLowerCase();
 export const memory = () => { let m; try { m = JSON.parse(localStorage.getItem(KEY())); } catch {} return { met: {}, seen: {}, knows: [], level: '', ...m }; };
 export const remember = m => { try { localStorage.setItem(KEY(), JSON.stringify(m)); } catch {} };

@@ -1,5 +1,5 @@
 // The rooms of the house, drawn. Each has a back (walls, floor and what's built in) and pieces that Mike and other things can be behind.
-// Same pens, same size and same colours as the tatami room: 1400 by 640, with the floor starting at 392, and a hallway past both edges for very wide screens.
+// Same pens, same size and same colors as the tatami room: 1400 by 640, with the floor starting at 392, and a hallway past both edges for very wide screens.
 import { P, R, C, E, p, r, c, e, ln, tx, many, at, INK } from './room-draw.js';
 const wood = '#C08F60', wood2 = '#8A5C39', white = '#FBF8F2', grey = '#C9CDCB', steel = '#DCE3E4', dark = '#4A4A52';
 const planks = (x, w, y = 392, tall = 250) => r(x, y, w, tall, wood) + ln(many(Math.ceil(tall / 38) - 1, i => `M${x} ${y + 38 + i * 38}h${w}`) + many(Math.ceil(w / 110), i => `M${x + 50 + i * 110} ${y + i % 6 * 38}v38`), '#A5774C', 1.6);

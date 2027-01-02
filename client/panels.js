@@ -5,7 +5,7 @@ const K = (id, ja, en, note, easy, screen, more = {}) => ({ id, ja, en, note, ea
 export const PANELS = [
   { id: 'bath', ja: 'お風呂[ふろ]の リモコン', name: 'Bath and hot water panel', tab: 'Bath', room: 'bath', about: 'There\'s usually one by the bath and one in the kitchen. They talk to each other, and they talk to you.', easy: 'お風呂[ふろ]と 台所[だいどころ]に あります 。', unit: '℃', from: 41, low: 37, high: 48, idle: '切[き]れて います',
     keys: [
-      K('power', '運転[うんてん] 入[いり]／切[きり]', 'Power on / off', 'Turns the water heater on. With this off, every hot tap in the house runs cold.', '入[い]れると 、 お湯[ゆ]が 出[で]ます 。', '運転中[うんてんちゅう]', { main: true }),
+      K('power', '運転[うんてん] 入[いり]／切[きり]', 'Power on / off', 'Turns the water heater on. With this off, every hot faucet in the house runs cold.', '入[い]れると 、 お湯[ゆ]が 出[で]ます 。', '運転中[うんてんちゅう]', { main: true }),
       K('auto', 'ふろ自動[じどう]', 'Fill the bath', 'Fills the tub, stops by itself, and keeps it warm. Put the plug in first.', 'お湯[ゆ]を 入[い]れます 。 自動[じどう]で 止[と]まります 。', 'お湯[ゆ]を 入[い]れて います', { main: true }),
       K('reheat', '追[お]いだき', 'Warm it up again', 'Heats the water that\'s already in the tub. Nothing is added.', 'お風呂[ふろ]の お湯[ゆ]を もう 一度[いちど] 温[あたた]めます 。', '温[あたた]めて います'),
       K('more', 'たし湯[ゆ]', 'Add hot water', 'Runs in a little more hot water, for when the tub\'s too shallow.', 'お湯[ゆ]を 少[すこ]し 足[た]します 。', 'お湯[ゆ]を 足[た]して います'),

@@ -1,4 +1,4 @@
-// The pens used for everything in My Room. A soft brown line around warm, flat colours, like Mike. All original.
+// The pens used for everything in My Room. A soft brown line around warm, flat colors, like Mike. All original.
 // (0,0) is the middle of the bottom edge, and up is negative. Things that hang start at the middle of their top edge, and go down.
 export const INK = '#5A4038';
 const line = (w, s) => `stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"`, L = line(2.6, INK);

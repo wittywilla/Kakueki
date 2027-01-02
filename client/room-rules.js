@@ -134,7 +134,7 @@ const LINE = { KANA: 'Kana Line', EK: 'Ekimae line', TK: 'Tokyo Line' }, lineNam
 const SAY = {
   words: n => `Learn ${n} words`, kanji: n => `Learn ${n} kanji`, kana: n => `Learn ${n} kana`, grammar: n => `Learn ${n} grammar points`, days: n => `Study on ${n} days, in your own time`, answers: n => `Answer ${n.toLocaleString('en')} questions, right or wrong`,
   stories: n => (n === 1 ? 'Finish a story' : `Finish ${n} stories`), quests: n => (n === 1 ? 'Finish a side quest' : `Finish ${n} side quests`), endings: n => `Find ${n} different endings in the side quests`, talks: n => (n === 1 ? 'Listen to a conversation' : `Listen to ${n} conversations or radio shows`),
-  exams: n => (n === 1 ? 'Try a JLPT practice test' : `Take ${n} JLPT practice tests`), writing: n => `Practise writing ${n} characters`, people: n => (n === 1 ? 'Talk to somebody at My Station' : `Meet ${n} people at My Station`),
+  exams: n => (n === 1 ? 'Try a JLPT practice test' : `Take ${n} JLPT practice tests`), writing: n => `Practice writing ${n} characters`, people: n => (n === 1 ? 'Talk to somebody at My Station' : `Meet ${n} people at My Station`),
   stops: (n, of) => `Finish ${n === 1 ? 'a stop' : n + ' stops'}${of ? ` on the ${lineName(of)}` : ''}`, line: (n, of) => `Finish the whole ${lineName(of)}`,
 };
 export const howEarned = e => SAY[e.what](e.n || 1, e.of);

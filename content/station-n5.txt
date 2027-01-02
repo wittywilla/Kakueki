@@ -155,11 +155,11 @@
 = 何[なに] を 食[た]べました か 。 聞[き]きたい です 。|What did you have? I want to hear about it.
 
 @ kumada5-knit | kumada | N5 | do:knit,sit
-> この 色[いろ] と 、 この 色[いろ] 。 どちら が いい です か 。|This colour, or this colour. Which is better?
+> この 色[いろ] と 、 この 色[いろ] 。 どちら が いい です か 。|This color, or this color. Which is better?
 - 青[あお] が いい です 。|The blue one.|blue
-= 青[あお] です ね 。 海[うみ] の 色[いろ] です 。|Blue it is. The colour of the sea.
+= 青[あお] です ね 。 海[うみ] の 色[いろ] です 。|Blue it is. The color of the sea.
 - 赤[あか] が いい です 。|The red one.|red
-= 赤[あか] です ね 。 りんご の 色[いろ] です 。 あ 、 おなか が …|Red it is. The colour of apples. Oh, my tummy…
+= 赤[あか] です ね 。 りんご の 色[いろ] です 。 あ 、 おなか が …|Red it is. The color of apples. Oh, my tummy…
 
 @ kumada5-shop | kumada | N5 | do:serve,tidy,cook
 > いらっしゃいませ 。 ゆっくり 見[み]て ください 。|Hello. Take your time looking.
@@ -169,7 +169,7 @@
 = はい 。 とても 熱[あつ]い です よ 。 気[き] を つけて ください 。|Here you go. It’s very hot, so be careful.
 
 @ kumada5-blue | kumada | N5 | knows:blue
-> あなた の 好[す]き な 青[あお] で 、 小[ちい]さい 帽子[ぼうし] を 作[つく]りました 。|I made a little hat in blue, your favourite.
+> あなた の 好[す]き な 青[あお] で 、 小[ちい]さい 帽子[ぼうし] を 作[つく]りました 。|I made a little hat in blue, your favorite.
 - かわいい ！ ありがとう ございます 。|It’s so cute! Thank you.
 = たまご の 帽子[ぼうし] です 。 あなた の は 、 今[いま] 作[つく]って います 。|It’s a hat for an egg. I’m making yours now.
 - 誰[だれ] の 帽子[ぼうし] です か 。|Whose hat is it?
@@ -185,7 +185,7 @@
 @ akari5-drive | akari | N5
 > 今日[きょう] は とても 上手[じょうず] に 止[と]まりました 。|I stopped the train really well today.
 - おめでとう ございます ！|Congratulations!
-= ありがとう ！ あと 三[さん]センチ でした 。|Thank you! I was three centimetres off.
+= ありがとう ！ あと 三[さん]センチ でした 。|Thank you! I was three centimeters off.
 - 電車[でんしゃ] は 難[むずか]しい です か 。|Is it hard to drive a train?
 = はい 。 でも 、 毎日[まいにち] 楽[たの]しい です 。|Yes. But it’s fun every day.
 
@@ -346,7 +346,7 @@
 @ ponkotsu5-left | ponkotsu | N5
 > 右[みぎ] は こちら です 。 … あ 、 左[ひだり] でした 。|This way is right. …Oh, that was left.
 - 私[わたし] も 時々[ときどき] 間違[まちが]えます 。|I get it wrong sometimes too.
-= 本当[ほんとう] です か 。 じゃあ 、 一緒[いっしょ] に 練習[れんしゅう] しましょう 。|Really? Then let’s practise together.
+= 本当[ほんとう] です か 。 じゃあ 、 一緒[いっしょ] に 練習[れんしゅう] しましょう 。|Really? Then let’s practice together.
 - 出口[でぐち] は どちら です か 。|Which way is the exit?
 = 前[まえ] です 。 前[まえ] は 間違[まちが]えません 。|Straight ahead. I never get “ahead” wrong.
 
@@ -375,7 +375,7 @@
 > 私[わたし] の 家[いえ] は 小[ちい]さい です 。 部屋[へや] は 一[ひと]つ です 。|My house is small. It has one room.
 - きれい な 家[いえ] です ね 。|It’s a beautiful house.
 = ありがとう 。 昨日[きのう] 、 洗[あら]いました 。 雨[あめ] でした から 。|Thank you. I washed it yesterday. It was raining, you see.
-- 友[とも]だち は 来[き]ます か 。|Do friends come round?
+- 友[とも]だち は 来[き]ます か 。|Do friends come around?
 = 来[き]ません 。 入[はい]る こと が できません 。 外[そと] で お茶[ちゃ] を 飲[の]みます 。|No. They can’t get in. We have tea outside.
 
 @ kumada5-breakfast | kumada | N5
@@ -445,7 +445,7 @@
 > 急行[きゅうこう] の 風[かぜ] は 、 とても 気持[きも]ち が いい です 。|The wind from the express feels wonderful.
 - 寒[さむ]く ない です か 。|Isn’t it cold?
 = 大丈夫[だいじょうぶ] です 。 寒[さむ]い 時[とき] は 、 家[いえ] に 入[はい]ります 。|I’m fine. When I’m cold, I go inside my house.
-- 好[す]き な 風[かぜ] です か 。|Is it your favourite wind?
+- 好[す]き な 風[かぜ] です か 。|Is it your favorite wind?
 = はい 。 毎日[まいにち] 、 少[すこ]し 違[ちが]います よ 。|Yes. It’s a little different every day.
 
 @ maimai5-birthday | maimai | N5

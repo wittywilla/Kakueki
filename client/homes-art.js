@@ -6,7 +6,7 @@ const tile = (x, y, w, h, n, f, l) => r(x, y, w, h, f) + ln(many(Math.ceil(w / n
 const boards = (y, f = '#C99A6B') => r(0, y, 320, 200 - y, f) + ln(many(3, i => `M0 ${y + 16 + i * 16}h320`), '#A5774C', 1.4);
 const shirt = (x, y, f) => at(x, y, P('M-12 0L-27 8L-22 23L-15 20V54H15V20L22 23L27 8L12 0Q0 7-12 0z', f));
 export default {
-  // One moulded room: the tub at the back with its curtain inside, the sink between, the toilet in front.
+  // One molded room: the tub at the back with its curtain inside, the sink between, the toilet in front.
   unitbath: room('#EEF2EE', '#D5DEDC') + R(14, 10, 292, 150, '#F7FAF8', 10) + ln('M26 30h186', pipe, 5) + P('M30 32H96Q92 90 98 132H34Q28 84 30 32z', '#BFE0E6') + ln('M46 34q-4 50 2 96M62 34q-3 50 2 96M79 34q-3 50 2 96', '#8FC0CB', 1.8)
     + ln('M196 46v54M196 46q-14-8-22 4', pipe, 4) + P('M164 48l16 4-5 9-14-5z', steel) + C(188, 104, 5, steel) + C(204, 104, 5, steel) + P('M24 122H212V166Q210 176 198 176H38Q26 176 24 166z', white) + R(18, 116, 200, 11, '#fff', 5) + p('M36 127H92V146Q62 150 36 144z', '#BFE0E6', 'opacity=".75"')
     + R(228, 40, 64, 48, '#D3E8EE', 4) + p('M240 80l24-34h10l-26 36z', '#fff', 'opacity=".8"') + P('M218 104H300Q300 126 276 128H242Q218 126 218 104z', white) + ln('M259 104v-8q0-5-10-5', pipe, 5)

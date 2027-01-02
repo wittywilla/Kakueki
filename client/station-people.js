@@ -23,9 +23,9 @@ export const PEOPLE = {
 const r = (x, y, w, h, f, rx = 0, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${rx}" ${more}/>`, c = (x, y, q, f, more = '') => `<circle cx="${x}" cy="${y}" r="${q}" fill="${f}" ${more}/>`, p = (d, f = 'none', more = '') => `<path d="${d}" fill="${f}" ${more}/>`;
 const ln = (d, s, w = 2) => p(d, 'none', `stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"`);
 const HAT = /<path d="M-20-20q20-20 40 0l-2 5q-18-7-36 0z"[^>]*\/><rect x="-20" y="-19"[^>]*\/><circle cx="0" cy="-23"[^>]*\/>/;
-// Arms come from arms.js, in the colour of the fur, so that everybody in the app has the same ones. They're put in here: behind the body, or in front of it and the clothes.
+// Arms come from arms.js, in the color of the fur, so that everybody in the app has the same ones. They're put in here: behind the body, or in front of it and the clothes.
 const BODY = /<path (?=d="M-24 58q-2-44 24-44t24 44z")/, limbs = (s, kind, poses, fur) => { const [behind, before] = bothArms(kind, poses, fur); return s.replace(BODY, behind + '$&').replace(/(<\/g>){3}$/, before + '$&'); };
-// An animal from art.js with other colours, clothes on its front and something on its head.
+// An animal from art.js with other colors, clothes on its front and something on its head.
 const dressed = (kind, { dye = {}, front = '', worn = '', bare = false, feet = '#8A6A4C' }) => { let s = animal(kind, 0, 0, 1, '', feet, worn); if (bare) s = s.replace(HAT, ''); for (const [a, b] of Object.entries(dye)) s = s.replaceAll(a, b); return s.replace('<g class="a-head">', front + '<g class="a-head">'); };
 const apron = (q, edge) => p('M-15 58q0-30 15-30t15 30z', q) + p('M-9 30q9 5 18 0v6q-9 5-18 0z', edge) + r(-7, 43, 14, 9, edge, 2);
 // The speed lines are only for when Maimai's really moving, and the foot is smooth underneath.
@@ -33,7 +33,7 @@ const snail = () => staffArt('maimai').replace(/<path (?=d="M-58 30h-12)/, '<pat
 const LOOK = {
   penda: () => staffArt('penda').replace(/<rect x="36" y="22" width="14"[\s\S]*?(?=<ellipse cx="0" cy="-8")/, '<g class="st-mug">$&</g>'), // put away whenever something else is held
   ponkotsu: () => staffArt('ponkotsu'),
-  // Walking left, Maimai turns round, and the sign on the shell still reads the right way.
+  // Walking left, Maimai turns around, and the sign on the shell still reads the right way.
   maimai: left => (left ? `<g transform="scale(-1 1)">${snail().replace('<text ', '<text transform="translate(-36 0) scale(-1 1)" ')}</g>` : snail()),
   mimi: () => dressed('rabbit', { dye: { '#9A78B5': '#E2708C' }, feet: '#CFC4BE', front: p('M-7 30L0 44L7 30z', '#FFFFFF') + ln('M0 44v13', '#B94A68', 1.6) + p('M0 32l-8-4v9zM0 32l8-4v9z', '#2F7FC1') + c(3.5, 50, 1.4, '#FFFFFF') }),
   kumada: () => dressed('bear', { dye: { '#C4402F': '#F4EBDD' }, feet: '#7A5238', front: p('M-14 58q0-26 14-26t14 26z', '#3E7C6B') + ln('M-11 44l4-4l4 4l3-4l3 4l4-4l4 4', '#F2C14E', 2.2) + ln('M-12 52l4-3l4 3l4-3l4 3l4-3l4 3', '#F4EBDD', 1.8) }),
@@ -65,7 +65,7 @@ const HOLD = {
   garden: draw(p('M10 20h20v19H10z', '#4BA3B8', `stroke="${K}" stroke-width="2" stroke-linejoin="round"`) + ln('M30 34L42 20M38 18l7 5M12 20q8-14 16 0', '#3A7F90', 3) + '<g class="st-drops">' + ln('M44 28v4M40 27v3M46 36v3', '#4BA3D8', 2) + '</g>'),
   tickets: draw(r(8, 16, 32, 18, '#F9CDB8', 3, 'stroke="#A85A3A" stroke-width="2"') + ln('M15 25h12', '#A85A3A', 2)),
 };
-// Paws go round whatever's held, in the colour of whoever's holding it: one underneath, or both sides of a book or some knitting. Penda has a wing, Ponkotsu an arm, and Maimai neither.
+// Paws go around whatever's held, in the color of whoever's holding it: one underneath, or both sides of a book or some knitting. Penda has a wing, Ponkotsu an arm, and Maimai neither.
 const PAW = { mimi: '#F3EDEA', kumada: '#9B6B48', akari: '#B9562F', sato: '#E0A050', nao: '#A98A6B', haruko: '#DAD2D8', haru: '#6E5A52', sora: '#E0A050', penda: '#57447D' }, BOTH = ['read', 'knit'];
 const paw = (x, y, f) => `<ellipse cx="${x}" cy="${y}" rx="8.5" ry="7.5" fill="${f}"/><ellipse cx="${x}" cy="${y}" rx="8.5" ry="7.5" fill="#2A1A1A" fill-opacity=".13" stroke="#3A2B2B" stroke-opacity=".2" stroke-width="1.4"/>`; // the same shade as the arm
 export function held(s, id) {

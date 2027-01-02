@@ -1,4 +1,4 @@
-// The room's own mats, walls, doors, garden and view. room-scene.js asks for what to draw in each place, and the colours go on the picture as CSS variables.
+// The room's own mats, walls, doors, garden and view. room-scene.js asks for what to draw in each place, and the colors go on the picture as CSS variables.
 // Past the edges of the room the same garden and view carry on, so wide screens see more of them.
 import { p, P, r, R, c, C, e, ln, many, at, ring, leaf, INK } from './room-draw.js';
 const X0 = -1300, X1 = 2700, SPAN = X1 - X0;

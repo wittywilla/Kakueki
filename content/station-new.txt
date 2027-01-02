@@ -260,7 +260,7 @@
 = ありがとう ございます 。|Thank you very much.
 
 @ akari0-practice | akari | NEW
-> 次[つぎ] は 、 かくえき 、 かくえき 。 … 練習[れんしゅう] です 。|The next stop is Kakueki, Kakueki. …I’m just practising.
+> 次[つぎ] は 、 かくえき 、 かくえき 。 … 練習[れんしゅう] です 。|The next stop is Kakueki, Kakueki. …I’m just practicing.
 - 上手[じょうず] です ね 。|You’re good at it.
 = ありがとう ございます 。 うれしい です 。|Thank you very much. I’m happy to hear that.
 - もう 一度[いちど] 、 お願[ねが]いします 。|One more time, please.
