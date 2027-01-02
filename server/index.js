@@ -193,12 +193,16 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       }
       return { cards: [...out.values()], wallet: wallet(user.id), progress: progress(courseOf(user), cardsOf(user.id), now) };
     },
-    // "I already know this": start with a month-long memory that the first review will confirm or correct.
+    // "I already know this": start with a month-long memory that the first review will confirm or correct. Large batches are spread over more weeks.
+    // The placement quiz sends a "drop" list too: things that were only ever assumed, have never been answered, and now look unlikely. Its items come least certain first and are
+    // checked in that order, about 12 a day, so placing someone at N1 doesn't bury them in reviews. "from" and "of" say where a part of a long list belongs.
     'POST /api/known': ({ user, body }) => {
-      // Large batches are spread over more weeks, so placing someone at N3 does not bury them in reviews.
-      const now = Date.now(), items = Array.isArray(body.items) ? body.items : [], days = Math.max(17, Math.min(120, (body.of || items.length) / 20)); let n = 0;
-      tx(() => { for (const id of items.slice(0, 5000)) if (either(user, id) && !sql("SELECT 1 FROM cards WHERE user=? AND item=? AND skill='recognise'").get(user.id, id)) { saveCard(user.id, id, 'recognise', { s: 20, d: 5, last: now, due: Math.round(now + (3 + Math.random() * days) * DAY), reps: 1, lapses: 0, rating: 3 }); n++; } });
-      return { added: n };
+      const now = Date.now(), list = x => (Array.isArray(x) ? x : []).slice(0, 8000), items = list(body.items), of = +body.of || items.length, placed = Array.isArray(body.drop), days = Math.max(17, placed ? of / 12 : Math.min(120, of / 20)), from = +body.from || 0; let n = 0, dropped = 0;
+      tx(() => {
+        for (const id of list(body.drop)) dropped += sql("DELETE FROM cards WHERE user=?1 AND item=?2 AND skill='recognise' AND reps=1 AND s>=20 AND NOT EXISTS(SELECT 1 FROM reviews WHERE user=?1 AND item=?2 AND skill='recognise')").run(user.id, String(id)).changes;
+        items.forEach((id, i) => { if (!either(user, id) || sql("SELECT 1 FROM cards WHERE user=? AND item=? AND skill='recognise'").get(user.id, id)) return; const wait = 3 + (placed ? (from + i + Math.random()) / of : Math.random()) * days; saveCard(user.id, id, 'recognise', { s: placed ? Math.max(20, wait) : 20, d: 5, last: now, due: Math.round(now + wait * DAY), reps: 1, lapses: 0, rating: 3 }); n++; });
+      });
+      return { added: n, ...(placed && { dropped }) };
     },
     'POST /api/tap': ({ user, body }) => {
       if (!goodDay(body.day)) throw new Fail(400, 'That is not today.');

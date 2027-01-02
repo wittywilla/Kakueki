@@ -331,7 +331,7 @@
 少年|しょうねん|n|boy (school age)
 少女|しょうじょ|n|girl (school age)
 若者|わかもの|n|young people
-成人|せいじん|vs|becoming an adult
+成人|せいじん|vs|adult; coming of age
 中年|ちゅうねん|n|middle age
 年寄り|としより|n|old people
 老人|ろうじん|n|old person

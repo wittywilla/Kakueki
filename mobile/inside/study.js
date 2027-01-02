@@ -123,9 +123,11 @@ export function createStudy({ course, about, file, store, heard }) {
       return { cards: [...out.values()], wallet: wallet(d), progress: progress(content, d.rows('cards'), now) };
     },
     known(d, body) {
-      const now = Date.now(), items = Array.isArray(body.items) ? body.items : [], days = Math.max(17, Math.min(120, (body.of || items.length || 0) / 20)); let n = 0;
-      for (const item of items.slice(0, 5000)) if (content.byId.has(item) && !d.get('cards', item, 'recognise')) { d.put('cards', { item, skill: 'recognise', s: 20, d: 5, last: now, due: Math.round(now + (3 + Math.random() * days) * DAY), reps: 1, lapses: 0, rating: 3 }); n++; }
-      return { added: n };
+      // The same as the server: with a "drop" list, items come least certain first and are checked in that order, about 12 a day. A first real answer never gives a memory as long as 20 days.
+      const now = Date.now(), list = x => (Array.isArray(x) ? x : []).slice(0, 8000), items = list(body.items), of = +body.of || items.length, placed = Array.isArray(body.drop), days = Math.max(17, placed ? of / 12 : Math.min(120, of / 20)), from = +body.from || 0; let n = 0, dropped = 0;
+      for (const id of list(body.drop)) { const c = d.get('cards', String(id), 'recognise'); if (c && c.reps === 1 && c.s >= 20) { d.drop('cards', c); dropped++; } }
+      items.forEach((item, i) => { if (!content.byId.has(item) || d.get('cards', item, 'recognise')) return; const wait = 3 + (placed ? (from + i + Math.random()) / of : Math.random()) * days; d.put('cards', { item, skill: 'recognise', s: placed ? Math.max(20, wait) : 20, d: 5, last: now, due: Math.round(now + wait * DAY), reps: 1, lapses: 0, rating: 3 }); n++; });
+      return { added: n, ...(placed && { dropped }) };
     },
     tap(d, body) { if (!goodDay(body.day)) throw new Fail(400, 'That is not today.'); tapIn(d, body.day); return wallet(d); },
     writing(d, body) {

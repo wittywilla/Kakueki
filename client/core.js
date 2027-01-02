@@ -48,7 +48,8 @@ export const card = (item, skill = 'recognise') => S.cards.get(cardKey(item, ski
 export const known = id => { const c = card(id); return !!c && c.rating > 1; };
 
 export async function api(path, body) {
-  const r = await fetch('/api/' + path, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {});
+  // Browsers word a lost connection in their own ways, such as "Failed to fetch". People get one plain sentence instead.
+  const r = await fetch('/api/' + path, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {}).catch(() => { throw new Error('We can\'t reach the server. Check your connection, then try again.'); });
   const data = await r.json().catch(() => ({}));
   if (!r.ok) { const e = new Error(data.error || 'Something went wrong. Please try again.'); e.status = r.status; e.data = data; if (r.status !== 401 && r.status !== 423) dispatchEvent(new CustomEvent('kk-api', { detail: `${path.split('?')[0]} (${r.status})` })); throw e; }
   if (data.newStamps) dispatchEvent(new CustomEvent('kk-stamps', { detail: data.newStamps })); return data;
@@ -92,7 +93,7 @@ export const dayId = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth
 let sending = null;
 export function record(list) {
   const rows = list.map(r => ({ id: uid(), ts: now(), ...r })); if (!rows.length) return Promise.resolve();
-  store.set(qKey(), [...queue(), ...rows]); rows.forEach(local); return flush();
+  store.set(qKey(), [...queue(), ...rows]); rows.forEach(local); dispatchEvent(new Event('kk-studied')); return flush();
 }
 export function flush() {
   catchUp(); return sending ??= (async () => {

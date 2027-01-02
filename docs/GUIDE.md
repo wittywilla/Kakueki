@@ -43,7 +43,7 @@ Mike the cat shows you around and gives you a first question to try. It takes ab
 At the end, choose where to start:
 
 - **I'm new to Japanese** takes you to the Kana line.
-- **I know some already** starts a short quiz of 8 to 25 questions that finds the right stop for you. If you're not sure of an answer, say so. Guessing makes it less accurate.
+- **I know some already** lets you choose the level you've finished, or take a short quiz, usually 10 to 25 questions, that finds the right stop for you. If you're not sure of an answer, say so. Guessing makes it less accurate. You can go back a question, leave and carry on later, and change the result before you use it.
 
 <br clear="right">
 
@@ -201,6 +201,9 @@ If drawing isn't comfortable, choose **Pick the next stroke** instead.
 
 - **Hiragana, Katakana and Kanji** tests let you choose the level, the length and the difficulty. **Show how to say it** adds the reading to kanji questions. Harder questions never show it.
 - **JLPT practice** has original questions laid out like the real test, from N5 to N1. Your result is a guide, not an official score.
+- **Graded tests** are a new mix of our own questions each time, so take them as often as you like. The short one is a rough guide, and the full one is as long as the real test. You can read the listening questions instead of hearing them, and leave and carry on later. A, B and C would probably pass. D is close, and E means the level needs more time. It's Kakueki's own estimate, not an official result.
+- **Which level am I?** is one test from N5 to N1 that works out which level you'd probably pass now. It goes in short rounds that get harder or easier to suit you, and you can stop after any question. It never changes your course.
+- **Timed** graded tests give you the real test's pace, or 1.5 or 2 times as long. A timed finish earns a stamp, and 10 to 20 extra points once a day. The clock keeps going if you leave, but you can always finish without it.
 
 Anything you miss goes into your reviews.
 

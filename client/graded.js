@@ -20,8 +20,6 @@ const down = (page, e) => fill(page, h('a.backlink', { href: '#/tests' }, 'Tests
 const KINDS = ['finish', 'pass', 'top'], STAMP = { finish: 'Timed finish', pass: 'Timed pass', top: 'Timed A' }, kindsOf = l => (l === ALL ? ['finish'] : KINDS), print = (l, k, got = true) => stampPic('graded', `${l}-${k}`, got);
 const showStamp = (l, k) => sheet(STAMP[k], h('div.bigstamp', print(l, k)), h('p', h('strong', 'How you earned it: '), howEarned('graded', `${l}-${k}`) + '.'), h('a.btn.main.wide', { href: '#/graded/' + l }, 'Take this test'));
 const stampRow = (levels, full) => h('ul.stamps', levels.flatMap(l => kindsOf(l).map(k => { const got = S.data.graded?.[l]?.stamps.includes(k), name = `${full ? (l === ALL ? 'Overall' : l) + ': ' : ''}${STAMP[k]}`; return h('li', got ? h('button.stamp.got', { type: 'button', onclick: () => showStamp(l, k), 'aria-label': name + '. See how you earned it' }, print(l, k), h('span', name)) : h('div.stamp', print(l, k, false), h('span', name + ', not yet'))); })));
-export const gradedStampTotals = () => ({ got: [...LEVELS, ALL].reduce((n, l) => n + (S.data.graded?.[l]?.stamps.length || 0), 0), of: LEVELS.length * 3 + 1 });
-export const gradedStamps = () => { const t = gradedStampTotals(); return h('section.stampset', h('h2', 'Timed tests ', h('small', `${t.got} of ${t.of}`)), stampRow([...LEVELS, ALL], true)); };
 
 export const gradedTiles = () => h('section', h('h2', 'Graded tests'), h('p.muted', 'A new test every time. Take them as often as you like.'), h('div.tiles', [ALL, ...LEVELS].map(l => {
   const g = S.data.graded?.[l], can = Object.keys(S.data.gradedInfo?.[l] || {}).length > 0, on = g?.going, all = l === ALL, is = x => (all ? x.reached || 'not N5 yet' : x.grade || '–');
