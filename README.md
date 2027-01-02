@@ -23,10 +23,10 @@ A <ruby>各駅停車<rt>かくえきていしゃ</rt></ruby> (*kakueki teisha*) 
 
 <table>
   <tr>
-    <td><img src="docs/images/home.webp" width="195" alt="The map: Mike waves beside the cat train in the morning sun, with today's trip planned below"></td>
-    <td><img src="docs/images/anime.webp" width="195" alt="An anime playing on an old orange TV: the title of My First Local Train, with four characters on the platform"></td>
-    <td><img src="docs/images/manga.webp" width="195" alt="A manga about a hot day: two people talk, and one wishes for cold water"></td>
-    <td><img src="docs/images/quest.webp" width="195" alt="A side quest in a small diner: the bear who owns it asks how many people there are"></td>
+    <td width="25%"><img src="docs/images/home.webp" width="195" alt="The map: Mike waves beside the cat train in the morning sun, with today's trip planned below"></td>
+    <td width="25%"><img src="docs/images/anime.webp" width="195" alt="An anime playing on an old orange TV: the title of My First Local Train, with four characters on the platform"></td>
+    <td width="25%"><img src="docs/images/manga.webp" width="195" alt="A manga about a hot day: two people talk, and one wishes for cold water"></td>
+    <td width="25%"><img src="docs/images/quest.webp" width="195" alt="A side quest in a small diner: the bear who owns it asks how many people there are"></td>
   </tr>
   <tr>
     <td align="center">Your map</td>
@@ -35,10 +35,10 @@ A <ruby>各駅停車<rt>かくえきていしゃ</rt></ruby> (*kakueki teisha*) 
     <td align="center">Side quests</td>
   </tr>
   <tr>
-    <td><img src="docs/images/stamps.webp" width="195" alt="An open stamp book, with four stamps on the front page and colored tabs along the top"></td>
-    <td><img src="docs/images/room.webp" width="195" alt="My Room: a tatami room with a low table, and a green train passing the window"></td>
-    <td><img src="docs/images/station-life.webp" width="195" alt="My Station: Mike, a rabbit and a robot wait outside a small station"></td>
-    <td><img src="docs/images/vending.webp" width="195" alt="A vending machine game: buy a cola for 140 yen with a wallet full of coins"></td>
+    <td width="25%"><img src="docs/images/stamps.webp" width="195" alt="An open stamp book, with four stamps on the front page and colored tabs along the top"></td>
+    <td width="25%"><img src="docs/images/room.webp" width="195" alt="My Room: a tatami room with a low table, and a green train passing the window"></td>
+    <td width="25%"><img src="docs/images/station-life.webp" width="195" alt="My Station: Mike, a rabbit and a robot wait outside a small station"></td>
+    <td width="25%"><img src="docs/images/vending.webp" width="195" alt="A vending machine game: buy a cola for 140 yen with a wallet full of coins"></td>
   </tr>
   <tr>
     <td align="center">Stamp book</td>
@@ -47,10 +47,10 @@ A <ruby>各駅停車<rt>かくえきていしゃ</rt></ruby> (*kakueki teisha*) 
     <td align="center">Everyday life</td>
   </tr>
   <tr>
-    <td><img src="docs/images/talk.webp" width="195" alt="A conversation at the post office, about asking for a price"></td>
-    <td><img src="docs/images/radio.webp" width="195" alt="Ekimae Radio: a rabbit and a tanuki at their microphones in a small studio"></td>
-    <td><img src="docs/images/news.webp" width="195" alt="Ekimae Shimbun: an article about a bakery that opens early"></td>
-    <td><img src="docs/images/graded.webp" width="195" alt="The overall test, with choices for its length, how it starts, and a clock"></td>
+    <td width="25%"><img src="docs/images/talk.webp" width="195" alt="A conversation at the post office, about asking for a price"></td>
+    <td width="25%"><img src="docs/images/radio.webp" width="195" alt="Ekimae Radio: a rabbit and a tanuki at their microphones in a small studio"></td>
+    <td width="25%"><img src="docs/images/news.webp" width="195" alt="Ekimae Shimbun: an article about a bakery that opens early"></td>
+    <td width="25%"><img src="docs/images/graded.webp" width="195" alt="The overall test, with choices for its length, how it starts, and a clock"></td>
   </tr>
   <tr>
     <td align="center">Conversations</td>
@@ -59,10 +59,10 @@ A <ruby>各駅停車<rt>かくえきていしゃ</rt></ruby> (*kakueki teisha*) 
     <td align="center">Graded tests</td>
   </tr>
   <tr>
-    <td><img src="docs/images/write.webp" width="195" alt="Writing practice, with the first of three strokes of the hiragana あ shown"></td>
-    <td><img src="docs/images/gestures.webp" width="195" alt="A lesson on what a circle, a cross and a triangle mean in Japan"></td>
-    <td><img src="docs/images/card.webp" width="195" alt="The NyaPass card, tapped in for today"></td>
-    <td><img src="docs/images/progress.webp" width="195" alt="Progress: 43 things learned, split into kana, words, kanji and grammar points"></td>
+    <td width="25%"><img src="docs/images/write.webp" width="195" alt="Writing practice, with the first of three strokes of the hiragana あ shown"></td>
+    <td width="25%"><img src="docs/images/gestures.webp" width="195" alt="A lesson on what a circle, a cross and a triangle mean in Japan"></td>
+    <td width="25%"><img src="docs/images/card.webp" width="195" alt="The NyaPass card, tapped in for today"></td>
+    <td width="25%"><img src="docs/images/progress.webp" width="195" alt="Progress: 43 things learned, split into kana, words, kanji and grammar points"></td>
   </tr>
   <tr>
     <td align="center">Writing</td>
