@@ -202,7 +202,7 @@ daichi 250 plain wear=hivis hat=hardhat out,down
 mei 92 sad wear=overcoat
 監視員> 動[うご]かないで=動く ください=下さる 。 霧[きり] の 中[なか] で は 、 人[ひと] の 声[こえ] は 、 どこ から 来[く]る の か 、 分[わ]からない=分かる ん です 。 | {ください Please} {動かないで don't move}. {中 In} the {霧 fog}, (you) {分からない can't tell} {どこ where} a {人 person}'s {声 voice} {来る is coming} {から from}.
 mei plain
-月島> … でも 、 あの 人[ひと] は 、 水[みず] の ほう へ 、 歩[ある]いて=歩く いる かも しれません=しれる 。 | ...{でも But} {あの+人 he} {かも+しれません may} {歩いて+いる be walking} {ほう toward} the {水 water}.
+月島> … でも 、 あの 人[ひと] は 、 どこ から が 水[みず] か 、 見[み]えて=見える いない=いる かも しれません=しれる 。 | ...{でも But} {あの+人 he} {かも+しれません may} {見えて+いない not be able to see} {どこ+から where} the {水 water} starts.
 * mark voices
 監視員> 応援[おうえん] は 、 呼[よ]びました=呼ぶ 。 二人目[ふたりめ] の 遭難者[そうなんしゃ] を 、 出[だ]す わけ に は いきません 。 | (I) {呼びました have called} for {応援 backup}. (We) {出す+わけ+いきません can't have} a {二人目 second} {遭難者 person lost}.
 * wait 1.4
