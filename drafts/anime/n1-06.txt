@@ -88,7 +88,7 @@
 [office mid] Director Sasaki reads a form out loud. Tsukishima stands up very straight.
 * clock 10:15
 * noise office
-boss 92 puzzled down,hold hold=n1loanform,r,46
+boss 92 puzzled down,out hold=n1loanform,r,46
 mei 256 plain
 + desk 110 200 90
 * wait 1
@@ -107,7 +107,7 @@ boss puzzled
 佐々木> … 最新[さいしん] 。 | ...Latest.
 [office mid] Sasaki turns the form over, and back again.
 * clock none
-boss 92 puzzled down,hold hold=n1loanform,r,46
+boss 92 puzzled down,out hold=n1loanform,r,46
 mei 256 plain
 + desk 110 200 90
 * mark flour
@@ -321,7 +321,7 @@ mike 150 proud g=196 k=1.1
 * noise none
 + doorway 92 250 150 back
 jii 92 sleepy hat=flat
-mei 246 puzzled down,hold hold=n1nightshot,r,20
+mei 224 puzzled down,out hold=n1nightshot,r,22
 * wait 2
 jii plain
 * wait .8
@@ -335,7 +335,7 @@ jii plain
 &= before
 [library mid time=night] Tsukishima holds up the back of an old photograph. There's a name on it in pencil.
 * noise none
-mei 112 puzzled gloves=1 down,out hold=n1photoback,r,28
+mei 112 puzzled gloves=1 down,out hold=n1photoback,r,30
 月島> 「 フミ 、 わらって 。 」 … 知[し]らない=知る 名前[なまえ] な の に 、 忘[わす]れられない=忘れる 。 | "Smile, Fumi." ...I don't know the name, and I can't forget it. | think
 [n1linedusk mid time=evening] Tsukishima stands at the open window by the old track with her arms folded.
 * noise crickets
@@ -375,7 +375,7 @@ mei laugh
 * clock 17:00
 * noise office
 ponkotsu 92 plain
-mei 246 plain down,hold hold=n1loanform,r,46
+mei 218 plain down,out hold=n1loanform,r,46
 * wait .8
 ポンコツ3号> ピッ 。 貸出[かしだし] 期間[きかん] が 、 終了[しゅうりょう] します=する 。 | Beep. The loan period is now over.
 mei happy

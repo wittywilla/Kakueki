@@ -48,7 +48,7 @@ haru plain
 mike shock
 * wait .6
 [n5dark close cut=cut] Everything is black.
-* noise none
+* noise train
 * sound train-brake
 * wait 1
 * sound thump
@@ -178,7 +178,6 @@ ponkotsu 250 plain lcd=？
 ポンコツ3号> 一人[ひとり] と 、 二匹[にひき] と 、 一台[いちだい] です 。 | {一人 One person}, {二匹 two animals}, and {一台 one machine}.
 &= before
 [tabletop close] The last page, one morning. An answer in crooked black letters.
-* noise none
 + n5last6 170 100 155
 box> はい 。 おやすみなさい=おやすみ 。 | {はい Yes}. {おやすみなさい Good night}. | write
 [station wide time=evening] Ponkotsu stands at the station beside something tall under a white cloth.
@@ -200,7 +199,7 @@ mike 240 love
 &= oops | 暗[くら]い 、 暗[くら]い | So, So Dark | つけます is "turn on" and 消します is "turn off". And さようなら usually comes at the end.
 ^ 「 つけます=つける 」 は 明[あか]るく なります 。 「 消[け]します=消す 」 は 暗[くら]く なります 。 「 さようなら 」 は 、 帰[かえ]る 時[とき] に 言[い]います=言う 。
 [n5dark close missed=1 cut=fade] Black. Not even one eye can be seen.
-* noise none
+* noise train
 ポンコツ3号> ライト を 、 消[け]しました=消す 。 | I {消しました turned off} the {ライト lights}. | off
 ポンコツ3号> 目[め] も 、 消[け]しました=消す 。 | I {消しました turned off} my {目 eyes}, {も too}. | off
 ハル> … どこ です か 、 ポンコツ さん ！ | ...{どこ Where are} you, {ポンコツ Ponkotsu}?! | off
@@ -218,7 +217,7 @@ mike sweat
 &= always
 % みんな の 猫[ねこ] | Everyone's Cat
 [n5deep wide cut=wipe] A small station inside the tunnel, with brick walls and two yellow lights. Haru presses the stamp down at a wooden desk.
-* noise none
+* noise platform
 + stampdesk 172 194 100
 haru 84 happy front,front
 mike 262 plain

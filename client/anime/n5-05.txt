@@ -63,7 +63,6 @@ mike proud
 * titles
 % 新[あたら]しい 先生[せんせい] | The New Teacher
 [class wide cut=wipe] A classroom. Haru stands at the blackboard in slippers, in front of five children. Mike sits beside Haru as if they work here.
-* noise none
 * sound already
 + n5class 170 186 100
 haru 170 sweat feet=slippers g=176
@@ -104,7 +103,6 @@ haru plain
 ハル> … わたし も 、 怖[こわ]かった=怖い です 。 | ...{わたし I} {怖かった was scared}, {も too}.
 % 四回目[よんかいめ] | The Fourth Time
 [class wide cut=fade] On the blackboard there are four days: Monday, Tuesday and Wednesday, each with a cross, and Thursday, with a circle.
-* noise none
 * sound tap
 + n5board 170 73 105 back
 + n5class 170 186 100
@@ -181,7 +179,6 @@ mei 170 happy wear=overcoat feet=slippers g=176
 もり> おはよう ございます 。 もり です ！ | {おはよう Good morning}. {です I'm} {もり Ms. Mori}!
 &= before
 [tabletop close] The last page of the old book. In pink, Haru has written back to somebody.
-* noise none
 + n5last4 170 100 155
 ハル> 誰[だれ] です か 。 | {誰 Who} {です are you}? | off
 [nightroom wide time=night] The middle of the night. Haru is asleep on a futon. In the dark window there are two shining eyes.

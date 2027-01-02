@@ -81,7 +81,6 @@ mike 142 happy
 * wait 1.6
 * mark fight
 ハル> 「 もう 、 帰[かえ]ります=帰る 。 」 「 どうぞ ！ 」 … 。 | "I'm {帰ります going home} {もう now}." "{どうぞ Go ahead}!"... | off
-* noise none
 * wait 1.2
 ミケ> … けんか です ね 。 | ...{けんか An argument}. | off
 [n5snow mid] Mike, next to Haru, points at something with one paw.
@@ -91,7 +90,6 @@ mike 110 puzzled down,point
 ミケ> ハル 。 ここ に 、 小[ちい]さい 字[じ] が あります=ある 。 | {ハル Haru}. {あります There's some} {小さい small} {字 writing} {ここ here}.
 haru puzzled
 [tabletop close cut=cut] The bottom of the page, very near. A word that somebody rubbed out, a long time ago.
-* noise none
 + n5erased 170 100 120
 * wait 1.6
 * mark sorry
@@ -148,7 +146,6 @@ gran happy
 おばあちゃん> … お茶[ちゃ] を 、 飲[の]みましょう=飲む 。 二人[ふたり] で 。 | ...{飲みましょう Let's have} {お茶 some tea}. The {二人 two of us}.
 &= before
 [tabletop close time=dawn] The last page. Two more, it says in crooked black letters. And under that, in pink: please wait for me.
-* noise none
 + n5last10b 170 100 155
 ハル> 「 待[ま]って=待つ いて=いる ください 。 」 | "{ください Please} {待って wait} for me." | write
 * wait .8

@@ -127,7 +127,6 @@ mike sweat
 ミケ> … ニャー 。 | ...{ニャー Meow}.
 &= before
 [tabletop wide] The old book, and next to it a red apple.
-* noise none
 + n5last8b 112 100 105
 + apple 268 118 130
 ハル> … りんご ！ ？ | ...An {りんご apple}?! | off

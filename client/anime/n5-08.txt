@@ -170,7 +170,6 @@ mike 142 happy from=left by=run in=1.2
 * wait .8
 &= before
 [tabletop close] The last page. A question in pink, and an answer in crooked black letters.
-* noise none
 + n5last7b 170 100 155
 box> いいえ 。 みんな の 猫[ねこ] です 。 | {いいえ No}. {です It's} {みんな everyone's} {猫 cat}. | write
 * wait .6

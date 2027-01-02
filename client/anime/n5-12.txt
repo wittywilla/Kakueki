@@ -160,7 +160,6 @@ haru 60 plain wear=scarf from=left by=walk in=2.4
 box> ニャー 。 | {ニャー Meow}.
 * wait 1
 [tabletop close cut=fade] The last page, very near. A ring with no stamp in it, only words: I'm waiting.
-* noise none
 + n5waiting 170 100 130
 * wait 2
 [n5stars wide] Haru stands in front of the door of the small house, and lifts one hand.

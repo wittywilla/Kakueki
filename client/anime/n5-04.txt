@@ -97,7 +97,6 @@ haru plain
 - near | 向[む]こう で 行[い]きたい=行く です 。 | I want to go by the other side. | 向[む]こう 「 で 」 ？ 船[ふね] で 、 向[む]こう 「 へ 」 です ね ！ | By the {向こう other side}? By {船 boat}, to the {向こう#2 other side}, you mean!
 - wrong | 海[うみ] へ 行[い]きたい=行く です 。 | I want to go to the sea. | 海[うみ] ？ 遠[とお]い です よ 。 … じゃあ 、 後[あと] で ！ | {海 The sea}? {です That's} {遠い a long way}. ...{じゃあ All right}, {後 later}!
 [n5midriver wide] The middle of the river. Haru, Mike and the captain are in the boat, all in life jackets. Mike's eyes are shut tight.
-* noise none
 * sound splash
 + n5vest 74 105 92
 + n5vestcat 166 136 76
@@ -145,7 +144,6 @@ mike love
 * wait 1
 % もう 一度[いちど] ！ | One More Time!
 [n5midriver wide] In the boat again. Now Mike sits up straight at the front with shining eyes, and Haru holds their head.
-* noise none
 * sound splash
 + n5vestcat 74 136 76
 + n5vest 170 105 92
@@ -229,7 +227,6 @@ mike shock
 ミケ> … この 下[した] です か 。 | ...{下 Under} me?
 &= before
 [tabletop close] The page for the market, with a new stamp and a big yellow spot of oil.
-* noise none
 + n5page3oil 170 100 155
 ミケ> おいしい スタンプ です ね 。 | What a {おいしい delicious} {スタンプ stamp}. | off
 [tabletop close cut=cut] The last page, the next morning. There's a new line, in black ink and crooked letters.
@@ -239,7 +236,6 @@ box> コロッケ は 、 おいしかった=おいしい です か 。 | {で�
 &= good | 帰[かえ]り も 船[ふね] | Home by Boat | You said where you wanted to go, and asked where the stamp was. へ is for where you're going and で is for how you get there. Things use あります, while people and animals use います.
 ^ 行[い]く 所[ところ] は 「 へ 」 、 乗[の]る 物[もの] は 「 で 」 です 。 物[もの] は 「 あります=ある 」 、 人[ひと] と 動物[どうぶつ] は 「 います=いる 」 です 。
 [n5midriver wide time=evening cut=fade] Evening. The boat goes home over a quiet river. Mike sleeps on the seat with a smile, and Haru looks at the water.
-* noise none
 * sound splash
 + n5vest 74 105 92
 + n5vestcat 166 136 76
@@ -270,7 +266,6 @@ boss 262 proud g=184 hat=sun
 ハル> 本当[ほんとう] に 、 来[き]ました=来る … ！ | We {本当 really} {来ました came}...!
 ミケ> 大[おお]きい 川[かわ] です ね 。 | What a {大きい big} {川 river}.
 [n5midriver wide time=evening missed=2 cut=fade] The sun is going down, and the boat is still crossing. Haru can hardly sit up. Mike isn't tired at all.
-* noise none
 * sound splash
 + n5vestcat 74 136 76
 + n5vest 170 105 92
@@ -315,7 +310,6 @@ gran happy
 haru sweat
 * wait 1
 [tabletop close] The last page. Under the crooked question there are two new lines in pink. Haru has written back.
-* noise none
 * sound paper
 + n5last4 170 100 155
 * wait .8
@@ -332,7 +326,6 @@ haru 130 sleepy pose=bed
 * camera in to=238 zoom=2 in=1.6
 &= next | ハル 先生[せんせい] | Haru Is a Teacher Today
 [class wide] A classroom. Haru stands at the front by the blackboard, and doesn't know why.
-* noise none
 haru 170 sweat
 box> おはよう ございます 、 先生[せんせい] ！ | {おはよう Good morning}, {先生 teacher}!
 haru shock

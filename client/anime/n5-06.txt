@@ -187,7 +187,6 @@ mike sleepy
 はな> … もう 一度[いちど] 、 十分[じゅっぷん] です ね 。 | ...{十分 Ten} {もう+一度 more} minutes, {ね then}. | off
 &= before
 [tabletop close] The page for the school station. In neat letters: Kenzō, you're late! Under it, crooked: sorry!
-* noise none
 + n5page5 170 100 155
 ハル> けんぞう … 。 名前[なまえ] です ！ | {けんぞう Kenzō}... {です That's} a {名前 name}! | off
 [tabletop close] The last page. Haru's question is there in pink.

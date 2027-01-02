@@ -140,7 +140,7 @@ mike 244 proud g=190 k=1.1
 [n1front wide time=evening cut=fade] A house with an old sliding door, in the evening sun. Tsukishima stands outside it with her bag. She hasn't touched the door.
 * clock 16:10
 * noise crickets
-mei 52 plain wear=overcoat down,hold hold=taiyakibag,r,34
+mei 52 plain wear=overcoat hold=taiyakibag,both,34
 mike 92 plain g=180 k=.7
 * wait 2
 月島> 何[なに] も 、 変[か]わって=変わる いない=いる 。 植木鉢[うえきばち] が 、 一[ひと]つ 増[ふ]えた=増える 。 | Nothing's changed. There's one more flowerpot. | think
@@ -151,7 +151,7 @@ mei sad
 [n1fronthalf wide time=evening] The door has slid halfway, and stuck. Warm light comes out through the gap.
 * clock none
 * noise none
-mei 52 shock wear=overcoat down,hold hold=taiyakibag,r,34
+mei 52 shock wear=overcoat hold=taiyakibag,both,34
 mike 92 plain g=180 k=.7
 * sound door-slide
 * wait .5
@@ -191,11 +191,11 @@ gran smug
 * noise none
 + chair 84 160 62 back
 + chair 262 160 62 back
-gran 92 happy pose=sit g=184
-mei 252 plain pose=sit g=184
-+ table 172 172 100
-+ n1kuri 142 150 30
-+ n1kuri 202 150 30
+gran 92 happy pose=sit g=196
+mei 252 plain pose=sit g=196
++ table 172 164 110
++ n1kuri 142 147 30
++ n1kuri 202 147 30
 mike 318 plain g=188 k=.7
 * sound dishes
 * wait 1.2
@@ -264,7 +264,7 @@ mike 120 plain g=186 k=.7
 [room mid time=night] Tsukishima has taken down an old school reader. There's something tucked into the back of it.
 * clock none
 * noise crickets
-mei 130 puzzled down,hold hold=book,r
+mei 130 puzzled hold=book,both
 * sound page-turn
 * wait 1.4
 [tone close time=night] The card, close up. It's from the village school. Every line has the same name on it.
@@ -366,7 +366,7 @@ mei happy
 * wait 2
 [n1tophouse wide cut=fade] The topmost house in the village, fifty years ago. Its door stands half open. A small girl with a book in her hand is in front of it.
 * noise birds
-mei 128 plain g=184 k=.62 down,hold hold=book,r,44
+mei 128 plain g=184 k=.62 hold=book,both,44
 * wait 1.6
 母> 写真機[しゃしんき] は 、 うち=家 に しか なかった=ない 。 撮[と]る の は 、 いつも 母[はは] 。 だから 母[はは] は 、 どの 写真[しゃしん] に も いない=いる の 。 | We had the only camera in the village. My mother took all the pictures. So she isn't in a single one of them. | off
 * wait 1.2

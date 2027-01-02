@@ -78,7 +78,7 @@ haru 240 plain wear=scarf
 * wait 1
 % 急行[きゅうこう] | The Express
 [n5hilltrain wide cut=fade] The conductor comes back, smiling, and waves. Haru jumps up.
-* noise none
+* noise train
 * clock 14:00
 boss 276 happy down,wave wear=uniform hat=rail
 mike 160 sleepy
@@ -96,7 +96,7 @@ mike shock
 ミケ> 川[かわ] が 、 とても 小[ちい]さい です よ 。 | The {川 river}'s {とても so} {小さい tiny}. | off
 ハル> 言[い]わない=言う で ください ！ | {ください Please} don't say that! | off
 [n5hashi wide cut=wipe] The station on the far side of the bridge. Under its sign, all alone, stands Maimai the snail. Haru and Mike stop.
-* noise none
+* noise birds
 + n5hashisign 180 104 90 back
 maimai 262 proud
 haru 56 shock wear=scarf from=left by=walk in=1.2
@@ -122,7 +122,6 @@ maimai 238 puzzled
 - near | はい 、 一番[いちばん] 早[はや]かった=早い です か 。 | Yes, were you the earliest? | … わたし が 、 ハル さん に 聞[き]きました=聞く よ 。 | ...{わたし I'm} the one asking you.
 - wrong | いいえ 、 遅[おそ]い です 。 | No, you're late. | … 今日[きょう] も … ？ | ...{今日 Today}, {も too}...?
 [n5hashi wide] A long white express rushes past behind Haru, Mike and Maimai. It doesn't stop.
-* noise none
 + n5hashisign 180 104 90 back
 + n5express -240 132 100 id=fast back
 haru 56 plain wear=scarf
@@ -152,7 +151,6 @@ mike happy
 gran 170 happy ear,down hold=n5shell,l
 * wait 1.6
 [tabletop close time=dawn] The last page. A question in pink, and an answer in crooked black letters.
-* noise none
 + n5last9b 170 100 155
 box> 終点[しゅうてん] です 。 | At {終点 the last stop}. | write
 * wait .8
@@ -171,7 +169,7 @@ maimai 262 proud
 &= oops | どちら も 遅[おそ]い | Both Slow | 遅い is "slow" and "late". It's true sometimes, but the one who hears it may need a minute.
 ^ 「 遅[おそ]い 」 は 、 「 速[はや]い 」 の 反対[はんたい] です 。 「 早[はや]い 」 の 反対[はんたい] も 、 「 遅[おそ]い 」 です 。
 [n5hilltrain wide missed=1 cut=fade] The conductor stands with a sad face. Haru bows deeply.
-* noise none
+* noise train
 boss 252 sad wear=uniform hat=rail
 haru 90 sweat wear=scarf pose=bow
 mike 176 tired
