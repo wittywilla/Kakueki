@@ -32,8 +32,8 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 | 5 | What Color Is It? | なにいろ？ | A chameleon can't hide, because everybody keeps guessing. |
 | 6 | Delicious! | おいしい！ | Ponkotsu can't eat, but wants to know what the word means. |
 | 7 | Big Bench, Small Bench | おおきいベンチ、ちいさいベンチ | An elephant and a mouse share a bench. |
-| 8 | Where Is It? | どこ？ | Everybody's looking for something that the viewer can see. |
-| 9 | I Like It | すき | Two shy animals learn one word, and need a whole season to say it. |
+| 8 | Huh? It's Gone! | あれ？ない！ | Everybody's looking for something that the viewer can see. |
+| 9 | I, I, I Like It | す、す、すき | Two shy animals learn one word, and need a whole season to say it. |
 | 10 | Good Night, Station | おやすみ、えき | The station goes to sleep, one light at a time. |
 
 ## N5

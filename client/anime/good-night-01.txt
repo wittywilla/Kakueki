@@ -1,0 +1,159 @@
+# a-good-night-1 | NEW | おやすみ 、 えき | Good Night, Station
+@ kind anime
+@ series good-night 1
+@ subtitles on
+@ about The last train has gone. Mike and Nini put the station to bed, one light at a time.
+@ stamp round stars #2F3D8F #8A6414 | おやすみ | GOOD NIGHT | x0lampon 32 84 62; mike 66 52 96 mood=sleepy
+@ cast ミケ mike n Mike
+@ cast ニニ - P Nini
+@ cast くまだ kumada C Kumada
+@ word なに | what
+@ word さかな | a fish
+@ word あかるい | bright
+@ word おやすみ | good night
+@ word えき | a station
+@ word でんき | a light, electricity
+@ word とけい | a clock
+@ word ベンチ | a bench
+@ word いち | one
+@ word に | two
+@ word さん | three
+@ word また | again
+@ word あした | tomorrow
+@ word しー | shh
+@ word くらい | dark
+@ word だれ | who
+@ word つき | the moon
+% しー … | Shh...
+[platform wide time=night] Late at night. The last train has gone. Mike and Nini stand on the platform in their caps.
+* noise crickets
++ x0lampon 40 192 100 back
++ x0lampon 300 192 100 back
+mike 130 happy
++ x0kittencap 210 192 92
+* wait .7
+ミケ> … しー … 。 | ...Shh... | whisper
+ニニ> … しー … 。 | ...Shh... | off
+* mark start
+* wait .6
+[platform wide time=night] Kumada has finished work, and comes past with a bag. Kumada waves, very quietly.
+* noise crickets
++ x0lampon 300 192 100 back
+kumada 210 tired wave,hold hold=bag,r from=right by=walk in=1.5
+mike 60 happy
++ x0kittencap 120 192 92
+?> くまだ | また あした 。 | See you tomorrow. | ミケ
+- right | おやすみ 。 | Good night.
+- near | こんにちは ！ | Hello! | しー … ！ … また あした 。 | Shh...! ...See you tomorrow.
+- near | いただきます 。 | Let's eat. | えっ … なに を ？ … また あした 。 | Huh... eat what? ...See you tomorrow.
+kumada happy
+くまだ> おやすみ 。 | Good night.
+kumada offL by=walk in=2
+* wait .4
+% おやすみ 、 でんき | Good Night, Light
+[platform wide time=night] Mike stands at a lamp, and lifts one paw to the switch. Nini watches with big eyes.
+* noise crickets
++ x0lampon 250 192 110 id=l
+mike 190 happy up,down
++ x0kittencap 90 192 92
+ミケ> おやすみ 、 でんき 。 | Good night, light.
+* sound switch-off
+* hide l
++ x0dima 170 192 100
++ x0lampoff 250 192 110
+* wait .6
+ニニ> … いち 。 | ...One. | off
+* mark one
+* wait .6
+[platform wide time=night] Next, the clock. Mike waves to it. Then the bench, which gets a small pat.
+* noise crickets
++ bench 110 160 100 back
++ clock 250 66 80 back
++ x0dima 170 192 100
+mike 190 happy wave,down
+ミケ> おやすみ 、 とけい 。 | Good night, clock.
+* sound clock-tick
+* wait .4
+mike 176 happy pat,down by=walk in=.5
+ミケ> おやすみ 、 ベンチ 。 | Good night, bench.
+* mark bench
+* wait .6
+% … だれ ？ | ...Who's That?
+[platform wide time=night] Nini sits in front of a drinks machine. Its lights are still on, and it seems to smile.
+* noise crickets
++ x0dimb 170 192 100
++ x0vendon 230 192 110
++ x0kittencap 130 192 92
+mike 50 puzzled
+ニニ> … だれ ？ | ...Who's that? | off
+* sound vending
+* wait .5
+?> ニニ | だれ ？ おやすみ ？ | Who is it? Good night? | ミケ
+- right | はい 、 おやすみ 。 | Yes, good night.
+- near | さかな ！ | A fish! | さかな ！ ？ … いいえ 。 … おやすみ ？ | A FISH?! ...No. ...Good night?
+- wrong | いいえ 、 こんにちは ！ | No, hello! | こんにちは ！ ！ | HELLO!!
+* wait .3
+&= good | おやすみ 。 | Good Night. | おやすみ is "good night" for family and friends. To everybody else, it's おやすみなさい.
+^ ていねい に は 、 「 おやすみなさい 」 です 。
+[platform wide time=night] The machine goes dark, and closes its eyes. Nini pats it, once.
+* noise crickets
++ x0dimb 170 192 100
++ x0vendoff 230 192 110
++ x0kittencap 170 192 92
+mike 80 happy
+* sound switch-off
+ニニ> おやすみ 。 | Good night. | off
+* wait .6
+&= oops | こんにちは ！ | Hello! | こんにちは woke everything up again: the lamp, the clock, and a sparrow. They had to start all over.
+^ よる に 「 こんにちは ！ 」 … みんな 、 起[お]きました=起きる 。
+[platform wide time=night] All the lights are on again. Nini runs around in circles, wide awake. Mike lies flat on the ground.
++ x0lampon 40 192 100 back
++ x0lampon 300 192 100 back
++ x0kittenglad 230 192 92
+mike 130 tired pose=loaf
+* sound switch-on
+ニニ> こんにちは ！ こんにちは ！ | Hello! Hello! | off
+* wait .5
+&= always
+% おやすみ 、 つき | Good Night, Moon Up There
+[platform wide time=night cut=iris] All the lights are out now. There's only the moon. Mike and Nini look up at it.
+* noise crickets
++ x0moon 250 50 80 back
++ x0dimb 170 192 100
++ x0moon 250 50 80
+mike 110 happy
++ x0kittencap 190 192 92
+ミケ> … おやすみ 、 つき 。 | ...Good night, moon.
+* wait .7
+ニニ> … に … さん … | ...Two... three... | off
+* mark moon
+* wait .6
+[platform wide time=night] They turn to go home. Behind them, all the way at the end of the platform, one light goes on.
+* noise crickets
++ x0dimc 170 192 100
+mike 90 sleepy
++ x0kittencap 150 192 92
+* wait .7
+* sound switch-on
++ x0lampon 306 180 70
+* wait .5
+mike shock
+* mark light
+* wait .7
+&= next | まだ あかるい | Still Bright
+[platform wide time=night] One lamp, in the dark, blinks. On, off. On, off. Mike stares at it, very tired.
++ x0dimb 170 192 100
++ x0lampon 250 192 110
+mike 100 tired
+ミケ> … おやすみ ！ | ...Good NIGHT!
+? ねます=寝る 。 何[なん] と 言[い]います=言う か 。 | おやすみ 。 | おはよう 。 | すみません 。
+= start | おやすみ at night, おはよう in the morning. | You're going to sleep. What do you say? | Good night. | Good morning. | Excuse me.
+^ 「 おやすみ 。 」 と 言[い]います 。
+? ミケ は 、 はじめ に 何[なに] に 「 おやすみ 」 と 言[い]いました=言う か 。 | でんき | とけい | つき
+= one | でんき is electricity, and it's what people call the lights in a room. | What did Mike say good night to first? | The light | The clock | The moon
+^ でんき です 。 それから 、 とけい と ベンチ です 。
+? また あした 会[あ]います=会う 。 何[なん] と 言[い]います=言う か 。 | また あした 。 | いただきます 。 | はじめまして 。
+= start | また is "again", and あした is "tomorrow". | You'll meet again tomorrow. What do you say? | See you tomorrow. | Let's eat. | Nice to meet you.
+^ 「 また あした 。 」 いい 言葉[ことば] です 。
+~ おやすみ is good night, and でんき is a light. また あした is see you tomorrow.
+^ おやすみ 、 でんき 。 おやすみ 、 えき 。

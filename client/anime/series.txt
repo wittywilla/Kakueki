@@ -67,3 +67,18 @@
 @ theme big-bench
 @ season 1 4 | 丘[おか] の うえ の ベンチ | The Bench on the Hill
 @ about A mouse has a bench with a view. An elephant would like to sit down, too. It takes some building.
+## its-gone | NEW | あれ ？ ない ！ | Huh? It's Gone!
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme its-gone
+@ season 1 4 | ヤマダ さん の あさ | Yamada's Morning
+@ about Yamada is late, and everything is gone: the glasses, the phone, the shoes. You can see where they are. Yamada can't.
+## i-like-it | NEW | す 、 す 、 すき | I, I, I Like It
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme i-like-it
+@ season 1 4 | はる なつ あき ふゆ | Spring, Summer, Fall, Winter
+@ about Two shy sparrows on one wire. One of them has a very short word to say, and needs a whole year for it.
+## good-night | NEW | おやすみ 、 えき | Good Night, Station
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme good-night
+@ season 1 4 | さいご の でんき | The Last Light
+@ about The last train has gone, and the station goes to sleep, one light at a time. Nearly everybody you've met comes by to say good night, or good morning.

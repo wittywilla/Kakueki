@@ -1,0 +1,141 @@
+# a-i-like-it-1 | NEW | す … すごい ！ | I... Incredible!
+@ kind anime
+@ series i-like-it 1
+@ subtitles on
+@ about Two sparrows sit on a wire in spring. One of them wants to say one short word.
+@ stamp plum single #A33A6B #2F7D5B | す … | SPRING | x0birda 32 76 80; x0birdb 68 76 80
+@ cast チュン - G Chun
+@ cast ピコ - U Piko
+@ word こ | the start of こんにちは
+@ word ほんとう | the truth, really
+@ word すいか | a watermelon
+@ word す | the start of something
+@ word すき | I like it, I like you
+@ word すごい | incredible, wow
+@ word はる | spring
+@ word はな | flowers
+@ word あの | um, excuse me
+@ word なに | what
+@ word きれい | beautiful
+@ word こんにちは | hello
+@ word さくら | cherry blossom
+@ word はい | yes
+@ word いいえ | no
+@ word ね | isn't it?
+@ word なつ | summer
+@ word ふゆ | winter
+% はる | Spring
+[park wide weather=petals] Spring. Two sparrows sit on a long wire, as far apart as they can. Neither of them looks at the other.
+* noise birds
++ x0wire 170 110 100
++ x0birdashy 40 108 110
++ x0birdbshy 300 108 110
+* wait 1
+ピコ> … こんにちは 。 | ...Hello. | off
+* wait .5
+チュン> … こ 、 こんにちは ！ | ...H-hello! | off
+* mark hello
+* wait .6
+[park wide weather=petals] Chun moves one tiny step to the right. Then another one. Then it takes a deep breath.
++ x0wire 170 110 100
++ x0birda 40 108 110 id=a
++ x0birdb 300 108 110
+* move a 56 108 in=.4
+* wait .3
+* move a 70 108 in=.4
+* wait .5
+チュン> … す … | ...I... | off
+* wait .6
+% す … | I...
+[park wide weather=petals] Piko looks up. Chun's feathers stand on end. Petals float down between them.
++ x0wire 170 110 100
++ x0birdaup 70 108 120
++ x0birdb 300 108 110
+* sound heartbeat
+チュン> … す … す … | ...I... I... | off
+* wait .5
+?> ピコ | … なに ？ | ...What is it? | チュン | off
+- right | す … すごい ！ はな ！ | I... Incredible! Flowers!
+- near | … こんにちは ！ | ...Hello! | こんにちは 。 … なに ？ | Hello. ...What is it?
+- near | … す … | ...I... | す ？ … なに ？ | I...? ...What is it?
+* wait .3
+[park wide weather=petals] Both of them look at the cherry tree, and nowhere else. Chun would like to fall off the wire.
++ x0cherry 170 192 110 back
++ x0wire 170 96 100
++ x0birdashy 56 94 110
++ x0birdb 284 94 110
+* wait .6
+ピコ> … すごい 、 ね 。 | ...Incredible, isn't it? | off
+チュン> … はい … | ...Yes... | off
+* mark tree
+* wait .6
+% … さくら … | ...Cherry Blossom...
+[park wide weather=petals] One petal lands right on top of Piko's head. Piko doesn't notice.
++ x0wire 170 110 100
++ x0birda 70 108 110
++ x0birdb 284 108 130
++ x0petalhat 278 68 110
+* sound sparkle
+* wait .8
+?> チュン | … きれい … | ...Beautiful... | ピコ | off
+- right | はい 、 はな 、 きれい 。 | Yes, the flowers are beautiful.
+- near | … なに ？ | ...What is? | … は 、 はな ！ … きれい ！ | ...Th-the flowers! ...Beautiful!
+- wrong | いいえ 。 | No. | … ！ | ...!
+&= good | きれい ！ | Beautiful! | すごい means "incredible", and Japanese people say it all day long. きれい is "beautiful". Chun didn't mean the flowers.
+^ チュン は 、 はな を 見[み]て いません=いる 。 ピコ を 見[み]て います 。
+[park wide weather=petals] Piko looks at the flowers. Chun looks at Piko, turns pink, and quickly looks at the flowers, too.
++ x0cherry 170 192 110 back
++ x0wire 170 96 100
++ x0birdaglad 70 94 110 id=a1
++ x0birdbglad 284 94 110
+* wait .6
+* hide a1
++ x0birdashy 70 94 110
+チュン> … きれい 。 | ...Beautiful. | off
+&= oops | … いいえ ？ | ...No? | いいえ is a short word with a long echo. Piko only meant "no, there's nothing on my head".
+^ ピコ は 、 あたま の うえ を 見[み]ました=見る 。
+[park wide weather=petals] Piko looks straight up, and the petal falls off. Chun has pulled in its head until there's no neck left.
++ x0wire 170 110 100
++ x0birdaround 70 108 90
++ x0birdbup 284 108 110
+* wait .5
+ピコ> … あ ！ はな ！ | ...Oh! A flower! | off
+チュン> … はい … はな … | ...Yes... a flower... | off
+&= always
+% … すき … | ...I Like You...
+[park wide weather=petals time=evening cut=iris] Evening. Piko has flown home. Chun sits alone on the wire, and tells the empty place next to it.
+* noise evening
++ x0wire 170 110 100
++ x0birda 90 108 110
+* wait .8
+チュン> … すき 。 | ...I like you. | off
+* mark word
+* wait 1
+[park wide weather=petals time=evening] Behind Chun, on the other end of the wire, sits Piko again. It had forgotten something.
++ x0wire 170 110 100
++ x0birdb 300 108 110
++ x0birdashy 90 108 110
+* wait .6
+ピコ> … なに ？ | ...What was that? | off
+* sound record-scratch
+* wait .4
+チュン> す … すごい さくら ！ ！ | In... INCREDIBLE CHERRY BLOSSOM!! | off
+* wait .5
+&= next | す … すいか ！ | I... Watermelon!
+[park wide] Summer. The two sparrows are a little closer to each other. Below the wire lies a slice of watermelon.
++ x0wire 170 96 100
++ x0birda 90 94 110
++ x0birdb 264 94 110
++ watermelon 170 180 90
+チュン> … す … す … | ...I... I... | off
+? すばらしい もの を 見[み]ました=見る 。 何[なん] と 言[い]います=言う か 。 | すごい ！ | ごめんなさい 。 | どこ ？
+= tree | すごい！ For cherry blossom, for a goal, for a very large cake. | You see something wonderful. What do you say? | Incredible! | I'm sorry. | Where?
+^ 「 すごい ！ 」 は 、 とても べんり です 。
+? さくら は 、 いつ です か 。 | はる | なつ | ふゆ
+= tree | はる is spring. In Tokyo, the cherry trees usually bloom at the end of March. | When is cherry blossom? | Spring | Summer | Winter
+^ さくら は はる です 。
+? チュン は 、 ほんとう は 何[なん] と 言[い]いたかった=言う です か 。 | すき | すごい | さくら
+= word | すき: "I like it", and "I like you". Two sounds, and so hard to say. | What did Chun really want to say? | I like you | Incredible | Cherry blossom
+^ 「 すき 」 です 。 でも 、 言[い]えません でした 。
+~ はる is spring, はな is a flower and すごい is incredible. すき is the word of this series. It may take a while.
+^ 「 はな 、 きれい 、 ね 。 」 「 すごい 、 ね 。 」

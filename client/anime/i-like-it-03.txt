@@ -1,0 +1,172 @@
+# a-i-like-it-3 | NEW | す … すずしい ！ | I... It's Cool!
+@ kind anime
+@ series i-like-it 3
+@ subtitles on
+@ about Fall on the wire. Everybody seems to be able to say the word. Everybody but one.
+@ stamp soft beads #8A6414 #B3352B | す … すずしい | FALL | x0birdaround 32 76 74; x0birdbround 68 76 74
+@ cast チュン - G Chun
+@ cast ピコ - U Piko
+@ cast ハル haru B Haru
+@ word とり | a bird
+@ word はなび | fireworks
+@ word おもい | heavy
+@ word さいご | the end
+@ word いない | not here
+@ word となり | next to
+@ word うえ | on top
+@ word す | the start of something
+@ word すき | I like it, I like you
+@ word すずしい | cool, nice and fresh
+@ word あき | fall
+@ word なつ | summer
+@ word ふゆ | winter
+@ word さむい | cold, of the weather
+@ word あつい | hot
+@ word なに | what
+@ word いも | a sweet potato
+@ word おいしい | delicious
+@ word きれい | beautiful
+@ word はい | yes
+@ word いいえ | no
+@ word ね | isn't it?
+@ word あ | oh!
+@ word また | again
+@ word みなみ | the south
+% すずしい | Cool
+[park wide weather=wind] Fall. The trees are red and gold. The sparrows sit close enough now to share one leaf.
+* noise wind
++ x0redtree 170 192 110 back
++ x0wire 170 96 100
++ x0birda 124 94 110
++ x0birdb 220 94 110
+チュン> … す … | ...I... | off
+* wait .6
+チュン> … すずしい 、 ね 。 | ...It's cool, isn't it? | off
+ピコ> すずしい 、 ね 。 | It's cool, isn't it? | off
+* mark cool
+* wait .6
+[park wide] Haru sits down on the grass, right under the wire, with a hot sweet potato.
++ x0wire 170 60 100
++ x0birda 130 58 90
++ x0birdb 214 58 90
+haru 170 love pose=sit front,front hold=x0potato,both
+ハル> すき ！ ！ | I LIKE IT!! | shout
+* wait .4
+* sound record-scratch
+チュン> … ！ ？ | ...?! | off
+* mark haru
+* wait .5
+% すき ！ | I Like It!
+[park wide] Haru takes a bite, and beams. Up on the wire, two sparrows stare down at Haru with their beaks open.
++ x0wire 170 60 100
++ x0birdaup 130 58 90
++ x0birdbup 214 58 90
+haru 170 love pose=sit front,front hold=x0potato,both
+ハル> いも 、 すき ！ | I like sweet potatoes!
+* sound munch
+ハル> あき 、 すき ！ | I like fall!
+haru 170 laugh up,down hold=x0potato,r pose=sit
+ハル> とり 、 すき ！ | I like birds!
+* mark easy
+* wait .5
+[park wide] Chun looks at Piko. Piko looks at Chun. It sounded so easy.
++ x0wire 170 110 100
++ x0birda 124 108 130
++ x0birdb 226 108 130
+* wait .7
+チュン> … い … いも … | ...S... sweet potatoes... | off
+?> ピコ | いも 、 すき ？ | Do you like sweet potatoes? | チュン | off
+- right | … すき ！ | ...I like them!
+- near | … おいしい ！ | ...They're delicious! | おいしい 、 ね 。 … すき ？ | Delicious, yes. ...Do you like them?
+- wrong | … いいえ … | ...No... | … あ … そう … | ...Oh... I see...
+* sound heartbeat
+* wait .4
+% ピコ 、 す … | Piko, I...
+[park wide weather=wind] Chun has said it! About a potato, but still. It takes one more tiny step to the right.
+* noise wind
++ x0wire 170 110 100
++ x0birdaup 118 108 130 id=a
++ x0birdb 226 108 130
+* move a 140 108 in=.5
+* wait .5
+チュン> ピコ … す … す … | Piko... I... I... | off
+* mark step
+* wait .3
+[park wide weather=wind] A cold gust of wind blows between them. Both sparrows puff up into balls.
+* noise wind
+* sound whoosh
+* camera shake
++ x0wire 170 110 100
++ x0birdaround 128 108 130
++ x0birdbround 226 108 130
+* wait .5
+?> ピコ | … す … なに ？ | ...You... what? | チュン | off
+- right | す … すずしい ！ | I... It's cool!
+- near | … さむい ！ | ...It's cold! | さむい 、 ね 。 … す … なに ？ | It's cold, yes. But... you... what?
+- near | … いも ！ | ...Sweet potato! | いも ！ ？ … す … なに ？ | SWEET POTATO?! ...You... what?
+&= before
+[park wide time=night] One night in summer. The word was nearly out, and then came the fireworks.
++ x0firework 170 70 130 back
++ x0wire 170 140 100
++ x0birdaround 110 138 110
++ x0birdbround 232 138 110
+* sound fireworks
+チュン> は … はなび ！ ！ | F... fireworks!! | off
+* wait .4
+&= good | すき ！ | I Like It! | Put any word in front of すき: いも、すき. あき、すき. That's how Haru does it, and it's how everybody does it.
+^ いも が すき です 。 あき が すき です 。
+[park wide] Haru puts a piece of sweet potato down on the grass for the birds. They eat from both ends, and meet in the middle.
+haru 290 happy
++ x0potatobit 150 192 110
++ x0birdaglad 112 192 110
++ x0birdbglad 190 192 110
+* sound munch
+ピコ> いも 、 すき ！ | I like sweet potato! | off
+チュン> … すき … ！ | ...I like... it! | off
+&= oops | … いいえ … | ...No... | It's fine not to like something. But Chun loves sweet potatoes, and had to watch Piko eat a whole one.
+^ ほんとう は 、 いも が すき です 。
+[park wide] Piko eats a piece of sweet potato alone, very politely. Chun watches every single crumb.
++ x0potatobit 200 192 110
++ x0birdbglad 240 192 110
++ x0birdaround 90 192 110
+* sound munch
+チュン> … いも … | ...Sweet potato... | off
+* wait .5
+&= always
+% … また ね … | ...See You...
+[park wide time=evening weather=wind cut=iris] Evening. The last leaf falls from the tree. Piko looks toward the south for a long time.
+* noise wind
++ x0baretree 170 192 110 back
++ x0wire 170 96 100
++ x0birda 130 94 110
++ x0birdbup 226 94 110
+ピコ> … ふゆ … さむい 、 ね … | ...Winter... It gets cold... | off
+* mark leaf
+* wait .8
+[park wide time=evening weather=wind] The next moment, the place next to Chun is empty. There's only a feather on the wire.
+* noise wind
+* sound whoosh
++ x0wire 170 110 100
++ x0birda 124 108 120
++ x0feather 226 104 110
+* wait .9
+チュン> … ピコ ？ | ...Piko? | off
+* wait .9
+&= next | す … | I...
+[park wide weather=snow] Winter. Snow is falling. One sparrow sits on the wire, all alone, and very round.
+* noise wind
++ x0wire 170 110 100
++ x0birdaround 130 108 130
+* wait .8
+チュン> … さむい … | ...I'm cold... | off
+? あき は 、 どう です か 。 | すずしい | あつい | おもい
+= cool | すずしい is pleasantly cool, after a long hot summer. | What's fall like? | Cool | Hot | Heavy
+^ なつ は あつい です 。 あき は すずしい です 。
+? いも が すき です 。 何[なん] と 言[い]います=言う か 。 | いも 、 すき ！ | いも 、 どこ ？ | いも 、 ない ！
+= easy | Say what it is, and add すき. | You like sweet potatoes. What do you say? | I like sweet potatoes! | Where are the sweet potatoes? | The sweet potatoes are gone!
+^ 「 いも 、 すき ！ 」 と 言[い]います 。
+? さいご に 、 ピコ は どこ に いました=いる か 。 | いない | チュン の となり | き の うえ
+= leaf | いない: not there. Will Piko come back? | Where was Piko in the end? | Not there | Next to Chun | On top of the tree
+^ ピコ は いません 。 はね が ひとつ ありました=ある 。
+~ あき is fall and すずしい is cool. いも、すき！ is how friends talk. The full sentence is いもがすきです。
+^ 「 すき です 。 」 は 、 ていねい です 。

@@ -1,0 +1,182 @@
+# a-good-night-2 | NEW | まだ あかるい | Still Bright
+@ kind anime
+@ series good-night 2
+@ subtitles on
+@ about There's one lamp at the end of the platform that won't go to sleep.
+@ stamp shield dotted #8A6414 #2F3D8F | まだ あかるい | STILL BRIGHT | x0lampon 50 86 64
+@ cast ミケ mike n Mike
+@ cast ニニ - P Nini
+@ cast でんき - C The lamp
+@ word なに | what
+@ word こわかった | was scared
+@ word あつかった | was hot
+@ word おいしかった | was delicious
+@ word いま | now
+@ word あした | tomorrow
+@ word おつかれさま | you worked hard
+@ word あかるい | bright
+@ word くらい | dark
+@ word まだ | still, not yet
+@ word もう | already, now
+@ word いい | good, ready
+@ word おやすみ | good night
+@ word でんき | a light, a lamp
+@ word こわい | scared, scary
+@ word だいじょうぶ | all right, okay
+@ word ここ | here
+@ word ほし | a star
+@ word いっしょ | together
+@ word はい | yes
+@ word いいえ | no
+@ word えき | a station
+@ word どうぞ | here you are
+@ word いち | one
+@ word に | two
+@ word さん | three
+% あかるい | Bright
+[platform wide time=night] A single lamp is burning at the end of the dark platform. Mike walks up to it, yawning.
+* noise crickets
++ x0dimb 170 192 100
++ x0lampon 250 192 110
+mike 60 yawn
+mike 170 sleepy by=walk in=1.5
+ミケ> … おやすみ 、 でんき 。 | ...Good night, lamp.
+* sound switch-off
+* wait .6
+* mark try
+[platform wide time=night] The lamp is dark. Mike turns around. The lamp goes on. Mike turns back. The lamp goes off.
+* noise crickets
++ x0dimb 170 192 100
++ x0lampoff 250 192 110 id=a
+mike 150 happy
+* wait .4
+mike 150 happy back=1
+* hide a
+* sound switch-on
++ x0lampon 250 192 110 id=b
+* wait .7
+mike 150 plain back=0
+* hide b
+* sound switch-off
++ x0lampoff 250 192 110
+* wait .6
+mike puzzled
+ミケ> … くらい … ？ | ...Dark...?
+* mark blink
+* wait .5
+% まだ … | Still...
+[platform wide time=night] The lamp is on again. Nini has sat down right underneath it, in the warm circle of light.
+* noise crickets
++ x0dimb 170 192 100
++ x0lampon 230 192 120
++ x0kitten 200 192 92
+mike 80 tired
+?> ミケ | でんき … まだ あかるい 。 なに ？ | Lamp... you're still bright. What is it? | でんき | off
+- right | … くらい … こわい 。 | ...The dark... is scary.
+- near | … まだ … | ...Not yet... | まだ ？ … なに ？ | Not yet? ...What is it?
+- wrong | … おはよう ！ | ...Good morning! | おはよう ！ ？ ない ！ | Good MORNING?! No way!
+* wait .4
+[platform wide time=night] Nobody says anything for a while. Mike knows how that feels. Mike sits down next to Nini.
+* noise crickets
++ x0dimb 170 192 100
++ x0lampon 230 192 120
++ x0kitten 200 192 92
+mike 120 happy pose=loaf
+* wait .6
+ミケ> … だいじょうぶ 。 ここ 。 | ...It's all right. I'm here.
+* sound purr
+* mark here
+* wait .7
+% ほし | Stars
+[platform wide time=night] Nini looks up. Above the lamp there's only black. Nini points at it with one paw.
+* noise crickets
++ x0dimc 170 192 100
++ x0lampon 200 192 120
++ x0kittensad 130 192 92
+ニニ> … ほし 、 ない 。 | ...No stars. | off
+* wait .5
+?> ニニ | でんき … もう いい かい ？ | Lamp... ready? | でんき | off
+- right | … もう いい よ 。 | ...Ready.
+- near | … まあ だ だ よ 。 | ...Not yet. | … いち 、 に 、 さん … もう いい かい ？ | ...One, two, three... Ready?
+- near | … こわい … | ...I'm scared... | だいじょうぶ 。 … もう いい かい ？ | It's all right. ...Ready?
+* wait .3
+&= before
+[platform wide time=night] A few minutes ago. The station was asleep. One light wasn't.
+* noise crickets
++ x0dimc 170 192 100
+mike 90 shock
++ x0kittencap 150 192 92
++ x0lampon 306 180 70
+* sound switch-on
+* wait .7
+&= good | もう いい よ 。 | Ready. | あかるい is bright, and くらい is dark. You need one of them to see the platform, and the other to see the stars.
+^ あかるい と 、 ほし が 見[み]えません=見える 。 くらい と 、 見[み]えます 。
+[platform wide time=night] The lamp goes out. For a second it's pitch dark. Then the sky is full of stars, from one end to the other.
+* noise crickets
++ x0dimc 170 192 100
++ x0lampoff 200 192 120
+* sound switch-off
+* wait .8
+* sound sparkle
++ x0star 40 40 90
++ x0star 92 76 60
++ x0star 130 30 70
++ x0star 262 44 100
++ x0star 306 84 60
++ x0star 240 92 50
+ニニ> … ほし ！ ！ | ...STARS!! | off
+* wait .6
+&= oops | おはよう … ？ | Good Morning...? | It wasn't morning at all. But the lamp only said it because it didn't dare to say こわい, "I'm scared".
+^ 「 こわい 」 と 言[い]う の は 、 だいじょうぶ です 。
+[platform wide time=night] Mike leans against the lamp, and Nini leans against Mike. The lamp burns just a little.
+* noise crickets
++ x0dimb 170 192 100
++ x0lampon 230 192 120
+mike 190 sleepy pose=loaf
++ x0kittensleep 130 192 92
+でんき> … こわい … | ...I'm scared... | off
+ミケ> … いっしょ 。 | ...Together.
+* sound purr
+&= always
+% … おやすみ … | ...Good Night...
+[platform wide time=night cut=iris] Mike and Nini are asleep under the lamp. The lamp goes out now, all by itself, so as not to wake them.
+* noise crickets
++ x0dimb 170 192 100
++ x0lampon 230 192 120 id=l
+mike 176 sleepy pose=loaf
++ x0kittensleep 116 192 92
+* wait .8
+* hide l
+* sound switch-off
++ x0lampoff 230 192 120
+でんき> … おやすみ 。 | ...Good night. | off
+* mark off
+* wait .8
+[platform wide time=night] It's quiet. Then there's a snore. It isn't Mike, and it isn't Nini. Somebody is still on the platform.
+* noise crickets
++ x0dimb 170 192 100
+mike 120 shock
++ x0kitten 200 192 92
+! グー
+* wait .6
+ニニ> … だれ ？ | ...Who's that? | off
+* mark snore
+* wait .6
+&= next | おつかれさま | You Worked Hard
+[platform wide time=night] Somebody is asleep on a bench, with a backpack for a pillow. It's Haru.
+* noise crickets
++ bench 200 160 110 back
+haru 200 sleepy pose=sit
+mike 70 puzzled
+ミケ> … ハル ？ | ...Haru?
+? よる です 。 でんき が ない です 。 どう です か 。 | くらい | あかるい | あつい
+= blink | くらい is dark. Mike tried it three times. | It's night, and there are no lights. What's it like? | Dark | Bright | Hot
+^ よる は くらい です 。
+? でんき は 、 どうして ねません=寝る でした か 。 | こわかった から 。 | あつかった から 。 | おいしかった から 。
+= here | こわい is "scary" and "I'm scared", both at once. | Why didn't the lamp go to sleep? | It was scared. | It was hot. | It was delicious.
+^ くらい ところ が 、 こわかった です 。
+? 「 まだ 」 は 、 どんな 意味[いみ] です か 。 | ある ！ いま も 。 | もう ない 。 | また あした 。
+= | まだ is "still" or "not yet", and もう is "already". まだ あかるい: still bright. | What does まだ mean? | It's there! Even now. | It's over. | See you tomorrow.
+^ まだ あかるい ＝ いま も あかるい 。
+~ あかるい is bright, くらい is dark and こわい is scary. If somebody says こわい to you, だいじょうぶ is a fine thing to answer.
+^ 「 こわい … 。 」 「 だいじょうぶ 。 ここ に いる よ 。 」

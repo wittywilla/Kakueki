@@ -39,7 +39,10 @@ export const PROPS = w(`
   x0apple x0slices x0slice x0mound x0sprout x0sprouthat x0flood x0sapling x0appletree x0appletreeone x0can x0glove x0hatflat x0puddingcup x0sproutdry x0canbow
   x0wallred x0hidered x0chamred x0wallblue x0hideblue x0chamblue x0wallyellow x0hideyellow x0chamyellow x0wallgreen x0hidegreen x0chamgreen x0wallwhite x0hidewhite x0chamwhite x0wallblack x0hideblack x0chamblack x0wallpink x0hidepink x0champink x0wallorange x0hideorange x0chamorange x0chameyes x0wallredeyes x0chamgray x0chamrainbow x0dark x0darkglow x0flashlight x0teacup
   x0stallback x0stall x0noren x0noodles x0emptybowl x0hotnoodles x0strangebowl x0ice x0oilcan
-  x0elephantsit x0elephantsitglad x0elephantsitsleep x0elephant x0elephantglad x0elephantsad x0elephantout x0elephantsleep x0elephantears x0mouse x0mouseglad x0mousecross x0mousesleep x0mouseout x0bench x0benchbent x0benchbroken x0smallbench x0bigbench x0stick x0log x0elephantlog x0mousestick x0shadowbig x0shadowsmall x0cloth x0giraffelegs x0sea
+  x0elephantsit x0elephantsitglad x0elephantsitsleep x0elephant x0elephantglad x0elephantsad x0elephantout x0elephantsleep x0elephantears x0mouse x0mouseglad x0mousecross x0mousesleep x0mouseout x0bench x0benchbent x0benchbroken x0smallbench x0bigbench x0stick x0log x0elephantlog x0mousestick x0shadowbig x0shadowsmall x0cloth x0giraffelegs x0sea x0bag x0bagtail x0bagpeek x0birdhouse
+  x0lampon x0lampoff x0vendon x0vendoff x0blanket x0star x0dima x0dimb x0dimc
+  x0cherry x0redtree x0baretree x0seed x0petalhat x0firework x0potato x0potatobit x0feather x0birdbscarf x0scarfbirds
+  x0wire x0birda x0birdaglad x0birdashy x0birdaup x0birdaround x0birdaroundshy x0birdaroundsleep x0birdb x0birdbglad x0birdbshy x0birdbup x0birdbround x0birdbroundshy x0birdbroundsleep
   x0kitten x0kittenglad x0kittensad x0kittensleep x0kittenpeek x0kittentail x0plate x0fishplate x0duck x0duckb x0kittenduck x0bush
   n3redumbrella n3redheld n3shoe n3rackone n3rack n3racksign n3racksignone n3signdown n3sign n3handle
   n3notes n3mikan n3mikanbag n3case n3casemikan n3futons n3spill
@@ -52,7 +55,7 @@ export const HELD = w(`
   dumbbell stopwatch salt alarm alarmring coffee devil oldphoto classphoto resignation oldticket
   openbook stampbook sketchbook memo form formsealed formblank namelist trainplan resignback papercup papercuphot hanko taiyaki ruler redpencil envelope
   x0mikan x0scarf x0folded x0foldquilt
-  x0crate x0stool x0rulefold x0saw x0cap x0apple x0slice x0can x0glove x0flashlight x0teacup x0noodles x0emptybowl x0hotnoodles x0strangebowl x0ice x0oilcan
+  x0crate x0stool x0rulefold x0saw x0cap x0apple x0slice x0can x0glove x0flashlight x0teacup x0noodles x0emptybowl x0hotnoodles x0strangebowl x0ice x0oilcan x0bag x0bagtail x0bagpeek x0potato x0blanket
   n3redumbrella n3redheld n3sign n3mikan n3mikanbag n3number
 `);
 // Limits, so that one file can't slow down everyone who opens it.

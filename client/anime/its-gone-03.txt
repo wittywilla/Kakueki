@@ -1,0 +1,156 @@
+# a-its-gone-3 | NEW | いえ 、 どこ ？ | Where's My House?
+@ kind anime
+@ series its-gone 3
+@ subtitles on
+@ about Maimai the snail has lost a house. Yamada promises to help. You may have noticed something.
+@ stamp drop double #8A6414 #2F7D5B | いえ 、 どこ ？ | HOUSE | maimai 50 74 90 mood=sad
+@ cast ヤマダ boss C Yamada
+@ cast マイマイ maimai T Maimai
+@ word した | under
+@ word とり | a bird
+@ word おもい | heavy
+@ word みんな | everybody
+@ word でんわ | a phone
+@ word あめ | rain
+@ word どこ | where
+@ word いえ | a house, a home
+@ word ない | it isn't there
+@ word あった | there it is, found it
+@ word ここ | here
+@ word うしろ | behind
+@ word まえ | in front
+@ word うえ | on top
+@ word おおきい | big
+@ word ちいさい | small
+@ word これ | this
+@ word だいじょうぶ | all right, okay
+@ word ありがとう | thank you
+@ word みぎ | right
+@ word ひだり | left
+@ word あれ | huh?
+@ word せなか | a back
+% いえ … ない … | My House... Is Gone...
+[street wide] Maimai sits in the middle of the street and cries. Yamada comes along, with the bag in one hand.
+maimai 220 cry
+boss 70 happy down,hold hold=x0bagtail,r from=left by=walk in=1.3
+boss shock
+ヤマダ> だいじょうぶ ？ | Are you all right?
+* wait .4
+マイマイ> … いえ … ない … | ...My house... is gone...
+* mark cry
+* wait .5
+?> マイマイ | いえ 、 どこ … ？ | Where's my house...? | ヤマダ
+- right | … うしろ 。 | ...Behind you.
+- near | … まえ ？ | ...In front? | まえ … ？ ない … いえ 、 どこ … ？ | In front...? No... Where's my house...?
+- wrong | ない 。 | It's gone. | … ！ ！ | ...!!
+* wait .3
+[street wide] Maimai turns around to look behind. The shell turns around, too. So there's nothing there.
+maimai 170 puzzled face=1
+* wait .5
+maimai 170 puzzled face=-1
+* sound slide-up
+* wait .6
+maimai 170 dizzy face=1
+マイマイ> … うしろ … ない … | ...Behind me... no...
+* mark turn
+* wait .5
+% これ ？ | This One?
+[street wide cut=wipe] Yamada leads the way. Maimai follows. At a large house, Yamada stops and points.
++ house 258 120 180 back
+boss 150 happy point,hold hold=x0bagtail,r
+maimai 50 plain from=left by=slide in=2
+ヤマダ> これ ？ | This one?
+* wait .5
+マイマイ> … おおきい … | ...It's big...
+* mark big
+* wait .5
+[street wide cut=wipe] The next one is a birdhouse, on a pole. Yamada holds up a hand to it, full of hope.
++ x0birdhouse 236 192 110
+boss 130 happy out,down
+maimai 40 plain
+ヤマダ> これ ？ | This one?
+* wait .5
+マイマイ> … ちいさい … | ...It's small...
+* mark small
+* wait .5
+% … あった 。 | ...There It Is.
+[street wide weather=rain cut=wipe] Rain begins to fall. Yamada holds the bag overhead, and gets wet all the same. Maimai doesn't.
+* noise rain
+boss 100 sweat head,hold hold=x0bagtail,r
+maimai 236 plain
+ヤマダ> あめ ！ ！ | RAIN!! | shout
+* wait .7
+maimai puzzled
+マイマイ> … あれ … ？ | ...Huh...?
+* mark rain
+* wait .5
+[street wide weather=rain] Maimai slowly pulls in head and neck, as snails do in the rain. It's dry and warm in there. Yamada, soaked, looks on.
+* noise rain
+maimai 170 sleepy
+boss 290 sweat
+* wait .7
+maimai shock
+* sound sparkle
+* wait .4
+?> ヤマダ | マイマイ さん … いえ 、 どこ ？ | Maimai... where's your house? | マイマイ
+- right | … ここ ！ | ...Here!
+- near | … まえ ？ | ...In front? | まえ ？ … いいえ … どこ ？ | In front? ...No... Where?
+- near | … ちいさい 。 | ...It's small. | はい 、 ちいさい 。 … どこ ？ | Yes, it's small. ...Where?
+&= before
+[street wide] A few minutes ago. Yamada talked on the phone, and looked for the phone.
+boss 170 sweat ear,belly hold=phone,l
+ヤマダ> でんわ … ない ！ | My phone... it's gone!
+* wait .4
+&= good | ここ ！ | Here! | うしろ is behind, and まえ is in front. And ここ, "here", is the best answer there is when somebody asks where your home is.
+^ いえ は 、 いつも うしろ に ありました=ある 。
+[street wide] The sun is out again. Maimai beams, and Yamada claps, dripping wet.
+maimai 220 love
+boss 100 laugh
+* sound applause
+マイマイ> あった … ！ | I found it...!
+ヤマダ> あった ！ | You found it!
+&= oops | … ない … | ...Gone... | ない is hard to hear when you've lost your home. It was the rain that finally told Maimai the truth.
+^ ヤマダ さん は 、 「 ない 」 と 言[い]いました=言う 。 ごめんなさい 。
+[street wide] The sun is out again. Yamada bows very low. Maimai pats the shell, and smiles.
+maimai 230 happy
+boss 100 sad pose=bow
+ヤマダ> ごめんなさい ！ | I'm sorry!
+マイマイ> … だいじょうぶ … あった … | ...It's all right... I found it...
+&= always
+% … みんな … ？ | ...Everybody...?
+[street wide cut=iris] Yamada waves goodbye, and looks up at a clock. Then Yamada starts to run, with the tail streaming behind.
++ clock 290 70 60
+* noise birds
+maimai 60 happy
+boss 170 happy wave,hold hold=x0bagtail,r
+マイマイ> … ありがとう … | ...Thank you...
+boss 170 shock
+ヤマダ> あっ ！ ！ | OH NO!! | shout
+* sound running
+boss offR by=run in=.8
+* mark late
+* wait .6
+[platform wide] The platform is completely empty. There isn't one single person.
+* noise wind
+* wait .8
+boss 120 tired down,hold hold=x0bagtail,r from=left by=run in=1
+* wait .6
+boss plain
+ヤマダ> … あれ ？ | ...Huh?
+* wait .5
+&= next | みんな 、 どこ ？ | Where Is Everybody?
+[platform wide] Yamada stands alone on the platform, under the clock.
++ clock 250 60 70
+boss 150 puzzled down,hold hold=x0bagtail,r
+ヤマダ> みんな … どこ ？ | Where... is everybody?
+? マイマイ の いえ は 、 どこ です か 。 | うしろ | まえ | した
+= turn | うしろ is behind. When Maimai turns, the house turns, too. | Where's Maimai's house? | Behind them | In front of them | Under them
+^ マイマイ の うしろ です 。
+? とり の いえ は 、 どう でした か 。 | ちいさい | おおきい | おもい
+= small | You know these from the elephant and the mouse: おおきい and ちいさい. | What was the birdhouse like? | Small | Big | Heavy
+^ とり の いえ は ちいさい です 。
+? あめ です 。 だれ が だいじょうぶ でした か 。 | マイマイ | ヤマダ | みんな
+= rain | A house on your back is very practical. | It rained. Who was all right? | Maimai | Yamada | Everybody
+^ マイマイ は 、 いえ が ある から 、 だいじょうぶ です 。
+~ いえ is a house, うしろ is behind and まえ is in front. うち is home, and it's what you'll hear most.
+^ じぶん の いえ は 、 「 うち 」 とも 言[い]います 。

@@ -1,0 +1,135 @@
+# a-its-gone-1 | NEW | めがね 、 どこ ？ | Where Are My Glasses?
+@ kind anime
+@ series its-gone 1
+@ subtitles on
+@ about Yamada is late for work, and can't find a pair of glasses. You can.
+@ stamp ticket dashed #0B6291 #8A6414 | どこ ？ | WHERE? | x0bagtail 50 80 110
+@ cast ヤマダ boss C Yamada
+@ cast ミケ mike n Mike
+@ word テーブル | a table
+@ word なか | inside
+@ word でんわ | a phone
+@ word おいしい | delicious
+@ word どこ | where
+@ word めがね | glasses
+@ word ない | it isn't there
+@ word あった | there it is, found it
+@ word ここ | here
+@ word あれ | huh?
+@ word おもい | heavy
+@ word うえ | on top
+@ word した | under
+@ word くつ | shoes
+@ word なに | what
+@ word みず | water
+@ word かばん | a bag
+@ word あたま | a head
+@ word いってきます | I'm off, what you say when you leave home
+% あれ ？ | Huh?
+[room wide time=dawn] Morning. An alarm clock rings. Yamada jumps up, already dressed, with a pair of glasses on top of the head.
+* sound phone-ring
++ lowtable 250 194 110
++ alarmring 250 150 60
+boss 100 shock specs=up
+ヤマダ> あっ ！ ！ | OH NO!! | shout
+* wait .4
+boss puzzled specs=up
+ヤマダ> あれ ？ … めがね … ない ！ | Huh? ...My glasses... they're gone!
+* mark gone
+* wait .5
+[room wide time=dawn] Yamada lies down on the floor, and looks under the table. The glasses stay on top of the head.
++ lowtable 230 194 120
+boss 110 puzzled pose=kneel specs=up
+ヤマダ> した ？ … ない 。 | Under here? ...No.
+* wait .4
+boss 110 puzzled pose=stand up,down specs=up
+ヤマダ> うえ ？ … ない 。 | Up here? ...No.
+* mark look
+* wait .4
+% ここ ！ ここ ！ | Here! Here!
+[room wide time=dawn] Mike comes in, and sees it at once. Mike looks up at Yamada's head.
+boss 110 sweat specs=up
+mike 260 happy from=right by=walk in=1.2
+ミケ> おはよう 。 | Good morning.
+mike puzzled
+* wait .5
+?> ヤマダ | めがね 、 どこ ？ | Where are my glasses? | ミケ
+- right | ここ ！ うえ ！ | Here! On top!
+- near | した ！ | Underneath! | した ？ … ない 。 めがね 、 どこ ？ | Underneath? ...No. Where are my glasses?
+- wrong | ない 。 | They're gone. | ない … ！ ？ | They're GONE...?!
+boss shock specs=up
+* wait .5
+[room wide time=dawn] Yamada touches the top of the head. The glasses slide down, right onto the nose.
+boss 170 plain head,down specs=up
+* wait .8
+* sound slide-down
+boss 170 shock down,down
+* sound sparkle
+ヤマダ> … あった ！ | ...Found them!
+boss laugh
+* mark found
+* wait .5
+% いってきます ！ | I'm Off!
+[room wide time=dawn] Yamada picks up a bag, and runs. The bag is strangely heavy. A cat's tail sticks out of it.
+boss 120 happy down,hold hold=x0bagtail,r
+ヤマダ> いってきます ！ | I'm off!
+* wait .3
+boss plain
+ヤマダ> … おもい ？ | ...Heavy?
+* wait .4
+?> ヤマダ | かばん … なに ？ | My bag... What's in it? | ミケ | off
+- right | … 。 … ない 。 | ...Nothing.
+- near | … みず 。 | ...Water. | みず ？ … なに ？ | Water? ...What?
+- near | … めがね 。 | ...Glasses. | めがね は 、 ここ 。 … なに ？ | My glasses are right here. ...What is it?
+&= good | あった ！ | Found Them! | どこ？ asks "where?" ない means "it isn't there", and あった means "found it!" You'll need all three, most mornings.
+^ 「 どこ ？ 」 「 ない ！ 」 「 あった ！ 」
+[street wide time=dawn] Yamada runs along the street, with the glasses on straight. The tail waves behind, out of the bag.
+boss 60 happy down,hold hold=x0bagtail,r
+* sound running
+boss 250 happy by=run in=1.6
+ヤマダ> めがね 、 あった ！ | I found my glasses!
+* sound cat-meow
+&= oops | ない ！ ？ | Gone?! | Mike said ない, "it isn't there", and Yamada looked everywhere again. Even in the teapot.
+^ めがね は 、 ずっと あたま の うえ でした 。
+[room wide time=dawn] Yamada has turned the whole room upside down. Cushions and books are all over the floor.
++ book 40 184 60
++ cushion 290 184 90
++ book 250 186 60
+boss 150 dizzy
+ヤマダ> ない … ない … | Gone... gone...
+* wait .5
+boss shock
+ヤマダ> … あった 。 | ...Found them.
+&= always
+% … くつ … | ...Shoes...
+[street wide time=dawn cut=iris] Yamada stands at the corner and waits for the light. It's a fine morning, and there's nobody about.
+* noise birds
+boss 150 proud down,hold hold=x0bagtail,r
+* wait .7
+boss plain
+* wait .4
+boss puzzled down,hold
+ヤマダ> … あれ ？ | ...Huh?
+* mark feet
+* wait .5
+[street wide time=dawn] Seen from above. On one foot is a slipper. On the other is, well, another slipper.
++ slippers 170 176 130
+* sound record-scratch
+* wait .7
+ヤマダ> … くつ … ない 。 | ...My shoes... are gone. | off
+* wait .6
+&= next | でんわ 、 どこ ？ | Where's My Phone?
+[street wide] Yamada stands in the street with a phone at one ear, and searches every pocket for it.
+boss 170 puzzled ear,belly hold=phone,l
+ヤマダ> でんわ … ない ！ | My phone... it's gone!
+? めがね が ありません=ある 。 何[なん] と 言[い]います=言う か 。 | ない ！ | あった ！ | おいしい ！
+= gone | ない: it isn't there. | Your glasses aren't there. What do you say? | They're gone! | Found them! | Delicious!
+^ 「 ない ！ めがね 、 どこ ？ 」
+? めがね が ありました=ある 。 何[なん] と 言[い]います=言う か 。 | あった ！ | ない ！ | どこ ？
+= found | あった！ People shout it even when they're alone. | You've found them. What do you say? | Found them! | They're gone! | Where?
+^ 「 あった ！ 」 と 言[い]います 。
+? めがね は 、 どこ に ありました=ある か 。 | あたま の うえ | テーブル の した | かばん の なか
+= look | うえ is on top, した is under, なか is inside. | Where were the glasses? | On top of the head | Under the table | In the bag
+^ あたま の うえ に ありました 。
+~ どこ is where. Put the thing first: めがね、どこ？ To somebody you don't know, めがねはどこですか。
+^ ていねい に は 、 「 めがね は どこ です か 。 」 です 。

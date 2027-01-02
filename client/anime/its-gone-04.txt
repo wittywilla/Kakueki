@@ -1,0 +1,168 @@
+# a-its-gone-4 | NEW | みんな 、 どこ ？ | Where Is Everybody?
+@ kind anime
+@ series its-gone 4
+@ subtitles on
+@ about Yamada has found everything, and is on time for the train. There's just one thing missing: everybody.
+@ stamp sun rails #B3352B #0B6291 | にちようび | SUNDAY | x0bagpeek 50 80 110
+@ cast ヤマダ boss C Yamada
+@ cast ミケ mike n Mike
+@ cast ハル haru B Haru
+@ cast マイマイ maimai T Maimai
+@ word かるい | light, not heavy
+@ word みず | water
+@ word ある | there is, for things
+@ word いる | there is, for people and animals
+@ word どこ | where
+@ word みんな | everybody
+@ word ない | it isn't there
+@ word いない | not here, for people and animals
+@ word あった | there it is, found it
+@ word いた | there you are, for people and animals
+@ word きょう | today
+@ word にちようび | Sunday
+@ word なに | what
+@ word しごと | work
+@ word なか | inside
+@ word かばん | a bag
+@ word ここ | here
+@ word あれ | huh?
+@ word おはよう | good morning
+@ word いっしょ | together
+@ word ねこ | a cat
+@ word めがね | glasses
+@ word でんわ | a phone
+@ word くつ | shoes
+@ word す | the start of すき
+@ word すき | I like it
+@ word パン | bread
+@ word げつようび | Monday
+% めがね 、 あった ！ | Glasses, Found!
+[platform wide] Yamada stands on the empty platform, and checks everything, one thing at a time.
+* noise birds
+boss 170 proud down,hold hold=x0bagtail,r
+ヤマダ> めがね … あった 。 | Glasses... found.
+* wait .3
+ヤマダ> でんわ … あった 。 | Phone... found.
+* wait .3
+ヤマダ> かばん … あった ！ | Bag... found!
+* mark check
+* wait .5
+boss puzzled
+ヤマダ> みんな … いない 。 | Everybody... isn't here.
+* wait .5
+% ねこ ！ | A Cat!
+[platform wide] Yamada sits down on a bench, and sets down the bag. Two ears come out of it. Then two eyes.
++ bench 120 160 100 back
+boss 110 tired pose=sit
++ x0bagtail 226 192 110 id=b1
+* wait .7
+* hide b1
+* sound pop
++ x0bagpeek 226 192 110
+* sound cat-meow
+* wait .5
+boss shock
+ヤマダ> … ねこ 、 いた ！ | ...A cat! There you are!
+* mark peek
+* wait .5
+[platform wide] Mike has climbed out of the bag, and stretches, well rested. Yamada still looks up and down the line.
++ bench 120 160 100 back
+boss 110 puzzled pose=sit
++ x0bag 200 192 110
+mike 270 yawn
+* wait .5
+?> ヤマダ | ミケ … みんな 、 どこ ？ | Mike... where is everybody? | ミケ
+- right | きょう 、 にちようび 。 | Today's Sunday.
+- near | かばん の なか 。 | In the bag. | なか ？ … いない 。 … どこ ？ | In the bag? ...No. ...Where?
+- wrong | いない 。 | They're not here. | … しごと … しごと … | ...Work... work...
+% にちようび … | Sunday...
+[platform wide] Yamada takes out the phone, and looks at it. Then at the clock. Then at the sky.
++ clock 270 60 70
+boss 150 plain down,front hold=phone,r
+* wait .7
+ヤマダ> … きょう … | ...Today...
+* sound clock-tick
+* wait .7
+boss shock
+* camera in to=boss zoom=1.5 in=.5
+* sound record-scratch
+ヤマダ> にちようび ！ ！ ？ ？ | SUNDAY?! | shout
+* mark sunday
+* wait .6
+[platform wide] Yamada lies flat on the bench, and doesn't move. Mike pats a knee.
++ bench 150 160 130 back
+boss 150 dizzy pose=sit belly,down
+mike 250 happy pat,down
+* wait .7
+?> ミケ | しごと 、 ない 。 … なに ？ | No work. ...What will you do? | ヤマダ
+- right | みんな いっしょ ！ | Everybody together!
+- near | しごと … | Work... | にちようび ！ … なに ？ | It's SUNDAY! ...What will you do?
+- near | めがね … どこ ？ | Where are... my glasses? | ここ ！ … なに ？ | Right there! ...What will you do?
+&= before
+[street wide weather=rain] An hour ago. Maimai found a house, in the last place anybody would look.
+maimai 170 love
+* sound sparkle
+ヤマダ> あった ！ | You found it! | off
+* wait .4
+&= good | にちようび ！ | Sunday! | にちようび is Sunday. For things, it's ない and あった. For people and cats, it's いない and いた.
+^ もの は 「 あった ！ 」 、 ひと や ねこ は 「 いた ！ 」 です 。
+[park wide] The park. Haru, Maimai and Mike sit on the grass, and Yamada arrives with bread for everybody.
+* noise birds
+haru 90 happy pose=sit
+maimai 176 happy
+mike 30 happy
+boss 290 laugh wave,hold hold=bread,r from=right by=walk in=1.4
+ヤマダ> みんな 、 いた ！ | There you all are!
+ハル> ヤマダ さん ！ | Yamada!
+&= oops | … しごと … | ...Work... | いない is "not here", for people and animals. Nobody was at the office, either. Yamada had gone to look.
+^ 会社[かいしゃ] に も 、 だれ も いません=いる でした 。
+[office wide] An office with the lights off. Yamada sits there alone, at a desk. Mike sleeps on the keyboard.
+* noise none
++ desk 190 190 130
+boss 120 tired
+mike 260 sleepy pose=loaf
+* sound clock-tick
+ヤマダ> … いない … | ...Nobody here...
+* wait .6
+ヤマダ> … にちようび ！ | ...It's Sunday!
+&= always
+% … あれ ？ | ...Huh?
+[platform wide time=evening cut=iris] Evening. Yamada comes home from a lovely day, and stops on the platform.
+* noise evening
+boss 130 happy down,hold hold=x0bag,r
+mike 236 happy
+ヤマダ> いい にちようび ！ | A good Sunday!
+* wait .6
+boss plain
+ヤマダ> … かばん … かるい ？ | ...My bag... is light?
+* mark bag
+* wait .5
+[platform wide time=evening] Yamada opens the bag and looks in. It's empty. Mike is wearing Yamada's shoes.
+boss 110 shock
++ x0bag 170 192 110
+mike 260 proud
++ shoes 262 190 80
+ヤマダ> くつ 、 どこ ！ ？ | Where are my SHOES?!
+* wait .4
+ミケ> … ない 。 | ...Gone.
+* sound cat-meow
+* mark shoes
+* wait .6
+&= next | す 、 す 、 すき | I, I, I Like It
+[park wide weather=petals] Spring. Two very small birds sit on a long wire, as far apart as they can.
++ x0wire 170 96 100
++ x0birda 60 96 90
++ x0birdb 284 96 90
+* wait .7
+box> … す … | ...I...
+? きょう は にちようび です 。 しごと は 、 あります=ある か 。 | ない | ある | みず
+= sunday | しごと is work. On にちようび, most offices are closed. | Today's Sunday. Is there any work? | No | Yes | Water
+^ にちようび は 、 しごと が ない です 。
+? かばん の なか に 、 だれ が いました=いる か 。 | ミケ | ハル | マイマイ
+= peek | You knew that from the very first episode, didn't you? | Who was in the bag? | Mike | Haru | Maimai
+^ ミケ が 、 ずっと かばん の なか に いました 。
+? ねこ が いました=いる 。 何[なん] と 言[い]います=言う か 。 | いた ！ | ない ！ | どこ ？
+= peek | For a thing it's あった！ For somebody alive, it's いた！ | You've found the cat. What do you say? | There you are! | It's gone! | Where?
+^ ねこ は 「 いた ！ 」 、 めがね は 「 あった ！ 」 です 。
+~ きょう is today, and にちようび is Sunday. ない and あった are for things; いない and いた are for people and animals.
+^ 「 ある 」 と 「 いる 」 。 これ から 、 たくさん 使[つか]います=使う 。
