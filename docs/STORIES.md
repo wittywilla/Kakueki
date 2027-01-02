@@ -66,9 +66,9 @@ Put a reading after every kanji: `駅[えき]`. Put spaces between words, so tha
 
 ### Settings
 
-`@ kind anime` or `manga` · `@ series id number` · `@ cast name figure voice English name` · `@ word 傘[かさ] | umbrella` · `@ subtitles on`, `first` or `off` · `@ stamp` · `@ about` · `@ by`
+`@ kind anime` or `manga` · `@ series id number` · `@ person name hair=… skin=… looks=…` · `@ cast name figure voice English name` · `@ word 傘[かさ] | umbrella` · `@ subtitles on`, `first` or `off` · `@ stamp` · `@ about` · `@ by`
 
-Voices are n, B, T, U, C, G and P, or `-` for nobody. Two people in an episode shouldn't share one. A series also has `@ studio Japanese | English`, `@ theme name`, and `@ season number episodes | Japanese | English` for each season.
+Each voice is a letter, listed in [Voices](VOICES.md), or `-` for nobody. Two people in an episode shouldn't share one. There are 40 ready-made people and 10 animals to use, and `@ person` builds a new one from parts. [People for stories](PEOPLE.md) shows them all. A series also has `@ studio Japanese | English`, `@ theme name`, and `@ season number episodes | Japanese | English` for each season.
 
 `@ stamp wavy double #0B6291 #A33A6B | 欠番 | 0:13 | train 50 52 140; cloud 74 28 44 ink=2` is the stamp people earn by finishing the episode: shape, border and two inks, then the words at the top and bottom, then up to 12 pictures with their place and size. After changing one of ours, run `node scripts/anime-stamps.js`.
 
@@ -78,7 +78,7 @@ Voices are n, B, T, U, C, G and P, or `-` for nobody. Two people in an episode s
 
 Place is L, C, R or a number. `C!` is a close-up. After the mood come the arms, left then right, and then any of these: `pose=` `wear=` `hold=thing,hand,size,turn` `face=1` (right) or `-1` (left) `lean=` `tilt=` `sign=` `lcd=`.
 
-For the people with arms and legs there's also `hat=` (sun, flat, rail, news or ears), `gloves=1` (or `l` or `r` for one hand), `feet=slippers`, `specs=up` and `back=1`, which shows them from behind. Mimi's ears move with `ears=up` or `down`. `g=` is where the feet are, from 0 to 200, and `k=` is the size. `under=1` puts somebody behind the things marked `back`, such as inside a train.
+For the people with arms and legs there's also `hat=` (sun, flat, rail, news, ears, chef, beanie, cap, hardhat or headband), `gloves=1` (or `l` or `r` for one hand), `feet=slippers`, `specs=up` and `back=1`, which shows them from behind. Mimi's ears move with `ears=up` or `down`. `g=` is where the feet are, from 0 to 200, and `k=` is the size. `under=1` puts somebody behind the things marked `back`, such as inside a train.
 
 In an anime, people stay until the scene ends, so you only write what changes: `haru happy`. To bring somebody in, add `from=left` or `from=right`. To send them off, write `offL` or `offR` in place of the place. `by=` is walk, run, hop or slide, `in=2` takes two seconds, and `wait=no` lets the next line start at once. `hold=none`, `pose=none` and `wear=none` take something away.
 
