@@ -1,6 +1,6 @@
-# The anime lineup: 100 series
+# The anime lineup: 110 series
 
-Twenty series for each level. Within a level they go from easiest to hardest: number 1 is for somebody who has just arrived at that level, and number 20 leads into the next one. The rules for episodes are in [ANIME.md](ANIME.md), and the script format is in [STORIES.md](STORIES.md).
+Twenty series for each level, and ten for people who are new to Japanese. Within a level they go from easiest to hardest: number 1 is for somebody who has just arrived at that level, and number 20 leads into the next one. The rules for episodes are in [ANIME.md](ANIME.md), and the script format is in [STORIES.md](STORIES.md).
 
 **Before writing a series**
 
@@ -18,6 +18,23 @@ Twenty series for each level. Within a level they go from easiest to hardest: nu
 | 16 to 20 | Natural speed, and grammar from the whole level. What people mean isn't always what they say. |
 
 A season has 6 to 13 episodes. Lengths follow the level: N5 3 to 5 minutes, N4 4 to 6, N3 5 to 8, N2 6 to 10, N1 8 to 12.
+
+## New to Japanese
+
+For somebody who knows no Japanese yet. Every line is a few words, said clearly and often, with its sounds in English letters. The pictures alone must tell the story. Two to three minutes each.
+
+| Step | Series | Japanese | What it's about |
+| --- | --- | --- | --- |
+| 1 | Hello, Mike | こんにちは、ミケ | Mike greets everybody at the station, and one person never answers. |
+| 2 | Yes! No! | はい！いいえ！ | A tiny shopkeeper, a very fussy customer, and only two words. |
+| 3 | One, Two, Cat | いち、に、ねこ | Mike counts things. The number is never right, and there's always a reason. |
+| 4 | Please and Thank You | どうぞ、ありがとう | One apple is passed on, and on, and on, until it comes home. |
+| 5 | What Color Is It? | なにいろ？ | A chameleon can't hide, because everybody keeps guessing. |
+| 6 | Delicious! | おいしい！ | Ponkotsu can't eat, but wants to know what the word means. |
+| 7 | Big and Small | おおきい、ちいさい | An elephant and a mouse share a bench. |
+| 8 | Where Is It? | どこ？ | Everybody's looking for something that the viewer can see. |
+| 9 | I Like It | すき | Two shy animals learn one word, and need a whole season to say it. |
+| 10 | Good Night, Station | おやすみ、えき | The station goes to sleep, one light at a time. |
 
 ## N5
 
