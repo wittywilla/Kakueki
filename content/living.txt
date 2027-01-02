@@ -1,7 +1,7 @@
 # phrase | kana | plain version | meaning | who says it | note
 # Finding a home|部屋探し|heyasagashi
 部屋を探しています|へやをさがしています|住む所を探しています|I'm looking for a place to live|you say|Say your budget and area next: 家賃は六万円までで (やちんはろくまんえんまでで).
-家賃はいくらですか|やちんはいくらですか|一か月いくらですか|How much is the rent?|you say|Ask about the 管理費 (かんりひ) too. It's a service charge on top.
+家賃はいくらですか|やちんはいくらですか|一か月いくらですか|How much is the rent?|you say|Ask about the 管理費 (かんりひ) too. It's a maintenance fee on top.
 初期費用は全部でいくらですか|しょきひようはぜんぶでいくらですか|最初に全部でいくら払いますか|How much is it altogether to move in?|you say|Get it as a list: 見積もりをください (みつもりをください).
 敷金と礼金はありますか|しききんとれいきんはありますか|最初に払うお金がありますか|Is there a deposit and key money?|you say|敷金 is a deposit. 礼金 is a thank-you payment that doesn't come back.
 外国人でも借りられますか|がいこくじんでもかりられますか|日本人ではありませんが、借りられますか|Do they rent to people from abroad?|you say|You shouldn't have to ask, but it can save a wasted trip. There's help if you're refused.
@@ -74,14 +74,14 @@
 水が漏れています|みずがもれています|水が止まりません|There's a leak|you say|Call the landlord or building manager before you call a plumber.
 前からある傷です|まえからあるきずです|この傷は、私がつけていません|This mark was already here|you say|Take dated photos the day you move in. They'll help when you move out.
 郵便の転送をお願いしたいです|ゆうびんのてんそうをおねがいしたいです|前の家の手紙を新しい家で受け取りたいです|I'd like my mail forwarded|you say|At the post office. The form is a 転居届 (てんきょとどけ). The city uses the same word, but telling the city is separate. Forwarding lasts a year from the day you file it.
-# Neighbours|近所付き合い|kinjozukiai
+# Neighbors|近所付き合い|kinjozukiai
 隣に引っ越してきました|となりにひっこしてきました|隣の部屋に来ました|I've just moved in next door|you say|Add your name. A small gift, such as a towel or cookies, is kind but optional.
 これからよろしくお願いします|これからよろしくおねがいします|よろしくお願いします|I look forward to being neighbors|you say|The right ending for any first meeting.
 うるさかったら言ってください|うるさかったらいってください|うるさいときは、教えてください|Please tell me if I'm too noisy|you say|It makes the first complaint much easier on both of you.
 すみません、気をつけます|すみませんきをつけます|すみません、これから注意します|I'm sorry, I'll be careful|you say|For a noise you didn't know you were making.
 夜、少し音が気になります|よるすこしおとがきになります|夜、音がうるさいです|The noise at night bothers me a little|you say|少し and 気になります keep it soft. You can ask the building manager to pass it on.
 町内会に入ったほうがいいですか|ちょうないかいにはいったほうがいいですか|近所の会に入りますか|Should I join the neighborhood association?|you say|It's up to you. Ask about the fee and what people do.
-今度の日曜日に掃除があります|こんどのにちようびにそうじがあります|日曜日にみんなで掃除します|There's a clean-up this Sunday|a neighbor says|Half an hour with a broom is a good way to meet everyone.
+今度の日曜日に掃除があります|こんどのにちようびにそうじがあります|日曜日にみんなで掃除します|There's a cleanup this Sunday|a neighbor says|Half an hour with a broom is a good way to meet everyone.
 荷物を預かっています|にもつをあずかっています|あなたの荷物がここにあります|I've got a package for you|a neighbor says|Hearing this is a good sign.
 いつもありがとうございます|いつもありがとうございます|いろいろありがとう|Thank you, as always|you say|For small kindnesses that keep happening.
 # Visas and residence cards|ビザ・在留カード|biza zairyuu kaado
@@ -139,7 +139,7 @@
 有給を取りたいんですが|ゆうきゅうをとりたいんですが|お金がもらえる休みを取りたいです|I'd like to take some paid leave|you say|You don't have to give a reason.
 手伝いましょうか|てつだいましょうか|手伝ってもいいですか|Shall I give you a hand?|you say|A small offer that people remember.
 ミスをしてしまいました|みすをしてしまいました|間違えました|I've made a mistake|you say|Say it early, then say what you've done about it.
-今夜は遠慮しておきます|こんやはえんりょしておきます|今夜は行きません|I'll pass tonight|you say|For drinks after work. You can always say no.
+今夜は遠慮しておきます|こんやはえんりょしておきます|今夜は行きません|I'll pass tonight|you say|When people from work invite you out to eat. You can always say no.
 # Knowing your rights|権利と相談|kenri to soudan
 相談したいことがあります|そうだんしたいことがあります|話したい問題があります|There's something I'd like advice about|you say|This opens nearly every helpline and help desk.
 英語で相談できますか|えいごでそうだんできますか|英語で話せますか|Can I get advice in English?|you say|Swap in your language. Many national lines have ten or more.
@@ -149,7 +149,7 @@
 無料ですか|むりょうですか|お金はかかりませんか|Is it free?|you say|The advice often is, even when the call isn't.
 証拠があります|しょうこがあります|本当だと分かるものがあります|I have evidence|you say|Photos, messages and notes with dates all help.
 秘密にしてもらえますか|ひみつにしてもらえますか|ほかの人に言わないでください|Will you keep this private?|you say|Ask first if it worries you. Advice lines expect the question.
-契約を取り消したいです|けいやくをとりけしたいです|契約をやめたいです|I'd like to cancel the contract|you say|After a doorstep sale you often have eight days: クーリング・オフ.
+契約を取り消したいです|けいやくをとりけしたいです|契約をやめたいです|I'd like to cancel the contract|you say|After a door-to-door sale you often have eight days to cancel, in writing or by email: クーリング・オフ.
 # When you're treated unfairly|差別|sabetsu
 それは困ります|それはこまります|それはよくないです|That's a problem for me|you say|Calm and firm. It means "no" without a fight.
 理由を教えてください|りゆうをおしえてください|どうしてですか|Please tell me the reason|you say|Ask, then write down the answer and the time.
@@ -183,8 +183,8 @@
 # Children and school|学校|gakkou
 子どもを学校に入れたいです|こどもをがっこうにいれたいです|子どもが学校に行けるようにしたいです|I'd like to enroll my child in school|you say|At the city office or the 教育委員会 (きょういくいいんかい).
 日本語がまだ分かりません|にほんごがまだわかりません|日本語は勉強中です|They don't know Japanese yet|you say|Ask what help the school gives: 日本語の授業はありますか (にほんごのじゅぎょうはありますか).
-今日は休みます|きょうはやすみます|今日は学校に行きません|They won't be in today|you say|Call or use the school's app before lessons start.
-熱が三十八度あります|ねつがさんじゅうはちどあります|体が熱くて、三十八度です|They have a temperature of 38|you say|Give the number. Schools and daycares have a limit.
+今日は休みます|きょうはやすみます|今日は学校に行きません|They won't be in today|you say|Call or use the school's app before lessons start. Many parents say 休ませます (やすませます): I'm keeping them home.
+熱が三十八度あります|ねつがさんじゅうはちどあります|体が熱くて、三十八度です|They have a fever of 38°C|you say|Give the number. Schools and daycares have a limit.
 何を持っていけばいいですか|なにをもっていけばいいですか|何が必要ですか|What should they bring?|you say|The list is called 持ち物 (もちもの).
 この手紙の意味を教えてください|このてがみのいみをおしえてください|この手紙が分かりません|Could you explain this letter?|you say|Schools send home a lot of paper. Teachers don't mind.
 アレルギーがあるんですが、給食は大丈夫ですか|あれるぎーがあるんですがきゅうしょくはだいじょうぶですか|食べられない物がありますが、学校の昼ご飯は大丈夫ですか|They have an allergy. Will school lunch be all right?|you say|There's a form, and a menu every month.
@@ -201,7 +201,7 @@
 パートナーも入れますか|ぱーとなーもはいれますか|二人で入ってもいいですか|Can my partner come in too?|you say|Hospitals have their own rules about who can be at the birth.
 赤ちゃんが生まれました|あかちゃんがうまれました|子どもが生まれました|The baby's been born|you say|Register the birth at the city office within 14 days. If the baby isn't a Japanese citizen and will stay more than 60 days, apply for their status of residence within 30 days of the birth.
 赤ちゃんがミルクを飲みません|あかちゃんがみるくをのみません|赤ちゃんがあまり飲みません|The baby won't feed|you say|At night, #8000 gives advice about children. The hours differ by prefecture.
-# Driving licences|運転免許|unten menkyo
+# Driver's licenses|運転免許|unten menkyo
 免許を切り替えたいです|めんきょをきりかえたいです|外国の免許を日本の免許にしたいです|I'd like to switch my license to a Japanese one|you say|The short name for this is 外免切替 (がいめんきりかえ).
 予約が必要ですか|よやくがひつようですか|先に電話しなければなりませんか|Do I need an appointment?|you say|At most test centers, yes.
 翻訳はどこでもらえますか|ほんやくはどこでもらえますか|日本語の翻訳はどこで作りますか|Where can I get the translation?|you say|It has to be an official one.
@@ -223,11 +223,11 @@
 ふんは持って帰りましょう|ふんはもってかえりましょう|犬のうんちを拾ってください|Please pick up after your dog|on a sign|Carry a bag, and a small bottle of water for the rest.
 # Leaving Japan|帰国の手続き|kikoku no tetsuzuki
 来月、国に帰ります|らいげつくににかえります|来月、日本を出ます|I'm moving back next month|you say|帰国 (きこく) covers both a visit and for good, so add もう戻りません (もうもどりません) if you're sure.
-転出届を出したいです|てんしゅつとどけをだしたいです|この町を出ることを知らせたいです|I'd like to file a moving-out notice|you say|At the city office, before you go.
+転出届を出したいです|てんしゅつとどけをだしたいです|この町を出ることを知らせたいです|I'd like to file a moving-out notice|you say|At the city office, before you go. Many take it from about 14 days ahead.
 部屋を出るので、解約したいです|へやをでるのでかいやくしたいです|引っ越すので、契約をやめます|I'm moving out, so I'd like to end my lease|you say|Check how much notice your contract asks for. One or two months is common.
 敷金はいつ戻りますか|しききんはいつもどりますか|敷金はいつ返してもらえますか|When will I get my deposit back?|you say|Ask for a list of anything they take off: 明細 (めいさい).
 口座を閉じたいです|こうざをとじたいです|銀行の口座をやめたいです|I'd like to close my account|you say|Wait until the last bills have gone through.
-年金の一時金について聞きたいです|ねんきんのいちじきんについてききたいです|払った年金が戻るか、聞きたいです|I'd like to ask about the pension refund|you say|You claim it within two years of leaving, and you need at least six months paid in. It wipes out your pension years so far, so get advice first if you might come back.
+年金の一時金について聞きたいです|ねんきんのいちじきんについてききたいです|払った年金が戻るか、聞きたいです|I'd like to ask about the pension refund|you say|You claim it within two years of no longer having an address in Japan, and you need at least six months paid in. It wipes out your pension years so far, so get advice first if you might come back.
 最後の税金はどう払いますか|さいごのぜいきんはどうはらいますか|日本を出る前に、税金を払えますか|How do I pay my last taxes?|you say|Someone in Japan can deal with it for you: 納税管理人 (のうぜいかんりにん).
 お世話になりました|おせわになりました|今までありがとうございました|Thank you for everything|you say|To neighbors, colleagues, and the person at the bakery.
 また会いましょう|またあいましょう|いつか、もう一度会いたいです|Let's meet again|you say|さようなら can sound very final. This leaves the door open.

@@ -1,6 +1,6 @@
 // "Visiting and living in Japan": a page to browse every topic, one page for each topic, and one for each path.
 // Paths and topics only ever suggest. Everything here is open to everyone from the start.
-import { h, add, fill, S, card, jp, sayBtn } from './core.js';
+import { h, add, fill, S, card, jp, sayBtn, inPhrases } from './core.js';
 import { TOPICS, GROUPS, WHO, topic, levelsOf } from './abroad-topics.js';
 import { FACTS, SOURCES, NUMBERS } from './abroad-facts.js';
 import { PATHS, pathNow, pathAsked, pathQuestion } from './abroad-path.js';
@@ -50,7 +50,7 @@ function topicPage(page, t) {
   const scenes = () => h('section.vscenes', h('h2', T('Try it')), h('p.muted', T('Nothing here is real, so mistakes cost nothing.')), t.id === 'emergency' && h('p.vreal', h('strong', 'Please never call 119 or 110 to practice.'), ' Someone may be waiting for real help. Practice here as often as you like.'),
     ready && onlySwitch(only, () => { setOnly(!only); page.replaceChildren(); topicPage(page, t); page.querySelector('.onlyja').focus(); }),
     h('div.tiles', Object.entries(t.quest.parts).sort(([, a], [, b]) => ORDER.indexOf(a.level) - ORDER.indexOf(b.level)).map(([k, p]) => h('a.tile.vtry', { href: `#/play/${t.quest.id}/${k}` }, have[k] ? stampPic(t.quest.id, k) : place(p), h('span', h('strong', T(p.about)), h('small', T(LEVEL[p.level] || p.level), have[k] && (only ? ' · ✓' : ' · ✓ Stamp found')))))));
-  const phrase = i => h('li', h('div.lrow', h('p.vsay', h('span', { lang: 'ja' }, i.phrase), i.kana !== i.phrase && h('span.reading', { lang: 'ja' }, i.kana)), sayBtn(i.phrase)), h('p', h('strong', i.en), h('small.vreg', i.register)), h('p.muted', i.note));
+  const phrase = i => h('li', h('div.lrow', h('p.vsay', h('span', { lang: 'ja' }, inPhrases(i.phrase)), i.kana !== i.phrase && h('span.reading', { lang: 'ja' }, i.kana)), sayBtn(i.phrase)), h('p', h('strong', i.en), h('small.vreg', i.register)), h('p.muted', i.note));
   add(page, h('a.backlink', { href: '#/abroad' }, 'All topics'), numbers(t.id === 'emergency'), h('header.vhead', h('p.vjp', ruby(t)), h('h1', t.en), h('p.lead', t.about), h('p.muted', `${[...t.for].map(k => WHO[k]).join(' · ')} · ${levels(t)}`)),
     st && h('section', h('h2', 'Say it'), h('div.stack.vstart', st.lessons.map((ids, n) => { const left = ids.filter(i => !card(i)).length; return h('button.btn.wide' + (left && st.lessons.slice(0, n).every(l => l.every(i => card(i))) ? '.main' : ''), { onclick: () => startLesson(st.id, n) }, st.lessons.length > 1 ? `Lesson ${n + 1}` : 'Learn these', h('small', left ? `${left} new` : '✓ Practice')); })), h('details.vphrases', { open: t.id === 'emergency' || !x.n }, h('summary', `All ${st.items.length} phrases`), h('ul', st.items.map(i => S.items.get(i)).map(phrase)))),
     t.quest && scenes(),

@@ -122,11 +122,11 @@ Payday! The number is smaller than you expected.|給料日[きゅうりょうび
 Some of it is your pension. Hello, future you.|一部[いちぶ]は 年金[ねんきん]に 行[い]きました。未来[みらい]の 自分[じぶん]、こんにちは。
 How much lands in your account?|口座[こうざ]に 入[はい]るのは いくらですか。
 差引支給額 is what's left after everything is taken off. People call it 手取り.|「差引[さしひき] 支給額[しきゅうがく]」は、いろいろ 引[ひ]かれた 後[あと]に 残[のこ]る お金[かね]です。「手取[てど]り」とも 言[い]います。
-178,000 yen|１７８，０００円[えん]
+177,000 yen|１７７，０００円[えん]
 210,000 yen|２１０，０００円[えん]
 200,000 yen|２００，０００円[えん]
 Which line is for your old age?|年[とし]を 取[と]った 時[とき]の ための お金[かね]は、どの 行[ぎょう]ですか。
-年金 is pension. The figures here are made up.|「年金[ねんきん]」は、年[とし]を 取[と]ってから もらう お金[かね]です。ここの 数字[すうじ]は 作[つく]った ものです。
+年金 is pension. 雇用保険 is the insurance behind unemployment benefits. The figures here are made up.|「年金[ねんきん]」は、年[とし]を 取[と]ってから もらう お金[かね]です。「雇用[こよう] 保険[ほけん]」は、仕事[しごと]が なくなった 時[とき]などの ための 保険[ほけん]です。ここの 数字[すうじ]は 作[つく]った ものです。
 Next month there's a line you don't recognize. Ask.|次[つぎ]の 月[つき]、知[し]らない 行[ぎょう]が ありました。お金[かね]が 少[すく]なく なって います。聞[き]いて みましょう。
 引かれる is to be taken off.|「引[ひ]かれる」は、給料[きゅうりょう]から 取[と]られて 少[すく]なく なることです。
 The overtime isn't there|残業代[ざんぎょうだい]が ない
@@ -394,11 +394,11 @@ You'd like to change the subject.|ほかの 話[はなし]を したいです。
 Your name is longer than the form|名前[なまえ]が 紙[かみ]より 長[なが]い
 Got a whole name onto a form|名前[なまえ]を 全部[ぜんぶ] 紙[かみ]に 書[か]いた
 The form has eight little boxes for a name. Yours has twenty-three letters, and you like all of them.|名前[なまえ]を 書[か]く ところは、小[ちい]さい 四角[しかく]が 八[やっ]つだけです。あなたの 名前[なまえ]は 二十三文字[にじゅうさんもじ]です。どの 文字[もじ]も 好[す]きです。
-The clerk read it out loud, all the way to the end, and got it right.|銀行[ぎんこう]の 人[ひと]が、大[おお]きい 声[こえ]で 最後[さいご]まで 読[よ]みました。全部[ぜんぶ] 合[あ]って いました。
+The clerk read it out loud, all the way to the end, and got it right.|銀行[ぎんこう]の 人[ひと]が、最後[さいご]まで 声[こえ]に 出[だ]して 読[よ]みました。全部[ぜんぶ] 合[あ]って いました。
 Show the clerk.|銀行[ぎんこう]の 人[ひと]に 紙[かみ]を 見[み]せましょう。
 入る is to go in, so 入りません is "it doesn't fit".|「入[はい]る」は 中[なか]に 行[い]くことです。「入[はい]りません」は、場所[ばしょ]が 足[た]りないと いう 意味[いみ]です。
 You'd rather have your whole name.|短[みじか]く しないで、名前[なまえ]を そのまま 書[か]きたいです。
-You can leave it there if you want. You can also ask: 全部書きたいです.|それで よければ、終[お]わりに しても いいです。「全部[ぜんぶ] 書[か]きたいです」と 頼[たの]んでも いいです。
+They asked for the same name as on your residence card. A different one can hold things up.|在留[ざいりゅう]カードと 同[おな]じ 名前[なまえ]で、と 言[い]われました。違[ちが]う 名前[なまえ]だと、手続[てつづ]きに 時間[じかん]が かかる ことが あります。
 Fill out the form for Alexandra.|アレクサンドラの 紙[かみ]に 書[か]いて ください。
 Full name: Alexandra Josephine Winterbottom|全部[ぜんぶ]の 名前[なまえ]は Alexandra Josephine Winterbottom（アレクサンドラ・ジョセフィン・ウィンターボトム）です
 Alexandra is the first name|アレクサンドラは、家族[かぞく]の 名前[なまえ]では なく、自分[じぶん]の 名前[なまえ]です
@@ -451,7 +451,7 @@ You and your partner Ren are looking for an apartment together.|パートナー�
 One with a cat on it, one with a frog. You argued about who got the frog.|一[ひと]つには 猫[ねこ]、もう 一[ひと]つには カエルが ついて います。どちらが カエルを もらうかで、少[すこ]し けんかを しました。
 You decide how much to say.|どこまで 話[はな]すかは、あなたが 決[き]めます。
 Check the listing.|部屋[へや]の お知[し]らせを 確[たし]かめましょう。
-二人入居可 means two people may live there. Couples, friends and siblings all look for it.|「二人[ふたり] 入居可[にゅうきょか]」は、二人[ふたり]で 住[す]んでも いいと いう 意味[いみ]です。カップルも、友達[ともだち]も、きょうだいも、この 言葉[ことば]を 探[さが]します。
+二人入居可 means two people may live there. Couples, friends and siblings all look for it. Some landlords still say no. That isn't about you, and you can ask the agent for another place.|「二人[ふたり] 入居可[にゅうきょか]」は、二人[ふたり]で 住[す]んでも いいと いう 意味[いみ]です。カップルも、友達[ともだち]も、きょうだいも、この 言葉[ことば]を 探[さが]します。断[ことわ]る 大家[おおや]さんも、まだ います。あなたが 悪[わる]いのでは ありません。ほかの 部屋[へや]を 紹介[しょうかい]して もらいましょう。
 Register a partnership|パートナーシップの 宣誓[せんせい]を する
 Registered a partnership|パートナーシップの 宣誓[せんせい]を した
 You and Ren have an appointment at the city office. You're both wearing your good shirts.|レンと 一緒[いっしょ]に 市役所[しやくしょ]へ 来[き]ました。予約[よやく]は して あります。二人[ふたり]とも、一番[いちばん] いい シャツを 着[き]て います。
@@ -522,11 +522,11 @@ There's no wrong answer.|間違[まちが]った 答[こた]えは ありませ�
 Say what you need.|してほしい ことを 言[い]いましょう。
 てほしい is what you'd like someone else to do. It's fine not to want advice.|「て ほしい」は、ほかの 人[ひと]に 何[なに]かを 頼[たの]みたい 気持[きも]ちです。アドバイスは いらない、と 思[おも]っても いいです。
 Book a first appointment|初[はじ]めての 予約[よやく]を する
-Booked an appointment for the mind|心[こころ]の 病院[びょういん]の 予約[よやく]を した
-You've found a clinic. Calling is the hard part, so you've written it down.|病院[びょういん]が 見[み]つかりました。電話[でんわ]を かけるのが 大変[たいへん]なので、言[い]う ことを 紙[かみ]に 書[か]きました。
+Booked a mental health appointment|心療内科[しんりょうないか]の 予約[よやく]を した
+You've found a clinic. Calling is the hard part, so you've written it down.|心療内科[しんりょうないか]の クリニックが 見[み]つかりました。電話[でんわ]を かけるのが 大変[たいへん]なので、言[い]う ことを 紙[かみ]に 書[か]きました。
 You made tea afterwards and sat in the sun. That counts as treatment too.|その 後[あと]、お茶[ちゃ]を いれて、日[ひ]の 当[あ]たる 所[ところ]に 座[すわ]りました。それも 立派[りっぱ]な 手当[てあ]てです。
 Read from your notes.|書[か]いて おいた メモを 読[よ]みましょう。
-予約を取る is to book.|「予約[よやく]を 取[と]る」は、行[い]く 日[ひ]と 時間[じかん]を 先[さき]に 決[き]めて もらうことです。
+予約を取る is to book. This kind of clinic is a 心療内科, しんりょうないか, or a 精神科, せいしんか.|「予約[よやく]を 取[と]る」は、行[い]く 日[ひ]と 時間[じかん]を 先[さき]に 決[き]めて もらうことです。眠[ねむ]れない 時[とき]や 不安[ふあん]な 時[とき]は、「心療内科[しんりょうないか]」か「精神科[せいしんか]」に 行[い]きます。
 A little is enough.|少[すこ]し 話[はな]すだけで いいです。
 That's a while.|まだ だいぶ 先[さき]です。
 And if you can't wait that long?|そんなに 待[ま]てない 時[とき]は？
@@ -651,8 +651,8 @@ Mina draws all day.|ミナは いつも クレヨンと 紙[かみ]を 持[も]�
 絵を描く is to draw or paint a picture.|「絵[え]を 描[か]く」は、ペンや クレヨンで 絵[え]を 作[つく]ることです。
 Mina is allergic to egg.|ミナは 卵[たまご]を 食[た]べると 病気[びょうき]に なります。
 That sounds like a picky eater. Say アレルギー, so they know it matters.|それだと、ただ 嫌[きら]いなだけに 聞[き]こえます。「アレルギー」と 言[い]うと、大切[たいせつ]な ことだと 分[わ]かります。
-Who will collect her?|学校[がっこう]が 終[お]わったら、だれが ミナと 帰[かえ]りますか。
-Lucky you. They want to know who's coming: 迎えに来ます.|ゆっくり 寝[ね]られて いいですね。でも、聞[き]かれたのは だれが 来[く]るかです。「迎[むか]えに 来[き]ます」と 言[い]います。
+How will Mina get home?|ミナは、どう やって 家[いえ]に 帰[かえ]りますか。
+Lucky you. They want to know how she's getting home: 一人で帰ります or 迎えに来ます.|ゆっくり 寝[ね]られて いいですね。でも、聞[き]かれたのは ミナの 帰[かえ]り方[かた]です。「一人[ひとり]で 帰[かえ]ります」か「迎[むか]えに 来[き]ます」と 言[い]います。
 Read between the lines of a school letter|学校[がっこう]の 手紙[てがみ]の 本当[ほんとう]の 意味[いみ]を 読[よ]み取[と]る
 Worked out what a parents' letter meant|保護者会[ほごしゃかい]の 手紙[てがみ]の 意味[いみ]が 分[わ]かった
 A letter from the parents' group. It's very kind, and very carefully worded.|保護者会[ほごしゃかい]からの 手紙[てがみ]です。とても 優[やさ]しく、とても 慎重[しんちょう]に 書[か]かれて います。
@@ -739,10 +739,10 @@ That one is done with immigration, not at this counter.|その 申請[しんせ�
 Apply for the baby's own status within 30 days|三十日[さんじゅうにち] 以内[いない]に、赤[あか]ちゃんの 在留[ざいりゅう] 資格[しかく]を 申請[しんせい]する
 Apply for a new handbook|新[あたら]しい 手帳[てちょう]を 申[もう]し込[こ]む
 Come back in a year|一年[いちねん] 後[ご]に また 来[く]る
-Fill in part of the form for Rosa.|ローザの 届[とど]けの 一部[いちぶ]を 書[か]いて ください。
+Fill out part of the form for Rosa.|ローザの 届[とど]けの 一部[いちぶ]を 書[か]いて ください。
 The baby is called Rosa|赤[あか]ちゃんの 名前[なまえ]は ローザです
 Born on April 3 at 5 in the morning|４月[がつ] ３日[みっか]の 朝[あさ] ５時[じ]に 生[う]まれました
-Rosa's parent is filling in the form|ローザの 親[おや]が 書[か]いて います
+Rosa's mother is filling out the form|ローザの お母[かあ]さんが 書[か]いて います
 Before you tiptoe out…|静[しず]かに 帰[かえ]る 前[まえ]に、もう 一[ひと]つ。
 A letter about daycare|保育園[ほいくえん]の 手紙[てがみ]
 Understood a daycare acceptance letter|保育園[ほいくえん]に 入[はい]れるか どうかの 手紙[てがみ]を 理解[りかい]した
@@ -783,7 +783,7 @@ What do you hand over?|何[なに]を 渡[わた]しますか。
 Nice vacation, but stamps in a passport are what they need.|楽[たの]しそうな 写真[しゃしん]ですね。でも、必要[ひつよう]なのは パスポートの スタンプです。
 Know your road signs|道[みち]の 標識[ひょうしき]を 覚[おぼ]える
 Read the road signs|道[みち]の 標識[ひょうしき]を 読[よ]んだ
-You're in the practice car. The examiner says nothing and holds a clipboard.|練習[れんしゅう]の 車[くるま]に 乗[の]って います。教官[きょうかん]は 何[なに]も 言[い]わないで、紙[かみ]に 書[か]いて います。
+You're in the test car. The examiner says nothing and holds a clipboard.|試験[しけん]の 車[くるま]に 乗[の]って います。試験官[しけんかん]は 何[なに]も 言[い]わないで、紙[かみ]に 書[か]いて います。
 You turned on the wipers only twice.|間違[まちが]えて ワイパーを 動[うご]かしたのは、二回[にかい]だけでした。
 A red triangle, pointing down.|赤[あか]い 三角[さんかく]の 標識[ひょうしき]です。下[した]を 向[む]いて います。
 Stop completely, even if nobody's coming.|だれも 来[こ]なくても、車[くるま]を 完全[かんぜん]に 止[と]めます。
@@ -943,7 +943,7 @@ Is the cat yours for good from today?|猫[ねこ]は 今日[きょう]から 正
 Not yet. There's a trial month first|まだ。先[さき]に 一[いっ]か月[げつ]の トライアルが ある
 Yes, as soon as you sign|はい。署名[しょめい]したら すぐに
 No, never|いいえ。ずっと ならない
-Can the cat go out in the garden on its own?|猫[ねこ]だけで 庭[にわ]に 出[で]ても いいですか。
+Can the cat go out in the yard on its own?|猫[ねこ]だけで 庭[にわ]に 出[で]ても いいですか。
 完全室内飼育 is keeping a cat entirely indoors.|「完全[かんぜん] 室内[しつない] 飼育[しいく]」は、猫[ねこ]を 外[そと]に 出[だ]さないで 飼[か]うことです。
 No, it has to stay indoors|いいえ。ずっと 家[いえ]の 中[なか]で 飼[か]う
 Yes, in the daytime|はい。昼間[ひるま]なら いい
@@ -957,7 +957,7 @@ You're leaving in a month. There's a list on the fridge.|一[いっ]か月[げ�
 The list stays on the fridge. You'll leave it for the next person.|リストは 冷蔵庫[れいぞうこ]に 残[のこ]します。次[つぎ]に 帰国[きこく]する 人[ひと]の ために。
 Which order works?|どの 順番[じゅんばん]が いいですか。
 The landlord comes first, because leases often need a month or two of notice.|大家[おおや]さんが 最初[さいしょ]です。一[いっ]か月[げつ]か 二[に]か月[げつ] 前[まえ]までに 知[し]らせる 契約[けいやく]が 多[おお]いからです。
-届 is a notice to an office: 婚姻届 is for marriages, 出生届 for births.|「届[とどけ]」は、役所[やくしょ]に 出[だ]す 知[し]らせです。「婚姻届[こんいんとどけ]」は 結婚[けっこん]の 時[とき]、「出生届[しゅっしょうとどけ]」は 子供[こども]が 生[う]まれた 時[とき]に 出[だ]します。
+届 is a notice to an office: 婚姻届 is for marriages, 出生届 for births. Many city offices take a moving-out notice from about 14 days before you go.|「届[とどけ]」は、役所[やくしょ]に 出[だ]す 知[し]らせです。「婚姻届[こんいんとどけ]」は 結婚[けっこん]の 時[とき]、「出生届[しゅっしょうとどけ]」は 子供[こども]が 生[う]まれた 時[とき]に 出[だ]します。「転出届[てんしゅつとどけ]」は、出発[しゅっぱつ]の 十四日[じゅうよっか]ぐらい 前[まえ]から 出[だ]せる 所[ところ]が 多[おお]いです。
 You might still get a bill after you've gone.|日本[にほん]を 出[で]た 後[あと]でも、税金[ぜいきん]の お知[し]らせが 来[く]るかも しれません。
 You still owe it if you lived here on January 1. There are easy ways to settle it.|１月[いちがつ] １日[ついたち]に 日本[にほん]に 住[す]んで いたら、払[はら]わなければ なりません。簡単[かんたん]に 払[はら]える 方法[ほうほう]も あります。
 Hand back the apartment|部屋[へや]を 返[かえ]す
