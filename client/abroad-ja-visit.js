@@ -4,17 +4,17 @@ Going to the doctor|病院[びょういん]へ 行[い]く
 Words for when you feel awful.|具合[ぐあい]が 悪[わる]い 時[とき]の 言葉[ことば]です。
 Arrive at the clinic|病院[びょういん]の 受付[うけつけ]で 話[はな]す
 Checked in at a clinic|病院[びょういん]で 受付[うけつけ]を した
-You've had a temperature since yesterday. You walk into a small clinic.|昨日[きのう]から 体[からだ]が 熱[あつ]くて、つらいです。小[ちい]さい 病院[びょういん]に 来[き]ました。
+You've had a fever since yesterday. You walk into a small clinic.|昨日[きのう]から 体[からだ]が 熱[あつ]くて、つらいです。小[ちい]さい 病院[びょういん]に 来[き]ました。
 You found a seat next to a very polite toddler.|席[せき]に 座[すわ]りました。隣[となり]の 小[ちい]さい 子[こ]は、とても お行儀[ぎょうぎ]が いいです。
-You have a temperature.|体温計[たいおんけい]を 見[み]ると、三十八度[さんじゅうはちど]でした。
+You have a fever.|体温計[たいおんけい]を 見[み]ると、三十八度[さんじゅうはちど]でした。
 熱がある is to have a fever.|「熱[ねつ]が ある」は、体[からだ]が いつもより 熱[あつ]い ことです。
 It is.|この 病院[びょういん]に 来[き]た ことは ありません。
 初めて is the first time. 始める is to start something.|「初[はじ]めて」は 一回目[いっかいめ]の ことです。「始[はじ]める」は 何[なに]かを スタートする ことです。
-You're on holiday, with travel insurance.|旅行中[りょこうちゅう]です。旅行[りょこう]の 保険[ほけん]に 入[はい]って います。
+You're on vacation, with travel insurance.|旅行中[りょこうちゅう]です。旅行[りょこう]の 保険[ほけん]に 入[はい]って います。
 They're asking for proof of Japanese insurance. If you have none, ありません is enough.|日本[にほん]の 保険[ほけん]に 入[はい]って いるか 聞[き]いて います。なければ「ありません」で 大丈夫[だいじょうぶ]です。
 Tell the doctor what's wrong|どこが 悪[わる]いか お医者[いしゃ]さんに 話[はな]す
 Explained it all to the doctor|お医者[いしゃ]さんに 全部[ぜんぶ] 話[はな]せた
-The doctor turns round on a squeaky chair and smiles.|お医者[いしゃ]さんが 椅子[いす]を キーキー 鳴[な]らして こちらを 向[む]き、にっこり しました。
+The doctor turns around on a squeaky chair and smiles.|お医者[いしゃ]さんが 椅子[いす]を キーキー 鳴[な]らして こちらを 向[む]き、にっこり しました。
 Rest, water, and no climbing mountains until Thursday.|ゆっくり 休[やす]んで、水[みず]を 飲[の]みましょう。木曜日[もくようび]まで 山登[やまのぼ]りは お休[やす]みです。
 Your throat hurts.|食[た]べ物[もの]を 飲[の]みこむ 時[とき]に 痛[いた]いです。
 Body part + が痛い works from head to toe.|「〜が 痛[いた]い」は、頭[あたま]から 足[あし]まで どこにでも 使[つか]えます。
@@ -23,10 +23,10 @@ That puts off a plan. For a small amount, say 少し.|「また 今度[こんど
 Pick the one that fits.|合[あ]う ものを 選[えら]んで ください。
 わくわく is looking forward to something.|「わくわく」は、楽[たの]しみで うれしい 気持[きも]ちです。
 Your stomach hurts.|食[た]べた 後[あと]で、体[からだ]の 真[ま]ん中[なか]が 痛[いた]く なりました。
-Read a big hospital's rules, then ring|大[おお]きい 病院[びょういん]の 決[き]まりを 読[よ]んで、電話[でんわ]する
+Read a big hospital's rules, then call|大[おお]きい 病院[びょういん]の 決[き]まりを 読[よ]んで、電話[でんわ]する
 Read a hospital's rules before setting out|行[い]く 前[まえ]に、病院[びょういん]の 決[き]まりを 読[よ]んだ
 Your knee has ached for a few weeks. You're on the phone to a big hospital, with its leaflet open in front of you. The hospital and its charges are made up.|数週間[すうしゅうかん] 前[まえ]から 膝[ひざ]が 痛[いた]みます。案内[あんない]を 手元[てもと]に 開[ひら]いて、大[おお]きい 病院[びょういん]に 電話[でんわ]を かけて います。この 病院[びょういん]も 料金[りょうきん]も 架空[かくう]の ものです。
-The clinic round the corner wrote you a letter. It also had a very calming fish tank.|角[かど]を 曲[ま]がった 所[ところ]の 診療所[しんりょうじょ]が、紹介状[しょうかいじょう]を 書[か]いて くれました。そこの 水槽[すいそう]の 魚[さかな]を 見[み]て いると、とても 落[お]ち着[つ]きます。
+The clinic around the corner wrote you a letter. It also had a very calming fish tank.|角[かど]を 曲[ま]がった 所[ところ]の 診療所[しんりょうじょ]が、紹介状[しょうかいじょう]を 書[か]いて くれました。そこの 水槽[すいそう]の 魚[さかな]を 見[み]て いると、とても 落[お]ち着[つ]きます。
 Who doesn't have to pay the extra 7,700 yen?|７，７００円[えん]を 追加[ついか]で 払[はら]わなくて いいのは、どんな 人[ひと]ですか。
 この限りではありません means "this doesn't apply". It's a formal way to make an exception.|「この 限[かぎ]りでは ありません」は、「これには 当[あ]てはまりません」と いう 意味[いみ]です。例外[れいがい]を 示[しめ]す 硬[かた]い 言[い]い方[かた]です。
 Someone who comes in an emergency|緊急[きんきゅう]で 来[き]た 人[ひと]
@@ -68,7 +68,7 @@ Filled in a clinic's health form|病院[びょういん]の 紙[かみ]に 全�
 Reception hands you a clipboard.|受付[うけつけ]の 人[ひと]が、紙[かみ]と ペンを 渡[わた]して くれました。
 Even the one about allergies. Especially that one.|アレルギーの 所[ところ]も 書[か]きました。そこが いちばん 大切[たいせつ]です。
 Fill in the form for Sam.|サムの 代[か]わりに 書[か]いて ください。
-Sam has had a cough and a temperature for three days|サムは 三日間[みっかかん]、せきが 出[で]て、体[からだ]が 熱[あつ]いです
+Sam has had a cough and a fever for three days|サムは 三日間[みっかかん]、せきが 出[で]て、体[からだ]が 熱[あつ]いです
 Allergic to one medicine|体[からだ]に 合[あ]わない 薬[くすり]が 一[ひと]つ あります
 Takes no other medicine|ほかに 薬[くすり]は 飲[の]んで いません
 Not pregnant|おなかに 赤[あか]ちゃんは いません
@@ -122,9 +122,9 @@ Go and look at the river|川[かわ]を 見[み]に 行[い]く
 The street outside is already flooded. What does it suggest?|家[いえ]の 前[まえ]の 道[みち]は、もう 水[みず]が あふれて います。お知[し]らせでは、どう するように 書[か]いて ありますか。
 上の階に移動 is moving upstairs. Water fills basements first.|「移動[いどう]」は 別[べつ]の 場所[ばしょ]へ 動[うご]く ことです。水[みず]は まず 地下[ちか]に 入[はい]るので、上[うえ]へ 行[い]きます。
 Leave a message on 171|１７１に 伝言[でんごん]を 残[のこ]す
-Practised leaving word for the family|家族[かぞく]に 伝言[でんごん]を 残[のこ]す 練習[れんしゅう]を した
-It's the 1st of the month. Your neighbour has come round to practise with 171, the message line for disasters. This is only practice, and no call is made.|今日[きょう]は 一日[ついたち]です。災害[さいがい]の 時[とき]の 番号[ばんごう]、１７１を 練習[れんしゅう]しようと、隣[となり]の 人[ひと]が 来[き]ました。これは 練習[れんしゅう]だけです。本当[ほんとう]の 電話[でんわ]は かかりません。
-Your name, that you're safe, and where you are. Your neighbour's message was mostly about soup.|名前[なまえ]、けがが ない こと、今[いま] いる 場所[ばしょ]。全部[ぜんぶ] 言[い]えました。隣[となり]の 人[ひと]の 伝言[でんごん]は、ほとんど スープの 話[はなし]でした。
+Practiced leaving word for the family|家族[かぞく]に 伝言[でんごん]を 残[のこ]す 練習[れんしゅう]を した
+It's the 1st of the month. Your neighbor has come over to practice with 171, the message line for disasters. This is only practice, and no call is made.|今日[きょう]は 一日[ついたち]です。災害[さいがい]の 時[とき]の 番号[ばんごう]、１７１を 練習[れんしゅう]しようと、隣[となり]の 人[ひと]が 来[き]ました。これは 練習[れんしゅう]だけです。本当[ほんとう]の 電話[でんわ]は かかりません。
+Your name, that you're safe, and where you are. Your neighbor's message was mostly about soup.|名前[なまえ]、けがが ない こと、今[いま] いる 場所[ばしょ]。全部[ぜんぶ] 言[い]えました。隣[となり]の 人[ひと]の 伝言[でんごん]は、ほとんど スープの 話[はなし]でした。
 You've never heard of it. What do you ask?|初[はじ]めて 聞[き]く 番号[ばんごう]です。何[なん]と 聞[き]きますか。
 It's a phone number. Ask when people use it: どんなときに使うんですか.|１７１は 電話[でんわ]の 番号[ばんごう]です。「いち・なな・いち」と 読[よ]みます。「どんな ときに 使[つか]うんですか」と 聞[き]いて みましょう。
 Tell your family you aren't hurt.|けがも なく、元気[げんき]な ことを 家族[かぞく]に 伝[つた]えましょう。
@@ -148,24 +148,24 @@ Spent a stormy night at a shelter|台風[たいふう]の 夜[よる]を 避難�
 Trains have stopped in a typhoon. A school gym nearby is open as a shelter.|台風[たいふう]で 電車[でんしゃ]が 止[と]まりました。近[ちか]くの 学校[がっこう]の 体育館[たいいくかん]が 避難所[ひなんじょ]に なって います。
 A blanket, a rice ball, and somebody's grandmother teaching everyone a card game.|毛布[もうふ]と おにぎりを もらいました。だれかの おばあさんが、みんなに トランプを 教[おし]えて くれました。
 You don't live here. What do you say?|あなたは この 町[まち]に 住[す]んで いません。何[なん]と 言[い]いますか。
-True, and fine. Adding that you're a traveller helps them plan for you.|それでも 大丈夫[だいじょうぶ]です。旅行中[りょこうちゅう]だと 言[い]うと、係[かかり]の 人[ひと]も 準備[じゅんび]しやすく なります。
+True, and fine. Adding that you're a traveler helps them plan for you.|それでも 大丈夫[だいじょうぶ]です。旅行中[りょこうちゅう]だと 言[い]うと、係[かかり]の 人[ひと]も 準備[じゅんび]しやすく なります。
 You're cold. Ask for a blanket.|寒[さむ]いです。毛布[もうふ]が 欲[ほ]しいと 伝[つた]えて ください。
 もらえますか is a gentle way to ask for something.|「もらえますか」は、物[もの]を お願[ねが]いする 時[とき]の 優[やさ]しい 言[い]い方[かた]です。
 Answer for yourself.|あなたの ことを 答[こた]えて ください。
 Compare evacuation sites|避難場所[ひなんばしょ]を 比[くら]べる
 Picked the right place for each disaster|災害[さいがい]に 合[あ]わせて、逃[に]げる 場所[ばしょ]を 選[えら]んだ
-The city has sent everyone a new evacuation map. You and your neighbour go through the small print together.|市[し]から 新[あたら]しい 避難[ひなん]の 地図[ちず]が 届[とど]きました。隣[となり]の 人[ひと]と 一緒[いっしょ]に、細[こま]かい 所[ところ]まで 読[よ]みます。
+The city has sent everyone a new evacuation map. You and your neighbor go through the small print together.|市[し]から 新[あたら]しい 避難[ひなん]の 地図[ちず]が 届[とど]きました。隣[となり]の 人[ひと]と 一緒[いっしょ]に、細[こま]かい 所[ところ]まで 読[よ]みます。
 One for earthquakes, one for floods. The map now lives next to the calendar.|一[ひと]つは 地震[じしん]の 時[とき]、もう 一[ひと]つは 洪水[こうずい]の 時[とき]。地図[ちず]は カレンダーの 横[よこ]に 貼[は]りました。
 The river may flood. Where should you go?|川[かわ]の 水[みず]が あふれそうです。どこへ 行[い]きますか。
 対象外 means "not covered". The park is only listed for earthquakes.|「対象外[たいしょうがい]」は、それには 使[つか]えないと いう ことです。公園[こうえん]は 地震[じしん]の 時[とき]だけです。
-Hinata Primary School|ひなた 小学校[しょうがっこう]
+Hinata Elementary School|ひなた 小学校[しょうがっこう]
 Nekoyama Central Park|ねこやま 中央[ちゅうおう] 公園[こうえん]
 Either one|どちらでも いい
 Your home is damaged, and you need somewhere to stay for a while. Which word do you look for?|家[いえ]が 壊[こわ]れて、しばらく 泊[と]まる 所[ところ]が 必要[ひつよう]です。どの 言葉[ことば]を 探[さが]しますか。
 避難所 is for staying. 避難場所 is for getting out of danger. One building can be both.|「避難所[ひなんじょ]」は しばらく 生活[せいかつ]する 所[ところ]です。「避難場所[ひなんばしょ]」は 危険[きけん]から 逃[に]げる 所[ところ]です。一[ひと]つの 建物[たてもの]が 両方[りょうほう]の 役目[やくめ]を する ことも あります。
 You've just read the table. How do you put it?|表[ひょう]は もう 読[よ]みました。どのように 伝[つた]えますか。
 Close isn't enough if it floods. The table marks the park as 対象外 for floods.|近[ちか]くても、水[みず]に つかる 場所[ばしょ]では 困[こま]ります。表[ひょう]では、公園[こうえん]は 洪水[こうずい]の「対象外[たいしょうがい]」です。
-Your neighbour is glad you said so. Suggest what to do next.|隣[となり]の 人[ひと]は 感謝[かんしゃ]して います。次[つぎ]に する ことを 提案[ていあん]しましょう。
+Your neighbor is glad you said so. Suggest what to do next.|隣[となり]の 人[ひと]は 感謝[かんしゃ]して います。次[つぎ]に する ことを 提案[ていあん]しましょう。
 あらかじめ is beforehand. いまさら is "at this late stage", and あいにく is "unfortunately".|「あらかじめ」は「前[まえ]もって」と いう 意味[いみ]です。「いまさら」は「今[いま]に なって、もう 遅[おそ]いのに」、「あいにく」は「残念[ざんねん]ですが」と いう 意味[いみ]です。
 A warning by the sea|海[うみ]の そばで 警報[けいほう]を 聞[き]く
 Went up, not out, when the sirens came|警報[けいほう]を 聞[き]いて、すぐ 高[たか]い 所[ところ]へ 逃[に]げた
@@ -190,8 +190,8 @@ Tell them about the shrimp allergy first.|えびを 食[た]べると、体[か�
 Put the food first: えびアレルギー, 卵アレルギー.|食[た]べ物[もの]の 名前[なまえ]を 先[さき]に 言[い]います。「えびアレルギー」「卵[たまご]アレルギー」です。
 Book dinner for a mixed group|食[た]べられない ものが 違[ちが]う 六人[ろくにん]で、食事[しょくじ]を 予約[よやく]する
 Asked hard questions before booking dinner|予約[よやく]の 前[まえ]に、大事[だいじ]な ことを 確[たし]かめた
-You're booking dinner for six. One friend has a walnut allergy. Another eats no meat or fish.|六人[ろくにん]の 夕食[ゆうしょく]を 予約[よやく]します。一人[ひとり]は くるみの アレルギーが あります。もう 一人[ひとり]は 肉[にく]も 魚[さかな]も 食[た]べません。
-In the end you found a restaurant that never has walnuts in the kitchen. Everyone ordered pudding.|結局[けっきょく]、厨房[ちゅうぼう]に くるみを 置[お]かない 店[みせ]が 見[み]つかりました。デザートまで 全員[ぜんいん]で 楽[たの]しみました。
+You're reservation dinner for six. One friend has a walnut allergy. Another eats no meat or fish.|六人[ろくにん]の 夕食[ゆうしょく]を 予約[よやく]します。一人[ひとり]は くるみの アレルギーが あります。もう 一人[ひとり]は 肉[にく]も 魚[さかな]も 食[た]べません。
+In the end you found a restaurant that never has walnuts in the kitchen. Everyone ordered dessert.|結局[けっきょく]、厨房[ちゅうぼう]に くるみを 置[お]かない 店[みせ]が 見[み]つかりました。デザートまで 全員[ぜんいん]で 楽[たの]しみました。
 Tell them about both friends.|二人[ふたり]の 友達[ともだち]の ことを 伝[つた]えて ください。
 好き嫌い is a matter of taste. An allergy has to be called an allergy.|「好[す]き嫌[きら]い」は 味[あじ]の 好[この]みの 話[はなし]です。アレルギーは、はっきり「アレルギー」と 言[い]う 必要[ひつよう]が あります。
 Your friends are counting on you here. Name the walnuts, the meat and the fish.|友達[ともだち]は あなたを 頼[たよ]りに して います。くるみ、肉[にく]、魚[さかな]の ことを 具体的[ぐたいてき]に 伝[つた]えましょう。
@@ -225,9 +225,9 @@ That has alcohol in it. Ask about お酒 in the cooking.|ビールは お酒[さ
 Order it.|注文[ちゅうもん]して ください。
 にします is how you say what you've chosen.|「〜に します」は、選[えら]んだ 物[もの]を 言[い]う 時[とき]に 使[つか]います。
 Read a food label|食[た]べ物[もの]の 表示[ひょうじ]を 読[よ]む
-Read the small print on a biscuit packet|クッキーの 袋[ふくろ]の 小[ちい]さい 字[じ]を 読[よ]んだ
-You're checking a packet of biscuits for a friend who can't eat nuts or milk.|友達[ともだち]は ナッツと 牛乳[ぎゅうにゅう]が 食[た]べられません。友達[ともだち]の ために、クッキーの 袋[ふくろ]を 確[たし]かめて います。
-You put the biscuits back and picked up the rice crackers.|クッキーを 棚[たな]に 戻[もど]して、おせんべいを 選[えら]びました。
+Read the small print on a cookie packet|クッキーの 袋[ふくろ]の 小[ちい]さい 字[じ]を 読[よ]んだ
+You're checking a packet of cookies for a friend who can't eat nuts or milk.|友達[ともだち]は ナッツと 牛乳[ぎゅうにゅう]が 食[た]べられません。友達[ともだち]の ために、クッキーの 袋[ふくろ]を 確[たし]かめて います。
+You put the cookies back and picked up the rice crackers.|クッキーを 棚[たな]に 戻[もど]して、おせんべいを 選[えら]びました。
 Your friend can't have milk. Which word tells you it's in here?|友達[ともだち]は 牛乳[ぎゅうにゅう]が だめです。入[はい]って いると 分[わ]かるのは、どの 言葉[ことば]ですか。
 乳成分 is milk in any form. Butter counts.|「乳成分[にゅうせいぶん]」は、牛乳[ぎゅうにゅう]から 作[つく]った 物[もの] 全部[ぜんぶ]です。バターも 同[おな]じです。
 What about peanuts?|ピーナッツは どうですか。
@@ -252,12 +252,12 @@ That sounds great.|とても いいですね。お願[ねが]いしましょう�
 で marks what something is made with.|「で」は、何[なに]を 使[つか]って 作[つく]るかを 言[い]う 時[とき]に 使[つか]います。
 Read a recall notice|商品[しょうひん] 回収[かいしゅう]の お知[し]らせを 読[よ]む
 Read a recall notice and checked the tin|回収[かいしゅう]の お知[し]らせを 読[よ]んで、缶[かん]を 確[たし]かめた
-There's a notice in the newspaper about some biscuits. You have the same tin in your kitchen.|新聞[しんぶん]に クッキーに ついての お知[し]らせが 載[の]って います。同[おな]じ 缶[かん]が、うちの 台所[だいどころ]にも あります。
-The biscuits went back, and the refund came. The tin is now full of buttons.|クッキーを 送[おく]り返[かえ]し、代金[だいきん]も 戻[もど]って きました。缶[かん]は 今[いま]、ボタンで いっぱいです。
+There's a notice in the newspaper about some cookies. You have the same tin in your kitchen.|新聞[しんぶん]に クッキーに ついての お知[し]らせが 載[の]って います。同[おな]じ 缶[かん]が、うちの 台所[だいどころ]にも あります。
+The cookies went back, and the refund came. The tin is now full of buttons.|クッキーを 送[おく]り返[かえ]し、代金[だいきん]も 戻[もど]って きました。缶[かん]は 今[いま]、ボタンで いっぱいです。
 What went wrong?|何[なに]が 問題[もんだい]だったのですか。
 表示が欠落 means something was missing from the label.|「欠落[けつらく]」は、あるべき ものが 抜[ぬ]けて いる ことです。ここでは 表示[ひょうじ]の 一部[いちぶ]が 抜[ぬ]けて いました。
 The label didn't mention walnut|くるみの ことが 書[か]かれて いなかった
-The biscuits went off early|クッキーが 早[はや]く 傷[いた]んだ
+The cookies went bad early|クッキーが 早[はや]く 傷[いた]んだ
 The tins were half empty|缶[かん]の 中身[なかみ]が 半分[はんぶん]しか なかった
 Your tin says 2027.6.14, and you've eaten half. Can you send it back?|あなたの 缶[かん]には「2027.6.14」と あり、もう 半分[はんぶん] 食[た]べました。送[おく]り返[かえ]せますか。
 開封の有無にかかわらず: whether it's been opened or not.|「開封[かいふう]の 有無[うむ]に かかわらず」は、開[あ]けて いても いなくても、と いう 意味[いみ]です。
@@ -265,7 +265,7 @@ Yes, opened tins count too|送[おく]り返[かえ]せる。開[あ]けた 缶[
 No, it's been opened|送[おく]り返[かえ]せない。もう 開[あ]けたから
 No, the date is outside the range|送[おく]り返[かえ]せない。日付[ひづけ]が 範囲[はんい]の 外[そと]だから
 Who pays the postage?|送料[そうりょう]は だれが 払[はら]いますか。
-着払い is paid by whoever receives the parcel.|「着払[ちゃくばら]い」では、荷物[にもつ]を 受[う]け取[と]る 側[がわ]が 送料[そうりょう]を 払[はら]います。
+着払い is paid by whoever receives the package.|「着払[ちゃくばら]い」では、荷物[にもつ]を 受[う]け取[と]る 側[がわ]が 送料[そうりょう]を 払[はら]います。
 The maker|作[つく]った 会社[かいしゃ]
 You do|あなた
 The newspaper|新聞社[しんぶんしゃ]
@@ -288,20 +288,20 @@ Check in|ホテルに 着[つ]いて、受付[うけつけ]を する
 Checked in at the front desk|ホテルの フロントで 受付[うけつけ]が できた
 You've just arrived with a heavy bag. You booked a room for two nights.|重[おも]い かばんを 持[も]って、今[いま] 着[つ]きました。今日[きょう]と 明日[あした]の 夜[よる]、ここに 泊[と]まります。
 The bed is enormous. You lie across it like a starfish.|とても 大[おお]きい ベッドです。手[て]と 足[あし]を 広[ひろ]げて 寝[ね]ました。
-The booking is under Smith.|スミスの 名前[なまえ]で、前[まえ]に 部屋[へや]を 頼[たの]みました。
-予約している is the state of having a booking.|「予約[よやく]して いる」は、もう 予約[よやく]を した 後[あと]だと いう ことです。
+The reservation is under Smith.|スミスの 名前[なまえ]で、前[まえ]に 部屋[へや]を 頼[たの]みました。
+予約している is the state of having a reservation.|「予約[よやく]して いる」は、もう 予約[よやく]を した 後[あと]だと いう ことです。
 いただきます is for eating. When you hand something over, say どうぞ.|「いただきます」は 食[た]べる 前[まえ]に 言[い]います。物[もの]を 渡[わた]す 時[とき]は「どうぞ」です。
 Fill in the guest card for Alex Smith.|アレックス・スミスさんの 代[か]わりに、ホテルの カードを 書[か]いて ください。
 Alex Smith, from Canada|アレックス・スミスさん、カナダから
 Staying two nights|今日[きょう]と 明日[あした]の 夜[よる]、泊[と]まります
 Check the floor.|何階[なんかい]か、確[たし]かめて ください。
 階 counts floors, and 時 counts hours.|「階[かい]」は 建物[たてもの]の 高[たか]さ、「時[じ]」は 時間[じかん]に 使[つか]います。
-Ring to say you'll be late|遅[おそ]く なると 電話[でんわ]で 伝[つた]える
+Call to say you'll be late|遅[おそ]く なると 電話[でんわ]で 伝[つた]える
 Told the hotel about a late arrival|遅[おく]れる ことを ホテルに 伝[つた]えた
 Your train has stopped between stations. You're due at the hotel at seven, and that isn't going to happen.|電車[でんしゃ]が 駅[えき]と 駅[えき]の 間[あいだ]で 止[と]まって しまいました。七時[しちじ]に ホテルに 着[つ]く 予定[よてい]でしたが、とても 無理[むり]そうです。
 Ten past eleven. Somebody had put a hot-water bottle in your bed.|十一時[じゅういちじ] 十分[じゅっぷん]に 着[つ]きました。だれかが ベッドに 湯[ゆ]たんぽを 入[い]れて おいて くれました。
 How do you begin?|最初[さいしょ]に 何[なん]と 言[い]いますか。
-They'll need your name to find the booking. Start with that.|名前[なまえ]が ないと 予約[よやく]を 探[さが]せません。まず 名前[なまえ]を 言[い]いましょう。
+They'll need your name to find the reservation. Start with that.|名前[なまえ]が ないと 予約[よやく]を 探[さが]せません。まず 名前[なまえ]を 言[い]いましょう。
 That's one for the station. Tell the hotel who you are and that you'll be late.|それは 駅[えき]の 人[ひと]に 聞[き]く ことです。ホテルには、名前[なまえ]と 遅[おく]れる ことを 伝[つた]えましょう。
 You'll set off the moment the trains are running.|電車[でんしゃ]が 動[うご]いたら、すぐに 出発[しゅっぱつ]する つもりです。
 動き次第 is "as soon as it moves". 以来 is "ever since".|「動[うご]き次第[しだい]」は「動[うご]いたら すぐに」と いう 意味[いみ]です。「以来[いらい]」は「その 時[とき]から 今[いま]まで ずっと」です。
@@ -313,7 +313,7 @@ They're expecting you. Use the インターホン beside the door.|ホテルの 
 Something in the room is wrong|部屋[へや]で 何[なに]かが おかしい
 Got a hotel room put right|ホテルの 部屋[へや]の 問題[もんだい]を 直[なお]して もらった
 You've unpacked, and something isn't working. You go down to the front desk.|荷物[にもつ]を 出[だ]しましたが、部屋[へや]に 問題[もんだい]が あります。フロントへ 行[い]きました。
-They apologised three times and left you a small bag of sweets.|三回[さんかい]も 謝[あやま]って、お菓子[かし]の 小[ちい]さい 袋[ふくろ]まで くれました。
+They apologized three times and left you a small bag of candy.|三回[さんかい]も 謝[あやま]って、お菓子[かし]の 小[ちい]さい 袋[ふくろ]まで くれました。
 The air conditioner won't turn on.|ボタンを 押[お]しても、エアコンが 動[うご]きません。
 つく is for lights and machines coming on.|「つく」は、電気[でんき]や 機械[きかい]が 動[うご]きはじめる ことです。
 You'd rather move.|ほかの 部屋[へや]の ほうが いいです。
@@ -368,7 +368,7 @@ Another guest changes their mind and cancels the day before. What do they pay?|�
 前日 is the day before, and 当日 is the day itself. Changing your mind is 都合, your own reasons.|「前日[ぜんじつ]」は 一日前[いちにちまえ]、「当日[とうじつ]」は その 日[ひ]です。気[き]が 変[か]わったのは「都合[つごう]」、つまり 自分[じぶん]の 側[がわ]の 理由[りゆう]です。
 Someone is four hours late and hasn't called. What might the hotel do?|四時間[よじかん] 遅[おく]れて いるのに、連絡[れんらく]を して こない 客[きゃく]が います。約款[やっかん]に よると、ホテルは どう する ことが ありますか。
 みなす is to treat something as if it were so, whatever the guest meant.|「みなす」は、実際[じっさい]は どうであれ、そうだと 決[き]めて 扱[あつか]う ことです。
-Treat the booking as cancelled|予約[よやく]が 取[と]り消[け]された ことに する
+Treat the reservation as canceled|予約[よやく]が 取[と]り消[け]された ことに する
 Give them a bigger room|もっと 広[ひろ]い 部屋[へや]を 用意[ようい]する
 Cancel the trains|電車[でんしゃ]を 運休[うんきゅう]に する
 You write to the hotel with a certificate from the railway.|鉄道会社[てつどうがいしゃ]の 証明書[しょうめいしょ]を つけて、ホテルに メールを 書[か]きます。
@@ -417,7 +417,7 @@ You need something for five friends back home.|国[くに]に いる 五人[ご�
 Each one has its own ribbon. Nobody will believe you packed light.|一[ひと]つ 一[ひと]つに リボンが ついて います。荷物[にもつ]が 少[すく]なかったと 言[い]っても、だれも 信[しん]じません。
 They're presents.|自分[じぶん]で 使[つか]う 物[もの]では ありません。友達[ともだち]に あげます。
 ご自宅用 means for your own home, so they'll skip the wrapping.|「ご自宅用[じたくよう]」は、自分[じぶん]の 家[いえ]で 使[つか]うと いう ことです。「はい」と 言[い]うと、きれいに 包[つつ]んで もらえません。
-You want five separate parcels.|五[いつ]つ、それぞれ 違[ちが]う 人[ひと]に あげます。
+You want five separate packages.|五[いつ]つ、それぞれ 違[ちが]う 人[ひと]に あげます。
 別々に is one by one. For the bill, 別々に means paying separately.|「別々[べつべつ]に」は 一[ひと]つずつと いう ことです。お金[かね]を 払[はら]う 時[とき]の「別々[べつべつ]に」は、一人[ひとり]ずつ 払[はら]うと いう ことです。
 That would help.|それは 助[たす]かります。
 匹 counts small animals. Bags are flat, so 枚.|「匹[ひき]」は 小[ちい]さい 動物[どうぶつ]を 数[かぞ]えます。袋[ふくろ]は 薄[うす]くて 平[たい]らなので「枚[まい]」です。
@@ -473,12 +473,12 @@ Buy something tax-free|税金[ぜいきん]が 戻[もど]る 買[か]い物[も
 Shopped tax-free, the new way|新[あたら]しい 方法[ほうほう]で、免税[めんぜい]の 買[か]い物[もの]を した
 You're on a short trip, and the shop has a tax-free sign.|短[みじか]い 旅行[りょこう]で 日本[にほん]に 来[き]ました。店[みせ]に「Tax-free」と 書[か]いて あります。
 You put the receipt inside your passport, where you can't forget it.|レシートを パスポートに はさみました。これで 忘[わす]れません。
-Ask at the till.|レジで 聞[き]いて ください。
+Ask at the register.|レジで 聞[き]いて ください。
 免 is to be let off, and 税 is tax.|「免[めん]」は しなくて いいと いう こと、「税[ぜい]」は 税金[ぜいきん]です。
 Your passport is at the hotel, but you have a photo of it.|パスポートは ホテルに 置[お]いて きました。スマホに 写真[しゃしん]は あります。
 It has to be the real passport. Visitors should be carrying it anyway.|本物[ほんもの]の パスポートが 必要[ひつよう]です。旅行[りょこう]で 来[き]た 人[ひと]は、いつも 持[も]って いなければ なりません。
 When do you get the tax back?|税金[ぜいきん]は いつ 返[かえ]して もらえますか。
-This changed in November 2026. Before that, shops took the tax off at the till.|２０２６年[ねん] １１月[がつ]に 変[か]わりました。その 前[まえ]は、店[みせ]で 払[はら]う 時[とき]に 税金[ぜいきん]が 引[ひ]かれて いました。
+This changed in November 2026. Before that, shops took the tax off at the register.|２０２６年[ねん] １１月[がつ]に 変[か]わりました。その 前[まえ]は、店[みせ]で 払[はら]う 時[とき]に 税金[ぜいきん]が 引[ひ]かれて いました。
 You're at the airport on your last day. What's the order?|最後[さいご]の 日[ひ]、空港[くうこう]に 来[き]ました。順番[じゅんばん]に 並[なら]べて ください。
 The terminal comes before bag check-in, because customs may want to see what you bought.|税関[ぜいかん]の 人[ひと]が 買[か]った 物[もの]を 見[み]るかも しれません。だから、荷物[にもつ]を 預[あず]ける 前[まえ]に 端末[たんまつ]へ 行[い]きます。
 When you don't understand|分[わ]からない とき
@@ -493,7 +493,7 @@ Check you got it.|合[あ]って いるか、確[たし]かめて ください�
 Saying it back with ですね is the surest way to check.|聞[き]いた ことを「〜ですね」と 言[い]うと、よく 確[たし]かめられます。
 Hear the no inside a polite answer|丁寧[ていねい]な 答[こた]えから「だめ」を 聞[き]き取[と]る
 Heard what wasn't quite said|はっきり 言[い]われなかった ことを 聞[き]き取[と]った
-Your choir would like to use the community centre on a public holiday. The person in charge chooses their words with great care.|あなたの 合唱団[がっしょうだん]は、祝日[しゅくじつ]に 市民[しみん]センターを 使[つか]いたいと 思[おも]って います。担当者[たんとうしゃ]は とても 慎重[しんちょう]に 言葉[ことば]を 選[えら]んで います。
+Your choir would like to use the community center on a public holiday. The person in charge chooses their words with great care.|あなたの 合唱団[がっしょうだん]は、祝日[しゅくじつ]に 市民[しみん]センターを 使[つか]いたいと 思[おも]って います。担当者[たんとうしゃ]は とても 慎重[しんちょう]に 言葉[ことば]を 選[えら]んで います。
 Nobody ever said no. The choir now sings on Tuesdays, and the person in charge has joined the tenors.|だれも「だめです」とは 言[い]いませんでした。合唱団[がっしょうだん]は 今[いま]、火曜日[かようび]に 歌[うた]って います。担当者[たんとうしゃ]も テノールに 入[はい]りました。
 What are they telling you?|担当者[たんとうしゃ]は 何[なに]を 伝[つた]えて いますか。
 It isn't about the singing. In an answer to a request, 難しい is usually a soft no.|歌[うた]の 話[はなし]では ありません。お願[ねが]いへの 返事[へんじ]で「難[むずか]しい」と 言[い]われたら、たいてい 遠回[とおまわ]しな 断[ことわ]りです。
@@ -508,11 +508,11 @@ No, they've turned you down|使[つか]えない。断[ことわ]られた
 Your choir has a poster ready. What should you do with it?|合唱団[がっしょうだん]の ポスターは もう できて います。どう しますか。
 〜いただけますと幸いです reads like a wish, but it's a request. Hold off until you hear.|「〜いただけますと 幸[さいわ]いです」は 希望[きぼう]の ように 見[み]えますが、お願[ねが]いです。連絡[れんらく]が 来[く]るまで 待[ま]ちましょう。
 Wait before putting it up|貼[は]るのを 待[ま]つ
-Put it up at the centre today|今日[きょう]、センターに 貼[は]る
+Put it up at the center today|今日[きょう]、センターに 貼[は]る
 Send them a copy to sign|一枚[いちまい] 送[おく]って、サインして もらう
 Two words when you're lost|分[わ]からない 時[とき]の 短[みじか]い 言葉[ことば]
-Asked again at the till|レジで もう 一回[いっかい] 聞[き]いた
-You're at a shop counter. The shop assistant says something, and it goes by in a blur.|お店[みせ]の レジに います。お店[みせ]の 人[ひと]が 何[なに]か 言[い]いました。とても 速[はや]いです。
+Asked again at the register|レジで もう 一回[いっかい] 聞[き]いた
+You're at a shop counter. The clerk says something, and it goes by in a blur.|お店[みせ]の レジに います。お店[みせ]の 人[ひと]が 何[なに]か 言[い]いました。とても 速[はや]いです。
 A bag, a price, a smile. You understood the lot.|袋[ふくろ]、値段[ねだん]、笑顔[えがお]。全部[ぜんぶ] 分[わ]かりました。
 You didn't catch a word. What do you say?|一[ひと]つも 聞[き]き取[と]れませんでした。何[なん]と 言[い]いますか。
 That's what you say before you eat. Try もういちど: once more.|「いただきます」は ご飯[はん]の 前[まえ]に 言[い]います。ここでは「もう 一度[いちど]」と 言[い]いましょう。

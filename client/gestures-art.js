@@ -53,6 +53,7 @@ const POSE = {
   guts: k => both(k, 'M-19 30L-39 41L-37 13', [-37, 10]) + [-1, 1].map(n => c(n * 37, 8, 8.6, FUR[k][1]) + c(n * 37, 8, 7.1, FUR[k][0]) + ln(`M${n * 41} 4.500h${-n * 5}M${n * 41} 8h${-n * 5}M${n * 41} 11.500h${-n * 5}`, FUR[k][1], 1.5) + swish(`M${n * 50} 1v9M${n * 55} 4v7`)).join(''),
   // On the phone. A phone in one paw leaves the other for a finger on the lips. With both arms busy it's held between the ear and the shoulder.
   phonequiet: k => phone(31, 3, 8) + arm(k, 'M19 30L41 44L36 13', [35, 10]) + arm(k, 'M-19 30L-34 44L-6 28', [-3, 26]) + ln('M-2 23L0 9', FUR[k][1], 6.5) + ln('M-2 23L0 9', FUR[k][0], 4),
+  phone: k => phone(31, 3, 8) + arm(k, 'M19 30L41 44L36 13', [35, 10]) + arm(k, 'M-19 29Q-27 38-25 49', [-25, 50]),
   phonecross: k => tucked + POSE.cross(k),
   phonebags: k => tucked + [-1, 1].map(n => ln(`M${n * 37 - 5} 46q0-10 5-10t5 10`, '#8A6A4C', 1.8) + p(`M${n * 37 - 9} 44h18l1.500 17h-21z`, n < 0 ? '#E8776A' : '#F2C14E', 'stroke="#00000033" stroke-width="1"') + (n < 0 ? p('M-44 44q0-7 4-8q3 3 2 8z', '#5FA85A') : r(33, 38, 7, 6, '#FFFDF7', 1))).join('') + both(k, 'M-19 29L-36 36', [-37, 37]),
   hurt: k => arm(k, 'M19 29Q27 38 25 49', [25, 50]) + arm(k, 'M-19 30L-35 46L-12 37', [-10, 36]) + e(-10, 35, 10, 9, '#FFFFFF', 'stroke="#AAB4BA" stroke-width="1.4"') + ln('M-18 32q8-5 15-3M-19 37q9-5 18-2M-14 42q6-4 12-2', '#AAB4BA', 1.3),

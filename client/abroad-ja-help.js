@@ -3,10 +3,10 @@ export default `
 In an emergency|もしもの 時[とき]
 Practice only. Nothing here makes a real call.|練習[れんしゅう]だけです。本当[ほんとう]の 電話[でんわ]は かかりません。
 Call 119 for an ambulance|１１９番[ひゃくじゅうきゅうばん]で 救急車[きゅうきゅうしゃ]を 呼[よ]ぶ
-Practised a 119 call for an ambulance|救急車[きゅうきゅうしゃ]を 呼[よ]ぶ 練習[れんしゅう]を した
+Practiced a 119 call for an ambulance|救急車[きゅうきゅうしゃ]を 呼[よ]ぶ 練習[れんしゅう]を した
 You said what was wrong and where. That's what gets an ambulance moving.|どう したのか、どこなのかを 言[い]えました。それで 救急車[きゅうきゅうしゃ]が 動[うご]けます。
 Help is on the way|助[たす]けが 来[き]ます
-Someone near you has suddenly become ill. You call 119. This is only practice, and no call is made. Please never call the real number to practise.|近[ちか]くの 人[ひと]が 急[きゅう]に 具合[ぐあい]が 悪[わる]く なりました。１１９番[ひゃくじゅうきゅうばん]に 電話[でんわ]します。これは 練習[れんしゅう]で、電話[でんわ]は かかりません。本当[ほんとう]の 番号[ばんごう]で 練習[れんしゅう]しないで ください。
+Someone near you has suddenly become ill. You call 119. This is only practice, and no call is made. Please never call the real number to practice.|近[ちか]くの 人[ひと]が 急[きゅう]に 具合[ぐあい]が 悪[わる]く なりました。１１９番[ひゃくじゅうきゅうばん]に 電話[でんわ]します。これは 練習[れんしゅう]で、電話[でんわ]は かかりません。本当[ほんとう]の 番号[ばんごう]で 練習[れんしゅう]しないで ください。
 Someone is ill. What do you need?|具合[ぐあい]が 悪[わる]い 人[ひと]が います。何[なに]が 必要[ひつよう]ですか。
 救急 is medical help. 火事 is a fire. The same number covers both.|「救急[きゅうきゅう]」は 病気[びょうき]や けがの 時[とき]、「火事[かじ]」は 火[ひ]が 出[で]た 時[とき]です。番号[ばんごう]は 同[おな]じです。
 You're visiting, and you don't know the address.|旅行中[りょこうちゅう]で、住所[じゅうしょ]が 分[わ]かりません。
@@ -24,10 +24,10 @@ Tell them: trouble breathing.|息[いき]が できなくて つらい ことを
 Tell them: a hit to the head, and they can't move.|頭[あたま]に 何[なに]かが 当[あ]たって、動[うご]けない ことを 伝[つた]えて ください。
 頭 is the head.|「頭[あたま]」は 首[くび]の 上[うえ]です。帽子[ぼうし]を かぶる 所[ところ]です。
 Call 119 about a fire|１１９番[ひゃくじゅうきゅうばん]で 火事[かじ]を 知[し]らせる
-Practised reporting a fire|火事[かじ]を 知[し]らせる 練習[れんしゅう]を した
-You got out first and called second. That's the right way round.|先[さき]に 逃[に]げて、それから 電話[でんわ]しました。正[ただ]しい 順番[じゅんばん]です。
+Practiced reporting a fire|火事[かじ]を 知[し]らせる 練習[れんしゅう]を した
+You got out first and called second. That's the right way around.|先[さき]に 逃[に]げて、それから 電話[でんわ]しました。正[ただ]しい 順番[じゅんばん]です。
 The fire engine is coming|消防車[しょうぼうしゃ]が 来[き]ます
-You see smoke coming from a building. You're outside and safe, and you call 119. This is only practice, and no call is made. Please never call the real number to practise.|建物[たてもの]から 煙[けむり]が 出[で]て います。あなたは 外[そと]に いて 安全[あんぜん]です。１１９番[ひゃくじゅうきゅうばん]に 電話[でんわ]します。これは 練習[れんしゅう]で、電話[でんわ]は かかりません。本当[ほんとう]の 番号[ばんごう]で 練習[れんしゅう]しないで ください。
+You see smoke coming from a building. You're outside and safe, and you call 119. This is only practice, and no call is made. Please never call the real number to practice.|建物[たてもの]から 煙[けむり]が 出[で]て います。あなたは 外[そと]に いて 安全[あんぜん]です。１１９番[ひゃくじゅうきゅうばん]に 電話[でんわ]します。これは 練習[れんしゅう]で、電話[でんわ]は かかりません。本当[ほんとう]の 番号[ばんごう]で 練習[れんしゅう]しないで ください。
 A fire starts in your building. Put these in order.|自分[じぶん]の いる 建物[たてもの]で 火事[かじ]です。順番[じゅんばん]に 並[なら]べて ください。
 Warn people, get out, then call. Never go back in.|みんなに 知[し]らせて、逃[に]げて、それから 電話[でんわ]します。絶対[ぜったい]に 中[なか]へ 戻[もど]らないで ください。
 What do you say?|何[なん]と 言[い]いますか。
@@ -36,7 +36,7 @@ That sends an ambulance. For smoke or flames, say 火事です.|それでは 救
 It's the second floor of a building.|火[ひ]が 出[で]て いるのは、ビルの 二階[にかい]です。
 It's the kitchen.|火[ひ]が 出[で]て いるのは、台所[だいどころ]です。
 It's a car.|火[ひ]が 出[で]て いるのは、車[くるま]です。
-燃える is to burn. You'll also see it on rubbish bags: 燃えるごみ.|「燃[も]える」は 火[ひ]が つく ことです。ごみ袋[ぶくろ]にも「燃[も]えるごみ」と 書[か]いて あります。
+燃える is to burn. You'll also see it on trash bags: 燃えるごみ.|「燃[も]える」は 火[ひ]が つく ことです。ごみ袋[ぶくろ]にも「燃[も]えるごみ」と 書[か]いて あります。
 You're not sure.|はっきり 分[わ]かりません。
 Please don't go back in. Say what you know, and leave the rest to them.|中[なか]へ 戻[もど]らないで ください。知[し]って いる ことだけ 言[い]って、後[あと]は 消防[しょうぼう]の 人[ひと]に 任[まか]せましょう。
 Someone has collapsed in front of you|目[め]の 前[まえ]で 人[ひと]が 倒[たお]れた
@@ -57,10 +57,10 @@ Keep pressing until the crew takes over. Whoever called 119 can put the phone on
 The ambulance crew arrives. What do you tell them?|救急隊[きゅうきゅうたい]が 来[き]ました。何[なん]と 伝[つた]えますか。
 That sounds like a good night's rest. Say 倒れました: they collapsed.|それでは ゆっくり 休[やす]んだ 話[はなし]に 聞[き]こえます。「倒[たお]れました」と 言[い]います。
 Call 110 after an accident|１１０番[ひゃくとおばん]で 事故[じこ]を 知[し]らせる
-Practised a 110 call|１１０番[ひゃくとおばん]の 練習[れんしゅう]を した
+Practiced a 110 call|１１０番[ひゃくとおばん]の 練習[れんしゅう]を した
 What, where, when. You kept it short, and that was enough.|何[なに]が、どこで、いつ。短[みじか]くても、それで 十分[じゅうぶん]でした。
 You told them what you saw|見[み]た ことを 話[はな]した
-A bicycle and a car have bumped into each other, and you saw it. You call 110. This is only practice, and no call is made. Please never call the real number to practise.|自転車[じてんしゃ]と 車[くるま]が ぶつかる ところを 見[み]ました。１１０番[ひゃくとおばん]に 電話[でんわ]します。これは 練習[れんしゅう]で、電話[でんわ]は かかりません。本当[ほんとう]の 番号[ばんごう]で 練習[れんしゅう]しないで ください。
+A bicycle and a car have bumped into each other, and you saw it. You call 110. This is only practice, and no call is made. Please never call the real number to practice.|自転車[じてんしゃ]と 車[くるま]が ぶつかる ところを 見[み]ました。１１０番[ひゃくとおばん]に 電話[でんわ]します。これは 練習[れんしゅう]で、電話[でんわ]は かかりません。本当[ほんとう]の 番号[ばんごう]で 練習[れんしゅう]しないで ください。
 Nobody did it on purpose.|わざと した 人[ひと]は いません。
 事故 is an accident. 事件 is a crime, such as a theft.|「事故[じこ]」は 車[くるま]が ぶつかった 時[とき]などです。「事件[じけん]」は 泥棒[どろぼう]などです。
 Answer both questions.|二[ふた]つの 質問[しつもん]に 答[こた]えて ください。
@@ -74,7 +74,7 @@ Which number for which problem?|こんな 時[とき]は 何番[なんばん]？
 Learned which number to call for what|どの 番号[ばんごう]に かけるか 覚[おぼ]えた
 A few numbers, one magnet. You hope you never need them.|番号[ばんごう]の メモと、磁石[じしゃく]が 一[ひと]つ。使[つか]わないで 済[す]むと いいですね。
 Up on the fridge|冷蔵庫[れいぞうこ]に 貼[は]った
-Your neighbour is making a list of numbers for the fridge door. They ask you which is which.|隣[となり]の 人[ひと]が、冷蔵庫[れいぞうこ]に 貼[は]る 番号[ばんごう]の メモを 作[つく]って います。どれが どれか、あなたに 聞[き]いて います。
+Your neighbor is making a list of numbers for the fridge door. They ask you which is which.|隣[となり]の 人[ひと]が、冷蔵庫[れいぞうこ]に 貼[は]る 番号[ばんごう]の メモを 作[つく]って います。どれが どれか、あなたに 聞[き]いて います。
 Which number?|何番[なんばん]ですか。
 １１０ is for crimes and accidents happening now.|１１０番[ひゃくとおばん]は、今[いま] 起[お]きて いる 事件[じけん]や 事故[じこ]の 番号[ばんごう]です。
 ＃７１１９ is for when you're not sure. If someone's life may be in danger, don't wait: call １１９.|＃７１１９[しゃーぷなないちいちきゅう]は 迷[まよ]った 時[とき]の 番号[ばんごう]です。命[いのち]が 危[あぶ]ないかも しれない 時[とき]は、待[ま]たないで １１９番[ひゃくじゅうきゅうばん]に かけて ください。
@@ -87,7 +87,7 @@ When in doubt, ask|迷[まよ]ったら 相談[そうだん]
 A leaflet from the fire station has come through your door.|ポストに 消防署[しょうぼうしょ]からの お知[し]らせが 入[はい]って いました。
 Your friend suddenly can't lift their left arm or leg. What does the leaflet say to do?|友達[ともだち]が 急[きゅう]に 左[ひだり]の 手[て]と 足[あし]を 上[あ]げられなく なりました。お知[し]らせでは どう するように 書[か]いて ありますか。
 片方の手足に力が入らない is on the list for 119. ためらわず means "without hesitating".|「片方[かたほう]の 手足[てあし]に 力[ちから]が 入[はい]らない」は、１１９番[ひゃくじゅうきゅうばん]に 電話[でんわ]する 症状[しょうじょう]です。「ためらわず」は、迷[まよ]わないで すぐに、という 意味[いみ]です。
-Call 119 straight away|すぐに １１９番[ひゃくじゅうきゅうばん]に 電話[でんわ]する
+Call 119 right away|すぐに １１９番[ひゃくじゅうきゅうばん]に 電話[でんわ]する
 Call #7119 and ask a nurse|＃７１１９[しゃーぷなないちいちきゅう]で 看護師[かんごし]に 聞[き]く
 Wait and see how it is in the morning|朝[あさ]まで 様子[ようす]を 見[み]る
 What should you keep in mind about #7119?|＃７１１９[しゃーぷなないちいちきゅう]に ついて、気[き]を つける ことは 何[なん]ですか。
@@ -136,7 +136,7 @@ The guide kept saying the same thing: if you aren't sure, start.|手引[てび]�
 Ready to step in|いつでも 手[て]を 貸[か]せる
 A first-aid guide came with the town newsletter. It's short, and every word counts.|町[まち]の 広報[こうほう]と 一緒[いっしょ]に、応急手当[おうきゅうてあて]の 手引[てび]きが 届[とど]きました。短[みじか]いですが、大切[たいせつ]な ことばかりです。
 You can't tell whether the person is breathing normally. What does the guide say?|普段[ふだん]どおりの 呼吸[こきゅう]か どうか 分[わ]かりません。手引[てび]きには どう 書[か]いて ありますか。
-迷う場合も、直ちに: even if you can't tell, straight away.|「迷[まよ]う 場合[ばあい]も、直[ただ]ちに」と あります。分[わ]からなくても すぐに 始[はじ]める、と いう ことです。
+迷う場合も、直ちに: even if you can't tell, right away.|「迷[まよ]う 場合[ばあい]も、直[ただ]ちに」と あります。分[わ]からなくても すぐに 始[はじ]める、と いう ことです。
 Start chest compressions|胸骨圧迫[きょうこつあっぱく]を 始[はじ]める
 Keep watching for another minute|もう 一分[いっぷん] 様子[ようす]を 見[み]る
 Wait for the ambulance crew|救急隊[きゅうきゅうたい]を 待[ま]つ

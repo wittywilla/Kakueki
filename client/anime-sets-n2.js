@@ -22,7 +22,7 @@ add('n2recordbig', p('M-84-60h168v118l-12-7l-12 7l-12-7l-12 7l-12-7l-12 7l-12-7l
 
 // ---------- The blue button ----------
 const button = (x, y, k, thread = '') => `<g transform="translate(${x} ${y}) scale(${k})">` + o(0, 0, 13, 13, BLUE, 2.2) + o(0, 0, 9, 9, '#5FA9DA', 1.2) + [[-3, -3], [3, -3], [-3, 3], [3, 3]].map(([a, c]) => o(a, c, 1.5, 1.5, INK, 0)).join('') + thread + '</g>';
-add('n2button', L('M-9-8Q-34-34-52-20', 1.6, '#8C7358') + `<g transform="rotate(-8 -64 -14)">${b(-88, -28, 48, 30, CREAM, 2, 1.8) + o(-46, -20, 2, 2, INK, 0) + say(-68, -15, 5.2, '青。穴は四つ。') + say(-67, -5, 5.6, '上から二番目')}</g>` + button(0, 0, 1.25, L('M-3-3l6 6M3-3l-6 6M3 3q10 4 8 13', 1.1, '#F4F1EA')), [52, 30]);
+add('n2button', L('M-9-8Q-34-34-52-20', 1.6, '#8C7358') + `<g transform="rotate(-8 -64 -14)">${b(-88, -28, 48, 30, CREAM, 2, 1.8) + o(-46, -20, 2, 2, INK, 0) + say(-67, -15, 4.9, '青。穴は四つ。') + say(-67, -5, 5.6, '上から二番目')}</g>` + button(0, 0, 1.25, L('M-3-3l6 6M3-3l-6 6M3 3q10 4 8 13', 1.1, '#F4F1EA')), [52, 30]);
 const jacket = gap => p('M-15-34l-12 8l-6 44h12l3-24v38h36v-38l3 24h12l-6-44l-12-8l-15 12z', NAVY, 2.4) + p('M-15-34l15 30l15-30l-6-2h-18z', W, 1.8) + p('M-15-34l15 30l-7 1l-12-20zM15-34L0-4l7 1l12-20z', '#42588F', 1.6) + L('M0-4V32', 1.6) + [3, 12, 21].map((y, i) => (i === 1 && gap ? L(`M4 ${y}l3-3M4 ${y - 3}l4 4`, 1.1, '#DCE3F2') : button(5, y, .26))).join('') + L('M-14 16h9M12 24h5', 1.4);
 add('n2jacket', jacket(1), [34, 36], [0, -31, 74, 0]); add('n2jacketok', jacket(0), [34, 36], [0, -31, 74, 0]);
 // A drawer with a small box for each small thing.

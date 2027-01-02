@@ -514,7 +514,7 @@ C|C
 心許ない|worryingly little
 求めて|looking for; asking for (from 求める)
 求めた|asked for (from 求める)
-ガチャ|capsule toys
+ガチャ|capsule toys (an everyday nickname)
 カプセル|capsule
 ロッカー|locker
 コインロッカー|coin locker
@@ -581,7 +581,7 @@ C|C
 遠く|far away
 所在|where something is or lies
 背景|background
-携帯|mobile phone
+携帯|cell phone
 スマートフォン|smartphone
 通報|calling the police or the fire service
 現在地|where you are now

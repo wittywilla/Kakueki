@@ -33,9 +33,9 @@ page('3done', '市場', 'fish', THIRD);
 add('n5page3oil', SET_PROPS.n5page3done + `<g fill="#D9A441" opacity=".42"><path d="M48 14q6-12 20-8q14 6 9 20q-4 12-18 10q-16-2-11-22z"/><circle cx="40" cy="30" r="4"/><circle cx="73" cy="-10" r="3"/></g>`, [90, 60]);
 // The last page, as it fills up. Somebody far away writes big and crooked; Haru writes small and round.
 const fresh = (x, y, s, size = 9) => [...s].map((c, i) => { const d = (i - (s.length - 1) / 2) * size, [dy, turn] = bow(d, true); return say(0, 0, size, c, '#101014', `transform="translate(${(x + d).toFixed(1)} ${(y + dy + [0, 1.2, -.9, .8, -.5][i % 5]).toFixed(1)}) rotate(${([-5, 4, -2, 6, -4][i % 5] + turn).toFixed(1)})"`); }).join(''), haru = (x, y, s, size = 8.5) => onPage(x, y, size, s, '#C4506A');
-const last = (n, left, right = '') => add('n5last' + n, spread(left, onPage(42, -37, 8.5, '終点', BROWN) + `<circle cx="42" cy="2" r="27" fill="none" stroke="#C9AE82" stroke-width="1.600" stroke-dasharray="4 4"/>` + fresh(42, 3, '待っています', 7.8) + right), [90, 60]);
+const last = (n, left, right = '') => add('n5last' + n, spread(left, onPage(42, -37, 8.5, '終点', BROWN) + `<circle cx="42" cy="2" r="27" fill="none" stroke="#C9AE82" stroke-width="1.600" stroke-dasharray="4 4"/>` + fresh(42, -5, '待っています', 7.6) + right), [90, 60]);
 // The second line always stays where it first appeared, under the first. The left page is for notes, so that's where Haru answers.
-const asking = fresh(42, 14, 'コロッケは、', 7.4) + fresh(42, 23.5, 'おいしかった', 7.4) + fresh(42, 33, 'ですか。', 7.4);
+const asking = fresh(42, 5, 'コロッケは、', 7.2) + fresh(42, 14.6, 'おいしかった', 7.2) + fresh(42, 24, 'ですか。', 7.2);
 last(3, '', asking); add('n5lastasked', SET_PROPS.lastpage + asking, [90, 60]);
 last(4, haru(-43, 2, 'はい。', 11) + haru(-43, 20, 'だれですか。', 11), asking);
 

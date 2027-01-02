@@ -85,7 +85,7 @@ export function coinAt(n, x, y, k = 1) {
   if (n >= 1000) { const q = { 1000: '#9DB8CF', 2000: '#A9C29A', 5000: '#C3A3C9', 10000: '#CDB58A' }[n]; return `<g transform="translate(${x} ${y}) scale(${k})">${r(-27, -13, 54, 26, '#F7F4EA', 2, `stroke="${DARK}" stroke-width="1"`) + r(-24, -10, 48, 20, q, 1, 'opacity=".55"') + c(16, 0, 6, '#F7F4EA') + p('M11 2q5-8 10 0z', q) + t(-7.5, 3.4, n, DARK, n > 9999 ? 8.2 : 9.5)}</g>`; }
   const [q, d] = COIN[n], a = d / 2;
   return `<g transform="translate(${x} ${y}) scale(${k})">${c(0, 0, a, q, `stroke="${DARK}" stroke-width=".9"`) + (n === 500 ? c(0, 0, a * .72, '#CFD6DA', 'stroke="#8C7A3C" stroke-width=".6"') : c(0, 0, a * .82, 'none', 'stroke="#00000030" stroke-width=".8"'))
-    + (n === 5 || n === 50 ? c(0, 0, 2.6, '#F7F4EA', `stroke="${DARK}" stroke-width=".8"`) + t(0, a * .82 - 1.3, n === 5 ? '五' : 50, DARK, 4.9) : t(0, n > 99 ? 2.7 : 4, n, DARK, n > 99 ? 7.5 : 11))}</g>`;
+    + (n === 5 || n === 50 ? c(0, 0, 2.6, '#F7F4EA', `stroke="${DARK}" stroke-width=".8"`) + t(0, a * .82 - 1.3, n === 5 ? '五' : 50, DARK, 4.9) : t(0, n > 99 ? 2.5 : 4, n, DARK, n === 500 ? 7 : n > 99 ? 6.6 : 11))}</g>`;
 }
 export const coinPic = (n, size = 44) => { const note = n >= 1000; return `<svg viewBox="${note ? '-29 -15 58 30' : '-15 -15 30 30'}" width="${note ? size * 1.5 : size}" height="${note ? size * .78 : size}" aria-hidden="true">${coinAt(n, 0, 0)}</svg>`; };
 

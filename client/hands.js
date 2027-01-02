@@ -30,12 +30,12 @@ export const TELLS = {
   in3: ['A hand with the palm facing you. The thumb, index and middle fingers are folded in. The ring and little fingers are up.', '手[て]のひらが こちらを 向[む]いている 。 薬指[くすりゆび]と 小指[こゆび]だけが 立[た]っている 。'], in4: ['A hand with the palm facing you. Only the little finger is up.', '手[て]のひらが こちらを 向[む]いている 。 小指[こゆび]だけが 立[た]っている 。'], in5: ['A hand with the palm facing you. All five fingers are folded into a fist.', '手[て]のひらが こちらを 向[む]いている 。 五本[ごほん]の 指[ゆび]を 全部[ぜんぶ] 曲[ま]げて 、 手[て]を 握[にぎ]っている 。'],
   // The same counting hand from the other side, where the folded fingers hide the thumb.
   'in1 front': ['The back of a hand. Four fingers are up and the thumb is folded in behind.', '手[て]の 甲[こう]。 四本[よんほん]の 指[ゆび]が 立[た]っている 。 親指[おやゆび]は 向[む]こうで 曲[ま]げている 。'], 'in2 front': ['The back of a hand. Three fingers are up. The index finger is folded down, and the thumb is out of sight behind.', '手[て]の 甲[こう]。 三本[さんぼん]の 指[ゆび]が 立[た]っている 。 人差[ひとさ]し指[ゆび]は 曲[ま]げている 。 親指[おやゆび]は 向[む]こうに あって 見[み]えない 。'], 'in3 front': ['The back of a hand. The ring and little fingers are up. The others are folded, with the thumb out of sight behind.', '手[て]の 甲[こう]。 薬指[くすりゆび]と 小指[こゆび]が 立[た]っている 。 ほかの 指[ゆび]は 曲[ま]げている 。 親指[おやゆび]は 向[む]こうに あって 見[み]えない 。'], 'in4 front': ['The back of a hand. Only the little finger is up. The thumb is out of sight behind.', '手[て]の 甲[こう]。 小指[こゆび]だけが 立[た]っている 。 親指[おやゆび]は 向[む]こうに あって 見[み]えない 。'], 'in5 front': ['The back of a hand. All the fingers are folded into a fist.', '手[て]の 甲[こう]。 指[ゆび]を 全部[ぜんぶ] 曲[ま]げて 、 手[て]を 握[にぎ]っている 。'],
-  'beckon side': ['An arm held out with the palm down. The fingers sweep down and back towards the person, again and again.', '手[て]のひらを 下[した]に 向[む]けて 、 指[ゆび]を 自分[じぶん]の ほうへ 何度[なんど]も 動[うご]かす 。'],
-  'come side': ['A hand held out with the palm up. The fingers curl back towards the person.', '手[て]のひらを 上[うえ]に 向[む]けて 、 指[ゆび]を 自分[じぶん]の ほうへ 曲[ま]げる 。'],
+  'beckon side': ['An arm held out with the palm down. The fingers sweep down and back toward the person, again and again.', '手[て]のひらを 下[した]に 向[む]けて 、 指[ゆび]を 自分[じぶん]の ほうへ 何度[なんど]も 動[うご]かす 。'],
+  'come side': ['A hand held out with the palm up. The fingers curl back toward the person.', '手[て]のひらを 上[うえ]に 向[む]けて 、 指[ゆび]を 自分[じぶん]の ほうへ 曲[ま]げる 。'],
   'self side': ['Someone pointing at the tip of their own nose, seen from the side.', '横[よこ]から 見[み]た 顔[かお]。 人差[ひとさ]し指[ゆび]で 自分[じぶん]の 鼻[はな]の 先[さき]を 指[さ]している 。'],
-  'no front': ['A hand held upright with its edge towards you, waving quickly from side to side.', '手[て]を 縦[たて]に して 、 顔[かお]の 前[まえ]で 左右[さゆう]に 振[ふ]る 。'],
+  'no front': ['A hand held upright with its edge toward you, waving quickly from side to side.', '手[て]を 縦[たて]に して 、 顔[かお]の 前[まえ]で 左右[さゆう]に 振[ふ]る 。'],
   'cut side': ['A flat hand held out with the thumb side up, moving down and up in small chops.', '手[て]を 縦[たて]に して 前[まえ]に 出[だ]し 、 上下[じょうげ]に 小[ちい]さく 動[うご]かす 。'],
-  'pray front': ['Two hands with the palms together and the fingers pointing up.', '両手[りょうて]の ひらを 合[あ]わせて 、 指[ゆび]を 上[うえ]に 向[む]けている 。'], 'sorry front': ['One hand held upright with its edge towards you.', '片手[かたて]を 縦[たて]に して 、 顔[かお]の 前[まえ]に 立[た]てている 。'],
+  'pray front': ['Two hands with the palms together and the fingers pointing up.', '両手[りょうて]の ひらを 合[あ]わせて 、 指[ゆび]を 上[うえ]に 向[む]けている 。'], 'sorry front': ['One hand held upright with its edge toward you.', '片手[かたて]を 縦[たて]に して 、 顔[かお]の 前[まえ]に 立[た]てている 。'],
   'quiet side': ['An index finger held straight up against a pair of lips.', '人差[ひとさ]し指[ゆび]を 立[た]てて 、 口[くち]に 当[あ]てている 。'],
   'drink side': ['A hand curled as if holding a small cup, tipping back.', '小[ちい]さな 杯[さかずき]を 持[も]つ 形[かたち]の 手[て]を 、 口[くち]の ほうへ 傾[かたむ]ける 。'],
   'cross front': ['Two index fingers crossed to make an X.', '両手[りょうて]の 人差[ひとさ]し指[ゆび]を 交差[こうさ]させて 、 ばつの 形[かたち]を 作[つく]っている 。'],
@@ -53,7 +53,7 @@ const FACES = {
 // A thin light edge round every hand, like Mike's, so dark skin and dark lines stay clear of a dark background. On light pages it can't be seen.
 export const RIM = '#FFF8EC';
 const P = (d, more) => (d ? `<path d="${d}" ${more}/>` : '');
-// One picture as SVG text. tone and tone2 are numbers from TONES (two people need two tones), sleeve picks a colour, and things are what's held.
+// One picture as SVG text. tone and tone2 are numbers from TONES (two people need two tones), sleeve picks a color, and things are what's held.
 export function hand(k, { step = 0, tone = 1, tone2 = tone, sleeve = 0, sleeve2 = k.startsWith('promise') ? sleeve + 1 : sleeve, held = '#FFFDF7', label = '', flip = false } = {}) {
   const s = SHAPES[k], a = s.steps[step], face = FACES[k], [x, y, w, t] = (face || s).box, A = TONES[tone % 5], B = TONES[tone2 % 5], two = tone2 !== tone, ink = Math.max(tone % 5, tone2 % 5) > 2 ? DEEP : INK;
   const head = face ? P(face.edge, `stroke="${RIM}" stroke-width="11"`) + P(face.skin, `fill="${A[0]}"`) + P(face.lips, `stroke="${RIM}" stroke-width="10"`) + P(face.lips, `fill="#C9655F" stroke="${ink}" stroke-width="4"`) + P(face.mouth, `stroke="${ink}" stroke-width="3.2"`) + P(face.line, `stroke="${ink}" stroke-width="3.2"`) + P(face.edge, `stroke="${ink}" stroke-width="4.6"`) : '';
@@ -63,6 +63,8 @@ export function hand(k, { step = 0, tone = 1, tone2 = tone, sleeve = 0, sleeve2 
 }
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // A movement. Its steps are always there side by side, numbered, so it makes sense without moving. Playing it is up to the person, and it stops by itself.
+// Somebody's hands keep their skin tone for as long as the app is open, and both of them have the same one. Only two people hooking fingers have two.
+export const secondTone = (key, tone) => (key === 'promise front' ? (tone + 2) % 5 : tone);
 export function handMove(k, { ja = false, tone = toneFor(), play = ['Play the movement', '動[うご]きを 見[み]る'], words = x => x, ...o } = {}) {
   const n = stepsOf(k), pic = (step, cls) => { const d = h('div' + cls, { 'aria-hidden': 'true' }); d.innerHTML = hand(k, { ...o, step, tone }); return d; }, root = h('figure.handmove', { role: 'group' });
   if (n === 1) { root.append(pic(0, '.handbig')); } else {
