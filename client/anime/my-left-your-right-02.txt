@@ -1,0 +1,238 @@
+# a-n5-mly-2 | N5 | 赤[あか]い ドア | The Red Door
+@ kind anime
+@ series my-left-your-right 2
+@ subtitles on
+@ about The mail carrier remembers a red door. Yui and Ren find a blue one, a yellow one and a green one, all on the same house.
+@ stamp soft double #D8434E #3F78B5 | 赤いドア | THE RED DOOR | paint 50 50 130
+@ person yui hair=sideponytail,brown skin=3 looks=feminine age=child top=overalls,green,white legs=pants,green shoes=yellow
+@ cast ゆい yui M Yui
+@ cast れん kai Y Ren
+@ cast はやと hayato H Hayato
+@ cast さつき satsuki n Satsuki
+@ cast コフィさん kofi R Kofi
+@ word えっ | huh?
+@ word あっ | oh!
+@ word うち | a house; home
+@ word さっき | a little while ago
+@ word 塗[ぬ]る | to paint
+@ word お客[きゃく]さん | a visitor; a customer
+@ word たぶん | probably; maybe
+@ word 真[ま]ん中[なか] | the middle
+@ word ピンク | pink
+@ word うーん | hmm
+@ word コフィさん | Kofi
+@ word きらい | disliked
+% 赤[あか] です ！ | It's Red!
+[xn5btwo wide] The quiet street in the morning. Yui has the letter. The mail carrier runs past them, stops, and turns around.
+* noise birds
+yui 60 happy hold=xn5bletter,l,70
+kai 116 happy
+hayato 250 shock wear=work hat=cap from=right by=run in=1.6
+はやと> 赤[あか]い ドア です ！ | It's a red door!
+* react yui surprised
+yui plain
+れん> えっ ？ | Huh?
+hayato happy
+はやと> 手紙[てがみ] の うち は 、 赤[あか]い ドア です ！ … たぶん ！ | The house for that letter has a red door! ...I think!
+* wait .4
+hayato offR by=run in=1.4
+* wait .8
+kai proud
+れん> 赤[あか]い ドア 。 簡単[かんたん] です ！ | A red door. Easy!
+* titles
+% 何色[なにいろ] です か | What Color Is It?
+[xn5brow wide] Three houses, and three brown doors. Yui and Ren walk past them from left to right.
+* noise birds
+yui 36 plain
+kai -16 plain
+yui 290 by=walk in=5 wait=no
+kai 236 by=walk in=5 wait=no
+れん> 茶色[ちゃいろ] 。 | Brown.
+* wait .5
+れん> 茶色[ちゃいろ] 。 | Brown.
+* wait .5
+れん> … 茶色[ちゃいろ] 。 | ...Brown.
+* wait 1
+[xn5bdoorblue wide] The next house. Its door is bright blue.
+* noise birds
+yui 50 happy
+kai 106 happy
+* sound sparkle
+* wait .8
+れん> あっ ！ | Oh!
+* wait .6
+kai puzzled
+yui puzzled
+ゆい> … 青[あお] です 。 | ...It's blue.
+れん> 赤[あか]く=赤い ない です 。 | It isn't red.
+* wait .6
+yui offL by=walk in=2 wait=no
+kai offL by=walk in=2.6
+* wait .4
+[xn5bdooryellow wide] Yui and Ren come back the other way. It's the same house, but now the door is yellow.
+* noise birds
+yui -40 plain
+kai -96 plain
+yui 106 by=walk in=2.4 wait=no
+kai 50 by=walk in=2.4
+* wait .8
+kai shock
+* sound record-scratch
+* wait 1
+れん> … 黄色[きいろ] です ！ | ...It's yellow!
+yui puzzled
+ゆい> ここ は 、 さっき の うち です か 。 | Is this the same house as before?
+* wait .6
+?> れん | この ドア 、 さっき は 、 何色[なにいろ] でした=です か 。 | What color was this door a little while ago? | ゆい
+- right | さっき は 、 青[あお] でした=です 。 | It was blue a little while ago.
+- near | さっき は 、 青[あお] です 。 | It's blue a little while ago. | さっき 、 青[あお] 「 です 」 ？ 今[いま] は 、 黄色[きいろ] です よ 。 | It *is* blue? It's yellow now, you know.
+- wrong | さっき は 、 赤[あか] でした=です 。 | It was red a little while ago. | 赤[あか] でした=です か ！ じゃあ 、 この うち です ！ | It was red? Then it's this house!
+[xn5bdooryellow mid missed=1] Ren stares at the yellow door. Yui closes her eyes, opens them, and looks again.
+kai 92 dizzy g=256
+yui 236 puzzled g=256
+れん> 青[あお] … 黄色[きいろ] … 赤[あか] … ？ | Blue... yellow... red...?
+* wait .8
+[xn5bdoorgreen wide] Now the door is green. A woman with purple hair is beside it, with a paintbrush in her hand and a can of paint at her feet.
+* noise birds
+yui 50 shock
+kai 106 shock
+satsuki 290 happy hold,down hold=xn5bbrushgreen,l,80
++ xn5bpaintgreen 246 182 100
+さつき> 緑[みどり] も 、 いい です ね 。 | Green's nice, too.
+* wait .8
+kai shock
+れん> 緑[みどり] です ！ | It's green!
+* react satsuki surprised
+satsuki shock
+* wait .6
+% お客[きゃく]さん | A Visitor
+[xn5bdoorgreen mid] The woman with purple hair looks at the two children as if it were her birthday.
+* noise birds
+yui 92 plain g=256
+satsuki 246 love
+さつき> お客[きゃく]さん です ！ | Visitors!
+yui happy
+ゆい> こんにちは 。 どうして 、 ドア を 、 塗[ぬ]ります=塗る か 。 | Hello. Why do you paint your door?
+* wait 1
+satsuki plain
+さつき> … わたし が 、 ドア を 塗[ぬ]ります=塗る 。 | ...I paint my door.
+さつき> 人[ひと] が 、 来[き]ます=来る 。 「 何色[なにいろ] です か 」 と 聞[き]きます=聞く 。 | Somebody comes. They ask, "What color is that?"
+satsuki happy
+さつき> それ から 、 少[すこ]し 、 話[はな]します=話す 。 | And then we talk a little.
+* wait 1
+satsuki sad
+さつき> 塗[ぬ]りません=塗る 。 … だれ も 、 来[き]ません=来る 。 | I don't paint. ...Nobody comes.
+* mark alone
+yui sad
+* wait 1.6
+[xn5bdoorgreen wide] Nobody says anything. A drop of green paint falls.
+* noise none
+yui 50 sad
+kai 106 sad
+satsuki 290 sad hold,down hold=xn5bbrushgreen,l,80
++ xn5bpaintgreen 246 182 100
+* sound water-drops
+* wait 1.6
+satsuki happy
+さつき> 今日[きょう] は 、 ありがとう 。 | Thank you for today.
+satsuki plain
+* wait .6
+?> さつき | … また 、 来[き]ます=来る か 。 | ...Will you come again? | ゆい
+- right | はい 。 明日[あした] も 、 来[き]ます=来る ！ | Yes. We'll come tomorrow, too!
+- near | はい 。 昨日[きのう] も 、 来[き]ました=来る ！ | Yes. We came yesterday, too! | 昨日[きのう] ？ 昨日[きのう] は 、 だれ も 、 来[き]ませんでした=来る よ 。 | Yesterday? Nobody came yesterday.
+- wrong | いいえ 、 来[き]ません=来る 。 | No, we won't. | … そう です か 。 じゃあ 、 もっと 塗[ぬ]ります=塗る ね 。 | ...I see. Then I'll paint some more.
+&= good | 明日[あした] も | Tomorrow, Too | 明日も来ます is "I'll come tomorrow, too". For somebody who paints a door to get one question a day, that's a big present.
+^ 明日[あした] も 、 だれか が 来[き]ます 。 うれしい です ね 。
+[xn5bdoorgreen mid] Satsuki's eyes fill up. Then she laughs.
+* noise birds
+yui 92 happy g=256
+satsuki 246 cry
+* wait 1.2
+satsuki laugh
+さつき> 明日[あした] も ！ 明日[あした] も です ね ！ | Tomorrow, too! You said tomorrow, too!
+yui laugh
+* wait 1
+&= oops | もっと 、 もっと ！ | More, and More! | The answer to また、来ますか is はい、明日も来ます. 昨日 is yesterday, and 来ません is "won't come".
+^ 「 来[き]ません 」 と 聞[き]く と 、 さつき さん は 、 もっと 塗[ぬ]ります 。
+[xn5bdooryellow wide] Satsuki is painting so fast that the door's yellow again already. She doesn't look at the children.
+* noise birds
+yui 50 sweat
+kai 106 sweat
+satsuki 290 dizzy up,down hold=xn5bbrushyellow,l,80
++ xn5bpaintyellow 246 182 100
+* sound whoosh
+さつき> 黄色[きいろ] ！ 青[あお] ！ 緑[みどり] ！ 赤[あか] ！ | Yellow! Blue! Green! Red!
+* sound whoosh
+* wait .6
+ゆい> さつき さん ！ 来[き]ます=来る ！ 明日[あした] も 、 来[き]ます=来る ！ | Satsuki! We'll come! We'll come tomorrow, too!
+satsuki shock
+* sound record-scratch
+* wait 1.2
+&= always
+% 手[て] | Hands
+[xn5bdoorred wide] The door is red now. All three of them stand in front of it, looking pleased.
+* noise birds
+yui 50 happy
+kai 106 happy
+satsuki 290 happy
+さつき> 赤[あか] に しました=する 。 わたし は 、 赤[あか] が 、 いちばん 好[す]き です 。 | I've gone with red. It's my favorite.
+* wait .6
+yui plain
+ゆい> さつき さん 。 手[て] も 、 いい です か 。 | Satsuki, can we use our hands, too?
+* wait 1
+[xn5bdoorhands wide] Three handprints on the red door: a yellow one, a blue one and a green one.
+* noise birds
+* sound pop
+* wait .4
+* sound pop
+* wait .4
+* sound pop
+yui 50 laugh up,down
+kai 106 laugh down,up
+satsuki 290 laugh
+さつき> もう 、 塗[ぬ]りません=塗る 。 この ドア が 、 いい です 。 | I won't paint it anymore. I like this door.
+* wait 1
+[xn5bdoorhands mid] Yui holds out the letter. Satsuki shakes her head.
+* noise birds
+yui 92 happy hold,down g=256 hold=xn5bletter,l,80
+satsuki 246 plain
+ゆい> じゃあ 、 これ は 、 さつき さん の 手紙[てがみ] です ね ！ | So this must be your letter!
+satsuki puzzled
+さつき> うーん 。 わたし の うち は 、 右[みぎ] じゃ ない です 。 | Hmm. My house isn't on the right.
+さつき> 左[ひだり] でも ない です 。 … 真[ま]ん中[なか] です 。 | It isn't on the left, either. ...It's in the middle.
+* mark middle
+* wait .8
+yui dizzy
+* sound boing
+* wait 1
+[xn5bdoorhands wide time=evening] Evening. The street is empty. A girl in a very big straw hat stands in front of the red door.
+* noise crickets
+momo 130 plain hat=sun back=1
+* wait 1.4
+momo 196 by=walk in=1.4
+* wait .8
+* sound pop
+* wait .8
+momo offL by=run in=2
+* wait .6
+[xn5bdoorhands close time=evening] The red door. There were three handprints. Now there's a fourth one, a small pink one.
+* noise crickets
++ xn5bpinkprint 269 164 34
+* mark pink
+* sound sparkle
+* wait 2
+&= next | まっすぐ 行[い]って=行く ください | Straight On, Please
+[xn5brow wide] A man with a map is standing in front of three houses that look the same.
+kofi 170 dizzy hold,hold hold=xn5bmapdown,both,50
+コフィさん> すみません 。 ここ は 、 どこ です か 。 | Excuse me. Where am I? | off
+? さつき さん は 、 どうして 毎日[まいにち] ドア を 塗[ぬ]りました=塗る か 。 | 人[ひと] と 話[はな]したい=話す から 。 | 赤[あか] が きらい だ=です から 。 | 手紙[てがみ] が ほしい から 。
+= alone | When she painted, people stopped and asked about the color. When she didn't, nobody came. | Why did Satsuki paint her door every day?
+^ 人[ひと] が 来[き]て 、 「 何色[なにいろ] です か 」 と 聞[き]きます 。 それ が うれしかった です 。
+? さつき さん の うち は 、 どこ です か 。 | 真[ま]ん中[なか] | 右[みぎ] | 左[ひだり]
+= middle | 右じゃないです。左でもないです。真ん中です: her house is in the middle, so the letter can't be hers. | Where's Satsuki's house?
+^ 右[みぎ] でも 左[ひだり] でも ない です 。 真[ま]ん中[なか] です 。
+? ピンク の 手[て] は 、 だれ の 手[て] です か 。 | 大[おお]きい 帽子[ぼうし] の 女[おんな] の 子[こ] | ゆい さん | はやと さん
+= pink | The girl in the big hat added hers when nobody was there. She's been following the letter. | Whose is the pink handprint?
+^ 夜[よる] 、 女[おんな] の 子[こ] が 一人[ひとり] で 来[き]ました 。
+~ Colors: 赤、青、黄色、緑、茶色、ピンク. Before a thing, some of them take い: 赤いドア, 青いドア, 黄色いドア, 茶色いドア. But it's 緑のドア and ピンクのドア.
+^ 「 赤[あか] です 」 、 「 赤[あか]い ドア です 」 、 二[ふた]つ とも 正[ただ]しい です 。

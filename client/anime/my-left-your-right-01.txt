@@ -1,0 +1,232 @@
+# a-n5-mly-1 | N5 | だれ の 右[みぎ] です か | Whose Right?
+@ kind anime
+@ series my-left-your-right 1
+@ subtitles on
+@ about The rain has washed the name off a letter. It just says "to the house on the right". Yui and Ren both know exactly which one that is.
+@ stamp soft double #3C8C5A #C9652A | 右 左 | WHOSE RIGHT? | envelope 50 50 130
+@ person yui hair=sideponytail,brown skin=3 looks=feminine age=child top=overalls,green,white legs=pants,green shoes=yellow
+@ cast ゆい yui M Yui
+@ cast れん kai Y Ren
+@ cast はやと hayato H Hayato
+@ cast サムエルさん samuel J Mr. Samuel
+@ word サムエルさん | Mr. Samuel
+@ word えっ | huh?
+@ word あっ | oh!
+@ word こっち | this way; this one
+@ word うち | a house; home
+@ word 消[き]えました | disappeared; washed off
+@ word よかった | oh good; hooray
+@ word 三年[さんねん] | three years
+% 手紙[てがみ] が 一[ひと]つ | One Letter
+[xn5btwo wide] A quiet street with the same house on the left and on the right. A mail carrier runs up to two children with a wet letter in his hand.
+* noise birds
+kai 120 happy
+yui 176 happy
+hayato 268 sweat hold=xn5bletter,l,80 wear=work hat=cap from=right by=run in=1.6
+はやと> すみません ！ | Excuse me!
+yui plain
+ゆい> はい 。 | Yes?
+はやと> この 手紙[てがみ] 、 雨[あめ] で 、 名前[なまえ] が 、 消[き]えました=消える 。 | The rain washed the name off this letter.
+* wait .6
+kai shock
+れん> えっ ！ | Oh no!
+はやと> お願[ねが]い です 。 手伝[てつだ]って=手伝う ください ！ | Please, can you help me?
+* sound paper
+* wait .5
+[tone close] The letter. The name has run into a blue smudge. Only a few words are left: to the house on the right.
+* noise none
++ xn5bletterfront 170 100 190
+* wait 1.8
+ゆい> 「 右[みぎ] の うち へ 」 。 | "To the house on the right." | off
+[xn5btwo wide] The mail carrier is already running away down the street, waving. Yui and Ren stand very straight.
+* noise birds
+kai 116 proud
+yui 196 proud hold=xn5bletter,r,70
+ゆい> 右[みぎ] の うち ！ | The house on the right!
+れん> 簡単[かんたん] です ！ | Easy!
+* wait .6
+* titles
+% 右[みぎ] は どっち ？ | Which Way Is Right?
+[xn5btwo wide] Yui faces us. Ren faces Yui, with his back to us. They both point at the same moment, in opposite directions.
+* noise birds
+kai 212 happy back=1
+yui 128 happy
+* wait .6
+yui out,down
+kai down,out
++ xn5bmigil 84 56 100
++ xn5bmigir 256 56 100
+* sound pop
+ゆい> こっち ！ | This way!
+れん> こっち ！ | This way!
+* wait 1.4
+yui puzzled
+ゆい> … れん くん 。 それ は 、 左[ひだり] です よ 。 | ...Ren, that's left.
+れん> いいえ 。 右[みぎ] です ！ | No. It's right!
+* wait .6
+?> れん | ゆい さん 。 右[みぎ] は 、 どっち です か 。 | Yui, which way is right? | ゆい
+- right | こっち です 。 わたし の 右[みぎ] です 。 | This way. It's my right.
+- near | こっち です 。 わたし の 左[ひだり] です 。 | This way. It's my left. | 左[ひだり] ？ 手紙[てがみ] は 、 「 右[みぎ] 」 です よ 。 | Left? The letter says "right", you know.
+- wrong | ごめん なさい 。 そっち です 。 | Sorry. It's that way. | そう です ！ こっち です ！ | That's right! This way!
+[xn5btwo wide missed=1] Now they've both changed their minds. They point in opposite directions again, the other way around.
+kai 232 happy out,down back=1
+yui 108 happy down,out
+* sound pop
+ゆい> じゃあ 、 そっち ！ | That way, then!
+れん> じゃあ 、 そっち ！ | That way, then!
+* wait 1
+yui shock
+* wait .6
+[xn5btwo wide] They turn around together. Now Ren faces us, and Yui has her back to us. They point again. It's still opposite.
+* noise birds
+kai 136 puzzled out,down
+yui 204 plain down,out back=1
++ xn5bmigil 84 56 100
++ xn5bmigir 256 56 100
+* sound pop
+れん> … こっち 。 | ...This way.
+ゆい> … こっち 。 | ...This way.
+* wait 1.2
+* sound boing
+kai dizzy
+れん> 右[みぎ] は 、 二[ふた]つ あります=ある か ！ | Are there two rights?!
+* wait .8
+[xn5btwo mid] Yui thinks. She walks over and stands right next to Ren, facing the same way.
+* noise birds
+kai 92 puzzled g=256
+yui 250 puzzled chin,down g=256
+* wait 1
+yui 196 plain
+ゆい> れん くん の 右[みぎ] は ？ | Ren, where's your right?
+kai plain out,down
+れん> こっち 。 | This way.
+yui out,down
+ゆい> わたし の 右[みぎ] も … こっち ！ | And my right is... this way, too!
+* mark same
+* react yui surprised
+kai shock
+れん> あっ ！ 同[おな]じ です ！ | Oh! They're the same!
+* wait .8
+kai happy
+yui happy
+ゆい> じゃあ 、 右[みぎ] の うち へ 、 行[い]きましょう=行く ！ | Then let's go to the house on the right!
+% 三年[さんねん] 、 待[ま]ちました=待つ | I've Waited Three Years
+[xn5bdoorplain wide] They knock at a wooden door. It opens at once. An old man with a white beard looks out.
+* noise birds
+yui 50 happy hold=xn5bletter,l,70
+kai 106 happy
+* sound knock
+* wait .8
+* sound door-open
+samuel 292 plain
+サムエルさん> はい ？ | Yes?
+ゆい> こんにちは 。 手紙[てがみ] です 。 | Hello. We have a letter.
+samuel shock
+* wait 1
+サムエルさん> … 手紙[てがみ] ！ | ...A letter!
+[xn5bdoorplain mid] The old man's hands are shaking. His eyes are wet.
+* noise none
+yui 92 plain g=256
+samuel 250 cry
+サムエルさん> 三年[さんねん] 、 待[ま]ちました=待つ 。 | I've waited three years.
+yui shock
+サムエルさん> 毎日[まいにち] 、 ここ で 、 待[ま]ちました=待つ 。 | Every day, I waited here.
+* mark waited
+* wait 1
+samuel love
+?> サムエルさん | それ は 、 わたし の 手紙[てがみ] です か 。 | Is that my letter? | ゆい
+- right | わかりません=わかる 。 「 右[みぎ] の うち へ 」 です 。 | I don't know. It says "to the house on the right".
+- near | わかりました=わかる 。 「 右[みぎ] の うち へ 」 です 。 | I understand. It says "to the house on the right". | わかりました ？ わたし の です か 、 わたし の じゃ ない です か ？ | You understand? So is it mine, or isn't it?
+- wrong | はい 、 そう です ！ | Yes, it is! | よかった ！ | Hooray!
+&= good | 右[みぎ] の うち じゃ ない です | Not the House on the Right | わかりません is "I don't know". It can be hard to say, and it was the kindest thing to say here.
+^ 「 わかりません 」 は 、 いい 言葉[ことば] です 。 うそ じゃ ない です から 。
+[xn5bdoorplain mid] The old man looks at the letter for a long time. Then he turns around and looks out at the street, the way he always does.
+* noise birds
+yui 92 sad g=256
+samuel 250 plain
+* wait 1.6
+サムエルさん> わたし は 、 いつも 、 ここ から 、 外[そと] を 見[み]ます=見る 。 | I always look out from here.
+サムエルさん> ここ は 、 左[ひだり] の うち です 。 | From here, mine's the house on the left.
+yui shock
+サムエルさん> わたし の 手紙[てがみ] じゃ ありません=ある 。 | It isn't my letter.
+&= oops | よかった ！ | Hooray! | はい、そうです is "yes, it is". Yui didn't want to make him sad. But he read the front for himself.
+^ ゆい さん は 、 やさしい です 。 でも 、 「 わかりません 」 は 、 もっと やさしい です 。
+[xn5bdoorplain wide] The old man dances right out of the door with the letter over his head.
+* noise birds
+yui 50 sweat
+kai 100 sweat
+samuel 292 laugh up,up hold=xn5bletter,l,80
+* react samuel happy
+サムエルさん> 手紙[てがみ] ！ 手紙[てがみ] ！ 右[みぎ] の … 。 | A letter! A letter! To the... right...
+samuel plain
+* wait 1.4
+* sound sad-sting
+samuel sad hold=none
+サムエルさん> … わたし の うち は 、 左[ひだり] です 。 | ...My house is on the left.
+yui cry
+ゆい> ごめん なさい … 。 | I'm sorry...
+&= always
+% もう 一[ひと]つ の 手紙[てがみ] | One More Letter
+[xn5btwo wide time=evening] Evening. Yui and Ren sit down by the road. They aren't talking.
+* noise crickets
+yui 224 sad pose=crouch
+kai 112 sad pose=crouch
+* wait 1.6
+れん> … 三年[さんねん] 。 | ...Three years.
+* wait 1
+yui plain
+ゆい> れん くん 。 紙[かみ] が 、 あります=ある か 。 | Ren, do you have some paper?
+kai happy
+れん> あります=ある ！ | I do!
+[tabletop close] A letter drawn by two children. It has a man with a white beard, a heart, and some very wobbly writing.
+* noise none
+* sound write
+* wait .6
++ xn5bdrawnletter 170 100 210
+* sound sparkle
+* wait 2
+[xn5bdoorplain wide time=evening] The old man opens his door again. There's nobody outside. There's a letter on the ground.
+* noise crickets
++ xn5bletter 250 178 70 id=post
+* sound knock
+* wait .6
+* sound door-open
+samuel 300 plain
+* wait .8
+samuel shock
+* react samuel surprised
+* wait 1
+samuel cry
+サムエルさん> … わたし の 手紙[てがみ] です 。 | ...It's my letter.
+* wait 1
+samuel love
+* wait 1
+[xn5btwo wide time=evening] Yui and Ren run off down the street, laughing. Half hidden by a tree, there's a small girl in a very big straw hat.
+* noise crickets
+momo 258 plain hat=sun k=.9
++ xn5btree 300 188 104
+yui 190 laugh
+kai 130 laugh
+kai offL by=run in=1.2 wait=no
+yui offL by=run in=1.6
+* wait 1
+* mark hat
+momo puzzled
+* wait 1.2
+&= next | 赤[あか]い ドア | The Red Door
+[xn5bdoorred wide] Yui and Ren look at a bright red door. A woman with purple hair is holding a paintbrush.
+yui 50 happy
+kai 106 happy
+satsuki 300 plain hold,down hold=xn5bbrush,l,80
+さつき> 昨日[きのう] は 、 青[あお] でした=です よ 。 | It was blue yesterday. | off
+? ゆい さん と れん くん は 、 どうして 違[ちが]う うち を 見[み]ました=見る か 。 | 反対[はんたい] を 見[み]て=見る いました=いる から 。 | 手紙[てがみ] が 二[ふた]つ あります=ある から 。 | 右[みぎ] を 知[し]らない=知る から 。
+= same | They were face to face, so Yui's right was Ren's left. When they stood side by side, it was the same. | Why did Yui and Ren point at different houses?
+^ ゆい さん の 右[みぎ] は 、 れん くん の 左[ひだり] です 。 となり に 立[た]つ と 、 同[おな]じ です 。
+? おじいさん は 、 何[なに] を 三年[さんねん] 待[ま]ちました=待つ か 。 | 手紙[てがみ] | 友達[ともだち] | 雨[あめ]
+= waited | 三年、待ちました: I've waited three years. That's why the children wrote him one. | What had the old man waited three years for?
+^ 手紙[てがみ] です 。 毎日[まいにち] 、 ドア の 前[まえ] で 待[ま]ちました 。
+? 木[き] の 後[うし]ろ に 、 だれ が います=いる か 。 | 大[おお]きい 帽子[ぼうし] の 女[おんな] の 子[こ] | 手紙[てがみ] の 人[ひと] | おじいさん
+= hat | A girl in a big straw hat was watching them. Nobody has noticed her yet. | Who's behind the tree?
+^ 大[おお]きい 帽子[ぼうし] の 女[おんな] の 子[こ] です 。 二人[ふたり] は 、 まだ 知[し]りません 。
+~ わたしの右 is "my right" and あなたの右 is "your right". Face to face, they're opposite sides.
+^ 人[ひと] の 前[まえ] に 立[た]つ と 、 右[みぎ] と 左[ひだり] は 、 反対[はんたい] です 。

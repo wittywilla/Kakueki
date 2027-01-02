@@ -1,0 +1,227 @@
+# a-n5-mly-4 | N5 | 後[うし]ろ に だれか います=いる | Somebody Behind You
+@ kind anime
+@ series my-left-your-right 4
+@ subtitles on
+@ about Somebody's hiding behind a tree. So is somebody else. On this street, everybody seems to be hiding from somebody.
+@ stamp soft double #7DB46C #C8704A | 後ろ | BEHIND YOU | pot 50 56 130
+@ person yui hair=sideponytail,brown skin=3 looks=feminine age=child top=overalls,green,white legs=pants,green shoes=yellow
+@ cast ゆい yui M Yui
+@ cast れん kai Y Ren
+@ cast だいち daichi K Daichi
+@ cast サムエルさん samuel J Mr. Samuel
+@ word えっ | huh?
+@ word あっ | oh!
+@ word うち | a house; home
+@ word サムエルさん | Mr. Samuel
+@ word サムエル | Samuel
+@ word となり | next to; next door
+@ word ボール | a ball
+@ word よかった | oh good
+@ word だれか | somebody
+@ word しーっ | shh!
+@ word 植木鉢[うえきばち] | a flowerpot
+@ word 割[わ]る | to break something
+@ word 風[かぜ] | the wind
+@ word うーん | hmm
+% 後[うし]ろ | Behind
+[xn5btwo wide] Yui and Ren walk along the street with the letter. Behind them, a man is tiptoeing.
+* noise birds
+kai 70 plain
+yui 130 plain hold=xn5bletter,r,70
+daichi 270 sweat from=right by=walk in=2.4
+* wait .8
+yui shock
+ゆい> … れん くん 。 後[うし]ろ に 、 だれか います=いる 。 | ...Ren. There's somebody behind us.
+* sound heartbeat
+* wait 1
+kai sweat
+れん> … いません=いる よ 。 | ...No, there isn't.
+* wait .6
+?> れん | だれ が 、 います=いる か 。 | Who is it? | ゆい
+- right | 男[おとこ] の 人[ひと] が 、 います=いる 。 | There's a man.
+- near | 男[おとこ] の 人[ひと] が 、 あります=ある 。 | There's a man. | 「 あります=ある 」 ？ 人[ひと] は 、 「 います=いる 」 です よ 。 | あります? It's います for people, you know.
+- wrong | だれ も 、 いません=いる 。 | There isn't anybody. | よかった ！ … え 、 本当[ほんとう] ？ | Oh, good! ...Wait, really?
+[xn5btwo wide missed=1] Yui and Ren both turn around at once. The man stands perfectly still, with both arms up, like a tree.
+kai 70 puzzled
+yui 130 puzzled
+daichi 270 sweat up,up
+* sound wood-tap
+れん> … 大[おお]きい 木[き] です ね 。 | ...That's a big tree.
+* wait 1
+[xn5btwo wide] Yui and Ren turn around. The man jumps behind a tree that's much too small for him.
+* noise birds
+kai 70 puzzled
+yui 130 puzzled
+daichi 262 sweat
++ xn5btree 274 182 76
+* sound whoosh
+ゆい> あの … 。 見[み]えます=見える よ 。 | Um... We can see you.
+daichi shock
+だいち> しーっ ！ | Shh!
+* titles
+% 植木鉢[うえきばち] | The Flowerpot
+[xn5btwo mid] The man crouches down and whispers. He keeps looking over his shoulder at the house on the right.
+* noise birds
+yui 92 puzzled g=256
+daichi 232 sweat
+だいち> となり の 人[ひと] は 、 いません=いる か 。 | My neighbor isn't there, is he?
+yui plain
+ゆい> となり の 人[ひと] ？ | Your neighbor?
+daichi sad
+だいち> … わたし が 、 割[わ]りました=割る 。 | ...I broke it.
+[xn5btwo wide] On the ground between two houses lies a broken flowerpot, with one pink flower in it.
+* noise wind
++ xn5bbrokenpot 170 176 110
+* wait 1.2
+だいち> となり の 人[ひと] の 、 植木鉢[うえきばち] です 。 昨日[きのう] 、 ボール を 投[な]げました=投げる 。 | It's my neighbor's flowerpot. I threw a ball yesterday. | off
+* sound crash
+* wait 1
+だいち> だから 、 後[うし]ろ に います=いる 。 いつも 、 後[うし]ろ 。 | So I stay behind things. Always behind. | off
+* wait .6
+[xn5btwo mid] Yui thinks hard. Daichi looks at his feet.
+* noise birds
+yui 92 plain g=256
+daichi 232 sad
+ゆい> となり の 人[ひと] と 、 話[はな]しましょう=話す 。 | Let's talk to your neighbor.
+daichi shock
+* wait .8
+daichi sweat
+?> だいち | わたし は 、 何[なん] と 言[い]います=言う か 。 | What do I say? | ゆい
+- right | 「 ごめん なさい 」 と 言[い]います=言う 。 | You say "I'm sorry".
+- near | 「 ごめん ください 」 と 言[い]います=言う 。 | You say "Hello, is anybody home?" | それ は 、 ドア の 前[まえ] で 言[い]います=言う ね 。 その 後[あと] は ？ | That's for when you're at the door. And after that?
+- wrong | 「 おめでとう 」 と 言[い]います=言う 。 | You say "Congratulations!" | 「 割[わ]りました=割る 。 おめでとう ！ 」 … いい です か ？ | "I broke it. Congratulations!" ...Is that all right?
+&= good | ごめん なさい | I'm Sorry | ごめんなさい is "I'm sorry". It's five little beats, and it's hard to say.
+^ 「 ごめん なさい 」 は 、 短[みじか]い です 。 でも 、 むずかしい です 。
+[xn5btwo wide] Daichi practices. He bows to Ren, again and again. Ren bows back every time.
+* noise birds
+daichi 236 sad pose=bow
+kai 110 plain
+だいち> ごめん なさい ！ | I'm sorry!
+kai happy
+れん> いい です よ ！ | That's all right!
+daichi plain pose=none
+* wait .6
+daichi sad pose=bow
+だいち> ごめん なさい ！ | I'm sorry!
+kai laugh
+れん> いい です よ ！ 簡単[かんたん] です ！ | That's all right! Easy!
+* wait .8
+&= oops | おめでとう ！ | Congratulations! | ごめんなさい is "I'm sorry". ごめんください is what you call out at somebody's front door, and おめでとう is for good news.
+^ 「 ごめん ください 」 と 「 ごめん なさい 」 は 、 ちがいます 。
+[xn5btwo wide] Daichi practices. He throws both arms in the air. Ren claps, because he can't think what else to do.
+* noise birds
+daichi 236 happy up,up
+kai 110 sweat
+だいち> 割[わ]りました=割る ！ おめでとう ！ | I broke it! Congratulations!
+* sound applause
+* wait 1
+yui 50 shock from=left by=run in=1.2
+ゆい> だめ です ！ 「 ごめん なさい 」 です ！ | No! It's "I'm sorry"!
+daichi shock down,down
+* wait 1
+&= always
+% となり の 人[ひと] | The Neighbor
+[xn5bdoorplain wide] They knock on the neighbor's door. Nobody comes. Daichi is trying to stand behind Ren, who's half his size.
+* noise birds
+yui 40 plain
+daichi 128 sweat
+kai 96 plain
+* sound knock
+* wait 1.6
+* sound knock
+* wait 1.6
+ゆい> … いません=いる ね 。 | ...He isn't in.
+* wait .6
+kai puzzled
+れん> … います=いる よ 。 後[うし]ろ です 。 | ...Yes, he is. He's behind us.
+* wait .6
+[xn5btwo wide] Out in the street there's another tree. An old man with a white beard is trying to hide behind it.
+* noise birds
+samuel 262 sweat
++ xn5btree 274 182 76
+* sound boing
+* wait 1.4
+samuel shock
+サムエルさん> … しーっ ！ | ...Shh!
+* wait 1
+[xn5btwo mid] Mr. Samuel and Daichi, face to face at last. They both take a deep breath.
+* noise none
+daichi 92 sad
+samuel 248 sad
+* sound heartbeat
+* wait 1.2
+だいち> ごめん なさい ！ | I'm sorry!
+サムエルさん> ごめん なさい ！ | I'm sorry!
+* wait 1
+daichi shock
+samuel shock
+* sound record-scratch
+* wait 1
+だいち> … えっ ？ | ...Huh?
+サムエルさん> … えっ ？ | ...Huh?
+[xn5btwo wide] The broken flowerpot with its pink flower. The two men stand on either side of it and point at each other.
+* noise birds
+daichi 76 puzzled down,out
+samuel 264 puzzled out,down
++ xn5bbrokenpot 170 184 110
+サムエルさん> わたし が 、 割[わ]りました=割る 。 あなた の 植木鉢[うえきばち] です 。 | I broke it. It's your flowerpot.
+だいち> いいえ ！ わたし が 、 割[わ]りました=割る 。 あなた の 植木鉢[うえきばち] です ！ | No! I broke it. It's *your* flowerpot!
+* mark both
+* wait .8
+samuel puzzled
+* mark notmine
+サムエルさん> わたし の じゃ ない です 。 | It isn't mine.
+だいち> … わたし の でも ない です 。 | ...It isn't mine, either.
+* wait 1
+* sound cricket
+* wait 1
+samuel laugh
+daichi laugh
+* wait 1.4
+% となり | Next Door
+[xn5btwo wide time=evening] Evening. Daichi and Mr. Samuel sit side by side with two paper cups of tea. Yui and Ren wave and go home.
+* noise crickets
+daichi 176 happy pose=seiza
++ papercup 226 178 44
++ papercup 310 178 44
+samuel 268 happy pose=seiza
+yui 84 happy up,down
+kai 30 happy
+サムエルさん> となり に いました=いる ね 。 ずっと 。 | You were right next door, weren't you? All this time.
+だいち> はい 。 となり に いました=いる 。 | Yes. I was right next door.
+* wait 1.4
+[xn5btwo wide] The next morning. The broken flowerpot is gone. There's a new one there, with the same pink flower standing up straight.
+* noise birds
++ xn5bpot 170 182 120
+yui 60 shock from=left by=walk in=1.4
+* sound sparkle
+* mark newpot
+* wait .8
+ゆい> … だれ が 、 しました=する か 。 | ...Who did that?
+* wait 1
+* noise wind
+yui 60 puzzled back=1
+* wait .6
+momo 290 plain hat=sun from=right by=walk in=1.4
+* wait .8
+momo offR by=run in=1.2
+yui puzzled
+* wait 1
+&= next | 上[うえ] と 下[した] | Up and Down
+[xn5btwo wide] A strong wind. The letter flies up over the roofs. Yui and Ren jump, but they can't reach.
+* noise wind
++ xn5bletter 210 40 80
+yui 120 shock up,up pose=jump
+kai 196 shock up,up pose=jump
+ゆい> 手紙[てがみ] が ！ | The letter!
+? だいち さん と サムエル さん は 、 どうして 「 ごめん なさい 」 と 言[い]いました=言う か 。 | 自分[じぶん] が 割[わ]った=割る と 思[おも]いました=思う から 。 | 手紙[てがみ] を 読[よ]みました=読む から 。 | うち が 同[おな]じ だ=です から 。
+= both | Each of them thought he'd broken the other one's flowerpot, so each of them was hiding. | Why did Daichi and Mr. Samuel both say they were sorry?
+^ 二人[ふたり] とも 、 「 わたし が 割[わ]りました 」 と 言[い]いました 。
+? 植木鉢[うえきばち] は 、 サムエル さん の です か 。 | いいえ 、 ちがいます=違う 。 | はい 、 そう です 。 | わかりません=わかる 。
+= notmine | わたしのじゃないです: it isn't Mr. Samuel's, and it isn't Daichi's either. So whose is it? | Was the flowerpot Mr. Samuel's?
+^ サムエル さん の でも 、 だいち さん の でも ない です 。
+? 新[あたら]しい 植木鉢[うえきばち] は 、 だれ が 置[お]きました=置く か 。 | 帽子[ぼうし] の 女[おんな] の 子[こ] | れん くん | だいち さん
+= newpot | Nobody saw it happen. But a girl in a big hat came to look at it, and ran. | Who do you think left the new flowerpot?
+^ だれ も 見[み]ていません 。 でも 、 帽子[ぼうし] の 女[おんな] の 子[こ] が 来[き]ました 。
+~ います is for people and animals, and あります is for things. 後ろに人がいます (there's somebody behind you), 前に植木鉢があります (there's a flowerpot in front).
+^ 前[まえ] 、 後[うし]ろ 、 となり 。 二人[ふたり] は 、 ずっと となり に いました 。

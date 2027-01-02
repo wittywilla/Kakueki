@@ -54,3 +54,68 @@ const late = wet => corner(wet).replaceAll('#A9BCC9', '#2E3468').replaceAll('#CD
 SET_PLACES.xn5bcornerlate = wide => wide ? late(1) + floor('#9C8888') : near(late(1));
 const front = lit => all(lit ? '#D5E0E6' : '#2E3468') + b(40, 40, 260, 112, lit ? '#F3E3C4' : '#8F84A0', 0, 2.8) + p('M22 44L170-16L318 44z', lit ? '#4F7FA0' : '#3A4C78', 2.8) + b(118, 20, 104, 24, W, 3, 2.4) + say(170, 38, 16, 'えき', INK) + b(130, 66, 80, 86, lit ? '#FFF3D2' : '#FFE9A0', 0, 2.6) + L('M170 66v86', 2.2) + b(58, 72, 48, 38, lit ? '#CDEBF7' : '#FFE9A0', 2, 2.4) + b(234, 72, 48, 38, lit ? '#CDEBF7' : '#55527A', 2, 2.4) + L('M82 72v38M258 72v38', 1.8);
 SET_PLACES.xn5bfront = wide => wide ? front(1) + floor('#C9C4BC') : near(front(1)); SET_PLACES.xn5bfrontnight = wide => wide ? front() + floor('#5A5878') : near(front());
+
+// ---------- Sunday Is Closed ----------
+// One street corner with a shop or public building that's shut: its name, a shut door, and the same kind of paper on it.
+const ruby = (x, y, size, parts, fill = INK) => { const w = parts.map(([t]) => [...t].length * size), from = x - w.reduce((a, c) => a + c, 0) / 2; let at = from; return parts.map(([t, r], i) => { const c = at + w[i] / 2; at += w[i]; return say(c, y, size, t, fill) + (r ? say(c, y - size * .98, size * .44, r, fill) : ''); }).join(''); };
+const REST = [['休', 'やす'], ['み', '']], DAYS = { mon: ['月', 'げつ'], tue: ['火', 'か'], wed: ['水', 'すい'], thu: ['木', 'もく'], fri: ['金', 'きん'], sat: ['土', 'ど'], sun: ['日', 'にち'] };
+const paper = (d, more) => b(-38, -46, 76, 92, CREAM, 2, 2.2) + o(0, -39, 2.4, 2.4, RED, 1.4) + ruby(0, -12, 16, [DAYS[d], ['曜', 'よう'], ['日', 'び'], [more ? '' : 'は', '']]) + (more ? ruby(0, 11, 13, [['午', 'ご'], ['後', 'ご'], ['は', '']]) : '') + ruby(0, more ? 37 : 30, more ? 17 : 24, REST, RED);
+for (const d of Object.keys(DAYS)) add('xn5bsign' + d, paper(d, d === 'thu'), [76, 92]);
+const shutter = (x, w, c, y = 62) => b(x, y, w, 152 - y, c, 0, 2.6) + many(Math.floor((152 - y) / 11) - 1, i => L(`M${x + 2} ${y + 11 + i * 11}h${w - 4}`, 1.4)), notice = (x, y) => b(x - 11, y - 15, 22, 30, CREAM, 1, 1.8) + L(`M${x - 6} ${y - 6}h12M${x - 6} ${y}h12`, 1.4) + L(`M${x - 7} ${y + 8}h14`, 2.4, RED);
+const building = (wall, roof, sign, name, more) => all('#CFE8F3') + `<g fill="#fff">${o(60, 24, 22, 8, '#fff', 0)}${o(80, 20, 16, 8, '#fff', 0)}</g>` + b(70, 34, 230, 118, wall, 0, 2.8) + b(62, 26, 246, 12, roof, 2, 2.6) + b(110, 41, 150, 25, sign, 3, 2.4) + ruby(185, 61, 13, name, '#fff') + more;
+const SHOPS = {
+  museum: () => building('#EFE6D6', '#8C7B96', '#6E5C7C', [['美', 'び'], ['術', 'じゅつ'], ['館', 'かん']], many(4, i => b([84, 126, 232, 274][i], 68, 12, 84, W, 1, 2.2)) + b(152, 80, 66, 72, '#B98A62', 0, 2.6) + L('M185 80v72', 2) + notice(185, 110)),
+  barber: () => building('#F6E3DA', '#4F7FA0', '#3E6E90', [['とこや', '']], shutter(150, 92, '#C9D3DA', 70) + notice(196, 106) + b(92, 74, 40, 50, '#BFE0EE', 2, 2.4) + b(262, 72, 14, 52, W, 5, 2.2) + `<path d="M263 84l12-9v9l-12 9zM263 108l12-9v9l-12 9z" fill="${RED}"/><path d="M263 96l12-9v9l-12 9zM263 120l12-9v9l-12 9z" fill="#3A66A8"/>` + b(260, 66, 18, 7, '#8D96A0', 2, 2) + b(260, 122, 18, 7, '#8D96A0', 2, 2)),
+  market: () => building('#DCE9EC', '#3E8A94', '#2F717C', [['魚', 'さかな'], ['や', '']], shutter(92, 186, '#B9CBD0', 70) + notice(185, 108) + many(3, i => b(84 + i * 24, 136, 22, 16, '#F2F6F7', 2, 2))),
+  clinic: () => building('#F4F8F6', '#7FB8A4', '#4E947F', [['クリニック', '']], b(152, 72, 66, 80, '#CDE9E2', 0, 2.6) + L('M185 72v80', 2) + notice(185, 108) + b(92, 78, 42, 34, '#BFE0EE', 2, 2.4) + b(236, 78, 42, 34, '#BFE0EE', 2, 2.4)),
+  bath: () => building('#EFE3CF', '#54606E', '#3F4A58', [['おふろや', '']], b(144, 70, 82, 82, '#C79A68', 0, 2.6) + L('M185 70v82M144 96h82', 2) + notice(185, 122) + b(252, 4, 20, 34, '#9AA3AC', 0, 2.4)),
+  bank: () => building('#F3DDD2', '#C2504A', '#B03F3A', [['ゆうびんきょく', '']], b(152, 72, 66, 80, '#CFE4EE', 0, 2.6) + L('M185 72v80', 2) + notice(185, 108) + b(92, 78, 42, 34, '#BFE0EE', 2, 2.4)),
+};
+for (const [n, f] of Object.entries(SHOPS)) SET_PLACES['xn5bat' + n] = wide => wide ? f() + floor('#CBC6BD') : near(f());
+// What people give Maimai, and the inside of a shell that's bigger than it should be.
+const face = (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k})">${L('M-5-8C-7-18-9-22-10-27M5-8C7-18 9-22 11-26', 3, '#8DBB5E')}${o(-10, -30, 5, 5, W, 1.8)}${o(11, -29, 5, 5, W, 1.8)}${o(-9, -31, 1.8, 2, K, 0)}${o(12, -30, 1.8, 2, K, 0)}${o(0, 0, 11, 11, '#BFE08A', 2)}${L('M-4 3q4 4 8 0', 1.8)}</g>`;
+add('xn5bdrawing', b(-46, -60, 92, 120, '#FFFDF6', 1, 2.4) + face(0, 14, 1.9) + L('M-36 48h30', 1.4, '#B9B2A6'), [92, 120], [0, 54, 50, 0]);
+add('xn5bpad', b(-15, -20, 30, 40, CREAM, 2, 2) + b(-15, -22, 30, 6, '#6E5C7C', 1, 1.8), [30, 42], [0, 14, 90, 0]);
+add('xn5bchair', b(-17, -58, 34, 26, RED, 7, 2.6) + b(-21, -30, 42, 11, RED, 5, 2.6) + b(-26, -38, 7, 14, '#8D96A0', 3, 2) + b(19, -38, 7, 14, '#8D96A0', 3, 2) + b(-4, -20, 8, 14, '#B9C2CA', 0, 2.2) + o(0, -4, 17, 4, '#B9C2CA', 2.2), [52, 62], [0, -4, 50, 0]);
+add('xn5bplate', o(0, 0, 46, 20, '#F4F8FA', 2.6) + o(0, -1, 32, 12, '#DCEBF2', 1.6) + p('M-18-1q12-11 26 0l8-6v12l-8-6q-14 11-26 0z', '#4E86B5', 1.8) + o(-9, -3, 1.3, 1.3, K, 0), [92, 40], [0, 16, 60, 0]);
+add('xn5brod', L('M-8 8L66-64', 3.4, '#8A5A33') + L('M66-64C70-46 69-34 70-14', 1.2), [88, 110], [0, 0, 60, 0]);
+add('xn5bscissors', L('M-3 2L7-24M3 2L-7-24', 3, '#8D96A0') + o(-7, 8, 6, 6, 'none', 2.8) + o(7, 8, 6, 6, 'none', 2.8), [26, 40], [0, 8, 80, 0]);
+add('xn5bclock', o(0, -20, 20, 20, CREAM, 3) + many(12, i => { const a = i * Math.PI / 6; return L(`M${(Math.sin(a) * 15).toFixed(1)} ${(-20 - Math.cos(a) * 15).toFixed(1)}l${(Math.sin(a) * 2).toFixed(1)} ${(-Math.cos(a) * 2).toFixed(1)}`, 1.4); }) + L('M0-20V-31M0-20h8', 2.4) + o(0, -20, 1.8, 1.8, RED, 0), [42, 42], [0, -2, 80, 0]);
+add('xn5bhair', p('M-5 0Q-9-12 4-22', 'none', 2.6, INK), [16, 24]);
+add('xn5blonghair', p('M0 0C-8-16 8-30-2-46C-6-54 4-60 10-56', 'none', 3.6, INK), [24, 60]);
+add('xn5blineend', L('M-4-60C4-40-6-20 2 8C6 22-4 30-2 38', 1.6), [20, 100]);
+add('xn5bbandage', b(-24, -12, 48, 22, W, 6, 2.4) + L('M-12-11l6 20M4-11l6 20', 1.6, '#C9BFB0') + p('M18-8l14-8M18-6l15 4', 'none', 3, W) + L('M18-8l14-8M18-6l15 4', 1.6), [60, 26]);
+add('xn5bpigeon', L('M-3-8v8M5-8v8', 2, '#D86A50') + p('M-26-16Q-14-30 4-28Q8-44 18-42Q26-40 24-30Q22-8 2-7Q-12-7-26-16z', '#9FA8B8', 2.4) + p('M-22-17Q-6-26 8-20Q0-10-12-11z', '#7C8699', 2) + p('M25-36l8 3l-8 2z', '#E9B44C', 1.6) + L('M9-28q7 4 15-1', 3, '#5FA08C') + o(19, -36, 1.6, 1.8, K, 0), [60, 46]);
+
+// ---------- My Left, Your Right ----------
+// A street where every house is the same: cream walls, a blue roof, one window, one door.
+const house = (x, door = '#C9A06A', k = 1, more = '') => `<g transform="translate(${x} 152) scale(${k})">` + b(-52, -84, 104, 84, '#F7E8CC', 0, 2.6) + p('M-64-82L0-124L64-82z', '#5A8FB8', 2.8) + b(-40, -60, 34, 30, '#CDEBF7', 2, 2.4) + L('M-23-60v30M-40-45h34', 1.6) + b(8, -62, 30, 62, door, 2, 2.6) + o(32, -30, 2, 2, K, 0) + b(42, -46, 8, 14, '#D8434E', 1, 1.8) + more + '</g>';
+const lawn = all('#D3ECF6') + o(70, 26, 26, 9, '#fff', 0) + o(262, 18, 30, 9, '#fff', 0) + flat(-60, 128, 460, 30, '#A9D18E') + L('M-60 128H400', 1.6, '#7FAE66');
+const two = () => lawn + house(44, '#C9A06A') + house(296, '#C9A06A'), three = (...c) => lawn + house(50, c[0], .92) + house(170, c[1], .92) + house(290, c[2], .92);
+const road = '#D9D2C4', PLAIN = '#C9A06A';
+SET_PLACES.xn5btwo = wide => wide ? two() + floor(road) : near(two());
+SET_PLACES.xn5brow = wide => wide ? three(PLAIN, PLAIN, PLAIN) + floor(road) : near(three(PLAIN, PLAIN, PLAIN));
+const DOORS = { plain: PLAIN, red: '#D8434E', blue: '#3F78B5', yellow: '#F0BE3C', green: '#4F9A5B' };
+const one = (c, more) => lawn + house(206, c, 1.28, more), print = (x, y, c) => `<g transform="translate(${x} ${y}) scale(.5)">${o(0, 0, 5, 5, c, 0)}${many(4, i => o(-6 + i * 4, -8 - (i % 3 ? 2 : 0), 1.7, 3.4, c, 0))}${o(8, -1, 3.4, 1.7, c, 0)}</g>`;
+for (const [n, c] of Object.entries(DOORS)) SET_PLACES['xn5bdoor' + n] = wide => wide ? one(c) + floor(road) : near(one(c));
+SET_PLACES.xn5bdoorhands = wide => { const s = one(DOORS.red, print(17, -42, DOORS.yellow) + print(28, -36, DOORS.blue) + print(18, -22, DOORS.green)); return wide ? s + floor(road) : near(s); };
+SET_PLACES.xn5bflaghouse = wide => { const s = one(PLAIN, L('M44-50V-98', 2.4, '#8A5A33') + p('M44-98l24 8l-24 8z', '#F0BE3C', 2)); return wide ? s + floor(road) : near(s); };
+add('xn5bletter', b(-20, -14, 40, 28, '#FFFDF6', 2, 2.2) + L('M-20-14L0 2L20-14', 1.8) + o(0, 2, 4, 4, RED, 1.6), [40, 28], [0, 10, 70, 0]);
+add('xn5bletterfront', b(-60, -40, 120, 80, '#FFFDF6', 3, 2.6) + b(40, -34, 14, 18, '#9CC9E8', 0, 1.6) + ruby(-4, 14, 18, [['右', 'みぎ'], ['の', ''], ['うち', ''], ['へ', '']]) + `<g fill="#A9C4D6" opacity=".7">${o(-34, -22, 12, 6, '#A9C4D6', 0)}${o(-16, -26, 9, 5, '#A9C4D6', 0)}</g>`, [120, 80]);
+add('xn5bletterback', b(-60, -40, 120, 80, '#FFFDF6', 3, 2.6) + L('M-60-40L0 8L60-40', 2.2) + o(0, 8, 9, 9, RED, 2) + p('M-3 8q-5-8 3-8q8 0 3 8q5 6-3 7q-8-1-3-7z', '#F7B6C2', 1.2) + o(0, 8, 1.8, 1.8, '#F0BE3C', 0), [120, 80]);
+// Arrows that show whose right or left it is. The letter at the end is the way it points on the screen.
+for (const [name, word, r, c] of [['migi', '右', 'みぎ', '#3C8C5A'], ['hidari', '左', 'ひだり', '#C9652A']]) { add('xn5b' + name + 'r', p('M-36-16H10V-28L42 0L10 28V16H-36z', c, 2.6) + ruby(-8, 12, 18, [[word, r]], W), [80, 58]); add('xn5b' + name + 'l', p('M36-16H-10V-28L-42 0L-10 28V16H36z', c, 2.6) + ruby(8, 12, 18, [[word, r]], W), [80, 58]); }
+add('xn5btree', b(-9, -44, 18, 44, '#9A6B42', 2, 2.6) + p('M-38-52Q-50-84-22-96Q-16-124 10-116Q40-118 40-88Q54-62 30-48Q0-36-38-52z', '#7DB46C', 2.8) + L('M-14-78q8 6 14 0M10-62q8 6 14 0', 1.8), [100, 120]);
+add('xn5bbigtree', b(-16, -66, 32, 66, '#9A6B42', 2, 2.8) + p('M-52-60Q-72-104-36-122Q-24-156 14-146Q56-148 56-110Q74-76 42-58Q0-44-52-60z', '#7DB46C', 2.8) + L('M-20-98q10 8 18 0M14-78q10 8 18 0', 2), [140, 150]);
+for (const [n, c] of [['', RED], ['green', '#4F9A5B'], ['yellow', '#F0BE3C']]) {
+  add('xn5bpaint' + n, p('M-15-26H15L12 0H-12z', '#B9C2CA', 2.4) + o(0, -26, 15, 5, c, 2.2) + p('M-10-24q2 12 5 12q2 0 1-10', c, 1.6) + L('M-15-26Q0-46 15-26', 1.6), [32, 42]);
+  add('xn5bbrush' + n, b(-3, -4, 6, 26, '#DDAA70', 3, 2) + b(-8, -14, 16, 11, '#B9C2CA', 1, 2) + p('M-8-14V-26Q0-32 8-26V-14z', c, 2), [20, 54], [0, 14, 80, 0]);
+}
+add('xn5bdrawnletter', b(-44, -32, 88, 64, '#FFFDF6', 2, 2.4) + o(-14, -4, 12, 12, '#8A5A3A', 2) + p('M-26-6q12 26 24 0q2 22-12 22q-14 0-12-22z', W, 1.8) + o(-18, -6, 1.5, 1.5, K, 0) + o(-10, -6, 1.5, 1.5, K, 0) + p('M20 4q-12-10-5-15q5-2 5 4q0-6 5-4q7 5-5 15z', RED, 1.6) + L('M6 16h26M6 22h18', 1.6, '#7B7480'), [88, 64]);
+const map = b(-50, -36, 100, 72, '#FFFDF6', 2, 2.4) + L('M-36 26V-10H22V-22', 3.4, '#E08A3C') + p('M16-20l6-10l6 10z', '#E08A3C', 1) + b(-43, 20, 14, 12, '#9CC9E8', 1, 1.6) + many(3, i => b(-22 + i * 18, -4, 11, 10, '#F7E8CC', 0, 1.4) + p(`M${-24 + i * 18}-4l7.500-6l7.500 6z`, '#5A8FB8', 1.4)) + p('M33-30l2 5h5l-4 3l2 5l-5-3l-5 3l2-5l-4-3h5z', '#F0BE3C', 1.2);
+add('xn5bmap', map, [100, 72]); add('xn5bmapdown', `<g transform="rotate(180)">${map}</g>`, [100, 72]);
+add('xn5bpinkprint', print(0, 4, '#F49AB4').replace('scale(.5)', 'scale(1.4)'), [30, 30]);
+const pinks = (x, y, c) => many(5, i => o(x + 5 * Math.cos(i * 1.257), y + 5 * Math.sin(i * 1.257), 3.6, 3.6, c, 1.4)) + o(x, y, 2.8, 2.8, '#F0BE3C', 1.2);
+add('xn5bpot', L('M0-26V-44M0-34q8-2 10-8', 2.4, '#5E9A4E') + pinks(0, -50, '#F49AB4') + p('M-16-26H16L12 0H-12z', '#C8704A', 2.4) + b(-18, -30, 36, 7, '#D98660', 1, 2.2), [40, 60]);
+add('xn5bbrokenpot', o(0, -3, 26, 6, '#7A5A40', 1.8) + p('M-24-2L-20-22L-8-18L-10-1z', '#C8704A', 2.2) + p('M8-1L12-16L24-10L22 0z', '#C8704A', 2.2) + L('M-6-6Q4-18 20-16', 2.2, '#5E9A4E') + pinks(22, -20, '#F49AB4'), [60, 34]);
+SET_PLACES.xn5bcrossing = wide => { const s = lawn + house(20, PLAIN, .8) + flat(150, 128, 60, 30, road) + L('M150 128V152M210 128V152', 1.6); return wide ? s + floor(road) : near(s); };

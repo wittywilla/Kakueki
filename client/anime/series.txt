@@ -38,3 +38,14 @@
 @ theme ten-little-umbrellas
 @ season 1 6 | 赤[あか]い かさ | The Red Umbrella
 @ about Ten umbrellas are waiting in a station's lost and found. Each one has a story, and the cat already knows how the last one ends.
+## sunday-is-closed | N5 | 日曜日[にちようび] は 休[やす]み です | Sunday Is Closed
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme sunday-is-closed
+@ season 1 7 | 一週間[いっしゅうかん] | The Whole Week
+@ about Maimai the snail goes everywhere by express, and arrives on the day it's closed. Luckily, that's when the people who work there have time to talk.
+
+## my-left-your-right | N5 | わたし の 左[ひだり] 、 あなた の 右[みぎ] | My Left, Your Right
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme my-left-your-right
+@ season 1 6 | 右[みぎ] の うち へ | To the House on the Right
+@ about Two children have one letter to deliver. It says "to the house on the right". But whose right?

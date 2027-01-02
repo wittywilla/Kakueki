@@ -15,8 +15,8 @@ Nozomi has just started at a small station, and the lost and found is theirs to 
 | **The stationmaster** (駅長さん) | jii, C | To retire with the stand full | The reel of red thread in their pocket | Hands the thread over |
 | **Kumada** | kumada, C | A dry friend | The friend is a flower | Comes back |
 | **Ume** (うめ) | gran, G | Somebody to have tea with | She knew which umbrella was hers all along | Comes every day |
-| **Kuroda** (黒田), **Shirota** (白田) | boss, U · ken in a coat and flat cap, B | The right black umbrella | What's painted inside | Each finds a friend who understands |
-| **Nana** (ナナ) | kid, T | To give something back | | Starts the mystery |
+| **Kuroda** (黒田), **Shirota** (白田) | boss, U · isamu in a flat cap, K | The right black umbrella | What's painted inside | Each finds a friend who understands |
+| **Nana** (ナナ) | noa, F | To give something back | | Starts the mystery |
 
 **What really happened:** Twenty years ago a small child got off at this station in heavy rain, crying, with a red umbrella that had just blown inside out. The stationmaster mended it. By then the child had gone home under a white umbrella he'd lent them, with a red thread on the handle. That child was Nozomi. He kept the red one, and since that day there's always been an umbrella with a red thread by the door for anybody who's caught in the rain. He ties the threads. At night Mike carries the umbrella out.
 

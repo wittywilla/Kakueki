@@ -1,0 +1,220 @@
+# a-n5-sic-3 | N5 | 水曜日[すいようび] の 魚屋[さかなや] | Wednesday: The Fish Shop
+@ kind anime
+@ series sunday-is-closed 3
+@ subtitles on
+@ about The fish shop's closed on Wednesdays, and the fishmonger has gone fishing. He's very good with fish. So why isn't he catching any?
+@ stamp soft double #2F717C #C98A12 | 水曜日 休み | WEDNESDAY | fish 46 48 130; snail 76 74 56 ink=2
+@ cast マイマイ maimai T Maimai
+@ cast しばお shibao B Shibao
+@ word 魚屋[さかなや] | a fish shop; a fishmonger
+@ word 急行[きゅうこう] | an express
+@ word えっ | huh?
+@ word あっ | oh!
+@ word しーっ | shh!
+@ word 針[はり] | a hook; a needle
+@ word お皿[さら] | a plate
+% 魚[さかな] が ない 魚屋[さかなや] | A Fish Shop with No Fish
+[street wide] Wednesday morning on the shopping street. Maimai the snail goes by. Their shell is very shiny today.
+* noise crowd
+maimai -30 smug
++ spark 300 60 50
+maimai 150 smug by=slide in=5 wait=no
+* wait .6
+マイマイ> 急行[きゅうこう] です ！ ぴかぴか の 急行[きゅうこう] です ！ | Express! A shiny express!
+* wait 1.4
+maimai happy
+マイマイ> 今日[きょう] は 、 魚屋[さかなや] へ 行[い]きます=行く 。 | Today I'm going to the fish shop.
+マイマイ> 大[おお]きい お皿[さら] が 、 ほしい です 。 | I want a big plate.
+[xn5batmarket wide] The fish shop. Its wide shutter is down, and the white boxes outside are empty.
+* noise birds
+maimai 76 tired from=left by=slide in=2.6
+* wait .5
+maimai plain
+* wait 1
+マイマイ> … 魚[さかな] が 、 ありません=ある 。 | ...There aren't any fish.
+maimai puzzled
+マイマイ> 今日[きょう] は 、 水曜日[すいようび] … 。 水曜日[すいようび] … 。 | Today's Wednesday... Wednesday...
+[xn5batmarket close] The paper on the shutter. It says: Closed on Wednesdays.
++ xn5bsignwed 170 100 170
+* sound boing
+* wait 1.8
+マイマイ> やっぱり ！ | I knew it! | off
+* titles
+% 川[かわ] の しばお さん | Shibao at the River
+[n5river wide] A river outside town. A dog in a red hoodie sits on the bank with a fishing rod. Maimai slides up beside him.
+* noise stream
++ bench 272 178 80 back
+shibao 272 plain pose=sit hold=xn5brod,l,80
+maimai 64 puzzled from=left by=slide in=3
+* wait .6
+マイマイ> すみません 。 魚屋[さかなや] さん です か 。 | Excuse me. Are you the fishmonger?
+shibao shock
+しばお> しーっ ！ | Shh!
+maimai shock
+* wait 1.4
+shibao plain
+しばお> … はい 。 しばお です 。 | ...Yes. I'm Shibao.
+maimai happy
+?> マイマイ | 魚[さかな] は 、 何匹[なんびき] 、 釣[つ]りました=釣る か 。 | How many fish have you caught? | しばお
+- right | 一匹[いっぴき] も 、 釣[つ]って=釣る いません=いる 。 | I haven't caught a single one.
+- near | 一匹[いっぴき] も 、 食[た]べて=食べる いません=いる 。 | I haven't eaten a single one. | 食[た]べません=食べる か ！ でも 、 何匹[なんびき] 、 釣[つ]りました=釣る か ？ | You don't eat them! But how many did you catch?
+- wrong | 百[ひゃっ] 匹[ぴき] です 。 | A hundred. | 百[ひゃっ] 匹[ぴき] ！ どこ です か ！ | A hundred! Where are they?!
+[n5river wide missed=1] Shibao looks at the empty grass on his left. He looks at the empty grass on his right.
++ bench 272 178 80 back
+shibao 272 sweat pose=sit hold=xn5brod,l,80
+maimai 64 puzzled
+しばお> … みんな 、 帰[かえ]りました=帰る 。 | ...They all went home.
+[n5river mid] Maimai and Shibao look at the water together. Nothing moves.
+* noise stream
+maimai 92 plain
+shibao 250 plain
+* wait 2
+マイマイ> 魚[さかな] は 、 いません=いる か 。 | Aren't there any fish?
+しばお> います=いる よ 。 たくさん います=いる 。 | There are. There are lots.
+* wait 1
+* sound splash
+maimai shock
+マイマイ> あっ ！ 大[おお]きい です ！ | Oh! That's a big one!
+shibao love
+しばお> 大[おお]きい です ね 。 | It is big, isn't it?
+* wait 1
+maimai puzzled
+マイマイ> … 釣[つ]りません=釣る か ？ | ...Aren't you going to catch it?
+% 針[はり] が ありません | There's No Hook
+[n5river wide] Shibao lifts the rod out of the water. Maimai looks at the end of the line.
+* noise stream
+maimai 64 puzzled
+shibao 276 sweat out,down hold=xn5brod,l,60
+* sound water-drops
+* wait 1
+[tone close] The end of the fishing line, very close up. It's just a line. There isn't anything on it.
+* noise none
++ xn5blineend 170 100 160
+* wait 2
+マイマイ> … 針[はり] が 、 ありません=ある 。 | ...There's no hook. | off
+しばお> しーっ 。 | Shh. | off
+[n5river mid] Shibao looks around to see if anybody heard.
+* noise stream
+maimai 92 shock
+shibao 250 sad
+しばお> わたし は 、 毎日[まいにち] 、 魚[さかな] を 売[う]ります=売る 。 | I sell fish every day.
+しばお> 魚[さかな] は 、 仕事[しごと] です 。 | Fish are my job.
+* wait 1
+shibao love
+しばお> でも 、 水曜日[すいようび] は 、 友達[ともだち] です 。 | But on Wednesdays, they're my friends.
+* mark friends
+maimai love
+* wait 1.2
+* sound splash
+マイマイ> … 魚[さかな] は 、 わかります=わかる か 。 | ...Do the fish know?
+* wait .8
+shibao puzzled
+しばお> 木曜日[もくようび] に は 、 言[い]いません=言う 。 | I don't mention it on Thursdays.
+* wait 1
+[n5river wide] They sit side by side. Something round and silver jumps out of the water between them and falls back in.
++ bench 272 178 80 back
+shibao 272 happy pose=sit hold=xn5brod,l,80
+maimai 64 happy
++ fish 148 132 44 id=jump
+* move jump 158 92 in=.4 by=arc
+* move jump 170 140 in=.4 by=drop
+* hide jump
+* sound splash
+* wait .8
+?> しばお | マイマイ さん も 、 釣[つ]りませんか=釣る 。 | Maimai, would you like to fish, too? | マイマイ
+- right | はい 、 でも 、 針[はり] は 、 いりません=要る 。 | Yes, but I don't need a hook.
+- near | はい 、 でも 、 針[はり] は 、 ありません=ある 。 | Yes, but there isn't a hook. | はい 、 ありません=ある 。 … いります=要る か ？ | No, there isn't. ...Do you need one?
+- wrong | はい ！ 大[おお]きい 針[はり] を ください ！ | Yes! Give me a big hook, please! | 大[おお]きい 針[はり] … 。 | A big hook...
+&= good | 針[はり] は いりません=要る | No Hook, Thank You | ありません is "there isn't one". いりません is "I don't need one". Only one sound is different, and it made Shibao very happy.
+^ 「 ありません 」 は 、 ない です 。 「 いりません 」 は 、 なくて いい です 。
+[n5river wide] Shibao's tail won't stop. He gives the rod to Maimai, and it stands up straight on the shell.
++ bench 250 178 80 back
+shibao 250 love pose=sit
+maimai 96 proud
++ xn5brod 44 92 46
+* react shibao happy
+しばお> 友達[ともだち] です ！ | You're a friend!
+* sound splash
+マイマイ> 急行[きゅうこう] で 、 釣[つ]ります=釣る ！ | I'll fish by express!
+* wait 1.6
+shibao laugh
+しばお> ゆっくり で いい です よ 。 | There's no hurry.
+&= oops | 大[おお]きい 針[はり] | A Big Hook | いりません means "I don't need it". Maimai asked for a hook instead, and then thought about it.
+^ しばお さん は 、 少[すこ]し びっくり しました 。 でも 、 マイマイ も 、 魚[さかな] が 好[す]き です 。
+[n5river mid] Shibao's ears go flat. Maimai looks at him, then at the water, then back at him.
+maimai 92 happy
+shibao 250 cry
+* wait 1.2
+maimai plain
+* wait .8
+* sound splash
+maimai shock
+マイマイ> … いいえ ！ いりません=要る ！ 針[はり] は 、 いりません=要る ！ | ...No! I don't need one! No hook!
+* wait .8
+マイマイ> 魚[さかな] さん 、 すみません ！ | Sorry, fish!
+shibao laugh
+* react shibao laugh
+* sound splash
+しばお> 魚[さかな] も 、 笑[わら]って=笑う います=いる よ 。 | The fish are laughing, too.
+&= always
+% お皿[さら] | The Plate
+[n5river wide time=evening] The sun's going down over the river. Shibao has something for Maimai.
+* noise crickets
+maimai 84 plain
+shibao 250 happy
+しばお> お皿[さら] が 、 ほしい です ね 。 | You wanted a plate, right?
+maimai shock
+マイマイ> はい ！ 大[おお]きい お皿[さら] ！ | Yes! A big plate!
+[tone close] A big white plate. There's a blue fish painted in the middle of it.
+* noise none
++ xn5bplate 170 100 190
+* sound sparkle
+* wait 1.6
+しばお> この お皿[さら] は 、 魚屋[さかなや] で 、 使[つか]いません=使う 。 | I don't use this plate in the shop. | off
+しばお> 魚[さかな] が 、 もう います=いる から 。 | There's already a fish on it. | off
+[n5river wide time=evening] The plate is on top of Maimai's shell. It's wider than the shell is.
+* noise crickets
+maimai 84 love
+shibao 250 happy
++ xn5bplate 62 86 76 id=dish
+マイマイ> ありがとう ございます ！ | Thank you very much!
+* wait .5
+* move dish 66 140 in=.6 by=drop
+* hide dish
+* sound pop
+* wait .5
+* sound pick-up
+* wait .5
+shibao shock
+しばお> えっ 。 | Huh?
+maimai smug
+マイマイ> 中[なか] は 、 広[ひろ]い です よ 。 | It's roomy inside.
+* mark shell
+* wait 1
+マイマイ> しばお さん 、 日曜日[にちようび] は 、 何[なに] を します=する か 。 | Shibao, what do you do on Sundays?
+shibao puzzled
+しばお> 日曜日[にちようび] ？ 魚[さかな] を 、 売[う]ります=売る 。 … どうして ？ | Sundays? I sell fish. ...Why?
+* wait .8
+maimai sweat
+マイマイ> … いい 天気[てんき] です ね 。 | ...Nice weather, isn't it?
+&= before
+[xn5batbarber wide time=evening] The barber looks for a red chair that isn't there any more. Maimai looks pleased.
+maimai 84 smug
+goro 252 shock
+マイマイ> 中[なか] です 。 広[ひろ]い です よ 。 | Inside. It's roomy.
+&= next | 木曜日[もくようび] の 午後[ごご] | Thursday Afternoon
+[xn5batclinic wide] A clinic with its doors shut. Maimai the snail has a bandage on their one and only foot.
+maimai 84 cry
++ xn5bbandage 104 176 60
+マイマイ> 足[あし] が 、 痛[いた]い です ！ | My foot hurts!
+? しばお さん は 、 どうして 針[はり] を 使[つか]いません=使う か 。 | 水曜日[すいようび] は 、 魚[さかな] が 友達[ともだち] だ から 。 | 針[はり] を 忘[わす]れた=忘れる から 。 | 魚[さかな] が いない=いる から 。
+= friends | He sells fish on all the other days. On Wednesdays he just wants to sit with them. | Why doesn't Shibao use a hook?
+^ しばお さん は 、 毎日[まいにち] 、 魚[さかな] を 売[う]ります 。 でも 、 水曜日[すいようび] は 、 友達[ともだち] です 。
+? 川[かわ] に 、 魚[さかな] が います=いる か 。 | はい 、 たくさん います=いる 。 | いいえ 、 いません=いる 。 | 一匹[いっぴき] だけ います=いる 。
+= | Shibao says たくさんいます, and they keep jumping. He just doesn't catch them. | Are there fish in the river?
+^ しばお さん は 「 たくさん います 」 と 言[い]いました 。 釣[つ]りませんが=釣る 、 います 。
+? マイマイ の うち に 、 今[いま] 、 何[なに] が あります=ある か 。 | 絵[え] と 、 椅子[いす] と 、 お皿[さら] | 魚[さかな] と 、 針[はり] | 帽子[ぼうし] と 、 はさみ
+= shell | Fumi's drawing went in on Monday, Gorō's chair on Tuesday, and now the plate. What's it all for? | What's in Maimai's shell now?
+^ 月曜日[げつようび] は 絵[え] 、 火曜日[かようび] は 椅子[いす] 、 水曜日[すいようび] は お皿[さら] です 。
+~ います is for living things and あります is for things: 魚がいます, 針がありません. On a shop's shelf, a fish is a thing: 魚がありません.
+^ 川[かわ] の 魚[さかな] は 「 います 」 。 店[みせ] の 魚[さかな] は 「 あります 」 です 。
