@@ -9,7 +9,7 @@ export const ARMS = w('down hip up wave out hold front cam ear cheek chin head b
 export const WEAR = w('work coat apron yukata scarf blanket overcoat uniform'), HATS = w('sun flat rail news ears');
 export const VIEWS = w('wide mid close');
 export const BACKGROUNDS = w('room nightroom kitchen office cafe shop station carriage gate street park class library museum clinic stage lift liftopen shrine onsen beach mountain night nightsea snow rain rainy window pane tone focus flash shock speed tabletop platform lostoffice corridor oldline oldlineopen oldcarriage cab lake paving nightfield');
-BACKGROUNDS.push(...w('n5longago n5river n5midriver'));
+BACKGROUNDS.push(...w('n5longago n5river n5midriver n5sea n5shore n5school n5hall n5ashiyu n5dark n5deep n5tunneltrain'));
 export const TIMES = w('day dawn evening night'), WEATHER = w('none rain snow petals wind'), CUTS = w('cut fade wipe iris');
 // Sounds made from recordings in the shared sound library. Loops play in the background, with * noise.
 export const RECORDED = w('door-slide door-open door-close knock footsteps running train-pass train-brake thunder phone-buzz phone-ring keyboard paper page-turn stamp-thud dishes pour kettle cloth umbrella-open splash clock-tick camera-shutter whoosh pop boing slide-up slide-down drum-roll rimshot sad-sting record-scratch sparkle thump crash robot-beep applause laugh cat-meow heartbeat');
@@ -35,7 +35,7 @@ export const PROPS = w(`
   van rearmirror alarm alarmring coffee chest devil devilsad devilhold water oldphoto kingcat diagram classphoto resignation track clockfive clockeight oldticket
   pawold pawpage lastpage openbook stampbook sketchbook memo rejected lakemap finger finger2 form formsealed formblank formflat formblankflat formsealedflat namelist trainplan resignback papercup papercuphot inkpad hanko taiyaki taiyakibag mailbag envelopebag tray ruler redpencil lamp ledgers slippers mailslot envelope lowtable stampdesk armchair doorway shutdoor stand stall trainopen trainshut lasttrain lasttrainopen lasttrainwindow traininside traindoors console
   n5page2 n5thinkl n5thinkr n5pad n5fishbook n5books n5lunch n5quiet n5bigplant
-  n5page3 n5page3oil n5page4 n5last3 n5last4 n5croquette n5half n5halves n5coins n5rock n5paper n5stall n5oilystamp n5kids n5boat n5farboat n5over n5farover n5box n5boxopen n5eyes
+  n5page3 n5page3oil n5page4 n5last3 n5last4 n5croquette n5half n5halves n5coins n5rock n5paper n5vest n5vestbig n5vestcat n5pole n5futon n5quilt n5page5old n5page5 n5last5 n5last5b n5atschool n5class n5hands n5board n5boardnear n5page6old n5page6 n5last6 n5pool n5sand n5sandlow n5newgate n5stone n5eyesharu n5eyesmike n5eyesother n5eyesmaimai n5eyesponko n5othercat n5page7old n5page7 n5last7 n5last7b n5towel n5page4old n5page3done n5stall n5oilystamp n5kids n5boat n5farboat n5over n5farover n5box n5boxopen n5eyes
 `);
 export const HELD = w(`
   box key mop phone umbrella cake camera clock photo pudding onigiri jug bill paper blank book club fork spoon bag suitcase plant lantern daruma bonsai trash bird crow roomba scales robot sign

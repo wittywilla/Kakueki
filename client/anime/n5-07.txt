@@ -1,0 +1,272 @@
+# a-n5-7 | N5 | 長[なが]い トンネル | The Long Tunnel
+@ kind anime
+@ series my-first-local-train 7
+@ subtitles on
+@ about The train stops in a tunnel and the lights go out. Four voices answer Haru. Then there's a fifth.
+@ stamp ticket double #3D3A5C #C98A12 | トンネル | TONNERU | train 50 54 130; moon 74 34 45 ink=2
+@ cast ハル haru B Haru
+@ cast ミケ mike n Mike
+@ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
+@ cast マイマイ maimai T Maimai
+@ cast 車掌 boss U Conductor
+@ cast くまだ kumada C Kumada
+@ word スタンプ | a stamp, the kind you collect
+@ word トンネル | a tunnel
+@ word ポンコツ | Ponkotsu, the robot at the gate
+@ word マイマイ | Maimai, a snail
+@ word くまだ | Kumada, a family name
+@ word 急行[きゅうこう] | an express train
+@ word 各駅[かくえき] | a local train, which stops at every station
+@ word 車掌[しゃしょう] | the conductor of a train
+@ word けんぞう | Kenzō, a man's first name
+@ word 二匹[にひき] | two animals
+@ word 一匹[いっぴき] | one animal
+@ word 一台[いちだい] | one machine
+@ word ニャー | meow
+@ word ピー | beep
+@ word たい焼[や]き | a fish-shaped cake with sweet beans inside
+@ word 友[とも]だち | a friend
+@ word うそ | a lie, "no way!"
+@ word 首[くび] | a neck
+@ word ライト | a light
+[carriage wide] On the train. Haru, Mike, Ponkotsu and Maimai, the snail, ride together. A town goes by outside.
+* noise train
+haru 46 happy
+mike 122 happy
+maimai 196 happy
+ponkotsu 290 plain lcd=休
+マイマイ> この 電車[でんしゃ] は 、 急行[きゅうこう] です か 。 | Is this train an express?
+ミケ> 各駅[かくえき] です 。 | It's a local.
+maimai sad
+* wait .6
+ハル> ポンコツ さん は 、 今日[きょう] も 休[やす]み です か 。 | Do you have today off too, Ponkotsu?
+ponkotsu sweat
+ポンコツ3号> はい 。 明日[あした] も 、 休[やす]み です 。 | Yes. And tomorrow.
+haru plain
+* wait .8
+車掌> 次[つぎ] は 、 トンネル です 。 とても 長[なが]い トンネル です 。 | Next stop, Tonneru. It's a very long tunnel. | off
+mike shock
+* wait .6
+[n5dark close cut=cut] Everything is black.
+* noise none
+* sound train-brake
+* wait 1
+* sound thump
+* wait .8
+ハル> … 電気[でんき] が … 。 | ...The lights... | off
+* titles
+% 誰[だれ] が いますか | Who's There?
+[n5dark close] In the dark, two round white eyes open, and look left and right.
+* sound heartbeat
++ n5eyesharu 76 88 130
+ハル> … みんな 、 いますか=いる 。 | ...Is everybody here? | off
+* wait .8
++ n5eyesmike 150 128 120
+* sound pop
+ミケ> います=いる 。 | I'm here. | off
++ n5eyesmaimai 214 92 110
+* sound pop
+マイマイ> います=いる … 。 | I'm here... | off
++ n5eyesponko 282 84 110
+* sound beep
+ポンコツ3号> ピー 。 います=いる 。 | Beep. I'm here. | off
+* wait .5
+ハル> 全部[ぜんぶ] で 、 四人[よにん] です ね 。 | So that's four people. | off
+* wait .6
+ミケ> … 人[ひと] は 、 一人[ひとり] です 。 | ...There's only one person. | off
+[n5dark close] Four pairs of eyes, all of different shapes. The yellow pair and the pair on stalks look very serious.
++ n5eyesharu 76 88 130
++ n5eyesmike 150 128 120
++ n5eyesmaimai 214 92 110
++ n5eyesponko 282 84 110
+ミケ> わたし は 、 一匹[いっぴき] です 。 | I'm one animal. | off
+マイマイ> わたし も 、 一匹[いっぴき] です 。 | I'm one animal, too. | off
+ポンコツ3号> わたし は 、 一台[いちだい] です 。 | I'm one machine. | off
+* mark count
+ハル> … 一人[ひとり] と 、 二匹[にひき] と 、 一台[いちだい] です 。 | ...So one person, two animals, and one machine. | off
+ミケ> はい 。 | Correct. | off
+* wait 1
+* sound cat-meow
+box> ニャー 。 | Meow.
+* wait 1.4
+[n5dark close] All four pairs of eyes are wide open.
++ n5eyesharu 76 84 160
++ n5eyesmike 150 126 150
++ n5eyesmaimai 214 92 130
++ n5eyesponko 282 84 130
+ハル> … ミケ さん 。 今[いま] 、 「 ニャー 」 と 言[い]いました=言う か 。 | ...Mike. Did you just say "meow"? | off
+ミケ> 言[い]いません=言う でした=です 。 | I did not. | off
+ハル> 本当[ほんとう] です か 。 | Really? | off
+* wait .6
+ミケ> … 本当[ほんとう] です 。 | ...Really. | off
+% ライト | The Light
+[n5dark close] Two green eyes open at the far side. They're thin, like a cat's.
++ n5eyesharu 60 88 120
++ n5eyesmike 126 128 110
++ n5eyesmaimai 184 92 100
++ n5eyesponko 244 84 100
+* wait .8
++ n5eyesother 312 122 110
+* wait 1.2
+* mark cats
+ハル> … 二匹[にひき] … じゃない=だ です 。 三匹[さんびき] です … ！ | ...Not two animals... Three...! | off
+マイマイ> 怖[こわ]い です ！ 怖[こわ]い です ！ | I'm scared! I'm scared! | off
+ポンコツ3号> わたし の 目[め] は 、 ライト です 。 | My eyes are lights. | off
+ハル> ライト ！ ？ | Lights?! | off
+[n5dark mid time=night] A faint glow in the dark comes from Ponkotsu. Haru can just be seen beside it.
+ponkotsu 226 plain lcd=？
+haru 92 shock
+?> ポンコツ3号 | どう します=する か 。 | What should I do? | ハル
+- right | ライト を つけて=つける ください ！ | Turn the lights on, please!
+- near | ライト を 開[あ]けて=開ける ください ！ | Open the lights, please! | 開[あ]けて=開ける … ？ ライト は 、 ドア じゃない=だ です よ 。 | Open...? A light isn't a door, you know.
+- wrong | ライト を 消[け]して=消す ください ！ | Turn the lights off, please! | 消[け]します=消す 。 ピー 。 … 今[いま] も 、 暗[くら]い です 。 | Turning off. Beep. ...It's dark already.
+[n5dark close] The two biggest eyes begin to shine, brighter and brighter.
++ n5eyesponko 170 84 190
+ポンコツ3号> ピー … 。 三[さん] 、 二[に] 、 一[いち] … ！ | Beep... Three, two, one...! | off
+* sound drum-roll
+* wait .6
+[n5tunneltrain wide cut=cut] For one moment there's light. Haru, Mike, Maimai and Ponkotsu stand frozen. At the end of the seats sits a small gray cat with green eyes, and a red bag round its neck.
+* sound camera-shutter
++ n5othercat 312 166 90
+haru 36 shock
+mike 98 shock
+maimai 172 shock
+ponkotsu 236 proud lcd=！
+* wait 2
+[n5dark close cut=cut] Black again.
+* sound slide-down
+* wait .6
+ポンコツ3号> … すみません 。 終[お]わり です 。 | ...Sorry. That's all. | off
+* wait .6
++ n5eyesharu 90 88 130
++ n5eyesmike 170 128 120
+* mark bag
+ハル> ミケ さん ！ 猫[ねこ] です ！ 首[くび] に 、 かばん が ありました=ある ！ | Mike! It's a cat! It had a bag round its neck! | off
+* wait 1
+ミケ> … ニャー 。 | ...Meow. | off
+ハル> 今[いま] 、 言[い]いました=言う ね ！ | You said it that time! | off
+[n5dark close] The green eyes have come closer. Haru's round eyes look at them.
++ n5eyesharu 96 92 140
++ n5eyesmike 30 136 90
++ n5eyesother 236 112 150
+* wait 1.2
+[n5dark mid time=night] In the last of Ponkotsu's glow, Mike and Haru can just be seen.
+mike 60 puzzled
+haru 156 plain
+ponkotsu 272 tired lcd=…
+?> ミケ | … ハル 。 あの 猫[ねこ] に 、 何[なに] か 言[い]います=言う か 。 | ...Haru. Do you want to say something to that cat? | ハル
+- right | こんにちは 。 ハル です 。 | Hello. I'm Haru.
+- near | こんにちは 。 ハル です か 。 | Hello. Am I Haru? | … それ は 、 わたし に 聞[き]いて=聞く ください 。 はい 、 ハル です 。 | ...That's a question for me. Yes, you're Haru.
+- wrong | さようなら 。 | Goodbye. | … 早[はや]い です ね 。 | ...That was quick.
+[n5dark close] The green eyes close slowly, and open again. It looks like a smile.
++ n5eyesother 170 100 200 id=them
+* wait 1
+* hide them
+* wait 1
++ n5eyesother 170 100 200
+* sound cat-meow
+box> ニャー 。 | Meow.
+* wait 1
+[n5tunneltrain wide cut=fade] The lights are on again. Haru, Mike, Maimai and Ponkotsu look at the end of the seats. There's nobody there.
+* noise train
+haru 42 puzzled
+mike 112 sweat
+maimai 180 plain
+ponkotsu 250 plain lcd=？
+* wait 1
+ハル> … いません=いる 。 | ...It's gone.
+ポンコツ3号> 一人[ひとり] と 、 二匹[にひき] と 、 一台[いちだい] です 。 | One person, two animals, and one machine.
+&= before
+[tabletop close] The last page, one morning. An answer in crooked black letters.
+* noise none
++ n5last6 170 100 155
+box> はい 。 おやすみなさい=おやすみ 。 | Yes. Good night. | write
+[station wide time=evening] Ponkotsu stands at the station beside something tall under a white cloth.
+* noise platform
++ n5newgate 236 190 112 back
+ponkotsu 130 sad lcd=？
+* wait 1.2
+ミケ> ポンコツ さん は 、 明日[あした] も 休[やす]み です 。 | Ponkotsu has tomorrow off, too. | off
+&= good | こんにちは 、 ハル です | Hello, I'm Haru | つけてください is "please turn it on". You said hello to somebody you couldn't even see, and told them your name.
+^ 電気[でんき] や ライト は 、 「 つけます=つける 」 と 「 消[け]します=消す 」 です 。 はじめて の 人[ひと] に は 、 名前[なまえ] を 言[い]います=言う 。
+[n5tunneltrain mid cut=fade] Haru finds something on the seat and holds it up: a small fish-shaped cake.
+* noise train
+haru 110 shock down,hold hold=taiyaki,r
+mike 240 love
+* wait .6
+ハル> たい焼[や]き … ？ 誰[だれ] の です か 。 | A taiyaki...? Whose is this?
+ミケ> … 友[とも]だち から です 。 | ...It's from a friend.
+* wait .8
+&= oops | 暗[くら]い 、 暗[くら]い | So, So Dark | つけます is "turn on" and 消します is "turn off". And さようなら usually comes at the end.
+^ 「 つけます=つける 」 は 明[あか]るく なります 。 「 消[け]します=消す 」 は 暗[くら]く なります 。 「 さようなら 」 は 、 帰[かえ]る 時[とき] に 言[い]います=言う 。
+[n5dark close missed=1 cut=fade] Black. Not even one eye can be seen.
+* noise none
+ポンコツ3号> ライト を 、 消[け]しました=消す 。 | I turned off the lights. | off
+ポンコツ3号> 目[め] も 、 消[け]しました=消す 。 | I turned off my eyes, too. | off
+ハル> … どこ です か 、 ポンコツ さん ！ | ...Where are you, Ponkotsu?! | off
+* sound thump
+マイマイ> 痛[いた]い です ！ | Ow! | off
+[n5tunneltrain mid missed=2 cut=fade] Haru waves goodbye to an empty seat. Mike looks at Haru.
+* noise train
+haru 110 sad down,wave
+mike 240 plain
+ハル> さようなら … 。 名前[なまえ] を 、 聞[き]きたかった=聞く です 。 | Goodbye... I wanted to ask its name.
+ミケ> また 来[き]ます=来る よ 。 毎日[まいにち] … あ 。 | It'll be back. It comes every... oh.
+haru shock
+mike sweat
+* wait .8
+&= always
+% みんな の 猫[ねこ] | Everyone's Cat
+[n5deep wide cut=wipe] A small station inside the tunnel, with brick walls and two yellow lights. Haru presses the stamp down at a wooden desk.
+* noise none
++ stampdesk 172 194 100
+haru 84 happy front,front
+mike 262 plain
+* sound stamp-thud
+! ポン
+* wait 1
+[tabletop close] The page for the tunnel. In crooked letters: I'm not scared! In neat ones: liar! And then, small and crooked: I'm scared.
++ n5page7 170 100 155
+* wait 1.6
+ハル> 「 怖[こわ]くない=怖い ！ 」 「 うそ ！ 」 「 怖[こわ]い … 」 … 。 | "I'm not scared!" "Liar!" "I'm scared..."... | off
+[nightroom wide time=night cut=fade] Night. The old book lies open beside Haru, who is asleep on the futon. At the window there are two green eyes.
+* noise crickets
++ n5eyesother 262 76 60 back
++ n5futon 150 188 112 back
++ n5quilt 112 172 100
++ openbook 284 186 70
+haru 130 sleepy pose=bed
+* wait 1.8
+[tabletop close] The last page. Haru has written a question in pink.
++ n5last7 170 100 155
+ハル> 「 けんぞう さん の 猫[ねこ] です か 。 」 | "Is it your cat, Kenzō?" | write
+* wait 1
+[tabletop close time=dawn cut=fade] The next morning. Under the pink question there's an answer in crooked black letters.
+* noise birds
++ n5last7b 170 100 155
+* wait .6
+* mark cat
+box> いいえ 。 みんな の 猫[ねこ] です 。 | No. It's everyone's cat. | write
+* wait 1.2
+&= next | くまだ さん の りんご | Apples for a Bear
+[mountain wide] A mountain in the fall. Kumada, a big bear, stands beside Haru with an apple in one hand.
+* noise birds
+haru 90 happy
+kumada 240 happy hold=apple,r
+くまだ> はじめまして 。 くまだ です 。 | Nice to meet you. I'm Kumada.
+ハル> はじめまして 。 ハル です 。 | Nice to meet you. I'm Haru.
+* wait .8
+kumada puzzled
+くまだ> … はじめまして 。 くまだ です 。 | ...Nice to meet you. I'm Kumada.
+haru puzzled
+? 電車[でんしゃ] に 、 猫[ねこ] は 何匹[なんびき] いました=いる か 。 | 二匹[にひき] です 。 | 一匹[いっぴき] です 。 | 三匹[さんびき] です 。
+= cats | There was Mike, and the gray cat with the red bag. Maimai is an animal too, but a snail isn't a cat. | How many cats were on the train?
+^ ミケ と 、 かばん の ある 猫[ねこ] です 。 二匹[にひき] です 。 マイマイ は 、 猫[ねこ] じゃない=だ です 。
+? ミケ は 、 どうして 「 人[ひと] は 、 一人[ひとり] です 」 と 言[い]いました=言う か 。 | ミケ は 、 猫[ねこ] です から 。 | ハル が いません=いる から 。 | みんな が 人[ひと] です から 。
+= count | People are 一人, 二人. Small animals are 一匹, 二匹. Machines are 一台, 二台. Only Haru is a person. | Why did Mike say there's only one person?
+^ 人[ひと] は 「 一人[ひとり] 」 、 猫[ねこ] は 「 一匹[いっぴき] 」 、 機械[きかい] は 「 一台[いちだい] 」 です 。 人[ひと] は 、 ハル だけ です 。
+? 猫[ねこ] の 首[くび] に 、 何[なに] が ありました=ある か 。 | かばん です 。 | 切符[きっぷ] です 。 | ライト です 。
+= bag | When the light came on for a moment, there was a small red bag. What could a cat carry in it? | What was round the cat's neck?
+^ ライト が ついた 時[とき] 、 ハル は 、 赤[あか]い かばん を 見[み]ました=見る 。
+~ Counting changes with the thing: 一人 for people, 一匹 for small animals, 一台 for machines. つけてください is "please turn it on".
+^ 人[ひと] は 一人[ひとり] 、 二人[ふたり] 。 猫[ねこ] は 一匹[いっぴき] 、 二匹[にひき] 。 機械[きかい] は 一台[いちだい] 、 二台[にだい] です 。

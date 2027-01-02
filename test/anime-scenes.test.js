@@ -19,8 +19,8 @@ const SHOWN = {
 };
 // Drawn in anime-sets-n5.js.
 const N5 = {
-  'piece of paper|sign': 'n5quiet n5lunch n5over n5farover', 'book(?!s|case)': 'n5page2 n5fishbook', 'Mike|cat': 'n5rock', 'Haru(?!\'s feet)': 'n5paper', 'photo(graph)?': 'n5longago', 'page': 'n5page2 n5page3 n5page3oil n5page4 n5last3 n5last4',
-  'desk': 'n5over n5farover', 'tray': 'n5stall n5oilystamp', 'stall': 'n5stall', 'bench': 'n5kids', 'coins': 'n5coins', 'river': 'n5river n5midriver', 'boat': 'n5boat n5farboat',
+  'piece of paper|sign': 'n5quiet n5lunch n5over n5farover', 'book(?!s|case)': 'n5page2 n5fishbook', 'Mike|cat': 'n5rock n5othercat n5eyesother', 'tunnel': 'n5deep n5dark n5page7', 'Haru(?!\'s feet)': 'n5paper n5last4 n5last5b n5last7 n5eyesharu', 'briefcase|bag': 'n5othercat', 'photo(graph)?': 'n5longago', 'page': 'n5page2 n5page3 n5page3oil n5page4 n5page4old n5last3 n5last4 n5page5 n5last5 n5last5b n5page6 n5last6 n5page7 n5last7 n5last7b',
+  'desk': 'n5over n5farover n5atschool', 'clock': 'n5school', 'gate': 'n5school', 'corridor': 'n5hall', 'foot bath': 'n5pool', 'hourglass': 'n5sand n5sandlow', 'flat stone': 'n5stone', 'tray': 'n5stall n5oilystamp', 'stall': 'n5stall', 'bench': 'n5kids', 'coins': 'n5coins', 'river': 'n5river n5midriver n5shore n5page4 n5page4old', 'beach|sea': 'n5sea', 'bank': 'n5river n5shore', 'boat': 'n5boat n5farboat n5page4', 'life jackets?': 'n5vest n5vestbig n5vestcat', 'wooden box': 'n5box n5boxopen', 'window': 'nightroom',
   'croquettes?': 'n5croquette n5half n5halves n5stall n5oilystamp n5page3', 'taiyaki': 'taiyaki', 'plant': 'n5bigplant', 'mountain of books': 'n5books', 'notepad': 'n5pad',
 };
 for (const [word, by] of Object.entries(N5)) SHOWN[word] = [SHOWN[word], by].filter(Boolean).join(' ');
