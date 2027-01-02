@@ -6,7 +6,7 @@
 # regions
 @ r-hokkaido | region | 北海道地方 | ほっかいどうちほう | Hokkaido region | 1 | 142.8,43.4
 @ r-tohoku | region | 東北地方 | とうほくちほう | Tohoku region | 2,3,4,5,6,7 | 140.6,39
-~ It means "east-north". Japanese puts east and west first.
+~ It means "east-north". Old names put east or west first. The compass direction is the other way around: 北東[ほくとう].
 @ r-kanto | region | 関東地方 | かんとうちほう | Kanto region | 8,9,10,11,12,13,14 | 139.7,36
 @ r-chubu | region | 中部地方 | ちゅうぶちほう | Chubu region | 15,16,17,18,19,20,21,22,23 | 137.7,36
 ~ It means "the middle part", and that's just where it is.
@@ -97,7 +97,7 @@
 - 横浜[よこはま] の 港[みなと] が 有名[ゆうめい] です 。 東京[とうきょう] の すぐ 南[みなみ] です 。 | 東京都[とうきょうと] の 南[みなみ] に 接[せっ]し 、 港町[みなとまち] 横浜[よこはま] が あります 。 | It's just south of Tokyo, and has the port of Yokohama. | map
 @ niigata | pref | 新潟県 | にいがたけん | Niigata | 15 | 138.9,37.4 | capital=niigata-city
 ~ 新 is usually しん or あたら(しい). In place names it's often にい.
-- 佐渡[さど] に 、 昔[むかし] 金[きん] を とった 山[やま] が あります 。 世界遺産[せかいいさん] です 。 | 2024 年[ねん] に 、 佐渡島[さど] の 金山[きんざん] が 世界文化遺産[せかいぶんかいさん] に なりました 。 | The old gold mines on Sado Island became a World Heritage site in 2024. | unesco
+- 佐渡[さど] に 、 昔[むかし] 金[きん] を とった 山[やま] が あります 。 世界遺産[せかいいさん] です 。 | 2024 年[ねん] に 、 佐渡[さど] の 金山[きんざん] が 世界文化遺産[せかいぶんかいさん] に なりました 。 | The old gold mines on Sado Island became a World Heritage site in 2024. | unesco
 - 冬[ふゆ] 、 雪[ゆき] が とても たくさん 降[ふ]ります 。 | 山沿[やまぞ]い を 中心[ちゅうしん] に 、 日本[にほん] でも 有数[ゆうすう] の 豪雪地帯[ごうせつちたい] です 。 | Some of the heaviest snow in Japan falls on its mountains. | jma-snow
 - 日本[にほん] で いちばん 長[なが]い 川[かわ] が 、 ここ で 海[うみ] に 出[で]ます 。 | 日本[にほん]一[いち] 長[なが]い 川[かわ] が 、 ここ で 海[うみ] に 注[そそ]ぎます 。 | The longest river in Japan reaches the sea here. | mlit-river
 - お米[こめ] で とても 有名[ゆうめい] です 。 | 米[こめ] の 収穫量[しゅうかくりょう] が 、 全国[ぜんこく] でも 特[とく]に 多[おお]い 県[けん] です 。 | It's one of Japan's top rice-growing prefectures. | maff-rice
@@ -181,7 +181,7 @@
 - みかん を たくさん 作[つく]ります 。 | みかん の 収穫量[しゅうかくりょう] が 全国[ぜんこく]一[いち] です 。 | It grows more mikan oranges than anywhere else in Japan. | maff-fruit
 - 梅[うめ]干[ぼ]し で とても 有名[ゆうめい] です 。 | 梅[うめ] の 収穫量[しゅうかくりょう] が 全国[ぜんこく]一[いち] で 、 梅干[うめぼ]し も 有名[ゆうめい] です 。 | It grows the most ume in Japan, and is famous for pickling them. | maff-fruit
 @ tottori | pref | 鳥取県 | とっとりけん | Tottori | 31 | 133.85,35.35 | capital=tottori-city
-~ 鳥 is とり and 取 is と(る) or とり. Say とり and とり together quickly, and you get とっとり.
+~ 鳥 is とり and 取 is と(る) or とり. A way to remember it: say とり and とり together quickly, and you get とっとり.
 - 青[あお]い 模様[もよう] の 布[ぬの] を 作[つく]ります 。 「 弓浜絣[ゆみはまがすり] 」 です 。 | 藍[あい]染[ぞ]め の 綿織物[めんおりもの]「 弓浜絣[ゆみはまがすり] 」 が 伝統工芸[でんとうこうげい] です 。 | Its craft is Yumihama-gasuri, a cotton cloth with indigo patterns. | meti
 - 梨[なし] で 有名[ゆうめい] です 。 | 梨[なし] の 産地[さんち] と して 知[し]られて います 。 | It's known for its pears. | maff-fruit
 - 人[ひと] が いちばん 少[すく]ない です 。 | 都道府県[とどうふけん] の 中[なか] で 、 人口[じんこう] が 最[もっと]も 少[すく]ない です 。 | It has the fewest people of all 47. | stat-pop
@@ -350,7 +350,7 @@
 @ shimonoseki | city | 下関市 | しものせきし | Shimonoseki | 35 | 130.941,33.958
 - 本州[ほんしゅう] の いちばん 西[にし] の 市[し] です 。 「 ふぐ 」 と いう 魚[さかな] が 有名[ゆうめい] です 。 | 本州[ほんしゅう] の 西[にし]の端[はし] に あり 、 ふぐ で 知[し]られて います 。 | At the western tip of Honshu, and known for pufferfish. | gsi-ends
 @ kitakyushu | city | 北九州市 | きたきゅうしゅうし | Kitakyushu | 40 | 130.875,33.883
-- 九州[きゅうしゅう] の いちばん 北[きた] の 大[おお]きな 町[まち] です 。 | 九州[きゅうしゅう] の 北[きた]の端[はし] に ある 大都市[だいとし] です 。 | A big city at the northern tip of Kyushu. | map
+- 昔[むかし] の 大[おお]きな 鉄[てつ] の 工場[こうじょう] が 世界遺産[せかいいさん] です 。 海[うみ] の すぐ 向[む]こう は 本州[ほんしゅう] です 。 | 古[ふる]い 製鉄所[せいてつじょ] が 世界文化遺産[せかいぶんかいさん] で 、 海峡[かいきょう] の 向[む]こう は 本州[ほんしゅう] です 。 | Its old steelworks are a World Heritage site, and Honshu is just across the strait. | unesco
 @ sasebo | city | 佐世保市 | させぼし | Sasebo | 42 | 129.715,33.18
 - 近[ちか]く の 海[うみ] に 、 200 より 多[おお]い 島[しま] が あります 。 | 200 余[あま]り の 島[しま] が 集[あつ]まる 九十九島[くじゅうくしま] が あります 。 | More than 200 islands crowd the sea beside it. | city
 @ beppu | city | 別府市 | べっぷし | Beppu | 44 | 131.491,33.285

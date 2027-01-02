@@ -24,8 +24,8 @@ export function changeFor(n, box) {
 // slots: [{ id, price, hot, state }], where state is '', 'out' (sold out) or 'soon' (being prepared).
 // box: the coins it can give as change. When there are too few, the "no change" lamp is on.
 // How people can pay. coins: true or false. bills: 'both', 'old' (it doesn't know the newest ones) or '' (no bill slot). ways: any of WAYS. down: there's a reader, but it's switched off.
-//   ic a transit card   emoney another e-money card   tap a card with the contactless mark   chip a card you insert   qr you show your code to the camera   scan you read the sticker with your phone   app the maker's own app
-export const WAYS = ['ic', 'emoney', 'tap', 'chip', 'qr', 'scan', 'app'], READS = ['ic', 'emoney', 'tap', 'chip', 'qr'];
+//   ic a transit card   emoney another e-money card   tap a card with the contactless mark   chip a card you insert (ticket machines only)   qr you show your code to the camera   scan you read the sticker with your phone   app the maker's own app
+export const WAYS = ['ic', 'emoney', 'tap', 'chip', 'qr', 'scan', 'app'], READS = ['ic', 'emoney', 'tap', 'qr'];
 // What each thing in a wallet can be used for. abroad is a phone bought outside Japan, without the chip that Japanese transit and e-money readers need.
 export const ITEMS = { ic: ['ic'], emoney: ['emoney'], credit: ['tap', 'chip'], plain: ['chip'], qr: ['qr', 'scan'], app: ['app'], abroad: [] };
 export function makeMachine({ slots, old = false, card = true, pay = {}, box = { 10: 15, 50: 5, 100: 15, 500: 3 }, many = false, lucky = false } = {}) {
@@ -82,10 +82,10 @@ const COLD = '#1F6FB8', HOT = '#C8372D', BODY = '#7CC4AE', EDGE = '#4B8E7B', DAR
 // A coin or bill, drawn simply: the right color, the hole and the number. Bills have no portrait, so nothing looks like real money.
 const COIN = { 1: ['#DDE3E6', 20], 5: ['#D8B34A', 22], 10: ['#B8733C', 23.5], 50: ['#CBD3D8', 21], 100: ['#CBD3D8', 22.6], 500: ['#D9BE6A', 26.5] };
 export function coinAt(n, x, y, k = 1) {
-  if (n >= 1000) { const q = { 1000: '#9DB8CF', 2000: '#A9C29A', 5000: '#C3A3C9', 10000: '#CDB58A' }[n]; return `<g transform="translate(${x} ${y}) scale(${k})">${r(-27, -13, 54, 26, '#F7F4EA', 2, `stroke="${DARK}" stroke-width="1"`) + r(-24, -10, 48, 20, q, 1, 'opacity=".55"') + c(16, 0, 6, '#F7F4EA') + p('M11 2q5-8 10 0z', q) + t(-7, 4, n, DARK, n > 9999 ? 9.5 : 11)}</g>`; }
+  if (n >= 1000) { const q = { 1000: '#9DB8CF', 2000: '#A9C29A', 5000: '#C3A3C9', 10000: '#CDB58A' }[n]; return `<g transform="translate(${x} ${y}) scale(${k})">${r(-27, -13, 54, 26, '#F7F4EA', 2, `stroke="${DARK}" stroke-width="1"`) + r(-24, -10, 48, 20, q, 1, 'opacity=".55"') + c(16, 0, 6, '#F7F4EA') + p('M11 2q5-8 10 0z', q) + t(-7.5, 3.4, n, DARK, n > 9999 ? 8.2 : 9.5)}</g>`; }
   const [q, d] = COIN[n], a = d / 2;
   return `<g transform="translate(${x} ${y}) scale(${k})">${c(0, 0, a, q, `stroke="${DARK}" stroke-width=".9"`) + (n === 500 ? c(0, 0, a * .72, '#CFD6DA', 'stroke="#8C7A3C" stroke-width=".6"') : c(0, 0, a * .82, 'none', 'stroke="#00000030" stroke-width=".8"'))
-    + (n === 5 || n === 50 ? c(0, 0, 2.6, '#F7F4EA', `stroke="${DARK}" stroke-width=".8"`) + t(0, a - 2.2, n === 5 ? '五' : 50, DARK, 6.4) : t(0, n === 500 ? 3.2 : 4, n, DARK, n > 99 ? 9 : 11))}</g>`;
+    + (n === 5 || n === 50 ? c(0, 0, 2.6, '#F7F4EA', `stroke="${DARK}" stroke-width=".8"`) + t(0, a * .82 - 1.3, n === 5 ? '五' : 50, DARK, 4.9) : t(0, n > 99 ? 2.5 : 4, n, DARK, n === 500 ? 7 : n > 99 ? 6.6 : 11))}</g>`;
 }
 export const coinPic = (n, size = 44) => { const note = n >= 1000; return `<svg viewBox="${note ? '-29 -15 58 30' : '-15 -15 30 30'}" width="${note ? size * 1.5 : size}" height="${note ? size * .78 : size}" aria-hidden="true">${coinAt(n, 0, 0)}</svg>`; };
 
@@ -126,7 +126,7 @@ function readerArt(m) {
   if (m.reader && m.down) return r(30, 384, 68, 76, '#1F2B31', 8, 'stroke="#5B6C74" stroke-width="1.5"') + `<g transform="rotate(-3 64 422)">${r(36, 402, 56, 40, '#FFFDF2', 2) + t(64, 420, '調整中', '#C8372D', 13.5) + t(64, 435, '現金のみ', DARK, 11)}</g>`;
   if (m.reader) return r(30, 384, 68, 76, '#1F2B31', 8, `stroke="${m.refused ? '#FF6B57' : m.picked !== null ? '#FFD45C' : '#8FA4AC'}" stroke-width="${m.refused || m.picked !== null ? 3 : 1.5}"`) + c(91, 391, 3, m.refused ? '#FF6B57' : '#6FE8BC')
     + (has('ic') || has('emoney') || has('tap') ? r(46, 394, 36, 23, '#F7F4EA', 3) + r(46, 399, 36, 4, '#E0755A') + ln('M52 422q12 7 24 0', '#8FD3E8', 2) + t(64, 441, m.refused ? 'このカードは' : has('ic') ? 'ICカード' : has('emoney') ? '電子マネー' : 'クレジット', '#fff', m.refused ? 10 : 10.5) : qr(47, 394, 1.9))
-    + (m.refused ? t(64, 455, '使えません', '#FF9A8C', 10.5) : has('chip') ? r(40, 446, 48, 5, '#05090C', 2, 'stroke="#8FA4AC" stroke-width="1"') + t(64, 458, 'カード挿入', '#fff', 7.5) : has('qr') ? r(36, 446, 56, 11, '#05090C', 3) + c(43, 451.5, 3.4, '#4A8BA2', 'stroke="#fff" stroke-width=".8"') + t(69, 455, 'コード', '#fff', 9.5) : t(64, 455, 'タッチ', '#fff', 10.5));
+    + (m.refused ? t(64, 455, '使えません', '#FF9A8C', 10.5) : has('qr') ? r(36, 446, 56, 11, '#05090C', 3) + c(43, 451.5, 3.4, '#4A8BA2', 'stroke="#fff" stroke-width=".8"') + t(69, 455, 'コード', '#fff', 9.5) : t(64, 455, 'タッチ', '#fff', 10.5));
   if (has('scan')) return r(30, 384, 68, 76, '#FFFFFF', 5, 'stroke="#8A3F78" stroke-width="2.5"') + qr(45, 389, 2.2) + t(64, 441, 'スマホで', '#6E2F60', 11) + t(64, 454, '読み取る', '#6E2F60', 11);
   if (has('app')) return r(30, 384, 68, 76, '#FFFFFF', 5, 'stroke="#8A3F78" stroke-width="2.5"') + markAt('app', 64, 408, 1.5) + t(64, 441, '専用アプリ', '#6E2F60', 11) + t(64, 454, 'が使えます', '#6E2F60', 10.5);
   return r(30, 384, 68, 76, '#4D616A', 8) + r(34, 400, 60, 42, '#FFFDF2', 3) + t(64, 418, m.bills ? '現金' : '硬貨', '#C8372D', 16) + t(64, 436, 'のみ', '#C8372D', 14);

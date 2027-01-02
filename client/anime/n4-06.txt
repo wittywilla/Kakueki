@@ -56,7 +56,7 @@
 * clock 8:02
 * noise rain
 mimi 130 plain down,hold hold=n4closed,r,84
-ken 260 proud down,hold hold=mic,r,70 wear=uniform hat=rail
+ken 260 proud down,hold hold=n4mic,r wear=uniform hat=rail
 * wait .6
 ケン> えー 、 今日[きょう] 、 二番線[にばんせん] に は 、 屋根[やね] が ありません=ある 。 工事中[こうじちゅう] です 。 | Um, {今日 today}, (there) {ありません is no} {屋根 roof} on {二番線 platform two}. (It) {です is} {工事中 under construction}.
 * wait .6

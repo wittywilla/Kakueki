@@ -12,7 +12,7 @@
 経営|けいえい|vs|management
 採用|さいよう|vs|adoption; hiring
 交渉|こうしょう|vs|negotiation
-催促|さいそく|vs|chasing someone up
+催促|さいそく|vs|pressing someone for an answer or payment
 検討|けんとう|vs|thinking it over, considering
 把握|はあく|vs|getting a clear picture of
 # Society|しゃかい|shakai
@@ -47,10 +47,10 @@
 思い切って|おもいきって|adv|taking the plunge and doing it
 あいにく|あいにく|adv|unfortunately
 いわゆる|いわゆる|adv|so-called
-かえって|かえって|adv|on the contrary
+かえって|かえって|adv|having the opposite effect
 とりあえず|とりあえず|adv|for now
 一応|いちおう|adv|just in case, more or less
-いっせいに|いっせいに|adv|all at once
+いっせいに|いっせいに|adv|all together, at the same moment
 # Actions|どうさ|dousa
 補う|おぎなう|v5|to make up for, fill in
 避ける|さける|v1|to avoid
@@ -62,5 +62,5 @@
 怠る|おこたる|v5|to neglect
 妨げる|さまたげる|v1|to get in the way of
 備える|そなえる|v1|to prepare for
-見逃す|みのがす|v5|to overlook
+見逃す|みのがす|v5|to miss (a show, a chance); let someone off
 引き受ける|ひきうける|v1|to take on

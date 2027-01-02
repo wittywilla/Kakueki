@@ -3,7 +3,7 @@
 橋|はし|2|bridge
 端|はし|0|edge
 雨|あめ|1|rain
-飴|あめ|0|sweet, candy
+飴|あめ|0|candy
 鮭|さけ|1|salmon
 酒|さけ|0|alcohol
 牡蠣|かき|1|oyster

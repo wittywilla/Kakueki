@@ -67,14 +67,14 @@ mei 190 shock head,head wear=overcoat hat=sun
 * noise heavy-rain
 + vending 60 132 124
 mimi 150 shock out,down ears=down hold=bag,r
-ken 250 angry down,hold hold=mic,r,70 wear=uniform hat=rail
+ken 250 angry down,hold hold=n4mic,r wear=uniform hat=rail
 ケン> お客様[きゃくさま] に 、 お知[し]らせ します=する ！ 台風[たいふう] の ため 、 電車[でんしゃ] は 、 全部[ぜんぶ] 、 止[と]まりました=止まる 。 | (This) is an {お知らせ announcement} for {お客様 passengers}! {全部 All} the {電車 trains} have {止まりました stopped} {ため because of} the {台風 typhoon}.
 ケン> 今日[きょう] は 、 もう 、 来[き]ません=来る 。 | (They) {来ません won't come} {もう any more} {今日 today}.
 ケン> 橋[はし] は 、 通[とお]れません=通る 。 線路[せんろ] の 近[ちか]く は 、 危[あぶ]ない です 。 | (You) {通れません can't cross} the {橋 bridge}. {近く Near} the {線路 tracks}, (it) {です is} {危ない dangerous}.
 ケン> ベンチ に 座[すわ]って=座る 、 お待[ま]ち ください ！ | {ください Please} {座って sit} on a {ベンチ bench} and {お待ち wait}!
 * wait .5
 [station mid time=evening] Ken lowers the microphone. He can't help himself.
-ken 170 smug down,hold hold=mic,r,70 wear=uniform hat=rail
+ken 170 smug down,hold hold=n4mic,r wear=uniform hat=rail
 * wait .6
 ケン> 台風[たいふう] … 。 たい … ふう 。 | {台風 Typhoon}... {たい Tie}... {ふう phew}.
 * sound rimshot
@@ -86,7 +86,7 @@ ken sweat
 * titles
 [platform wide time=evening weather=rain] Mei holds up a sign in the wind.
 * noise heavy-rain
-mei 190 puzzled hold,hold hold=memo,both wear=overcoat hat=sun
+mei 190 puzzled hold,hold hold=memo,both wear=overcoat hat=sun k=.84 g=163
 ?> メイ | ミミ ！ 電車[でんしゃ] は 、 来[く]る ？ | {ミミ Mimi}! Will the {電車 train} {来る come}? | ミミ | write
 - right | 今日[きょう] は 、 もう 来[こ]ない=来る そう です 。 | (They) {そう+です say} (it) {来ない won't come} {もう any more} {今日 today}.
 - near | 今日[きょう] は 、 もう 来[こ]なさそう=来る です 。 | (It) {来なさそう+です doesn't seem to be coming} {もう any more} {今日 today}. | 「 来[こ]なさそう=来る 」 ？ … ミミ が 、 そう 思[おも]う だけ ？ じゃ 、 来[く]る かもしれない ね 。 待[ま]って=待つ みる ！ | "{来なさそう Doesn't seem to be coming}"? ...{ミミ Mimi} {だけ just} {思う thinks} {そう so}? {じゃ Then} (it) {かもしれない might} {来る come}. (I) will {待って+みる try waiting}!
@@ -100,7 +100,7 @@ mei 196 sad hold,hold hold=memo,both pose=sit wear=overcoat hat=sun face=-1
 メイ> お腹[なか] 、 すいた=すく ね … 。 | (I) am {お腹+すいた hungry}... | write
 * wait .6
 [station wide time=evening weather=rain] Mimi is holding a rice ball, and looks at it.
-mimi 170 plain down,hold hold=onigiri,r,100
+mimi 170 plain down,hold hold=onigiri,r,100 k=.93 g=163
 * sound cloth
 * wait .8
 mimi happy hold,hold hold=sketchbook,both,80
@@ -110,7 +110,8 @@ mimi happy hold,hold hold=sketchbook,both,80
 + bench 196 156 120 back
 + n4seven 246 128 90 back
 mei 196 love hold,hold hold=memo,both pose=sit wear=overcoat hat=sun face=-1
-メイ> いい なあ ！ じゃ 、 見[み]せて=見せる ！ 見[み]て=見る 、 食[た]べた=食べる 気[き] に なる から ！ | {いい Lucky}! {じゃ Then} {見せて show} (me)! (I) will {見て look}, and {気+なる feel as if} (I) {食べた ate}! | write
+メイ> いい なあ ！ 見[み]せて=見せる ！ | {いい Lucky}! {見せて Show} (me)! | write
+メイ> 食[た]べた=食べる 気[き] に なる から ！ | {から Because} (I'll) {気+なる feel as if} (I) {食べた ate}! | write
 * wait .5
 [station wide time=evening weather=rain] Mimi holds the rice ball up.
 mimi 170 happy down,up hold=onigiri,r,100
@@ -188,8 +189,8 @@ mom 170 sad wear=overcoat
 ^ 人[ひと] や 動物[どうぶつ] に は 「 いる 」 、 もの に は 「 ある 」 を 使[つか]います 。 「 来[こ]ない そう です 」 は 、 ほか の 人[ひと] から 聞[き]いた こと です 。 「 ここ に いる よ 」 は 、 メイ が 一番[いちばん] ほしかった 言葉[ことば] でした 。
 [station wide time=night weather=rain] Ken holds the lamp up beside Mimi's sketchbook, as steady as he can.
 * noise wind
-mimi 120 plain hold,hold hold=sketchbook,both,84
-ken 230 proud hold,down hold=n4lamp,l,80 wear=uniform hat=rail
+mimi 120 plain hold,hold hold=sketchbook,both,84 k=.93 g=163
+ken 230 proud hold,down hold=n4lamp,l,80 wear=uniform hat=rail k=.9 g=163
 * wait 1.2
 ミミ> わたし は 、 ここ に 、 いる よ 。 | {わたし I} {いる am} {ここ here}. | write
 * wait 1
@@ -208,8 +209,8 @@ ken 240 shock out,out wear=uniform hat=rail
 * wait .8
 [station wide time=night weather=rain] Mimi writes again, in much bigger letters. Ken holds up the lamp.
 * noise wind
-mimi 120 angry hold,hold hold=sketchbook,both,100
-ken 230 sweat hold,down hold=n4lamp,l,80 wear=uniform hat=rail
+mimi 120 angry hold,hold hold=sketchbook,both,100 k=.93 g=163
+ken 230 sweat hold,down hold=n4lamp,l,80 wear=uniform hat=rail k=.9 g=163
 * wait 1
 ミミ> わたし は 、 ここ に 、 いる よ ！ | {わたし I} {いる am} {ここ here}! | write
 * wait 1

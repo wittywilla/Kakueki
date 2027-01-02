@@ -5,7 +5,7 @@
 朝[あさ] の 六時[ろくじ] に 開[あ]きます 。|It opens at six in the morning.
 とても 早[はや]い です ね 。|That's very early, isn't it?
 
-パン は 二十[にじゅう] ぐらい あります 。|There are about twenty kinds of bread.
+パン は 二十種類[にじゅっしゅるい] ぐらい あります 。|There are about twenty kinds of bread.
 一番[いちばん] 人気[にんき] の パン は 、 りんご の パン です 。|The most popular one is the apple bread.
 甘[あま]くて 、 とても おいしい です 。|It's sweet, and really delicious.
 
@@ -25,9 +25,9 @@
 白[しろ]くて 、 小[ちい]さい 猫[ねこ] です 。|It was a small white cat.
 猫[ねこ] は 、 窓[まど] の 近[ちか]く に 座[すわ]りました 。|The cat sat down by the window.
 
-電車[でんしゃ] の 人[ひと] は 、 みんな 静[しず]か に 見[み]て いました 。|Everyone on the train watched quietly.
+お客[きゃく]さん は 、 みんな 静[しず]か に 見[み]て いました 。|Everyone on the train watched quietly.
 猫[ねこ] は 、 三[みっ]つ 目[め] の 駅[えき] で 降[お]りました 。|The cat got off at the third station.
-駅[えき] の 前[まえ] に 、 魚屋[さかなや] が あります 。|There's a fishmonger's in front of that station.
+駅[えき] の 前[まえ] に 、 魚屋[さかなや] が あります 。|There's a fish shop in front of that station.
 
 駅員[えきいん] は 言[い]いました 。|The station attendant had this to say.
 「 切符[きっぷ] は ありません でした 。 でも 、 とても いい お客[きゃく]さん でした 。 」|"There was no ticket. But it was a very good passenger."
@@ -37,7 +37,7 @@
 * 電車[でんしゃ] の 中[なか] で 、 何[なに] を します か 。|What do you do on the train?
 + 本[ほん] を 読[よ]みます 。|I read a book.
 + 音楽[おんがく] を 聞[き]きます 。|I listen to music.
-+ 窓[まど] の 外[そと] を 見[み]ます 。|I look out of the window.
++ 窓[まど] の 外[そと] を 見[み]ます 。|I look out the window.
 ~ 三つ目 is "the third". Add 目 to a counting word and you can say how many stops away something is.
 
 @ w-n5-seasons | N5 | Seasons | Weather | 明日[あした] は 雪[ゆき] です|Snow tomorrow | park-room | アオイ
@@ -57,7 +57,7 @@
 ?8 日曜日[にちようび] の 天気[てんき] は どう です か 。 | いい です | 雨[あめ] です | 雪[ゆき] です
 * どの 季節[きせつ] が 好[す]き です か 。|Which season do you like?
 + 春[はる] が 好[す]き です 。 花[はな] が きれい です 。|I like spring. The flowers are beautiful.
-+ 夏[なつ] が 好[す]き です 。 海[うみ] に 行[い]きます 。|I like summer. I go to the sea.
++ 夏[なつ] が 好[す]き です 。 海[うみ] に 行[い]きます 。|I like summer. I go to the beach.
 + 冬[ふゆ] が 好[す]き です 。 雪[ゆき] が 好[す]き です 。|I like winter. I like snow.
 
 @ w-n5-animals | N5 | Animals | Lost and found | 犬[いぬ] を 探[さが]して います|Looking for a dog | park-room | ハル
@@ -72,7 +72,7 @@
 
 モモ を 見[み]た 人[ひと] は 、 駅[えき] の 人[ひと] に 話[はな]して ください 。|If you've seen Momo, please tell the station staff.
 
-モモ が 帰[かえ]りました ！ パン屋[や] の 前[まえ] に 座[すわ]って いました 。 ありがとうございました 。|Momo's back! She was sitting in front of the bakery. Thank you, everyone.
+モモ が 帰[かえ]って きました ！ パン屋[や] の 前[まえ] に 座[すわ]って いました 。 ありがとうございました 。|Momo's back! She was sitting in front of the bakery. Thank you, everyone.
 ?3 モモ は どんな 犬[いぬ] です か 。 | 茶色[ちゃいろ] で 、 耳[みみ] が 大[おお]きい | 白[しろ]くて 、 小[ちい]さい | 黒[くろ]くて 、 足[あし] が 長[なが]い
 ?7 モモ は 何[なに] が 嫌[きら]い です か 。 | 大[おお]きい 音[おと] | 人[ひと] | 公園[こうえん]
 ?9 モモ は どこ に いました か 。 | パン屋[や] の 前[まえ] | 公園[こうえん] の 中[なか] | 駅[えき] の 中[なか]
@@ -102,9 +102,9 @@
 + 先生[せんせい] に なりたい です 。|I'd like to be a teacher.
 + 家[いえ] で 仕事[しごと] が したい です 。|I'd like to work from home.
 
-@ w-n5-tech | N5 | Technology | Letters | おばあさん の 電話[でんわ]|Grandma's phone | home-room | メイ
+@ w-n5-tech | N5 | Technology | Letters | おばあさん の スマホ|Grandma's phone | home-room | メイ
 私[わたし] の おばあさん は 、 八十[はちじゅっ]歳[さい] です 。|My grandma is eighty.
-先月[せんげつ] 、 新[あたら]しい 電話[でんわ] を 買[か]いました 。|Last month, she bought a new phone.
+先月[せんげつ] 、 新[あたら]しい スマホ を 買[か]いました 。|Last month, she bought a new phone.
 初[はじ]め は 、 全然[ぜんぜん] 分[わ]かりません でした 。|At first, she couldn't work it at all.
 私[わたし] は 、 毎日[まいにち] おばあさん に 教[おし]えました 。|I taught her every day.
 
@@ -113,13 +113,14 @@
 花[はな] の 写真[しゃしん] と 、 晩[ばん]ご飯[はん] の 写真[しゃしん] です 。|They're of flowers, and of her dinner.
 
 昨日[きのう] の 写真[しゃしん] は 、 おばあさん の 指[ゆび] でした 。|Yesterday's photo was of her finger.
-?2 おばあさん は 何[なに] を 買[か]いました か 。 | 新[あたら]しい 電話[でんわ] | 新[あたら]しい カメラ | 新[あたら]しい テレビ
-?6 おばあさん は 毎日[まいにち] 何[なに] を します か 。 | 写真[しゃしん] を 送[おく]ります | 手紙[てがみ] を 書[か]きます | 電話[でんわ] を 買[か]います
+?2 おばあさん は 何[なに] を 買[か]いました か 。 | 新[あたら]しい スマホ | 新[あたら]しい カメラ | 新[あたら]しい テレビ
+?6 おばあさん は 毎日[まいにち] 何[なに] を します か 。 | 写真[しゃしん] を 送[おく]ります | 手紙[てがみ] を 書[か]きます | スマホ を 買[か]います
 ?8 昨日[きのう] の 写真[しゃしん] は 何[なん] でした か 。 | 指[ゆび] | 花[はな] | 晩[ばん]ご飯[はん]
-* 電話[でんわ] で 、 何[なに] を します か 。|What do you do on your phone?
+* スマホ で 、 何[なに] を します か 。|What do you do on your phone?
 + 写真[しゃしん] を 撮[と]ります 。|I take photos.
 + 友達[ともだち] と 話[はな]します 。|I talk to my friends.
 + 日本語[にほんご] を 勉強[べんきょう] します 。|I study Japanese.
+~ Mei writes おばあさん, as families do at home and in letters like this one. When you talk politely about your own grandmother, say 祖母, just as you say 母 for your own mother.
 
 @ w-n5-town | N5 | Our town | What's on | 土曜日[どようび] の 祭[まつ]り|Saturday's festival | shrine-room | ハナ
 今週[こんしゅう] の 土曜日[どようび] 、 神社[じんじゃ] で 祭[まつ]り が あります 。|This Saturday, there's a festival at the shrine.
@@ -146,9 +147,9 @@
 日本語[にほんご] に は 、 便利[べんり] な 言葉[ことば] が あります 。|Japanese has some handy words.
 「 どうも 」 です 。|One of them is "dōmo".
 
-友達[ともだち] に 会[あ]いました 。 「 どうも 。 」|You meet a friend. "Dōmo."
+近所[きんじょ] の 人[ひと] に 会[あ]いました 。 「 どうも 。 」|You meet a neighbor. "Dōmo."
 お茶[ちゃ] を もらいました 。 「 どうも 。 」|Someone gives you tea. "Dōmo."
-店[みせ] で 、 人[ひと] の 前[まえ] を 通[とお]ります 。 「 どうも 。 」|You walk past someone in a shop. "Dōmo."
+店[みせ] で 、 人[ひと] の 前[まえ] を 通[とお]ります 。 「 どうも 。 」|You walk past someone in a store. "Dōmo."
 
 とても 短[みじか]い です が 、 いろいろ な 意味[いみ] が あります 。|It's very short, but it has lots of meanings.
 「 こんにちは 」 と 「 ありがとう 」 と 「 すみません 」 です 。|It's "hello", "thank you" and "excuse me".
@@ -157,7 +158,7 @@
 ?6 「 どうも 」 は どんな 言葉[ことば] です か 。 | 短[みじか]くて 、 意味[いみ] が 多[おお]い | 長[なが]くて 、 難[むずか]しい | 古[ふる]くて 、 使[つか]いません
 ?4 お茶[ちゃ] を もらいました 。 「 どうも 」 の 意味[いみ] は 何[なん] です か 。 | ありがとう | こんにちは | さようなら
 ?8 先生[せんせい] に は 、 何[なに] が いい です か 。 | ありがとうございます | どうも | やあ
-* 好[す]き な 日本語[にほんご] の 言葉[ことば] は 何[なん] です か 。|What's your favourite Japanese word?
+* 好[す]き な 日本語[にほんご] の 言葉[ことば] は 何[なん] です か 。|What's your favorite Japanese word?
 + 「 ありがとう 」 が 好[す]き です 。|I like "arigatō".
 + 「 猫[ねこ] 」 です 。 かわいい です から 。|"Neko", because cats are cute.
 + たくさん あります 。|I have lots.

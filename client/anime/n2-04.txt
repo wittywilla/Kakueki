@@ -49,6 +49,10 @@
 @ word 申[もう]し訳[わけ]なくて | feeling sorry, ashamed
 @ word 試[ため]したかった | wanted to try out
 @ word 預[あず]かった | took in to look after
+@ word 悩[なや]み | a worry
+@ word 知[し]らせ | news, a notice
+@ word 運[はこ]び | a stage reached (〜運びとなりました, it has been arranged that)
+@ word 飛[と]ばしました | went at full speed
 [lostoffice wide time=dawn] Monday morning. Aoki is first in. One sheet of paper lies in the middle of the desk, perfectly straight.
 * clock 8:40
 * noise office
@@ -58,7 +62,7 @@
 ken 20 happy from=left by=walk
 ken 60 plain
 * wait .6
-青木> … 係長[かかりちょう] の 字[じ] じゃ ない=ある な 。 | ...That's not the chief's writing.
+青木> … 何[なん] だ 、 これ 。 | ...What's this?
 * sound door-open
 penda 292 sleepy from=right by=walk hold=bag,l
 ペン田> おはよう 。 何[なん] だ 、 それ は 。 | Morning. What's that?
@@ -71,7 +75,7 @@ ken puzzled
 + n2fyi 170 100 150
 * sound paper
 * mark memo
-青木> 「 ご参考[さんこう] まで 」 。 … 「 遺失物係[いしつぶつがかり] に つきまして=つく は 、 発展的[はってんてき] 解消[かいしょう] を 含[ふく]め=含める 、 体制[たいせい] を 見直[みなお]す 運[はこ]び=運ぶ と なりました=なる 」 。 | "For your information." ..."With regard to Lost Property, it has come about that the structure will be reviewed, up to and including a progressive dissolution." | off
+青木> 「 ご参考[さんこう] まで 」 。 … 「 遺失物係[いしつぶつがかり] に つきまして=つく は 、 発展的[はってんてき] 解消[かいしょう] を 含[ふく]め=含める 、 体制[たいせい] を 見直[みなお]す 運[はこ]び と なりました=なる 」 。 | "For your information." ..."With regard to Lost Property, it has come about that the structure will be reviewed, up to and including a progressive dissolution." | off
 [lostoffice mid] Penda and Aoki on either side of the sheet. Penda's eyebrows are slowly rising.
 * noise office
 ken 92 puzzled hold=paper,both
@@ -85,7 +89,7 @@ penda love
 ken sweat
 青木> あの 、 係長[かかりちょう] 。 「 解消[かいしょう] 」 が 、 ついて=つく います=いる 。 | Um, Chief. There's a "dissolution" on the end.
 penda proud
-ペン田> 悩[なや]み=悩む が 解消[かいしょう] する 。 いい こと じゃ ない=ある か 。 | It dissolves our troubles. What's wrong with that?
+ペン田> 悩[なや]み が 解消[かいしょう] する 。 いい こと じゃ ない=ある か 。 | It dissolves our troubles. What's wrong with that?
 ペン田> それに 、 ここ を 見[み]ろ=見る 。 「 見直[みなお]す 」 と ある 。 やっと 、 私[わたし]たち は 見直[みなお]された=見直す ん だ 。 | And look here. It says "review". They've finally seen us in a better light.
 ken puzzled
 青木> その 「 見直[みなお]す 」 です か ね … 。 | I'm not sure it's that kind of review...
@@ -113,7 +117,7 @@ penda 284 plain
 ponkotsu 172 proud from=left by=slide
 * sound robot-beep
 ポンコツ3号> ピッ 。 社内[しゃない] 文書[ぶんしょ] の 翻訳[ほんやく] 機能[きのう] が 、 あります=ある 。 | Beep. I have a function for translating company documents.
-青木> 何[なん] 語[ご]=語る から 、 何[なん] 語[ご]=語る に ？ | From what language into what?
+青木> 何[なん] 語[ご] から 、 何[なん] 語[ご] に ？ | From what language into what?
 * wait .5
 ponkotsu happy
 ポンコツ3号> 丁寧[ていねい] な 日本語[にほんご] から 、 本当[ほんとう] の 日本語[にほんご] に 、 です 。 | From polite Japanese into real Japanese.
@@ -179,12 +183,12 @@ boss offL by=walk
 * noise office
 maimai 176 happy from=right by=slide in=4
 * wait .6
-マイマイ> 急行便[きゅうこうびん] で ー す=する 。 | Express deliveryyy!
+マイマイ> 急行便[きゅうこうびん] でーす=です 。 | Express deliveryyy!
 ken 72 shock from=left by=run
 青木> マイマイ さん ！ それ 、 いつ 出[で]た=出る 手紙[てがみ] です か 。 | Maimai! When was that letter sent?
 * wait .8
 maimai proud
-マイマイ> 水曜[すいよう] です 。 今回[こんかい] は 、 飛[と]ばしました=飛ぶ よ 。 | Wednesday. I really flew this time.
+マイマイ> 水曜[すいよう] です 。 今回[こんかい] は 、 飛[と]ばしました=飛ばす よ 。 | Wednesday. I really flew this time.
 [tabletop close] The invitation, close up. There's a date on it, and the date is last Friday.
 + n2invite 170 100 150
 * sound paper
@@ -197,7 +201,7 @@ maimai 250 happy
 青木> … 今日[きょう] は 、 十五日[じゅうごにち] です 。 | ...Today's the fifteenth.
 * wait 1
 maimai puzzled
-マイマイ> では 、 三日前[みっかまえ] に 、 間[ま]に合[あ]って=間に合う いた=いる はず です ね 。 | Then it should have been in time three days ago.
+マイマイ> では 、 三日前[みっかまえ] なら 、 間[ま]に合[あ]って=間に合う いました=いる ね 。 | Then three days ago, I'd have been on time.
 * sound rimshot
 * wait .8
 maimai sad
@@ -299,7 +303,7 @@ ken laugh
 penda 150 sweat front,front hold=n2umbrellas,both
 ken 270 shock
 * sound umbrella-open
-ペン田> うち=うつ に 、 全部[ぜんぶ] 入[はい]る だろう か 。 | I wonder if they'll all fit in my apartment.
+ペン田> うち に 、 全部[ぜんぶ] 入[はい]る だろう か 。 | I wonder if they'll all fit in my apartment.
 * wait .6
 ken sweat
 青木> 入[はい]りません=入る ！ … 返[かえ]しましょう=返す 。 持[も]ち主[ぬし] に 、 全部[ぜんぶ] 。 | They won't! ...Let's give them back. To their owners, all of them.
@@ -333,7 +337,7 @@ ken plain
 ポンコツ3号> 機械[きかい] も 、 発展的[はってんてき] に 、 解消[かいしょう] されます=する か 。 | Do machines get progressively dissolved as well?
 * wait 1.4
 ken sad
-青木> … しない=する よ 。 翻訳[ほんやく] なし で 、 言[い]うよ=言う 。 | ...No. And you don't need to translate that.
+青木> … しない=する よ 。 翻訳[ほんやく] なし で 、 言[い]うよ=言う 。 | ...No. And I'm saying that straight, with no translation.
 * react ponkotsu relieved
 * wait 1.2
 [office mid time=night cut=fade] One more office, upstairs. Ōgami sits at his desk in the light of a lamp. It's covered in paper balls.
@@ -342,10 +346,11 @@ ken sad
 * sound clock-tick
 boss 200 tired specs=up
 + desk 190 190 150
-+ lamp 262 140 60
-+ n2ball 96 162 30
-+ n2ball 126 168 24
-+ n2ball 304 166 28
++ lamp 296 170 60
++ n2ballheap 128 168 60
++ n2ballsfew 250 170 54
++ n2ball 78 176 50
++ n2ball 170 180 46
 * sound paper
 * wait 1.6
 大神> … 「 発展的[はってんてき] 」 なんて 、 だれ が 考[かんが]えた=考える ん だ 。 | ..."Progressive." Who comes up with these words?
@@ -368,7 +373,7 @@ ken 60 puzzled
 penda 300 puzzled
 青木> 「 最新[さいしん] の システム 」 … ？ | "The latest system"...?
 ペン田> ポンコツ は 、 どこ へ 行[い]った=行く 。 | Where's Ponkotsu?
-? ペン田[だ] は 、 初[はじ]め 、 紙[かみ] の 内容[ないよう] を どう 思[おも]いました=思う か 。 | 係[かかり] に とって=とる 、 いい 知[し]らせ=知らせる だ と 思[おも]いました=思う 。 | 係[かかり] が なくなる と 、 すぐ に わかりました 。 | だれか の いたずら だ と 思[おも]いました=思う 。
+? ペン田[だ] は 、 初[はじ]め 、 紙[かみ] の 内容[ないよう] を どう 思[おも]いました=思う か 。 | 係[かかり] に とって=とる 、 いい 知[し]らせ だ と 思[おも]いました=思う 。 | 係[かかり] が なくなる と 、 すぐ に わかりました 。 | だれか の いたずら だ と 思[おも]いました=思う 。
 = memo | Penda heard 発展, "progress", and stopped listening. They even measured the wall for a window. | What did Penda think of the sheet at first?
 ^ 「 発展[はってん] 」 と いう 言葉[ことば] だけ を 聞[き]いて 、 よく なる 話[はなし] だ と 思[おも]い込[こ]みました 。 窓[まど] まで つける つもり でした 。
 ? 大神[おおがみ] 部長[ぶちょう] は 、 なぜ はっきり 言[い]いません=言う でした か 。 | 申[もう]し訳[わけ]なくて=申し訳ない 、 直接[ちょくせつ] 言[い]えなかった=言う から です 。 | 翻訳[ほんやく] の 機能[きのう] を 、 試[ため]したかった=試す から です 。 | 本当[ほんとう] の こと を 、 知[し]らなかった=知る から です 。

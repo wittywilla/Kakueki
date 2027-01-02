@@ -69,7 +69,7 @@ kid angry
 ソラ> … なんでも ない 。 | ...(It) is {なんでも+ない nothing}.
 * wait .6
 [platform wide time=dawn] Across the tracks, Mei holds up a sign.
-mei 180 puzzled hold,hold hold=memo,both wear=overcoat hat=sun
+mei 180 puzzled hold,hold hold=memo,both wear=overcoat hat=sun k=.84 g=163
 メイ> ソラ さん 、 どう した=する の ？ 学校[がっこう] は ？ 朝[あさ]ごはん は ？ | {ソラ Sora}, {どう+した what's wrong}? {学校 School}? {朝ごはん Breakfast}? | write
 * wait .6
 [station close time=dawn] Sora frowns.
@@ -119,13 +119,13 @@ kid plain down,down
 * wait .5
 [station mid time=dawn] Ken marches in with a microphone.
 * noise platform
-ken 170 proud down,hold hold=mic,r,70 from=right by=walk wear=uniform hat=rail
+ken 170 proud down,hold hold=n4mic,r from=right by=walk wear=uniform hat=rail
 ケン> 元気[げんき] が ない とき は 、 冗談[じょうだん] です ！ 大[おお]きい 声[こえ] で … | {とき When} (you) {ない have no} {元気 energy}, (the answer) {です is} a {冗談 joke}! In a {大きい loud} {声 voice}...
 [station wide time=dawn] Mimi jumps up with their hands out to stop Ken.
 + bench 50 156 110 back
 kid 50 angry ear,ear pose=sit
 mimi 130 shock out,out
-ken 260 shock down,hold hold=mic,r,70 wear=uniform hat=rail
+ken 260 shock down,hold hold=n4mic,r wear=uniform hat=rail
 * sound record-scratch
 ?> ケン | お客様[きゃくさま] ？ ソラ さん の ため に 、 何[なに] を したら=する いい です か 。 | {お客様 Excuse me}? {何 What} {いい should} (I) {したら do} {ため for} {ソラ Sora}? | ミミ
 - right | 静[しず]か に して=する あげて=あげる ください 。 | {ください Please} be {静か+して quiet} {あげて for their sake}.
@@ -138,7 +138,7 @@ ken plain
 [station wide time=dawn] Ken holds up a sign, facing the tracks. He has one hand over his mouth.
 * clock 8:08
 * noise none
-ken 170 smug hold,mouth hold=memo,l wear=uniform hat=rail
+ken 170 smug hold,mouth hold=memo,l wear=uniform hat=rail k=.9 g=163
 ケン> しーっ 。 四分間[よんぷんかん] 、 お願[ねが]い します=する 。 | {しーっ Shh}. {四分間 For four minutes}, {お願い+します please}. | write
 * wait .5
 [platform wide time=dawn] Across the tracks, Mei puts a hand over her mouth and nods.
@@ -174,7 +174,7 @@ mei 180 smug mouth,mouth wear=overcoat hat=sun
 * wait 1.6
 [station wide time=dawn] Ken has the microphone in his hand. He's sweating from the effort of saying nothing.
 * clock 8:11
-ken 180 sweat mouth,hold hold=mic,r,70 wear=uniform hat=rail
+ken 240 sweat mouth,hold hold=n4mic,r wear=uniform hat=rail
 * wait 1.4
 ! ぷるぷる
 * wait 1
@@ -209,7 +209,7 @@ mimi 138 sweat pose=sit
 ソラ> … まだ 、 聞[き]かないで=聞く ね 。 | ...{聞かないで Don't ask} {まだ yet}, OK?
 * wait .8
 [station wide time=dawn missed=2] Ken whispers into the microphone, as softly as he can.
-ken 170 smug down,hold hold=mic,r,70 wear=uniform hat=rail
+ken 170 smug down,hold hold=n4mic,r wear=uniform hat=rail
 ケン> … アルミ缶[かん] の 上[うえ] に … | ...{上 On} a {アルミ缶 can}... | whisper
 ソラ> しーっ ！ | {しーっ Shh}! | off
 ken shock

@@ -45,7 +45,7 @@
 % 夜[よる] の ステージ | The Night Stage
 [platform wide time=night] Another night, a few days later. Ken stands on the empty platform, holding a microphone as if it were a stage.
 * noise crickets
-ken 170 proud hip,hold hold=mic,r,70 wear=uniform hat=rail
+ken 170 proud hip,hold hold=n4mic,r wear=uniform hat=rail
 * wait .8
 ken happy
 ケン> えー 、 みなさん 、 こんばんは ！ ケン です ！ | Um, {みなさん everybody}, {こんばんは good evening}! (I) {です am} {ケン Ken}!
@@ -141,7 +141,7 @@ ken 176 shock pose=sit wear=uniform hat=rail face=-1
 * noise platform
 kid 120 yawn
 mimi 195 plain hold=bag,l
-ken 270 sweat down,hold hold=mic,r,70 wear=uniform hat=rail
+ken 270 sweat down,hold hold=n4mic,r wear=uniform hat=rail
 * sound heartbeat
 * wait .8
 ケン> ま 、 まもなく 、 一番線[いちばんせん] に 、 電車[でんしゃ] が まいります=まいる 。 | S-{まもなく soon}, a {電車 train} {まいります is coming up} on {一番線 platform one}.

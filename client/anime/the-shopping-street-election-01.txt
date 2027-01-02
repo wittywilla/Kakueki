@@ -29,7 +29,7 @@
 @ word 立候補[りっこうほ] | standing for election
 @ word コロッケ | a croquette
 @ word お豆腐[とうふ] | tofu
-@ word 一個[いっこ] | one (small thing)
+@ word 一丁[いっちょう] | one block (of tofu)
 @ word 試供品[しきょうひん] | a free sample
 @ word 目覚[めざ]まし時計[どけい] | an alarm clock
 @ word 街灯[がいとう] | a street light
@@ -64,11 +64,11 @@
 @ word インク | ink
 @ word 票[ひょう] | a vote
 @ word いつの間[ま]にか | before anyone noticed
-[tone close] A whiteboard with the results of a vote, in groups of pen strokes. Four, four, three, three.
+[tone close] A whiteboard with the results of a vote, in groups of pen strokes. Four, three, four, three.
 * noise none
 + xn2tally 170 100 150
 * wait 1
-江口> 花井[はない]さん 、 四票[よんひょう] 。 大森[おおもり]さん 、 四票[よんひょう] 。 ルミさん と 柴田[しばた]さん が 、 三票[さんびょう] ずつ 。 | Hanai, four votes. Ōmori, four. Rumi and Shibata, three each. | off
+江口> 大森[おおもり]さん 、 四票[よんひょう] 。 柴田[しばた]さん 、 三票[さんびょう] 。 花井[はない]さん 、 四票[よんひょう] 。 ルミさん 、 三票[さんびょう] 。 | Ōmori, four votes. Shibata, three. Hanai, four. Rumi, three. | off
 花井> 合[あ]わせて 、 十四票[じゅうよんひょう] 。 店[みせ] は 十四軒[じゅうよんけん] 。 ちょうど です ね 。 | Fourteen in all. Fourteen shops. That's everybody. | off
 * wait .8
 [xn2meeting mid] Eguchi gives the empty ballot box one last shake. Something rustles inside.
@@ -170,7 +170,7 @@ tomoe 248 happy from=right by=walk wear=apron hold=xn2tofu,both
 * wait .5
 花井> これ 、 余[あま]った=余る お豆腐[とうふ] 。 捨[す]てる より は 、 いい でしょう ？ | Some leftover tofu. Better than throwing it out, isn't it?
 江口> さっき 、 「 売[う]り切[き]れ 」 と 書[か]いて=書く ありました=ある けど 。 | A minute ago your sign said "sold out".
-花井> … 最後[さいご] の 一個[いっこ] は 、 いつも 余[あま]る の 。 | ...The last one's always left over.
+花井> … 最後[さいご] の 一丁[いっちょう] は 、 いつも 余[あま]る の 。 | ...The last one's always left over.
 [xn2arcade mid] Ten minutes later. Now it's Rumi, with a jar of hair wax.
 jun 92 sweat wear=apron
 satsuki 248 smug from=right by=walk hold=xn2hairwax,both
@@ -186,7 +186,7 @@ genzo 248 proud from=right by=walk hold=xn2alarm,both
 江口> 今[いま] 、 鳴[な]って=鳴る います=いる けど … 。 | It's ringing now, though...
 柴田> … 起[お]きろ=起きる と いう こと だ 。 | ...It's telling you to wake up.
 jun dizzy
-江口> 選挙[せんきょ] に 限[かぎ]って 、 みんな 、 やさしく なる 。 | Funny how everyone turns nice when there's an election. | think
+江口> 選挙[せんきょ] の とき に 限[かぎ]って 、 みんな 、 やさしく なる 。 | Funny how everyone turns nice when there's an election. | think
 % 投票[とうひょう] の 練習[れんしゅう] | A Practice Vote
 [xn2meeting wide cut=wipe] An upstairs room with tatami and three clocks, each showing a different time. Eguchi stands by the ballot box. Hanai, Shibata and Rumi wait their turn.
 * clock 16:00
@@ -250,7 +250,7 @@ genzo 298 angry
 * sound stamp-thud
 大森> おれ の 字[じ] は 、 でかい から な 。 すぐ わかる ぞ 。 | My handwriting's nice and big. You'll know it right away.
 花井> 秘密[ひみつ] 投票[とうひょう] です よ ！ | It's supposed to be a secret ballot!
-ルミ> 十二年[じゅうにねん] 前[まえ] の 、 夏祭[なつまつ]り の カレー も そう でした=です ね 。 声[こえ] が 大[おお]きい だけ で 。 | Just like the curry at the summer festival twelve years ago. All noise.
+ルミ> 十二年[じゅうにねん] 前[まえ] の 、 夏祭[なつまつ]り の カレー も 、 そう だった そう です ね 。 声[こえ] が 大[おお]きい だけ で 。 | I hear the curry at the summer festival twelve years ago was the same. All noise.
 genzo shock
 tomoe shock
 * sound gong

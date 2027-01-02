@@ -211,7 +211,7 @@ mimi g=94 k=.56
 ^ 「 言[い]おう と 思[おも]う 」 は 、 これから する こと です 。 「 言[い]った と 思[おも]う 」 は 、 もう した こと です 。 「 行[い]かなければ ならない 」 は 、 「 行[い]かない と 、 だめ だ 」 と いう 意味[いみ] です 。 言葉[ことば] は 間違[まちが]えました が 、 足[あし] は 止[と]まりません でした 。
 [station wide time=dawn missed=1] Ken has a microphone. Sora is hanging on to his arm.
 * noise platform
-ken 200 puzzled down,hold hold=mic,r,70 wear=uniform hat=rail
+ken 200 puzzled down,hold hold=n4mic,r wear=uniform hat=rail
 kid 130 angry down,out
 ソラ> 放送[ほうそう] は 、 だめ ！ | {だめ No} {放送 announcements}!
 * wait .8

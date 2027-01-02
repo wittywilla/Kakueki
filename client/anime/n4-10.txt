@@ -93,7 +93,7 @@ mei 96 shock cheek,cheek wear=overcoat hat=sun
 メイ> わあ … 。 いちご が 、 のって=のる いる ！ | {わあ Wow}... A {いちご strawberry} is {のって+いる on top}! | off
 * wait .8
 [platform wide time=dawn] Mei looks left and right. Then she looks across the tracks, and holds up a sign.
-mei 180 puzzled hold,hold hold=memo,both wear=overcoat hat=sun
+mei 180 puzzled hold,hold hold=memo,both wear=overcoat hat=sun k=.84 g=163
 ?> メイ | ミミ ！ だれか 、 見[み]た=見る ？ | {ミミ Mimi}! Did (you) {見た see} {だれか somebody}? | ミミ | write
 - right | 見[み]ました=見る 。 でも 、 まだ 、 言[い]えません=言う 。 | (I) {見ました saw} (somebody). {でも But} (I) {言えません can't say} {まだ yet}.
 - near | 見[み]えました=見える 。 でも 、 まだ 、 言[い]えません=言う 。 | (I) {見えました could see}. {でも But} (I) {言えません can't say} {まだ yet}. | 見[み]えた=見える ？ … ここ の ケーキ が ？ 目[め] が いい ん だ ね 。 | {見えた Could see}? ...The {ケーキ cake} {ここ here}? (Your) {目 eyes} {だ are} {いい good}, aren't they.
@@ -110,7 +110,7 @@ mimi C sweat ears=down
 % ケン の 放送[ほうそう] | Ken's Announcement
 [station wide time=dawn] Ken is peering at the other platform. He has a microphone. Sora is next to him.
 * clock 8:08
-ken 230 shock chin,hold hold=mic,r,70 wear=uniform hat=rail
+ken 230 shock chin,hold hold=n4mic,r wear=uniform hat=rail
 kid 120 plain
 ケン> あの 箱[はこ] 、 ケーキ だった ん です か ！ お誕生日[たんじょうび] ！ | {だった Was} {あの that} {箱 box} a {ケーキ cake}?! A {お誕生日 birthday}!
 * wait .4
@@ -131,7 +131,7 @@ mei 180 shock head,head wear=overcoat hat=sun
 [station wide time=dawn] Ken, Sora and Mimi are all looking at platform two.
 mimi 70 happy
 kid 165 happy up,up
-ken 260 happy down,hold hold=mic,r,70 wear=uniform hat=rail
+ken 260 happy down,hold hold=n4mic,r wear=uniform hat=rail
 ソラ> … 遅[おそ]かった=遅い 。 | ...{遅かった Too late}.
 * wait .6
 ?> ケン | 歌[うた] を 歌[うた]いましょう=歌う か ？ それとも … 。 | Shall (we) {歌いましょう sing} a {歌 song}? {それとも Or}... | ミミ
@@ -169,13 +169,13 @@ mei 90 puzzled pose=crouch wear=overcoat hat=sun
 メイ> … どこ に も 、 カメラ 、 ない よ ね 。 | ...(There) is {ない no} {カメラ camera} {どこ+に+も anywhere}, right?
 * wait .8
 [station wide time=dawn missed=2] Ken has been asked to be louder. He checks his microphone.
-ken 170 proud down,hold hold=mic,r,70 wear=uniform hat=rail
+ken 170 proud down,hold hold=n4mic,r wear=uniform hat=rail
 ケン> もっと 、 大[おお]きい 声[こえ] … 。 わかりました=わかる ！ | A {もっと+大きい louder} {声 voice}... (I) {わかりました understand}!
 * wait .8
 [station wide time=dawn] Ken means to sing quietly, but he has forgotten that he's holding a microphone. Sora claps both hands over their ears.
 * noise platform
 kid 110 shock ear,ear
-ken 240 proud up,hold hold=mic,r,70 wear=uniform hat=rail
+ken 240 proud up,hold hold=n4mic,r wear=uniform hat=rail
 ケン> ら ー ら ら ー ♪ | Laaa la laaa!
 * sound crash
 * wait .6

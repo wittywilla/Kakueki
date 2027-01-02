@@ -8,10 +8,10 @@
 - ありがとうございます 。 お金[かね] は 好[す]き です か 。|Thank you. Do you like money?|Most people do. いつ asks when.
 - ありがとうございます 。 お金[かね] は どこ です か 。|Thank you. Where's the money?|どこ asks where. You need いつ, when.
 おばあさん> 降[お]りる とき に 、 運賃箱[うんちんばこ] に 入[い]れます 。|You put it in the fare box when you get off.
-ミケ> 千円札[せんえんさつ] しか ありません が 、 大丈夫[だいじょうぶ] です か 。|I only have a 1,000-yen note. Is that all right?
-- 千円札[せんえんさつ] が 好[す]き です 。|I like 1,000-yen notes.|That doesn't ask anything.
-- 千円札[せんえんさつ] は ありません 。|I don't have a 1,000-yen note.|しか ありません means that's all you have.
-おばあさん> はい 。 前[まえ] の 機械[きかい] で 、 百円玉[ひゃくえんだま] に なります よ 。|Yes. The machine at the front will change it into 100-yen coins.
+ミケ> 千円札[せんえんさつ] しか ありません が 、 大丈夫[だいじょうぶ] です か 。|I only have a 1,000-yen bill. Is that all right?
+- 千円札[せんえんさつ] が 好[す]き です 。|I like 1,000-yen bills.|That doesn't ask anything.
+- 千円札[せんえんさつ] は ありません 。|I don't have a 1,000-yen bill.|しか ありません means that's all you have.
+おばあさん> はい 。 前[まえ] の 機械[きかい] で 両替[りょうがえ] できます よ 。|Yes. You can get change from the machine at the front.
 ? When does Mike pay? | When getting off | When getting on | At the station
 = To a friend | これ 、 駅[えき] 行[い]く ？ | Does this go to the station?
 
@@ -44,15 +44,15 @@
 ? Where is the new gate? | Ten minutes' walk away | Right next to the desk | In another building
 = To a friend | 今[いま] 、 何[なん] て 言[い]った ？ | What did it just say?
 
-@ n2-cancelled | N2/When plans change | けっこうの まどぐちで | The flight's off | sort out a cancelled flight at the counter | go-off
+@ n2-cancelled | N2/When plans change | けっこうの まどぐちで | The flight's off | sort out a canceled flight at the counter | go-off
 & 受付 | Airline counter
-受付> 申[もう]し訳[わけ] ございません 。 大雪[おおゆき] の ため 、 本日[ほんじつ] の 便[びん] は すべて 欠航[けっこう] と なりました 。|I'm very sorry. All of today's flights have been cancelled because of heavy snow.
+受付> 申[もう]し訳[わけ] ございません 。 大雪[おおゆき] の ため 、 本日[ほんじつ] の 便[びん] は すべて 欠航[けっこう] と なりました 。|I'm very sorry. All of today's flights have been canceled because of heavy snow.
 ミケ> 明日[あした] の 便[びん] に 振[ふ]り替[か]えて いただく こと は できます か 。|Would it be possible to move me to a flight tomorrow?
 ! 振[ふ]り替[か]え|The exact word for moving a booking to another flight.
 ! できます か|Asking whether it's possible is softer than asking them to do it.
-! いただけ|Asks for it as a favour.
+! いただく|Asks for it as a favor.
 受付> 午前[ごぜん] の 便[びん] は 満席[まんせき] です が 、 午後[ごご] なら 空席[くうせき] が ございます 。|The morning flights are full, but there are seats in the afternoon.
-ミケ> では 、 午後[ごご] の 便[びん] で お願[ねが]いします 。 宿泊費[しゅくはくひ] は どう なります か 。|The afternoon one, then, please. What happens about the hotel?
+ミケ> では 、 午後[ごご] の 便[びん] で お願[ねが]いします 。 宿泊費[しゅくはくひ] は どう なります か 。|The afternoon one, then, please. What about the hotel?
 ! 宿泊費[しゅくはくひ]|The cost of the night, in one word.
 ! どう なります か|Asks what the rule is, without demanding anything.
 受付> 恐[おそ]れ入[い]ります が 、 天候[てんこう] が 原因[げんいん] の 場合[ばあい] は 、 お客様[きゃくさま] の ご負担[ふたん] と なります 。|I'm afraid that when the weather is the cause, passengers pay for that themselves.
@@ -69,11 +69,11 @@
 ! いかが でしょう か|The softest way to ask for news.
 ! 破損[はそん]|A neutral word for damage. It doesn't accuse.
 受付> ご連絡[れんらく] が 遅[おく]れ 、 申[もう]し訳[わけ] ございません 。 善処[ぜんしょ] いたします 。|I'm sorry for the delay in contacting you. We'll deal with it appropriately.
-ミケ> ありがとうございます 。 恐[おそ]れ入[い]ります が 、 いつ まで に お返事[へんじ] を いただけます でしょう か 。|Thank you. I'm sorry to press you, but by when can I expect your answer?
+ミケ> ありがとうございます 。 恐[おそ]れ入[い]ります が 、 いつ まで に お返事[へんじ] を いただけます か 。|Thank you. I'm sorry to press you, but by when can I expect your answer?
 ! いつ まで に|Turns a vague promise into a date.
 ! 恐[おそ]れ入[い]ります が|A cushion, so the question lands softly.
 受付> 今週中[こんしゅうちゅう] に は 、 必[かなら]ず ご連絡[れんらく] いたします 。 約款[やっかん] に は 免責[めんせき] の 規定[きてい] も ございます が 、 今回[こんかい] は 私[わたくし]ども の 過失[かしつ] です 。|We'll be in touch this week without fail. Our terms do limit our liability, but this time the fault is ours.
-ミケ> 率直[そっちょく] に お話[はな]し くださり 、 感謝[かんしゃ] いたします 。 誠意[せいい] ある ご対応[たいおう] を お待[ま]ち して おります 。|I appreciate your honesty. I look forward to your answer.
+ミケ> 率直[そっちょく] に お話[はな]し くださり 、 感謝[かんしゃ] いたします 。 誠意[せいい] ある ご対応[たいおう] を お待[ま]ち して おります 。|I appreciate your honesty. I look forward to a response in good faith.
 ! 感謝[かんしゃ]|Thanking them for being frank keeps them on your side.
 ! 誠意[せいい]|Says what you expect: good faith.
 ? 会社[かいしゃ] は 、 いつ まで に 連絡[れんらく] します か 。 | 今週中[こんしゅうちゅう] | 来月[らいげつ] | 今日[きょう]

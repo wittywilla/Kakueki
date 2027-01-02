@@ -10,6 +10,7 @@
 高橋 | Takahashi, a client | P | penguin
 店員 | Shop assistant | T | shiba
 店長 | Manager | U | bear
+工場長 | Factory manager | U | bear
 店主 | Owner | U | bear
 駅員 | Station staff | B | penguin
 車掌 | Conductor | C | tanuki
@@ -35,4 +36,10 @@
 山田 | Yamada, listener | B | shiba
 森 | Mori, listener | G | rabbit
 小林 | Kobayashi, guest | U | bear
+中村 | Nakamura, repair shop owner | U | bear
+石川 | Ishikawa, track inspector | U | bear
+西田 | Nishida, furniture maker | U | bear
+村上 | Murakami, drill organizer | U | bear
+藤井 | Fujii, dictionary editor | U | bear
+松本 | Matsumoto, proofreader | U | bear
 アカリ | Akari, a train driver | G | redpanda

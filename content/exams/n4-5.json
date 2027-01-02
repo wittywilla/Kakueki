@@ -13,7 +13,7 @@
         "けかく"
       ],
       "answer": 1,
-      "explain": "計画 is けいかく, a plan. 画 is が in 映画, a film, but かく here."
+      "explain": "計画 is けいかく, a plan. 画 is が in 映画, a movie, but かく here."
     },
     {
       "id": "n4e-l-02",
@@ -97,7 +97,7 @@
         "与真"
       ],
       "answer": 2,
-      "explain": "しゃしん, a photo, is 写真. 直 looks like 真, but it hasn't got the two little legs at the bottom, and it's in 直す, to fix."
+      "explain": "しゃしん, a photo, is 写真. 直 looks like 真, but it doesn't have the two little legs at the bottom, and it's in 直す, to fix."
     },
     {
       "id": "n4e-l-08",
@@ -131,15 +131,15 @@
       "id": "n4e-l-10",
       "section": "language",
       "type": "orthography",
-      "stem": "この いすを 二かいに <u>はこんで</u> ください。",
+      "stem": "駅から <u>あるいて</u> 帰りました。",
       "options": [
-        "送んで",
-        "進んで",
-        "速んで",
-        "運んで"
+        "走いて",
+        "止いて",
+        "進いて",
+        "歩いて"
       ],
       "answer": 3,
-      "explain": "はこびます, to carry, is 運んで. 運 is also in 運転, driving. 進んで is すすんで, moving forward."
+      "explain": "あるきます, to walk, is 歩きます, so the て-form is 歩いて. 走 is in 走って, running. 止, to stop, is only the top half of 歩."
     },
     {
       "id": "n4e-l-11",
@@ -243,12 +243,12 @@
       "id": "n4e-l-18",
       "section": "language",
       "type": "paraphrase",
-      "stem": "夜の 山は とても <u>きけんです</u>。",
+      "stem": "<u>夜の 山は とても きけんです。</u>",
       "options": [
-        "あぶないです",
-        "さむいです",
-        "しずかです",
-        "きれいです"
+        "夜の 山は とても あぶないです。",
+        "夜の 山は とても さむいです。",
+        "夜の 山は とても しずかです。",
+        "夜の 山は とても きれいです。"
       ],
       "answer": 0,
       "explain": "きけん and あぶない both mean dangerous. The mountain may well be cold and quiet at night too, but that isn't what きけん says."
@@ -257,12 +257,12 @@
       "id": "n4e-l-19",
       "section": "language",
       "type": "paraphrase",
-      "stem": "けさ、学校に <u>ちこくしました</u>。",
+      "stem": "<u>けさ、学校に ちこくしました。</u>",
       "options": [
-        "行きませんでした",
-        "おくれました",
-        "電話しました",
-        "早く 着きました"
+        "けさ、学校に 行きませんでした。",
+        "けさ、学校に おくれました。",
+        "けさ、学校に 電話しました。",
+        "けさ、学校に 早く 着きました。"
       ],
       "answer": 1,
       "explain": "ちこく is being late. You still went, so 行きませんでした is wrong. That would be けっせき or 休みました."
@@ -271,12 +271,12 @@
       "id": "n4e-l-20",
       "section": "language",
       "type": "paraphrase",
-      "stem": "この 本は <u>だいたい</u> 読みました。",
+      "stem": "<u>この 本は だいたい 読みました。</u>",
       "options": [
-        "何度も、くりかえして",
-        "はじめから さいごまで、ぜんぶ",
-        "少しだけ のこして、ほとんど",
-        "はじめの ほうだけ、少し"
+        "この 本は 何度も くりかえして 読みました。",
+        "この 本は はじめから さいごまで ぜんぶ 読みました。",
+        "この 本は 少しだけ のこして、ほとんど 読みました。",
+        "この 本は はじめの ほうだけ、少し 読みました。"
       ],
       "answer": 2,
       "explain": "だいたい is \"mostly\", so there's a little left. If you'd read it all, it would be ぜんぶ."
@@ -285,12 +285,12 @@
       "id": "n4e-l-21",
       "section": "language",
       "type": "paraphrase",
-      "stem": "そふは 三年前に <u>なくなりました</u>。",
+      "stem": "<u>そふは 三年前に なくなりました。</u>",
       "options": [
-        "仕事を やめました",
-        "入院しました",
-        "しにました",
-        "ひっこしました"
+        "そふは 三年前に 仕事を やめました。",
+        "そふは 三年前に 入院しました。",
+        "そふは 三年前に しにました。",
+        "そふは 三年前に ひっこしました。"
       ],
       "answer": 2,
       "explain": "なくなります is the gentle way to say that someone died. しにます sounds blunt about your own family or anyone you know."
@@ -307,7 +307,7 @@
         "わからない ことは、先生に しんぱいして ください。"
       ],
       "answer": 0,
-      "explain": "しんぱい is worry. Asking a teacher about something is しつもん or そうだん, getting ready for a match is れんしゅう, and looking forward to a film is たのしみ."
+      "explain": "しんぱい is worry. Asking a teacher about something is しつもん or そうだん, getting ready for a match is れんしゅう, and looking forward to a movie is たのしみ."
     },
     {
       "id": "n4e-l-23",
@@ -317,11 +317,11 @@
       "options": [
         "毎朝、ポストから 新聞を ひろいます。",
         "道で 百円を ひろいました。",
-        "電車の 中で さいふを ひろって、こまりました。だれかに とられたのです。",
+        "かぎが ないので、部屋の 中を ぜんぶ ひろいました。",
         "友だちに 本を ひろって、読みました。"
       ],
       "answer": 1,
-      "explain": "ひろう is to pick something up off the ground. If someone took your wallet, it was とられました or ぬすまれました, and a book from a friend is かりました."
+      "explain": "ひろう is to pick something up off the ground. Looking for a lost key is さがす. You take the paper out of the mailbox with 取ります, and you borrow a book from a friend with かります."
     },
     {
       "id": "n4e-l-24",
@@ -467,7 +467,7 @@
       "id": "n4e-l-34",
       "section": "language",
       "type": "grammar",
-      "stem": "あなたに、いつまでも 元気で いて（　）です。",
+      "stem": "そぼには、いつまでも 元気で いて（　）です。",
       "options": [
         "ほしい",
         "たい",
@@ -475,7 +475,7 @@
         "くれる"
       ],
       "answer": 0,
-      "explain": "〜て ほしい is for what you want someone else to do or be. たい joins to the ます-form and is for what you do yourself."
+      "explain": "〜て ほしい is for what you want someone else to do or be. Here, you want your grandmother to stay well. たい joins to the ます-form and is for what you do yourself."
     },
     {
       "id": "n4e-l-35",
@@ -613,7 +613,7 @@
       "section": "reading",
       "type": "short-passage",
       "stem": "「わたし」に ついて、正しい ものは どれですか。",
-      "passage": "子どもの とき、わたしは 左手で 字を 書いて いました。そぼに「右手で 書きなさい」と 言われて、れんしゅうしましたが、うまく 書けませんでした。今は、字は 右手で 書いて、はしは 左手で 使います。友だちは「べんりだね」と 言います。ほんとうに そうです。ごはんを 食べながら、メモが できますから。",
+      "passage": "子どもの とき、わたしは 左手で 字を 書いて いました。そぼに「右手で 書きなさい」と 言われて、れんしゅうしましたが、はじめは うまく 書けませんでした。でも 今は、字は 右手で 書いて、はしは 左手で 使います。友だちは「べんりだね」と 言います。ほんとうに そうです。ごはんを 食べながら、メモが できますから。",
       "options": [
         "右手で 字を 書いて、左手で ごはんを 食べる。",
         "左手で 字を 書いて、右手で ごはんを 食べる。",
@@ -636,29 +636,29 @@
         "おかしを 送る ことを 知らせる ため"
       ],
       "answer": 3,
-      "explain": "アナさん says sweets are on their way and need to go in the fridge. They mention going to Kyoto in the spring, but there's no date."
+      "explain": "アナさん says some treats are on their way and need to go in the fridge. They mention going to Kyoto in the spring, but there's no date."
     },
     {
       "id": "n4e-r-04",
       "section": "reading",
       "type": "mid-passage",
       "stem": "子どもの とき、「わたし」は どうして 父の 仕事が 好きでは ありませんでしたか。",
-      "passage": "わたしの 父は バスの 運転手です。父は わかい ころ、電車の 運転手に なりたかったそうです。でも、目が あまり よく なかったので、なれませんでした。\n\n子どもの とき、わたしは 父の 仕事が あまり 好きでは ありませんでした。日曜日も お正月も 仕事で、家族で 出かける ことが できなかったからです。友だちの 話を 聞いて、うらやましいと 思って いました。\n\n高校生の とき、学校の 帰りに、はじめて 父の バスに 乗りました。父は わたしに 気が つきませんでした。ある バスていで、足の いたそうな おじいさんが ゆっくり 歩いて きました。父は おじいさんが すわるまで、バスを 動かしませんでした。「急がなくて いいですよ」と いう 父の 声は、家で 聞く 声より やさしかったです。おりる とき、ほとんどの 人が「ありがとう」と 言って いました。\n\nその日、家に 帰って きた 父に、わたしは「おつかれさま」と 言いました。父は「どうしたんだ、急に」と 言って、わらいました。",
+      "passage": "わたしの 父は バスの 運転手です。父は わかい ころ、電車の 運転手に なりたかったそうです。でも、会社の しけんに 受からなかったので、なれませんでした。\n\n子どもの とき、わたしは 父の 仕事が あまり 好きでは ありませんでした。日曜日も お正月も 仕事で、家族で 出かける ことが できなかったからです。友だちの 話を 聞いて、うらやましいと 思って いました。\n\n高校生の とき、学校の 帰りに、はじめて 父の バスに 乗りました。父は わたしに 気が つきませんでした。ある バスていで、足の いたそうな おじいさんが ゆっくり 歩いて きました。父は おじいさんが すわるまで、バスを 動かしませんでした。「急がなくて いいですよ」と いう 父の 声は、家で 聞く 声より やさしかったです。おりる とき、ほとんどの 人が「ありがとう」と 言って いました。\n\nその日、家に 帰って きた 父に、わたしは「おつかれさま」と 言いました。父は「どうしたんだ、急に」と 言って、わらいました。",
       "options": [
-        "父の 目が 悪く なったから",
+        "父が しけんに 受からなかったから",
         "バスに 乗るのが きらいだったから",
         "家族で 出かけられなかったから",
         "父が いつも おこって いたから"
       ],
       "answer": 2,
-      "explain": "The father worked on Sundays and at New Year, so the family couldn't go out together. His eyes are why he couldn't drive trains, and that was long before."
+      "explain": "The father worked on Sundays and at New Year's, so the family couldn't go out together. The test is why he couldn't drive trains, and that was when he was young."
     },
     {
       "id": "n4e-r-05",
       "section": "reading",
       "type": "mid-passage",
       "stem": "父は、おじいさんに 何を しましたか。",
-      "passage": "わたしの 父は バスの 運転手です。父は わかい ころ、電車の 運転手に なりたかったそうです。でも、目が あまり よく なかったので、なれませんでした。\n\n子どもの とき、わたしは 父の 仕事が あまり 好きでは ありませんでした。日曜日も お正月も 仕事で、家族で 出かける ことが できなかったからです。友だちの 話を 聞いて、うらやましいと 思って いました。\n\n高校生の とき、学校の 帰りに、はじめて 父の バスに 乗りました。父は わたしに 気が つきませんでした。ある バスていで、足の いたそうな おじいさんが ゆっくり 歩いて きました。父は おじいさんが すわるまで、バスを 動かしませんでした。「急がなくて いいですよ」と いう 父の 声は、家で 聞く 声より やさしかったです。おりる とき、ほとんどの 人が「ありがとう」と 言って いました。\n\nその日、家に 帰って きた 父に、わたしは「おつかれさま」と 言いました。父は「どうしたんだ、急に」と 言って、わらいました。",
+      "passage": "わたしの 父は バスの 運転手です。父は わかい ころ、電車の 運転手に なりたかったそうです。でも、会社の しけんに 受からなかったので、なれませんでした。\n\n子どもの とき、わたしは 父の 仕事が あまり 好きでは ありませんでした。日曜日も お正月も 仕事で、家族で 出かける ことが できなかったからです。友だちの 話を 聞いて、うらやましいと 思って いました。\n\n高校生の とき、学校の 帰りに、はじめて 父の バスに 乗りました。父は わたしに 気が つきませんでした。ある バスていで、足の いたそうな おじいさんが ゆっくり 歩いて きました。父は おじいさんが すわるまで、バスを 動かしませんでした。「急がなくて いいですよ」と いう 父の 声は、家で 聞く 声より やさしかったです。おりる とき、ほとんどの 人が「ありがとう」と 言って いました。\n\nその日、家に 帰って きた 父に、わたしは「おつかれさま」と 言いました。父は「どうしたんだ、急に」と 言って、わらいました。",
       "options": [
         "バスを おりて、いっしょに 歩いた。",
         "急いで 乗るように 言った。",
@@ -673,7 +673,7 @@
       "section": "reading",
       "type": "mid-passage",
       "stem": "「わたし」は どうして 父に「おつかれさま」と 言いましたか。",
-      "passage": "わたしの 父は バスの 運転手です。父は わかい ころ、電車の 運転手に なりたかったそうです。でも、目が あまり よく なかったので、なれませんでした。\n\n子どもの とき、わたしは 父の 仕事が あまり 好きでは ありませんでした。日曜日も お正月も 仕事で、家族で 出かける ことが できなかったからです。友だちの 話を 聞いて、うらやましいと 思って いました。\n\n高校生の とき、学校の 帰りに、はじめて 父の バスに 乗りました。父は わたしに 気が つきませんでした。ある バスていで、足の いたそうな おじいさんが ゆっくり 歩いて きました。父は おじいさんが すわるまで、バスを 動かしませんでした。「急がなくて いいですよ」と いう 父の 声は、家で 聞く 声より やさしかったです。おりる とき、ほとんどの 人が「ありがとう」と 言って いました。\n\nその日、家に 帰って きた 父に、わたしは「おつかれさま」と 言いました。父は「どうしたんだ、急に」と 言って、わらいました。",
+      "passage": "わたしの 父は バスの 運転手です。父は わかい ころ、電車の 運転手に なりたかったそうです。でも、会社の しけんに 受からなかったので、なれませんでした。\n\n子どもの とき、わたしは 父の 仕事が あまり 好きでは ありませんでした。日曜日も お正月も 仕事で、家族で 出かける ことが できなかったからです。友だちの 話を 聞いて、うらやましいと 思って いました。\n\n高校生の とき、学校の 帰りに、はじめて 父の バスに 乗りました。父は わたしに 気が つきませんでした。ある バスていで、足の いたそうな おじいさんが ゆっくり 歩いて きました。父は おじいさんが すわるまで、バスを 動かしませんでした。「急がなくて いいですよ」と いう 父の 声は、家で 聞く 声より やさしかったです。おりる とき、ほとんどの 人が「ありがとう」と 言って いました。\n\nその日、家に 帰って きた 父に、わたしは「おつかれさま」と 言いました。父は「どうしたんだ、急に」と 言って、わらいました。",
       "options": [
         "父の バスに ただで 乗ったから",
         "父に おねがいが あったから",
@@ -696,7 +696,7 @@
         "Ｄ"
       ],
       "answer": 3,
-      "explain": "The only job that starts after 16:00 on a weekday is Ｄ, at 18:00. Ａ and Ｂ are during classes, and Ｃ is at the weekend."
+      "explain": "The only job that starts after 16:00 on a weekday is Ｄ, at 18:00. Ａ and Ｂ are during classes, and Ｃ is on the weekend."
     },
     {
       "id": "n4e-r-08",
@@ -759,7 +759,7 @@
         "おべんとう屋"
       ],
       "answer": 0,
-      "explain": "Five people won't fit in one car, so they'll ring for another taxi. The lunches are already sorted: それは 今しました."
+      "explain": "Five people won't fit in one car, so they'll call the taxi company. The lunches are already taken care of: それは今しました."
     },
     {
       "id": "n4e-h-02",
@@ -811,7 +811,7 @@
         "おもくて、パソコンが 入る かばん"
       ],
       "answer": 1,
-      "explain": "The first bag's too small and the second's too heavy. The rucksack is light, and the computer fits: それに します."
+      "explain": "The first bag's too small and the second's too heavy. The backpack is light, and the computer fits: それにします."
     },
     {
       "id": "n4e-h-03",
@@ -1171,7 +1171,7 @@
         "二本とも、駅に わすれて いたから"
       ],
       "answer": 2,
-      "explain": "One umbrella belongs to a friend, and the other's their own, just picked up from lost property. The friend lent it, so nobody's borrowing one today."
+      "explain": "One umbrella belongs to a friend, and the other's their own, just picked up from the lost and found. The friend lent theirs yesterday, so nobody's borrowing one today."
     },
     {
       "id": "n4e-h-11",
@@ -1185,7 +1185,7 @@
         },
         {
           "voice": "A",
-          "text": "動物園、どうだった？パンダは見られた？"
+          "text": "動物園、どうだった？ライオンの赤ちゃんは見られた？"
         },
         {
           "voice": "B",
@@ -1214,12 +1214,12 @@
       ],
       "options": [
         "さる",
-        "パンダ",
+        "ライオンの 赤ちゃん",
         "ぞう",
         "鳥"
       ],
       "answer": 2,
-      "explain": "They waited two hours for the panda but only saw it for a minute. They watched the elephants for about an hour."
+      "explain": "They waited two hours for the lion cub but only saw it for a minute. They watched the elephants for about an hour."
     },
     {
       "id": "n4e-h-12",

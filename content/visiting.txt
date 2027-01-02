@@ -1,0 +1,194 @@
+# phrase | kana | plain version | meaning | who says it | note
+# Emergencies|緊急のとき|kinkyuu no toki
+助けてください|たすけてください|助けて|Please help me|you say|In real danger, just shout 助けて！ Short is fine.
+救急車を呼んでください|きゅうきゅうしゃをよんでください|救急車をお願いします|Please call an ambulance|you say|Point at one person as you say it, so they know you mean them.
+警察を呼んでください|けいさつをよんでください|警察をお願いします|Please call the police|you say|110 is the police. 119 is for a fire or an ambulance.
+救急です|きゅうきゅうです|救急車が必要です|I need an ambulance|you say|This is your answer when 119 asks if it's a fire or an ambulance.
+火事です|かじです|火が出ています|There's a fire|you say|Say this to 119 too. Get out first, then call.
+場所はここです|ばしょはここです|今、ここにいます|This is where I am|you say|Show a map, or read out a shop's name. The place is what they need first.
+息をしていません|いきをしていません|呼吸をしていません|They're not breathing|you say|Say this right away. The operator will tell you what to do.
+AEDを持ってきてください|エーイーディーをもってきてください|AEDをお願いします|Please bring an AED|you say|It checks the heart, tells you out loud what to do, and only gives a shock if one is needed. Stations and big buildings have them.
+英語が話せる人はいますか|えいごがはなせるひとはいますか|どなたか英語を話せますか|Does anyone speak English?|you say|Swap in your own language. 119 and 110 can often add an interpreter to the call.
+大丈夫ですか|だいじょうぶですか|大丈夫？|Are you OK?|you say|Say it loudly to someone who's collapsed, and tap their shoulder.
+非常口|ひじょうぐち|逃げるときに使う出口|Emergency exit|on a sign|A green sign with a running figure. Find it when you arrive anywhere new.
+119番に電話してください|ひゃくじゅうきゅうばんにでんわしてください|119番してください|Please call 119|you say|119 is for a fire or an ambulance. Please never call it to practice.
+110番に電話してください|ひゃくとおばんにでんわしてください|110番してください|Please call 110|you say|110 is the police. It has its own reading: ひゃくとおばん.
+# Earthquakes and storms|地震・台風|jishin taifuu
+地震です|じしんです|揺れています|It's an earthquake|announcement|Get under something strong and protect your head. Don't run outside while it's shaking.
+頭を守ってください|あたまをまもってください|頭を保護してください|Protect your head|announcement|A bag, a cushion or your arms will do.
+津波が来ます|つなみがきます|津波が到達します|A tsunami is coming|announcement|Go somewhere high right away, on foot if you can. Don't wait to see it.
+高い所に逃げてください|たかいところににげてください|高い所へ避難してください|Please get to high ground|announcement|逃げて on its own is an order to run. Follow the people around you.
+避難所はどこですか|ひなんじょはどこですか|どこに避難すればいいですか|Where's the evacuation shelter?|you say|Schools and community halls are often used. You don't need to live nearby to go in.
+警報が出ています|けいほうがでています|警報が発表されています|There's a warning in force|announcement|注意報 (ちゅういほう) is an advisory, one step milder.
+電車は動いていますか|でんしゃはうごいていますか|電車は走っていますか|Are the trains running?|you say|After a strong earthquake or in a big storm, trains stop so the track can be checked.
+ここは安全ですか|ここはあんぜんですか|ここにいても大丈夫ですか|Is it safe here?|you say|The opposite is 危ない (あぶない).
+水をもらえますか|みずをもらえますか|水をください|Could I have some water?|you say|At a shelter, もらえますか is a gentle way to ask for anything.
+外に出ないでください|そとにでないでください|建物の中にいてください|Please don't go outside|announcement|You'll hear this in strong wind or heavy rain.
+# When you don't understand|分からないとき|wakaranai toki
+すみません、分かりません|すみませんわかりません|すみません、分からないです|Sorry, I don't understand|you say|Say it early. People would much rather explain again.
+もう一度お願いします|もういちどおねがいします|もう一回言ってください|Once more, please|you say|It works for anything: a price, a name, directions.
+ゆっくり話してください|ゆっくりはなしてください|ゆっくりお願いします|Please speak slowly|you say|Add もう少し (もうすこし) to ask for a little slower.
+これはどういう意味ですか|これはどういういみですか|これはどんな意味ですか|What does this mean?|you say|Point at the word on a sign or a form.
+紙に書いてもらえますか|かみにかいてもらえますか|紙に書いてください|Could you write it down for me?|you say|Good for times, prices and addresses. You can look it up later.
+やさしい日本語でお願いします|やさしいにほんごでおねがいします|簡単な日本語で話してください|In simple Japanese, please|you say|やさしい日本語 is a real thing: many city offices train their staff to speak it.
+英語のメニューはありますか|えいごのメニューはありますか|英語で書いてあるメニューはありますか|Do you have a menu in English?|you say|Swap in 説明書 (せつめいしょ), instructions, or 地図 (ちず), a map.
+翻訳アプリを使ってもいいですか|ほんやくアプリをつかってもいいですか|翻訳アプリで話してもいいですか|Is it OK if I use a translation app?|you say|Ask, then hold the phone where both of you can see it.
+合っていますか|あっていますか|これで間違いないですか|Is this right?|you say|Repeat what you heard first, then ask. It catches mix-ups.
+日本語は少しだけ話せます|にほんごはすこしだけはなせます|日本語は少しだけできます|I speak just a little Japanese|you say|People often slow down once they hear this.
+# Hotels|ホテル|hoteru
+予約しているスミスです|よやくしているスミスです|スミスです。予約しています|I have a reservation, under Smith|you say|Put your own name in. ています, because the reservation is still in place.
+チェックインをお願いします|チェックインをおねがいします|チェックインしたいです|I'd like to check in, please|you say|チェックアウトをお願いします works the same way when you leave.
+パスポートを拝見します|パスポートをはいけんします|パスポートを見せてください|May I see your passport?|staff say|拝見する is a humble word for seeing something.
+荷物を預かってもらえますか|にもつをあずかってもらえますか|荷物を預けてもいいですか|Could you look after my bags?|you say|Most hotels will, before check-in and after check-out.
+朝食は何時からですか|ちょうしょくはなんじからですか|朝ご飯は何時に始まりますか|What time does breakfast start?|you say|For when it ends, change から to まで.
+お湯が出ません|おゆがでません|お湯が使えません|There's no hot water|you say|Swap in テレビがつきません for a TV that won't turn on.
+部屋を変えてもらえますか|へやをかえてもらえますか|別の部屋にしてもらえますか|Could I change rooms?|you say|Give a reason first, and it sounds softer: 少しうるさいので (すこしうるさいので).
+鍵をなくしました|かぎをなくしました|鍵をなくしてしまいました|I've lost my key|you say|Tell them soon, so they can block the card.
+満室です|まんしつです|空いている部屋はありません|We're fully booked|staff say|The opposite is 空室 (くうしつ), on a sign outside.
+タオルをもう一枚ください|タオルをもういちまいください|タオルをもう一枚もらえますか|Could I have another towel?|you say|枚 counts flat things, like towels, sheets and tickets.
+もう一泊できますか|もういっぱくできますか|もう一晩泊まれますか|Can I stay one more night?|you say|泊 counts nights: 一泊, 二泊 (にはく), 三泊 (さんぱく).
+# Food you can't eat|食べられないもの|taberarenai mono
+卵アレルギーがあります|たまごアレルギーがあります|卵を食べると、アレルギーが出ます|I'm allergic to egg|you say|Put the food first. If it's serious, say so too, and show it in writing.
+これに小麦は入っていますか|これにこむぎははいっていますか|これは小麦を使っていますか|Does this have wheat in it?|you say|Soy sauce usually has wheat in it, so ask about sauces as well.
+食べると命に関わります|たべるといのちにかかわります|食べると死ぬかもしれません|It could kill me if I eat it|you say|Strong words, for when it's true. Nobody will think it's a matter of taste.
+肉と魚は食べません|にくとさかなはたべません|肉も魚も食べません|I don't eat meat or fish|you say|Fish stock is in a lot of dishes that look vegetarian, so ask about だし too.
+だしは魚ですか|だしはさかなですか|魚のだしを使っていますか|Is the stock made from fish?|you say|だし is stock. かつおだし is made from a fish called bonito, and 昆布だし (こんぶだし) from seaweed.
+豚肉は食べられません|ぶたにくはたべられません|豚肉はだめです|I can't eat pork|you say|Lard and pork stock count too: ask about ラード and 豚骨 (とんこつ).
+お酒は入っていますか|おさけははいっていますか|お酒を使っていますか|Is there any alcohol in it?|you say|Cooking sake and mirin go into many sauces.
+抜いてもらえますか|ぬいてもらえますか|入れないでもらえますか|Could you leave it out?|you say|Say what first: ねぎを抜いてもらえますか.
+同じ油で揚げていますか|おなじあぶらであげていますか|同じ油を使っていますか|Is it fried in the same oil?|you say|Worth asking if traces matter to you.
+確認してまいります|かくにんしてまいります|確かめてきます|I'll go and check|staff say|They're asking the kitchen, so give them a minute.
+ハラールの料理はありますか|ハラールのりょうりはありますか|ハラールの食べ物はありますか|Do you have any halal food?|you say|Certificates differ from place to place, so look at who issued it.
+# Shopping and tax-free|買い物・免税|kaimono menzei
+免税できますか|めんぜいできますか|免税になりますか|Is this tax-free?|you say|In many shops, look for a 免税 sign first. You pay the tax in the shop, and get it back after customs checks your shopping as you leave Japan.
+パスポートをお願いします|パスポートをおねがいします|パスポートを出してください|Your passport, please|staff say|For tax-free shopping it has to be the real one, not a photo.
+試着してもいいですか|しちゃくしてもいいですか|着てみてもいいですか|Can I try this on?|you say|Shoes off before you step into the fitting room.
+ほかの色はありますか|ほかのいろはありますか|違う色はありますか|Do you have it in another color?|you say|Swap in サイズ for size.
+もう少し大きいのはありますか|もうすこしおおきいのはありますか|もう少し大きいサイズはありますか|Do you have a slightly bigger one?|you say|For smaller, 小さいの (ちいさいの).
+見ているだけです|みているだけです|ちょっと見ているだけです|I'm just looking|you say|Say it with a smile and a small nod, and staff will leave you to it.
+返品できますか|へんぴんできますか|返品してもいいですか|Can I return this?|you say|Stores set their own rules, so ask before you pay. Keep the レシート.
+別々に包んでください|べつべつにつつんでください|一つずつ包んでください|Please wrap them separately|you say|Useful for gifts. Ask for spare bags too: 小さい袋もください (ちいさいふくろもください).
+在庫がありません|ざいこがありません|今は品切れです|It's out of stock|staff say|They may offer to order it in: お取り寄せ (おとりよせ).
+お買い上げありがとうございます|おかいあげありがとうございます|ご購入ありがとうございます|Thank you for your purchase|staff say|No answer needed. A nod is fine.
+# Clinics and medicine|病院・薬|byouin kusuri
+熱があります|ねつがあります|熱が出ました|I have a fever|you say|Add the number, in Celsius, if you know it: 三十八度です (さんじゅうはちどです).
+ここが痛いです|ここがいたいです|ここが痛みます|It hurts here|you say|Point as you say it. That's all you need.
+昨日からです|きのうからです|昨日からずっとです|Since yesterday|you say|The doctor will ask いつからですか, since when.
+吐き気がします|はきけがします|吐きそうです|I feel nauseous|you say|This is the "about to throw up" kind. Feeling generally ill is 気分が悪い (きぶんがわるい).
+日本の保険に入っていません|にほんのほけんにはいっていません|日本の健康保険には入っていません|I don't have Japanese health insurance|you say|Say it at the desk before you're seen, and ask roughly what it'll cost.
+いくらぐらいかかりますか|いくらぐらいかかりますか|だいたいいくらかかりますか|Roughly how much will it cost?|you say|かかる is for both time and money.
+薬のアレルギーがあります|くすりのアレルギーがあります|アレルギーのある薬があります|I'm allergic to some medicines|you say|Have the name of the medicine written down.
+妊娠しています|にんしんしています|おなかに赤ちゃんがいます|I'm pregnant|you say|Say it before any X-ray or medicine, even if it's early.
+英語の分かる先生はいますか|えいごのわかるせんせいはいますか|英語ができる先生はいますか|Is there a doctor who speaks English?|you say|Doctors are 先生 too, not only teachers.
+診断書をお願いします|しんだんしょをおねがいします|診断書を書いてもらえますか|I need a medical certificate, please|you say|Travel insurance often asks for one. There's usually a charge.
+歯が痛いです|はがいたいです|歯が痛みます|I have a toothache|you say|The dentist is 歯医者 (はいしゃ), or 歯科 (しか) on the sign.
+# Arriving in Japan|入国・空港|nyuukoku kuukou
+旅行で来ました|りょこうできました|観光で来ました|I'm here on vacation|you say|For work it's 仕事で (しごとで), and to study it's 留学で (りゅうがくで).
+一週間います|いっしゅうかんいます|滞在は一週間です|I'm staying for a week|you say|For ten days, 十日間 (とおかかん). For a month, 一か月 (いっかげつ).
+友達の家に泊まります|ともだちのいえにとまります|友達の家に泊まる予定です|I'm staying at a friend's place|you say|For a hotel, ホテルに泊まります.
+指をここに置いてください|ゆびをここにおいてください|ここに指をのせてください|Place your fingers here, please|staff say|It's for fingerprints. Most visitors aged 16 and over give them.
+カメラを見てください|カメラをみてください|カメラのほうを見てください|Please look at the camera|staff say|Hat and mask off for this one.
+申告するものはありますか|しんこくするものはありますか|税関に申告する物をお持ちですか|Do you have anything to declare?|staff say|If not, いいえ、ありません.
+これは自分で使う薬です|これはじぶんでつかうくすりです|自分用の薬です|This is medicine for my own use|you say|Keep it in its packet, with the prescription. Up to a month's supply is fine for most. Some medicines need permission before you travel, so check first.
+荷物が出てきません|にもつがでてきません|荷物がまだ出てきません|My bag hasn't come out|you say|Show the tag you were given at check-in.
+市内へはどう行けばいいですか|しないへはどういけばいいですか|市内への行き方を教えてください|How do I get into the city?|you say|Ask at the 案内所 (あんないじょ), the information desk.
+# Inns and hot springs|旅館・温泉|ryokan onsen
+お世話になります|おせわになります|今日はお世話になります|Thank you for having me|you say|A warm thing to say as you arrive. It means you'll be in their care.
+靴はここで脱ぎますか|くつはここでぬぎますか|ここで靴を脱いだほうがいいですか|Do I take my shoes off here?|you say|If the floor goes up a step, the answer is yes.
+お風呂は何時までですか|おふろはなんじまでですか|お風呂は何時に終わりますか|What time is the bath open until?|you say|Some baths swap between the men's and women's sides overnight, so check the curtain each time.
+夕食は何時がよろしいですか|ゆうしょくはなんじがよろしいですか|晩ご飯は何時がいいですか|What time would you like dinner?|staff say|Dinner is often at six or seven. Tell them if you'll be late.
+布団を敷いてもよろしいですか|ふとんをしいてもよろしいですか|布団の準備をしてもいいですか|May I lay out your bedding?|staff say|Say はい, and they'll do the rest.
+タトゥーがあっても入れますか|タトゥーがあってもはいれますか|タトゥーがありますが、お風呂に入ってもいいですか|Can I use the bath if I have a tattoo?|you say|Every bath decides for itself. Small ones can sometimes be covered.
+貸切風呂はありますか|かしきりぶろはありますか|自分たちだけで入れるお風呂はありますか|Do you have a private bath?|you say|家族風呂 (かぞくぶろ) is another name for one.
+体を洗ってから入ってください|からだをあらってからはいってください|入る前に体を洗ってください|Please wash before you get in|on a sign|Sit at a tap, wash and rinse well, then get in. Swimsuits stay in your bag.
+いいお湯でした|いいおゆでした|とても気持ちのいいお風呂でした|That was a lovely bath|you say|Say it to the staff on your way back. It always gets a smile.
+お世話になりました|おせわになりました|いろいろとありがとうございました|Thank you for everything|you say|For when you leave.
+# Paying and ATMs|お金・ATM|okane ATM
+カードは使えますか|カードはつかえますか|カードで払えますか|Do you take cards?|you say|Small places may be 現金のみ (げんきんのみ), cash only.
+現金だけです|げんきんだけです|現金でしか払えません|Cash only|staff say|Keep a few thousand yen on you, especially outside cities.
+このカードが使えるATMはどこですか|このカードがつかえるエーティーエムはどこですか|このカードでお金を引き出せるATMはどこですか|Where's an ATM that takes this card?|you say|Try a post office or a convenience store.
+細かいお金がありません|こまかいおかねがありません|小銭がありません|I don't have any change|you say|細かい is small, for both coins and details.
+両替できますか|りょうがえできますか|お金を両替してもらえますか|Can you change money?|you say|Works for currency, and for breaking a bill into coins.
+一万円札でもいいですか|いちまんえんさつでもいいですか|一万円札で払ってもいいですか|Is a 10,000-yen bill OK?|you say|Most shops are fine with it. Buses usually aren't.
+会計を別々にできますか|かいけいをべつべつにできますか|別々に払えますか|Can we pay separately?|you say|Ask before they ring it up.
+レシートをください|レシートをください|レシートをもらえますか|Could I have the receipt?|you say|For a formal one with a name on it, ask for a 領収書 (りょうしゅうしょ).
+チップはいりません|チップはいりません|チップは必要ありません|No tip is needed|staff say|People may run after you to return the money. Say ごちそうさまでした instead.
+# Getting online|ネット・充電|netto juuden
+Wi-Fiはありますか|ワイファイはありますか|Wi-Fiは使えますか|Do you have Wi-Fi?|you say|The password is パスワード.
+パスワードを教えてください|パスワードをおしえてください|パスワードは何ですか|What's the password, please?|you say|It's often on the back of your key card or on the wall.
+つながりません|つながりません|接続できません|It won't connect|you say|Works for Wi-Fi and phone calls.
+旅行用のSIMはありますか|りょこうようのシムはありますか|旅行者向けのSIMはありますか|Do you have a SIM for travelers?|you say|Ask if it does calls as well: 電話もできますか (でんわもできますか).
+充電してもいいですか|じゅうでんしてもいいですか|ここで充電しても大丈夫ですか|May I charge my phone here?|you say|Ask first, even if you can see an outlet.
+充電器を借りられますか|じゅうでんきをかりられますか|充電器を貸してもらえますか|Could I borrow a charger?|you say|Hotels often have a drawer full of them.
+電池が切れそうです|でんちがきれそうです|もうすぐ電池がなくなります|My battery is about to run out|you say|そう after the verb means it looks about to happen.
+この番号に電話してもらえますか|このばんごうにでんわしてもらえますか|この番号に電話をかけてもらえますか|Could you call this number for me?|you say|Handy for a restaurant or a taxi when you can't call.
+# Sending and storing bags|荷物|nimotsu
+ロッカーはどこですか|ロッカーはどこですか|コインロッカーはどこにありますか|Where are the lockers?|you say|The sign says コインロッカー, even when they take IC cards.
+この荷物をホテルに送りたいです|このにもつをホテルにおくりたいです|この荷物をホテルまで送ってもらえますか|I'd like to send this to my hotel|you say|It's called 宅配便 (たくはいびん). Big bags travel without you.
+いつ着きますか|いつつきますか|いつ届きますか|When will it arrive?|you say|Often the next day, but far places take longer. Keep what you need for one night with you.
+ここに住所を書いてください|ここにじゅうしょをかいてください|こちらに住所をお書きください|Please write the address here|staff say|Show your hotel reservation, and staff can often copy it for you.
+壊れやすいものが入っています|こわれやすいものがはいっています|割れやすいものが入っています|There's something fragile inside|you say|They'll put on a sticker that says ワレモノ.
+大きい荷物があります|おおきいにもつがあります|荷物が大きいです|I have a large bag|you say|Say it when you book a train seat or a taxi.
+何時まで預けられますか|なんじまであずけられますか|何時まで預かってもらえますか|How late can I leave it here?|you say|Station desks close earlier than you'd think.
+荷物を取りに来ました|にもつをとりにきました|預けた荷物をお願いします|I've come to pick up my bag|you say|Have your ticket stub ready.
+# Lost things|落とし物|otoshimono
+財布をなくしました|さいふをなくしました|財布を落としました|I've lost my wallet|you say|Swap in 携帯 (けいたい), phone, or パスポート.
+電車に忘れました|でんしゃにわすれました|電車に置き忘れました|I left it on the train|you say|Tell them the line, the time and the car if you can.
+落とし物は届いていますか|おとしものはとどいていますか|落とし物が届いていませんか|Has anything been handed in?|you say|Ask at the station, the shop, then the police box.
+黒くて、小さいです|くろくてちいさいです|色は黒で、サイズは小さいです|It's black, and small|you say|Color, size, then what's inside.
+一時ごろまでありました|いちじごろまでありました|一時ごろまでは持っていました|I had it until about one|you say|It helps them narrow down where to look.
+遺失届を出したいです|いしつとどけをだしたいです|落とし物の届けを出したいです|I'd like to report something lost|you say|This is the police form for lost property. Any police box will help.
+見つかったら連絡してください|みつかったられんらくしてください|見つかったら知らせてください|Please contact me if it turns up|you say|Leave a hotel's number if you don't have a Japanese one.
+これを拾いました|これをひろいました|これが落ちていました|I found this|you say|Say where: 駅の前で (えきのまえで).
+カードを止めてください|カードをとめてください|カードを使えないようにしてください|Please block my card|you say|Call your bank as soon as you notice.
+# Sights and tickets|観光・チケット|kankou chiketto
+大人二枚お願いします|おとなにまいおねがいします|大人のチケットを二枚ください|Two adults, please|you say|For children, 子ども一枚 (こどもいちまい).
+入場料はいくらですか|にゅうじょうりょうはいくらですか|入るのにいくらかかりますか|How much is it to get in?|you say|Ask about 学生割引 (がくせいわりびき) if you're a student.
+何時に閉まりますか|なんじにしまりますか|閉まるのは何時ですか|What time do you close?|you say|Last entry can be half an hour or more before closing.
+写真を撮ってもいいですか|しゃしんをとってもいいですか|撮影してもいいですか|May I take a photo?|you say|Ask people as well as museums.
+写真を撮ってもらえますか|しゃしんをとってもらえますか|写真を撮っていただけますか|Could you take a photo of me?|you say|One small change from the phrase for asking permission, so listen for もらえますか.
+撮影禁止|さつえいきんし|写真を撮ってはいけません|No photography|on a sign|禁止 on a sign always means don't.
+立入禁止|たちいりきんし|入ってはいけません|No entry|on a sign|Seen on gates, lawns and private lanes.
+予約は必要ですか|よやくはひつようですか|予約が要りますか|Do I need a reservation?|you say|Popular places may sell timed tickets days ahead.
+荷物を前に持ってください|にもつをまえにもってください|荷物は体の前でお持ちください|Please carry your bag in front of you|staff say|For crowded galleries and trains.
+順番にお待ちください|じゅんばんにおまちください|順番が来るまでお待ちください|Please wait your turn|announcement|Look for a line on the floor, or the end of the line: 最後尾 (さいこうび).
+# Everyday manners|マナー|manaa
+ここに座ってもいいですか|ここにすわってもいいですか|ここ、空いていますか|May I sit here?|you say|Good for benches, shared tables and trains.
+すみません、通してください|すみませんとおしてください|すみません、通してもらえますか|Excuse me, may I get past?|you say|降ります (おります) does the same job when you're getting off a train.
+ごみ箱はありますか|ごみばこはありますか|ごみを捨てる所はありますか|Is there a trash can?|you say|There may not be one. Most people take their trash home.
+たばこはどこで吸えますか|たばこはどこですえますか|たばこを吸える場所はどこですか|Where can I smoke?|you say|Many streets don't allow it. Look for 喫煙所 (きつえんじょ).
+お先にどうぞ|おさきにどうぞ|どうぞお先に|After you|you say|For doors, elevators and the last seat.
+お邪魔します|おじゃまします|失礼します|Thank you for having me in|you say|Say it as you step into someone's home.
+つまらないものですが|つまらないものですが|ほんの気持ちです|It's only a little something|you say|A modest way to hand over a gift. よかったらどうぞ is lighter, and just as good.
+気にしないでください|きにしないでください|気にしなくて大丈夫ですよ|Please don't worry about it|you say|For when someone apologizes. Everyone gets manners wrong now and then.
+電話はご遠慮ください|でんわはごえんりょください|通話はお控えください|Please refrain from phone calls|announcement|ご遠慮ください is a soft way to say no.
+# Weather and seasons|天気・季節|tenki kisetsu
+明日は雨が降りますか|あしたはあめがふりますか|明日は雨ですか|Will it rain tomorrow?|you say|For snow, 雪 (ゆき).
+傘を売っていますか|かさをうっていますか|傘は置いていますか|Do you sell umbrellas?|you say|Every convenience store does, just when you need one.
+熱中症に気をつけてください|ねっちゅうしょうにきをつけてください|熱中症にならないように気をつけてください|Watch out for heatstroke|announcement|Common on loudspeakers from June to September. Drink before you're thirsty.
+気分が悪いです|きぶんがわるいです|具合が悪いです|I feel unwell|you say|In the heat, say this early and sit somewhere cool.
+涼しい所で休みたいです|すずしいところでやすみたいです|涼しい場所で休みたいです|I'd like to rest somewhere cool|you say|Shops, stations and libraries are good for this.
+台風のため休業します|たいふうのためきゅうぎょうします|台風なので、お店は休みです|Closed because of the typhoon|on a sign|Shops may say so the day before. For trains, the word is 運休 (うんきゅう).
+滑りやすいので注意|すべりやすいのでちゅうい|滑りやすいので、気をつけてください|Careful, slippery|on a sign|Seen on snow, wet stairs and bath floors.
+花粉症です|かふんしょうです|花粉アレルギーです|I have hay fever|you say|Cedar pollen starts around February. Pharmacies have a whole shelf for it.
+今日は蒸し暑いですね|きょうはむしあついですね|今日はじめじめして暑いですね|It's so humid today, isn't it?|you say|Weather is the easiest small talk there is.
+# Getting around with a disability|バリアフリー|bariafurii
+エレベーターはどこですか|エレベーターはどこですか|エレベーターはどこにありますか|Where's the elevator?|you say|Big stations may have just one or two, so ask which exit it goes to.
+車いすで入れますか|くるまいすではいれますか|車いすでも入れますか|Can I get in with a wheelchair?|you say|Ask about steps too: 段差はありますか (だんさはありますか).
+スロープをお願いします|スロープをおねがいします|スロープを出してもらえますか|Could I have the ramp, please?|you say|Tell station staff where you're getting off, and someone will be waiting there.
+手伝ってもらえますか|てつだってもらえますか|手を貸してもらえますか|Could you help me?|you say|Say how: 押してください (おしてください) is please push.
+耳が聞こえません|みみがきこえません|耳が聞こえないんです|I can't hear|you say|Show it on your phone, then ask for 筆談 (ひつだん), talking in writing.
+目が見えにくいです|めがみえにくいです|目がよく見えません|I have trouble seeing|you say|読んでもらえますか (よんでもらえますか) asks someone to read it to you.
+多目的トイレはありますか|たもくてきトイレはありますか|バリアフリートイレはありますか|Is there an accessible toilet?|you say|The newer name is バリアフリートイレ, and many signs say that now.
+盲導犬と一緒です|もうどうけんといっしょです|盲導犬を連れています|I have a guide dog with me|you say|補助犬 (ほじょけん) covers guide dogs, hearing dogs and service dogs.
+座れる所はありますか|すわれるところはありますか|どこかに座れますか|Is there somewhere I can sit?|you say|You don't have to explain why.
+# Traveling with children|子ども連れ|kodomozure
+ベビーカーで入れますか|ベビーカーではいれますか|ベビーカーのまま入れますか|Can we come in with a stroller?|you say|It sounds like "baby car", but it means a stroller.
+子ども用のいすはありますか|こどもようのいすはありますか|キッズチェアはありますか|Do you have a high chair?|you say|Ask for 取り皿 (とりざら), small plates for sharing, at the same time.
+おむつを替える所はありますか|おむつをかえるところはありますか|おむつを替えられる場所はありますか|Is there somewhere to change a diaper?|you say|Look for a baby on the restroom sign. Plenty are in men's restrooms too.
+授乳室はどこですか|じゅにゅうしつはどこですか|赤ちゃんに授乳できる部屋はどこですか|Where's the nursing room?|you say|Department stores usually have a good one, with hot water for formula.
+お湯をもらえますか|おゆをもらえますか|お湯をいただけますか|Could I have some hot water?|you say|Add ミルク用に (みるくように) to say it's for a bottle.
+この子は五歳です|このこはごさいです|この子の年齢は五歳です|This one's five|you say|Prices often change at six, so you'll be asked.
+子どもが迷子になりました|こどもがまいごになりました|子どもとはぐれました|My child is lost|you say|Tell any staff member right away. They'll call over the loudspeaker.
+青い服を着ています|あおいふくをきています|着ているのは青い服です|They're wearing blue|you say|For pants and shoes, the verb is はいています.
+子どもが熱を出しました|こどもがねつをだしました|子どもに熱があります|My child has a fever|you say|小児科 (しょうにか) is a children's doctor.

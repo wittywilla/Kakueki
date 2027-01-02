@@ -119,7 +119,7 @@ mimi proud
 [platform wide time=dawn cut=wipe] The next morning. Mei's head is bare. She keeps touching her hair, and holds up a sign.
 * clock 8:08
 * noise platform
-mei 180 sweat hold,head hold=memo,l wear=overcoat
+mei 180 sweat hold,head hold=memo,l wear=overcoat k=.84 g=163
 メイ> わたし の 帽子[ぼうし] 、 知[し]りません=知る か 。 | Do (you) {知りません know} about {わたし my} {帽子 hat}? | write
 * wait .5
 [station wide time=dawn] Mimi is holding the hat in both hands.
@@ -127,7 +127,7 @@ mimi 180 happy hold,hold hold=hat,both,80
 * sound sparkle
 * wait .8
 [platform wide time=dawn] Mei leans forward, with both hands on her cheeks.
-mei 180 shock cheek,cheek wear=overcoat
+mei 180 shock cheek,cheek wear=overcoat k=.84 g=163
 ?> メイ | わたし の 帽子[ぼうし] ！ どう した=する の ？ | {わたし My} {帽子 hat}! {どう+した What happened}? | ミミ | write
 - right | 破[やぶ]れて=破れる いた=いる ので 、 直[なお]しました=直す 。 | (It) was {破れて+いた torn}, {ので so} (I) {直しました fixed} (it).
 - near | 帽子[ぼうし] を 返[かえ]しました=返す 。 | (I) {返しました returned} the {帽子 hat}. | え ？ … まだ 、 もらって=もらう いない=いる よ ？ | {え Huh}? ...(I) {もらって+いない haven't got} (it) {まだ yet}.
@@ -148,7 +148,6 @@ ken 125 angry down,out wear=uniform hat=rail
 * sound slide-up
 ケン> んー … ！ | {んー Nnngh}...!
 * wait 1
-! ぷるぷる
 * wait .8
 ken sweat down,out
 ケン> … 届[とど]きません=届く ね 。 | ...(It) {届きません doesn't reach}, does it?
@@ -213,7 +212,7 @@ mimi shock
 ^ 「 聞[き]く 」 に は 、 「 話[はなし] を 聞[き]く 」 と 「 質問[しつもん] する 」 の 、 二[ふた]つ の 意味[いみ] が あります 。 ミミ は 「 話[はなし] を 聞[き]く 」 と 書[か]きました が 、 メイ は 「 質問[しつもん] する 」 と 思[おも]いました 。
 [station wide time=dawn] Mimi takes a deep breath, and holds up their sketchbook.
 * noise platform
-mimi 180 sweat hold,hold hold=sketchbook,both,80
+mimi 180 sweat hold,hold hold=sketchbook,both,80 k=.93 g=163
 * wait .8
 mimi happy
 ミミ> 好[す]き な 食[た]べ物[もの] は 、 何[なん] です か 。 | {何 What} {です is} (your) {好き favorite} {食べ物 food}? | write
@@ -236,7 +235,7 @@ ken shock
 * wait .8
 [station wide time=dawn] Mimi holds up their sketchbook the wrong way around. Only the cover is showing.
 * noise platform
-mimi 180 sweat hold,hold hold=n4bookback,both,80
+mimi 180 sweat hold,hold hold=n4bookback,both,80 k=.93 g=163
 * wait .8
 メイ> 何[なに] も 、 書[か]いて=書く ない よ ！ | {何+も+書いて+ない Nothing is written} (here)! | off
 mimi shock
