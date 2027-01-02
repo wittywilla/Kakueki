@@ -74,9 +74,11 @@ fn finish(data: &Path) -> io::Result<()> {
     for tail in ["-wal", "-shm", "-journal"] { gone(&beside(data, tail))?; step(tail); } settle_names(data);
     patiently(|| fs::rename(data.join(NEXT), data.join(MAIN)))?; step("swapped"); settle_names(data); Ok(())
 }
+/// A copy that was being made when everything stopped, or a file SQLite had next to it.
+fn unfinished(n: &str) -> bool { ["", "-journal", "-wal", "-shm"].iter().any(|t| n.strip_suffix(t).and_then(|n| n.strip_suffix(".new")).is_some_and(good)) }
 /// Before anything opens the database: clears up after a stop, and finishes a restore that was already decided, by this server or by Node's.
 pub(crate) fn begin(data: &Path) -> Result<(), AnyError> {
-    let _ = fs::remove_dir_all(data.join(TRY)); for f in fs::read_dir(folder(data)).into_iter().flatten().flatten().filter(|f| f.file_name().to_str().and_then(|n| n.strip_suffix(".new")).is_some_and(good)) { let _ = fs::remove_file(f.path()); }
+    let _ = fs::remove_dir_all(data.join(TRY)); for f in fs::read_dir(folder(data)).into_iter().flatten().flatten().filter(|f| f.file_name().to_str().is_some_and(unfinished)) { let _ = fs::remove_file(f.path()); }
     let next = data.join(NEXT); if !next.exists() { return Ok(()); } let ok = match Connection::open(&next).and_then(|c| sound(&c)) { Ok(ok) => ok, Err(e) if matches!(e.sqlite_error_code(), None | Some(ErrorCode::NotADatabase | ErrorCode::DatabaseCorrupt | ErrorCode::Unknown)) => false, Err(e) => return Err(e.into()) };
     for tail in ["-wal", "-shm", "-journal"] { gone(&data.join(format!("{NEXT}{tail}")))?; }
     if ok { finish(data)?; log::info("The backup is restored."); return Ok(()); }
@@ -124,6 +126,11 @@ fn tokens(c: &Connection) -> rusqlite::Result<HashSet<String>> { c.prepare("SELE
 mod tests {
     use super::*;
     #[test] fn names_stay_in_the_folder() { for n in ["auto-2027-01-01-10-00-00-abc.db", "a_B-9.db"] { assert!(good(n)); } for n in ["", ".db", "../kakueki.db", "a/b.db", r"a\b.db", "a.db.new", "a.b.db", "a.db\n", "é.db", "C:a.db", "a.db\0", "a.DB"] { assert!(!good(n), "{n:?}"); } }
+    #[test] fn unfinished_copies_go_at_the_start() {
+        let dir = std::env::temp_dir().join(format!("kk-unfinished-{}", std::process::id())); let b = folder(&dir); fs::create_dir_all(&b).unwrap(); let keep = ["a.db", "a.db-journal", "my.new", "notes.new-journal"];
+        for n in keep.into_iter().chain(["b.db.new", "b.db.new-journal", "c.db.new-journal", "c.db.new-wal", "c.db.new-shm"]) { fs::write(b.join(n), "x").unwrap(); } begin(&dir).unwrap();
+        let mut left: Vec<_> = fs::read_dir(&b).unwrap().map(|f| f.unwrap().file_name().into_string().unwrap()).collect(); left.sort(); assert_eq!(left, keep); fs::remove_dir_all(dir).unwrap();
+    }
     #[test] fn daily_ones_stop_at_seven() {
         let dir = std::env::temp_dir().join(format!("kk-daily-{}", std::process::id())); let c = db::open(&dir).unwrap(); let autos = || list(&dir).into_iter().filter(|b| b.0.starts_with("auto-")).count();
         daily(&c, &dir).unwrap(); daily(&c, &dir).unwrap(); assert_eq!(autos(), 1, "once a day"); let first = list(&dir)[0].0.clone(); make(&c, &dir, "manual").unwrap();
