@@ -1,10 +1,3 @@
-## mikes-lunch | N5 | ミケ の 昼[ひる]ごはん | Mike's Lunch
-@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
-@ theme mikes-lunch
-@ watch in order
-@ season 1 8 | だれ の 昼[ひる]ごはん ？ | Whose Lunch?
-@ about Every day at noon, Mike buys one fish with one coin. And every day, Mike's stomach growls all the way home. So who's eating the fish?
-
 ## the-quiet-drum | N5 | 静[しず]か な 太鼓[たいこ] | The Quiet Drum
 @ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
 @ theme the-quiet-drum
