@@ -149,3 +149,4 @@ const darkAlley = all('#2F2E52') + b(-60, 14, 150, 138, '#454266', 0, 2.4) + b(2
 SET_PLACES.xn5bdarkalley = wide => wide ? darkAlley + floor('#3C3A58') : near(darkAlley);
 SET_PLACES.xn5byellowwindow = wide => { const s = all('#25254A') + many(12, i => o((i * 61) % 340, 8 + (i * 31) % 60, 1.3, 1.3, '#FFF3C4', 0)) + b(160, 62, 120, 90, '#3E3A5E', 0, 2.6) + p('M146 64L220 18L294 64z', '#332F52', 2.6) + b(194, 82, 52, 46, '#FFD95C', 1, 2.6) + p('M208 128q0-18 13-18t13 18z', '#3A3648', 0) + o(221, 102, 9, 10, '#3A3648', 0) + p('M229 100l10 3l-10 3z', '#3A3648', 0) + L('M194 82h52v46h-52z', 2.6); return wide ? s + floor('#2F2C4E') : near(s); };
 add('xn5bblank', b(-40, -28, 80, 56, '#FFFEFA', 1, 2.2) + `<g transform="translate(54 4) rotate(12)">${b(-3, -26, 6, 44, '#3F5484', 2, 1.8) + p('M-3 18h6l-3 8z', '#F4E3C4', 1.6)}</g>`, [120, 64]);
+add('xn5bsheet', b(-24, -17, 48, 34, '#FFFEFA', 1, 2.2), [50, 36]);

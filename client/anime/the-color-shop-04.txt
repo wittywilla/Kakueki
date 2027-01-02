@@ -105,7 +105,7 @@ hoshiro 170 plain
 haiiro 92 plain
 hoshiro 250 sad
 * sound paper
-+ paper 171 168 60
++ xn5bsheet 171 172 60
 * wait .6
 ?> ホシロ先生 | … 何[なん] と 、 書[か]きます=書く か 。 | ...What should I write? | はいいろ
 - right | 「 元気[げんき] です か 」 と 、 書[か]きます=書く 。 | Write "How are you?"
@@ -117,7 +117,7 @@ hoshiro 250 sad
 * noise none
 haiiro 92 happy
 hoshiro 250 sweat
-+ paper 171 168 60
++ xn5bsheet 171 172 60
 * sound write
 * wait 1.4
 ホシロ先生> 元気[げんき] … です … か … 。 むずかしい です ね 。 | How... are... you... Goodness, this is hard.
@@ -131,7 +131,7 @@ hoshiro happy
 haiiro 60 sweat
 hoshiro 172 puzzled
 yagi 282 puzzled
-+ paper 116 178 40
++ xn5bsheet 116 184 46
 * sound clock-tick
 * wait 1.6
 * sound clock-tick
@@ -155,12 +155,14 @@ haiiro shock
 + xn5bgoatphoto 170 100 170
 * wait 2
 はいいろ> … だれ です か 。 | ...Who's this? | off
-[xn5bcolors mid] The goat takes the photo out of the cat's paw, gently, and puts it face down.
+[xn5bcolors mid] The goat takes the photo out of the cat's paw, gently, and puts it away.
 * noise home
 haiiro 92 puzzled
 yagi 250 sad
++ xn5bgoatphoto 171 158 62 id=old
 * wait 1
 ヤギさん> … 雪[ゆき] です ね 。 | ...It's snowing, isn't it?
+* hide old
 * sound paper
 * wait 1.4
 [xn5bsnow wide] Outside. The cat walks the owl home. Their footprints go along behind them, side by side.
