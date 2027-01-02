@@ -114,7 +114,7 @@ mike 250 plain g=151 k=.8
 * wait 1
 * titles
 % 資料室[しりょうしつ] | The Records Room
-[library wide cut=fade] Daytime, twelve hours earlier. Tsukishima, in white gloves, checks off boxes on a list among piles of cardboard boxes.
+[library wide cut=fade] Daytime, a month later. Tsukishima, in white gloves, checks off boxes on a list among piles of cardboard boxes.
 * clock none
 mei 214 plain hold=slip,l gloves=1
 + box 60 176 110
@@ -126,7 +126,7 @@ mei 214 plain hold=slip,l gloves=1
 mei smug
 月島> 得意[とくい] な 方[ほう] だ と 思[おも]う 。 | (It) {だ is} {方 rather} a {得意 strength}, (I) {思う think}. | think
 * sound stamp-thud
-[library mid] An old man in a flat cap sits in the only armchair, eating a fish-shaped cake. The bag beside him has three more in it.
+[library mid] An old man in a flat cap sits in the only armchair, eating a fish-shaped cake. The bag beside him has two more in it.
 + armchair 96 250 150 back
 jii 92 eat down,mouth hold=taiyaki,r,60 hat=flat
 mei 246 puzzled gloves=1
@@ -315,7 +315,7 @@ mike 286 sleepy pose=loaf g=164 k=.95
 * sound write
 + lamp 138 140 76
 * wait 1
-月島> この 窓[まど] の 下[した] を 通[とお]る の が 、 零時[れいじ] 十三分[じゅうさんぷん] 。 | (It) {通る passes} {下 under} {この this} {窓 window} at {零時+十三分 0:13}. | think
+月島> 線[せん] の 横[よこ] に 、 零時[れいじ] 十三分[じゅうさんぷん] 、 と ある 。 | {横+に Beside} the {線 line} {と+ある it says} {零時+十三分 0:13}. | think
 月島> 楢沢[ならさわ] を 出[で]て=出る 、 十一[じゅういち] キロ 四百[よんひゃく] 。 | {出て Leaving} {楢沢 Narasawa}, {十一 eleven} {キロ kilometers} {四百 four hundred} (meters). | think
 * sound clock-tick
 mei puzzled
@@ -508,7 +508,7 @@ mei sad
 ^ 四十年[よんじゅうねん] に わたり 、 列車[れっしゃ] 一本[いっぽん] 一本[いっぽん] の 線[せん] を 引[ひ]き 続[つづ]けて きた 「 スジ 屋[や] 」 です 。
 ? 源[げん] さん は 、 昔[むかし] の こと と 最近[さいきん] の こと を 、 どう 覚[おぼ]えて=覚える います=いる か 。 | 昔[むかし] の こと は 鮮明[せんめい] だ が 、 最近[さいきん] の こと は 曖昧[あいまい] だ 。 | 昔[むかし] の こと も 最近[さいきん] の こと も 、 全[まった]く 覚[おぼ]えて=覚える いない=いる 。 | 最近[さいきん] の こと だけ を 、 よく 覚[おぼ]えて=覚える いる 。
 = | He can name child after child in a fifty-year-old photo, but not what he had for breakfast. | How does Gen remember the past, and the present?
-^ 五十年前[ごじゅうねんまえ] の 写真[しゃしん] に 写[うつ]る 子[こ] ども の 名前[なまえ] は 次々[つぎつぎ] に 言[い]える の に 、 今朝[けさ] 何[なに] を 食[た]べた か は 思[おも]い出[だ]せません 。
+^ 五十年前[ごじゅうねんまえ] の 写真[しゃしん] に 写[うつ]る 子[こ] ども の 名前[なまえ] は すらすら と 言[い]える の に 、 今朝[けさ] 何[なに] を 食[た]べた か は 思[おも]い出[だ]せません 。
 ? 赤[あか]い 線[せん] の 列車[れっしゃ] は 、 どこ が おかしい です か 。 | 駅[えき] の ない 所[ところ] で 、 四分間[よんぷんかん] 止[と]まって=止まる いる 。 | 他[ほか] の 列車[れっしゃ] より 、 四分[よんぷん] 遅[おく]れて=遅れる いる 。 | 同[おな]じ 時刻[じこく] に 、 二[ふた]つ の 駅[えき] に 止[と]まる 。
 = stop | On a diagram, a flat line is a train standing still. This one stands for four minutes where there's no station. | What's odd about the red train?
 ^ ダイヤ の 水平[すいへい] な 線[せん] は 、 列車[れっしゃ] が 停車[ていしゃ] して いる こと を 示[しめ]します 。 駅[えき] の ない はず の 場所[ばしょ] で 、 四分間[よんぷんかん] も 止[と]まって いる の です 。

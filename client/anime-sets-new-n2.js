@@ -6,7 +6,7 @@ const say = (x, y, size, s, fill = K, more = '') => `<text x="${x}" y="${y}" fon
 const down = (x, y, size, s, fill = K) => [...s].map((c, i) => say(x, y + i * size * 1.15, size, c, fill)).join('');
 const flat = (x, y, w, h, f, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${more}/>`;
 const INK = '#2A2433', RED = '#D2485A', WOOD = '#DDAA70', DARKWOOD = '#B98050', CREAM = '#FFF6E2', GRASS = '#A9D08A', SEA = '#5FB3D4';
-export const N2_PROPS = {}, N2_GRIPS = {}, N2_DIMS = {}, N2_PLACES = {};
+export const N2_TURNED = {}, N2_PROPS = {}, N2_GRIPS = {}, N2_DIMS = {}, N2_PLACES = {};
 const add = (name, art, size, grip) => { N2_PROPS[name] = art; N2_DIMS[name] = size; if (grip) N2_GRIPS[name] = grip; };
 const all = f => `<rect x="-60" y="-260" width="460" height="520" fill="${f}"/>`, near = f => `<g transform="translate(-59.500 -6) scale(1.350)">${f}</g>`, floor = (f, line = 152) => flat(-60, line, 460, 110, f) + L(`M-60 ${line}H400`, 2.4);
 
@@ -462,3 +462,5 @@ add('xn2bowl', bowlart, [38, 30], [0, 12, 44, 0]);
 add('xn2bowlfoot', o(0, 0, 62, 58, '#3A3436', 3.4) + o(0, 0, 32, 30, '#8A7360', 3) + o(0, 0, 23, 21, '#A58B74', 2.2) + L('M44-30q-12 8-8 20', 4, '#E0B65A') + `<g transform="rotate(-8)">${L('M-8-8q8 2 15-2M0-12v22M-8 4q8-4 16 0', 3, '#3E2F26')}</g>` + o(10, 11, 2.400, 2.400, '#3E2F26', 0), [66, 62]);
 add('xn2bowlbox', b(-42, -30, 84, 60, '#DDBB84', 1, 2.8) + b(-46, -38, 92, 12, '#E8CC9C', 1, 2.6) + down(-20, -12, 13, '黒茶碗', INK) + down(14, -12, 11, '家宝', INK) + L('M-42 2h84', 2.6, '#8A6A9A'), [48, 42], [0, 6, 46, 0]);
 add('xn2boxletter', b(-58, -46, 116, 92, '#FBF6E6', 1, 2.6) + say(0, -24, 11, '静江へ', INK) + say(0, -6, 11.5, '本物では ない。', INK) + say(0, 12, 9.600, 'だが、買ったものの中で', INK) + say(0, 30, 9.600, '一番 気に入っている。', INK), [62, 50]);
+// From the side the flag points the other way, and its words still read left to right.
+N2_TURNED.xn2flag = L('M0 20V-62', 4, WOOD) + p('M0-60h-54q7 17 0 34H0z', '#F9D24A', 2.6) + say(-26, -38, 14, '横断中', INK);
