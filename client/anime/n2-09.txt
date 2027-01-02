@@ -45,7 +45,7 @@ penda 132 plain hip,hip
 青木> … これ 、 作[つく]り物[もの] です よ ね 。 | ...{これ It} isn't a real one, is it?
 ペン田> うむ 。 差[さ]し歯[ば] だ な 。 | No. It's {差し歯 a false tooth}, the kind that's set on a pin.
 * wait .6
-penda sad
+penda sad hip,hip
 ペン田> 落[お]とした=落とす 人[ひと] は 、 困[こま]って=困る いる だろう 。 今[いま]ごろ 、 豆腐[とうふ] しか 食[た]べられない=食べる ぞ 。 | {落とした+人 Whoever lost it} must be {困って+いる having a hard time}. They {食べられない won't be able to eat} {しか anything but} {豆腐 tofu}.
 * sound rimshot
 * wait .8
@@ -127,7 +127,7 @@ ponkotsu 330 puzzled
 * sound robot-beep
 ポンコツ3号> … ピッ 。 だれ も 、 歯[は] の 話[はなし] は 、 して=する いません=いる 。 | ...{ピッ Beep}. {だれ+も Nobody} mentioned {歯 teeth}.
 * wait .5
-penda angry
+penda angry hip,hip
 ペン田> ポンコツ 。 | {ポンコツ Ponkotsu}.
 ponkotsu sweat
 ポンコツ3号> … 失礼[しつれい] しました=する 。 | ...{失礼+しました My apologies}.

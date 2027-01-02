@@ -168,7 +168,7 @@ boss 214 plain specs=up
 penda 298 plain hip,hip
 ポンコツ3号> ピッ 。 次[つぎ] は 、 「 今年[ことし] 、 忘[わす]れたい=忘れる こと 」 です 。 一人[ひとり] ずつ 、 どうぞ 。 | {ピッ Beep}. {次 Next} on the list: "{こと Something} I {忘れたい want to forget} {今年 this year}." {一人+ずつ One at a time}, {どうぞ please}.
 * wait .6
-penda puzzled
+penda puzzled hip,hip
 ペン田> 忘年会[ぼうねんかい] と は 、 一年[いちねん] を 忘[わす]れる 会[かい] だ から な 。 … しかし 、 うち=うつ は 忘[わす]れ物[もの] の 係[かかり] だ 。 | {忘年会 A year-end party} is for {忘れる forgetting} {一年 the year}, after all. ...{しかし But} {うち we're} {係 the people who look after} {忘れ物 forgotten things}.
 * wait .5
 ポンコツ3号> では 、 私[わたし] から 。 忘[わす]れたい=忘れる こと 、 「 海[うみ] 」 です 。 | {では Then} {私 I'll} start. What I {忘れたい want to forget} is "{海 the beach}".
@@ -303,7 +303,7 @@ ken 300 sad
 * wait 1
 * sound knock
 * wait .6
-penda shock
+penda shock hip,hip
 [lostoffice mid time=evening] The doorway. Hayashi is there, holding a present with a big bow.
 + doorway 92 250 150 back
 jii 92 happy front,front hold=gift,both

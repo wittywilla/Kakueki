@@ -303,7 +303,7 @@ ponkotsu happy
 * clock 10:20
 * sound clock-tick
 + n2dark 184 130 115
-penda 104 plain face=1 down,out
+penda 104 plain hip,hip face=1 down,out
 clerk 300 plain
 * wait 1.4
 青木> 係長[かかりちょう] 。 お茶[ちゃ] 、 いれました=いれる けど 。 | {係長 Chief}. I {いれました made} you some {お茶 tea}. | off

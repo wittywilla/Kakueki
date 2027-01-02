@@ -60,7 +60,7 @@ ponkotsu puzzled
 ken puzzled
 青木> 係長[かかりちょう] 、 言[い]った=言う こと 、 ない=ある ん です か 。 | {係長 Chief}, {こと+ない haven't you ever} {言った said} it?
 * wait .5
-penda sad
+penda sad hip,hip
 ペン田> … 十一年[じゅういちねん] 、 言[い]われる=言う 方[ほう] だった 。 | ...For {十一年 eleven years}, I've been the one it's {言われる said to}.
 * wait 1
 ken happy

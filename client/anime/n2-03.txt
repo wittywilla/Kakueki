@@ -104,7 +104,7 @@ ken 40 puzzled
 青木> 「 新[あたら]しい 。 急[いそ]いで=急ぐ いた=いる 様子[ようす] は ない=ある 。 」 「 また 左[ひだり] 。 元気[げんき] だろう か 。 」 | "{新しい New}. {ない No} {様子 sign} they were {急いで+いた in a hurry}." "{また Another} {左 left} one. I hope they're {元気 all right}."
 * wait .5
 青木> … 途中[とちゅう] から 、 手紙[てがみ] に なって=なる います=いる よ 。 | ...{途中+から Partway through}, these {なって+います turn into} {手紙 letters}.
-penda sweat
+penda sweat hip,hip
 ペン田> … 長[なが]い 付[つ]き合[あ]い=付き合う だ から な 。 | ...We go back {長い a long way}.
 * wait .6
 [lostoffice mid time=evening] Ponkotsu slides in with a fresh strip of paper in its mouth.
@@ -175,11 +175,11 @@ ken 168 shock
 penda 284 shock hip,hip
 青木> 係長[かかりちょう] ！ いる ん です 、 逆[ぎゃく] の 人[ひと] が ！ | {係長 Chief}! There {いる is}! There's {人 somebody} {逆 the other way round}!
 * wait .8
-penda love
+penda love hip,hip
 * wait .6
 ペン田> 五年[ごねん] … 。 五年[ごねん] 、 探[さが]して=探す いた=いる 。 | {五年 Five years}... I've been {探して+いた looking for} five years.
 * wait .6
-penda plain
+penda plain hip,hip
 ペン田> だが 、 待[ま]て=待つ 。 まだ 、 持[も]ち主[ぬし] の 物[もの] だ 。 本人[ほんにん] に 聞[き]かない=聞く かぎり 、 渡[わた]す わけ に は いかん 。 | {待て Wait}. They {まだ still} belong to somebody. {聞かない+かぎり Unless we ask} {本人 the owner}, we {わけ+に+は+いかん can't} {渡す hand} them over.
 mei sad
 青木> では 、 聞[き]きましょう=聞く 。 本人[ほんにん] に 。 | {では Then} {聞きましょう let's ask}. {本人 The owner}.
@@ -288,7 +288,7 @@ ken 60 shock from=left by=run
 ken offR by=run
 penda 120 sweat hip,hip from=left by=walk
 ペン田> 大歓迎[だいかんげい] だ ー ！ | You're {大歓迎 very welcome} heeere!
-penda offR by=walk
+penda offR hip,hip by=walk
 ponkotsu 120 happy from=left by=slide in=2
 ポンコツ3号> ピッ 。 タコ が 、 逃[に]げました=逃げる 。 | {ピッ Beep}. {タコ The octopus} is {逃げました getting away}.
 &= always
@@ -352,7 +352,7 @@ ponkotsu 40 love from=left by=slide
 ポンコツ3号> ピッ 。 予測[よそく] 。 天使[てんし] です 。 | {ピッ Beep}. My {予測 forecast}: {天使 an angel}.
 * wait 1
 * camera in to=penda zoom=1.9 in=1.5
-penda plain
+penda plain hip,hip
 ペン田> … 頭[あたま] を 、 下[さ]げた=下げる 。 | ...They {頭+下げた bowed}. | think
 * wait 1.6
 [corridor wide time=evening cut=fade] The corridor, as the lights come on. Ōgami walks past with a sheet of paper, and stops to look for his glasses. They're on top of his head.

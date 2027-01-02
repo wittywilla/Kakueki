@@ -55,7 +55,7 @@ ken 70 happy
 * move drop 284 178 in=.6 by=drop
 * sound thump
 * wait .8
-penda tired
+penda tired hip,hip
 ペン田> … また 、 お前[まえ] か 。 | ...{お前 You} {また again}.
 * wait .6
 ken puzzled
@@ -241,7 +241,7 @@ kid 96 sad down,hold hold=n2newopen,r
 penda 250 sweat hip,hip face=1
 * wait .8
 ペン田> 「 家[いえ] が 近[ちか]い から 、 いい 」 と 言[い]った=言う 。 … 嘘[うそ] だ 。 二時間[にじかん] 、 歩[ある]いた=歩く 。 | "I {家 live} {近い close by}, {から so} I {いい don't need it}," I {言った said}. ...That was {嘘 a lie}. I {歩いた walked} for {二時間 two hours}. | off
-penda offR by=walk in=2.5
+penda offR hip,hip by=walk in=2.5
 ペン田> 貸[か]した=貸す こと も 、 忘[わす]れて=忘れる いた=いる 。 … あの 晩[ばん] は 、 私[わたし] も 、 大事[だいじ] な 物[もの] を なくした=なくす から な 。 | I'd {も even} {忘れて+いた forgotten} I {貸した lent} it. ...I {なくした lost} something {大事 important} {あの that} {晩 night}, too. | off
 * wait 1.4
 [lostoffice mid time=evening cut=fade] Aoki is back, standing just inside the office. Penda is still holding the umbrella.
@@ -297,7 +297,7 @@ ken 120 proud hold=n2oldshut,r
 ken offL by=run
 * sound running
 * wait .6
-penda sweat
+penda sweat hip,hip
 ペン田> 待[ま]て=待つ ！ … 申請書[しんせいしょ] は ！ | {待て Wait}! ...What about {申請書 the form}?
 * wait .6
 ポンコツ3号> ピッ 。 省略[しょうりゃく] しました=する 。 | {ピッ Beep}. I {省略+しました abbreviated}. | off

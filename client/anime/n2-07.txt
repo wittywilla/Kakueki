@@ -48,7 +48,7 @@ penda 284 puzzled hip,hip
 ペン田> 家[いえ] で 、 仕事[しごと] … ？ | {仕事 Work}... at {家 home}?
 青木> 係長[かかりちょう] 。 まさか 、 明日[あした] 、 ここ に 来[き]ません=来る よ ね 。 | {係長 Chief}. You're {来ません not going to come in} {明日 tomorrow}, are you?
 * wait .6
-penda proud
+penda proud hip,hip
 ペン田> 当然[とうぜん] だ 。 君[きみ] こそ 、 来[く]る な よ 。 | {当然 Certainly} not. And {来る+な don't} {君 you} come in {こそ either}.
 ken sweat
 青木> 来[き]ません=来る よ 。 もちろん 。 | {来ません I won't}. {もちろん Of course} I won't.
@@ -216,7 +216,7 @@ ponkotsu 210 puzzled from=right by=slide
 * light day
 * sound crash
 ken shock
-penda shock
+penda shock hip,hip
 ponkotsu shock
 * wait 1.4
 [lostoffice wide] The lights are on. Three people who are all at home look at one another.

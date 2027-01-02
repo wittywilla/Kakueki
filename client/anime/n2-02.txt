@@ -60,17 +60,17 @@ ponkotsu 60 sleepy
 * sound robot-beep
 ponkotsu happy
 ポンコツ3号> ピッ 。 おはよう ございます 。 係長[かかりちょう] 、 昨日[きのう] の 服[ふく] です ね 。 | {ピッ Beep}. {おはよう+ございます Good morning}. Those are {昨日+の yesterday's} {服 clothes}, {係長 Chief}.
-penda plain
+penda plain hip,hip
 ペン田> これ しか 持[も]って=持つ いない=いる 。 | {これ They're} {しか the only ones} I {持って have}.
 * wait .8
 ペン田> それ より 、 昨日[きのう] の 十七時[じゅうしちじ] 二十九分[にじゅうきゅうふん] 。 封筒[ふうとう] を 入[い]れた=入れる 者[もの] の 記録[きろく] を 見[み]せて=見せる くれ=くれる 。 | {それ+より Never mind that}. {昨日 Yesterday}, {十七時 17}:{二十九分 29}. {見せて Show} me {記録 the record} of {者 who} {入れた put} {封筒 the envelope} in.
 ponkotsu proud
 ポンコツ3号> ピッ 。 記録[きろく] は 、 あります=ある 。 | {ピッ Beep}. {あります There is} {記録 a record}.
 * react penda surprised
-penda happy
+penda happy hip,hip
 * wait .6
 ポンコツ3号> 閲覧[えつらん] に は 、 申請書[しんせいしょ] が 必要[ひつよう] です 。 | To {閲覧 view} it, you {必要 need} to fill in {申請書 a form}.
-penda tired
+penda tired hip,hip
 * sound sad-sting
 * titles
 % 一枚目[いちまいめ] | Form One
@@ -129,7 +129,7 @@ ken 92 dizzy
 penda 300 dizzy hip,hip
 青木> だれ が 考[かんが]えた=考える ん です か 、 こんな 仕組[しく]み 。 | {だれ Who} on earth {考えた thought} this up?
 * wait 1.4
-penda sweat
+penda sweat hip,hip
 * camera in to=penda zoom=1.9 in=0
 * mark who
 ペン田> … さあ な 。 昔[むかし] の 人間[にんげん] だろう 。 | ...{さあ+な Who knows}. {人間 Somebody} from {昔 long ago}.
@@ -173,7 +173,7 @@ gran shock
 gran love
 おばあさん> … どうして 、 二番目[にばんめ] だ と 。 | ...{どうして How} did you know it was {二番目 the second}?
 * camera in to=penda zoom=1.9 in=0
-penda happy
+penda happy hip,hip
 ペン田> 糸[いと] が 、 いちばん 疲[つか]れて=疲れる いました=いる から 。 | Its {糸 thread} was {いちばん the most} {疲れて tired}.
 [tabletop close time=evening] A small blue button lies on the wood with a bit of thread still in it, and a label tied on.
 + n2button 212 100 200
@@ -191,7 +191,7 @@ ponkotsu 160 angry from=right by=slide
 * react gran surprised
 gran sad
 * wait .8
-penda shock
+penda shock hip,hip
 ペン田> 面接[めんせつ] は 、 明日[あした] だ ぞ 。 | {面接 The interview's} {明日 tomorrow}!
 ポンコツ3号> 規則[きそく] です 。 | Those are {規則 the rules}.
 [lostoffice mid time=evening] The visitor looks down at the jacket. Aoki looks just as worried.
@@ -248,11 +248,11 @@ ponkotsu 60 happy from=left by=slide
 * sound robot-beep
 ポンコツ3号> ピッ 。 第[だい] 九十九条[きゅうじゅうきゅうじょう] 。 「 作成者[さくせいしゃ] は 、 例外[れいがい] を 認[みと]める こと が できる 。 」 | {ピッ Beep}. {第+九十九条 Article 99}. "{作成者 The designer} {できる may} {認める allow} {例外 an exception}."
 * react penda surprised
-penda love
+penda love hip,hip
 ペン田> そんな 条文[じょうぶん] を 書[か]いた=書く か ！ | I {書いた wrote} {そんな+条文 that}?
 ポンコツ3号> 「 ただし 、 一度[いちど] に 限[かぎ]る 。 」 | "{ただし But} {限る only} {一度 once}."
 * sound record-scratch
-penda shock
+penda shock hip,hip
 * wait 1
 [lostoffice close time=evening] Penda, alone in the picture, looks to one side and then the other.
 penda C plain
@@ -353,7 +353,7 @@ ponkotsu 140 proud
 penda 232 sleepy hip,hip hold=none
 * sound melody
 ポンコツ3号> お知[し]らせ します=する 。 ペン田[だ] 係長[かかりちょう] が 、 こっそり 、 知[し]りたがって=知る います=いる 。 | {お知らせ+します Attention}, please. {係長 Section Chief} {ペン田 Penda} {こっそり secretly} {知りたがって+います wants to know}. | shout
-penda shock
+penda shock hip,hip
 * camera shake
 ペン田> 何[なに] を だ ！ | Know what?!
 * wait .8
@@ -382,7 +382,7 @@ ken 92 puzzled
 * wait .8
 青木> 届[とど]けた=届ける の は 、 うち=うつ の 会社[かいしゃ] の 人[ひと] です 。 | {人 Somebody} who works {うち+の+会社 here} {届けた handed it in}.
 * camera in to=penda zoom=1.9 in=1.5
-penda plain
+penda plain hip,hip
 ペン田> … この 建物[たてもの] の 、 中[なか] に いる 。 | ...They're {中 in} {この this} {建物 building}. | think
 * wait 1.6
 [corridor wide time=night cut=fade] The corridor at night, empty and quiet. At the far end, one office still has a light on. Then it goes out.

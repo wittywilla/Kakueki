@@ -186,7 +186,7 @@ penda 262 plain hip,hip
 * wait .6
 大神> … 返[かえ]したかった=返す の は 、 手紙[てがみ] じゃ ない=ある 。 … すまなかった=すまない 。 | ...It {じゃ+ない isn't} {手紙 the letter} I {返したかった wanted to give back}. ...{すまなかった I'm sorry}.
 * wait 2
-penda happy
+penda happy hip,hip
 ペン田> … 確[たし]か に 、 受[う]け取[と]りました=受け取る 。 | ...{受け取りました Received}, with thanks.
 * sound sparkle
 * wait 1.2

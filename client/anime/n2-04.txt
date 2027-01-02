@@ -221,13 +221,13 @@ ponkotsu 40 sad face=-1
 * wait .6
 ポンコツ3号> … 私[わたし] は 、 座[すわ]れません=座る 。 | ...{私 I} {座れません can't sit down}.
 * wait 1
-penda plain
+penda plain hip,hip
 ペン田> … ポンコツ 。 いい から 、 訳[やく]せ=訳す 。 | {ポンコツ Ponkotsu}. It's {いい all right}. {訳せ Translate} it.
 * wait 1
 ponkotsu sad
 ポンコツ3号> … 「 悲[かな]しい 翻訳[ほんやく] 」 です 。 よろしい です か 。 | ...It's a {悲しい sad} {翻訳 translation}. Are you {よろしい sure}?
 * wait .6
-penda proud
+penda proud hip,hip
 ペン田> 私[わたし] は 、 忘[わす]れ物[もの] の 係長[かかりちょう] だ 。 悲[かな]しい 物[もの] に は 、 慣[な]れて=慣れる いる 。 | {私 I'm} {係長 the chief} of {忘れ物 Lost Property}. I'm {慣れて+いる used to} {悲しい sad} {物 things}.
 * wait .8
 * sound robot-beep
