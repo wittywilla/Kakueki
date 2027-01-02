@@ -6,9 +6,8 @@
 @ stamp square double #2F6B5E #B3352B | 図書館前 | TOSHOKANMAE | books 44 55 175; plant 72 42 90 ink=2
 @ cast ハル haru B Haru
 @ cast ミケ mike n Mike
-@ cast ミミ mimi T Mimi
+@ cast ミミ mimi G Mimi
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
-@ cast おばあちゃん gran C Grandma
 @ word スタンプ | a stamp, the kind you collect
 @ word 昼休[ひるやす]み | lunch break
 @ word ロボット | robot
@@ -327,13 +326,13 @@ mike 240 plain
 ハル> これ は 、 おばあちゃん の 字[じ] です 。 でも 、 これ は … 。 | This is Grandma's writing. But this one...
 * camera in to=haru zoom=1.4 in=0
 haru shock
-ハル> おばあちゃん は 、 一人[ひとり] じゃない=だ でした=です ！ | Grandma wasn't alone!
+ハル> おばあちゃん は 、 一人[ひとり] じゃありません=だ でした=です ！ | Grandma wasn't alone!
 * camera in to=mike zoom=1.6 in=0
 mike sweat
 * wait 1.4
 ミケ> … ニャー 。 | ...Meow.
 ハル> また ！ | Not again! | off
-[room wide time=evening cut=fade] That evening. Haru and Grandma sit at the low table, drinking tea.
+[room wide time=evening cut=fade] That evening. Haru and Grandma sit at the low table, drinking tea. Haru asks a question. Grandma doesn't say a word, and puts another cup of tea in front of Haru.
 * noise crickets
 + lowtable 170 198 84
 + tea 140 166 44
@@ -347,7 +346,10 @@ gran shock
 gran plain
 * wait 1.8
 gran happy
-おばあちゃん> お茶[ちゃ] 、 飲[の]みます=飲む か 。 | Would you like some tea?
+* camera home in=0
+* sound pour
++ tea 204 166 44
+* wait 1.4
 * camera in to=haru zoom=2.1 in=0
 haru puzzled
 * wait 1
@@ -356,9 +358,9 @@ haru puzzled
 gran sad
 * wait 1.8
 &= next | 三百円[さんびゃくえん] | Three Hundred Yen
-[street wide] A busy street on market day. Haru looks at a coin in their hand. Mike looks at the food.
+[street wide] A busy street on market day. Haru looks at the coins in their hand. Mike looks at the food.
 * noise crowd
-haru 110 sad hold=coin,r
+haru 110 sad hold=n5coins,r
 mike 240 love
 ハル> 三百円[さんびゃくえん] … 。 | Three hundred yen...
 ミケ> コロッケ ！ たい焼[や]き ！ | Croquettes! Taiyaki!

@@ -18,7 +18,11 @@ const SHOWN = {
   'rain(y)?': 'rain', 'petals': 'petals', 'gust': 'wind', 'snail|Maimai': 'maimai', 'robot|Ponkotsu': 'ponkotsu', 'Mike|cat': 'mike', 'Penda': 'penda', 'Kumada|bear': 'kumada', 'Mimi|rabbit(?! on)': 'mimi', 'Haru(?!\'s feet)': 'haru', 'Grandma': 'gran', 'Mei(?!\'s side)': 'mei', 'Gen': 'jii', 'Sasaki|Ōgami': 'boss', 'Tadokoro': 'clerk', 'Tsukishima': 'mei', 'Aoki|Ken': 'ken',
 };
 // Drawn in anime-sets-n5.js.
-const N5 = { 'piece of paper|sign': 'n5quiet n5lunch', 'book(?!s|case)': 'n5page2 n5fishbook', page: 'n5page2' };
+const N5 = {
+  'piece of paper|sign': 'n5quiet n5lunch n5over n5farover', 'book(?!s|case)': 'n5page2 n5fishbook', 'Mike|cat': 'n5rock', 'Haru(?!\'s feet)': 'n5paper', 'photo(graph)?': 'n5longago', 'page': 'n5page2 n5page3 n5page3oil n5page4 n5last3 n5last4',
+  'desk': 'n5over n5farover', 'tray': 'n5stall n5oilystamp', 'stall': 'n5stall', 'bench': 'n5kids', 'coins': 'n5coins', 'river': 'n5river n5midriver', 'boat': 'n5boat n5farboat',
+  'croquettes?': 'n5croquette n5half n5halves n5stall n5oilystamp n5page3', 'taiyaki': 'taiyaki', 'plant': 'n5bigplant', 'mountain of books': 'n5books', 'notepad': 'n5pad',
+};
 for (const [word, by] of Object.entries(N5)) SHOWN[word] = [SHOWN[word], by].filter(Boolean).join(' ');
 // Named in the words on purpose, but not in the picture: who somebody is pointing at, or what has just gone.
 const UNSEEN = { 'n4-01.txt': [/The train has gone/] };
