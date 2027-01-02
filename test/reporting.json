@@ -312,6 +312,190 @@
     "area: stories"
    ],
    "markdown": "**A picture looks wrong** in Manga\n\n_No message was written._\n\n### Where\n```text\nArea: Manga\nName: 漢字\nScene: Panel 3 of 8\n```\n\n### Words on screen\n```text\nあ\nい\n```\n\n### Device\n```text\nSystem: Linux\nBrowser: Firefox 140\n```\n\n_Sent from Kakueki. Names and addresses are left out._"
+  },
+  {
+   "sent": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "idea",
+    "detail": "mine",
+    "text": "Café 👩‍🚀 ＡＢＣ​ ok",
+    "quotes": [],
+    "place": {
+     "area": "game",
+     "title": "🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃",
+     "step": 1
+    },
+    "tech": {
+     "browser": "Firefox 140",
+     "system": "Linux"
+    }
+   },
+   "kept": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "idea",
+    "detail": null,
+    "text": "Café 👩🚀 ＡＢＣ ok",
+    "quotes": [],
+    "place": {
+     "area": "game",
+     "title": "🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃",
+     "step": "1"
+    },
+    "tech": {
+     "system": "Linux",
+     "browser": "Firefox 140"
+    }
+   },
+   "group": "idea|game||🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃",
+   "title": "[🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃 · question 1] An idea",
+   "labels": [
+    "from the app",
+    "report: idea",
+    "area: games"
+   ],
+   "markdown": "**An idea** in Game\n\n```text\nCafé 👩🚀 ＡＢＣ ok\n```\n\n### Where\n```text\nArea: Game\nName: 🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃\n🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃🚃\nNumber: 1\n```\n\n### Device\n```text\nSystem: Linux\nBrowser: Firefox 140\n```\n\n_Sent from Kakueki. Names and addresses are left out._"
+  },
+  {
+   "sent": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "wrong",
+    "detail": "mine",
+    "text": "",
+    "quotes": [],
+    "place": {
+     "area": "map"
+    },
+    "tech": {
+     "browser": "Firefox 140",
+     "system": "Linux"
+    }
+   },
+   "kept": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "wrong",
+    "detail": "mine",
+    "text": "",
+    "quotes": [],
+    "place": {
+     "area": "map"
+    },
+    "tech": {
+     "system": "Linux",
+     "browser": "Firefox 140"
+    }
+   },
+   "group": "wrong|map",
+   "title": "[Map] Another answer should be right",
+   "labels": [
+    "from the app",
+    "report: accuracy",
+    "area: app"
+   ],
+   "markdown": "**My answer should be right** in Map\n\n_No message was written._\n\n### Where\n```text\nArea: Map\n```\n\n### Device\n```text\nSystem: Linux\nBrowser: Firefox 140\n```\n\n_Sent from Kakueki. Names and addresses are left out._"
+  },
+  {
+   "sent": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "wrong",
+    "detail": "mine",
+    "text": "",
+    "quotes": [],
+    "place": {
+     "area": "story",
+     "title": "A|B É",
+     "type": "Listening"
+    },
+    "tech": {
+     "browser": "Firefox 140",
+     "system": "Linux"
+    }
+   },
+   "kept": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "wrong",
+    "detail": "mine",
+    "text": "",
+    "quotes": [],
+    "place": {
+     "area": "story",
+     "title": "A|B É",
+     "type": "Listening"
+    },
+    "tech": {
+     "system": "Linux",
+     "browser": "Firefox 140"
+    }
+   },
+   "group": "wrong|story||a/b É|listening",
+   "title": "[A|B É] Another answer should be right",
+   "labels": [
+    "from the app",
+    "report: accuracy",
+    "area: stories"
+   ],
+   "markdown": "**My answer should be right** in Story\n\n_No message was written._\n\n### Where\n```text\nArea: Story\nName: A|B É\nKind of question: Listening\n```\n\n### Device\n```text\nSystem: Linux\nBrowser: Firefox 140\n```\n\n_Sent from Kakueki. Names and addresses are left out._"
+  },
+  {
+   "sent": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "wrong",
+    "detail": "mine",
+    "text": "",
+    "quotes": [],
+    "place": {
+     "area": "test",
+     "level": "N5",
+     "title": "N5 practice test",
+     "id": "n5-1",
+     "step": 1
+    },
+    "tech": {
+     "browser": "Firefox 140",
+     "system": "Linux"
+    }
+   },
+   "kept": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "wrong",
+    "detail": "mine",
+    "text": "",
+    "quotes": [],
+    "place": {
+     "area": "test",
+     "title": "N5 practice test",
+     "level": "N5",
+     "id": "n5-1",
+     "step": "1"
+    },
+    "tech": {
+     "system": "Linux",
+     "browser": "Firefox 140"
+    }
+   },
+   "group": "wrong|test|n5|n5-1",
+   "title": "[N5 practice test · question 1] Another answer should be right",
+   "labels": [
+    "from the app",
+    "report: accuracy",
+    "area: tests"
+   ],
+   "markdown": "**My answer should be right** in Test\n\n_No message was written._\n\n### Where\n```text\nArea: Test\nName: N5 practice test\nLevel: N5\nId: n5-1\nNumber: 1\n```\n\n### Device\n```text\nSystem: Linux\nBrowser: Firefox 140\n```\n\n_Sent from Kakueki. Names and addresses are left out._"
   }
  ],
  "words": [
@@ -459,6 +643,153 @@
   {
    "text": "ガイジン means foreigner",
    "found": []
+  },
+  {
+   "text": "死ね 死ね",
+   "found": [
+    {
+     "why": "threat",
+     "text": "死ね"
+    },
+    {
+     "why": "threat",
+     "text": "死ね"
+    }
+   ]
+  },
+  {
+   "text": "ｼﾈ",
+   "found": []
+  },
+  {
+   "text": "バカ",
+   "found": []
+  },
+  {
+   "text": "ﾊﾞｽに乗る",
+   "found": []
+  },
+  {
+   "text": "résumé is fine",
+   "found": []
+  },
+  {
+   "text": "Ｆｕｃｋ 🚃 this",
+   "found": [
+    {
+     "why": "swear",
+     "text": "Ｆｕｃｋ"
+    }
+   ]
+  },
+  {
+   "text": "🚃🚃 shit 🚃",
+   "found": [
+    {
+     "why": "swear",
+     "text": "shit"
+    }
+   ]
+  },
+  {
+   "text": "メールはme@example.comです",
+   "found": [
+    {
+     "why": "email",
+     "text": "メールはme@example.comです"
+    }
+   ]
+  },
+  {
+   "text": "電話は０９０－１２３４－５６７８です",
+   "found": [
+    {
+     "why": "phone",
+     "text": "０９０－１２３４－５６７８"
+    }
+   ]
+  },
+  {
+   "text": "call (415) 555-0123.",
+   "found": [
+    {
+     "why": "phone",
+     "text": "(415) 555-0123"
+    }
+   ]
+  },
+  {
+   "text": "192.168.1.300",
+   "found": []
+  },
+  {
+   "text": "12 Main Street, NY",
+   "found": []
+  },
+  {
+   "text": "kill you",
+   "found": []
+  },
+  {
+   "text": "I will kill you",
+   "found": [
+    {
+     "why": "threat",
+     "text": "I will kill you"
+    }
+   ]
+  },
+  {
+   "text": "東京都に行く",
+   "found": []
+  },
+  {
+   "text": "渋谷区で100円",
+   "found": []
+  }
+ ],
+ "hidden": [
+  {
+   "text": "GET https://a.example/b",
+   "names": [],
+   "hidden": "GET [address]/b"
+  },
+  {
+   "text": "me@example.com, 名前@例え.jp",
+   "names": [],
+   "hidden": "[email], [email]"
+  },
+  {
+   "text": "/Users/ada/x.js C:\\Users\\ada\\x",
+   "names": [],
+   "hidden": "/Users/[name]/x.js C:\\Users\\[name]\\x"
+  },
+  {
+   "text": "10.0.0.7:3000 and fe80:0:0:0:1:2:3:4",
+   "names": [],
+   "hidden": "[address] and [address]"
+  },
+  {
+   "text": "pi.local:3000",
+   "names": [],
+   "hidden": "[address]"
+  },
+  {
+   "text": "token=abc \"password\": \"x\"",
+   "names": [],
+   "hidden": "token=[secret] \"password\": \"[secret]\""
+  },
+  {
+   "text": "Hello ADA, Adam",
+   "names": [
+    "Ada"
+   ],
+   "hidden": "Hello [hidden], [hidden]m"
+  },
+  {
+   "text": "deadbeefdeadbeefdeadbeef",
+   "names": [],
+   "hidden": "[secret]"
   }
  ]
 }

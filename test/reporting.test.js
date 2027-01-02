@@ -1,6 +1,6 @@
 // What a report may say, where it may go, and what's done with text from strangers. See server/REPORTING.md.
 import test from 'node:test'; import assert from 'node:assert/strict'; import { readdirSync, readFileSync } from 'node:fs';
-import { ALL_LABELS, KINDS, LINK, MOST, block, check, clean, cover, groupKey, hide, issueLink, labelsOf, markdown, titleOf } from '../client/reporting.js'; import { createOutbox } from '../client/outbox.js';
+import { ALL_LABELS, HIDE, KINDS, LINK, MOST, WHY, block, check, clean, cover, groupKey, hide, issueLink, labelsOf, markdown, titleOf } from '../client/reporting.js'; import { createOutbox } from '../client/outbox.js';
 const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8'), WORDS = JSON.parse(read('client/kind-words.json')), R = (more = {}) => clean({ v: 1, id: 'report-0001', made: 1, kind: 'wrong', detail: 'mine', text: '', place: { area: 'lesson', level: 'N5', title: 'Food', id: 'q-12', step: 12 }, tech: { browser: 'Firefox 140' }, ...more }), why = (t, o) => check(t, WORDS, o).map(x => x.why);
 
 test('ordinary words get through, and the rules catch what they should', () => {
@@ -27,7 +27,7 @@ test('hostile text stays text on GitHub', () => {
   for (const x of ['evil', '@', '<', 'https']) assert.ok(!outside.join('\n').includes(x), x); assert.ok(!m.includes('\u202e')); const t = titleOf(r); for (const x of ['@', '#1', '<', '`']) assert.ok(!t.includes(x), x); assert.match(block('a ```` b'), /^`{5}text/);
 });
 test('titles and groups say where it is, and a link always fits', () => {
-  assert.equal(titleOf(R()), '[N5 · Food · question 12] Another answer should be right'); assert.equal(groupKey(R()), groupKey(R({ id: 'another-001', text: 'Hello' }))); assert.notEqual(groupKey(R()), groupKey(R({ kind: 'sound' }))); assert.ok(labelsOf(R()).every(l => ALL_LABELS.includes(l)));
+  assert.equal(titleOf(R()), '[N5 · Food · question 12] Another answer should be right'); assert.equal(titleOf(R({ detail: 'two', place: { area: 'test', level: 'N5', title: 'N5 practice test', step: 1 } })), '[N5 practice test · question 1] More than one answer fits'); assert.equal(groupKey(R()), groupKey(R({ id: 'another-001', text: 'Hello' }))); assert.notEqual(groupKey(R()), groupKey(R({ kind: 'sound' }))); assert.ok(labelsOf(R()).every(l => ALL_LABELS.includes(l)));
   for (const k of KINDS) for (const text of ['', 'あ'.repeat(2000), 'x y '.repeat(500)]) { const l = issueLink(R({ kind: k[0], text, place: { area: 'story', title: '漢'.repeat(99), screen: '字'.repeat(600) } }), WORDS); assert.ok(l.url.length <= LINK); assert.ok(l.url.startsWith('https://github.com/wittywilla/Kakueki/issues/new?')); if (text && text.length > 1500) assert.ok(l.full.length > 1500 && l.paste); }
 });
 const fake = (w, answer = () => ({})) => { let l = [], t = 1e9; const sent = [], o = createOutbox({ store: { get: () => structuredClone(l), set: x => { if (JSON.stringify(x).length > 900000) return false; l = structuredClone(x); } }, where: () => w, now: () => t, post: async e => { const a = await answer(e, sent.length); sent.push(e); return a; } }); return { o, sent, w, skip: ms => (t += ms), list: () => l }; }, no = (status, message = '') => { throw Object.assign(new Error(message), status && { status }); };
@@ -47,3 +47,15 @@ test('every screen has a way to report a problem', () => {
   for (const f of readdirSync(new URL('../client/', import.meta.url)).filter(f => f.endsWith('.js') && !['report.js', 'where.js'].includes(f))) { const s = read('client/' + f); for (const m of s.matchAll(/fill\(\$app\(\), ?(h\('[^']*'(?:[^\n]{0,40}))/g)) assert.match(m[1], /^h\('(main|div\.player|header\.top|div\.room|a\.skip)/, `${f} shows a screen without a bar or a <main>: ${m[1]}`); assert.ok(!/\.kk-report/.test(s), f); }
 });
 test('the examples for other servers are still right', () => { const X = JSON.parse(read('test/reporting.json')); for (const x of X.reports) { const r = clean(x.sent); assert.deepEqual(JSON.parse(JSON.stringify({ kept: r, group: groupKey(r), title: titleOf(r), labels: labelsOf(r), markdown: markdown(r, { words: WORDS }) })), { kept: x.kept, group: x.group, title: x.title, labels: x.labels, markdown: x.markdown }); } for (const { text, found } of X.words) assert.deepEqual(check(text, WORDS).map(({ why, text }) => ({ why, text })), found, text); });
+test('each server can read the patterns: nothing looks ahead or behind, or names a kind of letter', () => {
+  const all = [...WORDS.private.map(x => x[1]), ...HIDE.map(x => x[0].source), read('client/reporting.js').match(/const add = .*[^]*?const long/)[0]]; for (const p of all) assert.ok(!/\(\?[=!<]|\\[pPkK]\{?|\\[1-9]/.test(p), p);
+  for (const x of JSON.parse(read('test/reporting.json')).hidden) assert.equal(hide(x.text, x.names), x.hidden); assert.equal([...R({ text: '🚃'.repeat(2500) }).text].length, MOST.text);
+  const from = performance.now(); clean({ kind: 'broken', tech: { errors: Array(5000).fill('漢a.1:'.repeat(4000)) } }); assert.ok(performance.now() - from < 1000, 'a huge one is quick to read');
+  const pic = p => clean({ kind: 'broken', picture: p }, { picture: true }).picture; assert.ok(pic('data:image/jpeg;base64,/9j/AAAA')); for (const p of ['data:image/jpeg;base64,AAAA', 'data:image/png;base64,/9j/AAAA', 'data:image/svg+xml;base64,AAAA', 'data:image/jpeg;base64,/9j/' + 'A'.repeat(MOST.picture)]) assert.equal(pic(p), null);
+});
+test('the form can be all in Japanese, with a reading for every kanji', () => {
+  const ja = read('client/report-ja.js'), JA = new Function(ja.slice(ja.indexOf('export const JA'), ja.indexOf('const put =')).replace('export const JA', 'const JA') + 'return JA')(), form = read('client/report.js').split('// ---- Your reports: what')[0];
+  const said = [...form.matchAll(/(?:T|plain|raw)\(((?:[^()]|\([^()]*\))*)/g)].flatMap(m => [...m[1].matchAll(/'((?:[^'\\]|\\.)*)'/g)].map(x => x[1].replace(/\\'/g, '\''))).filter(x => /[A-Z].* |^[a-z]+ .*\{/.test(x)); assert.ok(said.length > 40);
+  for (const t of [...said, ...KINDS.flatMap(k => [k[1], ...k[3].map(d => d[1])]), ...Object.values(WHY), 'Send', 'Change', 'Public', 'Private']) assert.ok(JA[t], 'not in Japanese yet: ' + t);
+  for (const [en, t] of Object.entries(JA)) assert.ok(!/[一-龠々](?!\[)/.test(t.replace(/[一-龠々〆ヶ]+\[[ぁ-ゖー]+\]/g, '')), `${en}: ${t}`);
+});

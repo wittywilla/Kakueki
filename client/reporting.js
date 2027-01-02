@@ -19,82 +19,96 @@ export const kindOf = id => KINDS.find(k => k[0] === (OLD[id] || id)) || KINDS.a
 
 // Only these facts are ever kept, and each has a name people can read.
 export const PLACE = { area: 'Area', title: 'Name', level: 'Level', stop: 'Stop', id: 'Id', item: 'Word or item', type: 'Kind of question', step: 'Number', of: 'Out of', scene: 'Scene', seed: 'Draw', page: 'Page', card: 'Open card', score: 'Score', given: 'Your answer', want: 'Answer marked right', screen: 'Words on screen' };
-export const TECHS = { version: 'Kakueki', edition: 'Edition', system: 'System', browser: 'Browser', screen: 'Screen', theme: 'Theme', language: 'Language', motion: 'Movement', text: 'Text size', sound: 'Sound', help: 'Reading help', online: 'Internet', server: 'Server', errors: 'Recent errors' };
+export const TECHS = { version: 'Kakueki', edition: 'Edition', system: 'System', browser: 'Browser', screen: 'Screen', theme: 'Theme', language: 'Language', english: 'English', motion: 'Movement', text: 'Text size', sound: 'Sound', help: 'Reading help', online: 'Internet', server: 'Server', errors: 'Recent errors' };
 export const AREAS = { map: 'Map', lesson: 'Lesson', game: 'Game', 'stop-game': 'Game at a stop', stop: 'Stop', test: 'Test', 'script-test': 'Kana test', placement: 'Placement quiz', story: 'Story', quest: 'Side quest', manga: 'Manga', anime: 'Anime', talk: 'Conversation', radio: 'Radio', news: 'News', writing: 'Writing', express: 'Express', words: 'Words', library: 'Read', games: 'Games', tests: 'Tests', progress: 'Progress', settings: 'Settings', owner: 'Server pages', card: 'IC card', tour: 'Tutorial', welcome: 'Welcome', parents: 'Parental controls', server: 'Connecting to a server', reports: 'Your reports', start: 'Signing in' };
 export const areaName = a => AREAS[a] || (a ? String(a).replace(/-/g, ' ').replace(/^./, c => c.toUpperCase()) : 'Kakueki');
 
 // ---- text that came from someone else ----
-// Characters that can't be seen, or that turn text around, are taken out. They're only ever useful for hiding something.
-export const tidy = (t, most, lines = false) => String(t ?? '').replace(/\r\n?/g, '\n').replace(lines ? /[^\P{C}\n]/gu : /\p{C}|[\u2028\u2029]/gu, lines ? '' : ' ').trim().slice(0, most).replace(/[\ud800-\udbff]$/, '');
+// Characters that can't be seen, or that turn text around, are taken out. They're only ever useful for hiding something. They're listed, because what counts as one changes from year to year.
+const UNSEEN = '\\u{0}-\\u{9}\\u{B}-\\u{1F}\\u{7F}-\\u{9F}\\u{AD}\\u{61C}\\u{180E}\\u{200B}-\\u{200F}\\u{202A}-\\u{202E}\\u{2060}-\\u{206F}\\u{D800}-\\u{F8FF}\\u{FEFF}\\u{FFF9}-\\u{FFFB}\\u{E0000}-\\u{E0FFF}', GONE = new RegExp(`[${UNSEEN}]`, 'gu'), FLAT = new RegExp(`[${UNSEEN}\\n\\u2028\\u2029]`, 'gu');
+// Lengths count characters, so an emoji is never cut in half and every language agrees.
+const cut = (t, most) => (t.length > most ? [...t.slice(0, most * 2)].slice(0, most).join('') : t);
+export const tidy = (t, most, lines = false) => cut(String(t ?? '').replace(/\r\n?/g, '\n').replace(lines ? GONE : FLAT, lines ? '' : ' ').trim(), most);
 // Takes out what could say who or where someone is: addresses, folders, sign-ins, and any names given. For text the app wrote, such as an error.
+const LETTERS = 'a-z\\u{C0}-\\u{2AF}\\u{370}-\\u{1FFF}\\u{3040}-\\u{30FF}\\u{3400}-\\u{9FFF}\\u{AC00}-\\u{D7AF}';
+export const HIDE = [
+  [`[${LETTERS}\\d._%+-]{1,64}@[${LETTERS}\\d-]+(?:\\.[${LETTERS}\\d-]+)+`, '[email]'],
+  ['\\b(?:https?|wss?|file|blob|capacitor|kakueki-app):/*[^\\s/"\')]+', '[address]'],
+  ['\\b\\d{1,3}(?:\\.\\d{1,3}){3}(?::\\d+)?\\b', '[address]'],
+  ['(^|[^\\w:])(?:[\\da-f]{1,4}:){3,7}[\\da-f]{0,4}($|[^\\w:])', '$1[address]$2'],
+  ['\\b[\\w-]+(?:\\.[\\w-]+)*\\.(?:local|lan|home|internal|ts\\.net)\\b(?::\\d+)?', '[address]'],
+  ['((?:/Users|/home|[A-Z]:\\\\Users)[\\\\/])[^\\\\/\\s:"\']+', '$1[name]'],
+  ['\\b[\\da-f]{24,}\\b', '[secret]'],
+  ['\\b(?:gh[a-z]_|github_pat_|sk-|eyJ)[\\w.-]{16,}', '[secret]'],
+  ['\\b(token|password|key|secret|cookie|code)(["\']?\\s*[:=]\\s*["\']?)[^\\s"\',;&]+', '$1$2[secret]'],
+].map(([re, to]) => [new RegExp(re, 'giu'), to]);
 export function hide(text, names = []) {
-  let t = String(text ?? '');
-  for (const n of names) if (n && String(n).trim().length > 1) t = t.replace(new RegExp(String(n).trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'giu'), '[hidden]');
-  return t.replace(/[\p{L}\d._%+-]+@[\p{L}\d-]+(\.[\p{L}\d-]+)+/gu, '[email]').replace(/\b(?:https?|wss?|file|blob|capacitor|kakueki-app):\/*[^\s/"')]+/gi, '[address]').replace(/\b\d{1,3}(?:\.\d{1,3}){3}(?::\d+)?\b/g, '[address]').replace(/(^|[^\w:])(?:[\da-f]{1,4}:){3,7}[\da-f]{0,4}(?![\w:])/gi, '$1[address]').replace(/\b[\w-]+(?:\.[\w-]+)*\.(?:local|lan|home|internal|ts\.net)\b(?::\d+)?/gi, '[address]')
-    .replace(/((?:\/Users|\/home|[A-Z]:\\Users)[\\/])[^\\/\s:"']+/gi, '$1[name]').replace(/\b[\da-f]{24,}\b/gi, '[secret]').replace(/\b(?:gh[a-z]_|github_pat_|sk-|eyJ)[\w.-]{16,}/g, '[secret]').replace(/\b(token|password|key|secret|cookie|code)(["']?\s*[:=]\s*["']?)[^\s"',;&]+/gi, '$1$2[secret]');
+  let t = String(text ?? ''); for (const n of names) if (n && String(n).trim().length > 1) t = t.replace(new RegExp(String(n).trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'giu'), '[hidden]');
+  for (const [re, to] of HIDE) t = t.replace(re, to); return t;
 }
 
 // Only the shape described here gets through, whatever was sent.
-const ID = /^[A-Za-z0-9_-]{8,64}$/;
+const ID = /^[A-Za-z0-9_-]{8,64}$/, PICTURE = /^data:image\/(?:jpeg;base64,\/9j\/|png;base64,iVBORw0KGgo)[A-Za-z0-9+/]+={0,2}$/; // the first bytes of a real JPEG or PNG
 export function clean(r, { picture = false } = {}) {
   if (!r || typeof r !== 'object' || Array.isArray(r)) return null; const kind = kindOf(String(r.kind))[0], pickFrom = (keys, from) => { const out = {}; if (from && typeof from === 'object') for (const k of Object.keys(keys)) { if (!Object.hasOwn(from, k) || from[k] === null || from[k] === '') continue;
-    const v = k === 'errors' ? (Array.isArray(from[k]) ? from[k] : []).slice(-MOST.errors).map(x => tidy(hide(x), MOST.error)).filter(Boolean) : ['string', 'number', 'boolean'].includes(typeof from[k]) ? tidy(from[k], k === 'screen' && keys === PLACE ? MOST.screen : MOST.value, k === 'screen' && keys === PLACE) : ''; if (v.length) out[k] = v; } return out; };
-  const pic = picture && typeof r.picture === 'string' && r.picture.length <= MOST.picture && /^data:image\/(?:jpeg|png);base64,[A-Za-z0-9+/]+={0,2}$/.test(r.picture) ? r.picture : null;
+    const v = k === 'errors' ? (Array.isArray(from[k]) ? from[k] : []).slice(-MOST.errors).map(x => tidy(hide(tidy(x, 1000)), MOST.error)).filter(Boolean) : ['string', 'number', 'boolean'].includes(typeof from[k]) ? tidy(from[k], k === 'screen' && keys === PLACE ? MOST.screen : MOST.value, k === 'screen' && keys === PLACE) : ''; if (v.length) out[k] = v; } return out; };
+  const pic = picture && typeof r.picture === 'string' && r.picture.length <= MOST.picture && PICTURE.test(r.picture) ? r.picture : null;
   return { v: V, id: typeof r.id === 'string' && ID.test(r.id) ? r.id : null, made: Number.isFinite(r.made) ? r.made : null, kind, detail: detailOf(kind, r.detail)?.[0] || null, text: tidy(r.text, MOST.text, true), quotes: (Array.isArray(r.quotes) ? r.quotes : []).filter(x => typeof x === 'string').slice(0, MOST.quotes).map(x => tidy(x, MOST.quote)).filter(Boolean), place: pickFrom(PLACE, r.place), tech: pickFrom(TECHS, r.tech), ...(picture && { picture: pic }) };
 }
 // Something has to be said. One tap is enough for anything that has an exact place, but an idea without words says nothing.
 export const needsWords = r => !r.text && ['idea', 'other'].includes(r.kind);
 
 // ---- the language rules ----
-// Widths, capitals and stretched letters don't matter, and each character remembers where it was, so the right words can be pointed at.
-function level(text) { let s = ''; const at = []; let i = 0; for (const c of String(text)) { const n = c.normalize('NFKC').toLowerCase(); for (const x of n) { s += x; for (let k = 0; k < x.length; k++) at.push(i); } i += c.length; } at.push(i); return { s: s.replace(/[’‘]/g, '\''), at }; }
+// Widths, capitals and stretched letters don't matter, and each character remembers where it was, so the right words can be pointed at. The table is in kind-words.json, and only A to Z change size, so every language can do exactly the same.
+function level(text, wide) {
+  let s = ''; const at = [], t = String(text); for (let i = 0; i < t.length;) {
+    const c = t[i], n = c.charCodeAt(0), two = Object.hasOwn(wide, c + t[i + 1]) ? 2 : 1, k = two > 1 ? wide[c + t[i + 1]] : Object.hasOwn(wide, c) ? wide[c] : n >= 0xff01 && n <= 0xff5e ? String.fromCharCode(n - 0xfee0) : SPACES.test(c) ? ' ' : c;
+    s += k.replace(/[A-Z]/g, x => x.toLowerCase()); at.push(i); i += two;
+  } at.push(t.length); return { s, at };
+}
+const SPACES = /[\u00a0\u1680\u2000-\u200a\u202f\u205f\u3000]/;
 const LEET = { 1: 'i', '!': 'i', 3: 'e', 0: 'o', '@': 'a', $: 's', 5: 's', 4: 'a', 7: 't' }, unleet = w => w.replace(/[!13045@$7]/g, c => LEET[c]), squeeze = w => w.replace(/(.)\1+/g, '$1');
 const ENDS = ['', 's', 'ed', 'er', 'ers', 'ing'], ends = why => (why === 'swear' ? ENDS : ENDS.slice(0, 2)), made = new WeakMap(); // only swearing takes endings: "spiced" is about food
 function ready(words) {
   if (made.has(words)) return made.get(words); const en = new Map(), stars = [], ja = [];
   for (const [why, list] of Object.entries(words.en)) for (const w of list) { for (const e of ends(why)) if (!en.has(w + e)) en.set(w + e, why); stars.push([w, why]); }
-  // In every pattern, group 1 is the word itself and always comes last. Older iPhones can't look behind, and other languages can't look ahead either, so the list only says what a word may not touch.
+  // Every pattern has three groups: what comes before, the words themselves, and what comes after. None looks ahead or behind, because older iPhones and other languages can't.
   const beside = s => (s || '').replace(/[a-z]+/g, k => words.sets[k]).replace(/ /g, '');
-  for (const [why, list] of Object.entries(words.ja)) for (const [w, before, after] of list) ja.push([new RegExp(`${before ? `(?:^|[^${beside(before)}])` : ''}(${w})${after ? `(?![${beside(after)}])` : ''}`, 'gu'), why, w]);
-  for (const [why, list] of Object.entries(words.jaAlone)) ja.push([new RegExp(`(?:^|[\\n。!?])\\s*((?:${list.join('|')})[ーっッ]*)(?=[\\s。!]*(?:$|[\\n。!?]))`, 'gu'), why]);
-  for (const [why, list] of Object.entries(words.enPhrases)) for (const parts of list) ja.push([new RegExp(`(?:^|[^a-z'])(${parts.map(p => `(?:${p.join('|')})`).join(' +')})(?![a-z'])`, 'gu'), why]);
-  const long = new Map([...en].filter(([w]) => w.length > 3).map(([w, why]) => [squeeze(w), [w, why]])), out = { en, stars, long, ja }; made.set(words, out); return out;
+  const add = (why, re, rule = '', w = '') => ja.push({ why, re: new RegExp(re, 'gu'), rule, w });
+  for (const [why, re, rule] of words.private) add(why, re, rule);
+  for (const [why, list] of Object.entries(words.ja)) for (const [w, before, after] of list) add(why, `${before ? `(^|[^${beside(before)}])` : '()'}(${w})${after ? `($|[^${beside(after)}])` : '()'}`, '', w);
+  for (const [why, list] of Object.entries(words.jaAlone)) add(why, `((?:^|[\\n。!?])\\s*)((?:${list.join('|')})[ーっッ]*)([\\s。!]*(?:$|[\\n。!?]))`);
+  for (const [why, list] of Object.entries(words.enPhrases)) for (const parts of list) add(why, `(^|[^a-z'])(${parts.map(p => `(?:${p.join('|')})`).join(' +')})($|[^a-z'])`);
+  const long = new Map([...en].filter(([w]) => w.length > 3).map(([w, why]) => [squeeze(w), [w, why]])), out = { en, stars, long, patterns: ja, wide: words.wide }; made.set(words, out); return out;
 }
-const DIGITS = t => t.replace(/\D/g, '').length, PRIVATE = [
-  ['email', /([\p{L}\d._%+-]{1,64} ?(?:@|\(at\)|\[at\]) ?[\p{L}\d-]+(?:\.[\p{L}\d-]+)+)/gu, () => true],
-  ['phone', /(?:^|[^\d.,¥$€\-/:])((?:\+\d{1,3}[\s.-]?)?\(?\d{2,5}\)?[\s.-]\d{1,4}[\s.-]\d{3,4})(?![\d,:/-])/gu, t => { const n = DIGITS(t); return n >= 9 && n <= 15 && (/^(?:\+|\(?0)/.test(t) || /^\(?\d{3}\)?[\s.-]\d{3}[\s.-]\d{4}$/.test(t)); }],
-  ['phone', /(?:^|[^\d.,¥$€\-/:])(\+\d{9,14}|0[5789]0\d{8})(?!\d)/gu, () => true],
-  ['address', /(〒\s?\d{3}-?\d{4})/gu, () => true],
-  ['address', /([一-龠ヶァ-ヴー]{1,6}[都道府県][一-龠ぁ-ヿヶ]{1,8}[市区町村郡][一-龠ぁ-ヿヶ]{0,10}\d+(?:丁目|番地?|-)\d*(?:番地?|号|-\d+)*)/gu, () => true, /[都道府県][^]*[市区町村郡][^]*\d/],
-  ['address', /(\b\d{1,5} (?:[nsew]\.? )?[a-z]+(?: [a-z]+)? (?:street|avenue|ave|road|rd|lane|boulevard|blvd|drive)\b)(?=[\s,.]*(?:$|\n|[a-z]+,? [a-z]{2}\b|apt|unit|#|\d{5}|[a-z]{1,2}\d))/gu, () => true],
-  ['address', /(?:^|[^\d.])((?:\d{1,3}\.){3}\d{1,3})(?![\d.])/g, t => t.split('.').every(x => +x < 256)],
-];
 export const WHY = { swear: 'sounds like swearing', slur: 'is a slur', sexual: 'is sexual', threat: 'sounds like a threat', email: 'looks like an email address', phone: 'looks like a phone number', address: 'looks like an address' }, isPrivate = why => ['email', 'phone', 'address'].includes(why);
+// A phone number has 9 to 15 digits, and starts with + or 0 or is written as in North America. Each part of a network address is under 256.
+const RULES = { phone: t => { const n = t.replace(/\D/g, '').length; return n >= 9 && n <= 15 && (/^(?:\+|\(?0)/.test(t) || /^\(?\d{3}\)?[ .-]\d{3}[ .-]\d{4}$/.test(t)); }, ip: t => t.split('.').every(x => +x < 256) };
 // What in a text goes against the rules: [{ why, text, from, to }], in order. `words` is kind-words.json. Nothing on screen, and nothing marked as a quote, counts: it's what the report is about.
 export function check(text, words, { quotes = [], screen = '' } = {}) {
-  const { s, at } = level(text), W = ready(words), found = [], put = (why, a, b) => { while (a < b && /\s/.test(s[a])) a++; while (b > a && /\s/.test(s[b - 1])) b--; if (b > a && !found.some(f => a < f.b && b > f.a)) found.push({ why, a, b }); };
-  for (const [why, re, ok, needs] of PRIVATE) if (!needs || needs.test(s)) for (const m of s.matchAll(re)) { const end = m.index + m[0].length; if (ok(m[1])) put(why, end - m[1].length, end); }
-  for (const [re, why, w] of W.ja) if (!w || s.includes(w)) for (const m of s.matchAll(re)) { const end = m.index + m[0].length; put(why, end - m[1].length, end); }
+  const W = ready(words), { s, at } = level(text, W.wide), found = [], put = (why, a, b) => { while (a < b && /\s/.test(s[a])) a++; while (b > a && /\s/.test(s[b - 1])) b--; if (b > a && !found.some(f => a < f.b && b > f.a)) found.push({ why, a, b }); };
+  // After a match, looking goes on from the end of its words, not from the end of what came after them.
+  for (const { why, re, rule, w } of W.patterns) { if (w ? !s.includes(w) : re.source.includes('都道府県') && !/[都道府県]/.test(s)) continue; re.lastIndex = 0; for (let m; (m = re.exec(s));) { const a = m.index + m[1].length, b = a + m[2].length; if (!rule || RULES[rule](m[2])) put(why, a, b); re.lastIndex = Math.max(b, m.index + 1); } }
   for (const m of s.matchAll(/[a-z@$*!0-9]*[a-z@$*][a-z@$*!0-9]*/g)) {
     const raw = m[0].replace(/!+$/, ''), w = unleet(raw); if (raw.length < 3) continue;
     const star = raw.includes('*') && /^[a-z][a-z*]*[a-z]$/.test(raw) && W.stars.find(([x]) => x.length === raw.length && x.length > 3 && [...raw].every((c, i) => c === '*' || c === x[i]) && raw.replace(/\*/g, '').length > 1);
     const hit = W.en.get(w) || star?.[1] || (/(.)\1\1/.test(w) && W.long.get(squeeze(w))?.[1]) || (/(.)\1\1/.test(w) && ENDS.map(e => w.endsWith(e) && W.long.get(squeeze(w.slice(0, w.length - e.length || undefined)))?.[1]).find(Boolean)); if (hit && !(w === 'jap' && s[m.index + 3] === '.')) put(hit, m.index, m.index + raw.length);
   }
-  const fine = [...quotes, screen].map(x => level(x).s).filter(Boolean);
-  return found.sort((x, y) => x.a - y.a).map(f => ({ why: f.why, text: String(text).slice(at[f.a], at[f.b]), from: at[f.a], to: at[f.b] })).filter(f => { const t = level(f.text).s; return !(isPrivate(f.why) ? fine.at(-1)?.includes(t) && screen : fine.some(q => q.includes(t))); });
+  const fine = [...quotes, screen].map(x => level(x, W.wide).s).filter(Boolean);
+  return found.sort((x, y) => x.a - y.a).map(f => ({ why: f.why, text: String(text).slice(at[f.a], at[f.b]), from: at[f.a], to: at[f.b] })).filter(f => { const t = level(f.text, W.wide).s; return !(isPrivate(f.why) ? fine.at(-1)?.includes(t) && screen : fine.some(q => q.includes(t))); });
 }
 // For anywhere public: what the rules would stop is covered, quote or not.
 export function cover(text, words) { let out = '', from = 0; for (const f of check(text, words)) { out += text.slice(from, f.from) + (isPrivate(f.why) ? `[${f.why}]` : [...f.text][0] + '●●●'); from = f.to; } return out + text.slice(from); }
 
 // ---- the same thing, reported twice ----
-export const groupKey = r => { const p = r.place || {}, spot = p.id || p.item ? [p.id, p.item] : [p.title || p.page, p.type]; return [r.kind, p.area, p.level, ...spot, p.card].map(x => tidy(x, 60).toLowerCase().replace(/\|/g, '/')).join('|').replace(/\|+$/, ''); };
+export const groupKey = r => { const p = r.place || {}, spot = p.id || p.item ? [p.id, p.item] : [p.title || p.page, p.type]; return [r.kind, p.area, p.level, ...spot, p.card].map(x => tidy(x, 60).replace(/[A-Z]/g, c => c.toLowerCase()).replace(/\|/g, '/')).join('|').replace(/\|+$/, ''); };
 const ASKS = new Set(['lesson', 'game', 'stop-game', 'test', 'script-test', 'placement', 'express']);
 // [N5 · Food · question 12]
-export function spotName(r) { const p = r.place || {}, a = areaName(p.area), name = p.title && p.title.toLowerCase() !== a.toLowerCase() ? p.title : ''; return [p.level === 'KANA' ? 'Kana' : p.level, name || p.stop || a, p.step ? `${ASKS.has(p.area) ? 'question' : 'part'} ${p.step}` : p.scene, p.card].filter(Boolean).join(' · '); }
+export function spotName(r) { const p = r.place || {}, a = areaName(p.area), name = p.title && p.title.toLowerCase() !== a.toLowerCase() ? p.title : ''; const level = p.level === 'KANA' ? 'Kana' : p.level; return [name.startsWith(level + ' ') ? '' : level, name || p.stop || a, p.step ? `${ASKS.has(p.area) ? 'question' : 'part'} ${p.step}` : p.scene, p.card].filter(Boolean).join(' · '); }
 export const sayKind = r => detailOf(r.kind, r.detail)?.[1] || ({ wrong: 'Something is wrong here', offensive: 'This is offensive or disrespectful', idea: 'An idea', other: 'A report' })[r.kind] || kindOf(r.kind)[1];
 // In a title, @ can't call anyone and # can't point at another issue.
 const flat = t => tidy(t, 200).replace(/@/g, '＠').replace(/#(?=\d)/g, '＃').replace(/[<>`]/g, '');
-export const titleOf = r => `[${flat(spotName(r))}] ${flat(r.detail === 'mine' ? 'Another answer should be right' : sayKind(r).replace(/^I'm stuck/, 'Stuck').replace(/^I can't/, 'Can\'t').replace(/ my (?=screen)/, ' the '))}`.slice(0, 180);
+export const titleOf = r => cut(`[${flat(spotName(r))}] ${flat(r.detail === 'mine' ? 'Another answer should be right' : sayKind(r).replace(/^I'm stuck/, 'Stuck').replace(/^I can't/, 'Can\'t').replace(/ my (?=screen)/, ' the '))}`, 180);
 export const LABELS = Object.fromEntries(KINDS.map(k => [k[0], 'report: ' + k[2].toLowerCase()])), AREA_LABEL = { lesson: 'lessons', placement: 'lessons', stop: 'lessons', words: 'lessons', writing: 'lessons', game: 'games', games: 'games', 'stop-game': 'games', express: 'games', quest: 'games', test: 'tests', tests: 'tests', 'script-test': 'tests', story: 'stories', manga: 'stories', anime: 'stories', talk: 'stories', radio: 'stories', news: 'stories', library: 'stories' };
 export const labelsOf = r => ['from the app', LABELS[r.kind], 'area: ' + (AREA_LABEL[r.place?.area] || 'app')];
 export const ALL_LABELS = ['from the app', ...Object.values(LABELS), ...new Set(['area: app', ...Object.values(AREA_LABEL).map(x => 'area: ' + x)])];

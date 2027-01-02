@@ -21,7 +21,7 @@ export function createOutbox({ store, post, where, now = () => Date.now(), chang
     try { const got = (await post(e)) || {}; put(e.id, { state: 'sent', at: now(), why: '', issue: /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/issues\/\d+$/.test(got.issue) ? got.issue : null, r: { ...e.r, picture: null, tech: {} } }); }
     catch (x) {
       const s = x?.status, more = { tries: e.tries + 1, next: now() + WAIT[Math.min(e.tries, WAIT.length - 1)] };
-      if (s === 423) put(e.id, { state: 'parent' }); else if (s === 422) put(e.id, { state: 'failed', why: 'rules' }); else if (s === 413) put(e.id, e.r.picture ? { r: { ...e.r, picture: null }, next: 0, tries: e.tries + 1 } : { state: 'failed', why: 'big' });
+      if (s === 423) put(e.id, { state: 'parent' }); else if (s === 422) put(e.id, { state: 'failed', why: 'rules' }); else if (s === 413) put(e.id, e.r.picture ? { r: { ...e.r, picture: null }, lost: 'picture', next: 0, tries: e.tries + 1 } : { state: 'failed', why: 'big' });
       else if (s === 429) put(e.id, { ...more, why: 'many', next: now() + 3600000 }); else if (s === 401) put(e.id, { ...more, why: 'signin' }); else if (s >= 400 && s < 500 && s !== 408) put(e.id, { state: 'failed', why: s === 404 ? 'old' : 'refused', says: String(x.message || '').slice(0, 200) }); else put(e.id, { ...more, why: s ? 'server' : 'offline' });
       return s;
     }

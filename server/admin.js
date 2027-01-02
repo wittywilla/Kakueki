@@ -42,6 +42,7 @@ export function createAdmin({ relay, root, dataDir, db, sql, tx, Fail, accounts,
     'POST /api/admin/get-voice': () => { if (!recordings.download()) throw new Fail(400, 'This version doesn\'t have a voice to download.'); return recordings.status(); },
     'GET /api/admin/lesson': ({ url }) => plain(() => lessons.get(url.searchParams.get('file') || '')),
     'GET /api/admin/reports': () => ({ reports: reports.groups(), relay: reports.relay, passOn: conf.passOn }),
+    'GET /api/admin/report-picture': ({ url }) => reports.picture(url.searchParams.get('id')),
     'GET /api/admin/erasures': () => ({ waiting: erase.waiting() }),
     // Without a relay nothing is sent from here: the owner gets GitHub's own page, filled in. The log of this server is only ever added by hand.
     'GET /api/admin/issue': ({ url }) => { const r = reports.get(url.searchParams.get('id')), near = recentLog().filter(l => l.level !== 'info' && Math.abs(l.ts - r.ts) < 30 * 60000).slice(-30); return { ...reports.link(r.id), logs: r.logs || '', server: near.map(l => `${new Date(l.ts).toISOString().slice(11, 19)} ${l.text}`).join('\n'), version: `Kakueki ${updates.version}${updates.commit ? ` (${updates.commit.slice(0, 7)})` : ''}, ${process.platform} ${process.arch}, Node ${process.version}` }; },
