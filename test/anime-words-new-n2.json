@@ -414,12 +414,12 @@
     "glass": "xn2schoolhall"
   },
   "minutes-of-the-meeting": {
-    "chairs": "xn2minutes7 xn2minutes6",
-    "chair": "xn2minutes7 xn2minutes6",
-    "chart": "xn2minutes7 xn2minutes6",
+    "chairs": "xn2minutes7 xn2minutes6 xn2minutes6night",
+    "chair": "xn2minutes7 xn2minutes6 xn2minutes6night",
+    "chart": "xn2minutes7 xn2minutes6 xn2minutes6night",
     "wall chart": "xn2minutes7",
-    "wall": "xn2minutes7 xn2minutes6",
-    "motto": "xn2minutes6 xn2minutes7",
+    "wall": "xn2minutes7 xn2minutes6 xn2minutes6night",
+    "motto": "xn2minutes6 xn2minutes6night xn2minutes7",
     "table": "xn2minutes7",
     "pen": "pen",
     "book": "xn2minutebook",
