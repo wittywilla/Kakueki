@@ -58,7 +58,7 @@ BACK.oops = arm('r', 'M126 166Q172 162 158 126');
 BACK.excited = BACK.cheer; BACK.sing = BACK.proud;
 const FRONT = {
   yum: `<g class="m-bite">${arm('l', 'M74 166Q72 156 86 156') + arm('r', 'M126 166Q128 156 114 156')}<path d="M100 137Q105 137 108 142L117 158Q120 166 112 166H88Q80 166 83 158L92 142Q95 137 100 137z" fill="#fff" stroke="${INK}" stroke-width="3.500"/><path d="M93 155h14v11H93z" fill="#3B5247"/></g>`,
-  think: reach('r', 'M125 179.300', 'M125 179Q124 158 112 146', 112, 146),
+  think: reach('r', 'M124 179.300', 'M124 179Q123.500 158 112 146', 112, 146),
   surprised: reach('l', 'M56.300 155.800', 'M55.300 153.300Q53.200 147.100 55 138', 55, 138) + reach('r', 'M143.700 155.800', 'M144.700 153.300Q146.800 147.100 145 138', 145, 138),
   love: arm('l', 'M74 164Q82 168 91 160') + arm('r', 'M126 164Q118 168 109 160'),
   oops: reach('r', 'M158.300 152.200', 'M159.600 149.700Q163.600 140.400 158 126', 158, 126),
@@ -131,7 +131,7 @@ function picture(mood, hat) {
   // Fixed markup only: nothing here comes from user input. No ids, so any number of Mikes can share a page.
   // The m-halo copy is the white sticker edge that keeps dark parts visible on dark backgrounds. It moves with the same classes.
   return `<svg viewBox="0 0 200 200" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
-<g class="m-halo" stroke="#fff" stroke-width="13" fill="#fff"><g class="m-tail"><path class="m-limb" d="${TAIL}" fill="none"/></g><path d="M38 160L48 142H72V182H46z" stroke="none"/>${back}<path d="${BODY}"/>${neckShape}
+<g class="m-halo" stroke="#fff" stroke-width="13" fill="#fff"><g class="m-tail"><path class="m-limb" d="${TAIL}" fill="none"/></g><path d="M38 160L48 142H72V182H46z" stroke="none"/>${mood === 'wave' ? '<path d="M124 150L150 135L165 139L155 153L134 161z" stroke="none"/>' : ''}${back}<path d="${BODY}"/>${neckShape}
 <g class="m-head"><g class="m-ear-l"><path d="${EAR_L}"/></g><g class="m-ear-r"><path d="${EAR_R}"/></g><path d="${HEAD}"/>${hatShape}</g>${front}</g>
 <g class="m-tail">${limb(TAIL, ORANGE)}${line('M25 164Q23 151 33 150', 17, DARK)}</g>${back}
 <g stroke="${INK}" stroke-width="4"><path d="${BODY}" fill="${FUR}" stroke="none"/>${mood === 'think' ? '' : `<path d="M127.700 150Q136.500 161 135 184Q119 179 121 153z" fill="${ORANGE}" stroke="none"/>`}<path d="${BODY}" fill="none"/>

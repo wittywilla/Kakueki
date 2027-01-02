@@ -91,7 +91,7 @@ function station(id) {
   const st = S.content.stations.find(s => s.id === id); if (!st) return void (location.hash = '#/');
   const page = shell('', 'stopover'), x = stationState(st), at = S.content.stations.filter(s => s.line === st.line).indexOf(st); page.dataset.line = st.line;
   // Whoever lives at this stop is waiting on the platform.
-  const scene = add(diorama(st.line, '.dio-stop'), h('i.dio-plat'), friendArt(friendAt(at), 84), h('p.palsays', x.done ? 'All done here!' : x.n ? `${x.n} of ${x.total} learned` : 'Welcome!', h('small', x.done ? 'Come back whenever you like.' : x.n ? 'Keep going, you\'re doing well.' : 'There\'s lots to do at this stop.')));
+  const scene = add(diorama(st.line, '.dio-stop'), h('i.dio-plat'), friendArt(friendAt(at), 64, true), h('p.palsays', x.done ? 'All done here!' : x.n ? `${x.n} of ${x.total} learned` : 'Welcome!', h('small', x.done ? 'Come back whenever you like.' : x.n ? 'Keep going, you\'re doing well.' : 'There\'s lots to do at this stop.')));
   react(scene, x.done ? 'happy' : 'wave', { after: 500 });
   const list = h('ul.items', st.items.map(i => S.items.get(i)).map(i => h('li', h('button', { onclick: () => sheet(face(i), teach(i)) }, h('span', { lang: 'ja' }, face(i)), h('span.muted', i.en || i.romaji), h('span', { class: 'mem ' + mem(i.id), 'aria-label': MEM[mem(i.id)] })))));
   const here = choicesAt(S.content, st, rank), more = moreAt(S.content, st, here);
