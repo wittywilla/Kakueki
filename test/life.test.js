@@ -33,3 +33,19 @@ test('sources are dated, and every landmark that is drawn was checked', () => {
   for (const x of ['Himeji', 'Tōdai-ji', 'Itsukushima', 'Fushimi Inari', 'Shirakawa-gō']) assert.match(d, new RegExp(`\\| ${x}.*Drawn`));
 });
 test('タトゥー can be typed and checked', () => { assert.equal(toKana('tatwu'), 'たとぅ'); assert.deepEqual(phones('たとぅー').sounds.map(x => x.p), ['t', 'a', 't', 'u', 'u']); });
+
+// Japanese only: whatever the story tells the learner has to come in Japanese as well.
+test('every life story with levels can be played in Japanese only, at every level', async () => {
+  const { lifePlayer } = await import('./life-kit.js'), { FRAMES } = await import('../client/art.js'), { parseTokens, hasKanji } = await import('../client/text.js'), any = a => a[Math.random() * a.length | 0], missing = new Set();
+  const read = (src, at) => { for (const t of parseTokens(src)) for (const g of t.segs) if (!g.r) assert.ok(!hasKanji(g.t), `${at}: no reading for ${g.t}`); };
+  for (const q of LIFE.filter(x => x.levels)) for (const lv of ['NEW', 'N5', 'N4', 'N3', 'N2', 'N1']) {
+    const two = (...xs) => xs.forEach(x => { if (x && !(x.en && x.ja)) missing.add(`${q.id} ${lv}: ${JSON.stringify(x)}`); else if (x) read(x.ja, q.id); }), base = lifePlayer({ read, id: q.id, pick: any });
+    const s = { ...base, lv, pick: any, shuffle: a => [...a].sort(() => Math.random() - .5), chance: p => Math.random() < p, vary: (k, l) => any(l), at() {}, going() {}, staff() {}, weather() {}, async act() {}, async say(w, ja, en) { assert.ok(en); read(ja, q.id); }, async charge() { return 1000; },
+      async choose(p, os) { two(p, ...os.map(o => o.note)); return any(os).v; }, async blank(p, x, os, a, after) { two(p, after); return any([true, false]); }, async number({ prompt }) { two(prompt); return true; }, async coins(n, p, o = {}) { two(p, o.label); return n; }, async pay() { return 'ic'; },
+      async screen({ goal }) { two(goal); return any([true, false]); }, async form({ prompt, facts }) { two(prompt, ...facts); return any([true, false]); }, async signs({ prompt }) { two(prompt); return true; }, async scene(n, o = {}) { assert.ok(FRAMES[n]); two(o.text); },
+      tapCard: async o => { two(o.prompt); return base.tapCard(o); }, paper: async o => { two(o.prompt, o.note); return base.paper(o); }, sort: async o => { two(o.prompt, ...o.items.map(i => i[3])); return base.sort(o); }, order: async o => { two(o.prompt, o.note, ...o.steps.map(x => x[2])); return base.order(o); },
+      walk: async o => { two(o.prompt); return base.walk(o); }, roadsigns: async o => { two(o.prompt, o.note, ...o.signs.map(x => x[1])); return base.roadsigns(o); }, spaces: async o => { two(o.prompt, o.note, o.wrong, ...o.spots.map(x => x[1])); return base.spaces(o); } };
+    for (let i = 0; i < 400; i++) { const end = await q.play(s); assert.ok(q.endings[end], `${q.id} ${lv} ended with ${end}`); }
+  }
+  assert.deepEqual([...missing], []);
+});

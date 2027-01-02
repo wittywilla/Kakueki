@@ -7,7 +7,7 @@ import { L } from './life-say.js';
 import { PINS } from './life-art.js';
 import { AT, bikeSpace, grid, roadSign } from './life-signs.js';
 const html = (k, x) => { const e = h('span.' + k); e.innerHTML = x; return e; }, TURN = { l: 3, s: 0, r: 1 }, GO = [[0, -1], [1, 0], [0, 1], [-1, 0]];
-export const lifeTools = (s, { purse, panel, g, J, tell, react, judge, next, live, mood, sfx, show, stand, set, drawing, english, count, talk, wait, hear, speaker, t }) => ({
+export const lifeTools = (s, { purse, panel, g, J, tell, react, judge, next, live, mood, sfx, show, stand, set, drawing, english, count, talk, wait, hear, speaker, t, words, only }) => ({
   place: (name, npc) => { if (npc) show.npc(npc); show(name); mood('happy'); },
   drawing,
   // Walk Mike to another spot in the drawing: [x, y, width].
@@ -39,7 +39,7 @@ export const lifeTools = (s, { purse, panel, g, J, tell, react, judge, next, liv
   async order({ prompt, steps, note = '' }) {
     count.asked(); mood('think'); talk(''); let at = 0, slips = 0, missed = false; const done = h('ol.stepsdone'), why = h('p.sortwhy', { role: 'status' });
     await new Promise(end => {
-      const bs = s.shuffle(steps.map((x, i) => [x, i])).map(([[ja, en, first], i]) => { const b = h('button.opt', { type: 'button', onclick: () => { if (i !== at) { if (!missed) slips++; missed = true; sfx('tap'); mood('think'); fill(why, h('strong', { lang: 'ja' }, 'おしい！'), ' ', t(steps[at][2] || { en: 'Something else comes first.', ja: '先[さき] に する こと が あります 。' })); return; } missed = false; sfx('drop'); mood('happy'); fill(why); b.remove(); done.append(h('li', h('span', J(ja)), h('small.tr', { hidden: !english() }, en))); if (++at === steps.length) end(); else box.querySelector('button')?.focus({ preventScroll: true }); } }, h('span', J(ja, { tap: false })), h('small.tr', { hidden: !english() }, en)); return b; }), box = h('div.opts', bs);
+      const bs = s.shuffle(steps.map((x, i) => [x, i])).map(([[ja, en, first], i]) => { const b = h('button.opt', { type: 'button', onclick: () => { if (i !== at) { if (!missed) slips++; missed = true; sfx('tap'); mood('think'); fill(why, h('strong', { lang: 'ja' }, 'おしい！'), ' ', t(steps[at][2] || { en: 'Something else comes first.', ja: '先[さき] に する こと が あります 。' })); return; } missed = false; sfx('drop'); mood('happy'); fill(why); b.remove(); done.append(h('li', h('span', J(ja)), !only() && h('small.tr', { hidden: !english() }, en))); if (++at === steps.length) end(); else box.querySelector('button')?.focus({ preventScroll: true }); } }, h('span', J(ja, { tap: false })), h('small.tr', { hidden: !english() }, en)); return b; }), box = h('div.opts', bs);
       fill(panel, h('p.cue', t(prompt)), done, why, box); panel.scrollTop = 0; fill(g.foot);
     });
     why.remove(); if (!slips) count.right(); judge(slips ? 'okay' : 'good'); panel.querySelectorAll('.stepsdone .tr').forEach(x => (x.hidden = false)); tell(slips ? h('div.react', { role: 'status' }, h('strong.good', t({ en: 'All in order.', ja: '順番[じゅんばん] に できました 。' })), note && h('p', t(note))) : react('good', note || { en: 'In order, first time.', ja: '一回[いっかい] で できました 。' })); await next('Continue'); return live(slips);
@@ -70,18 +70,18 @@ export const lifeTools = (s, { purse, panel, g, J, tell, react, judge, next, liv
   async walk({ prompt, who, turns, lines }) {
     count.asked(); mood('think'); let wrong = 0, x = 1, y = 3, face = 0, spin = 0; const me = h('span.walker', { 'aria-hidden': 'true' }, '▲'), map = h('div.walkmap', html('smap', grid()), me), say = h('div.lrow'), tr = h('p.tr', { hidden: !english() }), why = h('p.sortwhy', { role: 'status' });
     const put = () => { const [dx, dy] = GO[face]; me.style.left = (AT.x[x] - dx * 27) / 3.22 + '%'; me.style.top = (AT.y[y] - dy * 16) / 2.46 + '%'; me.style.transform = `translate(-50%,-50%) rotate(${spin}deg)`; };
-    const row = h('div.turns', { role: 'group', 'aria-label': 'Which way?' }), names = [['l', '←', 'Left'], ['s', '↑', 'Straight'], ['r', '→', 'Right']]; fill(panel, h('p.cue', t(prompt)), say, tr, map, row, why); panel.scrollTop = 0; fill(g.foot); put();
+    const row = h('div.turns', { role: 'group', 'aria-label': words(L('Which way?', 'どちら です か')) }), names = [['l', '←', L('Left', '左[ひだり]')], ['s', '↑', L('Straight', 'まっすぐ')], ['r', '→', L('Right', '右[みぎ]')]]; fill(panel, h('p.cue', t(prompt)), say, tr, map, row, why); panel.scrollTop = 0; fill(g.foot); put();
     for (const [i, turn] of turns.entries()) {
       const [ja, en] = lines[i]; fill(say, h('p.sentence', J(ja)), speaker(ja, who)); tr.textContent = en; hear(ja, who); let ok = true;
-      await new Promise(done => fill(row, names.map(([v, mark, name]) => h('button.btn', { type: 'button', onclick: () => { if (v !== turn) { ok = false; sfx('tap'); mood('think'); fill(why, h('strong', { lang: 'ja' }, 'おしい！'), ' ', t({ en: 'Listen for 右 (right), 左 (left) or まっすぐ (straight on).', ja: '「 右[みぎ] 」 「 左[ひだり] 」 「 まっすぐ 」 を 聞[き]きましょう=聞く 。' })); return; } done(); } }, h('span', { 'aria-hidden': 'true' }, mark), ' ' + name))));
+      await new Promise(done => fill(row, names.map(([v, mark, name]) => h('button.btn', { type: 'button', onclick: () => { if (v !== turn) { ok = false; sfx('tap'); mood('think'); fill(why, h('strong', { lang: 'ja' }, 'おしい！'), ' ', t({ en: 'Listen for 右 (right), 左 (left) or まっすぐ (straight on).', ja: '「 右[みぎ] 」 「 左[ひだり] 」 「 まっすぐ 」 を 聞[き]きましょう=聞く 。' })); return; } done(); } }, h('span', { 'aria-hidden': 'true' }, mark), ' ', t(name)))));
       if (!ok) wrong++; fill(why); face = (face + TURN[turn]) % 4; spin += turn === 'l' ? -90 : turn === 'r' ? 90 : 0; x += GO[face][0]; y += GO[face][1]; sfx('drop'); mood('happy'); put(); await wait(450);
     }
     row.remove(); say.remove(); tr.remove(); map.append(h('span.walkgoal', { style: { left: me.style.left, top: me.style.top }, 'aria-hidden': 'true' }, '★')); if (!wrong) count.right(); judge(wrong ? 'okay' : 'good'); tell(wrong ? h('div.react', { role: 'status' }, h('strong.good', t({ en: 'You got there.', ja: '着[つ]きました=着く 。' }))) : react('good', { en: 'Every turn right, first time.', ja: '一回[いっかい] で 着[つ]きました=着く 。' })); await next('Continue'); return live(wrong);
   },
   roadsigns({ prompt, signs, answer, note }) {
-    return s.solve(prompt, { answer, right: note, wrong: 'Look at the shape and the colour first. Red says no, blue says this is allowed.', list: signs.map(([k, name]) => ({ k, name, v: k })), box: bs => h('div.signs.roadsigns', bs), draw: (b, o, i) => { b.className = 'signbox'; b.setAttribute('aria-label', o.name); b.append(html('pic', roadSign(o.k)), h('small.tr.keep', { hidden: !english() }, o.name)); } });
+    return s.solve(prompt, { answer, right: note, wrong: L('Look at the shape and the colour first. Red says no, blue says this is allowed.', '形[かたち] と 色[いろ] を 見[み]ましょう=見る 。 赤[あか] は 「 だめ 」 、 青[あお] は 「 いい 」 です 。'), list: signs.map(([k, name]) => ({ k, name, v: k })), box: bs => h('div.signs.roadsigns', bs), draw: (b, o, i) => { b.className = 'signbox'; b.setAttribute('aria-label', words(o.name)); b.append(html('pic', roadSign(o.k)), h('small.tr.keep', { hidden: !english() }, t(o.name))); } });
   },
-  spaces({ prompt, line, spots, answer, note, wrong = 'Read the board above each space.' }) {
-    return s.solve(prompt, { line, answer, right: note, wrong, list: spots.map(([k, name, up]) => ({ k, name, up, v: k + (up ? '-up' : '') })), box: bs => h('div.signs.spaces', bs), draw: (b, o) => { b.className = 'signbox'; b.setAttribute('aria-label', o.name); b.append(html('pic', bikeSpace(o.k, o.up)), h('small.tr.keep', { hidden: !english() }, o.name)); } });
+  spaces({ prompt, line, spots, answer, note, wrong = L('Read the board above each space.', '上[うえ] の 札[ふだ] を 読[よ]みましょう=読む 。') }) {
+    return s.solve(prompt, { line, answer, right: note, wrong, list: spots.map(([k, name, up]) => ({ k, name, up, v: k + (up ? '-up' : '') })), box: bs => h('div.signs.spaces', bs), draw: (b, o) => { b.className = 'signbox'; b.setAttribute('aria-label', words(o.name)); b.append(html('pic', bikeSpace(o.k, o.up)), h('small.tr.keep', { hidden: !english() }, t(o.name))); } });
   },
 });
