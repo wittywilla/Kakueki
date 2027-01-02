@@ -7,7 +7,7 @@ import { parseStories } from '../client/story-text.js'; import { DOCS, fill } fr
 const ALL = { ...PEOPLE, ...ANIMALS }, text = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8');
 
 test('there are enough people and animals, and none look alike', () => {
-  assert.equal(Object.keys(PEOPLE).length, 40); assert.equal(Object.keys(ANIMALS).length, 11);
+  assert.equal(Object.keys(PEOPLE).length, 40); assert.equal(Object.keys(ANIMALS).length, 12);
   assert.equal(new Set(Object.values(PEOPLE).map(p => p.look)).size, 40); assert.equal(new Set(Object.keys(ANIMALS).map(n => made(n).animal.kind)).size, 11);
   const has = re => Object.values(PEOPLE).filter(p => re.test(p.look)).length;
   for (const re of [/aid=[^;]*wheelchair/, /aid=[^;]*hearing/, /hair=scarf/, /aid=[^;]*(cane|whitecane)/]) assert.ok(has(re) >= 2, String(re)); assert.ok(has(/age=older/) >= 8); assert.ok(has(/skin=[567]/) >= 8);

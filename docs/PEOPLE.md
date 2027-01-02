@@ -72,6 +72,7 @@ The name you give somebody in a story can be anything. The voice can't: each rea
 | `ponta` | Tanuki | `R` |
 | `shibao` | Dog | `B` |
 | `haiiro` | Cat | `I` |
+| `haiiroold` | Cat | `I` |
 | `yagi` | Goat | `J` |
 | `penny` | Penguin | `M` |
 | `kuro` | Crow | `U` |

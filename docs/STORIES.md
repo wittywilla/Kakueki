@@ -98,7 +98,7 @@ Each voice is a letter, listed in [Voices](VOICES.md), or `-` for nobody. Two pe
 
 Place is L, C, R or a number. `C!` is a close-up. After the mood come the arms, left then right, and then any of these: `pose=` `wear=` `hold=thing,hand,size,turn` `face=1` (right) or `-1` (left) `lean=` `tilt=` `sign=` `lcd=`.
 
-For the people with arms and legs there's also `hat=` (sun, flat, rail, news, ears, chef, beanie, cap, kidcap, hardhat, headband, swim, police, driver, kerchief, wabou, bare or bedhair), `gloves=1` (or `l` or `r` for one hand), `feet=slippers` (wood floors) or `feet=socks` (tatami), `specs=up` (glasses pushed up on the head) or `off`, and `back=1`, which shows them from behind. Mimi's ears move with `ears=up` or `down`. `g=` is where the feet are, from 0 to 200, and `k=` is the size. `under=1` puts somebody behind the things marked `back`, such as inside a train.
+For the people with arms and legs there's also `hat=` (sun, flat, rail, news, ears, oneear, chef, beanie, cap, kidcap, hardhat, headband, swim, police, driver, kerchief, wabou, bare or bedhair), `gloves=1` (or `l` or `r` for one hand), `feet=slippers` (wood floors) or `feet=socks` (tatami), `specs=up` (glasses pushed up on the head) or `off`, and `back=1`, which shows them from behind. Mimi's ears move with `ears=up` or `down`. `g=` is where the feet are, from 0 to 200, and `k=` is the size. `under=1` puts somebody behind the things marked `back`, such as inside a train.
 
 In an anime, people stay until the scene ends, so you only write what changes: `haru happy`. To bring somebody in, add `from=left` or `from=right`. To send them off, write `offL` or `offR` in place of the place. `by=` is walk, run, hop or slide, `in=2` takes two seconds, and `wait=no` lets the next line start at once. `hold=none`, `pose=none` and `wear=none` take something away.
 
@@ -117,6 +117,9 @@ After the view: `time=` day, dawn, evening or night · `weather=` none, rain, sn
 - `* react haru surprised`. The reactions are the same as in the rest of the app.
 - `* titles` plays the opening titles here. Without it, they come first.
 - `* clock 23:55` shows a clock on the screen, until `* clock none`.
+- `hat=ears` is a warm hat with a flap over each ear. `hat=oneear` is the same hat half made: one flap, always on the wearer's left.
+- Somebody with a microphone (`hold=mic,r` or `n4mic`) talks into it with the arm at `hold`, and holds it out to somebody else with `out` or `point`.
+- The clock, the sound words and the notes find their own place on the picture, clear of everybody's face, so you don't have to leave room. In a tight shot with no room, the clock waits out of sight, and a note is shown by itself for a moment. To keep a clock in view, show it in a wide shot.
 - A camera move with `in=0` is a cut: `* camera in to=haru zoom=2.2 in=0`
 - `* move lost 200 150 in=1 by=arc` moves a thing that was given `id=lost`, and `* hide lost` removes it.
 - `* mark hat` names a moment, so that a question can play it again.
