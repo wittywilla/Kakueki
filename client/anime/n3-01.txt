@@ -7,7 +7,7 @@
 @ cast くまだ kumada C Kumada
 @ cast ハル haru B Haru
 @ cast ケン ken U Ken
-@ cast 田所 clerk P Tadokoro
+@ cast 田所 attendant P Tadokoro
 @ cast 運転士 mei T The driver
 @ word 二[ふた]つ目[め] | the second
 @ word 歯[は]ブラシ | a toothbrush
@@ -41,6 +41,7 @@
 * noise evening
 + stall 150 194 100
 + kettle 92 124 56
+* sound kettle
 kumada 176 tired wear=apron k=1.02
 * wait 1.2
 くまだ> もう すぐ 、 終[お]わり か 。 | Nearly done for the night.
@@ -51,6 +52,7 @@ kumada plain hold=papercup,r
 * wait 1.4
 [tabletop close time=night] A paper cup of coffee on the counter. A second one is set down next to it.
 + papercuphot 125 130 250
+* sound put-down
 * wait 1
 + papercuphot 218 80 250 id=two
 * move two 218 130 in=.5 by=drop
@@ -67,6 +69,7 @@ kumada 180 plain wear=apron face=-1 k=1.02
 % あと 五分[ごふん] | Five Minutes
 [station wide time=night] Two people hurry in with one big suitcase. Haru is wearing house slippers.
 * clock 23:55
+* sound rattle
 * noise platform
 kumada 290 plain wear=apron
 ken 190 happy hold=suitcase,l from=left by=walk in=2.6 wait=no
@@ -91,6 +94,7 @@ haru 95 puzzled
 * sound record-scratch
 [paving close time=night] Haru's feet. Pink house slippers, with a rabbit on each one.
 + slippers 170 140 190
+* sound squeak
 * wait 1.6
 [station mid time=night] Haru looks down, then up again.
 + stand 262 236 110
@@ -118,6 +122,7 @@ ken sweat
 * wait 1.2
 kumada happy
 * sound pour
+* sound put-down
 くまだ> はい 、 お茶[ちゃ] 二[ふた]つ 。 店[みせ] の おごり だ 。 | Here, two teas. On the house.
 haru puzzled
 ハル> あれ 、 コーヒー を … | Oh, I was going to ask for coffee...
@@ -131,6 +136,7 @@ haru puzzled
 ken 208 plain pose=sit hold=papercup,r face=1
 haru 120 plain pose=sit hold=papercup,r face=1 feet=slippers
 * wait 2
+* sound slurp
 ハル> … おいしい ね 、 お茶[ちゃ] 。 | ...It's good, this tea.
 ケン> うん 。 | Yeah.
 * wait 1.8
@@ -151,7 +157,7 @@ haru 95 puzzled
 くまだ> 三年前[さんねんまえ] 。 終電[しゅうでん] に 乗[の]り遅[おく]れた=乗り遅れる 人[ひと] が 、 二人[ふたり] 、 ここ で けんか を して=する いた=いる 。 | Three years ago. Two people who'd missed the last train stood here arguing.
 [station wide time=night cut=fade] Three years earlier. Haru and Ken, both out of breath, point at each other.
 * clock none
-* noise none
+* noise crickets
 haru 84 angry down,point wear=overcoat
 ken 256 angry point,down
 ハル> あなた が 急[きゅう]に 呼[よ]び止[と]めた=呼び止める から ！ | Because you suddenly called me back!
@@ -221,6 +227,7 @@ ken sad
 [station wide time=night] Ken's eyes fill with tears. They're holding out a ticket for the airport.
 + lasttrainopen 170 158 100 back
 ken 244 cry hold,down hold=ticket,l
+* sound paper
 haru 96 cry feet=slippers
 ケン> やっと 言[い]って=言う くれた=くれる 。 | You finally said it.
 ケン> 空港[くうこう] まで の 切符[きっぷ] 。 二枚[にまい] 、 買[か]って=買う おいた=おく 。 | Tickets to the airport. I bought two.
@@ -258,13 +265,12 @@ haru cry
 ハル> もっと 早[はや]く=早い 言[い]って=言う よ 。 行[い]ってほしくない よ 、 ばか 。 | You could've said. I don't want you to go, you idiot.
 * wait 1
 haru 360 laugh by=run
-* sound running
 * wait .6
 &= always
 % 十秒[じゅうびょう] | Ten Seconds
 [station wide time=night] The bench. Nobody's there now. Two paper cups stand side by side, one with steam still rising from it.
 * clock 0:00
-* noise none
+* noise evening
 + bench 170 158 170
 + papercuphot 142 156 74
 + papercup 190 156 74
@@ -279,7 +285,8 @@ haru 360 laugh by=run
 * sound clock-tick
 * wait 2
 [station mid time=night] Tadokoro, the station worker, holds up a watch.
-clerk 220 puzzled down,hold hold=stopwatch,r wear=uniform
+attendant 220 puzzled down,hold hold=stopwatch,r wear=uniform
+* sound clock-tick
 kumada 96 plain wear=apron
 田所> … 七[なな] 、 八[はち] 、 九[きゅう] … | ...seven, eight, nine...
 * wait .6
@@ -288,17 +295,17 @@ kumada 96 plain wear=apron
 * wait 1.6
 * noise none
 * clock none
-clerk sweat
+attendant sweat
 * mark ten
 田所> ほら 、 また 十秒[じゅうびょう] 遅[おく]れた=遅れる 。 毎晩[まいばん] な ん です よ 。 | There, ten seconds late again. It's every single night.
 くまだ> 運転士[うんてんし] さん が 、 だれ か を 待[ま]って=待つ いる の かも ね 。 | Maybe the driver's waiting for somebody.
-clerk plain
+attendant plain
 田所> まさか 。 … で 、 くまだ さん 。 | As if. ...Anyway, Kumada.
 [station wide time=night] Tadokoro points at the cup nobody has touched.
 + stall 212 194 100
 + papercup 150 131 64
 kumada 222 plain wear=apron k=1.02
-clerk 64 puzzled down,point wear=uniform
+attendant 64 puzzled down,point wear=uniform
 田所> その コーヒー 、 だれ の 分[ぶん] です か 。 | Who's that coffee for?
 * camera in to=kumada zoom=2.1 in=0
 * wait 1.8
@@ -324,6 +331,7 @@ mei sad
 * clock 23:55
 * noise rain
 boss 130 sweat umb,down hold=umbrella,l,92
+* sound umbrella-open
 kumada 290 puzzled wear=apron
 くまだ> その 傘[かさ] 、 お客[きゃく]さん の じゃない ね 。 | That umbrella isn't yours, is it?
 ! ザー

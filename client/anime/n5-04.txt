@@ -30,27 +30,27 @@
 + n5over 200 196 92 back
 haru 58 happy from=left by=walk in=1.6
 mike 292 plain
-ハル> スタンプ は … 。 | And the stamp is...
+ハル> スタンプ は … 。 | And the {スタンプ stamp} is...
 haru puzzled
-ハル> 「 スタンプ は 、 むこう ！ 」 | "The stamp's over there!"
+ハル> 「 スタンプ は 、 むこう ！ 」 | "The {スタンプ stamp}'s {むこう over there}!"
 mike puzzled
-ミケ> 向[む]こう ？ | Over there?
+ミケ> 向[む]こう ？ | {向こう Over there}?
 * camera in to=mike zoom=1.5 in=0
 mike shock
 * wait .8
-ミケ> … 川[かわ] です 。 橋[はし] が 、 ありません=ある 。 | ...That's a river. And there's no bridge.
+ミケ> … 川[かわ] です 。 橋[はし] が 、 ありません=ある 。 | ...{です That's} a {川 river}. And {ありません there's no} {橋 bridge}.
 * camera home in=0
 haru happy down,point
-ハル> 船[ふね] が あります=ある よ ！ | There's a boat, though!
+ハル> 船[ふね] が あります=ある よ ！ | {あります There's a} {船 boat}, {よ though}!
 * wait .6
 * sound record-scratch
 mike offR by=run in=.7
 * wait .6
 haru shock down,down
-ハル> ミケ さん ！ | Mike!
+ハル> ミケ さん ！ | {ミケ Mike}!
 * titles
 % 五分[ごふん] の 船[ふね] | Five Minutes by Boat
-[n5shore wide cut=wipe] The captain stands in a small wooden boat by the bank, in an orange life jacket. Haru waves. Mike sits with their back very straight.
+[n5shore wide cut=wipe] The captain stands in a small wooden boat by the bank, in a bright life jacket. Haru waves. Mike sits with their back very straight.
 * noise birds
 + n5vestbig 246 103 100
 + n5pole 275 100 100
@@ -58,23 +58,23 @@ haru shock down,down
 boss 246 happy g=184 hat=sun
 haru 46 happy down,wave
 mike 104 sweat
-船長> こんにちは ！ 船[ふね] に 、 乗[の]ります=乗る か 。 | Hello there! Are you coming aboard?
+船長> こんにちは ！ 船[ふね] に 、 乗[の]ります=乗る か 。 | {こんにちは Hello there}! Are you {乗ります coming aboard}?
 haru happy down,down
-ハル> はい 。 二人[ふたり] です 。 | Yes, please. Two of us.
+ハル> はい 。 二人[ふたり] です 。 | {はい Yes, please}. {二人 Two of us}.
 mike 104 angry
-ミケ> 一人[ひとり] です 。 | One.
+ミケ> 一人[ひとり] です 。 | {一人 One}.
 [n5river mid] Haru looks down at Mike. Mike looks away from the water.
 haru 100 puzzled
 mike 236 angry
-ミケ> わたし は 、 ここ で 待[ま]ちます=待つ 。 | I'll wait here.
-ハル> 船[ふね] が 、 怖[こわ]い です か 。 | Are you scared of boats?
+ミケ> わたし は 、 ここ で 待[ま]ちます=待つ 。 | {わたし I'll} {待ちます wait} {ここ here}.
+ハル> 船[ふね] が 、 怖[こわ]い です か 。 | {です Are you} {怖い scared} of {船 boats}?
 mike proud
-ミケ> 怖[こわ]くない=怖い です 。 | I'm not scared.
+ミケ> 怖[こわ]くない=怖い です 。 | {です I'm} {怖くない not scared}.
 mike sweat
 * wait .8
-ミケ> … 水[みず] が 、 嫌[きら]い です 。 | ...I hate water.
+ミケ> … 水[みず] が 、 嫌[きら]い です 。 | ...I {嫌い hate} {水 water}.
 * mark fish
-船長> 川[かわ] に 、 魚[さかな] が たくさん いますよ=いる 。 | There are lots of fish in the river, you know. | off
+船長> 川[かわ] に 、 魚[さかな] が たくさん いますよ=いる 。 | {いますよ There are} {たくさん lots of} {魚 fish} in the {川 river}, you know. | off
 mike shock
 * react mike surprised
 * wait 1
@@ -88,14 +88,14 @@ mike 196 proud g=154
 haru 52 shock
 * sound pop
 * wait .8
-ミケ> ハル 。 早[はや]く ！ | Haru. Hurry up!
+ミケ> ハル 。 早[はや]く ！ | {ハル Haru}. {早く Hurry up}!
 haru sweat
 * wait .5
 haru plain
-?> 船長 | どこ へ 行[い]きます=行く か 。 | Where are you going? | ハル
+?> 船長 | どこ へ 行[い]きます=行く か 。 | {どこ Where are} you {行きます going}? | ハル
 - right | 向[む]こう へ 行[い]きたい=行く です 。 | I want to go to the other side.
-- near | 向[む]こう で 行[い]きたい=行く です 。 | I want to go by the other side. | 向[む]こう 「 で 」 ？ 船[ふね] で 、 向[む]こう 「 へ 」 です ね ！ | By the other side? By boat, to the other side, you mean!
-- wrong | 海[うみ] へ 行[い]きたい=行く です 。 | I want to go to the sea. | 海[うみ] ？ 遠[とお]い です よ 。 … じゃあ 、 後[あと] で ！ | The sea? That's a long way. ...All right, later!
+- near | 向[む]こう で 行[い]きたい=行く です 。 | I want to go by the other side. | 向[む]こう 「 で 」 ？ 船[ふね] で 、 向[む]こう 「 へ 」 です ね ！ | By the {向こう other side}? By {船 boat}, to the {向こう#2 other side}, you mean!
+- wrong | 海[うみ] へ 行[い]きたい=行く です 。 | I want to go to the sea. | 海[うみ] ？ 遠[とお]い です よ 。 … じゃあ 、 後[あと] で ！ | {海 The sea}? {です That's} {遠い a long way}. ...{じゃあ All right}, {後 later}!
 [n5midriver wide] The middle of the river. Haru, Mike and the captain are in the boat, all in life jackets. Mike's eyes are shut tight.
 * noise none
 * sound splash
@@ -107,13 +107,13 @@ haru plain
 haru 74 happy g=184
 mike 166 dizzy g=154
 boss 262 happy g=184 hat=sun
-船長> 向[む]こう まで 、 五分[ごふん] です 。 | It's five minutes to the other side.
-ミケ> 五分[ごふん] … 。 長[なが]い です … 。 | Five minutes... That's so long...
+船長> 向[む]こう まで 、 五分[ごふん] です 。 | {です It's} {五分 five minutes} {まで to} the {向こう other side}.
+ミケ> 五分[ごふん] … 。 長[なが]い です … 。 | {五分 Five minutes}... {です That's} {長い so long}...
 * wait .6
 * sound splash
 + fish 128 52 56 id=jump
 haru shock
-ハル> あ ！ 魚[さかな] です ！ | Oh! A fish!
+ハル> あ ！ 魚[さかな] です ！ | {あ Oh}! A {魚 fish}!
 mike shock
 * wait .7
 * hide jump
@@ -122,23 +122,23 @@ mike shock
 * camera in to=mike zoom=1.7 in=0
 mike love
 * wait .6
-ミケ> … 魚[さかな] … ！ | ...A fish...!
+ミケ> … 魚[さかな] … ！ | ...A {魚 fish}...!
 [n5river wide cut=wipe] The other bank. There's another old desk here, with a sign on it. Haru runs up to it. Far away, across the river, is the first desk.
 * noise birds
 + n5farover 236 110 90 back
 + n5over 170 196 92 back
 haru 74 happy from=left by=run in=1.2
 mike 272 happy
-ハル> 着[つ]きました=着く ！ スタンプ は … 。 | We're here! And the stamp is...
+ハル> 着[つ]きました=着く ！ スタンプ は … 。 | {着きました We're here}! And the {スタンプ stamp} is...
 haru shock
 * sound record-scratch
-ハル> 「 スタンプ は 、 むこう ！ 」 ！ ？ | "The stamp's over there!"?!
+ハル> 「 スタンプ は 、 むこう ！ 」 ！ ？ | "The {スタンプ stamp}'s {むこう over there}!"?!
 * wait .8
 mike puzzled
-ミケ> … 向[む]こう から 、 来[き]ました=来る 。 | ...We just came from over there.
+ミケ> … 向[む]こう から 、 来[き]ました=来る 。 | ...{来ました We just came} {から from} {向こう over there}.
 haru sad
 * wait .6
-船長> もう 一度[いちど] 、 乗[の]ります=乗る か 。 | Going again? | off
+船長> もう 一度[いちど] 、 乗[の]ります=乗る か 。 | {乗ります Going} {一度 again}? | off
 * camera in to=mike zoom=1.6 in=0
 mike love
 * react mike happy
@@ -155,12 +155,12 @@ mike love
 mike 74 love g=154
 haru 170 sweat head,down g=184
 boss 262 happy g=184 hat=sun
-ミケ> 魚[さかな] ！ 魚[さかな] ！ あ 、 大[おお]きい 魚[さかな] ！ | Fish! Fish! Oh, a big fish!
+ミケ> 魚[さかな] ！ 魚[さかな] ！ あ 、 大[おお]きい 魚[さかな] ！ | {魚 Fish}! {魚#2 Fish}! {あ Oh}, a {大きい big} {魚#3 fish}!
 [n5river close] The first desk again. The sign says the stamp is on the other side.
 + n5over 170 232 150
 * sound record-scratch
 * wait .8
-ハル> … 向[む]こう … 。 | ...Over there... | off
+ハル> … 向[む]こう … 。 | ...{向こう Over there}... | off
 [n5midriver wide cut=cut] In the boat for the third time. Haru has sunk down low. Mike lifts both paws.
 * sound splash
 + n5vestcat 74 136 76
@@ -171,13 +171,13 @@ boss 262 happy g=184 hat=sun
 mike 74 laugh up,up g=154
 haru 170 dizzy g=189
 boss 262 laugh g=184 hat=sun
-ミケ> もう 一度[いちど] ！ もう 一度[いちど] ！ | One more time! One more time!
-ハル> 三回[さんかい] … 。 もう 、 三回[さんかい] です … 。 | Three times... That's three times now...
+ミケ> もう 一度[いちど] ！ もう 一度[いちど] ！ | {一度 One more time}! {一度#2 One more time}!
+ハル> 三回[さんかい] … 。 もう 、 三回[さんかい] です … 。 | {三回 Three times}... {です That's} {三回#2 three times} {もう now}...
 [n5river mid cut=wipe] On the other bank. Haru stares at the sign with narrow eyes. The writing is big and crooked.
 * noise birds
 + n5over 232 218 120
 haru 96 puzzled chin,down
-ハル> … この 字[じ] は … 。 | ...This writing...
+ハル> … この 字[じ] は … 。 | ...{この This} {字 writing}...
 haru shock down,down
 * wait .5
 haru plain hold=openbook,both
@@ -186,31 +186,31 @@ haru plain hold=openbook,both
 + n5page4old 170 100 155
 * wait 1.6
 * mark writing
-ハル> 「 もう 一度[いちど] ！ 」 「 もう いい です 」 「 もう 一度[いちど] ！ ！ 」 … 。 | "One more time!" "That's enough." "One more time!!"... | off
-ハル> 同[おな]じ 字[じ] です ！ | It's the same writing! | off
+ハル> 「 もう 一度[いちど] ！ 」 「 もう いい です 」 「 もう 一度[いちど] ！ ！ 」 … 。 | "{一度 One more time}!" "{です That's} {いい enough}." "{一度#2 One more time}!!"... | off
+ハル> 同[おな]じ 字[じ] です ！ | {です It's} {同じ the same} {字 writing}! | off
 [n5river mid] Haru shows the open book to the captain. The captain bends down to look, and laughs.
 haru 96 shock hold=openbook,both
 boss 250 plain hat=sun
 + n5vestbig 250 180 140
 * wait .8
 boss laugh
-船長> あの 男[おとこ]の子[こ] です ね ！ | It's that boy!
+船長> あの 男[おとこ]の子[こ] です ね ！ | {です It's} {あの that} {男の子 boy}!
 haru puzzled
-ハル> 男[おとこ]の子[こ] ？ | A boy?
+ハル> 男[おとこ]の子[こ] ？ | A {男の子 boy}?
 * camera in to=boss zoom=1.4 in=1 wait=no
 boss happy
-船長> 五十年前[ごじゅうねんまえ] 、 毎週[まいしゅう] 、 来[き]ました=来る 。 船[ふね] が 、 大好[だいす]き でした=です 。 | Fifty years ago, he came every week. He loved this boat.
+船長> 五十年前[ごじゅうねんまえ] 、 毎週[まいしゅう] 、 来[き]ました=来る 。 船[ふね] が 、 大好[だいす]き でした=です 。 | {五十年前 Fifty years ago}, he {来ました came} {毎週 every week}. He {大好き loved} {船 this boat}.
 * mark again
-船長> でも 、 スタンプ は 、 一回[いっかい] だけ です 。 | But you only need to get the stamp once.
+船長> でも 、 スタンプ は 、 一回[いっかい] だけ です 。 | {でも But} you {だけ only} need to get the {スタンプ stamp} {一回 once}.
 * camera home in=0
 haru shock
-ハル> だから … 「 むこう 」 … ！ | So that's why... "over there"...!
+ハル> だから … 「 むこう 」 … ！ | {だから So that's why}... "{むこう over there}"...!
 boss laugh
 * wait .5
-?> 船長 | さあ 、 もう 一度[いちど] 、 乗[の]ります=乗る か 。 | Well then, one more ride? | ハル
+?> 船長 | さあ 、 もう 一度[いちど] 、 乗[の]ります=乗る か 。 | {さあ Well then}, {一度 one more ride}? | ハル
 - right | スタンプ は 、 どこ に あります=ある か 。 | Where is the stamp?
-- near | スタンプ は 、 どこ に います=いる か 。 | Where does the stamp live? | スタンプ は 、 歩[ある]きません=歩く よ ！ | Stamps don't walk around, you know!
-- wrong | はい 、 もう 一度[いちど] 、 乗[の]ります=乗る 。 | Yes, one more ride. | はい ！ 喜[よろこ]んで ！ | Of course! With pleasure!
+- near | スタンプ は 、 どこ に います=いる か 。 | Where does the stamp live? | スタンプ は 、 歩[ある]きません=歩く よ ！ | {スタンプ Stamps} {歩きません don't walk around}, {よ you know}!
+- wrong | はい 、 もう 一度[いちど] 、 乗[の]ります=乗る 。 | Yes, one more ride. | はい ！ 喜[よろこ]んで ！ | {はい Of course}! {喜んで With pleasure}!
 [n5shore wide cut=cut] The captain points at the boat. Mike is in it, sitting on a wooden box.
 + n5box 262 166 120
 + n5boat 262 190 84
@@ -220,21 +220,21 @@ mike 262 plain g=137
 haru 44 puzzled g=194
 boss 130 happy down,point g=194 hat=sun
 * mark boat
-船長> スタンプ は 、 いつも 船[ふね] の 中[なか] です 。 | The stamp is always in the boat.
+船長> スタンプ は 、 いつも 船[ふね] の 中[なか] です 。 | The {スタンプ stamp} {です is} {いつも always} {中 in} {船 the boat}.
 haru shock
 * wait .7
 * camera in to=mike zoom=1.7 in=0
 mike shock
 * wait 1
-ミケ> … この 下[した] です か 。 | ...Under me?
+ミケ> … この 下[した] です か 。 | ...{下 Under} me?
 &= before
 [tabletop close] The page for the market, with a new stamp and a big yellow spot of oil.
 * noise none
 + n5page3oil 170 100 155
-ミケ> おいしい スタンプ です ね 。 | What a delicious stamp. | off
+ミケ> おいしい スタンプ です ね 。 | What a {おいしい delicious} {スタンプ stamp}. | off
 [tabletop close cut=cut] The last page, the next morning. There's a new line, in black ink and crooked letters.
 + n5last3 170 100 155
-box> コロッケ は 、 おいしかった=おいしい です か 。 | Was the croquette good? | write
+box> コロッケ は 、 おいしかった=おいしい です か 。 | {です Was} the {コロッケ croquette} {おいしかった good}? | write
 * wait .8
 &= good | 帰[かえ]り も 船[ふね] | Home by Boat | You said where you wanted to go, and asked where the stamp was. へ is for where you're going and で is for how you get there. Things use あります, while people and animals use います.
 ^ 行[い]く 所[ところ] は 「 へ 」 、 乗[の]る 物[もの] は 「 で 」 です 。 物[もの] は 「 あります=ある 」 、 人[ひと] と 動物[どうぶつ] は 「 います=いる 」 です 。
@@ -249,7 +249,7 @@ box> コロッケ は 、 おいしかった=おいしい です か 。 | Was t
 haru 74 happy g=184
 mike 166 sleepy g=154
 boss 262 happy g=184 hat=sun
-ハル> ミケ さん 、 もう 怖[こわ]くない=怖い です ね 。 | You're not scared anymore, Mike.
+ハル> ミケ さん 、 もう 怖[こわ]くない=怖い です ね 。 | You're {怖くない not scared} {もう anymore}, {ミケ Mike}.
 * wait .8
 ミケ> … もう … 一度[いちど] … 。 | ...One more... time...
 haru laugh
@@ -266,9 +266,9 @@ haru laugh
 haru 74 shock head,head g=184
 mike 166 love g=154
 boss 262 proud g=184 hat=sun
-船長> 海[うみ] です ！ | The sea!
-ハル> 本当[ほんとう] に 、 来[き]ました=来る … ！ | We really came...!
-ミケ> 大[おお]きい 川[かわ] です ね 。 | What a big river.
+船長> 海[うみ] です ！ | {海 The sea}!
+ハル> 本当[ほんとう] に 、 来[き]ました=来る … ！ | We {本当 really} {来ました came}...!
+ミケ> 大[おお]きい 川[かわ] です ね 。 | What a {大きい big} {川 river}.
 [n5midriver wide time=evening missed=2 cut=fade] The sun is going down, and the boat is still crossing. Haru can hardly sit up. Mike isn't tired at all.
 * noise none
 * sound splash
@@ -280,9 +280,9 @@ boss 262 proud g=184 hat=sun
 mike 74 laugh g=154
 haru 170 dizzy g=184
 boss 262 laugh g=184 hat=sun
-船長> 十二回[じゅうにかい] です ！ | That makes twelve!
-ミケ> もう 一度[いちど] ！ | One more time!
-ハル> もう … いい です … 。 | That's... enough...
+船長> 十二回[じゅうにかい] です ！ | That makes {十二回 twelve}!
+ミケ> もう 一度[いちど] ！ | {一度 One more time}!
+ハル> もう … いい です … 。 | {です That's}... {いい enough}...
 &= always
 % 誰[だれ] です か | Who Are You?
 [tabletop close cut=wipe] The wooden box is open. Inside is the stamp.
@@ -300,18 +300,18 @@ boss 262 laugh g=184 hat=sun
 + tea 142 166 44
 gran 92 plain pose=seiza
 haru 248 plain pose=seiza hold=tea,r,50
-ハル> おばあちゃん 。 あの 男[おとこ]の子[こ] は 、 誰[だれ] です か 。 | Grandma. Who was that boy?
+ハル> おばあちゃん 。 あの 男[おとこ]の子[こ] は 、 誰[だれ] です か 。 | {おばあちゃん Grandma}. {誰 Who} {です was} {あの that} {男の子 boy}?
 * camera in to=gran zoom=2.3 in=0
 gran shock
 * wait 1
 gran plain
-おばあちゃん> … 船[ふね] は 、 十二回[じゅうにかい] でした=です 。 | ...We rode that boat twelve times.
+おばあちゃん> … 船[ふね] は 、 十二回[じゅうにかい] でした=です 。 | ...We rode {船 that boat} {十二回 twelve times}.
 * camera in to=haru zoom=2.1 in=0
 haru shock
-ハル> 十二回[じゅうにかい] ！ ？ | Twelve times?!
+ハル> 十二回[じゅうにかい] ！ ？ | {十二回 Twelve times}?!
 * camera home in=0
 gran happy
-おばあちゃん> お茶[ちゃ] 、 飲[の]みます=飲む か 。 | Would you like some tea?
+おばあちゃん> お茶[ちゃ] 、 飲[の]みます=飲む か 。 | {飲みます Would you like} {お茶 some tea}?
 haru sweat
 * wait 1
 [tabletop close] The last page. Under the crooked question there are two new lines in pink. Haru has written back.
@@ -320,7 +320,7 @@ haru sweat
 + n5last4 170 100 155
 * wait .8
 * mark answer
-ハル> 「 はい 。 誰[だれ] です か 。 」 | "Yes. Who are you?" | write
+ハル> 「 はい 。 誰[だれ] です か 。 」 | "{はい Yes}. {誰 Who} {です are you}?" | write
 * wait 1
 [nightroom wide time=night] The middle of the night. Haru is asleep on a futon. In the dark window there are two round, shining eyes.
 * noise crickets
@@ -334,9 +334,9 @@ haru 130 sleepy pose=bed
 [class wide] A classroom. Haru stands at the front by the blackboard, and doesn't know why.
 * noise none
 haru 170 sweat
-box> おはよう ございます 、 先生[せんせい] ！ | Good morning, teacher!
+box> おはよう ございます 、 先生[せんせい] ！ | {おはよう Good morning}, {先生 teacher}!
 haru shock
-ハル> … 先生[せんせい] ？ | ...Teacher?
+ハル> … 先生[せんせい] ？ | ...{先生 Teacher}?
 ? ミケ は 、 どうして 船[ふね] に 乗[の]りました=乗る か 。 | 川[かわ] に 魚[さかな] が います=いる から 。 | 水[みず] が 好[す]き です から 。 | 橋[はし] が あります=ある から 。
 = fish | Mike hates water, but the captain said there were lots of fish. After that, Mike was in the boat before Haru. | Why did Mike get on the boat?
 ^ ミケ は 水[みず] が 嫌[きら]い です 。 でも 、 川[かわ] に 魚[さかな] が たくさん います=いる から 、 乗[の]りました=乗る 。

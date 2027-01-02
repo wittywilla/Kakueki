@@ -24,11 +24,11 @@
 + n5heap 306 186 90 back
 haru 66 shock wear=scarf from=left by=walk in=1.6
 mike 140 shock from=left by=walk in=1.9
-ハル> 白[しろ]い です … 。 全部[ぜんぶ] 、 白[しろ]い です … 。 | It's white... Everything's white...
+ハル> 白[しろ]い です … 。 全部[ぜんぶ] 、 白[しろ]い です … 。 | {です It's} {白い white}... {全部 Everything}'s {白い#2 white}...
 mike tired
-ミケ> 足[あし] が 、 冷[つめ]たい です 。 | My feet are cold.
+ミケ> 足[あし] が 、 冷[つめ]たい です 。 | My {足 feet} {です are} {冷たい cold}.
 haru puzzled
-ハル> スタンプ は 、 どこ です か 。 | Where's the stamp?
+ハル> スタンプ は 、 どこ です か 。 | {どこ Where's} the {スタンプ stamp}?
 * wait .8
 * titles
 % 雪[ゆき] の 下[した] | Under the Snow
@@ -38,13 +38,13 @@ haru puzzled
 boss 236 tired down,hold hold=n5shovel,r wear=uniform hat=rail
 haru 60 happy wear=scarf from=left by=walk in=1
 mike 134 plain from=left by=walk in=1.3
-車掌> ああ 、 お客[きゃく] さん 。 今日[きょう] は 、 風[かぜ] じゃない=だ です 。 雪[ゆき] です 。 | Ah, hello again. Today it isn't wind. It's snow.
-ハル> すみません 。 スタンプ は … 。 | Excuse me. The stamp...
+車掌> ああ 、 お客[きゃく] さん 。 今日[きょう] は 、 風[かぜ] じゃない=だ です 。 雪[ゆき] です 。 | {ああ Ah}, {お客 hello again}. {今日 Today} it {じゃない isn't} {風 wind}. {です It's} {雪 snow}.
+ハル> すみません 。 スタンプ は … 。 | {すみません Excuse me}. The {スタンプ stamp}...
 boss sweat
 * mark under
-車掌> この 下[した] です 。 … この 下[した] 、 か 、 あの 下[した] 、 です 。 | Under here. ...Under here, or under there.
+車掌> この 下[した] です 。 … この 下[した] 、 か 、 あの 下[した] 、 です 。 | {下 Under} here. ...{下#2 Under} here, or {下#3 under} there.
 haru proud
-ハル> 一緒[いっしょ] に 、 探[さが]しましょう=探す ！ | Let's look together!
+ハル> 一緒[いっしょ] に 、 探[さが]しましょう=探す ！ | {探しましょう Let's look} {一緒 together}!
 * wait .6
 [n5snow wide weather=snow cut=fade] Haru digs with a shovel, and snow flies through the air. The conductor stands right behind.
 + n5heap 200 186 90 back
@@ -61,17 +61,17 @@ haru plain
 boss 244 shock wear=uniform hat=rail
 haru 90 shock down,hold hold=n5shovel,r wear=scarf
 * wait .8
-?> 車掌 | … 冷[つめ]たい 。 … 誰[だれ] です か 。 | ...That's cold. ...Who was that? | ハル
+?> 車掌 | … 冷[つめ]たい 。 … 誰[だれ] です か 。 | ...{です That's} {冷たい cold}. ...{誰 Who} was that? | ハル
 - right | すみません 。 わたし です 。 | I'm sorry. It was me.
-- near | ありがとう 。 わたし です 。 | Thank you. It was me. | 「 ありがとう 」 … ？ あの … 「 すみません 」 、 です ね ？ | "Thank you"...? Um... You mean "I'm sorry", right?
-- wrong | ミケ さん です 。 | It was Mike. | … 猫[ねこ] が 、 です か 。 | ...The cat?
+- near | ありがとう 。 わたし です 。 | Thank you. It was me. | 「 ありがとう 」 … ？ あの … 「 すみません 」 、 です ね ？ | "{ありがとう Thank you}"...? {あの Um}... You mean "{すみません I'm sorry}", {ね right}?
+- wrong | ミケ さん です 。 | It was Mike. | … 猫[ねこ] が 、 です か 。 | ...The {猫 cat}?
 [n5snow wide cut=wipe weather=snow] Under the last heap there was a small wooden desk, with a stamp. Haru and Mike look at it happily.
 * noise none
 + n5snowdesk 226 164 120 back
 haru 72 laugh wear=scarf
 mike 142 happy
 * sound sparkle
-ハル> ありました=ある ！ | Here it is!
+ハル> ありました=ある ！ | {ありました Here it is}!
 * wait .6
 % ごめん | Sorry
 [tabletop close cut=fade] The page for Yuki-no-hara. In neat letters: I'm going home now. And in crooked ones: go ahead!
@@ -80,22 +80,22 @@ mike 142 happy
 * sound stamp-thud
 * wait 1.6
 * mark fight
-ハル> 「 もう 、 帰[かえ]ります=帰る 。 」 「 どうぞ ！ 」 … 。 | "I'm going home now." "Go ahead!"... | off
+ハル> 「 もう 、 帰[かえ]ります=帰る 。 」 「 どうぞ ！ 」 … 。 | "I'm {帰ります going home} {もう now}." "{どうぞ Go ahead}!"... | off
 * noise none
 * wait 1.2
-ミケ> … けんか です ね 。 | ...An argument. | off
+ミケ> … けんか です ね 。 | ...{けんか An argument}. | off
 [n5snow mid] Mike, next to Haru, points at something with one paw.
 * noise wind
 haru 236 sad wear=scarf
 mike 110 puzzled down,point
-ミケ> ハル 。 ここ に 、 小[ちい]さい 字[じ] が あります=ある 。 | Haru. There's some small writing here.
+ミケ> ハル 。 ここ に 、 小[ちい]さい 字[じ] が あります=ある 。 | {ハル Haru}. {あります There's some} {小さい small} {字 writing} {ここ here}.
 haru puzzled
 [tabletop close cut=cut] The bottom of the page, very near. A word that somebody rubbed out, a long time ago.
 * noise none
 + n5erased 170 100 120
 * wait 1.6
 * mark sorry
-ハル> … 「 ごめん 」 … 。 | ..."Sorry"... | off
+ハル> … 「 ごめん 」 … 。 | ..."{ごめん Sorry}"... | off
 * wait 1.6
 [room wide time=evening cut=fade] That evening. Haru and Grandma sit at the low table. The old book lies on it.
 * noise none
@@ -104,9 +104,9 @@ haru puzzled
 + openbook 170 168 62
 gran 92 happy pose=seiza
 haru 248 plain pose=seiza
-ハル> おばあちゃん 。 | Grandma.
-おばあちゃん> はい 。 お茶[ちゃ] 、 飲[の]みますか=飲む 。 | Yes? Would you like some tea?
-ハル> ちよ さん は 、 誰[だれ] です か 。 | Who's Chiyo?
+ハル> おばあちゃん 。 | {おばあちゃん Grandma}.
+おばあちゃん> はい 。 お茶[ちゃ] 、 飲[の]みますか=飲む 。 | {はい Yes}? Would you like {お茶 some tea}?
+ハル> ちよ さん は 、 誰[だれ] です か 。 | {誰 Who's} {ちよ Chiyo}?
 * noise none
 * camera in to=gran zoom=2.1 in=0
 gran shock
@@ -114,7 +114,7 @@ gran shock
 gran plain
 * wait 1.4
 * mark name
-おばあちゃん> … 千代[ちよ] は 、 わたし の 名前[なまえ] です 。 | ...Chiyo is my name.
+おばあちゃん> … 千代[ちよ] は 、 わたし の 名前[なまえ] です 。 | ...{千代 Chiyo} {です is} {わたし my} {名前 name}.
 * wait 1.6
 * camera home in=0
 haru shock
@@ -122,9 +122,9 @@ haru shock
 [room mid time=evening] Grandma looks down. Her hands stay still.
 gran 170 sad
 * mark small
-おばあちゃん> 小[ちい]さい こと でした=です 。 … とても 、 小[ちい]さい こと でした=です 。 | It was a small thing. ...It was such a small thing.
+おばあちゃん> 小[ちい]さい こと でした=です 。 … とても 、 小[ちい]さい こと でした=です 。 | It {でした was} a {小さい small} {こと thing}. ...It {でした#2 was} {とても such} a {小さい#2 small} {こと#2 thing}.
 * wait 1.2
-ハル> おばあちゃん 。 「 ごめん 」 と 、 あります=ある 。 ここ に 。 | Grandma. It says "sorry". Right here. | off
+ハル> おばあちゃん 。 「 ごめん 」 と 、 あります=ある 。 ここ に 。 | {おばあちゃん Grandma}. It {あります says} "{ごめん sorry}". {ここ Right here}. | off
 gran shock
 * wait 1.8
 gran cry
@@ -136,28 +136,28 @@ gran cry
 + openbook 170 168 62
 gran 92 sad pose=seiza
 haru 248 plain pose=seiza
-?> おばあちゃん | ハル 。 … わたし は 、 もう 、 遅[おそ]い です か 。 | Haru. ...Is it too late for me? | ハル
+?> おばあちゃん | ハル 。 … わたし は 、 もう 、 遅[おそ]い です か 。 | {ハル Haru}. ...{です Is it} too {遅い late} for {わたし me}? | ハル
 - right | いいえ 、 遅[おそ]くない=遅い です 。 | No, it isn't too late.
-- near | いいえ 、 遅[おそ]い じゃない=だ です 。 | No, it not too late. | 遅[おそ]い … じゃない=だ … ？ 「 遅[おそ]くない=遅い 」 、 です か 。 | "It not"...? You mean "it isn't"?
-- wrong | はい 、 遅[おそ]い です 。 | Yes, it's late. | … そう です ね 。 夜[よる] です から 。 | ...You're right. It's night, after all.
+- near | いいえ 、 遅[おそ]い じゃない=だ です 。 | No, it not too late. | 遅[おそ]い … じゃない=だ … ？ 「 遅[おそ]くない=遅い 」 、 です か 。 | "It not"...? You mean "{遅くない it isn't}"?
+- wrong | はい 、 遅[おそ]い です 。 | Yes, it's late. | … そう です ね 。 夜[よる] です から 。 | ...{そう You're right}. {です It's} {夜 night}, after all.
 [room mid time=evening] Grandma lifts her head. Then, slowly, she smiles.
 gran 170 plain
 * wait 1
 gran happy
 * wait .8
-おばあちゃん> … お茶[ちゃ] を 、 飲[の]みましょう=飲む 。 二人[ふたり] で 。 | ...Let's have some tea. The two of us.
+おばあちゃん> … お茶[ちゃ] を 、 飲[の]みましょう=飲む 。 二人[ふたり] で 。 | ...{飲みましょう Let's have} {お茶 some tea}. The {二人 two of us}.
 &= before
 [tabletop close time=dawn] The last page. Two more, it says in crooked black letters. And under that, in pink: please wait for me.
 * noise none
 + n5last10b 170 100 155
-ハル> 「 待[ま]って=待つ いて=いる ください 。 」 | "Please wait for me." | write
+ハル> 「 待[ま]って=待つ いて=いる ください 。 」 | "{ください Please} {待って wait} for me." | write
 * wait .8
 [tabletop close time=night cut=fade] The last page, the next night. New words in crooked black letters.
 * noise crickets
 + n5last11 170 100 155
-ハル> 「 ちよ さん は 、 元気[げんき] です か 。 」 | "Is Chiyo well?" | off
+ハル> 「 ちよ さん は 、 元気[げんき] です か 。 」 | "{です Is} {ちよ Chiyo} {元気 well}?" | off
 * wait .6
-ハル> … ちよ さん ？ 誰[だれ] です か 。 | ...Chiyo? Who's that? | off
+ハル> … ちよ さん ？ 誰[だれ] です か 。 | ...{ちよ Chiyo}? {誰 Who's} that? | off
 * wait .6
 &= good | 遅[おそ]くない=遅い です | It Isn't Too Late | An い adjective drops its い: 遅い becomes 遅くないです. And すみません works even when your conductor is full of snow.
 ^ 「 遅[おそ]い 」 は 「 遅[おそ]くない=遅い 」 に なります 。 「 寒[さむ]い 」 は 「 寒[さむ]くない=寒い 」 に なります 。
@@ -169,9 +169,9 @@ gran happy
 + tea 200 168 40
 gran 92 happy pose=seiza
 haru 248 happy pose=seiza
-おばあちゃん> けんぞう は 、 字[じ] が 、 下手[へた] です ね 。 | Kenzō's writing is terrible, isn't it?
+おばあちゃん> けんぞう は 、 字[じ] が 、 下手[へた] です ね 。 | {けんぞう Kenzō's} {字 writing} {です is} {下手 terrible}, {ね isn't it}?
 haru laugh
-ハル> はい 、 とても ！ | Yes, really terrible!
+ハル> はい 、 とても ！ | {はい Yes}, {とても really} terrible!
 * wait .8
 &= oops | もう 遅[おそ]い です か | Too Late? | 遅い is "late", for a night and for a life. The way to say "it isn't" is 遅くないです.
 ^ 「 はい 、 遅[おそ]い です 」 は 、 時間[じかん] が ない=ある 、 です 。 「 遅[おそ]くない=遅い です 」 は 、 時間[じかん] が あります=ある 、 です 。
@@ -179,54 +179,54 @@ haru laugh
 * noise wind
 mike 236 angry
 haru 110 sweat wear=scarf pose=bow
-ハル> ミケ さん 、 ごめんなさい ！ わたし でした=です ！ | I'm sorry, Mike! It was me!
-ミケ> … たい焼[や]き 、 二[ふた]つ です 。 | ...That'll be two taiyaki.
+ハル> ミケ さん 、 ごめんなさい ！ わたし でした=です ！ | {ごめんなさい I'm sorry}, {ミケ Mike}! It {でした was} {わたし me}!
+ミケ> … たい焼[や]き 、 二[ふた]つ です 。 | ...{です That'll be} {二つ two} {たい焼き taiyaki}.
 [room wide missed=2 time=evening cut=fade] Haru waves both hands. Grandma has begun to smile.
 * noise none
 * sound clock-tick
 + lowtable 170 198 84
 gran 92 happy pose=seiza
 haru 248 sweat wave,wave pose=seiza
-ハル> おばあちゃん ！ 時計[とけい] の こと です ！ おばあちゃん は 、 遅[おそ]くない=遅い です ！ | Grandma! I meant the time! It isn't too late for you!
-おばあちゃん> … ありがとう 、 ハル 。 | ...Thank you, Haru.
+ハル> おばあちゃん ！ 時計[とけい] の こと です ！ おばあちゃん は 、 遅[おそ]くない=遅い です ！ | {おばあちゃん Grandma}! I meant the {時計 time}! It {遅くない isn't too late} for you!
+おばあちゃん> … ありがとう 、 ハル 。 | ...{ありがとう Thank you}, {ハル Haru}.
 &= always
 % 一人[ひとり] で | Alone
 [tabletop close cut=wipe time=night] Night. Under the question about Chiyo, an answer in pink.
 * noise crickets
 + n5last11b 170 100 155
-ハル> 「 はい 。 元気[げんき] です 。 」 | "Yes. She's well." | write
+ハル> 「 はい 。 元気[げんき] です 。 」 | "{はい Yes}. She's {元気 well}." | write
 * wait 1.2
 [tabletop close cut=fade time=dawn] Morning. Crooked black letters, and two round wet marks on the paper.
 * noise birds
 + n5last11c 170 100 155
 * wait .8
-box> よかった です 。 | I'm glad. | write
+box> よかった です 。 | {です I'm} {よかった glad}. | write
 * wait 1.8
 [platform wide cut=fade] The platform on a clear morning. Haru, in the long scarf, is ready. Mike doesn't get up.
 * noise platform
 haru 110 happy wear=scarf
 mike 230 plain
-ハル> あと 一[ひと]つ です ！ ミケ さん 、 行[い]きましょう=行く ！ | Just one more! Let's go, Mike!
+ハル> あと 一[ひと]つ です ！ ミケ さん 、 行[い]きましょう=行く ！ | Just {一つ one} {あと more}! {行きましょう Let's go}, {ミケ Mike}!
 * wait .8
 * mark alone
-ミケ> … わたし は 、 ここ まで です 。 | ...This is as far as I go.
+ミケ> … わたし は 、 ここ まで です 。 | ...{ここ This} {です is} {まで as far as} {わたし I} go.
 haru shock
 [platform mid] Mike looks up at Haru.
 mike 110 plain
 haru 236 shock wear=scarf
-ミケ> 終点[しゅうてん] に は 、 終点[しゅうてん] の 猫[ねこ] が います=いる 。 | The last stop has a cat of its own.
+ミケ> 終点[しゅうてん] に は 、 終点[しゅうてん] の 猫[ねこ] が います=いる 。 | {終点 The last stop} {います has} {猫 a cat} of its own.
 haru sad
-ハル> じゃあ … 一人[ひとり] で … ？ | Then... by myself...?
+ハル> じゃあ … 一人[ひとり] で … ？ | {じゃあ Then}... {一人 by myself}...?
 * wait .8
 mike happy
-ミケ> はい 。 一人[ひとり] で 。 | Yes. By yourself.
+ミケ> はい 。 一人[ひとり] で 。 | {はい Yes}. {一人 By yourself}.
 * wait 1.6
 &= next | 終点[しゅうてん] | The Last Stop
 [n5hilltrain wide time=evening] On the train, in the evening. Haru is alone. Nobody sits beside them.
 * noise train
 haru 170 plain wear=scarf
 * wait 2
-車掌> 次[つぎ] は 、 終点[しゅうてん] です 。 | Next stop, the last one. | off
+車掌> 次[つぎ] は 、 終点[しゅうてん] です 。 | {次 Next} stop, {終点 the last one}. | off
 haru shock
 * wait 1
 ? スタンプ は 、 どこ に ありました=ある か 。 | 雪[ゆき] の 下[した] です 。 | 木[き] の 上[うえ] です 。 | 車掌[しゃしょう] さん の 家[いえ] です 。

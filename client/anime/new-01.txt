@@ -15,52 +15,57 @@
 * noise platform
 mike 262 plain
 haru 120 happy hold=stampbook,r from=left by=walk in=2
-ハル> おはよう ！ | Good morning!
+ハル> おはよう ！ | {おはよう Good morning}!
 mike happy
-ミケ> おはよう 。 | Good morning.
+ミケ> おはよう 。 | {おはよう Good morning}.
 haru sweat
 * wait 1
 haru offL by=run
 mike plain
 * wait .6
-ミケ> 一[いち] 。 | One.
+ミケ> 一[いち] 。 | {一 One}.
+* sound wood-tap
 [gate wide time=dawn cut=wipe] The next morning. Haru comes in, looks at the gate, and runs away again.
 mike 262 plain
 haru 120 plain hold=stampbook,r from=left by=walk in=1.6
-ハル> おはよう … | Good morning...
-ミケ> おはよう 。 | Good morning.
+ハル> おはよう … | {おはよう Good morning}...
+ミケ> おはよう 。 | {おはよう Good morning}.
 haru shock
 * wait .5
 haru offL by=run
-ミケ> 二[に] 。 | Two.
+ミケ> 二[に] 。 | {二 Two}.
+* sound wood-tap
 [gate wide time=dawn cut=wipe] The morning after that. Haru looks round the edge of the picture, and is gone.
 mike 262 plain
 haru 40 sweat hold=stampbook,r from=left by=slide in=.7
+* sound pop
 * wait .8
 haru offL by=slide in=.4
-ミケ> 三[さん] 。 | Three.
+ミケ> 三[さん] 。 | {三 Three}.
+* sound wood-tap
 % 駅[えき] の 本[ほん] | A Book of Stations
 [gate mid cut=wipe] One more morning. Haru stands by the gate with the book. Mike walks up.
 haru 92 sad hold=stampbook,r
 mike 240 plain
 mike 222 puzzled by=walk
-?> ミケ | 大丈夫[だいじょうぶ] ？ | Are you all right? | ハル
-- right | はい 、 大丈夫[だいじょうぶ] ！ | Yes, I'm all right!
-- near | はい 、 さようなら ！ | Yes, goodbye! | えっ ？ さようなら ？ | Huh? Goodbye?
-- wrong | いいえ … | No... | はい 。 電車[でんしゃ] は 、 大丈夫[だいじょうぶ] です よ 。 | I see. Trains are all right, you know.
+?> ミケ | 大丈夫[だいじょうぶ] ？ | {大丈夫 Are you all right}? | ハル
+- right | はい 、 大丈夫[だいじょうぶ] ！ | {はい Yes}, {大丈夫 I'm all right}!
+- near | はい 、 さようなら ！ | {はい Yes}, {さようなら goodbye}! | えっ ？ さようなら ？ | {えっ Huh}? {さようなら Goodbye}?
+- wrong | いいえ … | {いいえ No}... | はい 。 電車[でんしゃ] は 、 大丈夫[だいじょうぶ] です よ 。 | {はい I see}. {電車 Trains} are {大丈夫 all right}, {よ you know}.
 haru plain
-ミケ> これ 、 何[なに] ？ | What's this?
-ハル> 本[ほん] です 。 | It's a book.
+ミケ> これ 、 何[なに] ？ | {何 What's} {これ this}?
+ハル> 本[ほん] です 。 | {です It's} a {本 book}.
 mike happy
-ミケ> 猫[ねこ] の 本[ほん] ？ | A cat book?
+ミケ> 猫[ねこ] の 本[ほん] ？ | A {猫 cat} {本 book}?
 haru happy
-ハル> いいえ 。 駅[えき] の 本[ほん] です 。 | No. It's a book of stations.
+ハル> いいえ 。 駅[えき] の 本[ほん] です 。 | {いいえ No}. {です It's} a {本 book} of {駅 stations}.
 * sound whoosh
 haru shock hold=none
 mike 222 happy hold=stampbook,both,55,90 g=208
-ミケ> ありがとう 。 | Thank you.
-ハル> えっ ！ | Huh?!
+ミケ> ありがとう 。 | {ありがとう Thank you}.
+ハル> えっ ！ | {えっ Huh}?!
 mike offR by=run
+* sound tap
 haru offR by=run
 % 電車[でんしゃ] です | It's the Train
 [station wide] The platform. A train stands with its doors open. Mike sits inside it, next to the book.
@@ -69,10 +74,11 @@ haru offR by=run
 + stampbook 252 156 60 turn=90 back
 mike 224 happy g=152 k=.9
 haru 95 sweat from=left by=run
-?> ミケ | 電車[でんしゃ] です 。 どうぞ ！ | It's the train. After you! | ハル
-- right | ありがとう ！ | Thank you!
-- near | おはよう ！ | Good morning! | はい 、 おはよう 。 どうぞ 。 | Yes, good morning. After you.
-- wrong | さようなら ！ | Goodbye! | えっ ？ さようなら ？ | Huh? Goodbye?
+* sound melody
+?> ミケ | 電車[でんしゃ] です 。 どうぞ ！ | {です It's} the {電車 train}. {どうぞ After you}! | ハル
+- right | ありがとう ！ | {ありがとう Thank you}!
+- near | おはよう ！ | {おはよう Good morning}! | はい 、 おはよう 。 どうぞ 。 | {はい Yes}, {おはよう good morning}. {どうぞ After you}.
+- wrong | さようなら ！ | {さようなら Goodbye}! | えっ ？ さようなら ？ | {えっ Huh}? {さようなら Goodbye}?
 &= good | ありがとう ！ | Thank You! | ありがとう is "thank you", and どうぞ is "go ahead". Haru got on the train.
 ^ 「 ありがとう 」 と 「 どうぞ 」 。 いい 言葉[ことば] です ね 。
 [station wide] Haru takes a big breath and steps up to the train.
@@ -80,42 +86,46 @@ haru 95 sweat from=left by=run
 + stampbook 234 156 60 turn=90 back
 mike 262 happy g=152 k=.9
 haru 130 plain
-ハル> 一[いち] 、 二[に] … | One, two...
+ハル> 一[いち] 、 二[に] … | {一 One}, {二 two}...
 haru 196 love up,up pose=jump by=hop in=.7
-ハル> 三[さん] ！ | Three!
+ハル> 三[さん] ！ | {三 Three}!
+* sound sparkle
 &= oops | 四[よん] | Four | さようなら is "goodbye", and いいえ is "no". Mike took Haru at their word. はい is "yes", and ありがとう is "thank you".
 ^ 「 さようなら 」 は 、 帰[かえ]る とき の 言葉[ことば] です 。 ミケ は 待[ま]ちました よ 。
 [station wide] The doors are shut. The train hasn't moved, and Haru is still on the platform.
 + trainshut 232 160 100 back
+* sound doors
 haru 95 shock
 * wait 1
-ハル> 本[ほん] … | My book...
+ハル> 本[ほん] … | My {本 book}...
 [station wide] The doors open again. Mike is sitting there, as calm as ever.
 * sound doors
 + trainopen 232 160 100 back
 + stampbook 252 156 60 turn=90 back
 mike 224 plain g=152 k=.9
 haru 95 cry
-ミケ> 四[よん] 。 | Four.
+ミケ> 四[よん] 。 | {四 Four}.
 mike happy
-ミケ> どうぞ 。 | After you.
+ミケ> どうぞ 。 | {どうぞ After you}.
 &= always
 % おはよう 、 電車[でんしゃ] | Good Morning, Train
 [carriage wide cut=iris] Inside the train. Haru has the book back, and Mike is sitting beside them.
 * noise train
 haru 120 love hold=stampbook,both
+* sound cabin-ding
 mike 226 happy
-ハル> おはよう 、 電車[でんしゃ] ！ | Good morning, train!
+ハル> おはよう 、 電車[でんしゃ] ！ | {おはよう Good morning}, {電車 train}!
 * react haru laugh
 * mark ok
-ミケ> ハル さん 、 大丈夫[だいじょうぶ] ？ | Are you all right, Haru?
-ハル> はい ！ 大丈夫[だいじょうぶ] です ！ | Yes! I'm all right!
+ミケ> ハル さん 、 大丈夫[だいじょうぶ] ？ | {大丈夫 Are you all right}, {ハル Haru}?
+ハル> はい ！ 大丈夫[だいじょうぶ] です ！ | {はい Yes}! {大丈夫 I'm all right}!
 &= next | スタンプ の 本[ほん] | The Stamp Book
 [carriage mid] Haru opens the book. Mike tucks both paws away and starts to sweat.
 haru 100 puzzled hold=openbook,both
+* sound page-turn
 mike 236 sweat
-ハル> ミケ さん … | Mike...
-ミケ> はい ？ | Yes?
+ハル> ミケ さん … | {ミケ Mike}...
+ミケ> はい ？ | {はい Yes}?
 ? ハル の 本[ほん] は 、 何[なん] の 本[ほん] です か 。 | 駅[えき] の 本[ほん] | 猫[ねこ] の 本[ほん] | 電車[でんしゃ] の 本[ほん]
 = | Mike hoped it was a cat book, and Haru said いいえ, "no". It's 駅の本, a book of stations. | What kind of book does Haru have? | A book of stations | A book of cats | A book of trains
 ^ 「 駅[えき] の 本[ほん] です 。 」 と 言[い]いました 。
