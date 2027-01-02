@@ -24,7 +24,7 @@
 % もも さん | Momo
 [xn5btwo wide] Yui walks up to a tree, holding the big straw hat. A pair of shoes is sticking out from behind the trunk.
 * noise birds
-yui 90 happy down,out hold=xn5bstrawhat,r,80
+yui 90 happy down,hold hold=xn5bstrawhat,r,80
 momo 250 sweat k=.9
 + xn5btree 262 188 104
 ゆい> こんにちは 。 | {こんにちは Hello}.
@@ -35,17 +35,15 @@ momo 250 sweat k=.9
 yui laugh
 [xn5btwo mid] The girl comes out, one step. She doesn't look up.
 * noise birds
-yui 92 happy g=256
+yui 92 happy g=256 down,hold hold=xn5bstrawhat,r,80
 momo 250 sad g=256
-+ xn5bstrawhat 172 176 84
 ?> もも | … それ は 、 だれ の 帽子[ぼうし] です か 。 | ...{だれ+の Whose} {帽子 hat} is {それ that}? | ゆい
 - right | もも さん の です 。 | It's {もも Momo}'s.
 - near | もも さん です 。 | It's {もも Momo}. | 帽子[ぼうし] は 、 もも じゃ ない です 。 もも は … わたし です 。 | The {帽子 hat} {じゃ+ない isn't} {もも Momo}. {もも#2 Momo} is... {わたし me}.
 - wrong | わたし の です 。 | It's {わたし+の mine}. | でも … 名前[なまえ] が 、 あります=ある よ 。 | {でも But}... {あります there's} a {名前 name} in it.
 [xn5btwo mid missed=1] Yui wishes she could say that again.
-yui 92 sweat g=256
+yui 92 sweat g=256 down,hold hold=xn5bstrawhat,r,80
 momo 250 plain g=256
-+ xn5bstrawhat 172 176 84
 ゆい> あっ … 。 はい 、 もも さん の です ね 。 | {あっ Oh}... {はい Yes}, it's {もも Momo}'s, isn't it?
 * wait .6
 [xn5btwo wide] Momo has her hat on again. It's easier to talk from under it.
@@ -62,12 +60,11 @@ momo sad hat=sun
 % わたし の 右[みぎ] | My Right
 [xn5btwo mid] Yui holds out the letter.
 * noise birds
-yui 92 plain g=256
+yui 92 plain g=256 down,hold hold=xn5bletter,r,90
 momo 250 sad hat=sun g=256
-+ xn5bletter 172 176 84
 ゆい> だれ に です か 。 | {だれ Who}'s it for?
 もも> … 名前[なまえ] が 、 わかりません=わかる 。 | ...{わかりません I don't know} her {名前 name}.
-もも> わたし の うち の … 右[みぎ] の うち です 。 | The {うち house} on the {右 right}... from {わたし+の my} {うち#2 house}.
+もも> わたし の うち から 見[み]て=見る 、 右[みぎ] の うち です 。 | The {うち#2 house} on the {右 right}... {見て seen} {から from} {わたし+の my} {うち house}.
 * mark fromme
 * wait 1
 yui shock
@@ -93,8 +90,8 @@ kai 110 puzzled
 * wait .8
 [xn5bmomoroom mid] Yui goes and stands right where Momo was standing. She looks out. There's a yellow ball beside the house on the right.
 * noise home
-yui 130 puzzled back=1 g=250
-momo 34 plain hat=sun g=256
+yui 170 puzzled back=1 g=262
+momo 22 plain hat=sun g=262
 * wait 1.6
 ?> もも | … 右[みぎ] の うち は 、 だれ の うち です か 。 | ...{だれ+の#2 Whose} {うち house} is the one on the {右 right}? | ゆい
 - right | わたし の うち です ！ | It's {わたし+の my} {うち house}!

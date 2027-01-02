@@ -44,8 +44,8 @@ kuro 290 plain from=right by=walk in=1.6
 haiiro shock
 クロさん> こんばんは 。 | {こんばんは Good evening}.
 * wait .6
-はいいろ> … だれ です か 。 黒[くろ]い です 。 見[み]えません=見える 。 | ...{だれ Who}'s there? It's {黒い black}. I {見えません can't see} you.
-クロさん> はい 。 わたし は 、 黒[くろ]い です 。 | That's right. {わたし I} really am {黒い black}.
+はいいろ> … だれ です か 。 見[み]えません=見える 。 | ...{だれ Who}'s there? I {見えません can't see} you.
+クロさん> はい 。 わたし は 、 黒[くろ]い です から 。 | No, you can't. That's {から because} {わたし I}'m {黒い black}.
 * sound rimshot
 * wait .8
 * titles
@@ -74,7 +74,7 @@ yagi 276 happy
 クロさん> 黄色[きいろ] を 、 少[すこ]し 、 ください 。 | {少し A little} {黄色 yellow}, {ください please}.
 * wait .4
 haiiro proud
-はいいろ> わかりました=わかる ！ 黒[くろ] は 、 いや です ね ！ 黄色[きいろ] に なりたい=なる です ね ！ | {わかりました I get it}! You don't like {黒 black}! You {なりたい want to be} {黄色 yellow}!
+はいいろ> わかりました=わかる ！ 黒[くろ] は 、 いや です ね ！ 黄色[きいろ] に なります=なる ね ！ | {わかりました I get it}! You don't like {黒 black}! You're {なります going to be} {黄色 yellow}!
 * wait .8
 kuro shock
 クロさん> えっ ？ いいえ 。 | {えっ What}? {いいえ No}.
@@ -148,8 +148,8 @@ haiiro sad
 kuro plain
 ?> クロさん | … ただいま 。 | ...{ただいま I'm home}. | はいいろ
 - right | おかえり なさい 。 | {おかえり+なさい Welcome home}.
-- near | いってらっしゃい 。 | Have a good day! | 今[いま] 、 帰[かえ]りました=帰る よ ？ | I've only just {帰りました come back}, you know.
-- wrong | いらっしゃいませ ！ | {いらっしゃいませ Welcome} to our store! | ここ は 、 店[みせ] です か ？ 道[みち] です よ ？ | Is {ここ this} a {店 store}? It's a {道 street}.
+- near | いらっしゃいませ ！ | {いらっしゃいませ Welcome} to our store! | ここ は 、 店[みせ] です か ？ 道[みち] です よ ？ | Is {ここ this} a {店 store}? It's a {道 street}.
+- wrong | いってらっしゃい 。 | Have a good day! | 今[いま] 、 帰[かえ]りました=帰る よ ？ | I've only just {帰りました come back}, you know.
 &= good | おかえり なさい | Welcome Home | ただいま is "I'm home", and おかえりなさい is the answer. He hadn't heard it in a long time.
 ^ 「 ただいま 」 の 答[こた]え は 、 「 おかえり なさい 」 です 。
 [xn5bdarkalley mid] The crow doesn't move. One tear runs down his beak, and it's yellow in the lamplight.
@@ -182,7 +182,7 @@ kuro cry
 [xn5bdarkalley wide] The next night. The lamp is shining. A small frog and a small penguin stop under it on their way home.
 * noise evening
 + xn5bposton 206 158 96 back
-kero 60 happy
+kero 60 happy k=.7
 penny 120 happy
 kuro 290 happy
 ケロ> ただいま ！ | {ただいま I'm home}!
@@ -216,14 +216,14 @@ haiiro 40 plain
 * noise home
 haiiro 80 puzzled
 yagi 262 plain
-はいいろ> ヤギ さん 。 ここ は 、 何色[なにいろ] でした=です か 。 | {ヤギ Yagi}, {何色 what color} was {ここ here}?
+はいいろ> ヤギ さん 。 ここ は 、 何色[なにいろ] でした=です か 。 | {ヤギ Yagi}, {何色 what color} used to be {ここ here}?
 ヤギさん> … お茶[ちゃ] が 、 冷[つめ]たい です ね 。 | ...The {お茶 tea}'s {冷たい cold}, isn't it?
 &= next | 何[なに] も ありません=ある | There's Nothing in This Jar
 [xn5bsnow wide] Snow. An owl in round glasses holds up a jar that looks empty.
 hoshiro 170 happy hold,down hold=xn5bjarwhite,l,60
 ホシロ先生> 白[しろ] が 、 ほしい です 。 | I'd {ほしい like} some {白 white}.
-? クロ さん は 、 どうして 黄色[きいろ] が ほしかった=ほしい です か 。 | 道[みち] の 電気[でんき] に 使[つか]いたい=使う から 。 | 黄色[きいろ] に なりたい=なる から 。 | 窓[まど] を 塗[ぬ]りたい=塗る から 。
-= black | 黒は、いい色です: Kuro likes being black. The yellow was for the lamp on the corner. | Why did Kuro want yellow?
+? クロ さん は 、 黄色[きいろ] を 、 何[なに] に 使[つか]いました=使う か 。 | 道[みち] の 電気[でんき] に 使[つか]いました=使う 。 | 帽子[ぼうし] に 使[つか]いました=使う 。 | 窓[まど] に 使[つか]いました=使う 。
+= black | 黒は、いい色です: Kuro likes being black. The yellow was for the lamp on the corner. | What did Kuro use the yellow for?
 ^ 黒[くろ] は いい 色[いろ] です 。 黄色[きいろ] は 、 暗[くら]い 道[みち] の ため です 。
 ? 思[おも]い出[で] を 話[はな]しました=話す 。 思[おも]い出[で] は 、 どう なりました=なる か 。 | みんな が 持[も]って=持つ います=いる 。 | なくなりました=なくなる 。 | ヤギ さん が 一人[ひとり] で 持[も]って=持つ います=いる 。
 = three | 三人で、持っています: nothing was taken. Kuro still has it, and now Yagi and Gray do too. | He told his memory. What happened to it?
@@ -231,5 +231,5 @@ hoshiro 170 happy hold,down hold=xn5bjarwhite,l,60
 ? 「 灰色[はいいろ] は 、 何[なん] の 色[いろ] です か 」 。 猫[ねこ] は 、 何[なん] と 言[い]いました=言う か 。 | 「 わかりません=わかる 」 | 「 夜[よる] の 色[いろ] です 」 | 「 いや です 」
 = gray | Gray didn't know. It's a question they'll have to answer sooner or later. | Kuro asked what gray is the color of. What did the cat say?
 ^ 猫[ねこ] は 、 まだ 知[し]りません 。
-~ For い adjectives, the past is かった: 暗いです (it's dark), 暗かったです (it was dark). Colors like 黄色 use でした: 黄色でした.
+~ For い adjectives, the past is かった: 暗いです (it's dark), 暗かったです (it was dark). The names of colors take でした: 黄色でした, 灰色でした.
 ^ 「 暗[くら]い 」 は 今[いま] 、 「 暗[くら]かった 」 は 前[まえ] の こと です 。

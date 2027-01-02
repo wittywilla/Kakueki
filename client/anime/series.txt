@@ -61,7 +61,7 @@
 @ season 1 6 | 灰色[はいいろ] | Gray
 @ about At the end of an alley there's a shop that sells colors. You don't pay with money. You pay by telling a memory. One evening, a gray cat comes in and asks for red.
 
-## my-family-is-big | N5 | 大[おお]きい 家族[かぞく] | My Family Is Big
+## my-family-is-big | N5 | 大家族[だいかぞく] | My Family Is Big
 @ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
 @ theme my-family-is-big
 @ season 1 6 | 十人目[じゅうにんめ] | Number Ten

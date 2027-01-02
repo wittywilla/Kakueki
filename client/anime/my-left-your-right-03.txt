@@ -50,9 +50,9 @@ kai proud
 れん> 大丈夫[だいじょうぶ] です 。 簡単[かんたん] です ！ | {大丈夫 Don't worry}. It's {簡単 easy}!
 * titles
 % 右[みぎ] 、 右[みぎ] 、 右[みぎ] 、 右[みぎ] | Right, Right, Right, Right
-[xn5bcrossing wide] A corner with a tree. Ren points the way, very sure of himself. Kofi listens and nods.
+[xn5bcrossing wide] A corner with a tree. Ren has his back to us. He points the way, very sure of himself. Kofi listens and nods.
 * noise birds
-kai 70 proud down,out
+kai 70 proud down,out back=1
 kofi 190 happy
 + xn5btree 300 158 90
 れん> まっすぐ 行[い]って=行く 、 右[みぎ] に 曲[ま]がって=曲がる ください 。 | Go {まっすぐ straight}, then {曲がって turn} {右 right}.
@@ -69,14 +69,14 @@ kofi happy
 コフィさん> はい ！ ありがとう ！ | Got it! {ありがとう Thank you}!
 kofi offR by=walk in=2
 * wait .6
-[xn5bcrossing wide] The same corner with the same tree. Yui and Ren wait.
+[xn5bcrossing wide] The same corner with the same tree. Yui and Ren wait, looking the way Kofi went.
 * noise birds
-yui 130 plain
-kai 70 happy
+yui 220 plain face=1
+kai 160 happy face=1
 + xn5btree 300 158 90
 * sound clock-tick
 * wait 2
-kofi 210 happy from=right by=walk in=2.4
+kofi 70 happy from=left by=walk in=2.4
 コフィさん> こんにちは ！ | {こんにちは Hello}!
 * wait .8
 kofi shock
@@ -89,8 +89,9 @@ yui puzzled
 * sound sad-sting
 * wait .8
 % 窓[まど] から | From the Window
-[xn5bcrossing mid] Yui looks up at Kofi. She takes a deep breath.
+[xn5bcrossing mid] Yui looks up at Kofi. She takes a deep breath. Behind her there's a big tree.
 * noise birds
++ xn5btree 34 196 130 back
 yui 92 plain g=256
 kofi 240 sad
 ゆい> コフィ さん 。 うち の 前[まえ] に 、 何[なに] が 、 あります=ある か 。 | {コフィ Kofi}, {何 what}'s {前 in front} of your {うち house}?
@@ -108,10 +109,11 @@ yui happy
 kofi 120 puzzled
 + xn5btree 262 210 150
 コフィさん> … 木[き] さん 。 そこ に 、 いて=いる ください 。 | ...{木 Tree}. {ください Please} stay {そこ there}.
+ゆい> 木[き] は 、 「 あります=ある 」 です よ 。 | It's あります for a {木 tree}, you know. | off
 * wait 1
 [xn5bcrossing wide] The three of them stand under the big tree, with their backs to it, and look straight ahead.
 * noise wind
-+ xn5bbigtree 176 150 104 back
++ xn5bbigtree 130 150 104 back
 yui 84 plain
 kofi 176 plain
 kai 262 plain
@@ -134,7 +136,7 @@ kofi 296 happy hold=key,l,60
 * wait .8
 kofi sweat
 * wait .6
-?> コフィさん | 明日[あした] も 、 わかります=わかる か 。 わたし は 、 何[なに] を 見[み]ます=見る か 。 | Will {わかります I know} it {明日 tomorrow}? {何 What} should {わたし I} {見ます look} for? | ゆい
+?> コフィさん | 明日[あした] は 、 わかりません=わかる 。 何[なに] を 見[み]ましょう=見る か 。 | I {わかりません won't know} it {明日 tomorrow}. {何 What} should I {見ましょう look} for? | ゆい
 - right | 木[き] を 見[み]て=見る ください 。 うち は 、 木[き] の 前[まえ] です 。 | {見て+ください Look} for the {木 tree}. Your {うち house} is {前 in front} of the {木#2 tree}.
 - near | 木[き] を 見[み]て=見る ください 。 うち は 、 木[き] の 上[うえ] です 。 | {見て+ください Look} for the {木 tree}. Your {うち house} is on {上 top} of the {木#2 tree}. | 木[き] の 上[うえ] ！ … 鳥[とり] の うち です ね 。 | On {上 top} of the {木 tree}! ...That's a {鳥 bird}'s {うち house}.
 - wrong | 青[あお]い うち を 見[み]て=見る ください 。 | {見て+ください Look} for the {青い blue} {うち house}. | みんな 、 青[あお]い です よ ！ | They're {みんな all} {青い blue}!
@@ -202,10 +204,10 @@ kai 106 happy
 ゆい> 手紙[てがみ] は 、 だれ の です か 。 | So {だれ+の whose} {手紙 letter} is it?
 &= next | 後[うし]ろ に だれか います=いる | Somebody Behind You
 [xn5btwo wide] Yui and Ren walk along the street. Behind them a man is tiptoeing. Behind him, there's a girl in a big hat.
-kai 60 plain
-yui 116 plain
-daichi 210 sweat
-momo 286 plain hat=sun
+kai 60 plain face=-1
+yui 116 plain face=-1
+daichi 210 sweat face=-1
+momo 286 plain hat=sun face=-1
 ゆい> … れん くん 。 後[うし]ろ … 。 | ...{れん Ren}. {後ろ Behind} us...
 ? 右[みぎ] に 四回[よんかい] 曲[ま]がりました=曲がる 。 どこ に 着[つ]きました=着く か 。 | 同[おな]じ ところ | コフィ さん の うち | 駅[えき]
 = four | Right, right, right, right takes you once around the block, back to where you started. | They turned right four times. Where did they end up?

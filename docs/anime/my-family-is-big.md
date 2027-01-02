@@ -1,4 +1,4 @@
-# My Family Is Big (大きい家族)
+# My Family Is Big (大家族)
 
 N5, step 7. Season 1: Number Ten, six episodes. **This page gives away the ending.**
 

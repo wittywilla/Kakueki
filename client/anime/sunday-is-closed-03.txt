@@ -57,7 +57,7 @@ shibao plain
 maimai happy
 ?> マイマイ | 魚[さかな] は 、 何匹[なんびき] 、 釣[つ]りました=釣る か 。 | How many {魚 fish} have you caught? | しばお
 - right | 一匹[いっぴき] も 、 釣[つ]って=釣る いません=いる 。 | I haven't caught a single one.
-- near | 一匹[いっぴき] も 、 食[た]べて=食べる いません=いる 。 | I haven't eaten a single one. | 食[た]べません=食べる か ！ でも 、 何匹[なんびき] 、 釣[つ]りました=釣る か ？ | You don't eat them! {でも But} how many did you catch?
+- near | 一匹[いっぴき] も 、 食[た]べて=食べる いません=いる 。 | I haven't eaten a single one. | 食[た]べて=食べる いません=いる ね 。 でも 、 何匹[なんびき] 、 釣[つ]りました=釣る か ？ | You don't eat them! {でも But} how many did you catch?
 - wrong | 百[ひゃっ] 匹[ぴき] です 。 | A hundred. | 百[ひゃっ] 匹[ぴき] ！ どこ です か ！ | A hundred! {どこ Where} are they?!
 [n5river wide missed=1] Shibao looks at the empty grass on his left. He looks at the empty grass on his right.
 + bench 272 178 80 back
@@ -79,9 +79,10 @@ shibao love
 しばお> 大[おお]きい です ね 。 | It is {大きい big}, isn't it?
 * wait 1
 maimai puzzled
-マイマイ> … 釣[つ]りません=釣る か ？ | ...Aren't you going to catch it?
+マイマイ> … 釣[つ]りません=釣る ね 。 | ...You {釣りません aren't catching} it.
 % 針[はり] が ありません | There's No Hook
 [n5river wide] Shibao lifts the rod out of the water. Maimai looks at the end of the line.
++ bench 290 178 80 back
 * noise stream
 maimai 64 puzzled
 shibao 276 sweat out,down hold=xn5brod,l,60
@@ -127,11 +128,11 @@ maimai 64 happy
 - wrong | はい ！ 大[おお]きい 針[はり] を ください ！ | {はい Yes}! Give me a {大きい big} {針 hook}, {ください please}! | 大[おお]きい 針[はり] … 。 | A {大きい big} {針 hook}...
 &= good | 針[はり] は いりません=要る | No Hook, Thank You | ありません is "there isn't one". いりません is "I don't need one". Only one sound is different, and it made Shibao very happy.
 ^ 「 ありません 」 は 、 ない です 。 「 いりません 」 は 、 なくて いい です 。
-[n5river wide] Shibao's tail won't stop. He gives the rod to Maimai, and it stands up straight on the shell.
+[n5river wide] Shibao's tail won't stop. He gives the rod to Maimai, and it stands up straight on top of the shell.
 + bench 250 178 80 back
 shibao 250 love pose=sit
 maimai 96 proud
-+ xn5brod 44 92 46
++ xn5brod 72 102 92 turn=-34
 * react shibao happy
 しばお> 友達[ともだち] です ！ | You're a {友達 friend}!
 * sound splash
@@ -159,20 +160,22 @@ shibao laugh
 &= always
 % お皿[さら] | The Plate
 [n5river wide time=evening] The sun's going down over the river. Shibao has something for Maimai.
++ bench 296 178 80 back
 * noise crickets
 maimai 84 plain
-shibao 250 happy
-しばお> お皿[さら] が 、 ほしい です ね 。 | You wanted a {お皿 plate}, right?
+shibao 250 happy hold,down hold=xn5bplate,l,40
+しばお> マイマイ さん 、 これ 、 どうぞ 。 | {マイマイ Maimai}, {これ this} is for you.
 maimai shock
-マイマイ> はい ！ 大[おお]きい お皿[さら] ！ | {はい Yes}! A {大きい big} {お皿 plate}!
+マイマイ> あっ ！ 大[おお]きい お皿[さら] ！ | {あっ Oh}! A {大きい big} {お皿 plate}!
 [tone close] A big white plate. There's a blue fish painted in the middle of it.
 * noise none
 + xn5bplate 170 100 190
 * sound sparkle
 * wait 1.6
-しばお> この お皿[さら] は 、 魚屋[さかなや] で 、 使[つか]いません=使う 。 | I {使いません don't use} {この this} {お皿 plate} in the shop. | off
+しばお> この お皿[さら] は 、 店[みせ] で 、 使[つか]いません=使う 。 | I {使いません don't use} {この this} {お皿 plate} in the {店 shop}. | off
 しばお> 魚[さかな] が 、 もう います=いる から 。 | {います There's} {もう already} a {魚 fish} on it. | off
 [n5river wide time=evening] The plate is on top of Maimai's shell. It's wider than the shell is.
++ bench 296 178 80 back
 * noise crickets
 maimai 84 love
 shibao 250 happy
@@ -193,7 +196,7 @@ maimai smug
 * wait 1
 マイマイ> しばお さん 、 日曜日[にちようび] は 、 何[なに] を します=する か 。 | {しばお Shibao}, {何 what} do you do on {日曜日 Sundays}?
 shibao puzzled
-しばお> 日曜日[にちようび] ？ 魚[さかな] を 、 売[う]ります=売る 。 … どうして ？ | {日曜日 Sundays}? I {売ります sell} {魚 fish}. ...{どうして Why}?
+しばお> 日曜日[にちようび] ？ 魚[さかな] を 、 売[う]ります=売る 。 | {日曜日 Sundays}? I {売ります sell} {魚 fish}.
 * wait .8
 maimai sweat
 マイマイ> … いい 天気[てんき] です ね 。 | ...{いい Nice} {天気 weather}, isn't it?

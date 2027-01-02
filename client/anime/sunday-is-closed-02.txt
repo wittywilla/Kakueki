@@ -31,11 +31,11 @@ maimai 76 tired from=left by=slide in=2.6
 maimai happy
 マイマイ> ぴかぴか に して=する ください ！ | Make it {ぴかぴか shiny}, {ください please}!
 * wait 1.6
-[xn5batbarber close] The paper on the shutter. It says: Closed on Tuesdays.
+[xn5batbarber close] The paper on the shutter. It says: Closed on Mondays and Tuesdays.
 + xn5bsigntue 170 100 170
 * sound boing
 * wait 1.8
-マイマイ> 火曜日[かようび] は … 休[やす]み … 。 | {休み Closed}... on {火曜日 Tuesdays}... | off
+マイマイ> 月曜日[げつようび] と 、 火曜日[かようび] は … 休[やす]み … 。 | {休み Closed}... on {月曜日 Mondays} {と and} {火曜日 Tuesdays}... | off
 * titles
 % 帽子[ぼうし] の 人[ひと] | The Man in the Hat
 [xn5batbarber wide] A big man in an orange shirt and a woolly hat comes around the corner. He sees Maimai and pulls the hat down.
@@ -80,13 +80,13 @@ goro 250 sweat head,down hat=beanie
 * wait 2
 * sound clock-tick
 goro sad
-ごろう> … 笑[わら]いません=笑う か 。 | ...You {笑いません won't laugh}?
-マイマイ> 笑[わら]いません=笑う 。 | I {笑いません won't laugh}.
+ごろう> … 笑[わら]わないで=笑う ください ね 。 | ...{笑わないで+ください Please don't laugh}.
+マイマイ> 笑[わら]いません=笑う 。 | I {笑いません won't}.
 % ごろう さん の 髪[かみ] | Gorō's Hair
 [xn5batbarber mid] Gorō has taken it off. One long hair stands straight up from the top of his head, like a flower.
 * noise none
 maimai 92 plain
-goro 250 sad g=292
+goro 250 sad g=292 down,hold hold=xn5bwoolhat,r,70
 + xn5blonghair 250 96 100 id=hair
 * sound boing
 * wait 2
@@ -112,10 +112,11 @@ goro shock
 [xn5batbarber wide] Gorō sits on a red barber's chair in front of the shop. Maimai is next to him, with a pair of scissors balanced on their shell.
 * noise birds
 + xn5bchair 232 190 125 back
++ xn5blonghair 222 70 72
 goro 232 sweat pose=sit
 maimai 106 proud
 + xn5bscissors 92 92 90 id=cut
-ごろう> … はさみ は 、 どこ で 持[も]ちます=持つ か 。 | ...How are you going to {持ちます hold} the {はさみ scissors}?
+ごろう> … はさみ は 、 どう やって 、 持[も]ちます=持つ か 。 | ...{どう+やって How} are you going to {持ちます hold} the {はさみ scissors}?
 * wait 1
 マイマイ> ゆっくり 。 | {ゆっくり Slowly}.
 * wait .8
@@ -125,13 +126,13 @@ maimai 106 proud
 - wrong | 一分[いっぷん] です ！ 急行[きゅうこう] です から ！ | {一分 One minute}! I'm an {急行 express}! | 一分[いっぷん] ！ | {一分 One minute}!
 &= good | 五時間[ごじかん] | Five Hours | 五時 is five o'clock. 五時間 is five hours. 間 is what makes it a length of time.
 ^ 「 五時[ごじ] 」 は 、 時計[とけい] の 時間[じかん] です 。 「 五時間[ごじかん] 」 は 、 長[なが]さ です 。
-[xn5batbarber wide time=evening cut=fade] The sun's going down. Maimai has just reached Gorō's head. Gorō is fast asleep in the chair.
+[xn5batbarber wide time=evening cut=fade] The sun's going down. Maimai has climbed all the way up the chair, and has just reached Gorō's head. Gorō is fast asleep.
 * noise crickets
 + xn5bchair 232 190 125 back
 goro 232 sleepy pose=sit
 + xn5blonghair 222 70 72 id=hair
-maimai 128 proud
-+ xn5bscissors 190 52 80 turn=70
+maimai 176 proud k=.62 g=112
++ xn5bscissors 210 58 76 turn=80
 * wait 1.6
 * sound snap
 * hide hair
@@ -161,7 +162,7 @@ maimai 108 angry
 goro 232 sleepy pose=sit
 maimai 128 proud
 * sound snap
-マイマイ> 一分[いっぷん] と 、 五時間[ごじかん] でした=です 。 | That was {一分 one minute} {と and} {五時間 five hours}.
+マイマイ> 五時間[ごじかん] と 、 一分[いっぷん] でした=です 。 | That was {五時間 five hours} {と and} {一分 one minute}.
 * clock none
 &= always
 % いい 髪[かみ] | Good Hair
@@ -178,11 +179,11 @@ maimai love
 * wait .8
 goro laugh
 * react goro laugh
-[xn5batbarber wide time=evening] Gorō rubs Maimai's shell with a soft cloth. It shines. The red chair is between them.
+[xn5batbarber wide time=evening] Gorō rubs Maimai's shell with a soft cloth. It shines. The red chair is beside him.
 * noise crickets
-+ xn5bchair 180 190 125 id=seat
++ xn5bchair 276 190 125 id=seat
 maimai 84 love
-goro 252 happy
+goro 166 happy hold,down hold=xn5bcloth,l,70
 + spark 52 82 60
 + spark 24 112 40
 * sound cloth
@@ -215,12 +216,13 @@ maimai 90 smug
 マイマイ> 中[なか] は 、 広[ひろ]い です よ 。 | It's {広い roomy} {中 inside}.
 &= next | 水曜日[すいようび] の 魚屋[さかなや] | Wednesday: The Fish Shop
 [n5river wide] A dog in a red hoodie sits by the river with a fishing rod. He looks worried.
++ bench 250 178 80 back
 maimai 84 puzzled
-shibao 250 sweat hold=xn5brod,l,80
+shibao 250 sweat pose=sit hold=xn5brod,l,80
 マイマイ> 魚屋[さかなや] さん 。 魚[さかな] が いません=いる よ 。 | Mr. Fishmonger, there aren't any {魚 fish}.
 ? とこや は 、 何時[なんじ] から 何時[なんじ] まで です か 。 | 九時[くじ] から 六時[ろくじ] まで | 五時[ごじ] から 九時[くじ] まで | 六時[ろくじ] から 九時[くじ] まで
 = | 九時から、六時まで: from nine until six. から comes after the start, and まで after the end. | When is the barbershop open?
-^ ごろう さん は 「 九時[くじ] から 、 六時[ろくじ] まで 」 と 言[い]いました 。 火曜日[かようび] は 、 休[やす]み です 。
+^ ごろう さん は 「 九時[くじ] から 、 六時[ろくじ] まで 」 と 言[い]いました 。 月曜日[げつようび] と 火曜日[かようび] は 、 休[やす]み です 。
 ? ごろう さん は 、 どうして 帽子[ぼうし] を 取[と]りませんでした=取る か 。 | 長[なが]い 髪[かみ] が 、 一本[いっぽん] あります=ある から 。 | とても 寒[さむ]い から 。 | 新[あたら]しい 帽子[ぼうし] だ から 。
 = nobody | There was one very long hair under it. He cuts everybody's hair, and nobody cuts his. | Why didn't Gorō take off his hat?
 ^ 長[なが]い 髪[かみ] が 、 一本[いっぽん] ありました 。 ごろう さん は 、 自分[じぶん] で 切[き]る こと が できません 。

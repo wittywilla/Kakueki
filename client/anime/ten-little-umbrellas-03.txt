@@ -19,7 +19,8 @@
 @ word 黒田[くろだ] | Kuroda, a family name
 @ word 白田[しろた] | Shirota, a family name
 @ word 長[なが]さ | length
-@ word 反対[はんたい] | the wrong way round; opposite
+@ word 間違[まちが]えた | got (them) mixed up
+@ word 開[ひら]いて | open (an umbrella)
 @ word 描[か]いた | drew, painted
 @ word 孫[まご] | (my) grandchild
 % 同[おな]じ 傘[かさ] | The Same Umbrella
@@ -42,9 +43,9 @@ nozomi 240 sweat up,up hold=xn5bshutblack,l,90;xn5bshutblack,r,90 hat=rail
 * camera home in=0
 黒田> 同[おな]じ です ね 。 | They're {同じ the same}.
 のぞみ> 同[おな]じ です ね … 。 | They are, aren't they...
-boss angry out,down
-黒田> これ は 、 わたし の です 。 | {これ This} one's {わたし+の mine}.
-?> 黒田 | そう です ね ？ | Isn't it? | のぞみ
+boss angry down,out
+黒田> それ は 、 わたし の です 。 | {それ That} one's {わたし+の mine}.
+?> 黒田 | そう でしょう ？ | Isn't it? | のぞみ
 - right | すみません 。 わかりません=わかる 。 | {すみません I'm sorry}. {わかりません I don't know}.
 - near | すみません 。 忘[わす]れました=忘れる 。 | {すみません I'm sorry}. I {忘れました forgot}. | 何[なに] を 忘[わす]れました=忘れる か 。 | {何 What} did you forget?
 - wrong | はい 、 そう です 。 | {はい Yes}, it is. | よし 。 | Good.
@@ -88,7 +89,7 @@ nozomi shock
 [xn5bcorner mid] Kuroda and Shirota both pull their umbrellas close.
 boss 92 shock up,down hold=xn5bshutblack,l,90
 isamu 248 shock down,up hat=flat hold=xn5bshutblack,r,90
-のぞみ> 傘[かさ] を 、 開[あ]けて=開ける ください ！ | {開けて+ください Please open} your {傘 umbrellas}! | off
+のぞみ> 傘[かさ] を 、 開[ひら]いて=開く ください ！ | {開いて+ください Please open} your {傘 umbrellas}! | off
 黒田> だめ です 。 | {だめ No}.
 白田> だめ です 。 | {だめ No}.
 * wait 1.2
@@ -139,11 +140,10 @@ isamu love
 &= oops | わたし の です ！ | It's Mine! | わたしの傘じゃありません means "it's not my umbrella". Kuroda was only shy, and it didn't last long.
 ^ 黒田[くろだ] さん は 、 少[すこ]し 恥[は]ずかしかった です 。 でも 、 大切[たいせつ] な 傘[かさ] です 。
 [xn5bcorner wide] Shirota has opened his own umbrella and is showing it to everybody, very proud. Kuroda watches from the side.
-+ xn5bstand6 250 174 84 back
++ xn5bstand6 262 174 80 back
 boss 60 sad
-isamu 136 proud hat=flat
-+ xn5binsidecat 206 92 50
-nozomi 282 love hat=rail
+isamu 130 proud hat=flat down,out hold=xn5bheldcat,r,90
+nozomi 300 love hat=rail k=.94
 白田> わたし の は 、 猫[ねこ] です 。 孫[まご] の 絵[え] です ！ | {わたし+の Mine} has a {猫 cat}. My {孫 grandchild} painted it!
 のぞみ> かわいい ！ | So {かわいい cute}!
 * wait 1
@@ -157,18 +157,25 @@ boss angry
 nozomi laugh
 &= always
 % また 、 同[おな]じ | The Same Again
-[xn5bfront wide] Outside the station. Kuroda and Shirota stand side by side with their black umbrellas closed. They bow to Nozomi.
+[xn5bfront wide] Outside the station. The rain has stopped. Kuroda and Shirota have leaned their black umbrellas against the wall, side by side. They bow to Nozomi.
 * noise birds
-boss 84 happy hold=xn5bshutblack,l,90
-isamu 156 happy hat=flat hold=xn5bshutblack,r,90
++ xn5bshutblack 112 128 90 back id=one
++ xn5bshutblack 126 128 90 back id=two
+boss 66 happy
+isamu 176 happy hat=flat
 nozomi 282 happy hat=rail
 黒田> いい 猫[ねこ] です ね 。 | That's a {いい good} {猫 cat}.
 白田> いい 太陽[たいよう] です ね 。 | That's a {いい good} {太陽 sun}.
 * wait .6
+* hide one
+* hide two
+boss 84 happy hold=xn5bshutblack,l,90
+isamu 156 happy hat=flat hold=xn5bshutblack,r,90
+* wait .5
 isamu offR by=walk in=2.4 wait=no
 boss offL by=walk in=2
 * wait .6
-のぞみ> さようなら ！ | {さようなら Goodbye}!
+のぞみ> ありがとう ございました ！ | {ありがとう+ございました Thank you}!
 [xn5bcorner wide] Back in the lost and found. Nozomi changes the number on the board. Mike is thinking.
 * noise platform
 + xn5bstand6 176 174 96 back
@@ -184,9 +191,8 @@ nozomi shock
 のぞみ> … あっ 。 | ...{あっ Oh}.
 [room wide cut=wipe time=evening] That evening, in Kuroda's home. He opens his black umbrella for his small daughter, and there's a white cat inside. Kuroda is frozen.
 * noise none
-boss 274 shock
+boss 250 shock hold,down hold=xn5bheldcat,l,90
 hina 84 puzzled k=.9
-+ xn5binsidecat 178 84 58
 * wait 1.6
 * mark swap
 黒田> … 猫[ねこ] です ね 。 | ...It's a {猫 cat}.
@@ -200,7 +206,7 @@ boss laugh
 nozomi 92 laugh hat=rail
 mike 246 happy
 のぞみ> 明日[あした] は 、 黒[くろ]い 傘[かさ] です 。 | {明日 Tomorrow}, the {黒い black} {傘 umbrella}.
-ミケ> … どちら の ？ | ...{どちら Which one}?
+ミケ> … どちら です か 。 | ...{どちら Which one}?
 &= next | 一本[いっぽん] 、 多[おお]い です | One Too Many
 [xn5bcorner wide] A child holds out a white umbrella with red thread on the handle. Nozomi doesn't know it.
 + xn5bstand6 186 174 92 back
@@ -213,8 +219,8 @@ nozomi 292 puzzled hat=rail
 ? 太陽[たいよう] の 絵[え] は 、 だれ の 絵[え] です か 。 | 黒田[くろだ] さん の 娘[むすめ] さん の 絵[え] | 白田[しろた] さん の 孫[まご] の 絵[え] | のぞみ さん の 絵[え]
 = | Kuroda's daughter is four, and painted a sun for rainy days. | Who painted the sun?
 ^ 黒田[くろだ] さん の 娘[むすめ] さん は 四[よん] 歳[さい] です 。 雨[あめ] の 日[ひ] の ため の 太陽[たいよう] です 。
-? 黒田[くろだ] さん の うち に 、 どうして 猫[ねこ] の 絵[え] が あります=ある か 。 | 二人[ふたり] の 傘[かさ] が 、 反対[はんたい] だ から 。 | 娘[むすめ] さん が 、 猫[ねこ] も 描[か]いた=描く から 。 | ミケ が 来[き]た=来る から 。
+? 黒田[くろだ] さん の うち に 、 どうして 猫[ねこ] の 絵[え] が あります=ある か 。 | 二人[ふたり] が 、 傘[かさ] を 間違[まちが]えた=間違える から 。 | 娘[むすめ] さん が 、 猫[ねこ] も 描[か]いた=描く から 。 | ミケ が 来[き]た=来る から 。
 = swap | The cat is Shirota's. Each of them went home with the other one's umbrella. | Why is there a picture of a cat in Kuroda's home?
-^ 猫[ねこ] は 、 白田[しろた] さん の 傘[かさ] です 。 また 、 同[おな]じ 傘[かさ] を 間違[まちが]えました 。
+^ 猫[ねこ] の 傘[かさ] は 、 白田[しろた] さん の です 。 二人[ふたり] は 、 また 傘[かさ] を 間違[まちが]えました 。
 ~ も means "too". わたしの傘も、黒いです is "my umbrella is black, too". It takes the place of は.
 ^ 「 わたし の 傘[かさ] は 、 黒[くろ]い です 。 」 「 わたし の 傘[かさ] も 、 黒[くろ]い です 。 」 同[おな]じ とき は 、 「 も 」 です 。

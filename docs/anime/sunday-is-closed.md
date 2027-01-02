@@ -22,11 +22,11 @@ Maimai is a snail and an express (急行), in their own opinion. They leave home
 
 **Language:** the days of the week, 何曜日, 今日・昨日・明日, 何時, から・まで, 開いています・閉まっています, ました, ませんか, ましょう.
 
-**Real life:** museums in Japan usually close on Mondays. Many barbers around Tokyo close on Tuesdays, and fish shops on Wednesdays, when the markets do. Many clinics close on Thursday afternoons. Post office counters close on weekends. Bathhouses choose a weekday of their own.
+**Real life:** museums in Japan usually close on Mondays. Barbers around Tokyo usually close on Mondays, and many on some Tuesdays as well (hair salons are the ones that close every Tuesday), and fish shops on Wednesdays, when the markets do. Many clinics close on Thursday afternoons. Post office counters close on weekends. Bathhouses choose a weekday of their own.
 
 **Running jokes:** 急行です！ · Maimai left when it was open. · Something too big goes into the shell with a pop, and a voice from inside says it's roomy. · Maimai can't do anything quickly, and it's always the slow thing that was needed.
 
-**Facts:** Maimai is "they". Fumi, Dr. Priya and Nur are "she". Gorō, Shibao and Mateo are "he". · In the shell, in order: a drawing of Maimai, a red barber's chair, a plate with a fish on it, a clock, a yellow bucket. On Saturday Maimai gives something away instead: Nur's letter. · Fumi and Maimai see the picture together on a Tuesday, between episodes. · Everybody is told "Sunday?" by Maimai and nobody asks why.
+**Facts:** Maimai is "they". Fumi, Dr. Priya and Nur are "she". Gorō, Shibao and Mateo are "he". · In the shell, in order: a drawing of Maimai, a red barber's chair, a plate with a fish on it, a clock, a yellow bucket. On Saturday Maimai gives something away instead: Nur's letter. · Fumi and Maimai see the picture together on a Tuesday, between episodes. · Maimai asks everybody about Sunday, and nobody asks why.
 
 **Episodes**
 1. **Monday: The Museum:** a guard who has never looked at the picture.

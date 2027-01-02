@@ -44,11 +44,11 @@ nozomi puzzled
 * wait .6
 [xn5bcornerwet wide] The whole town is in the lost and found at once. Everybody's wet, and everybody's talking.
 * noise crowd
-mimi 24 shock from=left by=run in=.6 k=.72
-penda 82 sweat from=left by=run in=.8 k=.72
-mei 140 sweat from=left by=run in=.7 k=.72
-haru 194 happy from=left by=run in=.9 k=.72
-ken 246 puzzled from=left by=run in=1 k=.72
+mimi 20 shock from=left by=run in=.6 k=.72 face=1
+penda 74 sweat from=left by=run in=.8 k=.66 g=178
+mei 122 sweat from=left by=run in=.7 k=.72 face=1
+haru 170 happy from=left by=run in=.9 k=.68 g=178
+ken 222 puzzled from=left by=run in=1 k=.74 face=1
 nozomi 306 shock hat=rail k=.72
 ミミ> わたし の 傘[かさ] ！ | {わたし+の My} {傘 umbrella}!
 ペンダ> わたし の 傘[かさ] ！ | {わたし+の My} {傘 umbrella}!
@@ -80,7 +80,7 @@ nozomi 250 happy hat=rail
 * mark pink
 mimi offL by=hop in=1
 * wait .4
-のぞみ> 次[つぎ] の 人[ひと] ！ | {次 Next}!
+のぞみ> 次[つぎ] の 方[かた] 、 どうぞ ！ | {次 Next}, {どうぞ please}!
 [xn5bcornerwet wide] Penda the penguin looks very serious. The umbrella in their wing has blue stripes.
 * noise rain
 penda 92 proud down,hold hold=xn5bshutstripe,r,90
@@ -112,10 +112,11 @@ nozomi 296 puzzled hat=rail
 mei laugh
 * wait .8
 % 最後[さいご] の 人[ひと] | The Last One
-[xn5bcornerwet mid] Only Ken is left. Ken looks at the ceiling, thinking hard.
+[xn5bcornerwet wide] Only Ken is left. There are three umbrellas in the stand: purple, red, and white with a red thread. Ken looks at the ceiling, thinking hard.
 * noise rain
-ken 92 puzzled
-nozomi 250 plain hat=rail
++ xn5bstand3 180 174 96 back
+ken 66 puzzled
+nozomi 292 plain out,down hat=rail
 のぞみ> 何色[なにいろ] です か 。 | {何色 What color} is it?
 * wait 1
 ケン> … わかりません=わかる 。 | ...{わかりません I don't know}.
@@ -139,11 +140,11 @@ ken offL by=run in=1
 * sound pop
 * wait .8
 nozomi shock
-のぞみ> … ケン さん ！ 電話[でんわ] ！ | ...{ケン Ken}! Your {電話 phone}!
+のぞみ> … ケン さん ！ 忘[わす]れ物[もの] ！ | ...{ケン Ken}! You {忘れ物 forgot something}!
 * wait .8
 &= oops | 手[て] は 、 二[ふた]つ | Only Two Hands | 紫の傘 is a purple umbrella. Put what it's like first, then の, then the thing. 全部 means every one of them.
 ^ 「 紫[むらさき] 」 、 「 の 」 、 「 傘[かさ] 」 です 。
-[xn5bcornerwet wide] Ken is leaving with an umbrella in each hand. Neither of them is purple.
+[xn5bcornerwet wide] Ken's in a hurry, and doesn't wait to hear the rest. He's leaving with an umbrella in each hand. Neither of them is purple.
 * noise rain
 ken 110 happy hold,hold hold=xn5bshutred,l,90;xn5bshutthread,r,90
 nozomi 276 shock hat=rail
@@ -213,7 +214,7 @@ nozomi 290 puzzled hat=rail
 ? ミミ の 傘[かさ] は 、 何色[なにいろ] です か 。 | ピンク | 緑[みどり] | 紫[むらさき]
 = pink | ピンクです！これです！ Mimi's is the pink one. | What color is Mimi's umbrella?
 ^ ミミ は 、 ピンク の 傘[かさ] を 持[も]って 帰[かえ]りました 。
-? ハル の 傘[かさ] は 、 どこ に ありました=ある か 。 | ハル の 手[て] | ミケ の 前[まえ] | 駅[えき] の 外[そと]
+? ハル の 傘[かさ] は 、 どこ に ありました=ある か 。 | ハル の 手[て] の 中[なか] | ミケ の 前[まえ] | 駅[えき] の 外[そと]
 = clear | It's a clear umbrella, so Haru never noticed it. It was in Haru's own hand. | Where was Haru's umbrella?
 ^ ハル は 、 もう 持[も]って いました 。 でも 、 見[み]えません でした 。
 ? のぞみ さん は 、 どうして 「 ニャー 」 と 言[い]いました=言う か 。 | 白[しろ]い 傘[かさ] を 出[だ]した=出す から 。 | 猫[ねこ] が 好[す]き だ から 。 | 傘[かさ] を 忘[わす]れた=忘れる から 。

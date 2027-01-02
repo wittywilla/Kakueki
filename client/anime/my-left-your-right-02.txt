@@ -115,7 +115,7 @@ yui happy
 ゆい> こんにちは 。 どうして 、 ドア を 、 塗[ぬ]ります=塗る か 。 | {こんにちは Hello}. {どうして Why} do you {塗ります paint} your {ドア door}?
 * wait 1
 satsuki plain
-さつき> … わたし が 、 ドア を 塗[ぬ]ります=塗る 。 | ...{わたし I} {塗ります paint} my {ドア door}.
+さつき> … ドア を 、 塗[ぬ]ります=塗る 。 | ...I {塗ります paint} my {ドア door}.
 さつき> 人[ひと] が 、 来[き]ます=来る 。 「 何色[なにいろ] です か 」 と 聞[き]きます=聞く 。 | Somebody {来ます comes}. They {聞きます ask}, "{何色 What color} is that?"
 satsuki happy
 さつき> それ から 、 少[すこ]し 、 話[はな]します=話す 。 | And then we {話します talk} {少し a little}.
@@ -178,7 +178,7 @@ satsuki 290 happy
 さつき> 赤[あか] に しました=する 。 わたし は 、 赤[あか] が 、 いちばん 好[す]き です 。 | {わたし I}'ve gone with {赤 red}. It's my {いちばん favorite}.
 * wait .6
 yui plain
-ゆい> さつき さん 。 手[て] も 、 いい です か 。 | {さつき Satsuki}, can we use our {手 hands}, {も too}?
+ゆい> さつき さん 。 手[て] で 塗[ぬ]って=塗る も 、 いい です か 。 | {さつき Satsuki}, is it {いい OK} if we {塗って paint} with our {手 hands}?
 * wait 1
 [xn5bdoorhands wide] Three handprints on the red door: a yellow one, a blue one and a green one.
 * noise birds
@@ -217,7 +217,7 @@ momo offL by=run in=2
 * wait .6
 [xn5bdoorhands close time=evening] The red door. There were three handprints. Now there's a fourth one, a small pink one.
 * noise crickets
-+ xn5bpinkprint 269 164 34
++ xn5bpinkprint 250 150 60
 * mark pink
 * sound sparkle
 * wait 2

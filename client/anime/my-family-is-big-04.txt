@@ -54,8 +54,8 @@ mitsu 130 by=walk in=1.4
 * wait 1.2
 [xn5bquietroom wide] Inside. A big room with one low table. Nobody's talking. There's only a clock.
 * noise none
-mitsu 60 plain k=.86
-+ xn5blongtable 176 176 44
+mitsu 60 plain k=.86 feet=slippers
++ xn5blongtable 190 172 62
 * sound clock-tick
 * wait 1
 * sound clock-tick
@@ -67,8 +67,8 @@ mitsu 60 plain k=.86
 % どうして ？ | Why Are You Here?
 [xn5bquietroom wide] Pon comes around the corner, bareheaded. There are no long ears. There are two small round ones.
 * noise none
-mitsu 60 plain k=.86
-pon 230 happy k=.86
+mitsu 60 plain k=.86 feet=slippers
+pon 230 happy k=.86 feet=slippers
 * wait .8
 pon shock
 * sound record-scratch
@@ -86,30 +86,30 @@ mitsu 92 plain
 pon 250 sad
 ?> ポン | … どうして 、 来[き]ました=来る か 。 | ...{どうして Why} did you {来ました come}? | みつ
 - right | 話[はな]したい=話す です から 。 | {から Because} I want to talk.
-- near | 話[はな]しました=話す から 。 | {から Because} we {話しました talked}. | … はい 、 話[はな]しました=話す 。 帽子[ぼうし] の 話[はなし] です ね 。 | ...{はい Yes}, we did. About my {帽子 hat}.
+- near | 話[はな]しました=話す から 。 | {から Because} we {話しました talked}. | … 話[はな]しました=話す か ？ 今[いま] 、 来[き]ました=来る よ 。 | ...We {話しました talked}? You only just {来ました got here}.
 - wrong | おにぎり を 、 ください 。 | My {おにぎり rice ball}, {ください please}. | ごめん なさい ！ もう 、 食[た]べました=食べる ！ | {ごめん+なさい I'm sorry}! I {食べました ate} it {もう already}!
 [xn5bquietroom wide missed=1] Pon looks for something to give back. All he can find is a leaf.
-pon 230 sad k=.86
-mitsu 60 sweat k=.86
+pon 230 sad k=.86 feet=slippers
+mitsu 60 sweat k=.86 feet=slippers
 + xn5bleaf 176 176 56
 ポン> … 葉[は]っぱ は 、 あります=ある 。 | ...I've got a {葉っぱ leaf}.
 * wait .8
 [xn5bquietroom wide] Mitsu sits down at the table. After a moment, Pon sits down, too.
 * noise none
-mitsu 90 plain pose=seiza
-pon 236 plain pose=seiza
-+ xn5blongtable 166 172 46
+mitsu 90 plain pose=seiza feet=slippers
+pon 236 plain pose=seiza feet=slippers
++ xn5blongtable 166 172 76
 みつ> お父[とう]さん と 、 お母[かあ]さん は ？ | Where are your {お母さん mom} {と and} {お父さん dad}?
 ポン> お母[かあ]さん は 、 遠[とお]い 町[まち] に います=いる 。 日曜日[にちようび] に 、 電話[でんわ] を します=する 。 | My {お母さん mom}'s in a {町 town} {遠い far away}. She calls on {日曜日 Sundays}.
-ポン> お父[とう]さん は 、 駅[えき] で 働[はたら]きます=働く 。 夜[よる] の 仕事[しごと] です 。 | My {お父さん dad} works at the {駅 station}. He works nights.
+ポン> お父[とう]さん は 、 駅[えき] で 、 働[はたら]いて=働く います=いる 。 夜[よる] の 仕事[しごと] です 。 | My {お父さん dad} {働いて+います works} at the {駅 station}. He works nights.
 * mark night
 * wait .8
 % 朝[あさ] の 音[おと] | The Sound of Morning
-[xn5bquietroom wide] A door stands open. In the next room, somebody big and round is fast asleep on a futon, still in his jacket.
+[xn5bquietbed wide] A door stands open. In the next room, somebody big and round is fast asleep under a quilt, with the collar of his jacket sticking out.
 * noise none
-ponpapa 220 sleepy pose=lie k=.8
-mitsu 40 plain k=.86
-+ xn5bfuton 222 182 104 back
+ponpapa 262 sleepy pose=lie k=.8
+mitsu 50 plain k=.86 feet=slippers
++ xn5bquilt 236 176 100
 * wait 1.2
 ポン> 朝[あさ] は 、 寝[ね]ます=寝る 。 だから 、 静[しず]か に します=する 。 | He sleeps in the mornings. {だから So} I keep {静か quiet}. | off
 * wait 1.2
@@ -126,9 +126,9 @@ mitsu shock
 * wait 1.4
 [xn5bquietroom wide] Pon points at the wall. Through it, very faintly, come nine rabbits, all talking at once.
 * noise crowd
-mitsu 90 puzzled pose=seiza
-pon 236 happy down,out pose=seiza
-+ xn5blongtable 166 172 46
+mitsu 90 puzzled pose=seiza feet=slippers
+pon 236 happy down,out pose=seiza feet=slippers
++ xn5blongtable 166 172 76
 * wait 1.6
 ポン> 朝[あさ] 、 聞[き]こえます=聞こえる 。 「 まだ です か ！ 」 「 いただきます ！ 」 | I {聞こえます can hear} it {朝 in the morning}. "Aren't you done {まだ yet}?" "{いただきます Let's eat}!"
 * wait .8
@@ -175,8 +175,8 @@ pon 236 happy up,down k=.86
 * wait 1
 [xn5bdining wide time=evening] At home. Grandma is folding towels, one for everybody. Mitsu counts them without meaning to.
 * noise home
-baba 256 happy pose=seiza
-mitsu 50 plain
+baba 256 happy pose=seiza feet=slippers
+mitsu 50 plain feet=slippers
 + xn5btowels 156 176 110
 みつ> … 八[やっ]つ 、 九[ここの]つ … 。 | ...{八つ eight}, {九つ nine}... | think
 * wait .8
@@ -187,8 +187,8 @@ baba plain
 * wait 1.4
 [xn5bhall wide] The next morning, right at seven. The dot on the toilet door is green. Mitsu and Jiro look at it.
 * noise home
-mitsu 120 puzzled k=.86
-jiro 60 plain k=.86
+mitsu 120 puzzled k=.86 feet=slippers
+jiro 60 plain k=.86 feet=slippers
 * wait 1.2
 じろう> … だれ も 、 いません=いる 。 | ...There's {だれ+も nobody} in there.
 * wait .8
@@ -197,22 +197,22 @@ mitsu sad
 * mark gone
 * wait 1.6
 &= before | 写真[しゃしん] | The Photo
-[xn5bhall mid] Little Goma and Mitsu in the hall.
+[xn5bhall mid] Mitsu and Jiro in the hall.
 * noise home
 mitsu 92 shock
 jiro 250 sweat
 じろう> この 子[こ] は … よつば の 友達[ともだち] です 。 | {この This} is... {よつば Yotsuba}'s {友達 friend}.
 みつ> ちがいます=違う 。 となり の うち の 、 ポン くん です ！ | {ちがいます No}, he isn't. He's {ポン Pon}, from {となり next door}!
 &= next | 一人[ひとり] 、 いません=いる | One Missing
-[xn5bdining wide] The long table. Ten rice balls, nine rabbits, and a place where nobody's sitting.
-mitsu 60 sad pose=seiza
-baba 270 sad pose=seiza
+[xn5bdining wide] The long table, and one rice ball left on the plate. Mitsu and Grandma look at it.
+mitsu 60 sad pose=seiza feet=slippers
+baba 270 sad pose=seiza feet=slippers
 + xn5blongtable 170 168 100
 + xn5bnigiri1 170 154 110
 みつ> 今日[きょう] は 、 静[しず]か です … 。 | It's {静か quiet} {今日 today}...
-? ポン くん の お父[とう]さん は 、 いつ 働[はたら]きます=働く か 。 | 夜[よる] | 朝[あさ] | 午後[ごご]
+? ポン くん の お父[とう]さん は 、 いつ 働[はたら]いて=働く います=いる か 。 | 夜[よる] | 朝[あさ] | 午後[ごご]
 = night | 夜の仕事です: he works nights at the station, so he sleeps in the mornings. | When does Pon's dad work?
-^ 夜[よる] 、 駅[えき] で 働[はたら]きます 。 だから 、 朝[あさ] は 寝[ね]ます 。
+^ 夜[よる] 、 駅[えき] で 働[はたら]いて います 。 だから 、 朝[あさ] は 寝[ね]ます 。
 ? ポン くん は 、 どうして みつ の うち へ 来[き]ました=来る か 。 | みんな の 声[こえ] が 好[す]き だ=です から 。 | トイレ が ない=ある から 。 | 帽子[ぼうし] が ほしい から 。
 = noisy | うるさいです。いいですね: to somebody who eats alone, a noisy house sounds like the best place there is. | Why did Pon come to Mitsu's house?
 ^ 一人[ひとり] の 朝[あさ] は 、 静[しず]か です 。 みつ の うち は 、 にぎやか です 。

@@ -60,7 +60,7 @@ priya sweat
 * noise birds
 maimai 92 sad
 priya 250 love
-プリヤ先生> 先生[せんせい] です 。 足[あし] を 、 見[み]せて=見せる ください ！ | I'm a {先生 doctor}. {見せて+ください Please show me} your {足 foot}!
+プリヤ先生> 医者[いしゃ] です 。 足[あし] を 、 見[み]せて=見せる ください ！ | I'm a {医者 doctor}. {見せて+ください Please show me} your {足 foot}!
 マイマイ> でも 、 先生[せんせい] は 、 休[やす]み です 。 | {でも But} you're off today.
 priya proud
 プリヤ先生> 大丈夫[だいじょうぶ] です ！ | That's {大丈夫 all right}!
@@ -86,7 +86,7 @@ maimai proud
 プリヤ先生> 今日[きょう] は 、 よく 、 休[やす]んで=休む ください 。 | Please get plenty of {休んで+ください rest} {今日 today}.
 * wait .8
 maimai puzzled
-マイマイ> … 休[やす]む=休む は 、 どう します=する か 。 | ...{どう How} do you do that? Rest?
+マイマイ> … どう やって 、 休[やす]みます=休む か 。 | ...{どう+やって How} do you {休みます rest}?
 * wait 1
 priya puzzled
 プリヤ先生> … 。 | ...
@@ -122,9 +122,9 @@ priya plain
 * mark asked
 ?> マイマイ | 先生[せんせい] は 、 どこ が 、 痛[いた]い です か 。 | {どこ Where} does it {痛い hurt}, {先生 Doctor}? | プリヤ先生
 - right | 痛[いた]くない=痛い です 。 でも 、 とても 、 眠[ねむ]い です 。 | It doesn't hurt. {でも But} I'm {とても very} sleepy.
-- near | 痛[いた]くない=痛い です 。 でも 、 とても 、 長[なが]い です 。 | It doesn't hurt. {でも But} it's {とても very} {長い long}. | 長[なが]い ？ 何[なに] が 、 長[なが]い です か ？ | {長い Long}? {何 What}'s {長い#2 long}?
+- near | 痛[いた]くない=痛い です 。 でも 、 とても 、 寒[さむ]い です 。 | It doesn't hurt. {でも But} I'm {とても very} {寒い cold}. | 寒[さむ]い ？ 今日[きょう] は 、 暑[あつ]い です よ 。 | {寒い Cold}? It's {暑い hot} {今日 today}.
 - wrong | 大丈夫[だいじょうぶ] です ！ 次[つぎ] の 人[ひと] 、 どうぞ ！ | I'm {大丈夫 fine}! {次 Next}, {どうぞ please}! | 次[つぎ] … は 、 先生[せんせい] です 。 | {次 Next}... is you, {先生 Doctor}.
-&= good | 眠[ねむ]い です | I'm Sleepy | 眠い is "sleepy", and 長い is "long". It took Dr. Priya a whole year to say the first one.
+&= good | 眠[ねむ]い です | I'm Sleepy | 眠い is "sleepy", and 寒い is "cold". It took Dr. Priya a long time to say the first one.
 ^ 「 眠[ねむ]い 」 は 、 寝[ね]たい です 。 先生[せんせい] は 、 はじめて 言[い]いました 。
 [park wide] Dr. Priya sits down on a bench for the first time today. Maimai is right beside her.
 + bench 236 176 90 back
@@ -145,7 +145,7 @@ maimai love
 + bench 252 176 90 back
 maimai 76 plain
 + xn5bbandage 96 182 62
-priya 196 happy face=1
+priya 206 happy face=-1
 プリヤ先生> こんにちは ！ どこ が … | {こんにちは Hello}! {どこ Where} does...
 * wait 1
 priya sleepy
@@ -231,8 +231,8 @@ mateo 262 sad
 ? プリヤ先生[せんせい] は 、 どうして 鳩[はと] と 話[はな]しました=話す か 。 | 休[やす]む=休む の が 、 下手[へた] だ から 。 | 鳩[はと] が 、 病気[びょうき] だ から 。 | 鳩[はと] が 、 友達[ともだち] だ から 。
 = rest | She asks everybody if they're all right, even on her day off, even a tree. She doesn't know how to rest. | Why did Dr. Priya talk to the pigeon?
 ^ 先生[せんせい] は 、 休[やす]み の 日[ひ] も 、 仕事[しごと] を します 。 休[やす]む こと が 、 下手[へた] です 。
-? だれ も 、 先生[せんせい] に 何[なに] を 聞[き]きません=聞く か 。 | 「 大丈夫[だいじょうぶ] です か 。 」 | 「 何時[なんじ] です か 。 」 | 「 どこ です か 。 」
-= asked | She asks it all day long, and nobody asks her. Maimai did. | What does nobody ever ask the doctor?
+? マイマイ は 、 先生[せんせい] に 何[なに] を 聞[き]きました=聞く か 。 | 「 大丈夫[だいじょうぶ] です か 。 」 | 「 何時[なんじ] です か 。 」 | 「 どこ です か 。 」
+= asked | She asks it all day long, and nobody asks her. Maimai did. | What did Maimai ask the doctor?
 ^ 先生[せんせい] は 、 みんな に 「 大丈夫[だいじょうぶ] です か 」 と 聞[き]きます 。 でも 、 だれ も 、 先生[せんせい] に 聞[き]きません 。
 ~ Ask どこが痛いですか, "where does it hurt?", and answer with the part and が: 足が痛いです, 頭が痛いです.
 ^ 「 足[あし] が 痛[いた]い です 。 」 「 頭[あたま] が 痛[いた]い です 。 」 体[からだ] の 名前[なまえ] と 「 が 」 です 。

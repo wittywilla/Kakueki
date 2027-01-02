@@ -3,6 +3,7 @@
 @ series sunday-is-closed 1
 @ subtitles on
 @ about Maimai the snail sets out for the museum while it's open, and gets there when it's closed. Somebody's sitting outside who knows that museum better than anyone.
+@ person fumiguard hair=pixie,gray skin=3 age=older top=blazer,navy,white legs=pants,navy shoes=black mark=lines looks=feminine
 @ stamp soft stars #6E5C7C #D8434E | 月曜日 休み | MONDAY | frame 50 48 130; snail 74 74 60 ink=2
 @ cast マイマイ maimai T Maimai
 @ cast ふみ fumi D Fumi
@@ -55,7 +56,7 @@ maimai shock
 ?> ふみ | 今日[きょう] は 、 何曜日[なんようび] です か 。 | What day is it {今日 today}? | マイマイ
 - right | 月曜日[げつようび] です … 。 | It's {月曜日 Monday}...
 - near | 月曜日[げつようび] でした=です … 。 | It was {月曜日 Monday}... | まだ 、 月曜日[げつようび] です よ 。 | It's {まだ still} {月曜日 Monday}, you know.
-- wrong | 日曜日[にちようび] です ！ | It's {日曜日 Sunday}! | 日曜日[にちようび] は 、 昨日[きのう] です 。 | {日曜日 Sunday} was {昨日 yesterday}.
+- wrong | 日曜日[にちようび] です ！ | It's {日曜日 Sunday}! | 日曜日[にちようび] は 、 昨日[きのう] でした=です よ 。 | {日曜日 Sunday} was {昨日 yesterday}.
 [xn5batmuseum wide missed=1] Maimai looks at the paper on the door, then at Fumi, then at the paper again.
 + bench 268 176 86 back
 fumi 268 happy pose=sit hold=xn5bpad,r,90
@@ -90,34 +91,35 @@ maimai 96 plain
 maimai shock
 ふみ> 三十年[さんじゅうねん] 。 | {三十年 Thirty years}.
 maimai love
-マイマイ> じゃあ 、 毎日[まいにち] 、 絵[え] を 見[み]ます=見る か ！ | {じゃあ So} you {見ます see} the {絵 picture} {毎日 every day}!
+マイマイ> じゃあ 、 毎日[まいにち] 、 絵[え] を 見[み]ます=見る ね ！ | {じゃあ So} you {見ます see} the {絵 picture} {毎日 every day}!
 fumi plain
 * wait 1.6
 ふみ> … いいえ 。 | ...{いいえ No}.
 maimai puzzled
-[museum wide cut=fade time=evening] Another day, inside the museum. Fumi stands very straight. The pictures are on the wall behind her.
+[museum wide cut=fade time=evening] Another day, inside the museum. Fumi stands very straight, in a guard's uniform. There's one very big blue picture on the wall behind her.
++ xn5bbigpic 196 76 100 back
 * noise none
-fumi 196 plain
+fumiguard 196 plain hat=cap
 * wait 1
 ふみ> 絵[え] は 、 わたし の 後[うし]ろ です 。 | The {絵 picture}'s {後ろ behind} {わたし me}. | off
 ふみ> わたし は 、 いつも 、 人[ひと] を 見[み]て=見る います=いる 。 | {わたし I}'m {いつも always} {見て watching} the {人 people}. | off
-* camera in to=fumi zoom=1.8 in=2
-ふみ> 三十年[さんじゅうねん] 、 人[ひと] の 顔[かお] を 見[み]ました=見る 。 | For {三十年 thirty years}, I've {見ました watched} {人 people}'s {顔 faces}. | off
+* camera in to=fumiguard zoom=1.8 in=2
+ふみ> 三十年[さんじゅうねん] 、 人[ひと] の 顔[かお] を 見[み]て=見る います=いる 。 | For {三十年 thirty years}, I've been {見て+います watching} {人 people}'s {顔 faces}. | off
 * wait .8
 [xn5batmuseum mid cut=fade] Maimai looks up at Fumi with very big eyes.
 * noise birds
 fumi 246 sad
 maimai 96 shock
-マイマイ> 絵[え] を 、 見[み]ません=見る か ！ | You {見ません don't look} at it?!
-ふみ> 仕事[しごと] です から 。 | It's my {仕事 job}.
+マイマイ> えっ 。 絵[え] は ？ | {えっ Huh}? What about the {絵 picture}?
+ふみ> 見[み]ません=見る 。 仕事[しごと] です から 。 | I {見ません don't look}. It's my {仕事 job}.
 * wait 1.2
 * mark back
 maimai sad
 マイマイ> どんな 顔[かお] です か 。 | {どんな What} are they like, the {顔 faces}?
 * wait .6
 fumi love
-ふみ> みんな 、 いい 顔[かお] です 。 | They're {みんな all} {いい good} {顔 faces}.
-ふみ> 絵[え] を 見[み]る 人[ひと] の 顔[かお] は 、 いい です よ 。 | A {人 person} {見る looking} at a {絵 picture} has a {いい good} {顔 face}.
+ふみ> みんな 、 いい 顔[かお] です 。 | They {みんな all} have {いい lovely} looks on their {顔 faces}.
+ふみ> 絵[え] を 見[み]る 人[ひと] の 顔[かお] は 、 いい です よ 。 | A {人 person} {見る looking} at a {絵 picture} has a {いい lovely} look on their {顔 face}.
 [xn5batmuseum wide] Fumi opens the pad and begins to draw. Maimai looks up at the sky.
 + bench 268 176 86 back
 fumi 268 happy pose=sit hold=xn5bpad,r,90
@@ -138,12 +140,12 @@ maimai plain
 &= good | 一緒[いっしょ] に 、 見[み]ましょう=見る | Together | 見ましょう is "let's look". 見ました is "looked". One small sound changes everything.
 ^ 「 見[み]ましょう 」 は 、 これから です 。 「 見[み]ました 」 は 、 もう 終[お]わりました 。
 [xn5batmuseum mid] Fumi stops drawing. Her pencil stays in the air.
-fumi 246 shock
+fumi 246 shock hold,down hold=xn5bgraypencil,l,70
 maimai 96 happy
 * wait 1.4
-ふみ> … 火曜日[かようび] は ？ 火曜日[かようび] は 、 開[あ]いて=開く います=いる 。 | ...How about {火曜日#2 Tuesday}? It's {開いて+います open} on {火曜日 Tuesdays}.
+ふみ> … 来週[らいしゅう] の 火曜日[かようび] は ？ 火曜日[かようび] は 、 開[あ]いて=開く います=いる 。 | ...How about {来週 next week}, on {火曜日 Tuesday}? It's {開いて+います open} on {火曜日#2 Tuesdays}.
 maimai proud
-マイマイ> 火曜日[かようび] ！ じゃあ 、 今[いま] 、 行[い]きます=行く ！ | {火曜日 Tuesday}! {じゃあ Then} I'll set off {今 right now}!
+マイマイ> 来週[らいしゅう] ！ じゃあ 、 今[いま] 、 行[い]きます=行く ！ | {来週 Next week}! {じゃあ Then} I'll set off {今 right now}!
 fumi puzzled
 ふみ> … ここ です よ 。 | ...It's right {ここ here}.
 * wait .8
@@ -165,14 +167,14 @@ maimai shock
 マイマイ> … あっ ！ 休[やす]み です ！ | ...{あっ Oh}! It's {休み closed}!
 fumi laugh
 * react fumi laugh
-ふみ> 火曜日[かようび] に 、 見[み]ましょう=見る 。 ね ？ | {見ましょう Let's look} at it on a {火曜日 Tuesday}. All right?
+ふみ> 来週[らいしゅう] の 火曜日[かようび] に 、 見[み]ましょう=見る 。 ね ？ | {見ましょう Let's look} at it {来週 next week}, on {火曜日 Tuesday}. All right?
 maimai love
 マイマイ> はい ！ | {はい Yes}!
 &= always
 % ふみ さん の 絵[え] | Fumi's Picture
 [xn5batmuseum mid] Fumi has finished. She holds the drawing out to Maimai.
 * noise birds
-fumi 246 happy
+fumi 246 happy hold,down hold=xn5bdrawing,l,44
 maimai 96 plain
 * sound paper
 ふみ> はい 、 どうぞ 。 | {どうぞ Here}. This is for you.
@@ -183,7 +185,8 @@ maimai puzzled
 * sound sparkle
 * wait 2
 マイマイ> … わたし です か 。 | ...Is that {わたし me}? | off
-ふみ> はい 。 いい 顔[かお] です 。 | {はい Yes}. It's a {いい good} {顔 face}. | off
+ふみ> はい 。 いい 顔[かお] です 。 | {はい Yes}. That's a {いい lovely} {顔 face}. | off
+* mark drawing
 [xn5batmuseum wide] Maimai holds the drawing on top of their shell. Fumi is standing beside them.
 * noise birds
 + xn5bdrawing 64 84 50 id=pic
@@ -223,7 +226,7 @@ goro 262 sweat hat=beanie
 = back | She's a guard. The picture is behind her, and she faces the visitors. | Why doesn't Fumi look at the picture?
 ^ 絵[え] は 、 ふみ さん の 後[うし]ろ です 。 ふみ さん は 、 人[ひと] の 顔[かお] を 見[み]て います 。
 ? ふみ さん は 、 何[なに] を 描[か]きました=描く か 。 | マイマイ の 顔[かお] | 空[そら] | 美術館[びじゅつかん]
-= shell | She drew Maimai's face while they were looking at the sky. She says a person looking at something has a good face. | What did Fumi draw?
+= drawing | She drew Maimai's face while they were looking at the sky. She says people look their best when they're looking at a picture. | What did Fumi draw?
 ^ マイマイ の 顔[かお] です 。 空[そら] を 見[み]て いました から 、 いい 顔[かお] です 。
 ~ Days of the week end in 曜日: 土曜日 is Saturday, 日曜日 is Sunday, 月曜日 is Monday. Ask with 何曜日ですか.
 ^ 土曜日[どようび] 、 日曜日[にちようび] 、 月曜日[げつようび] 。 その 後[あと] は 、 火曜日[かようび] です 。

@@ -42,11 +42,11 @@
 % 静[しず]か な 朝[あさ] | A Quiet Morning
 [xn5bdining wide] Breakfast. The rabbits are all at the long table, and nobody's talking. Between Jiro and Yotsuba there's an empty place.
 * noise none
-mitsu 36 sad pose=seiza k=.8
-papa 92 plain pose=seiza k=.8
-jiro 146 sad pose=seiza k=.8
-yotsuba 240 sad pose=seiza k=.8
-baba 300 plain pose=seiza k=.8
+mitsu 36 sad pose=seiza k=.8 feet=slippers
+papa 92 plain pose=seiza k=.8 feet=slippers
+jiro 146 sad pose=seiza k=.8 feet=slippers
+yotsuba 240 sad pose=seiza k=.8 feet=slippers
+baba 300 plain pose=seiza k=.8 feet=slippers
 + xn5blongtable 170 168 110
 + xn5bnigiri1 194 154 84
 * sound clock-tick
@@ -58,8 +58,8 @@ baba 300 plain pose=seiza k=.8
 * wait .8
 [xn5bhall wide] Mitsu is on the way out, with something behind their back. Grandma is in the hall.
 * noise home
-mitsu 92 shock k=.86 out,down hold=xn5bnigiri1,l,90
-baba 220 happy k=.86
+mitsu 92 shock k=.86 out,down hold=xn5bnigiri1,l,90 feet=slippers
+baba 220 happy k=.86 feet=slippers
 * sound record-scratch
 * wait .8
 [xn5bhall mid] Grandma looks at Mitsu. Mitsu looks at the ceiling.
@@ -69,20 +69,20 @@ baba 250 happy
 ?> おばあさん | みつ 、 どこ へ 、 行[い]きます=行く か 。 | {みつ Mitsu}, {どこ where} are you {行きます going}? | みつ
 - right | 散歩[さんぽ] に 、 行[い]きます=行く 。 | I'm {行きます going} for a {散歩 walk}.
 - near | 散歩[さんぽ] に 、 来[き]ます=来る 。 | I'm {来ます coming} for a {散歩 walk}. | 「 来[き]ます=来る 」 ？ もう 、 ここ に 、 います=いる よ 。 | {来ます Coming}? You're {もう already} {ここ here}.
-- wrong | トイレ に 、 行[い]きます=行く 。 | I'm {行きます going} to the {トイレ toilet}. | トイレ は 、 後[うし]ろ です よ 。 | The {トイレ toilet}'s {後ろ behind} you.
+- wrong | トイレ に 、 行[い]きます=行く 。 | I'm {行きます going} to the {トイレ toilet}. | トイレ は 、 ここ です よ 。 | The {トイレ toilet}'s right {ここ here}.
 [xn5bhall mid missed=1] Mitsu's whole face gives up.
 * noise home
 mitsu 92 dizzy
 baba 250 laugh
 みつ> さ … 散歩[さんぽ] です ！ | A... a {散歩 walk}!
 * wait .6
-[xn5bhall wide] Mitsu runs off. Grandma waits a moment. Then she takes a rice ball out from behind her own back.
+[xn5bhall wide] Mitsu runs off. Grandma waits a moment. Then she takes a cup of tea out from behind her own back.
 * noise home
-mitsu 92 sweat k=.86
-baba 220 happy k=.86
+mitsu 92 sweat k=.86 feet=slippers
+baba 220 happy k=.86 feet=slippers
 mitsu offL by=run in=1
 * wait .8
-baba 220 happy k=.86 out,down hold=xn5bnigiri1,l,90
+baba 220 happy k=.86 hold,down hold=tea,l,60
 * sound pop
 * mark grandma
 * wait 1.2
@@ -213,7 +213,7 @@ pon 250 sweat
 &= next | 六[ろく] | Number Six
 [xn5bhall wide] A wooden post in the hall, with a mark for how tall everybody is.
 + xn5bheights 120 92 86 back
-mitsu 124 puzzled k=.86
+mitsu 124 puzzled k=.86 feet=slippers
 みつ> 一[いち] 、 二[に] 、 三[さん] 、 四[よん] 、 五[ご] … 六[ろく] ？ | {一 One}, {二 two}, {三 three}, {四 four}, {五 five}... {六 six}? | think
 ? みつ は 、 どうして 散歩[さんぽ] に 行[い]きました=行く か 。 | ポン くん に 会[あ]いたい=会う から 。 | 公園[こうえん] が 好[す]き だ=です から 。 | トイレ が ない=ある から 。
 = left | There was one rice ball left over, and Mitsu knew whose it was. | Why did Mitsu go for a "walk"?

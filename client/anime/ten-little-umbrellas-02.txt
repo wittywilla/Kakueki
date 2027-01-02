@@ -81,9 +81,10 @@ nozomi 246 puzzled hat=rail
 うめ> … 三[みっ]つ 、 あります=ある よ 。 | ...I brought {三つ three}, you know.
 nozomi sweat
 のぞみ> じゃあ … いただきます 。 | Well {じゃあ then}... I'll have some.
-[xn5bcornerwet wide] The three of them sit in a row on the bench with cups of tea, watching the rain on the window.
+[xn5bcornerwet wide] The three of them sit in a row on the bench with cups of tea, watching the rain on the window. Ume has taken her glasses out, and put them down beside her.
 + bench 118 176 150 back
 + xn5bstand9 280 176 74 back
++ xn5bglasses 84 152 30
 gran 48 happy pose=sit hold=tea,both,60
 nozomi 118 happy pose=sit hold=tea,both,60 hat=rail
 mike 186 love g=172 k=.9 hold=tea,both,42
@@ -93,7 +94,7 @@ mike 186 love g=172 k=.9 hold=tea,both,42
 * wait 1
 gran plain
 うめ> 雨[あめ] の 日[ひ] は 、 静[しず]か です ね 。 | It's {静か quiet} on rainy days.
-のぞみ> うち も 、 静[しず]か です か 。 | Is it {静か quiet} at your place, {も too}?
+のぞみ> おうち も 、 静[しず]か です か 。 | Is it {静か quiet} at your place, {も too}?
 * wait 1.2
 うめ> … はい 。 とても 。 | ...{はい Yes}. {とても Very}.
 % うめ さん の 傘[かさ] | Ume's Umbrella
@@ -114,20 +115,20 @@ mike 246 smug hold=tea,both,42
 * noise rain
 のぞみ> ミケ さん ！ これ 、 うめ さん の 傘[かさ] です ！ | {ミケ Mike}! {これ This} is {うめ Ume}'s {傘 umbrella}!
 ミケ> はい 。 | {はい Yes}.
-のぞみ> うめ さん は 、 わかりません=わかる か 。 | Doesn't she know?
+のぞみ> うめ さん は 、 知[し]りません=知る か 。 | Doesn't she {知りません know}?
 mike plain
 * wait 1
 * mark know
-ミケ> … わかります=わかる よ 。 はじめ から 。 | ...She knows. She did {から from} the start.
+ミケ> … 知[し]って=知る います=いる よ 。 はじめ から 。 | ...She {知って+います knows}. She did {から from} the start.
 [xn5bcornerwet mid] Nozomi turns and looks at Ume. Ume is looking down into a cup.
 gran 92 sad hold=tea,both,60
 nozomi 246 plain hat=rail
 * wait 1.6
 gran happy hold=none
-うめ> じゃあ 、 わたし は 、 帰[かえ]ります=帰る ね 。 | Well, {わたし I}'ll be {帰ります going home}, {じゃあ then}.
+うめ> じゃあ 、 帰[かえ]ります=帰る ね 。 | Well, I'll be {帰ります going home}, {じゃあ then}.
 nozomi shock
 * wait .5
-?> うめ | お茶[ちゃ] を 、 ありがとう 。 さようなら 。 | {ありがとう Thank you} for having {お茶 tea} with me. {さようなら Goodbye}. | のぞみ
+?> うめ | 今日[きょう] は 、 ありがとう 。 さようなら 。 | {ありがとう Thank you} for {今日 today}. {さようなら Goodbye}. | のぞみ
 - right | また 、 来[き]て=来る ください 。 | {来て+ください Please come} {また again}.
 - near | また 、 来[き]ました=来る ね 。 | You {来ました came} {また again}. | えっ 。 まだ 、 ここ に います=いる よ 。 | {えっ Huh}? I'm {まだ still} {ここ here}.
 - wrong | はい 。 さようなら 。 | {はい All right}. {さようなら Goodbye}. | … さようなら 。 | ...{さようなら Goodbye}.
@@ -196,13 +197,13 @@ mike happy
 nozomi plain
 のぞみ> 明日[あした] は 、 黒[くろ]い 傘[かさ] です 。 | {明日 Tomorrow}, the {黒い black} {傘 umbrella}.
 mike sweat
-ミケ> … どちら の ？ | ...{どちら Which one}?
+ミケ> … どちら です か 。 | ...{どちら Which one}?
 &= before
 [xn5bcorner wide] Nozomi and Mike look at a red umbrella in the stand.
 + xn5bstand9 176 174 96 back
 nozomi 60 puzzled hat=rail
 mike 296 plain
-ミケ> だれ の 傘[かさ] か 、 わかります=わかる 。 まだ 、 言[い]いません=言う 。 | {わかります I know} {だれ+の whose} that one is. I'm {言いません not telling} you {まだ yet}.
+ミケ> その 傘[かさ] は 、 知[し]って=知る います=いる 。 まだ 、 言[い]いません=言う 。 | {その That} {傘 umbrella}, I {知って+います know}. I'm {言いません not telling} you {まだ yet}.
 &= next | 黒[くろ]い 傘[かさ] が 二本[にほん] | Two Black Umbrellas
 [xn5bcorner wide] Two serious men stand face to face. Each is holding a black umbrella.
 boss 100 angry hold=xn5bshutblack,l,90
@@ -213,9 +214,9 @@ isamu 236 angry hat=flat hold=xn5bshutblack,r,90
 ^ 傘[かさ] に 、 「 うめ 」 と 書[か]いて あります 。 うめ さん の 傘[かさ] です 。
 ? うめ さん は 、 どうして 「 違[ちが]います 」 と 言[い]いました=言う か 。 | もっと 、 ここ に いたい=いる から 。 | 青[あお]い 傘[かさ] が 嫌[きら]い だ から 。 | 目[め] が 悪[わる]い から 。
 = know | Mike says she knew from the start. Her home is very quiet on rainy days, and here there was somebody to have tea with. | Why did Ume say "that's not it"?
-^ うめ さん は 、 はじめ から わかりました 。 うち は 、 とても 静[しず]か です 。 だから 、 もっと ここ に いたかった です 。
-? うめ さん は 、 最後[さいご] に 、 何[なに] を 忘[わす]れました=忘れる か 。 | 眼鏡[めがね] | 傘[かさ] | お茶[ちゃ]
-= | Her glasses were on the bench. She'll just have to come back for them. | What did Ume leave behind at the end?
+^ うめ さん は 、 はじめ から 知[し]って いました 。 うめ さん の うち は 、 とても 静[しず]か です 。 だから 、 もっと ここ に いたかった です 。
+? うめ さん は 、 最後[さいご] に 、 何[なに] を 忘[わす]れました=忘れる か 。 | 眼鏡[めがね] | 帽子[ぼうし] | 靴[くつ]
+= | Her glasses were next to her cup. She'll just have to come back for them. | What did Ume leave behind at the end?
 ^ 眼鏡[めがね] です 。 だから 、 明日[あした] も 来[き]ます ね 。
 ~ これ is this, near me. それ is that, near you. Ume points at Nozomi's hand and says それ, and Nozomi says これ about the same umbrella.
 ^ 「 これ 」 は わたし の 近[ちか]く 、 「 それ 」 は あなた の 近[ちか]く です 。 同[おな]じ 傘[かさ] です 。

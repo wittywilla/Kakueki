@@ -42,8 +42,8 @@
 % 一[ひと]つ 、 多[おお]い | One Too Many
 [xn5bdining wide] The long table, before breakfast. Ten rice balls in a row. Mitsu points at each of them.
 * noise home
-mitsu 50 puzzled pose=seiza
-baba 270 happy pose=seiza
+mitsu 50 puzzled pose=seiza feet=slippers
+baba 270 happy pose=seiza feet=slippers
 + xn5blongtable 170 168 100
 + xn5bnigiri10 160 154 84
 * wait .6
@@ -63,14 +63,14 @@ mitsu puzzled
 % 朝[あさ]ご飯[はん] | Breakfast
 [xn5bdining wide] Breakfast. Everybody talks at once. Somebody small, in a red hat, is eating between Jiro and Yotsuba.
 * noise crowd
-mitsu 36 plain pose=seiza k=.8
-papa 92 happy pose=seiza k=.8
-jiro 146 happy pose=seiza k=.8
-pon 192 happy pose=seiza hat=ears k=.9
-yotsuba 234 laugh pose=seiza k=.8
-mama 290 happy pose=seiza k=.8
+mitsu 36 plain pose=seiza k=.8 feet=slippers
+papa 92 happy pose=seiza k=.8 feet=slippers
+jiro 146 happy pose=seiza k=.8 feet=slippers
+pon 192 happy pose=seiza hat=ears feet=slippers
+yotsuba 234 laugh pose=seiza k=.8 feet=slippers
+mama 290 happy pose=seiza k=.8 feet=slippers
 + xn5blongtable 170 168 110
-+ xn5bnigiri9 170 154 80
++ xn5bnigiri3 104 158 70
 * sound munch
 お父さん> いただきます ！ | {いただきます Let's eat}!
 * sound munch
@@ -85,10 +85,10 @@ baba 250 happy
 ?> おばあさん | みつ 、 おにぎり は 、 いくつ 、 ほしい です か 。 | {みつ Mitsu}, {いくつ how many} {おにぎり rice balls} would you {ほしい like}? | みつ
 - right | 一[ひと]つ 、 ください 。 | {一つ One}, {ください please}.
 - near | 一人[ひとり] 、 ください 。 | {一人 One person}, {ください please}. | 一人[ひとり] ？ … だれ が いい です か 。 | {一人 One person}? ...{だれ Who} would you {いい like}?
-- wrong | 十[とお] 、 ください 。 | {十 Ten}, {ください please}. | 十[とお] ！ … たくさん 、 食[た]べます=食べる ね 。 | {十 Ten}! ...You're hungry, aren't you?
+- wrong | 一[ひと]つ 、 どうぞ 。 | {一つ One}, {どうぞ here you are}. | わたし に です か ？ … みつ の です よ 。 | For {わたし me}? ...It's {みつ+の yours}, you know.
 [xn5bdining wide missed=1] Grandma puts one rice ball in front of Mitsu, and pats it, in case there's any doubt.
-mitsu 60 sweat pose=seiza
-baba 250 happy pose=seiza
+mitsu 60 sweat pose=seiza feet=slippers
+baba 250 happy pose=seiza feet=slippers
 + xn5blongtable 170 168 100
 + xn5bnigiri1 100 156 110
 おばあさん> 一[ひと]つ です ね 。 はい 、 どうぞ 。 | {一つ One}, then. {はい Here you are}.
@@ -111,8 +111,8 @@ yotsuba offR by=run in=.6
 % 赤[あか]い 帽子[ぼうし] | The Red Hat
 [xn5bdining wide] The others have gone to school and work. Two are left at the table: Mitsu, and somebody in a red hat, who's very busy.
 * noise home
-mitsu 60 plain pose=seiza
-pon 236 happy pose=seiza hat=ears
+mitsu 60 plain pose=seiza feet=slippers
+pon 236 happy pose=seiza hat=ears feet=slippers
 + xn5blongtable 170 168 100
 + xn5bnoplate 150 156 60
 * sound munch
@@ -137,12 +137,12 @@ mitsu puzzled
 * sound rimshot
 * wait 1
 pon plain
-?> ポン | わたし の 帽子[ぼうし] 、 どう です か 。 | {どう What} do you think of {わたし+の my} {帽子 hat}? | みつ
+?> ポン | この 帽子[ぼうし] 、 どう です か 。 | {どう What} do you think of {この this} {帽子 hat}? | みつ
 - right | とても 、 いい です 。 | It's {とても very} {いい nice}.
 - near | とても 、 よかった=いい です 。 | It was {とても very} nice. | よかった=いい ？ 今[いま] は 、 だめ です か 。 | It was? Isn't it anymore?
 - wrong | 耳[みみ] が 、 ありません=ある ね 。 | You {ありません haven't got} any {耳 ears}. | しーっ ！ 中[なか] です ！ 中[なか] ！ | {しーっ Shh}! They're {中 inside}! {中#2 Inside}!
 &= good | とても いい です | Very Nice | いいです is "it's good", and よかったです is "it was good". The past of いい is odd, so it's worth learning by heart.
-^ 「 いい 」 の 前[まえ] の こと は 、 「 よかった 」 です 。
+^ 今[いま] の こと は 「 いい です 」 、 昨日[きのう] の こと は 「 よかった です 」 。
 [xn5bdining mid] The one in the red hat goes pink with pleasure.
 * noise home
 mitsu 92 happy
@@ -151,8 +151,8 @@ pon 250 love hat=ears
 * wait .8
 mitsu puzzled
 * wait .6
-&= oops | 帽子[ぼうし] の 中[なか] | Inside the Hat | いいです is "it's nice", and よかったです is "it was nice". Nobody wants to hear the second one about the hat they've got on.
-^ 今[いま] の こと は 、 「 いい です 」 と 言[い]います 。
+&= oops | 帽子[ぼうし] の 中[なか] | Inside the Hat | どうですか asks what you think. とても、いいです is an answer. 耳がありませんね is true, but it's the one thing he hoped nobody would notice.
+^ 「 どう です か 」 の 答[こた]え は 、 「 いい です 」 です 。
 [xn5bdining mid] The one in the red hat puts both hands up to it, in case it falls off.
 * noise home
 mitsu 92 sweat
@@ -169,8 +169,8 @@ pon happy
 % ごちそうさま | Thank You for the Food
 [xn5bdining wide] The one in the red hat stands up, bows to the empty plate, and runs.
 * noise home
-mitsu 60 plain pose=seiza
-pon 230 happy pose=bow hat=ears
+mitsu 60 plain pose=seiza feet=slippers
+pon 230 happy pose=bow hat=ears feet=slippers
 + xn5blongtable 150 168 76
 + xn5bnoplate 140 156 50
 ポン> ごちそうさま でした=です ！ | Thank you, {ごちそうさま that was delicious}!
@@ -198,16 +198,16 @@ baba happy
 &= before | 中[なか] に だれか います=いる | Somebody's In There
 [xn5bhallopen wide] The open toilet door. There's nobody there, only a window and a leaf.
 * noise birds
-mitsu 120 puzzled k=.86
-+ xn5bleaf 210 176 60
+mitsu 120 puzzled k=.86 feet=slippers
++ xn5bleaf 242 148 34
 みつ> わたし の 家族[かぞく] は 、 九人[きゅうにん] です 。 | There are {九人 nine of us} in {わたし+の my} {家族 family}.
 みつ> … トイレ の 中[なか] は 、 だれ でした=です か 。 | ...So {だれ who} was {中 in} the {トイレ toilet}?
 &= next | 写真[しゃしん] | The Photo
 [xn5bdining wide] Dad sets up a camera on three legs. Everybody squeezes together.
-papa 270 happy k=.86
-mitsu 60 plain k=.86
-goma 116 happy k=.86
-+ xn5btimer 200 166 90
+papa 270 happy k=.86 feet=slippers
+mitsu 60 plain k=.86 feet=slippers
+goma 116 happy k=.86 feet=slippers
++ xn5btimer 196 112 126
 お父さん> 写真[しゃしん] を 、 撮[と]ります=撮る よ ！ | I'm {撮ります taking} a {写真 photo}!
 ? おにぎり は 、 いくつ ありました=ある か 。 | 十[とお] | 九[ここの]つ | 八[やっ]つ
 = ten | Ten rice balls for nine rabbits. Grandma didn't seem surprised. | How many rice balls were there?

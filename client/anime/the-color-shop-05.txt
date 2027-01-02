@@ -6,6 +6,7 @@
 @ stamp soft double #8C8FA0 #3A3648 | 灰色 | GRAY, PLEASE | xn5bjarempty 50 54 130
 @ person koneko animal=cat,white looks=either age=small top=tee,white legs=shorts,cream
 @ person mukashi animal=goat,gray looks=masculine age=adult top=suit,brown,red legs=pants,brown shoes=black
+@ person shirokunaru animal=goat,white looks=masculine age=adult top=suit,brown,red legs=pants,brown shoes=black
 @ cast はいいろ haiiro I Gray
 @ cast ヤギさん yagi J Yagi
 @ cast ケロ kero Y Kero
@@ -32,7 +33,7 @@
 % 灰色[はいいろ] の 日[ひ] | A Gray Day
 [xn5bcolors wide] The shop. Kero the small frog is standing in front of Gray, on tiptoe.
 * noise rain
-kero 166 happy
+kero 166 happy k=.72
 haiiro 60 happy
 yagi 276 plain
 はいいろ> いらっしゃいませ ！ 緑[みどり] です か ？ | {いらっしゃいませ Welcome}! Is it {緑 green}?
@@ -44,7 +45,7 @@ haiiro puzzled
 [xn5bcolors mid] Kero looks up at the shelves, and then straight at the cat.
 * noise rain
 haiiro 92 plain
-kero 250 happy
+kero 250 happy k=.85 g=246
 ?> ケロ | 灰色[はいいろ] を 、 ください ！ | {ください I'd like} {灰色 gray}, please! | はいいろ
 - right | すみません 。 灰色[はいいろ] は 、 ありません=ある 。 | {すみません I'm sorry}. We {ありません haven't got} any {灰色 gray}.
 - near | すみません 。 灰色[はいいろ] は 、 いません=いる 。 | {すみません I'm sorry}. {灰色 Gray} {いません isn't here}. | えっ ？ 灰色[はいいろ] の 猫[ねこ] は 、 います=いる よ ！ | {えっ Huh}? {います There's} a {灰色 gray} {猫 cat} right here!
@@ -52,13 +53,13 @@ kero 250 happy
 [xn5bcolors mid missed=1] Kero points at the cat. The cat looks behind them to see who's there.
 * noise rain
 haiiro 92 puzzled
-kero 250 laugh out,down
+kero 250 laugh k=.85 g=246 out,down
 ケロ> ここ です ！ 灰色[はいいろ] ！ | Right {ここ here}! {灰色 Gray}!
 * wait .6
 [xn5bcolors wide] Penny the penguin has come in, too, and Hoshiro the owl. They're all soaked.
 * noise rain
 haiiro 36 shock k=.8
-kero 104 plain k=.8
+kero 104 plain k=.6
 penny 164 happy k=.8
 hoshiro 226 happy k=.8
 yagi 296 sad k=.8
@@ -69,8 +70,7 @@ yagi 296 sad k=.8
 [xn5bcolors mid] Yagi puts down a cup of cold tea. He doesn't look at anybody.
 * noise rain
 haiiro 92 puzzled
-yagi 250 sad
-+ tea 176 182 50
+yagi 250 sad hold,down hold=xn5bcoldtea,l,60
 ヤギさん> … 灰色[はいいろ] は 、 ありません=ある 。 | ...We {ありません haven't got} any {灰色 gray}.
 * wait 1
 haiiro plain
@@ -111,7 +111,7 @@ koneko 236 puzzled
 * wait 1.6
 [xn5bsnowfront wide] The goat is white. The kitten is gray, and fast asleep on their feet.
 * noise wind
-yagi 110 happy
+shirokunaru 110 happy
 haiiro 220 sleepy k=.58 wear=blanket
 * wait 2.2
 % わたし の 色[いろ] | My Color
@@ -128,15 +128,14 @@ haiiro cry
 [xn5bcolors mid] Yagi comes back with hot tea. He stops.
 * noise rain
 haiiro 92 cry
-yagi 250 shock
-+ tea 176 182 50
+yagi 250 shock hold,down hold=tea,l,60
 * wait 1
 ?> ヤギさん | … どうして 、 泣[な]いて=泣く います=いる か 。 | ...{どうして Why} are you {泣いて+います crying}? | はいいろ
 - right | うれしい です から 。 | {から Because} I'm {うれしい happy}.
 - near | 楽[たの]しい です から 。 | {から Because} I'm having {楽しい fun}. | 楽[たの]しい ？ … でも 、 泣[な]いて=泣く います=いる よ 。 | {楽しい Fun}? ...{でも But} you're {泣いて+います crying}.
 - wrong | お茶[ちゃ] が 、 冷[つめ]たい です から 。 | {から Because} the {お茶 tea}'s {冷たい cold}. | 今日[きょう] は 、 温[あたた]かい です よ 。 | It's {温かい hot} {今日 today}.
 &= good | うれしい です | Happy | うれしい is being happy about something that's happened. 楽しい is having a good time. This was the first one.
-^ 「 うれしい 」 は 、 今[いま] の 気持[きも]ち です 。
+^ いい こと が ありました 。 だから 、 「 うれしい 」 です 。
 [xn5bcolors mid] Yagi looks at the cat, and then at the place where the owl was standing. He understands.
 * noise rain
 haiiro 92 cry
@@ -148,12 +147,11 @@ haiiro laugh
 yagi happy
 * wait 1
 &= oops | 温[あたた]かい お茶[ちゃ] | Hot Tea | 楽しい is having a good time, and うれしい is being happy about something. You can cry from うれしい. Nobody cries from cold tea.
-^ 泣[な]く 時[とき] は 、 「 うれしい 」 です 。 「 楽[たの]しい 」 じゃ ない です 。
+^ うれしい 時[とき] に 、 泣[な]く 人[ひと] も います 。
 [xn5bcolors mid] Yagi gives the cat a cup of tea. It's the first hot one anybody's ever had in this shop.
 * noise rain
-haiiro 92 sad
+haiiro 92 sad down,hold hold=tea,r,60
 yagi 250 happy
-+ tea 158 182 62
 はいいろ> … 温[あたた]かい です 。 | ...It's {温かい warm}.
 haiiro cry
 yagi sweat
@@ -177,13 +175,13 @@ haiiro proud
 [tabletop close] An old photo. A young goat, in a brown jacket. And the goat is gray.
 * noise none
 + xn5bgoatphoto 170 100 190
-はいいろ> … この ヤギ さん は 、 灰色[はいいろ] です 。 | ...{この This} {ヤギ goat} is {灰色 gray}. | off
+はいいろ> … だれ です か 。 | ...{だれ Who}'s this? | off
 * wait 1
-ヤギさん> 昔[むかし] です 。 | That was {昔 a long time ago}. | off
+ホシロ先生> 四十年前[よんじゅうねんまえ] 、 ヤギ さん は 、 灰色[はいいろ] でした=です 。 | {四十年前 Forty years ago}, {ヤギ Yagi} was {灰色 gray}. | off
 &= next | 灰色[はいいろ] は どんな 色[いろ] です か | What Gray Is For
 [xn5bcolors wide] The cat is standing in front of an empty jar, with their eyes shut. Everybody's waiting.
 haiiro 80 sleepy
-kero 200 puzzled k=.8
+kero 200 puzzled k=.6
 penny 250 puzzled k=.8
 + xn5bjarempty 140 180 90
 はいいろ> 灰色[はいいろ] は … 。 | {灰色 Gray} is...
