@@ -241,6 +241,7 @@ kumada 276 shock up,down wear=apron face=-1
 kumada 302 puzzled wear=apron face=-1
 attendant 222 happy wave,down wear=uniform face=-1
 boss 60 happy
+くまだ> 森[もり] さん ！ 前[まえ] に 話[はな]して=話す いた=いる 、 先輩[せんぱい] の 名前[なまえ] は … ？ | {森 Mori}! The {名前 name} of the {先輩 colleague} (you) {話して+いた talked} about {前 before}...?
 boss 150 happy by=run in=1 g=172 k=.8
 森> おやすみなさい ！ 明[あか]るい って 、 いい です ね ！ | {おやすみなさい Good night}! {明るい Light} {です is} {いい WONDERFUL}, {ね isn't it}?!
 * sound rimshot
@@ -287,7 +288,7 @@ kumada 110 plain hold,hold wear=apron hold=n3present,both,50
 = kind | あの人も、そうする: he'd do the same. He once gave away his own umbrella. | Why did Kumada give away the coffee?
 ^ 大切[たいせつ] な 人[ひと] の コーヒー でした 。 でも 、 その 人[ひと] も 、 寒[さむ]い 人[ひと] に あげる だろう と 、 くまだ は 思[おも]いました 。
 ? 運転士[うんてんし] は 、 コーヒー を 飲[の]んで=飲む 、 何[なに] に 気[き]が つきました=つく か 。 | お父[とう]さん の コーヒー と 、 同[おな]じ 味[あじ] だ と いう こと 。 | 砂糖[さとう] が ない と いう こと 。 | 電気[でんき] が つく と いう こと 。
-= sugars | Two sugars. The driver knows who drank it that way. Kumada still doesn't know who was in the dark. | What did the driver realize from the coffee?
+= sugars | Two sugars. The driver knows who drank it that way. When the lights come back on, Kumada has one guess who was in the dark. | What did the driver realize from the coffee?
 ^ コーヒー に は 、 砂糖[さとう] が 二[ふた]つ 入[はい]って いました 。 運転士[うんてんし] の お父[とう]さん も 、 いつも そう 飲[の]んで いました 。
 ~ 帰ってくる is coming home, toward where you're waiting. 帰っていく is going home, away from you. Plain 帰る can be either.
 ^ 「 帰[かえ]って くる 」 は 話[はな]す 人[ひと] の ほう へ 、 「 帰[かえ]って いく 」 は 話[はな]す 人[ひと] から 遠[とお]く へ 、 と いう 違[ちが]い が あります 。

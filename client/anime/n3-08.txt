@@ -30,7 +30,7 @@
 @ word 書[か]ける | to be able to write
 @ word 六十年[ろくじゅうねん] | sixty years
 @ word ころ | when, around the time
-@ word 七十六[ななじゅうろく] | seventy-six
+@ word 七十九[ななじゅうきゅう] | seventy-nine
 @ word みます | to try doing
 @ word みて | to try doing
 @ word 三問目[さんもんめ] | the third question
@@ -151,9 +151,9 @@ attendant 64 cry wear=uniform
 yamamoto 176 plain wear=gakuran
 くまだ> 合格[ごうかく] したら=する 、 何[なに] が したい=する ん だ い ？ | {合格+したら After passing}, {何 what} {したい do} (you) {したい want to do}?
 yamamoto happy
-山本> 大学[だいがく] へ 行[い]きたい=行く です 。 卒業[そつぎょう] する ころ に は 、 七十六[ななじゅうろく] です が 。 | (I) {行きたい want to go} to {大学 college}. {ころ By} {卒業 graduation}, (I) {です#2 will be} {七十六 seventy-six}, {が though}.
+山本> 大学[だいがく] へ 行[い]きたい=行く です 。 卒業[そつぎょう] する ころ に は 、 七十九[ななじゅうきゅう] です が 。 | (I) {行きたい want to go} to {大学 college}. {ころ By} {卒業 graduation}, (I) {です#2 will be} {七十九 seventy-nine}, {が though}.
 attendant puzzled
-田所> … 勉強[べんきょう] しなくて=する も 、 七十六[ななじゅうろく] に は なります=なる よ 。 | ...{勉強+しなくて+も Even without studying}, (you) {なります will be} {七十六 seventy-six}.
+田所> … 勉強[べんきょう] しなくて=する も 、 七十九[ななじゅうきゅう] に は なります=なる よ 。 | ...{勉強+しなくて+も Even without studying}, (you) {なります will be} {七十九 seventy-nine}.
 * wait .8
 yamamoto shock
 山本> … 先生[せんせい] 。 | ...{先生 Teacher}.
@@ -289,7 +289,7 @@ mei puzzled
 attendant 264 shock wear=uniform face=-1
 hoshiro 100 plain hold,down hold=stopwatch,l
 * sound clock-tick
-星野> 調[しら]べました=調べる 。 終電[しゅうでん] は 、 毎晩[まいばん] 十秒[じゅうびょう] 遅[おく]れて=遅れる います=いる 。 | (I) {調べました looked into} (it). The {終電 last train} {遅れて+います is} {十秒 ten seconds} {遅れて+います late} {毎晩 every night}.
+星野> 本社[ほんしゃ] から 来[き]ました=来る 、 星野[ほしの] です 。 時間[じかん] を 調[しら]べる 仕事[しごと] を して=する います=いる 。 | (I) {です am} {星野 Hoshino}, {から from} {本社 head office}. (My) {仕事 job} is {調べる checking} the {時間 time}.
 ? 山本[やまもと] は 、 どうして 家族[かぞく] に 言[い]いません=言う でした=です か 。 | また 落[お]ちたら=落ちる 恥[は]ずかしい から です 。 | 家族[かぞく] が いない=いる から です 。 | 試験[しけん] を 忘[わす]れて=忘れる いた=いる から です 。
 = failed | 落ちる is to fail an exam, and 受かる is to pass one. He didn't pass last year, and hadn't told anyone. | Why hadn't Yamamoto told his family?
 ^ 山本[やまもと] は 、 去年[きょねん] も 試験[しけん] に 落[お]ちました 。 また 落[お]ちたら 恥[は]ずかしい から 、 「 散歩[さんぽ] に 行[い]く 」 と 言[い]いました 。

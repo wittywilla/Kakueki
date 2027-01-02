@@ -328,12 +328,11 @@ boss cry
 森> … 今度[こんど] は 、 ちゃんと 差[さ]します=差す 。 | ...{今度 This time}, (I) {差します will open} (it) {ちゃんと properly}.
 box> 本日[ほんじつ] の 最終[さいしゅう] 電車[でんしゃ] です 。 まもなく ドア が 閉[し]まります=閉まる 。 | (This) {です is} {本日 today's} {最終 last} {電車 train}. The {ドア doors} {閉まります will close} {まもなく shortly}.
 % 十秒[じゅうびょう] | Ten Seconds
-[station wide time=night weather=rain] The train stands with its doors shut. Behind the glass, Mori holds the red umbrella tight.
+[station wide time=night weather=rain] The train waits with its doors open. Mori stands just inside, holding the red umbrella tight.
 * clock 0:00
 * noise rain
-+ traininside 110 158 100 back
-boss 216 happy face=-1 under=1 g=157 k=.82 down,front hold=n3redheld,r,50,40
-+ lasttrainwindow 110 158 100 back
++ lasttrainopen 170 158 100 back
+boss 170 happy down,front hold=n3redheld,r,56,40 g=172 k=.8
 * wait 1
 * sound clock-tick
 * wait 1.6
@@ -347,6 +346,7 @@ mei 170 plain wear=uniform hat=rail
 mei shock
 * wait .8
 運転士> … 赤[あか]い 傘[かさ] 。 | ...A {赤い red} {傘 umbrella}.
+* sound doors
 * sound leave
 * wait 1.6
 [station wide time=night weather=rain] The train has gone. Tadokoro puts the sign back on the umbrella stand.

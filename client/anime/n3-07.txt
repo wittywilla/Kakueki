@@ -231,11 +231,11 @@ haru proud
 * sound rimshot
 * wait .6
 % 十秒[じゅうびょう] | Ten Seconds
-[station wide time=night] Haru stands just inside the train, holding the rice cooker, and looks toward the front of the train.
+[station wide time=night] Haru stays on the platform by the open doors, holding the rice cooker, and looks toward the front of the train.
 * clock 0:00
 * noise none
 + lasttrainopen 170 158 100 back
-haru 170 puzzled hold,hold hold=n3ricecooker,both,90 g=172 k=.8 face=1
+haru 100 puzzled hold,hold hold=n3ricecooker,both,90 face=1
 attendant 284 plain wear=uniform face=-1
 ハル> 駅員[えきいん] さん 。 運転士[うんてんし] さん は 、 いつも あの ベンチ を 見[み]て=見る います=いる ね 。 | {駅員+さん Attendant}, the {運転士+さん driver} {見て+います is} {いつも always} {見て+います looking at} {あの that} {ベンチ bench}, {ね huh}?
 attendant shock
@@ -277,7 +277,7 @@ mei sad
 + bench 170 166 150 back
 yamamoto 170 sleepy hold,down wear=gakuran hold=n3textbook,l,48 pose=sit
 attendant 290 puzzled wear=uniform face=-1
-田所> … お客様[きゃくさま] 。 あした 、 試験[しけん] です よ 。 | ...{お客様 Sir}. The {試験 exam} {です is} {あした tomorrow}.
+田所> … 新[あたら]しい 駅員[えきいん] さん です か 。 | ...{です Are} (you) a {新しい new} {駅員+さん station attendant}?
 ? ケン は 、 どうして 小[ちい]さい 炊飯器[すいはんき] を 買[か]いました=買う か 。 | 三[さん]か月[げつ] だけ 使[つか]う から です 。 | お金[かね] が なかった=ない から です 。 | ごはん が 嫌[きら]い だ から です 。
 = small | It's for one person, for three months. The one for two is waiting at home. | Why did Ken buy a small rice cooker?
 ^ ケン は 三[さん]か月[げつ] だけ 、 一人[ひとり] で 住[す]みます 。 二人分[ふたりぶん] の 炊飯器[すいはんき] は 、 うち に ある から 、 小[ちい]さい の を 買[か]いました 。

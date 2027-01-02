@@ -296,7 +296,7 @@ attendant 240 sweat hold,hold wear=uniform hold=n3logbook,both,48 face=-1
 = gloves | White driver's gloves, and a card: 合格おめでとう. He knew about the exam, and he was proud. | What was in the present?
 ^ 白[しろ]い 手袋[てぶくろ] と 、 「 合格[ごうかく] おめでとう 」 の カード でした 。 お父[とう]さん は 、 なぎ が 運転士[うんてんし] に なる こと を 、 知[し]って いました 。
 ? プレゼント は 、 どこ の 店[みせ] の もの でした=です か 。 | となり の 駅[えき] の 前[まえ] の 店[みせ] 。 | 海[うみ] の 近[ちか]く の 店[みせ] 。 | この 駅[えき] の 中[なか] の 店[みせ] 。
-= shop | かわせみ台駅前: in front of Kawasemidai, the next station. It's the first real clue in five years, and it's one stop away. | Where did the present come from?
+= shop | かわせみ台駅前: in front of Kawasemidai, the next station. It's the first clue to where he went that night, and it's one stop away. | Where did the present come from?
 ^ ふた の シール に 、 「 かわせみ台[だい] 駅前[えきまえ] 」 と 書[か]いて ありました 。 となり の 駅[えき] です 。 五年前[ごねんまえ] の お父[とう]さん を 知[し]って いる 人[ひと] が 、 いる かもしれません 。
 ~ 歌わせてください asks for a chance. 歌ってください asks for a song.
 ^ 「 ～させて ください 」 は 、 自分[じぶん] が したい とき に 使[つか]います 。

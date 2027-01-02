@@ -131,7 +131,7 @@ kumada 284 sad wear=apron face=-1
 attendant 54 sad wear=uniform
 星野> くまだ さん も 、 知[し]って=知る いました=いる か 。 | {くまだ Kumada}, {知って+いました did} (you) {知って+いました know}, {も too}?
 kumada sweat
-くまだ> 熊[くま] は 、 細[こま]かい 時間[じかん] が わからない=わかる ん だ 。 冬[ふゆ] は 、 いつも 三[さん]か月[げつ] 寝[ね]て=寝る しまう から ね 。 | {熊 Bears} {わからない don't understand} {細かい precise} {時間 times}. In {冬 winter}, (I) {いつも always} {寝て+しまう sleep} for {三か月 three months}, {から+ね you see}.
+くまだ> 熊[くま] は 、 細[こま]かい 時間[じかん] が わからない=わかる ん だ 。 冬[ふゆ] は 、 三[さん]か月[げつ] も 眠[ねむ]い から ね 。 | {熊 Bears} {わからない don't understand} {細かい precise} {時間 times}. In {冬 winter}, (I) am {眠い sleepy} for {三か月+も three whole months}, {から+ね you see}.
 星野> … 知[し]って=知る いた=いる ん です ね 。 | ...(You) {知って+いた knew}, {ね didn't you}?
 * sound rimshot
 kumada sad
@@ -251,7 +251,7 @@ attendant cry
 kumada happy
 * sound sparkle
 * wait .8
-星野> ただし 、 来月[らいげつ] 、 また 来[き]ます=来る 。 その とき まで に 、 理由[りゆう] を 教[おし]えて=教える ください 。 | {ただし However}, (I) {来ます will come} {また again} {来月 next month}. By {その+とき then}, {教えて+ください please tell} (me) the {理由 reason}.
+星野> ただし 、 来月[らいげつ] 、 また 来[き]ます=来る 。 その とき まで に 、 だれ を 待[ま]って=待つ いる の か 、 教[おし]えて=教える ください 。 | {ただし However}, (I) {来ます will come} {また again} {来月 next month}. By {その+とき then}, {教えて+ください please tell} (me) {だれ who} (it) is.
 星野> … それ と 、 ココア を 、 もう 一杯[いっぱい] 。 | ...And {もう+一杯 one more} {ココア hot chocolate}.
 * sound rimshot
 [station mid time=night] Kumada and Tadokoro stand together on the empty platform.

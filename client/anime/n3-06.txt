@@ -62,7 +62,7 @@ kumada happy
 * noise none
 + n3party 170 60 150 back
 + n3micstand 276 200 110
-息子> それ で は 、 父[ちち] が 生[う]まれた=生まれる 日[ひ] の 話[はなし] から … 。 | {それ+で+は Well then}, (I will start) {から from} the {話 story} of the {日 day} (my) {父 father} was {生まれた born}... | off
+息子> それ で は 、 次[つぎ] は 、 父[ちち] が 生[う]まれた=生まれる 日[ひ] の 話[はなし] です 。 | {それ+で+は Well then}, {次 next} {です is} the {話 story} of the {日 day} (my) {父 father} was {生まれた born}. | off
 box> 息子[むすこ] の スピーチ は 、 もう 二時間[にじかん] 続[つづ]いて=続く いた=いる 。 | (Their) {息子 son's} {スピーチ speech} {続いて+いた had been going on} for {二時間 two hours} {もう already}.
 息子> 父[ちち] は 、 静[しず]かな=静か 子[こ] でした=です 。 二歳[にさい] の とき も 、 三歳[さんさい] の とき も 、 四歳[よんさい] の とき も … 。 | (My) {父 father} {でした was} a {静かな quiet} {子 child}. At {二歳 two}, at {三歳 three}, at {四歳 four}... | off
 * wait .6
@@ -237,7 +237,7 @@ kumada 300 happy wave,down wear=apron face=-1
 [station wide time=night] Kiyoshi and Kazuko stand just inside the open doors, looking down.
 + lasttrainopen 170 158 100 back
 tomoe 190 puzzled face=-1 g=172 k=.8
-isamu 148 sweat feet=slippers g=172 k=.8
+isamu 148 sweat feet=socks g=172 k=.8
 和子> また ？ 今度[こんど] は 、 ひも も ない のに 。 | {また Again}? {今度 This time}, (you) {ない don't even have} {ひも laces}.
 * sound rimshot
 * wait 1
@@ -257,7 +257,7 @@ attendant 90 plain wear=uniform
 * clock none
 * noise waves
 tomoe 216 happy face=-1
-isamu 124 happy feet=slippers
+isamu 124 happy feet=socks
 * wait 1.4
 清> … きれい だ な 。 | ...{きれい Beautiful}, {な isn't it}?
 和子> ええ 。 … 来年[らいねん] も 、 来[き]ましょう=来る 。 | {ええ Yes}. ...{来ましょう Let's come} {来年 next year}, {も too}.

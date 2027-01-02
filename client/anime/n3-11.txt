@@ -117,8 +117,8 @@ attendant sad
 くまだ> そう か 。 長[なが]い ね 。 | {そう+か I see}. (That) is {長い long}.
 fumi plain
 * wait 1
-田所> … あの 。 手紙[てがみ] を 出[だ]した=出す の は 、 水野[みずの] さん です か 。 | ...{あの Um}. {です Are} (you), {水野 Ms. Mizuno}, the one who {出した sent} the {手紙 letter}?
-水野> 二十三通[にじゅうさんつう] ね 。 | {二十三通 Twenty-three letters}.
+田所> … あの 。 手紙[てがみ] を 出[だ]した=出す の は 、 お客様[きゃくさま] です か 。 | ...{あの Um}. {です Is} {お客様 the customer} the one who {出した sent} the {手紙 letter}?
+水野> そう 。 水野[みずの] よ 。 二十三通[にじゅうさんつう] 、 書[か]いた=書く わ 。 | {そう Right}. {水野 Mizuno}. (I) {書いた wrote} {二十三通 twenty-three letters}.
 attendant shock
 * sound rimshot
 * wait .6

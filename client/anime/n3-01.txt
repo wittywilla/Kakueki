@@ -279,10 +279,10 @@ haru 360 laugh by=run
 + papercuphot 142 156 74
 + papercup 190 156 74
 * wait 1.8
-[station wide time=night cut=cut] The train stands at the platform with its doors shut and its lights on. It isn't moving.
+[station wide time=night cut=cut] The train stands at the platform with its lights on. It isn't moving.
 * clock 0:00
 * noise none
-+ lasttrain 170 166 100
++ lasttrain 432 190 170
 * wait 1.5
 * sound clock-tick
 * wait 2
@@ -334,8 +334,7 @@ mei sad
 [station wide time=night weather=rain] Rain. A soaked man in a suit holds a bright red umbrella that clearly isn't his.
 * clock 23:55
 * noise rain
-boss 130 sweat umb,down hold=umbrella,l,92
-* sound umbrella-open
+boss 130 sweat down,front hold=n3redheld,r,70,40
 kumada 300 puzzled wear=apron k=1.02
 + stall 316 194 100
 くまだ> その 傘[かさ] 、 お客[きゃく]さん の じゃない ね 。 | {その That} {傘 umbrella} {じゃない isn't} {お客さん+の yours}, {ね is it}?

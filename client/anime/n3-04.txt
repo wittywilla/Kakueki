@@ -132,7 +132,7 @@ yukopapa 140 sweat cheek,hold hold=n3handset,l,80;n3number,r,46 face=1
 kumada 284 cry wear=apron face=-1
 attendant 50 cry wear=uniform face=1
 goro 164 cry cheek,down hold=phone,l,38
-原田> この 番号[ばんごう] は … 先週[せんしゅう] から 、 わたし の です 。 | {この This} {番号 number}... has been {わたし mine} {から since} {先週 last week}.
+原田> この 番号[ばんごう] は … 今日[きょう] から 、 わたし の です 。 | {この This} {番号 number}... {です is} {わたし+の mine}, {から from} {今日 today}.
 原田> 父[ちち] に は 、 まだ 教[おし]えて=教える いません=いる 。 三年[さんねん] 、 電話[でんわ] して=する いない=いる ん です 。 | (I) {教えて+いません haven't told} (my) {父 father} {まだ yet}. {電話+して+いない Haven't called} in {三年 three years}.
 * wait .8
 男の人> … お父[とう]さん は 、 怒[おこ]って=怒る います=いる か 。 | ...{います Is} (your) {お父さん father} {怒って angry}? | phone
