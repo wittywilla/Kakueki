@@ -116,7 +116,7 @@ export const endingOf = (m, answers) => { if (!m.endings) return 'done'; const n
 // The question to go back to for the other ending: the one it names, or else the first one left wrong, or else the first one that can be.
 export const deciderOf = (m, answers) => { const talks = (m.scenes || []).flatMap(x => x.steps.filter(t => t.t === 'talk')); return m.endings?.find(e => e.end === 'oops')?.for || (talks.find(t => answers[t.n] === false) || talks.find(t => t.options.some(o => o.kind === 'wrong')) || talks[0])?.n; };
 export function parseStories(src) {
-  const stories = [], series = [], problems = [], warnings = [], ids = new Set(); let m = null, p = null, at = 0, chapter = null, prop_ = false, ask = null, branch = null, aside = null, talk = null, return_ = 0; const talks = [];
+  const stories = [], series = [], problems = [], warnings = [], ids = new Set(); let m = null, p = null, at = 0, chapter = null, prop_ = false, ask = null, branch = null, aside = null, talk = null, return_ = 0; const talks = [], afters = [];
   const say = (line, message) => { if (problems.length < MAX.problems) problems.push({ line, message }); };
   if (typeof src !== 'string') return { stories, series, problems: [{ line: 0, message: 'This isn\'t a text file.' }], warnings };
   if (src.length > MAX.file) return { stories, series, problems: [{ line: 0, message: `This file is too big: ${src.length} characters, and the most is ${MAX.file}. Try splitting it into two.` }], warnings };
@@ -162,9 +162,11 @@ export function parseStories(src) {
     else if (key === 'subtitles' && !shown) m.subtitles = ['on', 'first', 'off'].includes(val) ? val : no('@ subtitles is on, first or off.');
     else if (key === 'stamp' && !shown) m.stamp = stamp(val);
     else if (key === 'season' && shown) { const [a, jp, en, st] = fields(val), [n, count] = a.split(/\s+/); (m.seasons ||= []).push({ n: number(n || '', 'The season', 1, 99), count: number(count || '', 'How many episodes it has', 1, 99), jp: japanese(jp, 'The name of the season', MAX.title), en: text(en, 'The English name', MAX.title) }); if (st) no('@ season has three parts.'); }
+    else if (key === 'watch' && shown) { if (!['in order', 'any order'].includes(val)) no('@ watch is "in order" or "any order".'); m.watch = val; }
+    else if (key === 'after' && shown) { if (!ID.test(val)) no('@ after needs the name of the series to watch first, such as: @ after my-first-series'); if (val === m.id) no('A series can\'t come after itself.'); m.after = val; afters.push([at, m]); }
     else if (key === 'about') m.about = text(val, 'The description', MAX.english); else if (key === 'by') m.by = text(val, 'The name', 80);
     else if (key === 'studio' && shown) both('studio', 'The studio\'s Japanese name', 'The studio\'s English name'); else if (key === 'theme' && shown) m.theme = ID.test(val) ? val : no('@ theme is the name of a song, in small letters, such as my-first-theme.');
-    else no(`"@ ${key.slice(0, 30)}" isn't a setting for a ${shown ? 'series' : 'story'}.${near(key, shown ? ['studio', 'theme', 'season', 'about', 'cast', 'by', 'word'] : ['kind', 'series', 'person', 'cast', 'word', 'subtitles', 'stamp', 'about', 'by'])}`);
+    else no(`"@ ${key.slice(0, 30)}" isn't a setting for a ${shown ? 'series' : 'story'}.${near(key, shown ? ['studio', 'theme', 'season', 'watch', 'after', 'about', 'cast', 'by', 'word'] : ['kind', 'series', 'person', 'cast', 'word', 'subtitles', 'stamp', 'about', 'by'])}`);
   };
   const start = line => {
     need('A scene'); close(); ask = null; const g = /^\[([^\]]*)\]\s*(.*)$/.exec(line); if (!g) no('A scene looks like this: [room wide] Haru comes in.'); const [bg, cam, ...rest] = g[1].trim().split(/\s+/), o = {};
@@ -225,7 +227,13 @@ export function parseStories(src) {
       if (prop_ && (line[0] === '!' || /^[^|;]+?> /.test(line))) prop_ = false;
     } catch (e) { if (!(e instanceof Oops)) throw e; say(at, e.message); }
   }
-  at = lines.length; wrap(); return { stories, series, problems, warnings };
+  at = lines.length; wrap();
+  // A series can come after one that's further down, so this is checked at the end.
+  for (const [line, s] of afters) {
+    if (!series.some(x => x.id === s.after)) { say(line, `There's no series called "${s.after}" in this file.${near(s.after, series.map(x => x.id).filter(x => x !== s.id))}`); delete s.after; continue; }
+    const met = new Set([s.id]); for (let x = s; x?.after; x = series.find(y => y.id === x.after)) { if (x.after === s.id) { say(line, `${s.id} and ${x.id} each wait for the other, so nobody could tell which to watch first.`); delete s.after; break; } if (met.has(x.after)) break; met.add(x.after); }
+  }
+  return { stories, series, problems, warnings };
 }
 // Our own stories are checked by the tests, so here a problem is a mistake in the app.
 export const parseManga = src => { const r = parseStories(src); if (r.problems.length) throw new Error('Line ' + r.problems[0].line + ': ' + r.problems[0].message); return r.stories; };
