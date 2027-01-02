@@ -7,6 +7,11 @@ const s = n => (n === 1 ? '' : 's');
 export const WORDS = {
   title: ['Anime', 'アニメ'], intro: ['Short cartoons where you answer for the characters. Press the big button to start.', '短[みじか]い アニメ です 。 大[おお]きい ボタン を 押[お]して ください 。'],
   starthere: ['Start here', 'ここ から 始[はじ]めましょう'], continue: ['Continue', '続[つづ]き を 見[み]る'], nextep: ['Next episode', '次[つぎ] の 話[はなし]'], play: ['Play', '見[み]る'], alldone: ['You\'ve watched every episode!', '全部[ぜんぶ] 見[み]ました ！'], alldone2: ['More are on the way. Until then, pick any one to watch again.', '新[あたら]しい 話[はなし] を 待[ま]って いて ください 。 もう 一度[いちど] 見[み]る こと も できます 。'],
+  // The order to watch in.
+  inorder: ['Watch in order', '順番[じゅんばん] に 見[み]る アニメ'], anyorder: ['Watch in any order', 'どの 話[はなし] から 見[み]て も いい アニメ'], watchnext: ['Watch next', '次[つぎ] は これ'], another: ['Another episode', 'ほか の 話[はなし]'], missed: ['One you haven\'t watched yet', 'まだ 見[み]て いない 話[はなし]'], fornew: ['For newcomers to Japanese', 'はじめて の 人[ひと] の ため の 話[はなし]'],
+  first: (en, ja) => [`Watch “${en}” first`, `先[さき] に 「 ${ja} 」 を 見[み]て ください`], follows: (en, ja) => [`Comes after “${en}”`, `「 ${ja} 」 の 次[つぎ] に 見[み]る アニメ`],
+  playone: (en, ja) => [`Play “${en}”`, `「 ${ja} 」 を 見[み]る`], contone: (en, ja) => [`Continue “${en}”`, `「 ${ja} 」 の 続[つづ]き を 見[み]る`], finishedone: (en, ja) => [`You finished “${en}”!`, `「 ${ja} 」 を 見[み]ました ！`], allseen: ['You\'ve watched every episode of this series.', 'この シリーズ の 話[はなし] を 全部[ぜんぶ] 見[み]ました 。'],
+  early: n => [`This story goes in order, and you haven't watched episode ${n} yet.`, `この アニメ は 、 順番[じゅんばん] に 見[み]る と わかりやすい です 。 第[だい] ${n} 話[わ] を まだ 見[み]て いません 。`], earlyafter: (en, ja) => [`This story comes after “${en}”.`, `この アニメ は 、 「 ${ja} 」 の 次[つぎ] に 見[み]る と わかりやすい です 。`], thatfirst: ['Watch that one first', '先[さき] に それ を 見[み]る'], anyway: n => [`Play episode ${n} anyway`, `第[だい] ${n} 話[わ] を 見[み]る`], anywayone: ['Play this one anyway', 'この 話[はなし] を 見[み]る'],
   level: ['Level', 'レベル'], NEW: ['New to Japanese', 'はじめて'], order: ['Easiest first', 'やさしい 順[じゅん]'], search: ['Find a series or episode', 'アニメ を 探[さが]す'], show: ['Show', '見[み]せる もの'],
   all: ['All', '全部[ぜんぶ]'], fnew: ['Not watched yet', 'まだ 見[み]て いない'], fpart: ['Started', '途中[とちゅう]'], fdone: ['Watched', '見[み]た'],
   easy: ['Easy', 'やさしい'], medium: ['Medium', 'ふつう'], tricky: ['Tricky', '少[すこ]し 難[むずか]しい'], hard: ['Hard', '難[むずか]しい'],

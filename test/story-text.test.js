@@ -51,6 +51,10 @@ test('a series has a studio and a place for its song', () => {
   const r = parseStories('## night-train | N3 | 夜[よる]の 電車[でんしゃ] | The Night Train\n@ studio スタジオ | Studio\n@ theme night-train\n@ about A story.'); assert.deepEqual(r.problems, []);
   assert.equal(r.series[0].theme, 'night-train'); assert.equal(r.series[0].studio.en, 'Studio'); assert.equal(r.stories.length, 0);
 });
+test('a series says how it\'s watched, and what comes before it', () => {
+  const two = (a, b = '') => `## day-train | N5 | 電車[でんしゃ] | The Day Train\n${a}\n## night-train | N5 | 電車[でんしゃ] | The Night Train\n${b}`, r = parseStories(two('@ after night-train', '@ watch any order')); assert.deepEqual(r.problems, []); assert.equal(r.series[0].after, 'night-train', 'it can be further down'); assert.equal(r.series[0].watch, undefined); assert.equal(r.series[1].watch, 'any order');
+  bad(two('@ watch backwards'), 2, /in order" or "any order/); bad(two('@ watch'), 2, /any order/); bad(two('@ after night-trian'), 2, /no series called "night-trian".*night-train/); bad(two('@ after'), 2, /needs the name/); bad(two('@ after day-train'), 2, /after itself/); bad(two('@ after night-train', '@ after day-train'), 2, /each wait for the other/); bad('# one | N5 | 雨[あめ] | Rain\n@ after night-train', 2, /isn't a setting for a story/);
+});
 
 test('a choice leads to its own scenes', () => {
   const r = parseStories(`# pick | N5 | 道[みち] | The Road\n@ kind anime\n[street wide] A road.\nharu C happy\nハル> どっち？ | Which way?\n&? Which way?\n& 右[みぎ] | Right | right | You went right.\n[park wide] A park.\nharu C happy\nハル> 公園[こうえん]だ。 | A park.\n& 左[ひだり] | Left | left | You went left.\n[shop wide] A shop.\nharu C happy\nハル> 店[みせ]だ。 | A shop.`);

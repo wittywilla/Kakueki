@@ -37,7 +37,7 @@ const OPEN = {
   N2: g => [[`天気[てんき] が 怪[あや]しい=:uncertain です ね 。 ${stop(g)} まで 、 無事[ぶじ]に=:safely 着[つ]ける=着く と いい んです が 。`, `The weather doesn't look good. I hope we get to ${g[2]} all right.`]],
   N1: g => [[`今度[こんど] こそ 、 ${stop(g)} まで 無事[ぶじ]に=:safely たどり着[つ]きたい=:want to make it です ね 。`, `This time I'd really like us to make it to ${g[2]}.`]],
 };
-const HELD = { card: { NEW: ['カード が あります 。', 'I have a card.'], N5: ['カード を 持[も]って=持つ います 。', 'I have my card.'], N3: ['カード の 残高[ざんだか]=:balance は 、 まだ ある はず です 。', 'There should still be money on the card.'] }, cash: { N5: ['今日[きょう] は 、 お金[かね] で 払[はら]います=払う 。', "We'll pay with money today."], N3: ['小銭[こぜに]=:small change も 用意[ようい] して=する おきました=:did in advance 。', 'I got some small change ready, too.'] } };
+const HELD = { card: { NEW: ['カード が あります 。', 'I have a card.'], N5: ['カード を 持[も]って=持つ います 。', 'I have my card.'], N3: ['カード の 残高[ざんだか]=:balance は 、 まだ ある はず です 。', 'There should still be money on the card.'] }, cash: { N5: ['今日[きょう] は 、 お金[かね] で 払[はら]います=払う 。', "We'll pay in cash today."], N3: ['小銭[こぜに]=:small change も 用意[ようい] して=する おきました=:did in advance 。', 'I got some small change ready, too.'] } };
 
 const bus = {
   id: 'a-bus', title: 'バスで 行[い]こう', en: 'Get on the bus', place: 'Five kinds of bus, and a different story at each level', scene: 'bus', icon: '運', level: 1,
@@ -53,7 +53,7 @@ const bus = {
     first: ['はじめてのバス', 'Your first bus', 'cheer', 'Door, card, seat, button, thank you. That\'s all there is to it, and now you know it.', 'ドア 、 カード 、 ボタン 。 全部[ぜんぶ] できました=できる ね 。'],
     smooth: ['ぴったり到着', 'Right where you wanted', 'proud', 'Right door, right button, right stop. Mike tried to thank the button as well.', 'いい ドア 、 いい ボタン 、 いい バス停[てい] でした 。'],
     twice: ['ピッ、そしてピッ', 'Beep on, beep off', 'cheer', 'One tap to get on and one to get off, and the bus worked out the rest.', '乗[の]る とき と 降[お]りる とき 、 二回[にかい] ピッ と しました=する 。'],
-    ticket: ['整理券マスター', 'Master of the little ticket', 'proud', 'You took a number, found it on the board and paid just that. It feels a bit like bingo.', '番号[ばんごう] を 見[み]て=見る 、 正[ただ]しく=正しい 払[はら]いました=払う 。 ビンゴ=:bingo みたい です ね 。'],
+    ticket: ['整理券マスター', 'Master of the little ticket', 'proud', 'You took a number, found it on the board and paid just that. It feels a little like bingo.', '番号[ばんごう] を 見[み]て=見る 、 正[ただ]しく=正しい 払[はら]いました=払う 。 ビンゴ=:bingo みたい です ね 。'],
     exact: ['小銭の音', 'The sound of coins', 'happy', 'No card, no trouble. The coins rattled down the fare box, and the driver gave you a nod.', 'カード が なくて も 、 大丈夫[だいじょうぶ] です 。 小銭[こぜに]=:small change の いい 音[おと] が しました=する 。'],
     quiet: ['静かなバス', 'The quiet little bus', 'sleepy', 'No announcements at all, only words on a screen, and you still got off in the right place.', '声[こえ] は ありません でした 。 でも 、 画面[がめん]=:screen を 見[み]て=見る 、 降[お]りました=降りる 。'],
     helped: ['みんな親切', 'Everyone was so kind', 'love', 'You got a little mixed up, and half the bus helped. Somebody gave Mike a piece of candy.', '少[すこ]し 迷[まよ]いました=迷う が 、 みんな が 助[たす]けて=助ける くれました 。'],
@@ -144,7 +144,7 @@ const bus = {
   },
   async early(s, x) {
     await s.say('ミケ', `あれ ？ 次[つぎ] は ${stop(x)} です よ 。`, `Huh? The next one is ${x[2]}.`);
-    return s.choose(L('You pressed the button a bit too soon. The bus is slowing down.', 'ボタン を 早[はや]く=早い 押[お]して=押す しまいました 。 どう します=する か 。'), [
+    return s.choose(L('You pressed the button a little too soon. The bus is slowing down.', 'ボタン を 早[はや]く=早い 押[お]して=押す しまいました 。 どう します=する か 。'), [
       O('すみません 、 間違[まちが]えました=間違える 。', 'Sorry, I made a mistake.', 'good', 'The driver says "はい、大丈夫ですよ" and carries on. It happens every day.', '「 はい 、 大丈夫[だいじょうぶ] です よ 。 」 よく ある こと です 。', 'stay'),
       O('ここ で 降[お]りて=降りる 、 歩[ある]きます=歩く 。', "I'll get off here and walk.", 'okay', "Why not? It's only a stop or two.", '近[ちか]い から 、 歩[ある]いて=歩く も 行[い]けます=行ける 。', 'off'),
     ]);
@@ -196,7 +196,7 @@ const bus = {
   },
   // N2: the notice at the stop, before anything moves.
   async warning(s, line, goal) {
-    const end = line[6]; return s.notice({ rows: [['強風[きょうふう]=:strong winds に 伴[ともな]う 運行[うんこう]=:service の お知[し]らせ', 'Service notice: strong winds'], [`${stop(end)} 方面[ほうめん]=:direction の 便[びん]=:service は 、 風[かぜ] が 収[おさ]まる=:die down まで 、 運休[うんきゅう]=:not running いたします=:do (humble) 。`, `Services towards ${end[2]} are suspended until the wind dies down.`], [`${stop(goal)} を 経由[けいゆ]=:going via する 便[びん]=:service は 、 通常[つうじょう] どおり=:as usual 運行[うんこう]=:running して=する おります=:is (humble) 。`, `Services via ${goal[2]} are running as normal.`]],
+    const end = line[6]; return s.notice({ rows: [['強風[きょうふう]=:strong winds に 伴[ともな]う 運行[うんこう]=:service の お知[し]らせ', 'Service notice: strong winds'], [`${stop(end)} 方面[ほうめん]=:direction の 便[びん]=:service は 、 風[かぜ] が 収[おさ]まる=:die down まで 、 運休[うんきゅう]=:not running いたします=:do (humble) 。`, `Services toward ${end[2]} are suspended until the wind dies down.`], [`${stop(goal)} を 経由[けいゆ]=:going via する 便[びん]=:service は 、 通常[つうじょう] どおり=:as usual 運行[うんこう]=:running して=する おります=:is (humble) 。`, `Services via ${goal[2]} are running as normal.`]],
       prompt: L(`You're going to ${goal[1]}. What does the notice say?`, `${stop(goal)} へ 行[い]きたい=行く です 。 お知[し]らせ に は 、 何[なん] と 書[か]いて=書く あります か 。`), answer: 'ok', good: L('運休 means not running, and 通常どおり means as usual. Your bus is fine.', '「 運休[うんきゅう] 」 は 休[やす]み 、 「 通常[つうじょう] どおり 」 は いつも と 同[おな]じ です 。'),
       options: s.shuffle([[`${stop(goal)} まで は 、 いつも どおり 走[はし]って=走る いる 。`, `Buses run as usual as far as ${goal[2]}.`, 'ok'], ['すべて の バス が 止[と]まって=止まる いる 。', 'All buses have stopped.', 'all'], [`${stop(end)} まで は 行[い]ける=行ける が 、 遅[おく]れて=遅れる いる 。`, `They go to ${end[2]}, but late.`, 'late']]) });
   },
@@ -212,7 +212,7 @@ const bus = {
     await s.scene('go-busin', { cls: 'moving', holds: 'pram', riders: ['rabbit', '', 'bear', 'shiba'], ms: 700, text: L('Someone gets on with a baby in a stroller and two bags.', 'ベビーカー=:stroller の 人[ひと] が 乗[の]って=乗る きました 。 荷物[にもつ] も 多[おお]い です 。') });
     await s.say(voice, 'ベビーカー=:stroller や 車[くるま]いす=:wheelchair を ご利用[りよう]=:using (polite) の お客様[きゃくさま] に 、 場所[ばしょ] を お譲[ゆず]り=:giving up ください 。', 'Please make room for passengers with strollers and wheelchairs.');
     return !!(await s.choose(L('What do you say?', '何[なん] と 声[こえ] を かけます=かける か 。'), [
-      O('よろしければ 、 お荷物[にもつ] お持[も]ち しましょう か 。', 'Shall I hold your bags, if you like?', 'good', 'よろしければ leaves them free to say no, and お持ちしましょうか is a humble offer.', '「 よろしければ 」 が ある と 、 断[ことわ]りやすい=:easy to refuse です 。', 1),
+      O('よろしければ 、 お荷物[にもつ] お持[も]ち しましょう か 。', 'I can hold your bags, if you like.', 'good', 'よろしければ leaves them free to say no, and お持ちしましょうか is a humble offer.', '「 よろしければ 」 が ある と 、 断[ことわ]りやすい=:easy to refuse です 。', 1),
       O('荷物[にもつ] 、 持[も]って=持つ あげます 。', "I'll hold your bags for you.", 'okay', 'Kind, but てあげます sounds like you\'re doing them a big favor. ましょうか is softer.', '「 て あげます 」 は 、 少[すこ]し 偉[えら]そう=:high and mighty に 聞[き]こえます=聞こえる 。', 1),
       O('大変[たいへん] そう です ね 。', 'That looks like hard work.', 'okay', 'True, and they smile. An actual hand would be even nicer.', '気持[きも]ち は 伝[つた]わります=伝わる 。 手伝[てつだ]う と もっと いい です ね 。', 0),
     ]));
