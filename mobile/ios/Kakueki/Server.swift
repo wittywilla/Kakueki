@@ -1,8 +1,20 @@
 import Foundation
 
-/// The one server this app talks to. Everything else opens in the browser.
+/// The full app has the whole course inside, and a server is optional. Kakueki Lite needs one.
+enum Edition {
+    #if FULL
+    static let full = true
+    #else
+    static let full = false
+    #endif
+    static var name: String { full ? "full" : "lite" }
+}
+
+/// The one place this app shows: a server, or the course inside the full app. Everything else opens in the browser.
 struct Server: Equatable {
     static let demo = Server("https://kakueki.app/demo/", path: "/demo/")!
+    /// Progress is stored under this address, so it must never change.
+    static let inside = Server(inside: "\(InsidePages.scheme)://app/")
     let url: URL
     private let path: String
 
@@ -20,7 +32,10 @@ struct Server: Equatable {
         self.path = path
     }
 
+    private init(inside: String) { url = URL(string: inside)!; path = "/" }
+
     var isDemo: Bool { self == .demo }
+    var isInside: Bool { self == .inside }
 
     func owns(_ other: URL?) -> Bool {
         guard let other, let parts = URLComponents(url: other.standardized, resolvingAgainstBaseURL: true), parts.user == nil else { return false }

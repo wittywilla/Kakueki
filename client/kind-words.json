@@ -1,0 +1,37 @@
+{
+  "about": "Words a report can't contain unless they're marked as a quote from Kakueki. client/reporting.js says how they're matched, and server/REPORTING.md describes it for other servers. Words that also have an ordinary meaning, or that ordinary Japanese can contain, are left out on purpose: letting a rude one through is better than stopping a learner.",
+  "en": {
+    "swear": ["fuck", "fucker", "fuckin", "motherfucker", "motherfuckin", "fuckwit", "fuckhead", "shit", "shitty", "shithead", "bullshit", "asshole", "arsehole", "dumbass", "jackass", "bitch", "bitches", "bastard", "cunt", "twat", "wanker", "dickhead", "douchebag", "kusoyaro", "stfu", "gtfo"],
+    "slur": ["nigger", "nigga", "faggot", "fag", "tranny", "retard", "retarded", "spic", "chink", "gook", "jap", "wetback", "raghead", "towelhead", "kikes", "paki", "shemale", "subhuman", "mongoloid"],
+    "sexual": ["porn", "porno", "blowjob", "handjob", "dildo", "jizz", "pussy", "dick", "horny", "masturbate", "masturbating", "gangbang", "cumshot", "hentai", "deepthroat", "chinko", "manko"],
+    "threat": ["kys"]
+  },
+  "enPhrases": {
+    "threat": [
+      [["i'll", "ill", "i will", "i'm going to", "im going to", "i'm gonna", "im gonna", "we'll", "we will", "gonna", "going to"], ["kill", "murder", "stab", "shoot", "rape", "strangle", "beat up", "hurt"], ["you", "u", "him", "her", "them", "your"]],
+      [["want to", "wanna"], ["kill", "murder", "stab", "shoot", "rape", "strangle", "beat up"], ["you", "u", "him", "her", "them", "your"]],
+      [["kill"], ["yourself", "your self", "urself"]],
+      [["hope you", "hope u", "wish you", "wish you would"], ["die", "all die", "get hurt"]],
+      [["go die", "go and die"]],
+      [["i know where you live", "we know where you live"]]
+    ]
+  },
+  "ja": {
+    "swear": [["くそったれ"], ["くそ野郎"], ["くそやろう", "hira kanji"], ["くそばばあ"], ["くそじじい"], ["くそげー", "hira"], ["クソ", "kata", "kata"], ["糞野郎"], ["糞ったれ"], ["糞ゲー"], ["糞アプリ"], ["糞が"], ["ファック", "", "ス"], ["ビッチ", "kata", "kata"], ["くたばれ"], ["クタバレ"]],
+    "slur": [["キチガイ"], ["きちがい", "い"], ["気違い"], ["基地外"], ["チョン公"], ["チョンコ"], ["支那人"], ["シナ人"], ["三国人"], ["土人", "", "形"], ["穢多"], ["ニガー", "kata", "kata"], ["黒んぼ"], ["クロンボ"], ["知恵遅れ"], ["ガイジ", "kata", "ンア"]],
+    "sexual": [["ちんこ", "ぱパ"], ["チンコ", "kata"], ["ちんぽ"], ["チンポ", "kata", "kata"], ["まんこ", "hira"], ["マンコ", "kata", "kata"], ["やりまん"], ["ヤリマン"], ["売女"], ["フェラチオ"], ["中出し"], ["セックスし", "kata"]],
+    "threat": [["死ね", "", "ばなるまたず"], ["氏ね", "", "ばなるまたず"], ["ぶっ殺"], ["ぶち殺"], ["ぶっころ"], ["殺してやる"], ["ころしてやる"], ["殺すぞ"], ["ころすぞ"], ["お前を殺"], ["おまえを殺"], ["貴様を殺"], ["てめえを殺"]]
+  },
+  "jaAlone": { "threat": ["しね", "しねよ", "しねや"] },
+  "sets": { "hira": "ぁ-ゖー", "kata": "ァ-ヶー", "kanji": "一-龠々" },
+  "private": [
+    ["email", "()([a-z\\u{C0}-\\u{2AF}\\u{370}-\\u{1FFF}\\u{3040}-\\u{30FF}\\u{3400}-\\u{9FFF}\\u{AC00}-\\u{D7AF}\\d._%+-]{1,64} ?(?:@|\\(at\\)|\\[at\\]) ?[a-z\\u{C0}-\\u{2AF}\\u{370}-\\u{1FFF}\\u{3040}-\\u{30FF}\\u{3400}-\\u{9FFF}\\u{AC00}-\\u{D7AF}\\d-]+(?:\\.[a-z\\u{C0}-\\u{2AF}\\u{370}-\\u{1FFF}\\u{3040}-\\u{30FF}\\u{3400}-\\u{9FFF}\\u{AC00}-\\u{D7AF}\\d-]+)+)()", ""],
+    ["phone", "(^|[^\\d.,¥$€/:-])((?:\\+\\d{1,3}[ .-]?)?\\(?\\d{2,5}\\)?[ .-]\\d{1,4}[ .-]\\d{3,4})($|[^\\d,:/-])", "phone"],
+    ["phone", "(^|[^\\d.,¥$€/:-])(\\+\\d{9,14}|0[5789]0\\d{8})($|[^\\d])", ""],
+    ["address", "()(〒 ?\\d{3}-?\\d{4})()", ""],
+    ["address", "()([一-龠ヶァ-ヴー]{1,6}[都道府県][一-龠ぁ-ヿヶ]{1,8}[市区町村郡][一-龠ぁ-ヿヶ]{0,10}\\d+(?:丁目|番地?|-)\\d*(?:番地?|号|-\\d+)*)()", ""],
+    ["address", "(^|[^a-z0-9_])(\\d{1,5} (?:[nsew]\\.? )?[a-z]+(?: [a-z]+)? (?:street|avenue|ave|road|rd|lane|boulevard|blvd|drive)\\b)([ ,.]*(?:$|\\n|[a-z]+,? [a-z]{2}\\b|apt|unit|#|\\d{5}|[a-z]{1,2}\\d))", ""],
+    ["address", "(^|[^\\d.])((?:\\d{1,3}\\.){3}\\d{1,3})($|[^\\d.]|\\.(?:$|[^\\d]))", "ip"]
+  ],
+  "wide": {"ｦ": "ヲ", "ｧ": "ァ", "ｨ": "ィ", "ｩ": "ゥ", "ｪ": "ェ", "ｫ": "ォ", "ｬ": "ャ", "ｭ": "ュ", "ｮ": "ョ", "ｯ": "ッ", "ｰ": "ー", "ｱ": "ア", "ｲ": "イ", "ｳ": "ウ", "ｴ": "エ", "ｵ": "オ", "ｶ": "カ", "ｷ": "キ", "ｸ": "ク", "ｹ": "ケ", "ｺ": "コ", "ｻ": "サ", "ｼ": "シ", "ｽ": "ス", "ｾ": "セ", "ｿ": "ソ", "ﾀ": "タ", "ﾁ": "チ", "ﾂ": "ツ", "ﾃ": "テ", "ﾄ": "ト", "ﾅ": "ナ", "ﾆ": "ニ", "ﾇ": "ヌ", "ﾈ": "ネ", "ﾉ": "ノ", "ﾊ": "ハ", "ﾋ": "ヒ", "ﾌ": "フ", "ﾍ": "ヘ", "ﾎ": "ホ", "ﾏ": "マ", "ﾐ": "ミ", "ﾑ": "ム", "ﾒ": "メ", "ﾓ": "モ", "ﾔ": "ヤ", "ﾕ": "ユ", "ﾖ": "ヨ", "ﾗ": "ラ", "ﾘ": "リ", "ﾙ": "ル", "ﾚ": "レ", "ﾛ": "ロ", "ﾜ": "ワ", "ﾝ": "ン", "ﾞ": "゛", "ﾟ": "゜", "｡": "。", "｢": "「", "｣": "」", "､": "、", "･": "・", "ｶﾞ": "ガ", "ｷﾞ": "ギ", "ｸﾞ": "グ", "ｹﾞ": "ゲ", "ｺﾞ": "ゴ", "ｻﾞ": "ザ", "ｼﾞ": "ジ", "ｽﾞ": "ズ", "ｾﾞ": "ゼ", "ｿﾞ": "ゾ", "ﾀﾞ": "ダ", "ﾁﾞ": "ヂ", "ﾂﾞ": "ヅ", "ﾃﾞ": "デ", "ﾄﾞ": "ド", "ﾊﾞ": "バ", "ﾋﾞ": "ビ", "ﾌﾞ": "ブ", "ﾍﾞ": "ベ", "ﾎﾞ": "ボ", "ｳﾞ": "ヴ", "ﾊﾟ": "パ", "ﾋﾟ": "ピ", "ﾌﾟ": "プ", "ﾍﾟ": "ペ", "ﾎﾟ": "ポ", "￥": "¥", "￠": "¢", "￡": "£", "’": "'", "‘": "'"}
+}

@@ -1,0 +1,181 @@
+# a-bus-cat-2 | N5 | 海[うみ] まで | To the Sea
+@ kind anime
+@ series the-cat-who-took-the-bus 2
+@ subtitles on
+@ about On Thursday, the cat stays on the bus until the very last stop. Chinatsu has a break of ten minutes, and a question.
+@ stamp wavy double #1F4E7A #A8480A | 海まで | HALF A BENCH | wave 50 56 120; paw 82 30 36 ink=2
+@ cast ちなつ nagisa I Chinatsu
+@ cast きく tomoe G Kiku
+@ cast そうた minato A Sota
+@ cast サラ aisha Z Sara
+@ word 三番[さんばん] | number three
+@ word 右回[みぎまわ]り | around to the right
+@ word 左回[ひだりまわ]り | around to the left
+@ word 市場[いちば] | a market
+@ word 分[ふん] | a minute
+@ word どちら | which (of two)
+@ word 降[お]りない | not get off
+@ word 待[ま]って | waiting
+@ word 首輪[くびわ] | a collar
+@ word 楽[たの]しい | fun
+@ word 八分[はちふん] | eight minutes
+@ word います | is there (people and animals)
+@ word 四秒[よんびょう] | four seconds
+@ word みどり | green
+@ word かご | a basket
+@ word 名前[なまえ] | a name
+@ word サラ | Sara, a name
+@ word ちなつ | Chinatsu, a name
+@ word きく | Kiku, a name
+@ word そうた | Sota, a name
+[xn5knote2 close] The back page of the notebook. Monday: hospital. Tuesday: school. Wednesday: market. Thursday: a question mark.
+* noise none
+* sound write
+* wait .6
+ちなつ> … 木曜日[もくようび] は 、 どこ です か 。 | ...{どこ+です+か Where is} (it) on {木曜日 Thursday}? | off
+* titles
+% 猫[ねこ] が 、 降[お]りない | The Cat Stays On
+[xn5kbus wide cut=fade] Thursday morning. The bus isn't moving. The cat sits in the basket on the seat, and doesn't move.
+* noise none
++ xn5kcatbasket 192 150 100
+tomoe 104 puzzled pose=sit
+minato 246 puzzled
+nagisa 304 puzzled wear=uniform hat=driver
+ちなつ> 市場[いちば] です 。 … お客[きゃく]さん 、 降[お]りない=降りる ん です か 。 | (This) {です is} the {市場 market}. ...{お客さん Passenger}, {降りない+ん+です+か aren't} (you) {降りない+ん+です+か getting off}?
+* wait .6
+* sound purr
+きく> 私[わたし] も 、 今日[きょう] は 降[お]りない=降りる よ 。 | {私 I'm} {降りない not getting off} {今日 today}, {も either}.
+ちなつ> え ？ でも 、 買[か]い物[もの] は … ？ | {え Huh}? {でも But} (your) {買い物 shopping}...?
+きく> いい の 。 猫[ねこ] の ほう が 、 大事[だいじ] 。 | (That's) {いい okay}. The {猫 cat} (is) {ほう+が more} {大事 important}.
+そうた> ぼく も 、 降[お]りません=降りる 。 学校[がっこう] は 、 夜[よる] な ん です 。 | {ぼく I} (am) {降りません not getting off}, {も either}. (My) {学校 school} {な+ん+です is} {夜 at night}.
+[xn5kfront mid] Chinatsu is back at the wheel. This has never happened before.
+nagisa 170 sweat wear=uniform hat=driver
++ xn5kwheel 170 196 100
+* noise motor
+ちなつ> … 次[つぎ] は 、 海[うみ] です 。 十分[じゅっぷん] 、 止[と]まります=止まる 。 | ...{次 Next} {です is} the {海 sea}. (We) {止まります will stop} for {十分 ten minutes}.
+そうた> … 猫[ねこ] は 、 知[し]って=知る いる ん です ね 。 | ...The {猫 cat} {知って+いる+ん+です knows} (that), doesn't she? | off
+[xn5ksea wide] The bus stands by the sea. A second Number 3 has stopped on the other side of the road, and it points the other way. An old man sits at one of its windows, and looks at the town.
+* noise waves
++ xn5kbus3m 196 150 92 back
++ xn5kbus3 290 192 92
+* sound bus-door
+* wait 1
+[xn5ksea mid] The other driver, Sara, waves, and comes over. Chinatsu thinks about her passenger.
+aisha 96 happy wear=uniform up,down
+nagisa 240 puzzled wear=uniform hat=driver
+サラ> ちなつ さん ！ 右回[みぎまわ]り は 、 どう です か ！ | {ちなつ Chinatsu}! {どう+です+か How is} (it) {右回り around to the right}?!
+ちなつ> … 猫[ねこ] が 、 乗[の]って=乗る いる ん です 。 | ...A {猫 cat} {乗って+いる+ん+です is riding} (with me).
+?> サラ | 右回[みぎまわ]り と 左回[ひだりまわ]り 、 どちら が 、 楽[たの]しい です か 。 | {右回り Around to the right} {と and} {左回り around to the left}, {どちら which} {です+か is} (more) {楽しい fun}? | ちなつ
+- right | 右回[みぎまわ]り の ほう が 、 楽[たの]しい です 。 | {右回り Around to the right} {です is} {ほう+が more} {楽しい fun}.
+- near | 右回[みぎまわ]り より 、 楽[たの]しい です 。 | (It) {です is} (more) {楽しい fun} {より than} {右回り around to the right}. | 右回[みぎまわ]り より ？ … 左回[ひだりまわ]り の ほう が 、 いい ん です か ？ | {より Than} {右回り around to the right}? ...{左回り Around to the left} {ん+です+か is} {ほう+が+いい better}?
+- wrong | はい 、 楽[たの]しい です 。 | {はい Yes}, (it) {です is} {楽しい fun}. | 「 はい 」 じゃない です よ 。 どちら です か 。 | (It) {じゃない+です isn't} "{はい yes}". {どちら+です+か Which one is} (it)?
+* sound bus-go
+* wait .5
+% 十分[じゅっぷん] | Ten Minutes
+[xn5ksea wide] Sara has driven off. Now the cat jumps out, and walks toward a bench. Chinatsu follows with long, quiet steps.
+* noise waves
++ xn5kbench 170 176 130 back
++ xn5kcatwalk 214 190 90
+nagisa 294 sweat wear=uniform hat=driver pose=walk face=-1
+* wait .8
+きく> 時間[じかん] は 、 あと 何分[なんぷん] ？ | {何分 How many minutes} (are) {あと left}? | off
+ちなつ> … 八分[はちふん] です 。 | ...(It) {です is} {八分 eight minutes}.
+[xn5ksea wide] The cat sits on the left half of the bench. She looks at the sea. The right half is empty.
++ xn5kbench 170 176 130 back
++ xn5kcatback 138 146 90
+* wait 1.4
+ちなつ> … ここ 、 いい です か 。 | ...{です+か Is} (it) {いい okay} (to sit) {ここ here}? | off
+* sound cat-meow
+[xn5ksea wide] Chinatsu sits down on the right half. The cat looks at her for a moment, and moves over by exactly one cat. Kiku has come, too.
++ xn5kbench 170 176 130 back
+nagisa 204 puzzled pose=sit wear=uniform hat=driver g=186
+tomoe 290 plain
++ xn5kcat 118 148 90
+* wait .8
+* mark bench
+* mark days
+ちなつ> … ここ は 、 だれ か の 場所[ばしょ] な ん です ね 。 | ...{ここ This} {な+ん+です is} {だれ+か+の somebody's} {場所 place}, isn't it?
+* wait .6
+* sound cat-meow
+?> ちなつ | ここ で 、 だれ か を 待[ま]って=待つ いる ん です か 。 | {待って+いる+ん+です+か Are} (you) {待って+いる+ん+です+か waiting for} {だれ+か somebody} {ここ+で here}? | きく
+- right | うん 。 だれ か を 、 待[ま]って=待つ いる ん だ よ 。 | {うん Yes}. (She) {待って+いる+ん+だ is waiting for} {だれ+か somebody}.
+- near | うん 。 だれ か が 、 待[ま]って=待つ いる ん だ よ 。 | {うん Yes}. {だれ+か Somebody} {待って+いる+ん+だ is waiting}. | だれ か が ？ … だれ も 、 いません=いる よ 。 | {だれ+か Somebody}? ...(There) {いません isn't} {だれ+も anybody}.
+- wrong | うん 。 バス を 、 待[ま]って=待つ いる ん だ よ 。 | {うん Yes}. (She) {待って+いる+ん+だ is waiting for} the {バス bus}. | バス ？ … バス は 、 あそこ です 。 今[いま] 、 降[お]りました=降りる 。 | The {バス bus}? ...The {バス#2 bus} {です is} {あそこ over there}. (She) {降りました got off} (it) just {今 now}.
+&= before
+[xn5kbus wide] On Monday, a cat got on the Number 3. She had no basket, so Kiku lent hers.
++ xn5kcatbasket 192 150 100
+tomoe 104 love pose=sit
+minato 266 puzzled hold,down hold=xn5kleek,l,100
+ちなつ> 動物[どうぶつ] は 、 かご の 中[なか] に お願[ねが]いします=お願いする 。 | {動物 Animals} {かご+の+中+に in a basket}, {お願いします please}. | off
+&= good | 半分[はんぶん] の ベンチ | Half a Bench | 右回りのほうが楽しい compares two things. を marks who you wait for: だれかを待っています.
+^ 「 だれ か を 待[ま]つ 」 と 「 だれ か が 待[ま]つ 」 は 、 ちがいます 。
+[xn5ksea wide] Kiku stands next to the bench, and looks where the cat looks. There's nobody.
++ xn5kbench 170 176 130 back
+nagisa 204 gentle pose=sit wear=uniform hat=driver g=186
++ xn5kcat 118 148 90
+tomoe 290 gentle
+きく> … 来[く]る と いい ね 。 | ...(I) hope (they) {来る come}.
+* wait .8
+&= oops for=2 | バス を 待[ま]って います | Waiting for the Bus | Kiku said that the cat is waiting for the bus, but she has just got off it. だれかを待つ is "wait for somebody".
+^ 「 だれ か を 待[ま]つ 」 の 「 を 」 は 、 大切[たいせつ] です 。
+[xn5ksea wide] The cat turns around and looks at Chinatsu, as if somebody had called her.
++ xn5kbench 170 176 130 back
+nagisa 204 puzzled pose=sit wear=uniform hat=driver g=186
++ xn5kcat 118 148 90
+* sound cat-meow
+ちなつ> … え ？ バス です か ？ | ...{え Huh}? {です+か Is} (it) the {バス bus}?
+* sound cat-meow
+* wait .5
+&= always
+% みどり の 首輪[くびわ] | The Green Collar
+[xn5ksea mid] The wind blows. Something on the cat's green collar shines. Chinatsu bends down to it.
++ xn5kbench 150 240 190 back
++ xn5kcat 104 196 140
+nagisa 226 puzzled wear=uniform hat=driver lean=-8
+* sound wind-chime
+ちなつ> … 首輪[くびわ] に 、 何[なに] か ある … 。 | ...(There) {ある is} {何+か something} {に on} (her) {首輪 collar}...
+[xn5ktag close] A small yellow tag on a green collar. It has one word on it: バス.
+* wait 1
+ちなつ> … 「 バス 」 。 | ..."{バス Bus}." | off
+* mark tag
+* wait .8
+[xn5ksea mid] Chinatsu has read the tag. She nods, very seriously.
++ xn5kbench 150 240 190 back
++ xn5kcat 104 196 140
+nagisa 226 proud wear=uniform hat=driver
+ちなつ> … はい 。 バス が 、 好[す]き な ん です ね 。 | ...{はい Yes}. (You) {好き+な+ん+です like} {バス buses}, don't you?
+* wait .5
+* sound cat-meow
+* wait .5
+[xn5ksea wide] Chinatsu runs back to the bus with one hand on her cap. Kiku and Sota wait at the door.
++ xn5kbus3 232 168 100 back
+nagisa 84 shock wear=uniform hat=driver pose=run face=1
+tomoe 190 laugh
+minato 262 sweat
+そうた> ちなつ さん ！ あと 四秒[よんびょう] です ！ | {ちなつ Chinatsu}! (There) {です are} {四秒 four seconds} {あと left}!
+* sound bus-door
+* sound bus-go
+* wait .6
+[xn5ksea wide time=evening] The same bench in the evening, and it's empty. An old man stands next to it with a walking stick.
++ xn5kbench 170 176 130 back
+genzo 284 sad
+* noise waves
+* wait 1.6
+&= next | バス は 、 どこ です か | "Where's the Bus?"
+[xn5koffice wide time=evening] Two drivers sit in an office with a map on the wall. Sara smiles about something.
++ chair 96 190 100 back
++ chair 244 190 100 back
+aisha 96 happy pose=sit wear=uniform
+nagisa 244 puzzled pose=sit face=-1 wear=uniform
+サラ> 左回[ひだりまわ]り に 、 変[へん] な お客[きゃく]さん が いる ん です 。 | (There) {いる+ん+です is} a {変+な strange} {お客さん passenger} {に on} (the bus) {左回り around to the left}.
+? 木曜日[もくようび] 、 猫[ねこ] は どこ で 降[お]りました=降りる か 。 | 海[うみ] で 降[お]りました=降りる 。 | 市場[いちば] で 降[お]りました=降りる 。 | 学校[がっこう] で 降[お]りました=降りる 。
+= days | The market was on Wednesday. On Thursday, she stayed on until the sea. | Where did the cat get off on Thursday?
+^ 水曜日[すいようび] は 市場[いちば] 、 木曜日[もくようび] は 海[うみ] です 。
+? 首輪[くびわ] に 、 何[なん] と 書[か]いて=書く あります=ある か 。 | 「 バス 」 と 書[か]いて=書く あります=ある 。 | 「 海[うみ] 」 と 書[か]いて=書く あります=ある 。 | 「 猫[ねこ] 」 と 書[か]いて=書く あります=ある 。
+= tag | One word, on a yellow tag. Chinatsu thinks that she knows why. | What does it say on the collar?
+^ ちなつ さん は 、 「 バス が 、 好[す]き な んです ね 」 と 言[い]いました 。
+? ベンチ の 右[みぎ] に は 、 どうして だれ も いなかった=いる ん です か 。 | だれ か の 場所[ばしょ] だ から です 。 | 猫[ねこ] が 、 大[おお]きい から です 。 | とても 寒[さむ]かった=寒い から です 。
+= bench | The cat keeps to her half, as if the other half belonged to somebody. | Why was nobody on the right half of the bench?
+^ 猫[ねこ] は 、 いつも 左[ひだり] に すわります 。 右[みぎ] は 、 だれ か の 場所[ばしょ] です 。
+~ どちらが asks which of two. ～のほうが answers it. んですか asks for an explanation, and んです gives one.
+^ 「 どちら が 楽[たの]しい です か 」 。 「 右回[みぎまわ]り の ほう が 、 楽[たの]しい です 」 。

@@ -1,10 +1,38 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Kakueki</string>
     <string name="change_server">Change server</string>
     <string name="connect">Connect to your server</string>
     <string name="scan">Point the camera at the code on your server\'s Connect page.</string>
     <string name="saved">Saved.</string>
     <string name="not_saved">That didn\'t download. Check your connection to the server and try again.</string>
+    <string name="not_kept">That didn\'t save. Check that there\'s enough space, or choose somewhere else.</string>
+    <string name="returning">Bringing back your progress…</string>
+    <string name="not_back">We couldn\'t bring back your progress from the backup.</string>
+    <string name="not_now">Not now</string>
+    <string name="settings">Open settings</string>
+    <string name="no_microphone">Kakueki can\'t use the microphone, so it can\'t hear you practise. You can turn it on in this app\'s settings, under Permissions.</string>
+    <string name="no_camera">Kakueki can\'t use the camera, so it can\'t scan the code. You can turn it on in this app\'s settings, under Permissions. Or type your server\'s address instead.</string>
+    <string name="no_home">Kakueki can\'t reach your home network, and that\'s where this server is. You can turn it on in this app\'s settings, under Permissions, then Nearby devices.</string>
+    <string name="reminders">Lesson reminders</string>
+    <string name="reminders_about">A friendly nudge at the times you choose in Kakueki.</string>
+    <!-- One for each day, from Sunday. They live here because a page can come from someone's server. All the apps use the same ones. -->
+    <string-array name="reminder_titles">
+        <item>Mike saved you a seat</item>
+        <item>A very short train is waiting</item>
+        <item>Mike has been practising his にゃあ</item>
+        <item>Tea, then Japanese?</item>
+        <item>Your stop is coming up</item>
+        <item>Mike found a good word</item>
+        <item>No rush today</item>
+    </string-array>
+    <string-array name="reminder_texts">
+        <item>It\'s by the window. There\'s some Japanese ready when you are.</item>
+        <item>A few minutes of Japanese, if you fancy it.</item>
+        <item>Yours might be better. Shall we do a little Japanese?</item>
+        <item>Or Japanese, then tea. Mike isn\'t fussy.</item>
+        <item>There\'s a little Japanese ready for you.</item>
+        <item>He\'d like to show you.</item>
+        <item>The train\'s here if you\'d like a little Japanese.</item>
+    </string-array>
     <string name="no_app">There\'s no app on this device that can open that.</string>
 </resources>

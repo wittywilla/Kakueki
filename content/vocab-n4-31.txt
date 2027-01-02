@@ -1,0 +1,19 @@
+# Tickets and seats|きっぷと せき|kippu to seki
+乗車券|じょうしゃけん|n|basic ticket to ride
+特急券|とっきゅうけん|n|extra ticket for a limited express
+定期券|ていきけん|n|commuter pass
+一日券|いちにちけん|n|day pass
+指定席|していせき|n|reserved seat
+自由席|じゆうせき|n|unreserved seat (sit anywhere)
+窓側|まどがわ|n|window side
+通路|つうろ|n|aisle, walkway
+通路側|つうろがわ|n|aisle side
+号車|ごうしゃ|ctr|car number (on a train)
+つり革|つりかわ|n|hanging strap to hold
+シートベルト|シートベルト|n|seat belt
+トランク|トランク|n|trunk of a car, big suitcase
+乗り換え|のりかえ|n|a change of trains
+方面|ほうめん|n|direction (a line goes in)
+発車|はっしゃ|vs|setting off (a bus or train)
+休憩|きゅうけい|vs|a break, a rest
+駅弁|えきべん|n|boxed lunch sold at stations

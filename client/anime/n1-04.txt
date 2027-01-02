@@ -1,0 +1,521 @@
+# a-n1-4 | N1 | 部長[ぶちょう] の 父[ちち] | The Director's Father
+@ kind anime
+@ series the-moonlit-timetable 4
+@ subtitles off
+@ about Whose ruler was it? Tsukishima asks a man who would rather not say, and another who has promised not to.
+@ stamp ticket single #2F5D62 #8A4B2F | 部長の父 | ONE NIGHT ONLY | house 50 54 104; key 78 30 42 ink=2
+@ cast 月島 mei T Tsukishima
+@ cast 源 jii C Gen
+@ cast 佐々木 boss U Sasaki
+@ cast 部長の父 boss B Sasaki's father, fifty years ago
+@ cast ミケ mike n Mike
+@ word 預[あず]かりました | was given to look after
+@ word 返[かえ]しそびれた | never got round to returning
+@ word 人違[ひとちが]い | the wrong person
+@ word お父様[とうさま] | father (respectful)
+@ word 刀[かたな] | a sword
+@ word 切[き]りかかった | went at it with a blade
+@ word 勝[か]ちました | won
+@ word 叱[しか]られなかった | wasn't scolded
+@ word 定規[じょうぎ] | a ruler
+@ word なくなって | being gone, disappearing
+@ word なくした | lost
+@ word なくさない | doesn't lose
+@ word 明[あ]かせない | can't reveal
+@ word 聞[き]かなかった | didn't ask
+@ word しなさい | do (an order)
+@ word 薄[うす]く | thin
+@ word いった | went off, leaving it
+@ word きたら | if it comes
+@ word 父親[ちちおや] | a father
+@ word かけない | not stake, not swear on
+@ word もらいたい | want (somebody to do something)
+@ word 毀損[きそん] | damage
+@ word 戻[もど]りなさい | go back
+@ word ニャー | meow
+@ word 二十九[にじゅうきゅう] | twenty-nine
+@ word 三十[さんじゅっ]センチ | thirty centimeters
+@ word 一[いっ]センチ | one centimeter
+@ word 余[あま]ります | there's some left over
+@ word 水没[すいぼつ] | being covered by water
+@ word 区間[くかん] | a stretch (of line)
+@ word 責任者[せきにんしゃ] | the person responsible
+@ word 誠一[せいいち] | Seiichi (a name)
+@ word 判[はん] | a name stamp, used to sign things
+@ word 沈[しず]める | to sink (something)
+@ word 言[い]わん | don't say (older, casual)
+@ word くそ | damn (くそが付くほど: painfully)
+@ word まじめ | serious
+@ word 一[いち]ミリ | one millimeter
+@ word 曲[ま]がった | bent, crooked
+@ word 許[ゆる]さん | won't stand for (older, casual)
+@ word 引[ひ]けた | was drawn
+@ word 背負[せお]う | to carry on one's back
+@ word その後[ご] | after that
+@ word 偉[えら]く | important, high up
+@ word 昼飯[ひるめし] | lunch (rough)
+@ word 食[く]わなく | not eat (rough)
+@ word 誘[さそ]えば | if I'd invited
+@ word ころ | the time when
+@ word お前[まえ] | you, familiar
+@ word 父[とう]さん | dad
+@ word 沈[しず]めた | sank (something)
+@ word とおり | just as, the way that
+@ word 認[みと]めた | admitted
+@ word 区別[くべつ] | a distinction
+@ word 妙[みょう] | odd
+@ word 零時[れいじ] | midnight
+@ word 十三分[じゅうさんぷん] | thirteen minutes past
+@ word 悔[く]やんで | regretting
+@ word 見送[みおく]って | seeing off
+@ word 悔[く]やみきれません | can't regret it enough
+@ word お悔[く]やみ | condolences
+@ word 九年前[きゅうねんまえ] | nine years ago
+@ word 墓[はか] | a grave
+@ word たい焼[や]き | a fish-shaped cake
+@ word 供[そな]えて | offering (at a grave)
+@ word 仕業[しわざ] | somebody's doing
+@ word 九年[きゅうねん] | nine years
+@ word 存[ぞん]じ上[あ]げません | I couldn't say (humble)
+@ word 飲[の]みなさい | drink
+@ word 私物[しぶつ] | private property
+@ word いなさい | be, stay (an order)
+@ word お預[あず]かり | looking after (something)
+@ word 実家[じっか] | one's parents' home
+@ word 物置[ものおき] | a storage shed
+@ word 触[さわ]らせなかった | didn't let anybody touch
+@ word 取[と]り壊[こわ]す | to pull down
+@ word 十一[じゅういち] | eleven
+@ word 月見沢[つきみざわ] | Tsukimizawa
+@ word 分校[ぶんこう] | a branch school
+@ word 詰[つ]めた | packed
+@ word 明[あ]かさない | not reveal
+@ word 破[やぶ]らず | without breaking
+@ word 詳[くわ]しかった | knew a lot about
+@ word 届[とど]け出[で] | a report, a notice
+@ word 受[う]け止[と]めた | took, understood
+@ word 関[かか]わりたくない | not wanting to get involved
+@ word 歩[ある]いた | walked
+@ word 起[お]こした | caused
+@ word 左右[さゆう] | left and right; (する) to sway, to decide
+@ word 名声[めいせい] | fame
+@ word 誓[ちか]う | to swear, to vow
+@ word 十一箱[じゅういっぱこ] | eleven boxes
+% 持[も]ち主[ぬし] | The Owner
+[office wide] The director's office, in the morning. The old ruler lies on the desk between Tsukishima and Sasaki. Neither of them is touching it.
+* clock 9:05
+* noise office
+mei 84 plain
+boss 262 plain
++ desk 172 176 96
++ ruler 172 149 56
+* wait 1.4
+月島> 源[げん] さん から 、 預[あず]かりました 。 返[かえ]しそびれた=返しそびれる まま 、 五十年[ごじゅうねん] だ そう です 。 | {源 Gen} {預かりました entrusted} (it to me). {五十年 Fifty years} {返しそびれた+まま without managing to return} (it), {そう he says}.
+* camera in to=boss zoom=1.9 in=0
+boss puzzled
+佐々木> … 人違[ひとちが]い だろう 。 佐々木[ささき] など 、 どこ に でも いる 。 | ...(It) {だろう must be} {人違い somebody else}. There {いる are} {佐々木 Sasakis} {どこ+に+でも everywhere}.
+* camera home in=0
+mei puzzled
+月島> 「 お父様[とうさま] の もの です か 」 と は 、 まだ 伺[うかが]って=伺う いません=いる 。 | (I) {伺って+いません haven't asked} {まだ yet}, "{です Is} (it) {お父様 your father's}?"
+boss shock
+* wait 1.6
+boss sweat
+* react boss worried
+[tabletop close] One end of the ruler, close up. A corner has been knocked off it, a long time ago.
+* clock none
+* noise none
++ n1rulerchip 170 100 220
+* wait 1.2
+佐々木> … 端[はし] が 、 欠[か]けて いる だろう 。 | ...There's a {端 corner} {欠けて+いる missing}, {だろう right}? | off
+佐々木> 八[やっ]つ の とき 、 刀[かたな] の つもり で 、 柱[はしら] に 切[き]りかかった 。 | {八つ At eight}, (I) {つもり pretended} (it) was a {刀 sword} and {切りかかった attacked} a {柱 pillar}. | off
+[office mid] Sasaki has picked up the ruler, and holds it in front of him like a very small sword. Tsukishima tries not to smile.
+* noise office
+boss 180 plain down,out hold=ruler,r,48
+mei 66 plain
+* wait 1
+mei happy
+月島> … 勝[か]ちました か 。 | ...Did (you) {勝ちました win}?
+boss smug
+* wait .8
+佐々木> 柱[はしら] が な 。 | The {柱 pillar} (did).
+boss plain
+* wait 1.2
+佐々木> 父[ちち] に は 、 叱[しか]られなかった 。 ただ 、 次[つぎ] の 月[つき] 、 定規[じょうぎ] は なくなって いた=いる 。 「 なくした 」 と 言[い]って=言う いた=いる よ 。 | {父 My father} {叱られなかった didn't scold} (me). {ただ But} the {次 next} {月 month}, the {定規 ruler} {なくなって+いた#1 was gone}. "{なくした Lost} (it)," he {言って+いた#2 said}.
+[office wide] Sasaki stands at the window blind with his back to her. The ruler is on the desk again.
+mei 84 plain
+boss 262 plain back=1
++ desk 172 176 96
++ ruler 172 149 56
+佐々木> 物[もの] を なくす よう な 人[ひと] で は なかった=ない 。 消[け]しゴム 一[ひと]つ 、 なくさない 人[ひと] だ 。 | (He) {で+は+なかった wasn't} {人#1 one} to {なくす lose} {物 things}. Not even {一つ a single} {消しゴム eraser}.
+* wait 1
+月島> 源[げん] さん は 、 名前[なまえ] は 明[あ]かせない と 言[い]って=言う います=いる 。 約束[やくそく] だ から 、 と 。 | {源 Gen} {言って+います says} (he) {明かせない can't reveal} the {名前 name}. {から Because of} a {約束 promise}.
+* wait 1.2
+boss plain back=0
+佐々木> … では 、 君[きみ] も 、 聞[き]かなかった こと に しなさい 。 | ...{では Then} {君 you}, {も too}, {こと+に+しなさい pretend} (you) {聞かなかった didn't hear} (this).
+* camera in to=mei zoom=2 in=0
+mei puzzled
+月島> 見[み]なかった=見る こと に する 。 聞[き]かなかった こと に する 。 この 会社[かいしゃ] の 書類[しょるい] は 、 きっと そう やって=やる 薄[うす]く なって=なる いった=いく 。 | {こと#1+する#1 Pretend} {見なかった not to have seen}. {こと#2+する#2 Pretend} {聞かなかった not to have heard}. {そう That} {きっと must} be how {この this} {会社 company's} {書類 files} {薄く+なって+いった grew thin}. | think
+* camera home in=0
+[office mid] Sasaki leans on the desk with the ruler in front of him, and looks straight at Tsukishima.
+mei 92 plain
+boss 246 plain
++ desk 170 192 116
++ ruler 170 186 60
+* wait .8
+* mark honor
+?> 佐々木 | 父[ちち] の こと を 、 調[しら]べる つもり か ね 。 | Do (you) {つもり intend} to {調べる look into} {父 my father}? | 月島
+- right | お父様[とうさま] の 名誉[めいよ] に 関[かか]わる こと が 出[で]て=出る きたら 、 まず ご相談[そうだん] します=する 。 | If {こと anything} {出て+きたら comes up} that {関わる touches} {お父様 your father's} {名誉 good name}, (I) {ご相談+します will consult} (you) {まず first}.
+- near | お父様[とうさま] の 名誉[めいよ] に かけて=かける 、 調[しら]べます=調べる 。 | (I) {調べます will look into} (it), on {お父様 your father's} {名誉 honor}. | 人[ひと] の 父親[ちちおや] の 名誉[めいよ] を 、 勝手[かって] に かけない で もらいたい 。 | {もらいたい Please} {かけない don't swear} on {人 somebody else's} {父親 father's} {名誉 honor} {勝手 without asking}.
+- wrong | はい 。 名誉[めいよ] 毀損[きそん] に なる かもしれません=かもしれない 。 | {はい Yes}. (It) {かもしれません may} {なる amount to} {名誉+毀損 defamation}. | … だれ が 、 だれ を 訴[うった]える ん だ 。 | ...{だれ#1 Who}'s {訴える suing} {だれ#2 whom}?
+boss plain
+* wait 1
+佐々木> … 部屋[へや] に 戻[もど]りなさい 。 締[し]め切[き]り は 、 待[ま]って=待つ くれない=くれる よ 。 | ...{戻りなさい Go back} to (your) {部屋 room}. The {締め切り deadline} {待って+くれない won't wait}.
+* sound door-close
+% 二[ふた]つ の 署名[しょめい] | Two Signatures
+[library wide cut=fade] The records room. Tsukishima reads at a desk covered in folders. Mike lies across the biggest one.
+* clock 13:20
+* noise none
+mei 130 plain gloves=1
++ desk 214 166 112
++ ledgers 168 132 50
++ n1consentflat 268 161 44
+mike 246 sleepy pose=loaf g=164 k=.95
+* wait 1.4
+月島> ミケ 。 その 下[した] の 書類[しょるい] を 、 見[み]せて=見せる もらえます=もらう か 。 | {ミケ Mike}. {もらえます May} (I) {見せて see} the {書類 papers} {下 under} {その there}?
+mike plain
+* wait .8
+ミケ> ニャー 。 | {ニャー Meow}.
+* wait .8
+月島> … 断[ことわ]られました=断る 。 | ...(I) {断られました was refused}. | think
+[library mid] Tsukishima holds the ruler against Mike's tail, and measures it.
+mei 112 puzzled gloves=1 down,out hold=ruler,r,50
+mike 262 puzzled g=184 k=1.1
+* wait 1.2
+月島> しっぽ 、 二十九[にじゅうきゅう] センチ 。 定規[じょうぎ] 、 三十[さんじゅっ]センチ 。 … 一[いっ]センチ 、 余[あま]ります ね 。 | {しっぽ Tail}, {二十九 twenty-nine} {センチ centimeters}. {定規 Ruler}, {三十センチ thirty centimeters}. ...{一センチ One centimeter} {余ります is left over}, {ね right}?
+mike shock
+* wait .8
+mike offR by=walk
+* sound cat-meow
+mei happy
+* wait 1
+[tabletop close] The file, close up. It's an agreement to give up a stretch of railway line. At the bottom is a signature, with a red seal beside it.
+* clock none
+* noise none
++ n1consent 170 100 180
+* sound paper
+* wait 1.8
+月島> 「 水没[すいぼつ] 区間[くかん] の 廃止[はいし] に 、 同意[どうい] する 。 」 … 鉄道[てつどう] 側[がわ] の 責任者[せきにんしゃ] 、 佐々木[ささき] 誠一[せいいち] 。 | "(We) {同意+する consent} to the {廃止 closure} of the {区間 section} {水没 to be flooded}." ...The {責任者 person responsible} on the {鉄道 railway} {側 side}, {誠一 Seiichi} {佐々木 Sasaki}. | think
+* mark signed
+* wait 1
+月島> ダム に 、 この 人[ひと] が 、 判[はん] を 押[お]した=押す 。 | {この This} {人 person} {押した put} (his) {判 seal} to the {ダム dam}. | think
+[library wide] Tsukishima looks up from her reading. The signed page is on the desk, with the ruler beside it.
+* clock 14:10
+mei 130 plain gloves=1
++ desk 214 166 112
++ n1consentflat 196 158 54
++ ruler 250 158 42
+* wait 1.2
+mei puzzled
+月島> 村[むら] を 沈[しず]める 紙[かみ] に 判[はん] を 押[お]した=押す 人[ひと] が 、 村[むら] へ 行[い]く 線[せん] に 、 定規[じょうぎ] を 貸[か]した=貸す 。 | The {人 person} who {押した put} (his) {判 seal} on the {紙 paper} that {沈める sank} the {村#1 village} {貸した lent} a {定規 ruler} to the {線 line} that {行く goes} to the {村#2 village}. | think
+* wait .8
+* camera in to=mei zoom=2 in=0
+月島> どちら が 、 本当[ほんとう] の 佐々木[ささき] さん な の か 。 | {どちら Which one} {な is} the {本当 real} Mr. {佐々木 Sasaki}? | think
+* wait 1
+[n1lineday wide cut=fade] The big window by the old track. Gen sits on the sill with a paper bag of fish-shaped cakes beside him. Mike sits at the other end.
+* clock 15:00
+* noise birds
+jii 110 plain pose=sit g=170 k=.72 hat=flat
+mike 246 happy g=150 k=.62
++ taiyakibag 166 138 44
+* wait 1
+源> 定規[じょうぎ] の 持[も]ち主[ぬし] なら 、 言[い]わん ぞ 。 | {なら If it's about} the {定規 ruler's} {持ち主 owner}, (I) {言わん won't say}.
+mike cream
+[library mid] Tsukishima stands on her side of the window with the ruler in her hand. She has had an idea.
+* noise birds
+mei 150 plain down,out hold=ruler,r,90
+* wait .8
+mei smug
+月島> 持[も]ち主[ぬし] の 話[はなし] は 、 しません=する 。 定規[じょうぎ] の 話[はなし] を 、 聞[き]かせて=聞く ください=下さる 。 | (I) {話#1+しません won't talk} about the {持ち主 owner}. {ください Please} {聞かせて tell} (me) about the {定規 ruler}.
+[n1lineday mid] Gen looks at her for a moment. Then he begins to laugh.
+* noise birds
+jii 170 puzzled hat=flat
+* wait 1
+jii laugh
+* wait .8
+源> … なるほど 。 定規[じょうぎ] の 話[はなし] なら 、 約束[やくそく] を 破[やぶ]った=破る こと に は ならん な 。 | ...{なるほど I see}. {なら If it's about} the {定規 ruler}, (that) {ならん doesn't count} as {破った breaking} (my) {約束 promise}.
+jii happy
+源> あれ は な 、 くそ が 付[つ]く ほど まじめ な 定規[じょうぎ] だった=です 。 一[いち]ミリ たりとも 、 曲[ま]がった こと は 許[ゆる]さん 定規[じょうぎ] で ね 。 | {あれ That} {だった was} a {くそ+付く+ほど painfully} {まじめ serious} {定規#1 ruler}, you know. A {定規#2 ruler} that {許さん wouldn't allow} {曲がった+こと anything crooked}, {たりとも not even} by {一ミリ a millimeter}.
+* mark rulertalk
+* camera in to=jii zoom=1.7 in=2
+jii plain
+源> その 定規[じょうぎ] が 、 筋[すじ] を 曲[ま]げた=曲げる ん だ 。 あの 晩[ばん] 、 一度[いちど] だけ 。 | {その That} {定規 ruler} {曲げた bent} (its) {筋 principles}. {あの That} {晩 night}, {だけ just} {一度 once}.
+* wait 1.6
+[n1nightoffice mid time=night cut=fade] The timetable office, fifty years ago. Two men stand over the desk with their backs to us. Between them lies a ruler.
+* clock none
+* noise none
++ desk 164 190 120 back
++ ruler 164 158 60 back
++ lamp 62 160 76 back
+haru 112 plain back=1 wear=uniform hat=rail
+boss 216 plain back=1 wear=uniform hat=rail
+* wait 1.4
+源> 線[せん] が 引[ひ]けた とき 、 定規[じょうぎ] は 、 一言[ひとこと] だけ 言[い]った=言う 。 | {とき When} the {線 line} {引けた was drawn}, the {定規 ruler} {言った said} {だけ just} {一言 one thing}. | off
+* wait 1
+源> 「 見[み]なかった=見る こと に する 。 」 | "(I) {見なかった didn't see} (this)." | off
+* mark unseen
+boss 290 plain back=1 by=walk in=2.4
+* sound footsteps
+* wait 1.6
+[library mid] Tsukishima looks down at the ruler in her hand.
+* noise birds
+mei 150 shock down,out hold=ruler,r,90
+* wait 1
+mei plain
+月島> あれ は 、 逃[に]げる 言葉[ことば] で は なかった=ない 。 | {あれ Those} {で+なかった weren't} {言葉 words} for {逃げる running away}. | think
+月島> 見[み]た=見る 人[ひと] が 、 黙[だま]って=黙る 背負[せお]う とき の 言葉[ことば] だ 。 | (They) {だ are} the {言葉 words} for {とき when} {人 somebody} who {見た saw} {背負う carries} (it) {黙って in silence}. | think
+* wait 1.2
+[n1lineday wide] Gen holds out a fish-shaped cake. Mike watches it very closely.
+* noise birds
+jii 110 happy pose=sit g=170 k=.72 hat=flat down,out hold=taiyaki,r
+mike 196 happy g=150 k=.62
++ taiyakibag 60 138 44
+月島> その 定規[じょうぎ] は 、 その後[ご] 、 どう なりました=なる か 。 | {どう What} {なりました became} of {その that} {定規 ruler} {その後 after that}? | off
+jii plain
+源> 偉[えら]く なった=なる よ 。 偉[えら]く なって=なる 、 だれ と も 昼飯[ひるめし] を 食[く]わなく なった=なる 。 | (It) {偉く#1+なった#1 rose in the world}. {偉く#2+なって Rose}, and {食わなく+なった#2 stopped eating} {昼飯 lunch} {だれ+と+も with anybody}.
+* wait 1
+月島> … 定規[じょうぎ] が 、 昼食[ちゅうしょく] を 。 | ...The {定規 ruler} (stopped eating) {昼食 lunch}? | off
+jii laugh
+源> そういう 定規[じょうぎ] も ある ん だ よ 。 長[なが]く=長い 生[い]きて いる と な 。 | There {ある are} {定規 rulers} {そういう like that}, {も too}, you know. {と When} (you) {生きて+いる live} {長く a long time}.
+* wait .8
+jii sad
+源> … 一度[いちど] くらい 、 こっち から 誘[さそ]えば よかった=いい 。 | ...(I) {よかった should have} been {こっち+から the one} to {誘えば invite} (him), {くらい at least} {一度 once}.
+mike happy
+* wait 1.2
+?? 源[げん] さん が 、 「 定規[じょうぎ] の 話[はなし] 」 と して=する なら 話[はな]した=話す の は 、 なぜ か 。 | 持[も]ち主[ぬし] の 名[な] を 明[あ]かさない=明かす と いう 約束[やくそく] を 、 破[やぶ]らず に 済[す]む から 。 | 持[も]ち主[ぬし] の 名前[なまえ] を 、 本当[ほんとう] に 忘[わす]れて=忘れる いた=いる から 。 | 定規[じょうぎ] の 作[つく]り方[かた] に 、 詳[くわ]しかった から 。
+= rulertalk | 定規の話なら、約束を破ったことにはならんな. He never says a name. He only says what the ruler did. | Why would Gen talk about it as long as they only talked about the ruler?
+^ 「 約束[やくそく] を 破[やぶ]った こと に は ならない 」 と 言[い]って います 。 名前[なまえ] を 出[だ]さず に 、 定規[じょうぎ] に たとえて 、 持[も]ち主[ぬし] の 人柄[ひとがら] を 伝[つた]えた の です 。
+% 満月[まんげつ] の 晩[ばん] | Nights of the Full Moon
+[office wide time=evening cut=fade] The office in the evening. Everybody else has gone home. Sasaki sits alone behind his desk. Tsukishima stands in front of it with the file.
+* clock 19:40
+* noise wind
+boss 262 tired g=214
+mei 84 plain down,out hold=paper,r
++ desk 262 170 96
+* wait 1.4
+佐々木> … 見[み]つけた=見つける ん だ ね 。 その 署名[しょめい] を 。 | ...So (you) {見つけた found} (it). {その That} {署名 signature}.
+mei plain
+月島> まず ご相談[そうだん] する つもり で 、 参[まい]りました=参る 。 | (I) {参りました came} {つもり intending} to {ご相談+する consult} (you) {まず first}.
+* camera in to=boss zoom=1.8 in=0
+boss sad
+* wait 1
+佐々木> 小学生[しょうがくせい] の ころ 、 よく 言[い]われた=言う よ 。 「 お前[まえ] の 父[とう]さん が 、 村[むら] を 沈[しず]めた 。 」 | {ころ When} (I) was in {小学生 grade school}, (I) was {よく often} {言われた told}, "{お前 Your} {父さん dad} {沈めた sank} the {村 village}."
+* wait 1.2
+[office mid time=evening] Sasaki looks suddenly tired. Tsukishima listens.
+mei 92 sad
+boss 246 tired
++ desk 246 192 92
+佐々木> 父[ちち] は 、 言[い]い訳[わけ] を しなかった 。 家[いえ] で も 、 一言[ひとこと] たりとも 。 だから 、 子供[こども] は 、 その とおり だ と 思[おも]う 。 | {父 My father} {しなかった made no} {言い訳 excuses}. {も Not even} at {家 home}, {一言+たりとも not a single word}. {だから So} a {子供 child} {思う thinks} (it) {だ is} {その+とおり true}.
+* wait .8
+mei plain
+月島> … 弁解[べんかい] しない=する の は 、 認[みと]めた こと と は 違[ちが]います=違う 。 | ...{弁解+しない Not defending yourself} {違います is different} from {認めた admitting} (it).
+boss puzzled
+佐々木> 子供[こども] に 、 その 区別[くべつ] は つかない よ 。 | A {子供 child} {つかない can't tell} {その that} {区別 difference}.
+* wait 1
+佐々木> 一[ひと]つ だけ 、 妙[みょう] な 癖[くせ] が あった=ある 。 | (He) {あった had} {だけ just} {一つ one} {妙 odd} {癖 habit}.
+[room wide time=night cut=fade] A house at night, fifty years ago. A small boy lies awake in his bedding, with his eyes wide open.
+* clock none
+* noise crickets
++ futon 170 190 110 back
+kid 138 shock pose=bed face=-1 g=176
++ n1quilt 180 190 110
+* wait 1.4
+佐々木> 満月[まんげつ] の 晩[ばん] に なる と 、 父[ちち] は 必[かなら]ず 、 夜中[よなか] に 起[お]きた=起きる 。 | On {晩 nights} of the {満月 full moon}, {父 my father} {必ず always} {起きた got up} {夜中 in the middle of the night}. | off
+[kitchen wide time=night] A dark kitchen. A man in a night robe stands with his back to us. There's a glass of water on the counter beside him.
++ glass 196 88 80 back
+boss 150 plain back=1 wear=yukata
+* sound pour
+* wait 1.6
+佐々木> 水[みず] を 一杯[いっぱい] 飲[の]んで=飲む 、 時計[とけい] を 見[み]て=見る 、 また 寝[ね]る 。 それ だけ だ 。 | (He) would {飲んで drink} {一杯 a glass} of {水 water}, {見て look at} the {時計 clock}, and {また+寝る go back to sleep}. {それ That} {だ is} {だけ all}. | off
+[tone close time=night] The kitchen clock, close up. It's thirteen minutes past midnight.
++ n1clock013 170 100 210
+* sound clock-tick
+* wait 1
+佐々木> いつも 、 同[おな]じ 時刻[じこく] に 。 | {いつも Always} at the {同じ same} {時刻 time}. | off
+* wait 1
+[room wide time=night] The boy has pulled the covers right up over his face.
+* noise crickets
++ futon 170 190 110 back
+kid 158 angry pose=bed face=-1 g=176
++ n1quilt 156 190 110
+佐々木> 私[わたし] は 泥棒[どろぼう] だ と 思[おも]って=思う 、 布団[ふとん] の 中[なか] で 、 数[かず] を 数[かぞ]えて=数える いた=いる 。 | {私 I} {思って thought} (it) {だ was} a {泥棒 burglar}, and {数えて+いた counted} {数 numbers} {中 under} the {布団 covers}. | off
+[office mid time=evening] Tsukishima has gone very still.
+* noise wind
+mei 92 shock
+boss 246 plain
++ desk 246 192 92
+* wait 1
+月島> … 零時[れいじ] 、 十三分[じゅうさんぷん] 。 | ...{十三分 Thirteen minutes} past {零時 midnight}.
+boss shock
+* wait 1.4
+佐々木> … なぜ 、 君[きみ] が それ を 。 | ...{なぜ Why} do {君 you} (know) {それ that}?
+* camera in to=mei zoom=2 in=0
+mei plain
+月島> その 時刻[じこく] に 、 通[とお]る 列車[れっしゃ] が ある ん です 。 紙[かみ] の 上[うえ] に 、 一本[いっぽん] だけ 。 | {ある There's} a {列車 train} that {通る passes} at {その that} {時刻 time}. {だけ Just} {一本 one}, {上 on} {紙 paper}.
+* mark habit
+* wait 1.2
+[office mid time=evening] The ruler lies on the desk between them. Sasaki speaks without looking at her.
+mei 92 plain
+boss 246 sad
++ desk 170 192 116
++ ruler 170 186 60
+* wait 1
+?> 佐々木 | 父[ちち] は … 悔[く]やんで 、 眠[ねむ]れなかった=眠る ん だろう か 。 | {父 My father}... Was (he) {眠れなかった unable to sleep}, {悔やんで out of regret}? | 月島
+- right | 悔[く]やんで いた=いる と いう より 、 見送[みおく]って いらした の だ と 思[おも]います=思う 。 | (He) {見送って+いらした was seeing} (it) {見送って+いらした off}, {思います I think}, {より rather than} {悔やんで+いた regretting}.
+- near | 悔[く]やんで も 、 悔[く]やみきれません 。 | (I) {悔やみきれません can't regret} (it) {悔やみきれません enough}. | … 君[きみ] が 悔[く]やむ こと は 、 ない だろう 。 | ...{君 You} {ない have nothing} to {悔やむ regret}, {だろう surely}.
+- wrong | お悔[く]やみ 申[もう]し上[あ]げます=申し上げる 。 | {申し上げます Please accept} (my) {お悔やみ condolences}. | … 父[ちち] が 亡[な]くなった=亡くなる の は 、 九年前[きゅうねんまえ] だ が 。 | ...{父 My father} {亡くなった died} {九年前 nine years ago}, {が#2 though}.
+boss plain
+* wait 1.4
+&= before
+[tone close time=night] The back of an old wooden ruler. A surname is carved into it.
+* noise none
++ n1rulerback 170 100 230
+月島> 五十年[ごじゅうねん] 、 返[かえ]しそびれた=返しそびれる 定規[じょうぎ] に 、 名前[なまえ] が あった=ある 。 | There {あった was} a {名前 name} on the {定規 ruler} (he) {返しそびれた never gave back} in {五十年 fifty years}. | think
+[office mid] Sasaki stares at the ruler in Tsukishima's hand.
+* noise office
+boss 256 shock
+mei 76 plain down,out hold=ruler,r,48
+佐々木> … どこ で 、 それ を 。 | ...{どこ Where} did (you get) {それ that}?
+&= good | 見送[みおく]る 人[ひと] | The Person Who Saw (It) Off | 悔やむ is to regret something, and お悔やみ is what you say to the bereaved. という より takes one word away and offers a better one. It was a word he'd needed for fifty years.
+^ 「 悔[く]やむ 」 は 後悔[こうかい] する こと 、 「 お悔[く]やみ 」 は 人[ひと] が 亡[な]くなった とき 、 遺族[いぞく] に かける 言葉[ことば] です 。 「 … と いう より 」 で 、 後悔[こうかい] を 別[べつ] の 見方[みかた] に 置[お]き換[か]えました 。
+[office mid time=evening] Sasaki turns his face away, toward the window blind.
+* clock none
+* noise wind
+mei 92 plain
+boss 246 plain back=1
++ desk 170 192 116
+佐々木> … 見送[みおく]る 、 か 。 | ...{見送る Seeing} (it) {見送る off}, hm.
+* wait 1.8
+boss plain back=0
+佐々木> 墓[はか] に 、 毎月[まいつき] 、 たい焼[や]き が 一[ひと]つ 供[そな]えて ある 。 だれ の 仕業[しわざ] か 、 九年[きゅうねん] 、 分[わ]からなかった=分かる 。 | {毎月 Every month}, {一つ one} {たい焼き taiyaki} {供えて+ある is left} at the {墓 grave}. For {九年 nine years}, (I) {分からなかった didn't know} {だれ whose} {仕業 doing} (it) was.
+[n1graveyard wide time=day] A quiet graveyard on a hill. In front of a gray headstone with the Sasaki name on it lies one fish-shaped cake.
+* noise birds
++ n1grave 170 176 130
++ taiyaki 170 166 34
+* wait 2
+[office mid time=evening] Tsukishima looks away.
+* noise wind
+mei 92 smug
+boss 246 puzzled
++ desk 170 192 116
+月島> … 存[ぞん]じ上[あ]げません 。 約束[やくそく] です ので 。 | ...(I) {存じ上げません couldn't say}. {ので Because of} a {約束 promise}.
+* wait .8
+boss laugh
+* wait 1.6
+&= oops for=2 | 水[みず] を 一杯[いっぱい] | A Glass of Water | 悔やむ is to regret something, and お悔やみ is what you say to the bereaved. という より would have offered him a better word. He found one himself, with a glass of water in front of him.
+^ 「 悔[く]やむ 」 は 後悔[こうかい] する こと 、 「 お悔[く]やみ 」 は 人[ひと] が 亡[な]くなった とき 、 遺族[いぞく] に かける 言葉[ことば] です 。 「 後悔[こうかい] と いう より 」 と 言[い]い換[か]える 手[て] も ありました 。
+[office mid time=evening] Tsukishima covers her mouth. Sasaki puts a glass of water on the desk in front of her.
+* clock none
+* noise wind
+mei 92 shock mouth
+boss 246 plain
++ desk 170 192 116
++ glass 150 182 90
+* sound dishes
+月島> し 、 失礼[しつれい] しました=する 。 | {し+失礼+しました P-pardon} (me).
+* wait 1
+佐々木> 水[みず] でも 飲[の]みなさい 。 … 落[お]ち着[つ]く そう だ 。 | {飲みなさい Have} some {水 water}. ...{そう They say} (it) {落ち着く calms} (you) {落ち着く down}.
+* wait 1.4
+boss shock
+* wait 1
+[office mid time=evening] Sasaki looks at the glass of water, and then slowly away from it.
+boss 200 puzzled
++ glass 262 182 90
++ desk 250 192 90
+* wait 1
+佐々木> … そう か 。 父[ちち] は 、 待[ま]って=待つ いた=いる の か 。 | ...{そう+か#1 I see}. So {父 my father} {待って+いた was waiting}.
+* wait 1.6
+&= always
+% 十一[じゅういち] の 箱[はこ] | Eleven Boxes
+[office mid time=night] Later. Sasaki holds the ruler out to Tsukishima.
+* clock 20:30
+* noise wind
+boss 80 plain down,out hold=ruler,r,50
+mei 262 puzzled
+* wait 1
+佐々木> これ は 、 私物[しぶつ] だ 。 廃棄[はいき] の 対象[たいしょう] に は 、 ならない=なる 。 | {これ This} {だ is} {私物 private property}. (It) {ならない isn't} {対象 subject} to {廃棄 disposal}.
+* wait .6
+佐々木> 君[きみ] が 持[も]って=持つ いなさい 。 線[せん] を 引[ひ]く 人[ひと] が 持[も]つ もの だ 。 | {君 You} {持って+いなさい keep} (it). (It) {だ is} for a {人 person} who {引く draws} {線 lines} to {持つ have}.
+mei happy
+月島> … お預[あず]かり します=する 。 | ...(I) {お預かり+します will keep} (it) {お預かり+します safe}.
+* wait 1
+[office wide time=night] Sasaki is halfway to the door. He speaks with his back to her.
+mei 84 plain
+boss 236 plain back=1
++ doorway 300 152 84 back
+佐々木> 言[い]って=言う おく が 、 源[げん] さん を 部屋[へや] に 入[い]れて=入れる いい と は 、 言[い]って=言う いない=いる よ 。 | {言って#1+おく Mind you}, (I) {言って#2+いない haven't said} that (you) {いい can} {入れて let} {源 Gen} into the {部屋 room}.
+mei puzzled
+月島> … 窓[まど] は 、 いかが でしょう 。 | ...{いかが How about} the {窓 window}?
+* wait 1.4
+佐々木> 窓[まど] は 、 部屋[へや] で は ない 。 | A {窓 window} {で+ない isn't} a {部屋 room}.
+mei laugh
+* wait 1
+[office mid time=night] Sasaki has stopped. When he turns round, his face is different.
+* clock none
+boss 196 plain
+mei 84 plain
+* wait 1.2
+佐々木> … 実家[じっか] の 物置[ものおき] に 、 箱[はこ] が ある 。 父[ちち] が 、 死[し]ぬ まで 、 だれ に も 触[さわ]らせなかった 。 | ...There {ある are} {箱 boxes} in the {物置 shed} at {実家 my parents' house}. {まで Until} (he) {死ぬ died}, {父 my father} {触らせなかった let} {だれ nobody} {触らせなかった touch} (them).
+佐々木> 「 いつか 、 取[と]り=取る に 来[く]る 人[ひと] が いる 。 」 五十年[ごじゅうねん] 、 だれ も 来[こ]ない=来る 。 | "{いつか Someday}, {人 somebody} {来る will come} to {取り get} (them)." {五十年 Fifty years}, and {だれ+も nobody} {来ない comes}.
+* mark boxes
+* wait .8
+佐々木> 物置[ものおき] は 、 来週[らいしゅう] 、 取[と]り壊[こわ]す 。 | The {物置 shed} {取り壊す comes down} {来週 next week}.
+[n1shed wide time=night cut=fade] The inside of an old wooden shed. Under a single light bulb, eleven wooden boxes are stacked along the wall.
+* clock 22:10
+* noise crickets
++ n1boxes 224 184 116
+mei 62 shock wear=overcoat
+* wait 1.8
+mei plain
+月島> 一[ひと]つ 、 二[ふた]つ … 十一[じゅういち] 。 | {一つ One}, {二つ two}... {十一 Eleven}. | think
+* wait .8
+[tone close time=night] The label on one of the boxes, close up. It's in the careful handwriting of a child.
+* clock none
+* noise none
++ n1boxlabel 170 100 220
+* wait 1.8
+月島> 「 月見沢[つきみざわ] 分校[ぶんこう] 」 … 。 | "{月見沢 Tsukimizawa} {分校 Branch School}"... | think
+* mark label
+* wait 1.2
+[n1shed wide time=night] Sasaki stands in the doorway of the shed, and turns his back on the boxes.
+* noise crickets
++ n1boxes 258 184 90
+mei 130 puzzled wear=overcoat
++ doorway 44 152 84 back
+boss 44 plain back=1
+佐々木> 中身[なかみ] は 、 見[み]なかった=見る こと に する 。 | As for the {中身 contents}, (I) {見なかった didn't see} (them).
+* wait 1.2
+mei plain
+月島> お父様[とうさま] と 、 同[おな]じ 声[こえ] だった=です 。 聞[き]いた=聞く こと も ない の に 、 そう 思[おも]った=思う 。 | The {同じ same} {声 voice} as (his) {お父様 father's}. {そう That}'s what (I) {思った thought}, {ない without} ever having {聞いた heard} (it). | think
+* wait 2
+&= next | 十一箱[じゅういっぱこ] の 村[むら] | A Village in Eleven Boxes
+[library mid] Tsukishima stands between two open boxes. In her hand is a round gray stone.
+* noise birds
+mei 150 puzzled gloves=1 down,out hold=n1stone,r
++ n1crateopen 284 204 90
++ n1crateopen 44 204 90
+月島> 村[むら] を 、 箱[はこ] に 詰[つ]めた 子[こ] が いる 。 | {いる There's} a {子 child} who {詰めた packed} the {村 village} into a {箱 box}. | think
+ミケ> ニャー 。 | {ニャー Meow}. | off
+? 佐々木[ささき] の 父[ちち] が 署名[しょめい] した=する の は 、 どんな 書類[しょるい] か 。 | 水没[すいぼつ] する 区間[くかん] の 廃止[はいし] に 同意[どうい] する 書類[しょるい] 。 | 村[むら] の 鉄道[てつどう] を 延長[えんちょう] する 契約書[けいやくしょ] 。 | 定規[じょうぎ] を 紛失[ふんしつ] した=する と いう 届[とど]け出[で] 。
+= signed | 水没区間の廃止に、同意する. For the railway, he agreed to let the line be flooded. | What sort of document did Sasaki's father sign?
+^ 「 水没[すいぼつ] 区間[くかん] の 廃止[はいし] に 、 同意[どうい] する 」 と 書[か]かれて いました 。 鉄道[てつどう] 側[がわ] の 責任者[せきにんしゃ] と して 判[はん] を 押[お]した の です 。
+? 月島[つきしま] は 、 「 見[み]なかった=見る こと に する 」 と いう 言葉[ことば] を どう 受[う]け止[と]めた=受け止める か 。 | 見[み]た=見る 人[ひと] が 、 一人[ひとり] で 責任[せきにん] を 引[ひ]き受[う]ける 言葉[ことば] 。 | 関[かか]わりたくない 人[ひと] が 、 逃[に]げる ため の 言葉[ことば] 。 | 本当[ほんとう] に 見[み]て=見る いない=いる 人[ひと] の 、 正直[しょうじき] な 言葉[ことば] 。
+= unseen | 黙って背負うときの言葉だ: he saw it, and carried it by himself. | In the end, how did Tsukishima understand the words "I didn't see this"?
+^ 「 逃[に]げる 言葉[ことば] で は なかった 」 と 考[かんが]え直[なお]して います 。 見[み]た から こそ 、 黙[だま]って 背負[せお]った の です 。
+? 佐々木[ささき] の 父[ちち] に は 、 どんな 癖[くせ] が あった=ある か 。 | 満月[まんげつ] の 晩[ばん] の 同[おな]じ 時刻[じこく] に 、 必[かなら]ず 起[お]きた=起きる 。 | 毎晩[まいばん] 、 定規[じょうぎ] を 持[も]って=持つ 家[いえ] の 中[なか] を 歩[ある]いた 。 | 眠[ねむ]れない=眠る 夜[よる] は 、 息子[むすこ] を 起[お]こした 。
+= habit | On nights with a full moon he was up at 0:13, looking at the clock. | What odd habit did Sasaki's father have?
+^ 満月[まんげつ] の 晩[ばん] の 零時十三分[れいじじゅうさんぷん] 、 つまり 赤[あか]い 列車[れっしゃ] が 通[とお]る 時刻[じこく] に 、 いつも 起[お]きて いました 。
+? 「 名誉[めいよ] に 関[かか]わる 」 に 最[もっと]も 近[ちか]い 意味[いみ] は どれ か 。 | 評判[ひょうばん] を 左右[さゆう] する 。 | 名声[めいせい] を 求[もと]める 。 | 名誉[めいよ] に かけて=かける 誓[ちか]う 。
+= honor | Something that touches on a person's good name can raise it or ruin it. 名誉にかけて is different: that's a vow. | Which is closest in meaning to 名誉に関わる?
+^ 「 名誉[めいよ] に 関[かか]わる 」 は 、 評判[ひょうばん] に 影響[えいきょう] する と いう 意味[いみ] です 。 「 名誉[めいよ] に かけて 」 は 、 強[つよ]い 誓[ちか]い を 表[あらわ]します 。
+~ 言い訳 and 弁解 both mean explaining away a fault: 言い訳 is the everyday word, and 弁解 the stiffer one. 釈明 is laying out the facts to clear up a misunderstanding. It's the formal one you hear in the news.
+^ 「 言[い]い訳[わけ] 」 も 「 弁解[べんかい] 」 も 、 自分[じぶん] の 落[お]ち度[ど] を 言[い]い繕[つくろ]う こと で 、 「 弁解[べんかい] 」 の ほう が 硬[かた]い 言葉[ことば] です 。 「 釈明[しゃくめい] 」 は 、 誤解[ごかい] を 解[と]く ため に 事情[じじょう] を 説明[せつめい] する こと で 、 公[おおやけ] の 場[ば] で よく 使[つか]います 。

@@ -1,16 +1,20 @@
 # The desktop app
 
-Kakueki as an ordinary app for Mac, Windows and Linux. Everything is inside it, so there's no Node to install, no server to set up and no online account. Once you have the voice, you can study without the internet.
+Kakueki as an ordinary app for Mac, Windows and Linux. Everything is inside it, so **you don't need a server**. There's no online account either. Once you have the voice, you can study without the internet.
+
+On Android? [That app](MOBILE.md) has everything inside too. On an iPhone or iPad, [use your web browser](IPHONE.md) for now.
 
 1. [Pick your download](#1-pick-your-download)
 2. [Open it the first time](#2-open-it-the-first-time)
 3. [Where your progress is](#3-where-your-progress-is)
 4. [Update](#4-update)
-5. [Use another Kakueki server](#5-use-another-kakueki-server)
+5. [Connect to a Kakueki server](#5-connect-to-a-kakueki-server)
 6. [If something goes wrong](#6-if-something-goes-wrong)
 7. [Build it yourself](#7-build-it-yourself)
 
 ## 1. Pick your download
+
+[Download Kakueki](DOWNLOAD.md) says which file to get. This is the whole list.
 
 Each system has two versions. The **installed** one is best for most people. The **portable** one installs nothing and keeps your progress in a folder beside it, so you can carry it on a USB stick.
 
@@ -22,7 +26,21 @@ Each system has two versions. The **installed** one is best for most people. The
 | Linux, most computers | `linux-x64.deb` | `linux-x64-portable.AppImage` |
 | Linux on ARM | `linux-arm64.deb` | `linux-arm64-portable.AppImage` |
 
-The Mac version needs macOS 13 or later. Every download is about 100 to 130 MB. The voice is a separate download of 380 MB, which the app fetches when you press **Get the voice**.
+The Mac version needs macOS 13 or later. Every download is about 100 to 130 MB. The voice is a separate download of 850 MB, which the app fetches when you press **Get the voice**. The recordings belong to the makers of each voice, and anybody who gets the file has to follow [their terms](VOICES.md#what-the-voices-terms-say).
+
+### Kakueki Lite for computers
+
+**Only get this one if you have a Kakueki server.** It's a tiny app that opens your server in a window of its own. It has no lessons inside, and it can't do anything without a server.
+
+| System | Installed | Portable |
+|---|---|---|
+| Mac with an M-series chip | `mac-apple-silicon.dmg` | `mac-apple-silicon-portable.zip` |
+| Mac with an Intel chip | `mac-intel.dmg` | `mac-intel-portable.zip` |
+| Windows 10 and 11 | `windows-x64-setup.exe` | `windows-x64-portable.exe` |
+| Windows on ARM | `windows-arm64-setup.exe` | `windows-arm64-portable.exe` |
+| Ubuntu, Debian and Mint | `linux-x64.deb` or `linux-arm64.deb` | |
+
+Their names start with `Kakueki-Lite`. Open it the same way as Kakueki, then type your server's address.
 
 ## 2. Open it the first time
 
@@ -54,7 +72,7 @@ The app asks for a name and a password. They stay on your computer, and nobody e
 
 ### The microphone
 
-The first time you use **Say this**, your computer asks if Kakueki may use the microphone. What you say stays on your computer. On a Mac you may be asked again after an update, until Kakueki has a certificate. If you said no by mistake, you can allow it in your computer's privacy settings.
+The first time you use **Say this**, your computer asks if Kakueki may use the microphone. What you say stays on your computer. On a Mac you may be asked again after an update, until Kakueki has a certificate. If you said no by mistake, you can [allow it later](PERMISSIONS.md#change-your-mind).
 
 ## 3. Where your progress is
 
@@ -73,52 +91,44 @@ Removing the app leaves this folder alone, so your progress is still there if yo
 
 The app never updates itself. Press **Check for updates** in **Settings**, **Manage Kakueki**, **Updates**, or choose **Look for a new version** in the **Help** menu. Download the new one and install it over the old one. For a portable copy, replace the app and leave `Kakueki Data` where it is.
 
-## 5. Use another Kakueki server
+## 5. Connect to a Kakueki server
 
-If you or a friend already runs a [Kakueki server](INSTALL.md), the app can open that instead. Choose **Use another Kakueki server…** in the **Kakueki** menu on a Mac, or the **File** menu elsewhere. Progress isn't copied between the two. To return, choose **Go back to this computer** in the same menu.
+This is optional. A [server](INSTALL.md) lets you share Kakueki with family, and see the same progress on all your devices. If you or someone you know runs one, choose **Connect to a Kakueki server…** in the **Kakueki** menu on a Mac, or the **File** menu elsewhere.
+
+Progress on this computer and on a server are separate, and nothing is copied between them. To return, choose **Study on this computer** in the same menu. Your progress will be as you left it.
 
 Use an `https://` address if you can. Over plain `http://`, the microphone and offline study won't work.
 
-The app itself only answers on your own computer. To study on your phone as well, [set up a server](INSTALL.md).
+Other devices can't connect to this app. Your phone can have [its own Kakueki](MOBILE.md), with its own progress. To share one set of progress between them, [set up a server](INSTALL.md).
 
 ## 6. If something goes wrong
 
-- **"Another program is using Kakueki's usual address."** Your progress is safe. You may need to sign in again until the other program is closed.
-- **"Kakueki stopped unexpectedly."** Press **Try again**. If it keeps happening, [tell us](https://github.com/wittywilla/Kakueki/issues) and include the last lines it shows.
-- **No sound.** Press **Get the voice** on the map or in Settings.
+- **Something else is wrong, or a lesson has a mistake.** Press the speech bubble at the top of the screen. [How reports work](GUIDE.md#report-a-problem).
+
+Look for what you see in [Fix a problem](TROUBLESHOOTING.md).
+
+### If you lose your password and your code
+
+We can't look either of them up, because nobody else has them. Your progress is still on your computer, though, and you can make a new code yourself. It takes a few commands, so ask someone who's comfortable with a terminal if you aren't.
+
+1. Close Kakueki.
+2. Install [Node.js](https://nodejs.org/en/download), [download the server](DOWNLOAD.md#a-server), and unzip it.
+3. Open a terminal in that folder and run this, with your own account name at the end. This one is for a Mac:
+
+   ```bash
+   DATA_DIR="$HOME/Library/Application Support/Kakueki/data" node scripts/reset-code.js "Your name"
+   ```
+
+   On Linux, the folder is `$HOME/.config/Kakueki/data`. In PowerShell on Windows:
+
+   ```bash
+   $env:DATA_DIR = "$env:APPDATA\Kakueki\data"; node scripts/reset-code.js "Your name"
+   ```
+
+4. Open Kakueki, choose **I forgot my password**, and enter the code.
+
+**To start again instead,** close Kakueki and rename [the folder with your progress](#3-where-your-progress-is). Kakueki makes a new one. Keep the old folder, in case the code turns up.
 
 ## 7. Build it yourself
 
-You need [Node.js](https://nodejs.org/en/download) 22.13 or later. Everything stays in the `desktop` folder. The rest of Kakueki still needs no packages.
-
-```bash
-cd desktop && npm ci && npm start
-```
-
-`npm run build` makes the apps for the computer you're on, in `desktop/dist`. On Windows and on a Mac, keep the project in a folder with a short path, or the Windows installer can't be made.
-
-Three sets of tests:
-
-- `npm test` checks the app's decisions: ports, permissions, links and folders.
-- `npm run test:inside` runs the real app and answers its questions itself.
-- `npm run smoke -- --app <program>` tries a finished app. It makes an account, saves an answer, restarts and looks for it again. It's silent and uses a pretend microphone.
-
-The **desktop** workflow on GitHub does all of this on Mac, Windows and Linux, and keeps the finished apps with the run. It never publishes a release.
-
-### How it works
-
-[Electron](https://www.electronjs.org) shows the window and brings its own Node, which runs the same server as every other Kakueki, unchanged, in a process of its own. The server answers only at `127.0.0.1`. It picks a port the first time and keeps it, because browsers store things by address. The page can't reach the computer: it's isolated and sandboxed, stays on Kakueki's own address, and may ask for the microphone and nothing else. Links open in your normal browser.
-
-### Signing the Mac app
-
-Without a certificate, the app gets an "ad-hoc" signature, which lets it run but doesn't tell Apple who made it. With an Apple Developer ID, the first-time step goes away. Add these secrets to the GitHub repository, then start the **desktop** workflow by hand:
-
-| Secret | What it is |
-|---|---|
-| `MAC_CERTIFICATE` | The Developer ID Application certificate, a `.p12` file in base64 |
-| `MAC_CERTIFICATE_PASSWORD` | Its password |
-| `APPLE_API_KEY_P8` | The text of an App Store Connect API key, for notarizing |
-| `APPLE_API_KEY_ID` | The key's ID |
-| `APPLE_API_ISSUER` | The key's issuer ID |
-
-They're never used for pull requests. This path hasn't been tried yet, because the project has no certificate.
+[Build the apps](BUILD.md#the-desktop-app) explains how, and how the app works inside.

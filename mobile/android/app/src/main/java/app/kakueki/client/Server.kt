@@ -2,7 +2,7 @@ package app.kakueki.client
 
 import java.net.URI
 
-/** The one server this app talks to. Everything else opens in the browser. */
+/** The one server this app talks to, or the course inside the full app. Everything else opens in the browser. */
 class Server private constructor(private val scheme: String, private val host: String, private val port: Int, private val path: String) {
     val url = "$scheme://${if (':' in host) "[$host]" else host}${if (port == usual(scheme)) "" else ":$port"}$path"
     val isDemo get() = url == DEMO
@@ -12,14 +12,22 @@ class Server private constructor(private val scheme: String, private val host: S
         return u.scheme.equals(scheme, true) && bare(u) == host && port(u) == port && u.rawUserInfo == null && (path == "/" || u.normalize().rawPath.orEmpty().startsWith(path))
     }
 
+    /** Whether it's on the home network. A name such as kakueki.example.com can lead there too, so that one is looked up. */
+    fun isNear(find: (String) -> List<String>) = !isHere(host) && (isHome(host) || runCatching { find(host) }.getOrDefault(emptyList()).any { isHome(it) && !isHere(it) })
+    val isHere get() = isHere(host)
+    private fun isHere(host: String) = host == "localhost" || host == "::1" || host.startsWith("127.")
+
     fun sharesHost(other: String?) = parse(other)?.let(::bare) == host
 
     companion object {
         const val DEMO = "https://kakueki.app/demo/"
         val demo = make(DEMO, "/demo/")!!
 
+        /** Not a server at all, but the app's own files (Inside.kt). Progress is stored under this address, so it must never change. */
+        val inside = make("https://kakueki.invalid/", "/")!!
+
         /** Null unless the address is https, or plain http on a home or private network. `isHome` in shared/address.js and Server.swift hold the same rule. */
-        fun of(text: String?) = if (text == DEMO) demo else make(text, "/")
+        fun of(text: String?) = if (text == DEMO) demo else make(text, "/")?.takeIf { it.host != inside.host }
 
         private fun make(text: String?, path: String): Server? {
             val u = parse(text) ?: return null

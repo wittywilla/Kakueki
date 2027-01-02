@@ -1,0 +1,454 @@
+# a-n1-10 | N1 | 源[げん] さん が 二度[にど] 言[い]った=言う こと | What Gen Said Twice
+@ kind anime
+@ series the-moonlit-timetable 10
+@ subtitles off
+@ about Gen tells the same story twice, with one small word changed. That word is a whole minute long.
+@ stamp ticket single #8A2F2F #26305C | 一分 | THREE, NOT FOUR | clock 50 52 100; rails 78 30 40 ink=2
+@ person haha hair=bob,gray skin=2 looks=feminine age=older top=cardigan,purple legs=longskirt,charcoal shoes=brown
+@ cast 月島 mei T Tsukishima
+@ cast 源 jii C Gen
+@ cast 佐々木 boss U Sasaki
+@ cast 車掌 clerk B The conductor
+@ cast ミケ mike n Mike
+@ word 閉鎖[へいさ] | closing for good
+@ word ひと月[つき] | one month
+@ word 延[の]びた | was put back (a date)
+@ word 延[の]ばせない | can't extend
+@ word 十一箱[じゅういっぱこ] | eleven boxes
+@ word 目録[もくろく] | an inventory
+@ word 備考[びこう] | remarks
+@ word 欄[らん] | a column, a space on a form
+@ word 小[ちい]さすぎて | being too small
+@ word おっしゃいました | said (polite)
+@ word 月末[げつまつ] | the end of the month
+@ word おふくろさん | somebody's mother
+@ word 直[なお]しちゃ | (直しちゃいかん) mustn't fix
+@ word 番犬[ばんけん] | a watchdog
+@ word 来[こ]なかった | didn't come
+@ word 六百十九回目[ろっぴゃくじゅうきゅうかいめ] | the 619th time
+@ word 処理[しょり] | dealing with something, processing
+@ word 澄子[すみこ] | Sumiko, a name
+@ word 作造[さくぞう] | Sakuzo (a name)
+@ word 立[た]ち退[の]き | having to move out
+@ word 判[はん] | a name stamp, used to sign things
+@ word 判子[はんこ] | a personal seal
+@ word 役場[やくば] | a village office
+@ word 親父[おやじ]さん | somebody's father
+@ word 俺[おれ] | I, casual and often used by men
+@ word 乗[の]せなかった | didn't let (him) on
+@ word 一[いっ]か所[しょ] | one place
+@ word 食[く]い違[ちが]い | a discrepancy
+@ word すれ違[ちが]い | passing each other; missing each other
+@ word 単線[たんせん] | single track
+@ word すれ違[ちが]えん | can't pass each other (older, casual)
+@ word 赤鉛筆[あかえんぴつ] | a red pencil
+@ word 所定[しょてい] | set, laid down in the timetable
+@ word 四分[よんぷん] | four minutes
+@ word 指令[しれい] | an order
+@ word だれか | somebody
+@ word 出[だ]せ | send it out! (an order)
+@ word ニャー | meow
+@ word しゃべりません | doesn't talk
+@ word 沸[わ]かない | doesn't boil
+@ word 駆[か]け下[お]りる | to run down
+@ word やんだ | stopped (wind, rain)
+@ word 水野[みずの] | Mizuno (a name)
+@ word 様[さま] | Mr., Ms. (formal)
+@ word お嬢[じょう]さん | a daughter; miss
+@ word おられます | (言っておられます) is saying (very polite)
+@ word お父様[とうさま] | father (respectful)
+@ word 降[お]りたら | if (she) gets off
+@ word あいつ | her, him (about somebody close)
+@ word 戻[もど]らん | won't come back (older, casual)
+@ word 盗[ぬす]んで | stealing
+@ word 早[はや]かった | was early
+@ word 乗[の]らず | without getting on
+@ word 済[す]みました | got by (without)
+@ word 済[す]んだ | got by without
+@ word 聞[き]かせられん | can't let (him) hear (older, casual)
+@ word 忘[わす]れましょう | let's forget
+@ word 忘[わす]れん | won't forget (older, casual)
+@ word お前[まえ] | you, familiar
+@ word 言[い]わん | don't say (older, casual)
+@ word 謝[あやま]ったり | saying sorry (and so on)
+@ word せん | doesn't do (older, casual)
+@ word 奥様[おくさま] | somebody's wife (polite)
+@ word おっしゃらなかった | didn't say (polite)
+@ word 直[なお]したい | want to correct
+@ word あんた | you, casual
+@ word そらす | to look away, to turn aside
+@ word 四分間[よんぷんかん] | for four minutes
+@ word 知[し]られたくなかった | didn't want it known
+@ word おきたかった | wanted to leave it (that way)
+@ word 出[だ]させた | made it leave
+@ word 監査[かんさ] | an inspection, an audit
+@ word 近付[ちかづ]いて | coming close
+@ word 言[い]い続[つづ]けた | kept on saying
+@ word 責[せ]めたくなかった | didn't want to blame
+@ word 知[し]った | found out
+@ word 両側[りょうがわ] | both sides
+% 延[の]びた ひと月[つき] | One More Month
+[office mid cut=fade] Director Sasaki sits at his desk with a sheet of paper. Tsukishima stands in front of him, very straight.
+* clock 9:05
+* noise office
+boss 92 plain hold=paper,both
+mei 256 plain
++ desk 110 200 90
+* wait 1
+佐々木> 閉鎖[へいさ] の 件[けん] だ が 、 ひと月[つき] 、 延[の]びた 。 | {件 About} the {閉鎖 closing}. (It) {延びた was extended} by {ひと月 a month}.
+mei shock
+月島> … 部長[ぶちょう] に も 、 延[の]ばせない=延ばす の で は 。 | ...{も Even} you {延ばせない can't extend} (it), {部長 Director}, can you?
+* wait .8
+佐々木> 私[わたし] に は 、 延[の]ばせない=延ばす 。 だから 、 本社[ほんしゃ] に 延[の]ばして もらった=もらう 。 | {私 I} {延ばせない can't extend} (it). {だから So} (I) {もらった had} {本社 head office} {延ばして extend} it.
+mei puzzled
+月島> 理由[りゆう] は 、 何[なん] と 。 | {何 What} {理由 reason} (did you give)?
+* wait .8
+[office mid] Sasaki holds the sheet of paper at arm's length, and frowns at it.
+* clock none
+* noise office
+boss 130 puzzled down,out hold=paper,r
+佐々木> 例[れい] の 、 十一箱[じゅういっぱこ] の 目録[もくろく] だ 。 備考[びこう] 欄[らん] の 字[じ] が 小[ちい]さすぎて 、 読[よ]む の に 、 ひと月[つき] は かかる 。 | {例 That} {目録 list} of the {十一箱 eleven boxes}. The {字 writing} in the {備考 remarks} {欄 column} {小さすぎて is so small} that {読む reading} (it) {かかる will take} {ひと月 a month}.
+* mark remarks
+* wait 1
+[office mid] Tsukishima nearly smiles. Sasaki has put his paper down.
+* noise office
+boss 92 plain
+mei 256 happy
++ desk 110 200 90
+月島> … 次[つぎ] は 、 もっと 小[ちい]さく=小さい 書[か]きます=書く 。 | ...{次 Next time}, (I) {書きます will write} {もっと+小さく even smaller}.
+* wait 1
+boss smug
+佐々木> ただし 、 次[つぎ] の 満月[まんげつ] まで だ ぞ 。 | {ただし But} only {まで until} the {次 next} {満月 full moon}.
+* wait .6
+mei shock
+月島> … 満月[まんげつ] 、 と おっしゃいました か 。 | ...Did (you) {おっしゃいました say} "{満月 full moon}"?
+boss sweat
+佐々木> 月末[げつまつ] と 言[い]った=言う 。 | (I) {言った said} "{月末 end of the month}."
+* mark moonword
+mei smug
+* wait 1.6
+% 乗[の]らなかった=乗る 人[ひと] | The Person Who Didn't Get On
+[n1lineday wide] The big window, in the afternoon. Gen and Tsukishima sit on the sill with a cake each. Mike has the tail of one.
+* clock 14:00
+* noise birds
+jii 96 happy pose=sit g=170 k=.72 hat=flat down,out hold=taiyaki,r
+mei 184 eat pose=sit g=170 k=.72 down,out hold=taiyaki,r
+mike 262 happy g=150 k=.62
++ tail 234 146 18
+* wait 1.2
+源> 戸[と] が 、 半分[はんぶん] で 止[と]まる か 。 いい おふくろさん だ 。 直[なお]しちゃ いかん ぞ 。 | The {戸 door} {止まる stops} {半分 halfway}, does it? (She) {だ is} a {いい good} {おふくろさん mother}. {直しちゃ+いかん Don't fix} (it), now.
+mei happy
+月島> はい 。 … 道具[どうぐ] は 、 持[も]って=持つ 帰[かえ]りました=帰る 。 | {はい Right}. ...(I) {持って+帰りました took} the {道具 tools} {持って+帰りました home}.
+源> それ が いい 。 うるさい 戸[と] は 、 番犬[ばんけん] より 役[やく] に 立[た]つ 。 | {それ That}'s {いい good}. A {うるさい noisy} {戸 door} is more {役+立つ useful} {より than} a {番犬 watchdog}.
+* wait 1.2
+[n1lineday mid] Gen brushes the crumbs off his hands, and nods at the track.
+* clock none
+* noise birds
+jii 92 happy hat=flat
+mei 250 plain
+源> ゆうべ の 満月[まんげつ] に も 、 来[こ]なかった よ 。 六百十九回目[ろっぴゃくじゅうきゅうかいめ] だ 。 | (It) {来なかった didn't come} on {ゆうべ last night}'s {満月 full moon}, {も either}. That {だ is} the {六百十九回目 six hundred and nineteenth time}.
+mei shock
+月島> … お一人[ひとり] で 、 待[ま]って=待つ いらした ん です か 。 | ...{待って+いらした Were} (you) {待って+いらした waiting} {お一人 alone}?
+源> いや 。 あの 機械[きかい] が 、 来[き]た=来る 。 「 二人[ふたり] の ほう が 、 処理[しょり] が 速[はや]い 」 と 言[い]って=言う な 。 | {いや No}. {あの That} {機械 machine} {来た came}. "With {二人 two}, {処理 processing} {速い is faster}," (it) {言って said}.
+* mark robot
+mei happy
+* wait 1.2
+mei plain
+月島> 源[げん] さん 。 澄子[すみこ] さん の お父[とう]さん は 、 どんな 方[かた] でした=です か 。 | {源 Gen}. {どんな What kind of} {方 person} {でした was} {澄子 Sumiko}'s {お父さん father}?
+* wait 1
+[n1lineday mid] Gen looks down the track. He's smiling.
+* clock none
+* noise birds
+jii 150 happy hat=flat
+源> 作造[さくぞう] さん か 。 頑固[がんこ] で な 。 立[た]ち退[の]き の 判[はん] を 押[お]す の が いや で 、 判子[はんこ] を 井戸[いど] に 捨[す]てた=捨てる 。 | {作造 Sakuzo}? {頑固 Stubborn}, you know. (He) {いや hated} to {判+押す stamp} the {立ち退き eviction} papers, and {捨てた threw} (his) {判子 seal} down the {井戸 well}.
+月島> … 井戸[いど] に 。 | ...Down the {井戸 well}? | off
+jii laugh
+源> それで 、 役場[やくば] の 人[ひと] が 、 新[あたら]しい 判子[はんこ] を 買[か]って=買う きた=くる 。 それ も 、 捨[す]てた=捨てる 。 | {それで So} the {人 person} from the {役場 village office} {買って+きた bought} a {新しい new} {判子 seal}. (He) {捨てた threw} {それ that} {捨てた away}, {も too}.
+* mark well
+* wait 1.2
+[n1lineday mid] Tsukishima laughs, and writes it down. Gen's smile slowly goes.
+* noise birds
+jii 92 plain hat=flat
+mei 250 laugh gloves=1 down,hold hold=n1pencil,r,52
+* wait 1
+mei plain
+源> 澄子[すみこ] の 親父[おやじ]さん は 、 乗[の]らなかった=乗る 。 「 水[みず] が 来[く]る まで は 、 ここ が 俺[おれ] の うち=家 だ 」 と 言[い]って=言う な 。 | {澄子 Sumiko}'s {親父さん father} {乗らなかった didn't get on}. "{まで Until} the {水 water} {来る comes}, {ここ this} {だ is} {俺 my} {うち house}," (he) {言って said}.
+mei sad
+* wait 1.6
+* camera in to=jii zoom=1.9 in=2
+jii sad
+* wait 1.2
+源> … 親父[おやじ]さん は 、 俺[おれ] が 、 乗[の]せなかった 。 | ...{親父さん Her father}, {俺 I} {乗せなかった didn't let} (him) {乗せなかった get on}.
+* mark twice
+* wait 1
+[n1lineday mid] Tsukishima's pencil has stopped. Gen doesn't seem to have noticed what he said.
+* noise birds
+jii 92 plain hat=flat
+mei 250 puzzled gloves=1 down,hold hold=n1pencil,r,52
+* wait 1
+月島> 「 乗[の]らなかった=乗る 」 なら 、 決[き]めた=決める の は 、 作造[さくぞう] さん だ 。 「 乗[の]せなかった 」 なら … 。 | {なら#1 If} "{乗らなかった didn't get on}," the one who {決めた decided} {だ was} {作造 Sakuzo}. {なら#2 If} "{乗せなかった didn't let} (him) {乗せなかった get on}"... | think
+* wait .8
+?> 源 | … なん だ 。 俺[おれ] は 、 何[なに] か 、 おかしな こと を 言[い]った=言う か 。 | ...{なん What}? Did {俺 I} {言った say} {何+か#1 something} {おかしな odd}? | 月島
+- right | お話[はなし] に 、 一[いっ]か所[しょ] 、 食[く]い違[ちが]い が ある よう です が 。 | There {よう seems} to {ある be} {一か所 one place} in (your) {お話 story} that {食い違い doesn't match}.
+- near | お話[はなし] に 、 一[いっ]か所[しょ] 、 すれ違[ちが]い が ある よう です が 。 | There {よう seems} to {ある be} {一か所 one place} in (your) {お話 story} where things {すれ違い pass each other}. | すれ違[ちが]い ？ あそこ は 単線[たんせん] だ ぞ 。 列車[れっしゃ] は 、 すれ違[ちが]えん 。 | {すれ違い Pass each other}? (It) {だ is} {単線 single track} {あそこ there}. {列車 Trains} {すれ違えん can't pass}.
+- wrong | さっき と 、 違[ちが]います=違う 。 訂正[ていせい] して=する ください=下さる 。 | (That) {違います is different} from {さっき before}. {ください Please} {訂正+して correct} (it). | … 人[ひと] の 口[くち] に 、 赤鉛筆[あかえんぴつ] を 入[い]れる 気[き] か 。 | ...Do (you) {気 mean} to {入れる take} a {赤鉛筆 red pencil} to a {人 person}'s {口 mouth}?
+jii plain
+* wait 1.2
+[n1lineday mid] Gen gets his cap straight. He's looking anywhere but at her.
+* noise birds
+jii 150 sad hat=flat
+源> … 今日[きょう] は 、 帰[かえ]る 。 風[かぜ] が 、 出[で]て=出る きた=くる 。 | ...(I) {帰る am going home} {今日 today}. The {風 wind} {出て+きた has picked up}.
+* wait .8
+[n1lineday wide] Nobody's at the window but Mike. On the sill lies a fish-shaped cake that hasn't been finished. The grass outside is quite still.
+* noise birds
++ taiyaki 110 144 30
+mike 262 plain g=150 k=.62
+* wait 1.4
+月島> … 風[かぜ] など 、 吹[ふ]いて=吹く いない=いる 。 | ...{吹いて+いない No} {風 wind} {吹いて+いない is blowing}. | think
+* mark wind
+* wait 1.6
+% 三分[さんぷん] | Three Minutes
+[library mid time=evening cut=fade] Tsukishima bends over the old crew ledger under the lamp.
+* clock 17:40
+* noise none
+mei 112 plain gloves=1
++ desk 200 206 140
++ n1ledgerfixed 200 182 46
++ lamp 276 180 66
+* sound page-turn
+* wait 1.2
+月島> 人[ひと] の 記憶[きおく] が 食[く]い違[ちが]う なら 、 紙[かみ] に 聞[き]く 。 | {なら If} {人 people}'s {記憶 memories} {食い違う don't match}, (I) {聞く ask} the {紙 paper}. | think
+* wait 1
+[tabletop close time=evening] The back of the mended page, close up. Under the four there's a three, in red.
+* clock none
+* noise none
++ n1stoplog 170 100 196
+* wait 2
+月島> 停車[ていしゃ] 時間[じかん] 。 所定[しょてい] 、 四分[よんぷん] 。 … 実際[じっさい] 、 三分[さんぷん] 。 | {停車 Stopping} {時間 time}. {所定 Scheduled}, {四分 four minutes}. ...{実際 Actual}, {三分 three minutes}. | think
+* mark three
+* wait 1
+月島> 「 指令[しれい] に よる 」 。 … だれか が 、 早[はや]く 出[だ]せ 、 と 命[めい]じた=命じる 。 | "{よる By} {指令 order}." ...{だれか Somebody} {命じた gave the order} to {出せ send} (it) {早く early}. | think
+* wait 1.6
+[library mid time=evening] Tsukishima lifts her head and looks at Mike. Mike looks back.
+* noise none
+mei 112 shock gloves=1
++ desk 200 206 140
+mike 250 plain g=184 k=1.1
+* wait 1
+月島> 「 一分[いっぷん] 、 早[はや]い です 。 」 … あの 夜[よる] 、 そう 言[い]った=言う の は 、 あなた でしょう 。 | "{一分 One minute} {早い early}." ...{あの That} {夜 night}, the one who {言った said} {そう so} was {あなた you}, {でしょう right}?
+ミケ> ニャー 。 | {ニャー Meow}.
+* wait 1.2
+mei tired
+月島> … そう です ね 。 猫[ねこ] は 、 しゃべりません 。 | ...That {です is} {そう right}. {猫 Cats} {しゃべりません don't talk}.
+* wait 1.4
+?? 記録[きろく] から 分[わ]かった=分かる こと は 何[なに] か 。 | 列車[れっしゃ] は 、 予定[よてい] より 一分[いっぷん] 早[はや]く 駅[えき] を 出[で]た=出る 。 | 列車[れっしゃ] は 、 予定[よてい] より 一分[いっぷん] 遅[おく]れて=遅れる 駅[えき] に 着[つ]いた=着く 。 | 列車[れっしゃ] は 、 予定[よてい] どおり 四分間[よんぷんかん] 停車[ていしゃ] した=する 。
+= three | 所定 is what the timetable said: four minutes. 実際 is what happened: three. So it left a minute early, because somebody ordered it. | What does the ledger show?
+^ 所定[しょてい] の 停車[ていしゃ] 時間[じかん] は 四分[よんぷん] 、 実際[じっさい] は 三分[さんぷん] でした 。 だれか の 指令[しれい] で 、 一分[いっぷん] 早[はや]く 発車[はっしゃ] して います 。
+[library wide time=evening] Tsukishima stands in the middle of the records room with a stopwatch in her hand. Mike watches the hand go round.
+* clock 18:10
+* noise none
+mei 150 plain down,hold hold=stopwatch,r
+mike 236 puzzled g=186 k=.7
+* wait 1
+月島> 一分[いっぷん] と は 、 どの くらい だろう 。 … 始[はじ]め=始める 。 | {どの+くらい How long} {だろう is} {一分 one minute}? ...{始め Start}. | think
+* sound clock-tick
+* wait 3
+[library mid time=evening] She keeps quite still. Her lips move a little, as if she were counting.
+* clock none
+* noise none
+mei 170 plain down,hold hold=stopwatch,r
+* sound clock-tick
+* wait 2
+月島> お湯[ゆ] は 、 沸[わ]かない 。 手紙[てがみ] も 、 書[か]けない=書く 。 | {お湯 Water} {沸かない won't boil}. {書けない Nor can} (you) {書けない write} a {手紙 letter}. | think
+* wait 2
+* sound clock-tick
+月島> でも … 名前[なまえ] を 呼[よ]ぶ こと は できる 。 坂[さか] を 、 駆[か]け下[お]りる こと も 。 | {でも But}... (you) {できる can} {呼ぶ call} a {名前 name}. Or {駆け下りる run down} a {坂 hill}. | think
+* mark longminute
+* wait 2
+mei sad
+月島> … 長[なが]い 。 | ...{長い Long}.
+* wait 1.6
+% 盗[ぬす]んだ=盗む 一分[いっぷん] | The Stolen Minute
+[n1linewane mid time=night cut=fade] Night. Gen has come back. He stands at the open window with a red pencil in his hand.
+* clock 20:30
+* noise crickets
+jii 92 sad hat=flat down,out hold=redpencil,r,50
+mei 262 shock
+* wait 1.6
+源> 風[かぜ] は 、 やんだ 。 | The {風 wind} {やんだ stopped}.
+mei plain
+* wait .8
+月島> … はい 。 | ...{はい Yes}.
+* wait 1.2
+源> あの 晩[ばん] 、 俺[おれ] は 、 事務所[じむしょ] で 電話[でんわ] を 握[にぎ]って いた=いる 。 駅[えき] から の 電話[でんわ] だ 。 | {あの That} {晩 night}, {俺 I} {握って+いた was gripping} the {電話#1 phone} at the {事務所 office}. A {電話#2 call} from the {駅 station}.
+* wait 1
+[n1nightoffice mid time=night cut=fade] The timetable office, fifty years ago. A young man sits up at his desk with his cap off, and the receiver of a telephone at his ear.
+* clock none
+* noise none
+haru 150 puzzled wear=uniform ear,down hold=n1receiver,l
++ desk 200 206 120
++ lamp 268 180 66
+* wait 1.4
+[n1village mid time=night] The village station. The conductor stands on the platform with the other end of the line at his ear, and looks up the hill.
+* noise crickets
+clerk 134 sad wear=uniform hat=rail ear,down hold=n1receiver,l
+* wait .6
+車掌> 水野[みずの] 様[さま] の お嬢[じょう]さん が 、 降[お]りる と 言[い]って=言う おられます 。 お父様[とうさま] を 、 迎[むか]え=迎える に 戻[もど]る と 。 | Mr. {水野 Mizuno}'s {お嬢さん daughter} {言って+おられます says} (she) {降りる will get off}. To {戻る go back} for her {お父様 father}.
+* mark getoff
+* wait 1.4
+車掌> 発車[はっしゃ] まで 、 あと 一分[いっぷん] ございます 。 | {ございます There is} {あと+一分 one more minute} {まで until} {発車 departure}.
+* wait 1.6
+[n1nightoffice mid time=night] The young man doesn't move. The receiver is still at his ear.
+* noise none
+haru 150 sad wear=uniform ear,down hold=n1receiver,l
++ desk 200 206 120
++ lamp 268 180 66
+* wait 1.6
+源> … 「 出[だ]して=出す くれ=くれる 。 」 | ..."{出して+くれ Send} (it) {出して+くれ out}." | off
+* wait 1.4
+源> 「 今[いま] 、 出[だ]して=出す くれ=くれる 。 」 | "{出して+くれ Send} (it) {出して+くれ out} {今 now}." | off
+* mark sendit
+* sound train-pass
+* wait 2.4
+[n1linewane mid time=night] Gen's hand, with the pencil in it, is trembling. Tsukishima doesn't look away.
+* noise crickets
+jii 92 sad hat=flat down,out hold=redpencil,r,50
+mei 262 sad
+源> 降[お]りたら 、 あいつ は 、 二度[にど] と 戻[もど]らん 。 そう 思[おも]った=思う 。 | If (she) {降りたら got off}, {あいつ she}'d {二度+と never} {戻らん come back}. {そう That}'s what (I) {思った thought}.
+* wait 1.2
+源> あと で 、 車掌[しゃしょう] が 言[い]った=言う 。 動[うご]き出[だ]した とき 、 坂[さか] の 途中[とちゅう] に 、 明[あ]かり が 一[ひと]つ 、 見[み]えた=見える 、 と 。 | {あと+で Later}, the {車掌 conductor} {言った said} that {とき when} (it) {動き出した started moving}, {一つ one} {明かり light} {見えた was visible} {途中 partway} down the {坂 hill}.
+* mark light
+* wait 1.6
+[n1villagelight wide time=night cut=fade] The village station, empty. Nobody's on the platform. A small light is coming down the path.
+* noise crickets
+* wait 3
+源> 親父[おやじ]さん は 、 乗[の]る 気[き] に なった=なる の かも しれん 。 … あと 一分[いっぷん] 、 あれば=ある 。 | {親父さん Her father} {かも+しれん may} have {気+なった felt like} {乗る getting on}. ...{あれば If there had been} {あと+一分 one more minute}. | off
+* wait 2.4
+[n1linewane mid time=night] Gen speaks to the track, not to her.
+* noise crickets
+jii 92 sad hat=flat
+mei 262 sad
+?> 源 | 俺[おれ] は 、 線[せん] を 引[ひ]いて=引く 、 人[ひと] を 助[たす]けた=助ける ん じゃ ない 。 一分[いっぷん] 盗[ぬす]んで 、 人[ひと] を 置[お]いて=置く きた=くる ん だ 。 | {俺 I} {じゃ+ない didn't} {引いて draw} a {線 line} and {助けた save} {人#1 people}. (I) {盗んで stole} {一分 one minute}, and {置いて+きた left} a {人#2 person} {置いて+きた behind}. | 月島
+- right | その 一分[いっぷん] を 待[ま]って=待つ いたら=いる 、 澄子[すみこ] さん は 、 列車[れっしゃ] を 降[お]りて=降りる いました=いる 。 | If (you) {待って+いたら had waited} {その that} {一分 one minute}, {澄子 Sumiko} {降りて+いました would have gotten off} the {列車 train}.
+- near | 一分[いっぷん] 早[はや]かった おかげ で 、 作造[さくぞう] さん は 、 乗[の]らず に 済[す]みました ね 。 | {おかげ Thanks} to being {一分 one minute} {早かった early}, {作造 Sakuzo} {済みました got away} {乗らず without getting on}, didn't he? | 済[す]んだ … ？ その 言[い]い方[かた] は 、 親父[おやじ]さん に は 、 聞[き]かせられん な 。 | "{済んだ Got away}"...? {その That} {言い方 wording}, (I) {聞かせられん couldn't let} {親父さん her father} {聞かせられん hear}.
+- wrong | 五十年[ごじゅうねん] も 前[まえ] の こと です 。 もう 、 忘[わす]れましょう 。 | (It) {です was} {五十年 fifty years} {前 ago}. {忘れましょう Let's forget} (it) {もう now}. | 忘[わす]れる の は 、 得意[とくい] な ん だ が な 。 … これ だけ は 、 忘[わす]れん 。 | (I) {だ am} {得意 good} at {忘れる forgetting}, though. ...{これ+だけ This alone}, I {忘れん won't forget}.
+jii plain
+* wait 2
+&= before
+[n1front wide time=dawn] Tsukishima's mother stands at her front door. Tsukishima has turned round in the road.
+* noise birds
+haha 92 plain g=184
+mei 290 shock wear=overcoat
+月島> 「 源[げん] さん 、 って いう ん じゃ ない ？ 」 母[はは] は 、 それ だけ 言[い]って=言う 、 戸[と] を 閉[し]めた=閉める 。 | "{じゃ+ない Isn't} (he) {いう called} {源 Gen}?" {母 My mother} {言って said} {それ+だけ only that}, and {閉めた shut} the {戸 door}. | think
+[n1lineday mid] Gen laughs at the big window, with a fish-shaped cake in his hand.
+* noise birds
+jii 150 laugh hat=flat down,out hold=taiyaki,r
+月島> 言[い]えない=言う こと が 、 二[ふた]つ に 増[ふ]えた=増える 。 | The {こと things} (I) {言えない can't say} have {増えた grown} to {二つ two}. | think
+&= good | 一分[いっぷん] の 両側[りょうがわ] | Both Sides of a Minute | You didn't tell him he was right, or that it didn't matter. You told him what else was in that minute. 〜ずに済む means you were lucky not to have to do something, and that isn't what happened to Sakuzo.
+^ 慰[なぐさ]める の で は なく 、 事実[じじつ] の もう 半分[はんぶん] を 伝[つた]えました 。 「 〜 ず に 済[す]む 」 は 、 いや な こと を しなくて よかった 、 と いう 意味[いみ] な ので 、 ここ で は 合[あ]いません 。
+[n1linewane mid time=night] Gen looks at her for a long time. Then he lets out a breath he seems to have been holding for years.
+* noise crickets
+jii 92 plain hat=flat
+mei 262 plain
+* wait 1.4
+源> … 澄子[すみこ] なら 、 そう 言[い]う だろう な 。 | ...{澄子 Sumiko} would {だろう probably} {言う say} {そう so}.
+mei happy
+* wait 1.6
+&= oops for=2 | 忘[わす]れん | Won't Forget | もう忘れましょう tells him that his fifty years don't count. He needed the other half of that minute: if he'd waited, Sumiko would have gotten off. You stayed at the window, though.
+^ 「 忘[わす]れましょう 」 で は 、 五十年[ごじゅうねん] の 思[おも]い を 、 軽[かる]く 扱[あつか]った よう に 聞[き]こえます 。 「 待[ま]って いたら 、 澄子[すみこ] さん が 降[お]りて いました 」 と 、 事実[じじつ] の もう 半分[はんぶん] を 伝[つた]えれば 十分[じゅうぶん] でした 。
+[n1linewane mid time=night] Mike comes and leans against Gen's arm. Gen looks down at them.
+* noise crickets
+jii 92 puzzled hat=flat
+mike 166 plain g=190 k=1.1
+mei 268 sad
+* wait 1.2
+ミケ> ニャー 。 | {ニャー Meow}.
+源> … お前[まえ] は 、 早[はや]い と も 遅[おそ]い と も 、 言[い]わん な 。 | ...{お前 You} {言わん don't say} {早い early} or {遅い late}, do you?
+jii happy
+* wait 1.6
+&= always
+[n1linewane mid time=night] Tsukishima has gone quite still. She's just remembered something.
+* noise crickets
+jii 92 plain hat=flat
+mei 262 puzzled
+* wait .8
+月島> … 源[げん] さん 。 澄子[すみこ] さん は 、 遅刻[ちこく] した=する とき 、 何[なん] と 言[い]う ん でした=です か 。 | ...{源 Gen}. {何 What} {でした was} it {澄子 Sumiko} {言う said} {とき when} (she) {遅刻+した was late}?
+源> 謝[あやま]ったり せん よ 。 「 遅[おく]れた=遅れる の は 列車[れっしゃ] の ほう 」 と … 。 | (She) {謝ったり+せん doesn't apologize}. "The {列車 train} was the one that {遅れた was late}"...
+* wait 1
+jii shock
+* wait 2.4
+月島> あの 列車[れっしゃ] は 、 早[はや]かった ん です 。 … 奥様[おくさま] は 、 一生[いっしょう] 、 それ を おっしゃらなかった ん です ね 。 | {あの That} {列車 train} {早かった was early}. ...{奥様 Your wife} {おっしゃらなかった never told} (you) {それ that}, {一生 all her life}. | off
+* mark neversaid
+jii sad
+* wait 2.6
+% 両方[りょうほう] | Both
+[library mid time=night] Tsukishima has her own notes open beside the old ledger. Her pencil's in her hand.
+* clock 21:15
+* noise crickets
+mei 112 plain gloves=1 down,hold hold=n1pencil,r,52
++ desk 200 206 140
++ n1ledgerfixed 200 182 46
+* wait 1
+源> なあ 。 「 乗[の]らなかった=乗る 」 と 「 乗[の]せなかった 」 、 どっち を 書[か]く 。 | {なあ Say}. "{乗らなかった Didn't get on}" and "{乗せなかった didn't let} (him) {乗せなかった get on}," {どっち which} will (you) {書く write}? | off
+* wait 1.4
+mei happy
+月島> 両方[りょうほう] です 。 備考[びこう] 欄[らん] は 、 広[ひろ]い ので 。 | {両方 Both}. {ので Because} the {備考 remarks} {欄 column} {広い is wide}.
+* sound page-turn
+* mark both
+* wait 1.6
+[n1linewane mid time=night] Gen's hands are empty now, and quite steady. The moon's just past full.
+* clock 21:40
+* noise crickets
+jii 92 plain hat=flat
+mei 262 plain wear=overcoat
+* wait 1
+源> 俺[おれ] が 直[なお]したい の は 、 線[せん] じゃ ない 。 あの 、 一分[いっぷん] だ 。 | What {俺 I} {直したい want to fix} {じゃ+ない isn't} the {線 line}. (It) {だ is} {あの that} {一分 one minute}.
+* mark correct
+* wait 1.6
+jii happy
+源> … で 。 あんた 、 見[み]た=見る ん だろう 。 列車[れっしゃ] を 。 | ...{で So}. {あんた You} {見た saw} (it), {だろう right}? The {列車 train}.
+mei shock
+* wait 2.4
+[n1linewane mid time=night] Tsukishima looks down at the sill. Gen isn't angry. He's only waiting.
+* clock none
+* noise crickets
+jii 92 plain hat=flat
+mei 262 sad wear=overcoat
+* wait 1
+月島> … はい 。 黙[だま]って=黙る いて=いる 、 申[もう]し訳[わけ] ありません=ある 。 | ...{はい Yes}. (I) {申し訳+ありません am sorry} for {黙って+いて keeping quiet}.
+源> 満月[まんげつ] の 話[はなし] に なる と 、 あんた は 、 窓[まど] から 目[め] を そらす 。 | When the {話 talk} {なる turns} to the {満月 full moon}, {あんた you} {目+そらす look away} from the {窓 window}.
+* mark window
+* wait 1.4
+源> … 何色[なにいろ] だった=です 。 | ...{何色 What color} {だった was} (it)?
+* wait 1.6
+月島> 赤[あか] でした=です 。 | (It) {でした was} {赤 red}.
+* wait 1.4
+[n1linewane wide time=night] Gen stands at the sill. He's taken off his cap. Out there, there's only grass and a rusted track.
+* noise crickets
+jii 110 happy
+mei 236 sad wear=overcoat
+* wait 1
+源> そう か 。 … きれい だった=です か 。 | {そう I see}. ...{だった Was} (it) {きれい beautiful}?
+月島> はい 。 とても 。 | {はい Yes}. {とても Very}.
+* mark red
+jii cry
+* wait 3
+&= next | 水[みず] が 引[ひ]いた=引く 日[ひ] | The Day the Water Went Down
+[n1lowlake wide time=dawn] Tsukishima stands at the edge of the lake in the early light. There are stone steps where the water was. She has a phone at her ear.
+* noise wind
+mei 90 shock g=184 wear=overcoat ear,down hold=phone,l
+月島> 部長[ぶちょう] 。 … 水[みず] が 、 引[ひ]いて=引く います=いる 。 | {部長 Director}. ...The {水 water} {引いて+います has gone down}.
+? 佐々木[ささき] が 「 月末[げつまつ] と 言[い]った=言う 」 と 言[い]い張[は]った=言い張る の は なぜ か 。 | 満月[まんげつ] の 列車[れっしゃ] を 気[き] に かけて=かける いる と 、 知[し]られたくなかった から 。 | 本当[ほんとう] に 「 月末[げつまつ] 」 と 言[い]った=言う から 。 | 閉鎖[へいさ] の 日[ひ] を 、 秘密[ひみつ] に して=する おきたかった から 。
+= moonword | He let the moon slip out. His own father used to get up on full-moon nights, so he knows very well what it means. | Why did Sasaki insist that he'd said "the end of the month"?
+^ うっかり 「 満月[まんげつ] 」 と 口[くち] を 滑[すべ]らせ 、 慌[あわ]てて 打[う]ち消[け]しました 。 本当[ほんとう] は 、 列車[れっしゃ] の こと が 気[き] に なって いる の です 。
+? 源[げん] さん が 、 列車[れっしゃ] を 一分[いっぷん] 早[はや]く 出[だ]させた の は なぜ か 。 | 澄子[すみこ] が 列車[れっしゃ] を 降[お]りて=降りる しまう と 思[おも]った=思う から 。 | 作造[さくぞう] と 、 けんか を して=する いた=いる から 。 | 監査[かんさ] の 人[ひと] が 、 駅[えき] に 近付[ちかづ]いて いた=いる から 。
+= getoff | She'd said she was going back for her father, and there was only a minute left. He was sure that if she got off, he'd never see her again. | Why did Gen have the train leave a minute early?
+^ 澄子[すみこ] は 、 父[ちち] を 迎[むか]え に 戻[もど]る と 言[い]って いました 。 降[お]りたら 二度[にど] と 戻[もど]らない と 考[かんが]えて 、 すぐ に 発車[はっしゃ] させた の です 。
+? 澄子[すみこ] が 「 遅[おく]れた=遅れる の は 列車[れっしゃ] の ほう 」 と 言[い]い続[つづ]けた の は 、 なぜ だ と 考[かんが]えられる=考える か 。 | 早[はや]く 出[で]た=出る こと を 知[し]って=知る いて=いる 、 夫[おっと] を 責[せ]めたくなかった から 。 | 列車[れっしゃ] が 、 いつも 本当[ほんとう] に 遅[おく]れて=遅れる いた=いる から 。 | 遅刻[ちこく] の 理由[りゆう] を 、 考[かんが]える の が 面倒[めんどう] だった=です から 。
+= neversaid | She was on that train, so she knew it had left early. She never said so. She just went on joking that trains are late. | Why might Sumiko have kept saying that it was the train that was late?
+^ 列車[れっしゃ] に 乗[の]って いた 澄子[すみこ] は 、 一分[いっぷん] 早[はや]かった こと を 知[し]って いた はず です 。 「 早[はや]かった 」 と 言[い]わず 、 冗談[じょうだん] に して いた の は 、 思[おも]いやり でしょう 。
+? 月島[つきしま] が 、 列車[れっしゃ] を 見[み]た=見る こと を 、 源[げん] さん は どう やって=やる 知[し]った か 。 | 満月[まんげつ] の 話[はなし] に なる と 、 彼女[かのじょ] が 窓[まど] から 目[め] を そらす から 。 | 佐々木[ささき] から 、 電話[でんわ] で 聞[き]いた=聞く から 。 | ミケ が 、 教[おし]えて=教える くれた=くれる から 。
+= window | He watches people as carefully as he used to watch trains. Whenever the full moon came up, she looked away from the window. | How did Gen know that Tsukishima had seen the train?
+^ 「 満月[まんげつ] の 話[はなし] に なる と 、 窓[まど] から 目[め] を そらす 」 と 言[い]って います 。 人[ひと] の 様子[ようす] を 、 よく 見[み]て いた の です 。
+~ 乗る is "to get on", and 乗せる is "to let somebody on" or "to give somebody a ride". So 乗らなかった was Sakuzo's choice, and 乗せなかった was Gen's. Japanese has hundreds of pairs like this: 残る and 残す, 消える and 消す.
+^ 「 乗[の]る 」 は 本人[ほんにん] の 動作[どうさ] 、 「 乗[の]せる 」 は 相手[あいて] を 乗[の]る よう に する こと です 。 「 乗[の]らなかった 」 と 「 乗[の]せなかった 」 で は 、 決[き]めた 人[ひと] が 違[ちが]います 。

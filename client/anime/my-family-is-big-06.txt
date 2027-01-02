@@ -1,0 +1,214 @@
+# a-n5-mfb-6 | N5 | 六[ろく] | Six
+@ kind anime
+@ series my-family-is-big 6
+@ subtitles on
+@ person jiji animal=rabbit,gray looks=masculine age=older top=kimono,olive,brown glasses=half
+@ person baba animal=rabbit,white looks=feminine age=older top=cardigan,purple,cream legs=longskirt,brown
+@ person papa animal=rabbit,brown looks=masculine age=adult top=suit,navy,blue legs=pants,navy
+@ person jiro animal=rabbit,charcoal looks=masculine age=teen top=hoodie,orange,white legs=jeans,blue
+@ person mitsu animal=rabbit,cream looks=feminine age=child top=overalls,blue,yellow shoes=red
+@ person goma animal=rabbit,gray looks=either age=small top=tee,yellow legs=shorts,red
+@ person pon animal=tanuki,brown looks=masculine age=small top=sweater,red legs=shorts,navy
+@ person ponpapa animal=tanuki,brown looks=masculine age=adult body=round top=blazer,navy,white legs=pants,navy
+@ cast おじいさん jiji J Grandpa
+@ cast おばあさん baba G Grandma
+@ cast お父さん papa B Dad
+@ cast じろう jiro H Jiro
+@ cast みつ mitsu M Mitsu
+@ cast ごま goma F Goma
+@ cast ポン pon E Pon
+@ cast ポンのお父さん ponpapa R Pon's Dad
+@ about Breakfast for eleven. In the hall there's a post where the family marks how tall everybody is, and it has one line more than it should.
+@ stamp soft double #D8434E #C98A12 | 六 | SIX | bunny 36 50 105; rice 67 56 85 ink=2
+@ word えっ | huh?
+@ word あっ | oh!
+@ word うち | a house; home
+@ word うさぎ | a rabbit
+@ word お父[とう]さん | Dad
+@ word お母[かあ]さん | Mom
+@ word おじいさん | Grandpa
+@ word おばあさん | Grandma
+@ word しーっ | shh!
+@ word さあ | well; come on
+@ word ポン | Pon
+@ word 十一人[じゅういちにん] | eleven people
+@ word だれか | somebody
+@ word 五人[ごにん] | five people
+@ word 六人[ろくにん] | six people
+@ word いちこ | Ichiko
+@ word じろう | Jiro
+@ word みつ | Mitsu
+@ word よつば | Yotsuba
+@ word ごま | Goma
+@ word 息子[むすこ] | a son
+@ word 柱[はしら] | a post; a pillar
+@ word ポ | the sound "po"
+@ word ン | the sound "n"
+% 十一人[じゅういちにん] | Eleven People
+[xn5bdining wide] A Sunday morning. Pon is at the long table, with his round ears showing. Next to him sits his dad, who's round, sleepy and very polite.
+* noise crowd
+mitsu 36 happy pose=seiza k=.8 feet=socks
+jiro 92 happy pose=seiza k=.8 feet=socks
+pon 150 happy feet=socks
+ponpapa 218 sweat pose=seiza k=.8 feet=socks
+baba 296 happy pose=seiza k=.8 feet=socks
++ xn5blongtable 170 168 110
++ xn5bnigiri11 166 154 66
+ポンのお父さん> おはよう ございます 。 … 家族[かぞく] が 、 多[おお]い です ね 。 | {おはよう+ございます Good morning}. ...(Your) {家族 family} {です is} {多い big}, {ね isn't it}?
+みつ> 今日[きょう] は 、 十一人[じゅういちにん] です ！ | {今日 Today}, (we) {です are} {十一人 eleven people}!
+* mark eleven
+* wait .6
+[xn5bdining mid] Pon's dad turns to Mitsu. He lowers his voice.
+* noise crowd
+mitsu 92 happy feet=socks
+ponpapa 250 plain
+?> ポンのお父さん | 息子[むすこ] は 、 毎日[まいにち] 、 ここ へ 、 来[き]ました=来る か 。 | Did (my) {息子 son} {来ました come} {ここ here} {毎日 every day}? | みつ
+- right | はい 、 毎日[まいにち] 、 来[き]ました=来る 。 | {はい Yes}, (he) {来ました came} {毎日 every day}.
+- near | はい 、 毎年[まいとし] 、 来[き]ました=来る 。 | {はい Yes}, (he) {来ました came} {毎年 every year}. | 毎年[まいとし] ？ わたし たち は 、 先月[せんげつ] 、 来[き]ました=来る よ 。 | {毎年 Every year}? {わたし+たち We} {来ました came} {先月 last month}, {よ you know}.
+- wrong | 息子[むすこ] さん は 、 だれ です か 。 | {だれ Who} {です is} (your) {息子 son}? | … ポン です 。 そこ です 。 | ...{ポン Pon}. {そこ There}.
+[xn5bdining mid missed=1] Pon waves from across the table with a rice ball.
+* noise crowd
+pon 92 laugh up,down feet=socks
+ponpapa 250 sweat
+ポン> 毎日[まいにち] です ！ 七時[しちじ] に ！ | {毎日 Every day}! At {七時 seven o'clock}!
+* wait .6
+[xn5bdining mid] Pon's dad puts his head down. His shoulders shake.
+* noise none
+mitsu 92 plain feet=socks
+ponpapa 250 cry
+* wait 1
+ポンのお父さん> … 一人[ひとり] じゃ なかった=ない です ね 。 | ...(He) {じゃ+なかった+です wasn't} {一人 alone}.
+* mark alone
+* wait 1.2
+ポンのお父さん> ありがとう ございます 。 | {ありがとう+ございます Thank you very much}.
+* wait .8
+* titles
+% 柱[はしら] | The Post
+[xn5bhall wide] In the hall there's a wooden post with marks on it. Mitsu shows it to Pon.
+* noise home
++ xn5bheights 110 92 86 back
+mitsu 210 happy k=.86 feet=slippers
+pon 114 happy feet=slippers
+みつ> わたし たち の 、 名前[なまえ] です 。 | {わたし+たち+の Our} {名前 names}.
+[xn5bhall close] The top of the post: Ichiko, Jiro, Mitsu, Yotsuba and Goma, each with a line.
+* noise none
++ xn5bheights 170 122 140
+* wait 1
+みつ> いちこ は 、 一[いち] 。 じろう は 、 二[に] 。 | {いちこ Ichiko}, {一 one}. {じろう Jiro}, {二 two}. | off
+みつ> みつ は 、 三[さん] 。 よつば は 、 四[よん] 。 ごま は 、 五[ご] 。 | {みつ Mitsu}, {三 three}. {よつば Yotsuba}, {四 four}. {ごま Goma}, {五 five}. | off
+* mark names
+* wait .8
+[xn5bhall mid] Pon is looking at something lower down. Much lower down.
+* noise home
+mitsu 92 happy
+pon 250 puzzled
+ポン> … みつ さん 。 下[した] に 、 もう 一[ひと]つ 、 あります=ある 。 | ...{みつ Mitsu}. {あります There is} {もう+一つ one more} at the {下 bottom}.
+mitsu puzzled
+* wait 1
+[xn5bhall close] The bottom of the post. Under Goma there's a red line, and one more name: Pon.
+* noise none
++ xn5bheights 170 -6 170
+* sound heartbeat
+* wait 2.4
+[xn5bhall mid] Pon looks at it for a very long time.
+* noise none
+mitsu 92 shock
+pon 250 shock
+?> ポン | … 六[ろく] は 、 だれ です か 。 | ...{だれ Who} {です is} (number) {六 six}? | みつ
+- right | 六[ろく] は 、 ポン くん です 。 | (Number) {六 six} {です is} {ポン Pon}.
+- near | 六人[ろくにん] は 、 ポン くん です 。 | {六人 Six people} {です are} {ポン Pon}. | 六人[ろくにん] ？ わたし は 、 一人[ひとり] です よ 。 | {六人 Six people}? {わたし I} {です am} {一人 one person}, {よ you know}.
+- wrong | わかりません=わかる 。 | (I) {わかりません don't know}. | 「 ポ 」 … 「 ン 」 … 。 … わたし です か ！ | "{ポ Po}"... "{ン n}"... {です Is} (it) {わたし me}?!
+&= good | 六[ろく] は ポン くん | Six Is Pon | いち, に, さん, よん, ご, ろく. The five children are named after one to five. Nobody thought there'd be a six. Well, one person did.
+^ いちこ 、 じろう 、 みつ 、 よつば 、 ごま 。 それ から 、 ポン です 。
+[xn5bhall mid] Pon throws both arms around Mitsu's middle, which is as far up as he can reach.
+* noise home
+mitsu 130 happy
+pon 186 cry
+ポン> 六[ろく] です ！ わたし は 、 六[ろく] です ！ | {六 Six}! {わたし I} {です#2 am} (number) {六#2 six}!
+* sound sparkle
+* wait 1.2
+&= oops for=2 | 「 ポ 」 … 「 ン 」 … | Po... n... | 六 by itself is the number six, and 六人 is six people. In this family, 六 is one person.
+^ 「 六[ろく] 」 は 数[かず] です 。 「 六人[ろくにん] 」 は 人[ひと] の 数[かず] です 。
+[xn5bhall mid] Pon reads it again. And again. Mitsu reads it with him.
+* noise home
+mitsu 92 happy
+pon 250 puzzled
+ポン> ポ … ン … 。 | {ポ Po}... {ン n}...
+みつ> はい 。 ポン 。 | {はい Yes}. {ポン Pon}.
+pon cry
+* wait 1.2
+&= always
+% 一日目[いちにちめ] から | From the First Day
+[xn5bdining wide] Grandma is alone at the long table, making rice balls. Mitsu stands beside her.
+* noise home
+mitsu 60 plain feet=socks
+baba 262 happy pose=seiza feet=socks
++ xn5blongtable 170 168 100
++ xn5bnigiri9 160 154 80
+みつ> おばあさん 。 いつ から 、 知[し]って=知る いました=いる か 。 | {おばあさん Grandma}. {から Since} {いつ when} have (you) {知って+いました known}?
+* wait 1
+おばあさん> 最初[さいしょ] の 日[ひ] から です 。 | {から Since} the {最初 first} {日 day}.
+mitsu shock
+おばあさん> おにぎり は 、 いつも 、 十[とお] でした=です よ 。 | There {でした were} {いつも always} {十 ten} {おにぎり rice balls}, {よ you know}.
+* mark first
+* wait 1.6
+mitsu laugh
+* wait 1
+% また 、 朝[あさ] です | Morning Again
+[xn5bhallused wide] The next morning. A long line in front of one door. Dad's at the very back. Pon and his dad are in the line, too.
+* noise home
+papa 22 cry k=.62 feet=slippers
+ponpapa 62 happy k=.62 feet=slippers
+jiro 100 angry k=.62 feet=slippers
+mitsu 134 plain k=.62 feet=slippers
+pon 164 happy k=.58 feet=slippers
+goma 192 happy k=.62 feet=slippers
+お父さん> もう 、 八時[はちじ] です … ！ | (It) {です is} {もう already} {八時 eight o'clock}...!
+* wait .8
+みつ> … ポン くん も 、 います=いる ね 。 … あれ ？ | ...{ポン Pon} {います is here}, {も too}. ...{あれ Huh}? | think
+* mark who
+* sound knock
+* wait 1
+mitsu shock
+みつ> 中[なか] は … だれ です か ？ | {中 In there}... {だれ who} {です is} (it)?
+* sound cricket
+* wait 1.4
+[xn5bhallopen wide] The door is open. Grandpa is in there, fast asleep.
+* noise none
+jiji 262 sleepy k=.72 feet=slippers
+mitsu 90 laugh k=.86 feet=slippers
+pon 150 laugh feet=slippers
+* sound door-open
+おじいさん> … みんな 、 友達[ともだち] です … 。 | ...{みんな Everybody} {です is} (my) {友達 friend}...
+* sound rimshot
+* wait 1.6
+&= before | 一人[ひとり] 、 いません=いる | One Missing
+[xn5bnextdoor wide] The quiet house, with rabbits all around the door, and Pon in his pajamas.
+* noise none
+mitsu 66 happy k=.66
+jiro 108 happy k=.66
+pon 200 cry k=.9 wear=pajamas
+baba 306 happy k=.66
+ポン> うさぎ じゃ ない です … 。 | (I) {じゃ+ない+です am not} a {うさぎ rabbit}...
+みつ> 知[し]って=知る います=いる ！ | (We) {知って+います know}!
+&= next | いただきます | Let's Eat
+[xn5bdining wide] The long table, and somebody small in a red hat.
+* noise crowd
+mitsu 60 happy pose=seiza feet=socks
+pon 170 proud hat=ears feet=socks
+baba 270 happy pose=seiza feet=socks
++ xn5blongtable 170 168 100
++ xn5bnigiri10 166 154 70
+ポン> わたし は 、 うさぎ です 。 | {わたし I} {です am} a {うさぎ rabbit}.
+みつ> はい 。 うさぎ です ね 。 | {はい Yes}. (You) {です are} a {うさぎ rabbit}, {ね all right}.
+? 柱[はしら] に 、 名前[なまえ] が いくつ あります=ある か 。 | 六[むっ]つ | 五[いつ]つ | 九[ここの]つ
+= names | Five children, and one line more in red: いちこ, じろう, みつ, よつば, ごま, ポン. | How many names are on the post?
+^ 子[こ]ども の 名前[なまえ] が 五[いつ]つ 、 それ から 「 ポン 」 です 。
+? おばあさん は 、 いつ から 知[し]って=知る いました=いる か 。 | 最初[さいしょ] の 日[ひ] から | 昨日[きのう] から | 日曜日[にちようび] から
+= first | There were ten rice balls in the very first episode. She never miscounted. | How long has Grandma known?
+^ おにぎり は 、 最初[さいしょ] から 十[とお] でした 。
+? ポン くん の お父[とう]さん は 、 どうして 泣[な]きました=泣く か 。 | ポン くん が 、 一人[ひとり] じゃ なかった=ない から 。 | おにぎり が 、 なかった=ない から 。 | とても 、 眠[ねむ]い から 。
+= alone | 一人じゃなかったですね: he works nights, and he'd thought Pon was eating alone. | Why did Pon's dad cry?
+^ 夜[よる] の 仕事[しごと] です から 、 いつも 心配[しんぱい] でした 。
+~ いち is hiding in いちこ, and じ (another way to say に) in じろう. み is three, よ is four, and ご is five. Names do that sometimes.
+^ 名前[なまえ] の 中[なか] に 、 数[かず] が あります 。

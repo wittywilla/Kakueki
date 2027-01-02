@@ -1,0 +1,80 @@
+// Conversations about getting around. The format is explained in docs/CONTENT.md.
+@ n5-tram | N5/Signs on the road | でんていで | At the tram stop | check where a tram is going and how to pay | go-stop
+ミケ> すみません 。 駅[えき] へ は 、 この 路面電車[ろめんでんしゃ] です か 。|Excuse me. Is this the tram for the station?
+- すみません 。 駅[えき] は 何時[なんじ] です か 。|Excuse me. What time is the station?|何時 asks the time. You want to know if this is the right tram.
+- すみません 。 この 路面電車[ろめんでんしゃ] を ください 。|Excuse me. I'll take this tram, please.|ください is for buying things. A tram is a lot to carry.
+おばあさん> いいえ 、 駅[えき] は あちら の 電停[でんてい] です よ 。|No, for the station it's the stop over there.
+ミケ> ありがとうございます 。 お金[かね] は いつ 払[はら]います か 。|Thank you. When do I pay?
+- ありがとうございます 。 お金[かね] は 好[す]き です か 。|Thank you. Do you like money?|Most people do. いつ asks when.
+- ありがとうございます 。 お金[かね] は どこ です か 。|Thank you. Where's the money?|どこ asks where. You need いつ, when.
+おばあさん> 降[お]りる とき に 、 運賃箱[うんちんばこ] に 入[い]れます 。|You put it in the fare box when you get off.
+ミケ> 千円札[せんえんさつ] しか ありません が 、 大丈夫[だいじょうぶ] です か 。|I only have a 1,000-yen bill. Is that all right?
+- 千円札[せんえんさつ] が 好[す]き です 。|I like 1,000-yen bills.|That doesn't ask anything.
+- 千円札[せんえんさつ] は ありません 。|I don't have a 1,000-yen bill.|しか ありません means that's all you have.
+おばあさん> はい 。 前[まえ] の 機械[きかい] で 両替[りょうがえ] できます よ 。|Yes. You can get change from the machine at the front.
+? When does Mike pay? | When getting off | When getting on | At the station
+= To a friend | これ 、 駅[えき] 行[い]く ？ | Does this go to the station?
+
+@ n4-seat | N4/Tickets and seats | していせきを よやくする | Booking a seat | book a seat and ask for the one you like | go-tickets
+& 駅員 | Ticket office
+ミケ> 明日[あした] の 特急[とっきゅう] の 指定席[していせき] を 、 一枚[いちまい] お願[ねが]いします 。|One reserved seat on tomorrow's express, please.
+- 明日[あした] の 特急[とっきゅう] に 、 一枚[いちまい] 乗[の]りました 。|I rode one sheet on tomorrow's express.|That's the past, and you haven't left yet.
+駅員> 窓側[まどがわ] と 通路側[つうろがわ] 、 どちら が よろしい です か 。|Would you like a window or an aisle seat?
+ミケ> 窓側[まどがわ] が 空[あ]いて いれば 、 そちら を お願[ねが]いします 。|The window, if there's one free.
+- 窓側[まどがわ] を 開[あ]けて ください 。|Please open the window side.|空く is being free. 開ける is opening something.
+駅員> はい 、 五号車[ごごうしゃ] の 窓側[まどがわ] です 。 途中[とちゅう] で 一度[いちど] 、 乗[の]り換[か]え が あります 。|Certainly, a window seat in car five. There's one change on the way.
+ミケ> 乗[の]り換[か]え の 時間[じかん] は 、 どのくらい あります か 。|How long do I have to change?
+- 乗[の]り換[か]え は 、 どのくらい 長[なが]い 駅[えき] です か 。|How long a station is the change?|Ask about the time: 時間は どのくらい.
+駅員> 十分[じゅっぷん] です 。 同[おな]じ ホーム です から 、 大丈夫[だいじょうぶ] です よ 。|Ten minutes. It's the same platform, so you'll be fine.
+? How long is there for the change? | Ten minutes | Five minutes | One hour
+~ 自由席 needs no booking, but some expresses don't have any. Check before you travel.
+= To a friend | 窓側[まどがわ] 、 取[と]れた よ 。 | I got a window seat!
+
+@ n3-gatechange | N3/At the airport | とうじょうぐちは どこ？ | Where's my gate? | check a change you only half heard | go-info
+& 受付 | Airport information
+ミケ> すみません 、 今[いま] の 放送[ほうそう] が よく 聞[き]こえなかった んです が 。|Excuse me, I couldn't quite hear that announcement.
++ すみません 、 今[いま] の 放送[ほうそう] が 聞[き]き取[と]れなかった んです が 。
+受付> 沖縄[おきなわ] 行[い]き の 便[びん] の 搭乗口[とうじょうぐち] が 、 変更[へんこう] に なりました 。|The gate for the Okinawa flight has changed.
+ミケ> 何番[なんばん] に 変[か]わった か 、 教[おし]えて いただけます か 。|Could you tell me what number it's changed to?
++ 何番[なんばん] に なった か 、 教[おし]えて もらえます か 。
+受付> 二十一番[にじゅういちばん] です 。 ここ から 歩[ある]いて 、 十分[じゅっぷん] ほど かかります 。|Number 21. It's about ten minutes' walk from here.
+ミケ> 搭乗[とうじょう] は もう 始[はじ]まって います か 。|Has boarding started already?
++ もう 搭乗[とうじょう] が 始[はじ]まって います か 。
+受付> あと 五分[ごふん] で 始[はじ]まります 。 お急[いそ]ぎ に なれば 、 間[ま] に 合[あ]います よ 。|It starts in five minutes. If you hurry, you'll make it.
+? Where is the new gate? | Ten minutes' walk away | Right next to the desk | In another building
+= To a friend | 今[いま] 、 何[なん] て 言[い]った ？ | What did it just say?
+
+@ n2-cancelled | N2/When plans change | けっこうの まどぐちで | The flight's off | sort out a canceled flight at the counter | go-off
+& 受付 | Airline counter
+受付> 申[もう]し訳[わけ] ございません 。 大雪[おおゆき] の ため 、 本日[ほんじつ] の 便[びん] は すべて 欠航[けっこう] と なりました 。|I'm very sorry. All of today's flights have been canceled because of heavy snow.
+ミケ> 明日[あした] の 便[びん] に 振[ふ]り替[か]えて いただく こと は できます か 。|Would it be possible to move me to a flight tomorrow?
+! 振[ふ]り替[か]え|The exact word for moving a booking to another flight.
+! できます か|Asking whether it's possible is softer than asking them to do it.
+! いただく|Asks for it as a favor.
+受付> 午前[ごぜん] の 便[びん] は 満席[まんせき] です が 、 午後[ごご] なら 空席[くうせき] が ございます 。|The morning flights are full, but there are seats in the afternoon.
+ミケ> では 、 午後[ごご] の 便[びん] で お願[ねが]いします 。 宿泊費[しゅくはくひ] は どう なります か 。|The afternoon one, then, please. What about the hotel?
+! 宿泊費[しゅくはくひ]|The cost of the night, in one word.
+! どう なります か|Asks what the rule is, without demanding anything.
+受付> 恐[おそ]れ入[い]ります が 、 天候[てんこう] が 原因[げんいん] の 場合[ばあい] は 、 お客様[きゃくさま] の ご負担[ふたん] と なります 。|I'm afraid that when the weather is the cause, passengers pay for that themselves.
+ミケ> 分[わ]かりました 。 欠航[けっこう] の 証明書[しょうめいしょ] だけ 、 いただけます か 。|I see. Could I just have a certificate for the cancellation?
+! 証明書[しょうめいしょ]|You may need this for insurance or work.
+! いただけます か|A polite way to ask for something.
+? 宿泊費[しゅくはくひ] は 誰[だれ] が 払[はら]います か 。 | ミケ | 航空[こうくう] 会社[がいしゃ] | 空港[くうこう]
+= To a friend | 飛行機[ひこうき] 、 飛[と]ばない って 。 | They say the plane isn't flying.
+
+@ n1-claim | N1/A polite complaint | おだやかな こうぎ | A calm complaint | press for a real answer without raising your voice | office-room
+& 受付 | Customer relations
+ミケ> 先日[せんじつ] の 荷物[にもつ] の 破損[はそん] に ついて 、 その 後[ご] の ご検討[けんとう] は いかが でしょう か 。|I wanted to ask how things stand with the damage to my luggage the other day.
+! その 後[ご]|Reminds them it's been a while, politely.
+! いかが でしょう か|The softest way to ask for news.
+! 破損[はそん]|A neutral word for damage. It doesn't accuse.
+受付> ご連絡[れんらく] が 遅[おく]れ 、 申[もう]し訳[わけ] ございません 。 善処[ぜんしょ] いたします 。|I'm sorry for the delay in contacting you. We'll deal with it appropriately.
+ミケ> ありがとうございます 。 恐[おそ]れ入[い]ります が 、 いつ まで に お返事[へんじ] を いただけます か 。|Thank you. I'm sorry to press you, but by when can I expect your answer?
+! いつ まで に|Turns a vague promise into a date.
+! 恐[おそ]れ入[い]ります が|A cushion, so the question lands softly.
+受付> 今週中[こんしゅうちゅう] に は 、 必[かなら]ず ご連絡[れんらく] いたします 。 約款[やっかん] に は 免責[めんせき] の 規定[きてい] も ございます が 、 今回[こんかい] は 私[わたくし]ども の 過失[かしつ] です 。|We'll be in touch this week without fail. Our terms do limit our liability, but this time the fault is ours.
+ミケ> 率直[そっちょく] に お話[はな]し くださり 、 感謝[かんしゃ] いたします 。 誠意[せいい] ある ご対応[たいおう] を お待[ま]ち して おります 。|I appreciate your honesty. I look forward to a response in good faith.
+! 感謝[かんしゃ]|Thanking them for being frank keeps them on your side.
+! 誠意[せいい]|Says what you expect: good faith.
+? 会社[かいしゃ] は 、 いつ まで に 連絡[れんらく] します か 。 | 今週中[こんしゅうちゅう] | 来月[らいげつ] | 今日[きょう]
+= To a friend | 「 善処[ぜんしょ] します 」 って 、 結局[けっきょく] いつ な の ？ | "We'll deal with it." Right, but when?

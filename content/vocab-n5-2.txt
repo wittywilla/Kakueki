@@ -58,7 +58,7 @@
 八百|はっぴゃく|num|eight hundred
 三千|さんぜん|num|three thousand
 八千|はっせん|num|eight thousand
-一万|いちまん|num|10,000
+一万|いちまん|num|10,000 exactly
 二十歳|はたち|num|twenty years old
 何歳|なんさい|pn|how old (of a person)
 おいくつ|おいくつ|pn|how old (polite)
@@ -75,16 +75,16 @@
 歳|さい|ctr|counter for years of age
 度|ど|ctr|degrees; occasions
 番|ばん|ctr|number … (in order)
-キロ|キロ|ctr|kilogram; kilometre
+キロ|キロ|ctr|kilogram; kilometer
 グラム|グラム|ctr|gram
-メートル|メートル|ctr|metre
+メートル|メートル|ctr|meter
 一本|いっぽん|num|one (long thing)
 三本|さんぼん|num|three (long things)
 一匹|いっぴき|num|one (small animal)
 一杯|いっぱい|num|one cupful
 一冊|いっさつ|num|one (book)
 一回|いっかい|num|once
-二階|にかい|n|upstairs, first floor
+二階|にかい|n|upstairs, [[second floor]]
 # Days of the month|ついたち・ふつか|tsuitachi, futsuka
 一日|ついたち|n|1st of the month
 二日|ふつか|n|2nd of the month; two days
@@ -123,8 +123,8 @@
 何月|なんがつ|pn|what month
 お正月|おしょうがつ|n|New Year
 クリスマス|クリスマス|n|Christmas
-春休み|はるやすみ|n|spring holiday
-冬休み|ふゆやすみ|n|winter holiday
+春休み|はるやすみ|n|spring break
+冬休み|ふゆやすみ|n|winter break
 毎月|まいつき|n|every month
 一か月|いっかげつ|n|one month (length)
 再来年|さらいねん|n|year after next
@@ -144,13 +144,13 @@
 一年|いちねん|n|one year (length)
 夕方|ゆうがた|n|early evening
 ゆうべ|ゆうべ|n|last night
-頃|ころ|n|around (a time)
+頃|ころ|n|the time when; around (a time)
 後|あと|n|after (something)
 次|つぎ|n|next
 先|さき|n|ahead; first (before others)
 ちょうど|ちょうど|adv|exactly, just
 早い|はやい|adj-i|early
-早く|はやく|adv|quickly, soon
+早く|はやく|adv|early; quickly, soon
 # More things to do|もっと どうし|motto doushi
 できる|できる|v1|to be able to do
 くれる|くれる|v1|to give (to me)
@@ -160,7 +160,7 @@
 出かける|でかける|v1|to go out (from home)
 急ぐ|いそぐ|v5|to hurry
 勤める|つとめる|v1|to work for (a company)
-並ぶ|ならぶ|v5|to line up, queue
+並ぶ|ならぶ|v5|[[us: to line up; uk: to queue, line up]]
 並べる|ならべる|v1|to put in a row, set out
 渡す|わたす|v5|to hand over
 止める|とめる|v1|to stop (something), park
@@ -173,10 +173,10 @@
 締める|しめる|v1|to tie, fasten
 かける|かける|v1|to put on (glasses); hang
 差す|さす|v5|to put up (an umbrella)
-# Adjectives and colours|いろいろ|iroiro
+# Adjectives and colors|いろいろ|iroiro
 うるさい|うるさい|adj-i|noisy, annoying
 汚い|きたない|adj-i|dirty
-危ない|あぶない|adj-i|risky, watch out!
+危ない|あぶない|adj-i|dangerous; watch out!
 すごい|すごい|adj-i|amazing
 苦い|にがい|adj-i|bitter
 酸っぱい|すっぱい|adj-i|sour
@@ -191,10 +191,10 @@
 不便|ふべん|adj-na|inconvenient
 楽|らく|adj-na|easy, comfortable
 結構|けっこう|adj-na|fine; no, thank you
-黒|くろ|n|black (the colour)
-白|しろ|n|white (the colour)
-赤|あか|n|red (the colour)
-青|あお|n|blue (the colour)
+黒|くろ|n|black (the color)
+白|しろ|n|white (the color)
+赤|あか|n|red (the color)
+青|あお|n|blue (the color)
 ピンク|ピンク|n|pink
 # At the café|カフェ|kafe
 食べ物|たべもの|n|food
@@ -223,7 +223,7 @@
 ホテル|ホテル|n|hotel
 スーパー|スーパー|n|supermarket
 コンビニ|コンビニ|n|convenience store
-エレベーター|エレベーター|n|lift
+エレベーター|エレベーター|n|[[elevator]]
 エスカレーター|エスカレーター|n|escalator
 エアコン|エアコン|n|air conditioner
 ストーブ|ストーブ|n|heater (for a room)
@@ -245,20 +245,20 @@ Tシャツ|ティーシャツ|n|T-shirt
 # School and hobbies|クラス|kurasu
 クラス|クラス|n|class (of students)
 テスト|テスト|n|test
-小学校|しょうがっこう|n|primary school
+小学校|しょうがっこう|n|elementary school
 中学校|ちゅうがっこう|n|junior high school
 高校|こうこう|n|high school
 高校生|こうこうせい|n|high school student
 大学生|だいがくせい|n|university student
 紙|かみ|n|paper
-消しゴム|けしゴム|n|rubber, eraser
+消しゴム|けしゴム|n|eraser
 黒板|こくばん|n|blackboard
 字|じ|n|letter, written character
 ひらがな|ひらがな|n|hiragana
 カタカナ|カタカナ|n|katakana
 文|ぶん|n|sentence
 ピアノ|ピアノ|n|piano
-サッカー|サッカー|n|football
+サッカー|サッカー|n|soccer
 テニス|テニス|n|tennis
 野球|やきゅう|n|baseball
 プレゼント|プレゼント|n|present, gift
@@ -283,19 +283,19 @@ Tシャツ|ティーシャツ|n|T-shirt
 東京|とうきょう|n|Tokyo
 京都|きょうと|n|Kyoto
 大阪|おおさか|n|Osaka
-お手洗い|おてあらい|n|toilet (polite)
+お手洗い|おてあらい|n|restroom (polite)
 建物|たてもの|n|building
 # Around the block|まちの なか|machi no naka
 入口|いりぐち|n|entrance
 出口|でぐち|n|exit
 向こう|むこう|n|over there, the far side
 そば|そば|n|right beside, close by
-本屋|ほんや|n|bookshop
+本屋|ほんや|n|bookstore
 花屋|はなや|n|florist
 パン屋|パンや|n|bakery
 動物園|どうぶつえん|n|zoo
 船|ふね|n|ship, boat
-廊下|ろうか|n|corridor
+廊下|ろうか|n|hallway
 灰皿|はいざら|n|ashtray
 誰か|だれか|pn|someone
 何か|なにか|pn|something

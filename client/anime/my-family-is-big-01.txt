@@ -1,0 +1,270 @@
+# a-n5-mfb-1 | N5 | 中[なか] に だれか います=いる | Somebody's In There
+@ kind anime
+@ series my-family-is-big 1
+@ subtitles on
+@ person jiji animal=rabbit,gray looks=masculine age=older top=kimono,olive,brown glasses=half
+@ person baba animal=rabbit,white looks=feminine age=older top=cardigan,purple,cream legs=longskirt,brown
+@ person papa animal=rabbit,brown looks=masculine age=adult top=suit,navy,blue legs=pants,navy
+@ person mama animal=rabbit,cream looks=feminine age=adult top=dress,teal
+@ person ichiko animal=rabbit,golden looks=feminine age=teen top=blazer,charcoal,red legs=pleats,gray
+@ person jiro animal=rabbit,charcoal looks=masculine age=teen top=hoodie,orange,white legs=jeans,blue
+@ person mitsu animal=rabbit,cream looks=feminine age=child top=overalls,blue,yellow shoes=red
+@ person yotsuba animal=rabbit,brown looks=masculine age=child top=stripes,green legs=shorts,navy
+@ person goma animal=rabbit,gray looks=either age=small top=tee,yellow legs=shorts,red
+@ person pon animal=tanuki,brown looks=masculine age=small top=sweater,red legs=shorts,navy
+@ cast おじいさん jiji J Grandpa
+@ cast おばあさん baba G Grandma
+@ cast お父さん papa B Dad
+@ cast お母さん mama L Mom
+@ cast いちこ ichiko W Ichiko
+@ cast じろう jiro H Jiro
+@ cast みつ mitsu M Mitsu
+@ cast よつば yotsuba Y Yotsuba
+@ cast ごま goma F Goma
+@ cast だれか pon E Somebody
+@ about Nine rabbits live in one house with one toilet. It's seven in the morning, and somebody's in there. Mitsu counts the family. They're all in the line.
+@ stamp soft double #3F9C94 #D8434E | 九人 一つ | NINE RABBITS | door 50 50 125
+@ word えっ | huh?
+@ word あっ | oh!
+@ word うち | a house; home
+@ word うさぎ | a rabbit
+@ word お父[とう]さん | Dad
+@ word お母[かあ]さん | Mom
+@ word おじいさん | Grandpa
+@ word おばあさん | Grandma
+@ word しーっ | shh!
+@ word さあ | well; come on
+@ word 家族[かぞく] | a family
+@ word 九人[きゅうにん] | nine people
+@ word 八人[はちにん] | eight people
+@ word だれか | somebody
+@ word 台所[だいどころ] | a kitchen
+@ word 葉[は]っぱ | a leaf
+@ word 七時間[しちじかん] | seven hours
+@ word けっこう | no, thank you (with です)
+@ word だれも | nobody (with a negative)
+@ word たたきました | knocked
+% 朝[あさ] の 七時[しちじ] | Seven in the Morning
+[xn5bhallused wide] A long line of rabbits in front of one door. The dot on the door is red.
+* noise home
+jiji 20 plain k=.62 feet=slippers
+papa 56 sweat k=.62 feet=slippers
+mama 92 plain k=.62 feet=slippers
+ichiko 126 angry k=.62 feet=slippers
+jiro 156 angry k=.62 feet=slippers
+mitsu 182 plain k=.62 feet=slippers
+yotsuba 206 plain k=.62 feet=slippers
+goma 226 plain k=.62 feet=slippers
+* wait .8
+みつ> うち は 、 家族[かぞく] が 、 多[おお]い です 。 | {うち My} {家族 family} {です is} {多い big}. | think
+* wait .4
+みつ> おじいさん 。 お父[とう]さん 、 お母[かあ]さん 。 | {おじいさん Grandpa}. {お父さん Dad}, {お母さん Mom}. | think
+みつ> いちこ 、 じろう 、 わたし 、 よつば 、 ごま 。 | {いちこ Ichiko}, {じろう Jiro}, {わたし me}, {よつば Yotsuba}, {ごま Goma}. | think
+[xn5bdining wide] A long low table with a mountain of rice balls. Grandma is making one more.
+* noise home
+baba 240 happy pose=seiza feet=socks
++ xn5blongtable 170 168 100
++ xn5bnigiri9 130 154 90
+* wait .6
+みつ> それ から 、 おばあさん 。 九人[きゅうにん] です 。 | {それ+から And} {おばあさん Grandma}. (That) {です is} {九人 nine people}. | think
+[xn5bhallused close] The door, with its red dot.
+* noise none
+みつ> トイレ は 、 一[ひと]つ です 。 | There {です is} {一つ one} {トイレ toilet}. | think
+* mark one
+* sound drum-roll
+* wait .8
+* titles
+% 何時[なんじ] です か | What Time?
+[xn5bhallused mid] Dad hops from one foot to the other. He's got his suit on, and he's going to be late. The clock on the wall says seven.
+* noise home
++ xn5bseven 170 66 100 back
+mitsu 92 plain
+papa 250 sweat k=1.3
+* wait .6
+お父さん> もう 、 長[なが]い です ね … 。 | {もう Oh, come on}, (this) {です is} {長い long}, {ね isn't it}...
+?> お父さん | みつ 、 今[いま] 、 何時[なんじ] です か 。 | {みつ Mitsu}, {何時 what time} {です is} (it) {今 now}? | みつ
+- right | 七時[しちじ] です 。 | (It) {です is} {七時 seven o'clock}.
+- near | 七時間[しちじかん] です 。 | (It) {です is} {七時間 seven hours}. | 七時間[しちじかん] ！ お父[とう]さん は 、 七時間[しちじかん] も 、 待[ま]ちました=待つ か ！ | {七時間 Seven hours}! {お父さん Dad} {待ちました waited} {も a whole} {七時間#2 seven hours}?!
+- wrong | 十時[じゅうじ] です 。 | (It) {です is} {十時 ten o'clock}. | 十時[じゅうじ] ！ 会社[かいしゃ] は 、 八時[はちじ] から です ！ | {十時 Ten o'clock}! {会社 Work} {です is} {から from} {八時 eight}!
+[xn5bhallused wide missed=1] Dad starts to run, remembers why he's in the line, and runs back.
+jiji 20 plain k=.62 feet=slippers
+papa 56 shock k=.62 feet=slippers
+mama 92 plain k=.62 feet=slippers
+ichiko 126 angry k=.62 feet=slippers
+jiro 156 plain k=.62 feet=slippers
+mitsu 182 plain k=.62 feet=slippers
+yotsuba 206 plain k=.62 feet=slippers
+goma 226 plain k=.62 feet=slippers
+papa 20 by=run in=.8
+* sound record-scratch
+papa 56 dizzy by=run in=.8
+* wait .6
+[xn5bhallused wide] Ichiko, the oldest, marches up to the door and knocks on it, hard.
+* noise home
+jiro 96 angry k=.86 feet=slippers
+mitsu 40 plain k=.86 feet=slippers
+ichiko 200 angry k=.86 feet=slippers
+* sound knock
+いちこ> まだ です か ！ | {まだ Not yet}?!
+* wait 1.2
+* sound knock
+* wait .8
+じろう> あっ 。 入[はい]って=入る います=いる ね 。 | {あっ Oh}. (Somebody) {入って+います is inside}, {ね huh}.
+* mark knock
+* wait .6
+[xn5bhallused mid] Mitsu looks down the line, and counts on their fingers.
+* noise home
+mitsu 92 puzzled
+jiro 250 angry
+みつ> 一人[ひとり] 、 二人[ふたり] 、 三人[さんにん] … 。 | {一人 One}, {二人 two}, {三人 three}... | think
+* wait .6
+[xn5bhallused wide] The whole line, from Grandpa to little Goma.
+* noise home
+jiji 20 plain k=.62 feet=slippers
+papa 56 sweat k=.62 feet=slippers
+mama 92 plain k=.62 feet=slippers
+ichiko 126 angry k=.62 feet=slippers
+jiro 156 plain k=.62 feet=slippers
+mitsu 182 puzzled k=.62 feet=slippers
+yotsuba 206 plain k=.62 feet=slippers
+goma 226 plain k=.62 feet=slippers
+みつ> ここ に 、 八人[はちにん] 。 | {ここ Here}, {八人 eight people}. | think
+[xn5bdining wide] Grandma, at the table, waves at somebody.
+* noise home
+baba 240 happy down,up pose=seiza feet=socks
++ xn5blongtable 170 168 100
++ xn5bnigiri9 130 154 90
+みつ> 台所[だいどころ] に 、 おばあさん 。 九人[きゅうにん] 。 | In the {台所 kitchen}, {おばあさん Grandma}. {九人 Nine people}. | think
+* wait .6
+[xn5bhallused mid] Mitsu stops counting. Their ears go stiff.
+* noise none
+mitsu 92 shock
+* sound heartbeat
+* wait 1
+みつ> … みんな 、 います=いる 。 | ...{みんな Everybody} {います is here}.
+* wait .8
+mitsu sweat
+みつ> じゃあ 、 中[なか] は … だれ です か ？ | {じゃあ Then} {中 in there}... {だれ who} {です is} (it)?
+* mark who
+* sound record-scratch
+* wait 1
+[xn5bhallused wide] The whole family turns to look at the door. Nobody breathes.
+* noise none
+jiji 20 shock face=1 k=.62 feet=slippers
+papa 56 shock face=1 k=.62 feet=slippers
+mama 92 shock face=1 k=.62 feet=slippers
+ichiko 126 shock face=1 k=.62 feet=slippers
+jiro 156 shock face=1 k=.62 feet=slippers
+mitsu 182 shock face=1 k=.62 feet=slippers
+yotsuba 206 shock face=1 k=.62 feet=slippers
+goma 226 shock face=1 k=.62 feet=slippers
+* wait 1.6
+% 紙[かみ] が ありません=ある | There's No Paper
+[xn5bhallused mid] Mitsu puts one long ear against the door.
+* noise none
+mitsu 222 puzzled face=1 lean=6 tilt=10
+pon 420 plain
+* wait 1
+だれか> … すみません 。 | ...{すみません Excuse me}. | off
+mitsu shock
+* wait .6
+だれか> 紙[かみ] が 、 ありません=ある 。 | {ありません There is no} {紙 paper}. | off
+* wait 1
+?> だれか | … 紙[かみ] 、 お願[ねが]い します=する 。 | ...{紙 Paper}, {お願い+します please}. | みつ
+- right | はい 、 どうぞ 。 | {はい Yes}, {どうぞ here you are}.
+- near | はい 、 ください 。 | {はい Yes}, {ください please give} (me some). | … わたし も 、 ありません=ある 。 | ...{わたし I} {ありません have none}, {も either}.
+- wrong | いいえ 、 けっこう です 。 | {いいえ No}, {けっこう thank you}. | … えっ 。 こまります=困る … 。 | ...{えっ Huh}? (I) {こまります am in trouble}...
+&= good | はい 、 どうぞ | Yes, Here You Are | はい、どうぞ is what you say when you hand something over. It works for paper, tea, seats, and anything else somebody needs.
+^ 「 どうぞ 」 は 、 やさしい 言葉[ことば] です 。
+[xn5bhallused wide] The door opens just a crack. Mitsu rolls the paper across the floor. It goes in, and the door shuts.
+* noise none
+mitsu 120 happy k=.86 feet=slippers
++ xn5broll 160 176 76 id=roll
+* wait .8
+* move roll 232 176 in=1.2 by=slide
+* hide roll
+* sound door-close
+* wait .6
+だれか> ありがとう ！ | {ありがとう Thank you}! | off
+* wait .8
+&= oops for=2 | けっこう です | No, Thank You | いいえ、けっこうです turns down something you're offered. Nobody was offering anything here: somebody was asking. To hand something over, say はい、どうぞ.
+^ 「 どうぞ 」 は 、 何[なに]か を あげる 時[とき] の 言葉[ことば] です 。
+[xn5bhallused wide] Something comes out under the door, very politely. It's a green leaf.
+* noise none
+mitsu 120 puzzled k=.86 feet=slippers
+* sound paper
++ xn5bleaf 214 174 60
+* wait 1.2
+mitsu shock
+みつ> … 葉[は]っぱ ？ | ...A {葉っぱ leaf}?
+* wait .6
+mitsu sweat
+みつ> あっ ！ 紙[かみ] です ね ！ はい 、 どうぞ ！ | {あっ Oh}! {紙 Paper}, {ね right}! {はい+どうぞ Here you are}!
+* sound whoosh
+* wait .6
+&= always
+% だれも いません=いる | Nobody's There
+[xn5bhall wide] The dot on the door turns green. Every rabbit in the line leans forward.
+* noise none
+jiji 20 puzzled k=.62 feet=slippers
+papa 56 puzzled k=.62 feet=slippers
+mama 92 puzzled k=.62 feet=slippers
+ichiko 126 puzzled k=.62 feet=slippers
+jiro 156 puzzled k=.62 feet=slippers
+mitsu 182 puzzled k=.62 feet=slippers
+yotsuba 206 puzzled k=.62 feet=slippers
+goma 226 puzzled k=.62 feet=slippers
+* sound rattle
+* wait 1.4
+* sound door-open
+* wait .6
+[xn5bhallopen wide] The door is open. There's nobody inside. There's only an open window, and a leaf on the floor.
+* noise birds
+mitsu 120 shock k=.86 feet=slippers
+jiro 50 shock k=.86 feet=slippers
++ xn5bleaf 242 148 34
+* mark leaf
+* wait 1.8
+じろう> … だれ も 、 いません=いる 。 | ...{だれ+も Nobody} {いません is there}.
+* wait .6
+jiro dizzy
+* wait .6
+papa 262 happy from=left by=run in=1 k=.86 feet=slippers
+お父さん> では 、 お先[さき] に ！ | {では Well then}, (I will go) {お先 first}!
+* wait .4
+[xn5bhallused wide] The door is shut, and the dot is red again. Mitsu and Jiro are left with the leaf.
+* noise home
+mitsu 120 sweat k=.86 down,hold hold=xn5bleaf,r,70 feet=slippers
+jiro 50 angry k=.86 feet=slippers
+* sound door-close
+* wait 1
+[xn5bdining wide] Grandma is smiling at the rice balls. She puts down one more. Now there are ten.
+* noise home
+baba 250 happy pose=seiza feet=socks
+mitsu 50 puzzled pose=seiza feet=socks
++ xn5blongtable 170 168 100
++ xn5bnigiri10 150 154 84
+みつ> おばあさん 。 トイレ に 、 だれか … 。 | {おばあさん Grandma}. {だれか Somebody} in the {トイレ toilet}...
+baba plain
+おばあさん> さあ 、 朝[あさ]ご飯[はん] です よ ！ | {さあ All right}, {朝ご飯 breakfast}!
+* wait 1
+mitsu sweat
+* wait 1
+&= next | おにぎり が 十[とお] | Ten Rice Balls
+[xn5bdining wide] Breakfast. Between Jiro and Grandma sits somebody small, in a red hat.
+jiro 80 happy pose=seiza feet=socks
+pon 180 happy pose=seiza hat=ears feet=socks
+baba 270 happy pose=seiza feet=socks
++ xn5blongtable 170 168 100
+みつ> 一人[ひとり] 、 二人[ふたり] … 十人[じゅうにん] ？ | {一人 One}, {二人 two}... {十人 ten}? | think
+? みつ の 家族[かぞく] は 、 何人[なんにん] です か 。 | 九人[きゅうにん] | 八人[はちにん] | 十人[じゅうにん]
+= who | Eight in the line and Grandma in the kitchen: 九人. And that was the trouble, because somebody was in the toilet, too. | How many are there in Mitsu's family?
+^ おばあさん は 、 台所[だいどころ] に いました 。 だから 、 九人[きゅうにん] です 。
+? いちこ が 、 ドア を たたきました 。 中[なか] の 人[ひと] は 、 どう しました=する か 。 | ドア を たたきました 。 | ドア を 開[あ]けました=開ける 。 | 「 はい 」 と 言[い]いました=言う 。
+= knock | In Japan you can knock back. It means "somebody's in here". | Ichiko knocked. What did the person inside do?
+^ 中[なか] から も 、 コンコン 。 「 入[はい]って います 」 の 意味[いみ] です 。
+? トイレ の 中[なか] に 、 何[なに] が ありました=ある か 。 | 葉[は]っぱ | 帽子[ぼうし] | おにぎり
+= leaf | An open window, and one leaf on the floor. Who carries leaves around? | What was left in the toilet?
+^ 葉[は]っぱ が 一枚[いちまい] です 。 だれ の です か 。
+~ People are counted with 人: 一人, 二人, 三人, 四人... 一人 and 二人 are special, and 四人 is よにん. What time it is takes 時 (七時), and how long takes 時間 (七時間).
+^ 「 七時[しちじ] 」 と 「 七時間[しちじかん] 」 は 、 ちがいます 。

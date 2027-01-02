@@ -1,0 +1,42 @@
+# At the airport
+@ 搭乗|とうじょう
+- {搭乗[とうじょう]} は 十時[じゅうじ] 二十分[にじゅっぷん] に 始[はじ]まります 。|Boarding starts at 10:20.
+! Mainly for planes. For buses and trains, it's 乗車.
+@ 搭乗口|とうじょうぐち
+- {搭乗口[とうじょうぐち]} が 変更[へんこう] に なった そう です 。|I hear the gate has changed.
+@ 搭乗券|とうじょうけん
+- {搭乗券[とうじょうけん]} と パスポート を 見[み]せて ください 。|Please show your boarding pass and passport.
+@ 便|びん
+- 次[つぎ] の {便[びん]} に 変[か]えて もらえません か 。|Could you move me to the next flight?
+! Also read べん in 便利. As びん it's a flight, a bus or a delivery.
+@ 国際線|こくさいせん
+- {国際線[こくさいせん]} は 、 二時間[にじかん] 前[まえ] に 着[つ]いた 方[ほう] が いい です 。|For international flights, it's best to be there two hours early.
+@ 国内線|こくないせん
+- {国内線[こくないせん]} なら 、 パスポート は いりません 。|You don't need a passport for domestic flights.
+@ 手荷物|てにもつ
+- 機内[きない] に 持[も]ち込[こ]める {手荷物[てにもつ]} は 一[ひと]つ だけ です 。|You can take only one bag on board.
+! 手荷物 covers checked bags too. A carry-on is 機内持ち込み手荷物.
+@ 保安検査|ほあんけんさ
+- {保安検査[ほあんけんさ]} の 列[れつ] が 長[なが]い ので 、 急[いそ]ぎましょう 。|The line for security is long, so let's hurry.
+@ 預ける|あずける
+- この 荷物[にもつ] を {預[あず]けたい} んです が 。|I'd like to check in this bag.
+! You 預ける something to someone else. When they keep it for you, they 預かる it.
+@ 入国|にゅうこく
+- {入国[にゅうこく]} する とき に 、 質問[しつもん] される こと が あります 。|You may be asked questions when you enter the country.
+@ 出国|しゅっこく
+- {出国[しゅっこく]} の 前[まえ] に 、 忘[わす]れず に 手続[てつづ]き を して ください 。|Don't forget to do the paperwork before you leave the country.
+@ 税関|ぜいかん
+- {税関[ぜいかん]} で かばん を 開[あ]けました 。|I opened my bag at customs.
+@ 申告|しんこく
+- {申告[しんこく]} する 物[もの] は ありません 。|I have nothing to declare.
+@ 免税|めんぜい
+- この 店[みせ] は {免税[めんぜい]} に なります か 。|Is this store tax-free?
+! Since November 2026, visitors pay the full price, show what they bought at customs when they leave, and get the tax back afterward. Rules change, so look them up before you travel.
+@ 離陸|りりく
+- まもなく {離陸[りりく]} いたします 。 シートベルト を お締[し]め ください 。|We'll be taking off shortly. Please fasten your seat belt.
+@ 着陸|ちゃくりく
+- {着陸[ちゃくりく]} の とき 、 少[すこ]し 揺[ゆ]れました 。|It was a bit bumpy when we landed.
+@ 機内|きない
+- {機内[きない]} で 映画[えいが] を 二本[にほん] 見[み]ました 。|I watched two movies on the plane.
+@ 乗り継ぎ|のりつぎ
+- {乗[の]り継[つ]ぎ} の 時間[じかん] が 、 四十分[よんじゅっぷん] しか ありません 。|There are only 40 minutes to make the connection.

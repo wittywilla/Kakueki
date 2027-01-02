@@ -1,5 +1,5 @@
 // Finding this server from other devices at home: its addresses, and the name kakueki.local.
-import { existsSync } from 'node:fs'; import { hostname, networkInterfaces } from 'node:os'; import { createSocket } from 'node:dgram'; import { request } from 'node:https';
+import { existsSync } from 'node:fs'; import { hostname, networkInterfaces } from 'node:os'; import { createSocket } from 'node:dgram'; import { request } from 'node:https'; import { isIP } from 'node:net'; import '../client/address.js';
 export const NAME = 'kakueki.local', loopback = h => /^(127\.|::1$|localhost$)/.test(h || '');
 const inDocker = () => existsSync('/.dockerenv'), isPrivateNet = a => /^100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7])\./.test(a), num = a => a.split('.').reduce((n, x) => n * 256 + +x, 0) >>> 0, sameNet = (a, c) => ((num(a) ^ num(c.address)) & num(c.netmask)) === 0;
 const cardsOf = cards => Object.values(cards).flat().filter(a => a.family === 'IPv4' && !a.internal && !a.address.startsWith('169.254.'));
@@ -9,8 +9,16 @@ export function whereabouts(cards = networkInterfaces(), name = hostname(), dock
   const all = docker ? [] : cardsOf(cards).map(a => a.address), host = name.split('.')[0].toLowerCase();
   return { docker, port, name: docker || !/^[a-z0-9-]+$/.test(host) ? null : host + '.local', home: all.filter(a => !isPrivateNet(a)), away: all.filter(isPrivateNet) };
 }
+// Is this request certainly from this computer or the home network? Anything unclear is a no: a proxy that doesn't say who is asking, a private network, or an
+// address on the internet. Anyone can write a header, so this is for having people do something at home, and never the only lock on a door.
+const plainIp = a => String(a || '').trim().replace(/^::ffff:(?=\d+\.)/i, '').replace(/%.*$/, '').replace(/^\[|\]$/g, ''), net6 = a => { const [x, y = ''] = a.split('::'), l = x ? x.split(':') : [], t = y ? y.split(':') : []; return [...l, ...(a.includes('::') ? Array(Math.max(0, 8 - l.length - t.length)).fill('0') : []), ...t].slice(0, 4).map(h => parseInt(h, 16)).join(':'); };
+export function fromHome(req, cards = networkInterfaces()) {
+  const near = text => { const a = plainIp(text); return isIP(a) === 4 ? /^(127|10)\.|^192\.168\.|^169\.254\.|^172\.(1[6-9]|2\d|3[01])\./.test(a) : isIP(a) === 6 && (a === '::1' || /^(f[cd]|fe[89ab])/i.test(a) || Object.values(cards).flat().some(c => c.family === 'IPv6' && !c.internal && !/^fe[89ab]/i.test(c.address) && net6(c.address) === net6(a))); };
+  const h = req.headers, by = h['x-forwarded-for'], real = h['x-real-ip']; if (!near(req.socket.remoteAddress) || (real && !near(real)) || ['forwarded', 'cf-connecting-ip', 'cf-ray', 'true-client-ip', 'tailscale-user-login'].some(k => h[k])) return false;
+  if (by) return by.split(',').every(near); if (real) return true; let host; try { host = new URL('http://' + (h.host || '')).hostname; } catch { return false; } return globalThis.KakuekiAddress.isHome(host) && !isPrivateNet(host);
+}
 // The address this computer uses to reach its network. Connecting a UDP socket picks a route without sending anything.
-const mainAddress = home => new Promise(done => { const s = createSocket('udp4'), end = a => { try { s.close(); } catch {} done(home.includes(a) ? a : home[0] || null); }; s.once('error', () => end()); s.connect(9, '192.0.2.1', () => { let a; try { a = s.address().address; } catch {} end(a); }); });
+export const mainAddress = home => new Promise(done => { const s = createSocket('udp4'), end = a => { try { s.close(); } catch {} done(home.includes(a) ? a : home[0] || null); }; s.once('error', () => end()); s.connect(9, '192.0.2.1', () => { let a; try { a = s.address().address; } catch {} end(a); }); });
 // Is Kakueki answering over https at this address, through Caddy for example? Only this computer's own address is ever tried, and only to see if it answers, so the certificate doesn't matter.
 const answersHttps = (host, port = 443) => new Promise(done => { const q = request({ host, port, path: '/api/status', rejectUnauthorized: false, timeout: 1200, headers: { host } }, r => { let t = ''; r.on('data', d => { t += d; if (t.length > 5000) q.destroy(); }); r.on('end', () => done(r.statusCode === 200 && t.includes('"needsSetup"'))); }); q.on('timeout', () => q.destroy()); q.on('error', () => done(false)); q.on('close', () => done(false)); q.end(); });
 // The best link for a phone on the same network, or null when no other device could open this server yet.

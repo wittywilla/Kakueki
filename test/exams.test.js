@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 
 const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'];
 const MINIMUM = { N5: 40, N4: 36, N3: 28, N2: 28, N1: 28 };
@@ -19,7 +19,7 @@ const ONLY = {
   utterance: ['N5', 'N4', 'N3'],
   'integrated-listening': ['N2', 'N1'],
 };
-// The full-length papers: every type in the order of the real test, with its number of questions.
+// Every paper after the first is full length: every type in the order of the real test, with its number of questions.
 const FULL = {
   N5: { 'kanji-reading': 7, orthography: 5, context: 6, paraphrase: 3, grammar: 9, composition: 4, 'text-grammar': 4,
     'short-passage': 3, 'mid-passage': 2, 'info-search': 1, task: 7, point: 6, utterance: 5, 'quick-response': 6 },
@@ -36,13 +36,17 @@ const FULL = {
 };
 const PAPERS = LEVELS.flatMap((level) => [
   { level, name: `${level} paper 1`, file: `${level.toLowerCase()}.json`, prefix: level.toLowerCase() },
-  { level, name: `${level} paper 2`, file: `${level.toLowerCase()}-2.json`, prefix: `${level.toLowerCase()}b`, full: FULL[level] },
+  ...readdirSync(new URL('../content/exams/', import.meta.url)).map((file) => file.match(/^(n\d)-(\d+)\.json$/))
+    .filter((m) => m && m[1].toUpperCase() === level).sort((a, b) => a[2] - b[2])
+    .map(([file, , n]) => ({ level, name: `${level} paper ${n}`, file, prefix: level.toLowerCase() + String.fromCharCode(96 + Number(n)), full: FULL[level] })),
 ]);
 const THREE_OPTIONS = ['utterance', 'quick-response'];
 const SPOKEN = ['utterance', 'quick-response', 'gist'];
 const ALLOWED_KEYS = ['id', 'section', 'type', 'stem', 'passage', 'script', 'spokenOptions', 'options', 'answer', 'explain'];
 const BLANK = '（　）';
-const SLOTS = '＿＿ ＿＿ ★ ＿＿';
+// Four slots, one of them the star. The real test puts the star in different places, so it can be any of the four.
+const SLOTS = /[＿★]+(?: [＿★]+){3}/;
+const STARS = ['★ ＿＿ ＿＿ ＿＿', '＿＿ ★ ＿＿ ＿＿', '＿＿ ＿＿ ★ ＿＿', '＿＿ ＿＿ ＿＿ ★'];
 
 const load = (file) =>
   JSON.parse(readFileSync(new URL(`../content/exams/${file}`, import.meta.url), 'utf8'));
@@ -110,12 +114,14 @@ for (const { level, name, file, prefix, full } of PAPERS) {
       if (q.type === 'composition') {
         const parts = q.stem.split(SLOTS);
         assert.equal(parts.length, 2, `${at}: needs the four slots`);
+        const star = STARS.indexOf(q.stem.match(SLOTS)[0]);
+        assert.ok(star >= 0, `${at}: needs four slots with one star`);
         // Exactly one arrangement must appear in the explanation, with the key on the star.
         const explain = squash(q.explain);
         const orders = permutations([0, 1, 2, 3]).filter((order) =>
           explain.includes(squash(parts[0] + order.map((i) => q.options[i]).join('') + parts[1])));
         assert.equal(orders.length, 1, `${at}: explain must hold the full sentence built from the options`);
-        assert.equal(orders[0][2], q.answer, `${at}: key is not the piece on the star`);
+        assert.equal(orders[0][star], q.answer, `${at}: key is not the piece on the star`);
       }
       if (q.section === 'reading') assert.ok(isText(q.passage), `${at}: passage`);
 

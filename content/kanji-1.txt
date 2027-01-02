@@ -2,7 +2,7 @@
 憲|ケン||constitution|16
 訴|ソ|うった|sue, appeal to|12
 訟|ショウ||lawsuit|11
-裁|サイ|さば,た|judge, pass judgement|12
+裁|サイ|さば,た|judge, pass judgment|12
 罰|バツ,バチ||punishment|14
 刑|ケイ||penalty|6
 拘|コウ||detain, stick to|8
@@ -48,8 +48,8 @@
 徹|テツ||see through to the end|15
 徐|ジョ||gradual|10
 循|ジュン||circulate|12
-彩|サイ|いろど|colouring|11
-彰|ショウ||honour in public|14
+彩|サイ|いろど|coloring|11
+彰|ショウ||honor in public|14
 彫|チョウ|ほ|carve|11
 邪|ジャ||wicked|8
 郷|キョウ,ゴウ||native place|11
@@ -63,7 +63,7 @@
 墜|ツイ||crash, fall from the sky|15
 惰|ダ||lazy|12
 怠|タイ|おこた,なま|neglect|9
-慨|ガイ||lament|13
+慨|ガイ||deep feeling, indignation|13
 憤|フン|いきどお|indignation|15
 憂|ユウ|うれ|worry, gloom|15
 愁|シュウ|うれ|quiet sadness|13
@@ -80,7 +80,7 @@
 敏|ビン||quick-witted|10
 緩|カン|ゆる|slack, loosen|15
 緻|チ||fine-textured|16
-繊|セン||fine fibre|17
+繊|セン||fine fiber|17
 維|イ||tie, hold together|14
 紛|フン|まぎ|get mixed up|10
 糾|キュウ||call to account, tangle|9
@@ -113,7 +113,7 @@
 遷|セン||relocate, shift|15
 遵|ジュン||comply with|15
 還|カン||return, restore|16
-逸|イツ||stray, let slip|11
+逸|イツ|そ|stray, let slip|11
 逝|セイ|ゆ,い|pass away|10
 迅|ジン||swift|6
 迫|ハク|せま|press close|8
@@ -150,7 +150,7 @@
 忠|チュウ||loyalty|8
 恵|ケイ,エ|めぐ|blessing|10
 恒|コウ||always, constant|9
-悟|ゴ|さと|realise, become enlightened|10
+悟|ゴ|さと|realize, become enlightened|10
 悠|ユウ||leisurely, eternal|11
 惑|ワク|まど|bewilder|12
 惜|セキ|お|precious, sorry to lose|11
@@ -160,7 +160,7 @@
 憧|ショウ|あこが|admire, long for|15
 懐|カイ|ふところ,なつ|bosom, nostalgia|16
 戒|カイ|いまし|admonish|7
-扶|フ||support dependants|7
+扶|フ||support dependents|7
 抑|ヨク|おさ|suppress|7
 抗|コウ||resist|7
 披|ヒ||open out, reveal|8
@@ -261,7 +261,7 @@
 膨|ボウ|ふく|bulge|16
 臨|リン|のぞ|face, attend|18
 致|チ|いた|do (humble), bring about|10
-華|カ,ケ|はな|splendour|10
+華|カ,ケ|はな|splendor|10
 萎|イ|な|wither|11
 蓄|チク|たくわ|store up|13
 薦|セン|すす|recommend|16

@@ -1,0 +1,275 @@
+# a-quiet-drum-4 | N5 | 太鼓[たいこ] の ない 一[いっ]か月[げつ] | A Month With No Drum
+@ kind anime
+@ series the-quiet-drum 4
+@ subtitles on
+@ about How do you practice with no drum? And how do you begin, when a whole street is too loud to hear you?
+@ stamp round double #8A2F2A #2B3A78 | 静かに | HIBIKI IS WAITING | moon 48 52 120; note 78 32 40 ink=2
+@ cast ひびき noa F Hibiki
+@ cast たける kai Y Takeru
+@ cast さき hina M Saki
+@ cast 藤田 fumi D Fujita
+@ cast お父さん kofi R Dad
+@ word 太鼓[たいこ] | a Japanese drum
+@ word 打[う]つ | to hit, to play (a drum)
+@ word お祭[まつ]り | a festival
+@ word 練習[れんしゅう] | practice
+@ word 一[いっ]か月[げつ] | one month
+@ word 数[かぞ]えたり | counting, among other things
+@ word 練習[れんしゅう]したり | practicing, among other things
+@ word 四[し] | four, when you count beats
+@ word うるさい | noisy
+@ word 静[しず]かに | quietly, be quiet
+@ word 踊[おど]りましょう | let's dance
+@ word 始[はじ]まる | to begin
+@ word 向[む]こう | the other side
+@ word 川[かわ] | a river
+@ word ドン | the sound of a big drum
+@ word カッ | the sound of a stick on the drum's edge
+@ word こわい | scary, scared
+@ word 六十年前[ろくじゅうねんまえ] | sixty years ago
+@ word しー | shh
+@ word もう一回[いっかい] | one more time
+@ word こわかった | was scary, was scared
+@ word ひびき | Hibiki, a name that also means "echo"
+@ word たける | Takeru, a name
+@ word さき | Saki, a name
+[xn5triver wide] September. On the river bank, three children hit the empty air, all at the same moment. There's nothing there to hit.
+* noise stream
+kai 70 plain up,hold hold=xn5tstick,l,80;xn5tstick,r,80
+noa 170 plain up,hold hold=xn5tstick,l,110;xn5tstick,r,110
+hina 270 plain up,hold hold=xn5tstick,l,80;xn5tstick,r,80
+* sound whoosh
+* wait .8
+* sound whoosh
+* wait .8
+さき> … 今[いま] 、 どう だった=だ ？ | ...{どう How} {だった was} (it) just {今 now}?
+ひびき> たける が 、 速[はや]かった=速い 。 | {たける Takeru} {速かった was fast}.
+kai shock
+たける> え ！ 音[おと] は 、 なかった=ない よ ！ | {え Huh}! (There) {なかった wasn't} a {音 sound}!
+ひびき> うん 。 でも 、 速[はや]かった=速い 。 | {うん Right}. {でも But} (you) {速かった were fast}.
+* sound char-giggle
+* titles
+% 音[おと] の ない 練習[れんしゅう] | Practice Without a Sound
+[xn5triver mid] Takeru holds his sticks very still, and counts with his lips.
+kai 110 sweat hold,hold hold=xn5tstick,l,80;xn5tstick,r,80
+noa 236 happy
+たける> 一[いち] … 二[に] … 三[さん] … | {一 One}... {二 two}... {三 three}...
+* wait 1
+たける> … 四[し] 。 | ...{四 Four}.
+* sound whoosh
+* wait .5
+kai shock
+たける> … 四[し] だ ！ 「 四[し] 」 が あった=ある ！ ！ | ...(It) {だ is} {四 four}! (There) {あった was} a "{四#2 four}"!! | shout
+* react kai hop
+noa happy
+ひびき> うん ！ | {うん Yes}!
+[xn5triver wide] Dad comes along the river bank with both arms in the air. The children have stopped, with their sticks up.
+kofi 40 happy up,up from=left by=run in=.7
+kai 130 puzzled hold,hold hold=xn5tstick,l,80;xn5tstick,r,80
+noa 210 shock hold,hold hold=xn5tstick,l,110;xn5tstick,r,110
+hina 290 puzzled hold,hold hold=xn5tstick,l,80;xn5tstick,r,80
+お父さん> いい 音[おと] だ ね ！ ！ | (It) {だ is} a {いい good} {音 sound}!! | shout
+* wait .8
+さき> … 音[おと] は 、 ない です 。 | ...(There) {ない+です isn't} a {音 sound}.
+kofi sweat
+お父さん> … え ？ | ...{え Huh}?
+* sound char-giggle
+* wait .5
+[xn5thall wide cut=fade] The last week of September. The drums are back in the hall, all with clean white skins. The teacher waits beside it.
+* noise hall
++ xn5tbignew 206 190 100 back
++ xn5tsmallnew 334 190 80 back
++ xn5tsmallnew 4 190 80 back
+fumi 288 happy feet=slippers
+noa 138 love feet=slippers
+kai 88 happy feet=slippers
+hina 38 happy feet=slippers
+ひびき> … おかえり 。 | ...{おかえり Welcome back}.
+藤田> 太鼓[たいこ] が ない 一[いっ]か月[げつ] だった=だ ね 。 | (It) {だった was} {一か月 a month} {ない without} a {太鼓 drum}, wasn't it?
+[xn5thall mid] The teacher looks at the three of them. Hibiki answers for everybody.
+fumi 240 puzzled
+noa 104 plain
+?> 藤田 | 毎日[まいにち] 、 何[なに] を して=する いた=いる の ？ | {何 What} were (you) {して+いた doing} {毎日 every day}? | ひびき
+- right | 川[かわ] で 練習[れんしゅう] したり=する 、 家[いえ] で 数[かぞ]えたり=数える しました=する 。 | (We) {しました did} things like {練習+したり practicing} at the {川 river} and {数えたり counting} at {家 home}.
+- near | 川[かわ] で 練習[れんしゅう] したり=する 、 家[いえ] で 数[かぞ]えたり=数える します=する 。 | (We) {します will do} things like {練習+したり practicing} at the {川 river} and {数えたり counting} at {家 home}. | これから ？ … お祭[まつ]り は 、 日曜日[にちようび] だ よ ！ | {これから From now}? ...The {お祭り festival} {だ is} (on) {日曜日 Sunday}!
+- near | 川[かわ] で 太鼓[たいこ] を 打[う]ったり=打つ 、 家[いえ] で 数[かぞ]えたり=数える しました=する 。 | (We) {しました did} things like {打ったり playing} the {太鼓 drum} at the {川 river} and {数えたり counting} at {家 home}. | 太鼓[たいこ] を ？ … 太鼓[たいこ] は 、 なかった=ない よ 。 | The {太鼓 drum}? ...(There) {なかった wasn't} a {太鼓#2 drum}.
+* wait .4
+fumi happy
+藤田> 音[おと] が ない 練習[れんしゅう] ね 。 いい ね 。 | {練習 Practice} {ない without} {音 sound}. (That's) {いい good}.
+* mark month
+% お祭[まつ]り の 夜[よる] | The Night of the Festival
+[xn5tstreet wide cut=wipe] Sunday night. Lanterns hang over the street, and the three drums stand on a low stage. Hibiki, Takeru and Saki wear festival coats.
+* noise festival
++ xn5tbase 170 190 100 back
++ xn5tbignew 170 176 84 back
++ xn5tsmallnew 62 176 84
++ xn5tsmallnew 282 176 84
+noa 122 sweat g=176 wear=happi hat=headband hold,hold hold=xn5tstick,l,110;xn5tstick,r,110
+kai 62 sweat g=176 wear=happi hat=headband hold,hold hold=xn5tstick,l,80;xn5tstick,r,80 under=1
+hina 282 sweat g=176 wear=happi hat=headband hold,hold hold=xn5tstick,l,80;xn5tstick,r,80 under=1
+* sound festival-flute
+さき> 人[ひと] が 、 たくさん ！ | {たくさん Lots} (of) {人 people}!
+たける> うるさい ね ！ | (It's) {うるさい noisy}! | shout
+ひびき> … こわい 。 | ...(I'm) {こわい scared}.
+たける> え ？ ！ 何[なに] ？ ！ | {え Huh}?! {何 What}?! | shout
+[xn5tstreet wide] In the crowded street, everybody talks and laughs, and looks the other way. Fujita calls to them. Dad waves at Hibiki.
++ xn5tcrowdfront 170 206 100
+fumi 250 sweat g=180 up,down
+kofi 74 happy g=192 up,up back=1
+お父さん> ひびき ！ ！ 頑張[がんば]って=頑張る ！ ！ | {ひびき Hibiki}!! {頑張って Good luck}!! | shout
+藤田> … 静[しず]か に 。 静[しず]か に ！ | ...{静か Quiet}. {静か#2 Quiet}!
+* wait .6
+藤田> … だめ だ ね 。 | ...(It) {だ is} {だめ no good}.
+[xn5tstreet mid] Takeru leans in close to Hibiki. He has to shout over the street.
+noa 110 sad wear=happi hat=headband
+kai 232 sweat wear=happi hat=headband
+ひびき> … たける 。 今[いま] は 、 太鼓[たいこ] の 音[おと] が 聞[き]こえない=聞こえる 。 | ...{たける Takeru}. (We) {聞こえない can't hear} the {太鼓 drum's} {音 sound} {今 now}.
+?> たける | じゃあ 、 いつ 打[う]つ ？ ！ | {じゃあ Then} {いつ when} will (you) {打つ play}?! | ひびき
+- right | 静[しず]か に なった=なる 後[あと] で 、 打[う]つ 。 | (I'll) {打つ play} {後+で after} (it) {なった gets} {静か quiet}.
+- near | 静[しず]か な とき も 、 打[う]つ 。 | (I'll) {打つ play} {とき when} (it's) {静か quiet}, {も too}. | 「 も 」 ？ … 今[いま] も ？ ！ | "{も Too}"? ...{今 Now}, {も#2 too}?!
+- wrong | 静[しず]か に なる 前[まえ] に 、 打[う]つ 。 | (I'll) {打つ play} {前+に before} (it) {なる gets} {静か quiet}. | 前[まえ] に ？ ！ じゃあ 、 今[いま] ？ ！ … うん ！ | {前 Before}?! {じゃあ Then} {今 now}?! ...{うん Okay}!
+&= before
+[xn5tworkshop wide] The old skin is off the big drum. Hibiki found the teacher's name inside, and wrote another one under it.
++ xn5topen 170 190 110
+noa 104 plain
+fumi 42 happy
+藤田> … 六十年前[ろくじゅうねんまえ] 。 一番[いちばん] 大[おお]きい 太鼓[たいこ] は 、 私[わたし] だった=だ 。 | ...{六十年前 Sixty years ago}. The {一番+大きい biggest} {太鼓 drum} {だった was} (for) {私 me}.
+&= good | 静[しず]か に なった=なる 後[あと] で | After It Gets Quiet | 後で comes after the た-form: 静かになった後で. And 前に comes after the dictionary form: 静かになる前に.
+^ 今[いま] は 、 うるさい です 。 「 静[しず]か に なった 後[あと] で 」 は 、 まだ です 。
+[xn5tstreet mid] Takeru puts one finger to his lips. He doesn't shout anymore.
+noa 110 plain wear=happi hat=headband
+kai 232 happy mouth,down wear=happi hat=headband
+たける> … うん 。 待[ま]つ 。 | ...{うん Okay}. (I'll) {待つ wait}.
+* wait .8
+&= oops | 静[しず]か に なる 前[まえ] に | Before It Gets Quiet | 前に is "before": 静かになる前に. So Takeru plays right now, in the middle of the noise.
+^ 「 静[しず]か に なる 前[まえ] に 」 は 、 まだ うるさい とき です 。 だから 、 だれ に も 聞[き]こえません 。
+[xn5tstreet wide] Takeru plays as hard as he can. Everybody in the street looks the other way. Saki has stopped, and Dad dances in the street at the wrong time.
++ xn5tbase 170 190 100 back
++ xn5tbignew 170 176 84 back
++ xn5tsmallnew 62 176 84
++ xn5tsmallnew 282 176 84
++ xn5tcrowdfront 236 214 84
+hina 282 sad g=176 wear=happi hat=headband under=1
+kai 62 proud g=176 wear=happi hat=headband up,hold hold=xn5tstick,l,80;xn5tstick,r,80 under=1
+noa 218 sweat g=176 wear=happi hat=headband
+kofi 114 happy g=198 up,out back=1
+* sound taiko
+* wait .3
+* sound taiko
+お父さん> 始[はじ]まった=始まる ！ ！ | (It) {始まった has begun}!! | shout
+* wait .5
+kai puzzled
+たける> … だれ も 、 見[み]て=見る いない=いる 。 | ...{だれ+も Nobody} {見て+いない is watching}.
+ひびき> まだ ！ まだ だ よ ！ | {まだ Not yet}! {まだ#2 Not yet}!
+* sound char-puzzled
+&= always
+% 静[しず]か な 太鼓[たいこ] | The Quiet Drum
+[xn5tstreet wide] Hibiki stands at the big drum with one stick in the air, and doesn't move at all. Takeru and Saki don't move either.
+* noise festival
++ xn5tbase 170 190 100 back
++ xn5tbignew 170 176 84 back
++ xn5tsmallnew 62 176 84
++ xn5tsmallnew 282 176 84
+noa 122 plain g=176 wear=happi hat=headband hold,up hold=xn5tstick,l,110;xn5tstick,r,110
+kai 62 plain g=176 wear=happi hat=headband hold,hold hold=xn5tstick,l,80;xn5tstick,r,80 under=1
+hina 282 plain g=176 wear=happi hat=headband hold,hold hold=xn5tstick,l,80;xn5tstick,r,80 under=1
+* wait 1.5
+* noise cafe
+お父さん> … ひびき は 、 どうして 打[う]たない=打つ の ？ | ...{どうして Why} {打たない won't} {ひびき Hibiki} {打たない play}? | off
+藤田> しー 。 | {しー Shh}. | off
+* noise none
+* wait 1.5
+[xn5tstreet close] Hibiki stands still and listens. The whole street is quiet now, and somewhere a cricket sings.
+noa 170 gentle wear=happi hat=headband
+* sound cricket
+* wait 1.5
+ひびき> … 聞[き]こえる 。 | ...(I can) {聞こえる hear} (it).
+* wait .8
+noa happy
+* mark quiet
+[xn5tstreet wide] Hibiki hits the big drum, once. The sound goes all the way down the street, and every lantern shakes.
++ xn5tbase 170 190 100 back
++ xn5tbignew 170 176 84 back
++ xn5tsmallnew 62 176 84
++ xn5tsmallnew 282 176 84
+noa 120 proud g=176 wear=happi hat=headband hold,out hold=xn5tstick,l,110;xn5tstick,r,110,50
+kai 62 happy g=176 wear=happi hat=headband hold,hold hold=xn5tstick,l,80;xn5tstick,r,80 under=1
+hina 282 happy g=176 wear=happi hat=headband hold,hold hold=xn5tstick,l,80;xn5tstick,r,80 under=1
+* sound taiko
+! ドン ！
+* camera shake
+* wait 1.8
+たける> 一[いち] 、 二[に] 、 三[さん] … 四[し] ！ | {一 One}, {二 two}, {三 three}... {四 four}!
+* sound taiko
+* wait .5
+* sound taiko
+* wait .5
+* sound wood-tap
+* wait .5
+[xn5tstreet wide] The street dances. Dad stands stiff as a board, and the teacher waves at him to join in.
+* noise festival
++ xn5tcrowddance 170 212 100
+kofi 130 sweat g=180
+fumi 214 happy g=180 up,down
+藤田> お父[とう]さん も 、 踊[おど]りましょう=踊る ！ | {お父さん Dad}, {踊りましょう let's dance}, {も too}!
+お父さん> え 、 ぼく ？ … ちょっと 、 こわい です 。 | {え Huh}, {ぼく me}? ...(I) {です am} {ちょっと a little} {こわい scared}.
+fumi laugh
+藤田> みんな 、 そう です よ ！ | {みんな Everybody} {です is} {そう like that}!
+* wait .4
+kofi happy up,up
+* react kofi hop
+* sound festival-flute
+* mark dance
+[xn5tstreet wide] The last hit. Hibiki, Takeru and Saki hold their sticks high, and the street claps and claps.
++ xn5tbase 170 190 100 back
++ xn5tbignew 170 176 84 back
++ xn5tsmallnew 62 176 84
++ xn5tsmallnew 282 176 84
+noa 122 laugh g=176 wear=happi hat=headband hold,up hold=xn5tstick,l,110;xn5tstick,r,110
+kai 62 laugh g=176 wear=happi hat=headband up,hold hold=xn5tstick,l,80;xn5tstick,r,80 under=1
+hina 282 laugh g=176 wear=happi hat=headband hold,up hold=xn5tstick,l,80;xn5tstick,r,80 under=1
+* sound taiko
+* wait .6
+* sound applause
+* wait 1
+さき> できた=できる ！ ！ | (We) {できた did it}!! | shout
+* noise none
+* wait 1.2
+noa puzzled hold,hold
+ひびき> … しー 。 | ...{しー Shh}.
+kai puzzled hold,hold
+hina puzzled hold,hold
+* wait 1
+[xn5triver wide time=night cut=fade] The river at night, with the dark houses on the other side. There's nobody here. And from over there, a sound.
+* noise stream
+* wait 1
+* sound taiko
+! ドン
+* wait .8
+* sound taiko
+! ドン
+* wait .8
+* sound wood-tap
+! カッ
+* wait 1.2
+たける> … だれ ？ | ...{だれ Who}? | off
+ひびき> … 川[かわ] の 向[む]こう 。 | ...The {向こう other side} of the {川 river}. | off
+* wait 1.5
+&= next | 川[かわ] の 向[む]こう | The Other Side of the River
+[xn5triver wide time=dawn] Early the next morning, three children stand at the edge of the river with their sticks, and look across.
+* noise stream
+noa 170 plain back=1 down,hold hold=xn5tstick,r,110
+kai 90 plain back=1 down,hold hold=xn5tstick,r,80
+hina 250 plain back=1 down,hold hold=xn5tstick,r,80
+ひびき> … もう一回[いっかい] 、 打[う]って=打つ 。 | ...{打って Play} (it) {もう一回 one more time}.
+? 三人[さんにん] は 、 川[かわ] で 何[なに] を しました=する か 。 | 音[おと] の ない 練習[れんしゅう] を しました=する 。 | 新[あたら]しい 太鼓[たいこ] を 打[う]ちました=打つ 。 | 川[かわ] の 音[おと] を 数[かぞ]えました=数える 。
+= month | The drum was away for a month, so they practiced with only their arms and their ears. | What did the three of them do at the river?
+^ 太鼓[たいこ] は 、 一[いっ]か月[げつ] ありませんでした 。 でも 、 毎日[まいにち] 練習[れんしゅう] しました 。
+? お祭[まつ]り の 夜[よる] 、 ひびき は 、 どうして 待[ま]ちました=待つ か 。 | 人[ひと] の 声[こえ] が 、 うるさかった=うるさい から です 。 | 太鼓[たいこ] が 、 まだ なかった=ない から です 。 | たける が 、 まだ いなかった=いる から です 。
+= quiet | Nobody could have heard the drum. So Hibiki didn't make a sound, and the street began to wonder why. | On the night of the festival, why did Hibiki wait?
+^ うるさい とき は 、 太鼓[たいこ] が 聞[き]こえません 。 だから 、 静[しず]か に なった 後[あと] で 、 打[う]ちました 。
+? お父[とう]さん は 、 はじめ 、 どうして 踊[おど]りませんでした=踊る か 。 | こわかった=こわい から です 。 | 太鼓[たいこ] が 聞[き]こえなかった=聞こえる から です 。 | 先生[せんせい] が 「 だめ 」 と 言[い]った=言う から です 。
+= dance | Even the loudest dad in town can be shy. The teacher told him that everybody's like that. | Why didn't Dad dance at first?
+^ お父[とう]さん は 、 「 こわい です 」 と 言[い]いました 。 でも 、 その後[あと] 、 踊[おど]りました 。
+~ 静かになる前に is before it gets quiet, and 静かになった後で is after. たり〜たりしました lists things you did: 練習したり、数えたりしました.
+^ 「 静[しず]か に なる 前[まえ] に 」 、 「 静[しず]か に なった 後[あと] で 」 、 「 練習[れんしゅう] したり 、 数[かぞ]えたり しました 」 。

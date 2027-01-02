@@ -15,7 +15,7 @@ if (!signed) process.env.CSC_IDENTITY_AUTO_DISCOVERY = 'false'; // never go look
 if (process.platform !== 'win32' && !process.env.LC_ALL && !process.env.LANG) process.env.LANG = 'en_US.UTF-8'; // the Windows installer's tool stops without one
 
 // What the app needs from the project, unchanged.
-const SHIP = ['package.json', 'server', 'client', 'content', 'third_party', 'LICENSE', 'LICENSE-CONTENT', 'CREDITS.md', 'CHANGELOG.md'];
+const SHIP = ['package.json', 'server', 'client', 'content', 'docs', 'third_party', 'LICENSE', 'LICENSE-CONTENT', 'CREDITS.md', 'CHANGELOG.md'];
 export const config = {
   appId: 'app.kakueki.desktop', productName: 'Kakueki', copyright: 'Copyright the Kakueki contributors', publish: null, npmRebuild: false, asar: true,
   directories: { output: out, buildResources: join(here, 'build') }, files: ['src/**/*', 'build/icon.png', 'package.json'], electronLanguages: ['en', 'en-US', 'ja'],

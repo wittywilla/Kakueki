@@ -1,0 +1,335 @@
+# a-n2-tenoff-2 | N2 | だれ の 限界[げんかい] ？ | Whose Limit?
+@ kind anime
+@ series ten-percent-off 2
+@ subtitles off
+@ about Two people who never speak first sit down at the same table. One of them is going to have to say something, because it's twenty past five.
+@ stamp drop single #B3352B #2F5F8A | 一割引きの男 | WHOSE LIMIT? | clock 50 44 110; pin 72 66 44 ink=2
+@ person katsuragi hair=slick,black skin=3 looks=masculine top=suit,charcoal legs=pants,charcoal shoes=black
+@ person manabe hair=fluffy,brown skin=2 looks=either glasses=round top=suit,blue legs=pants,blue shoes=brown
+@ person shizuka hair=long,black skin=2 looks=feminine top=sweater,green legs=pants,navy shoes=black
+@ person kanna hair=twintails,black skin=3 looks=feminine age=child top=hoodie,yellow legs=skirt,blue shoes=white
+@ cast 葛城 katsuragi S Katsuragi
+@ cast 真鍋 manabe A Manabe
+@ cast 静香 shizuka L Shizuka
+@ cast カンナ kanna F Kanna
+@ word 葛城[かつらぎ]さん | Katsuragi (with さん)
+@ word 静香[しずか]さん | Shizuka (with さん)
+@ word 真鍋[まなべ]くん | Manabe (with くん)
+@ word 一割引[いちわりび]き | ten percent off
+@ word 学童[がくどう] | an after-school club for young children
+@ word パパ | Dad
+@ word ママ | Mom
+@ word お座[すわ]り | sit (the word for dogs)
+@ word お迎[むか]え | picking somebody up
+@ word ご夫婦[ふうふ] | a married couple (polite)
+@ word 名字[みょうじ] | a last name
+@ word 好都合[こうつごう] | convenient, an advantage
+@ word 弱点[じゃくてん] | a weak point
+@ word 奥様[おくさま] | somebody else's wife (polite)
+@ word 二割引[にわりび]き | twenty percent off
+@ word 言[い]われ | (言われっぱなし) being told off all the time
+@ word 一睡[いっすい] | (一睡もできない) not a wink of sleep
+@ word 二千個[にせんこ] | two thousand pieces
+@ word 一個[いっこ] | one piece, each
+@ word 二千杯[にせんばい] | two thousand cups
+@ word よかった | was good
+@ word 来[こ]ざるを得[え]なかった | had no choice but to come
+@ word つないで | holding, joining
+@ word 手加減[てかげん] | going easy on somebody
+@ word 百十円[ひゃくじゅうえん] | a hundred and ten yen
+@ word 五十[ごじゅっ]キロ | fifty kilograms
+@ word このまま | as it is, like this
+@ word ファイル | a folder, a file
+@ word 描[か]く | to draw
+@ word あきらめました | gave up
+@ word 対[たい] | against, versus
+@ word 沈黙[ちんもく] | silence
+@ word マッサージチェア | a massage chair
+@ word ドラム | drums
+@ word おばあちゃん | Grandma
+@ word 二人[ふたり]とも | both people
+@ word 望[のぞ]む | to wish for
+@ word 大嫌[だいきら]い | hating
+@ word 三十枚[さんじゅうまい] | thirty sheets
+@ word 限[かぎ]らない | (とは限らない) not necessarily
+@ word ゆうべ | last night
+@ word なんか | (楽しくなんかない) not at all
+[xn2stuffroom wide] The living room, early in the morning. There's a popcorn machine in it that wasn't there yesterday. Kanna stands in front of her parents, as stern as a judge.
+* clock 6:50
+* noise none
++ xn2popcorn 300 128 56 back
+kanna 196 plain feet=slippers
+katsuragi 50 sweat feet=slippers
+shizuka 122 plain feet=slippers
+カンナ> では 、 家族[かぞく] 会議[かいぎ] を 始[はじ]めます=始める 。 … パパ 、 お座[すわ]り 。 | {では Well then}, (I) will {始めます begin} the {家族 family} {会議 meeting}. ...{パパ Dad}, {お座り sit}.
+葛城> … はい 。 | ...{はい Yes}.
+katsuragi 50 sweat pose=seiza feet=slippers
+* wait .6
+[xn2stuffroom mid] Kanna looks at her father. Then she looks at the popcorn machine, and back again.
+kanna 92 puzzled
+katsuragi 248 sweat
+カンナ> まず 、 これ は 、 何[なん] です か 。 | {まず First}, {何 what} {です is} {これ this}?
+葛城> … 電話[でんわ] で 、 「 楽[たの]しそう=楽しい です ね 」 と 、 言[い]ったら=言う 、 届[とど]いた=届く 。 | ...(I) {言ったら said} "{楽しそう sounds} {です+ね fun}" on the {電話 phone}, and (it) {届いた arrived}.
+カンナ> この 前[まえ] は 、 ドラム 。 その 前[まえ] は 、 マッサージチェア 。 | {この+前 Last time}, (it was) {ドラム drums}. {その+前 Before that}, a {マッサージチェア massage chair}.
+葛城> ドラム は 、 おばあちゃん だ 。 … 「 いい です ね 」 と は 、 言[い]った=言う が 。 | The {ドラム drums} (were) {おばあちゃん Grandma}. ...{が Though} (I) {言った said} "(They) {です are} {いい nice}".
+* titles
+% 家族[かぞく] 会議[かいぎ] | The Family Meeting
+[xn2stuffroom mid cut=wipe] Shizuka is ready to go to work. Katsuragi isn't.
+* noise none
+shizuka 92 plain
+katsuragi 248 tired
+静香> 会社[かいしゃ] に は 、 今日[きょう] 、 私[わたし]たち の こと を 話[はな]しましょう=話す 。 隠[かく]して=隠す いい こと で は ない わ 。 | {話しましょう Let's tell} the {会社 companies} about {私たち+の us} {今日 today}. (It) {で+は+ない isn't} {こと something} (that's) {いい all right} to {隠して hide}.
+葛城> ああ 。 きっと 、 担当[たんとう] を 外[はず]される=外す 。 | {ああ Yes}. (We) will {きっと surely} be {外される taken off} the {担当 job}.
+shizuka smug
+静香> そう かしら 。 | {かしら I wonder}.
+* mark tell
+静香> 外[はず]されなかったら=外す 、 遠慮[えんりょ] は しない=する わ よ 。 | {外されなかったら If (we) aren't taken off} (it), (I) {遠慮+は+しない won't hold back}.
+葛城> … 望[のぞ]む ところ だ 。 | ...(That) {だ is} {望む+ところ just what (I) want}.
+カンナ> 二人[ふたり]とも 、 楽[たの]しそう=楽しい 。 | {二人とも Both (of you)} {楽しそう look happy}. | off
+katsuragi sweat
+葛城> 楽[たの]しく=楽しい なんか 、 ない 。 | (I'm) {ない not} {楽しく happy} {なんか at all}.
+* wait .6
+[xn2stuffroom mid] Kanna writes something down. She doesn't show anybody what.
+kanna 92 plain hold=xn2notebook,l
+katsuragi 248 puzzled
+カンナ> 次[つぎ] は 、 お迎[むか]え の こと 。 今日[きょう] の 学童[がくどう] は 、 六時[ろくじ] まで 。 | {次 Next} (is) about {お迎え pickup}. {学童 After-school club} is {まで until} {六時 six o'clock} {今日 today}.
+静香> 今日[きょう] は 、 おばあちゃん が 行[い]って=行く くれる 。 | {おばあちゃん Grandma} will {行って+くれる go for (us)} {今日 today}. | off
+* mark pickup
+カンナ> パパ は 、 来[こ]ない=来る の ？ | {来ない+の Won't} {パパ Dad} {来ない come}?
+katsuragi sweat
+葛城> 行[い]ける=行く もの なら 、 行[い]きたい=行く ん だ が … 。 | {もの+なら If} (I) {行ける could go}, (I) {行きたい would like to go}, {が but}...
+カンナ> … そう 。 | ...{そう I see}.
+* sound write
+* wait 1.2
+% 好都合[こうつごう] | An Advantage
+[xn2dealroompm wide cut=fade] The meeting room, in the afternoon. Manabe is walking in circles around the long table.
+* clock 14:20
+* noise office
+manabe 220 shock
+katsuragi 80 plain
++ xn2dealtable 170 176 100
+真鍋> ご夫婦[ふうふ] ！ ？ 偶然[ぐうぜん] じゃ なかった=ない ん です か ！ ？ | A {ご夫婦 married couple}?! (It) {じゃ+なかった wasn't} a {偶然 coincidence}?!
+葛城> 偶然[ぐうぜん] 、 同[おな]じ 名字[みょうじ] で 、 同[おな]じ 家[いえ] に 住[す]む 人[ひと] は 、 いない=いる 。 | There {いない are no} {人 people} who {偶然 by coincidence} have the {同じ same} {名字 last name} and {住む live} in the {同じ#2 same} {家 house}.
+[xn2dealroompm mid] Manabe has news from upstairs. They aren't sure whether it's good.
+katsuragi 92 plain
+manabe 248 sweat
+真鍋> それ が 、 部長[ぶちょう] に 話[はな]したら=話す 、 「 好都合[こうつごう] だ 。 相手[あいて] の 弱点[じゃくてん] を 、 全部[ぜんぶ] 知[し]って=知る いる はず だ 」 と 。 | {それ+が Well}, when (I) {話したら told} the {部長 manager}, (he) said, "(It) {だ is} {好都合 an advantage}. (He) {はず+だ should} {知って+いる know} {全部 all} the {相手+の other side's} {弱点 weak points}."
+葛城> … 知[し]られて=知る いる の は 、 こちら だ 。 | ...The one (whose weak points) {知られて+いる are known} {だ is} {こちら us}.
+* mark weak
+?> 真鍋 | やっぱり 、 奥様[おくさま] が 相手[あいて] だ と 、 やりにくい=やる です か 。 | {です Is} (it) {やりにくい hard to do}, {やっぱり after all}, with {奥様 your wife} as the {相手 other side}? | 葛城
+- right | やりにくい=やる どころ で は ない 。 ゆうべ は 、 一睡[いっすい] も できなかった=できる 。 | (It) {で+は+ない isn't} {どころ just} {やりにくい hard to do}. (I) {一睡+も+できなかった couldn't sleep at all} {ゆうべ last night}.
+- near | やりにくい=やる どころ か 、 楽[たの]しみ だ 。 | {どころ+か Far from} {やりにくい hard to do}, (I) {だ am} {楽しみ looking forward} to (it). | さすが です ！ では 、 二割引[にわりび]き です ね ！ | {さすが Impressive}! {では Then} (it) {です is} {二割引き twenty percent off}!
+- wrong | いや 、 家[いえ] で も 、 負[ま]けた=負ける こと が ない 。 | {いや No}, (I) have {こと+が+ない never} {負けた lost} at {家 home}, {も either}. | え 、 おととい 、 「 言[い]われ っぱなし 」 って … 。 | {え Huh}? {おととい The day before yesterday} (you) {って said} "(I'm) {っぱなし constantly} {言われ told off}"...
+* wait .6
+真鍋> 弱点[じゃくてん] は 、 何[なに] か 、 ない ん です か 。 | {ない Doesn't} (she) have {何+か any} {弱点 weak points}?
+葛城> … ある 。 負[ま]ける の が 、 大嫌[だいきら]い だ 。 | (She) {ある does}. (She) {大嫌い+だ hates} {負ける+の losing}.
+真鍋> それ 、 弱点[じゃくてん] です か 。 | {です Is} {それ that} a {弱点 weak point}?
+* sound doors
+* wait .5
+% 沈黙[ちんもく] 対[たい] 沈黙[ちんもく] | Silence Against Silence
+[xn2dealroompm wide cut=wipe] Shizuka sits down on the other side of the table. She puts one white pillow in the middle of it.
+* clock 14:30
+* noise none
+shizuka 250 plain pose=sit face=-1 wear=suit
+katsuragi 84 plain pose=sit face=1
++ xn2dealtable 170 176 100
++ xn2pillow 170 157 50
+静香> 枕[まくら] を 、 二千個[にせんこ] 。 一個[いっこ] 、 三千円[さんぜんえん] で ございます 。 | {二千個 Two thousand} {枕 pillows}. (They) {で+ございます are} {三千円 three thousand yen} {一個 each}.
+葛城> … 。 | ...
+静香> … 。 | ...
+* mark both
+* sound clock-tick
+* wait 2
+[xn2dealroompm close] Katsuragi says nothing. His face says nothing either.
+katsuragi C plain
+* sound clock-tick
+* wait 1.5
+[xn2dealroompm close] Shizuka says nothing. Her face says nothing either.
+shizuka C plain wear=suit
+* sound clock-tick
+* wait 1.5
+[xn2dealroompm close] Manabe is the color of the pillow.
+manabe C sweat
+* sound heartbeat
+* wait 1
+真鍋> … あ 、 あの ！ お茶[ちゃ] を 、 二千杯[にせんばい] 、 お持[も]ち しましょう=する か ！ ？ | ...{あ U}-{あの um}! {しましょう+か Shall} (I) {お持ち bring} {二千杯 two thousand cups} of {お茶 tea}?!
+* sound rimshot
+* wait 1
+[xn2dealroomdusk wide] The light in the window has changed. There's a row of teacups on the table, and nobody has touched them.
+* clock 17:20
+shizuka 250 plain pose=sit face=-1 wear=suit
+katsuragi 84 plain pose=sit face=1
++ xn2dealtable 170 176 100
++ xn2greentea 112 156 54
++ xn2greentea 136 158 54
++ xn2greentea 204 158 54
++ xn2greentea 228 156 54
++ xn2pillow 170 160 40
+* wait 1
+* sound phone-buzz
+* wait 1
+[xn2dealroomdusk close] Something has buzzed. For the first time today, Shizuka's face says something.
+shizuka C shock wear=suit
+* mark grandma
+静香> … おばあちゃん 、 腰[こし] が 痛[いた]くて=痛い 、 行[い]けない=行く って 。 | ...{おばあちゃん Grandma} {って says} (her) {腰 back} {痛くて hurts} and (she) {行けない can't go}.
+* wait 1
+[xn2dealroomdusk mid] They both look at the clock on the wall.
+katsuragi 92 shock
+shizuka 248 sweat wear=suit
+静香> … 申[もう]し訳[わけ] ありません 。 本日[ほんじつ] は 、 六時[ろくじ] が 、 限界[げんかい] です 。 | {申し訳+ありません I'm sorry}. {六時 Six o'clock} {です is} the {限界 limit} {本日 today}.
+katsuragi plain
+葛城> … だれ の 限界[げんかい] です か 。 | ...{だれ+の Whose} {限界 limit} {です is} (it)?
+shizuka sad
+* mark whose
+静香> … カンナ の 。 | ...{カンナ+の Kanna's}.
+* sound heartbeat
+* wait 1.5
+[xn2dealroomdusk wide] Katsuragi has stood up so fast that his chair has gone over, somewhere behind the table. He has never in his life been the first to stand up.
+katsuragi 84 plain
+shizuka 250 shock pose=sit face=-1 wear=suit
++ xn2greentea 112 156 54
++ xn2greentea 136 158 54
++ xn2greentea 204 158 54
++ xn2greentea 228 156 54
++ xn2dealtable 170 176 100
++ xn2pillow 170 160 40
+* sound crash
+葛城> 値段[ねだん] の 話[はなし] は 、 来週[らいしゅう] 、 続[つづ]けましょう=続ける 。 今日[きょう] は 、 ぼく が 行[い]く 。 | {続けましょう Let's continue} {話 talking} about the {値段 price} {来週 next week}. {ぼく I} will {行く go} {今日 today}.
+静香> … 場所[ばしょ] 、 わかる の ？ | ...Do (you) {わかる+の know} the {場所 place}?
+katsuragi sweat
+* wait 1
+葛城> … 教[おし]えて=教える ください 。 | ...{教えて+ください Please tell} (me).
+* wait 1
+?? 葛城[かつらぎ]さん は 、 なぜ 、 先[さき] に 立[た]ち上[あ]がった=立ち上がる の です か 。 | このまま 黙[だま]って=黙る いる と 、 カンナ の お迎[むか]え に 間[ま]に合[あ]わない=間に合う から です 。 | 三千円[さんぜんえん] は 、 安[やす]い と 思[おも]った=思う から です 。 | 静香[しずか]さん の 沈黙[ちんもく] が 、 怖[こわ]く=怖い なった=なる から です 。
+= whose | Every limit belongs to somebody. This one was eight years old, and waiting. | Why was Katsuragi the first to stand up?
+^ 学童[がくどう] は 六時[ろくじ] まで です 。 おばあちゃん が 行[い]けなく なった ので 、 どちら か が すぐ に 出[で]なければ なりません 。
+[xn2dealroomdusk mid] Shizuka opens the red folder at the very last page. She looks at it for a moment. Then she turns it around and gives it to him.
+katsuragi 92 puzzled
+shizuka 248 sad wear=suit hold=xn2binder,both
+* wait .8
+静香> … 二年前[にねんまえ] から 、 ある の 。 この ページ 。 | {この This} {ページ page} {ある has been there} {から since} {二年前 two years ago}.
+[tabletop close] A map in crayon, by somebody who was six. It goes from the office to the station, past a big tree, to a little pink house. At the top it says: "When Dad comes to pick me up".
++ xn2kannamap 170 102 160
+* mark map
+静香> 迎[むか]え に 来[こ]ない=来る 場合[ばあい] の ページ は 、 三十枚[さんじゅうまい] ある わ 。 | There {ある are} {三十枚 thirty} {ページ pages} for the {場合 case} where (you) {来ない don't come} to {迎え+に pick (her) up}. | off
+葛城> 「 パパ が 、 迎[むか]え に 来[く]る とき 」 … 。 | "{とき When} {パパ Dad} {来る comes} to {迎え+に pick (me) up}"... | off
+静香> 学童[がくどう] に は 、 私[わたし] が 電話[でんわ] して おく わ 。 | {私 I} will {電話+して+おく call} the {学童 after-school club}. | off
+* wait 1.5
+[xn2dealroomdusk mid] Katsuragi holds the folder to his chest like something breakable. Manabe looks from one of them to the other.
+katsuragi 92 plain hold=xn2binder,both
+manabe 248 shock
+真鍋> あの 、 沈黙[ちんもく] は ！ ？ 一割引[いちわりび]き は ！ ？ | {あの Um}, (what about) the {沈黙 silence}?! (What about) {一割引き ten percent off}?!
+葛城> 真鍋[まなべ]くん 。 交渉[こうしょう] は 、 先[さき] に 口[くち] を 開[ひら]いた=開く ほう が 負[ま]ける と は 、 限[かぎ]らない 。 | {真鍋くん Manabe}. In {交渉 negotiations}, the {ほう side} that {口+開いた opens (its) mouth} {先 first} {限らない doesn't always} {負ける lose}.
+katsuragi offL by=run
+* wait 1
+% 六時[ろくじ] 五分前[ごふんまえ] | Five to Six
+[xn2schoolgatedusk wide cut=fade] The school gate, with the sun going down. Kanna is crouching beside her red school backpack. Somebody from the after-school club, in an apron, is waiting with her. Katsuragi comes running with a red folder in his hand.
+* clock 17:55
+* noise evening
+kanna 90 plain pose=crouch
+aisha 40 plain wear=apron
++ xn2randoseru 128 190 70
+* wait 1
+katsuragi 290 tired from=right by=run hold=xn2binder,both
+* sound running
+葛城> … 間[ま]に合[あ]った=間に合う … 。 | ...(I) {間に合った made it in time}...
+* wait 1
+[xn2schoolgatedusk mid] Kanna stands up. She looks behind him, to see who's really come.
++ xn2randoseru 176 196 96 back
+kanna 92 shock
+katsuragi 248 tired down,hold hold=xn2binder,both
+カンナ> … パパ ？ 道[みち] に 迷[まよ]った=迷う の ？ | ...{パパ Dad}? {迷った+の Did (you) get} {道+に lost}?
+葛城> いや 。 地図[ちず] が 、 よかった=よい から 。 | {いや No}. {から Because} the {地図 map} was {よかった good}.
+カンナ> パパ 、 読[よ]んだ=読む の ？ あの ファイル 。 | {パパ Dad}, did (you) {読んだ+の read} {あの that} {ファイル folder}?
+katsuragi sweat
+葛城> … 最後[さいご] の ページ だけ 。 あと は 、 来週[らいしゅう] まで 、 読[よ]まない=読む 。 | {だけ Only} the {最後+の last} {ページ page}. (I) {読まない won't read} the {あと rest} {まで until} {来週 next week}.
+* wait .6
+* mark must
+?> カンナ | でも 、 お仕事[しごと] は ？ 大事[だいじ] な 会議[かいぎ] だった=だ ん でしょう ？ | {でも But} (what) about {お仕事 work}? {だった Wasn't} (it) an {大事+な important} {会議 meeting}? | 葛城
+- right | カンナ を 、 迎[むか]え に 来[こ]ず=来る に は いられなかった=いる ん だ 。 | (I) {いられなかった couldn't help} {来ず coming} to {迎え+に pick (you) up}, {カンナ Kanna}.
+- near | カンナ を 、 迎[むか]え に 来[こ]ざるを得[え]なかった ん だ 。 | (I) {来ざるを得なかった had no choice but to come} to {迎え+に pick (you) up}, {カンナ Kanna}. | … しかたなく 、 来[き]た=来る の ？ | ...Did (you) {来た come} {しかたなく because (you) had to}?
+- wrong | 会議[かいぎ] は 、 ママ の 勝[か]ち=勝つ だった=だ 。 | The {会議 meeting} {だった was} {ママ+の Mom's} {勝ち win}. | また ？ | {また Again}?
+&= good | 来[こ]ず=来る に は いられない=いる | Couldn't Help Coming | 〜ずにはいられない is a feeling you can't hold back. 〜ざるを得ない is something you do because there's no other way.
+^ 「 来[こ]ず に は いられない 」 は 、 自分[じぶん] の 気持[きも]ち で 来[き]た と いう 意味[いみ] です 。 「 来[こ]ざるを得[え]ない 」 は 、 ほか に 方法[ほうほう] が なくて 来[き]た と いう 意味[いみ] に なります 。
+[xn2schoolgatedusk mid] Kanna has turned her back to him, and is taking rather a long time about it.
+kanna 92 happy
+katsuragi 248 happy
+* wait 1
+カンナ> … ふうん 。 じゃあ 、 手[て] 、 つないで=つなぐ も いい よ 。 | ...{ふうん Hmm}. {じゃあ Then} (you) {いい+よ can} {つないで hold} (my) {手 hand}.
+* sound sparkle
+* wait 1
+&= oops | しかたなく の お迎[むか]え | Because He Had To | He meant to sound as if it had been important. To her it sounded as if he'd been sent.
+^ 「 〜 ざるを得[え]ない 」 は 、 本当[ほんとう] は したくない こと に 使[つか]う こと が 多[おお]い です 。 自分[じぶん] の 気持[きも]ち なら 、 「 来[こ]ず に は いられなかった 」 が ぴったり です 。
+[xn2schoolgatedusk wide] They're walking home, two steps apart. Then one step. Katsuragi clears his throat.
+kanna 120 plain
+katsuragi 220 sweat
+* wait .8
+葛城> … カンナ 。 来[き]たかった=来る ん だ 。 本当[ほんとう] は 、 二年[にねん] 前[まえ] から 。 | ...{カンナ Kanna}. (I) {来たかった wanted to come}. {本当+は The truth is}, {から since} {二年 two years} {前 ago}.
+kanna happy
+* wait 1
+&= always
+% もう 一冊[いっさつ] | One More Folder
+[xn2stuffroom wide cut=fade] That evening. The popcorn machine is running, and everybody in the family has a bag of popcorn. Nobody has made dinner.
+* clock 19:30
+* noise none
++ xn2popcorn 300 128 56 back
+kanna 170 happy feet=slippers down,hold hold=xn2popbag,r
+katsuragi 60 happy feet=slippers down,hold hold=xn2popbag,r
+shizuka 240 happy feet=slippers down,hold hold=xn2popbag,r
+* sound pop
+静香> うち の 会社[かいしゃ] も 、 「 好都合[こうつごう] だ 」 って 。 来週[らいしゅう] も 、 私[わたし] よ 。 | {うち+の My} {会社 company} {って said} "(It) {だ is} {好都合 an advantage}", {も too}. (It'll be) {私 me} {来週 next week} {も#2 again}.
+葛城> … そう か 。 手加減[てかげん] は 、 しない=する よ 。 | {そう+か I see}. (I) {しない won't} {手加減 go easy} (on you).
+shizuka smug
+静香> あら 。 一個[いっこ] 、 三千円[さんぜんえん] よ 。 一円[いちえん] も 引[ひ]かない=引く 。 | {あら Oh}? (They're) {三千円 three thousand yen} {一個 each}. (I) {引かない won't take off} {一円+も even one yen}.
+shizuka offR by=walk
+* wait .8
+[xn2stuffroom mid] The moment the two of them are alone, Kanna pulls a second folder out of her hoodie. This one is blue.
+kanna 92 smug hold=xn2bluebinder,both
+katsuragi 248 puzzled
+* wait 1
+カンナ> パパ 。 こっち は 、 まだ だれ に も 見[み]せて=見せる いない=いる の 。 | {パパ Dad}. (I) {まだ+いない haven't} {見せて shown} {こっち this one} to {だれ+に+も anybody} {まだ yet}.
+[tabletop close] The blue folder. The label says: "How to Handle Mom". By Kanna.
++ xn2bluebinder 170 110 170
+* mark blue
+葛城> … 「 ママ 対策[たいさく] 」 … ！ ？ | ..."{対策 How to handle} {ママ Mom}"...?! | off
+* wait 1
+[xn2stuffroom mid] Katsuragi lowers his voice.
+kanna 92 plain hold=xn2bluebinder,both
+katsuragi 248 sweat
+葛城> … いくら だ 。 | {いくら How much} {だ is} (it)?
+カンナ> 百円[ひゃくえん] 。 | A {百円 hundred yen}.
+葛城> 一割[いちわり] 、 引[ひ]いて=引く くれない=くれる か 。 | {くれない+か Would (you)} {引いて take off} {一割 ten percent}?
+* sound clock-tick
+* wait .8
+[xn2stuffroom close] A single drop of sweat runs down Katsuragi's face.
+katsuragi C sweat
+葛城> … わ 、 わかった=わかる 。 百十円[ひゃくじゅうえん] だ 。 | ...{わ A}-{わかった all right}. (It) {だ is} {百十円 a hundred and ten yen}.
+* sound coin
+* wait 1.5
+&= before
+[xn2dealroom wide] Shizuka in a dark suit, with a red folder under her arm.
+* noise none
+shizuka 250 happy wear=suit hold=xn2binder,both
+katsuragi 84 shock
+静香> はじめまして 。 本日[ほんじつ] から 担当[たんとう] いたします=いたす 、 葛城[かつらぎ] 静香[しずか] と 申[もう]します=申す 。 | {はじめまして How do you do}? (I) {いたします am} {担当 in charge} {から from} {本日 today}. (My name) {申します is} {静香 Shizuka} {葛城 Katsuragi}.
+[xn2dealroom mid] The two of them, whispering.
+katsuragi 92 sweat
+shizuka 248 smug wear=suit
+葛城> 静香[しずか] ！ どうして 、 黙[だま]って=黙る いた=いる ん だ ！ | {静香 Shizuka}! {どうして Why} did (you) {黙って+いた keep quiet}?!
+&= next | 最初[さいしょ] の 数字[すうじ] | The First Number
+[xn2stuffroom mid] Kanna holds out a picture of a dog. It's so big that only the head has fitted on the paper.
+* noise none
+kanna 92 happy hold=xn2bigdog,both
+katsuragi 248 shock
+カンナ> 先[さき] に 、 数字[すうじ] を 言[い]う ね 。 五十[ごじゅっ]キロ 。 | (I) will {言う say} a {数字 number} {先+に first}. {五十キロ Fifty kilograms}.
+? 部長[ぶちょう] は 、 なぜ 「 好都合[こうつごう] だ 」 と 言[い]った=言う の です か 。 | 夫婦[ふうふ] なら 、 相手[あいて] の 弱[よわ]い ところ が わかる と 思[おも]った=思う から です 。 | 夫婦[ふうふ] なら 、 会議[かいぎ] が 早[はや]く=早い 終[お]わる と 思[おも]った=思う から です 。 | 枕[まくら] の 値段[ねだん] を 、 もう 知[し]って=知る いた=いる から です 。
+= weak | He thought that Katsuragi must know all her weak points. He hadn't thought about it the other way round. | Why did the manager say that it was an advantage?
+^ 「 好都合[こうつごう] 」 は 「 都合[つごう] が いい 」 と いう 意味[いみ] です 。 部長[ぶちょう] は 、 葛城[かつらぎ]さん が 静香[しずか]さん の 弱点[じゃくてん] を 知[し]って いる と 考[かんが]えました 。
+? 赤[あか]い ファイル の 地図[ちず] から 、 何[なに] が わかります=わかる か 。 | カンナ は 、 二年前[にねんまえ] から 、 パパ の お迎[むか]え を 待[ま]って=待つ いました=いる 。 | カンナ は 、 毎日[まいにち] 、 一人[ひとり] で 家[いえ] に 帰[かえ]って=帰る いました=いる 。 | 静香[しずか]さん は 、 地図[ちず] を 描[か]く の が 得意[とくい] です 。
+= map | It was the last page in a folder of tricks, and it wasn't a trick. She'd drawn it two years ago, just in case. | What does the map in the red folder tell us?
+^ 「 パパ が 迎[むか]え に 来[く]る とき 」 の 地図[ちず] は 、 二年前[にねんまえ] に 描[か]かれました 。 その 日[ひ] を 、 ずっと 楽[たの]しみ に して いた の でしょう 。
+? 葛城[かつらぎ]さん は 、 最後[さいご] の 交渉[こうしょう] で 、 どう なりました=なる か 。 | 一割[いちわり] 安[やす]く=安い する つもり が 、 一割[いちわり] 高[たか]く=高い なりました=なる 。 | 青[あお]い ファイル を 、 ただ で もらいました=もらう 。 | 百円[ひゃくえん] は 高[たか]い と 言[い]って=言う 、 あきらめました=あきらめる 。
+= blue | Kanna didn't say a word. He raised the price himself, as he always does at home. | How did the last negotiation turn out for Katsuragi?
+^ 百円[ひゃくえん] の 一割引[いちわりび]き は 九十円[きゅうじゅうえん] です 。 でも 、 カンナ の 沈黙[ちんもく] に 負[ま]けて 、 百十円[ひゃくじゅうえん] に して しまいました 。
+~ 〜どころではない: it goes far beyond that. 〜どころか: quite the opposite. 〜ものなら with a potential verb is "if only I could", and it usually means you can't. And when somebody says that something is the limit, it's fair to ask whose.
+^ 「 行[い]ける もの なら 行[い]きたい 」 は 、 「 行[い]きたい が 、 行[い]けない 」 と いう 気持[きも]ち です 。 「 やりにくい どころ で は ない 」 は 、 「 やりにくい と いう 言葉[ことば] で は 足[た]りない 」 と いう 意味[いみ] です 。

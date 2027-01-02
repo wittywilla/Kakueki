@@ -1,0 +1,200 @@
+# a-bus-cat-4 | N5 | 右[みぎ] と 左[ひだり] | Right and Left
+@ kind anime
+@ series the-cat-who-took-the-bus 4
+@ subtitles on
+@ about One bus goes to the right, and one goes to the left. At the sea, one of them waits.
+@ stamp round double #1F5A4E #A8480A | 右と左 | TWO MINUTES | heart 48 50 112; paw 82 30 38 ink=2
+@ cast ちなつ nagisa I Chinatsu
+@ cast サラ aisha Z Sara
+@ cast 松本 genzo J Matsumoto
+@ cast きく tomoe G Kiku
+@ cast そうた minato A Sota
+@ word 右回[みぎまわ]り | around to the right
+@ word 左回[ひだりまわ]り | around to the left
+@ word 分[ふん] | a minute
+@ word 早[はや]い | early
+@ word 着[つ]きます | arrives
+@ word 待[ま]ちます | waits
+@ word 会[あ]いたい | want to meet
+@ word 引[ひ]っ越[こ]し | moving house
+@ word かご | a basket
+@ word あげる | to give
+@ word うち | home
+@ word ねぎ | a leek
+@ word ちがう | wrong, different
+@ word 十一分[じゅういっぷん] | eleven minutes
+@ word 十八分[じゅうはっぷん] | eighteen minutes; the 18th minute
+@ word 運転手[うんてんしゅ]さん | a driver
+@ word 橋[はし] | a bridge
+@ word 痛[いた]くて | hurts, and so
+@ word どちら | which (of two); also a polite "where"
+@ word 松本[まつもと] | Matsumoto, a family name
+@ word サラ | Sara, a name
+@ word ちなつ | Chinatsu, a name
+@ word きく | Kiku, a name
+@ word そうた | Sota, a name
+[xn5koffice wide time=dawn] The next Thursday, very early. Chinatsu and Sara stand in front of the map in the office. Nobody is laughing today.
+* noise none
+aisha 156 plain wear=uniform
+nagisa 244 plain wear=uniform hat=driver
+サラ> おじいさん は 、 松本[まつもと] さん です 。 足[あし] が 痛[いた]くて=痛い 、 三日[みっか] 、 休[やす]みました=休む 。 | The {おじいさん old man} {です is} {松本+さん Mr. Matsumoto}. (His) {足 leg} {痛くて hurt}, (so he) {休みました rested} for {三日 three days}.
+サラ> でも 、 今日[きょう] は 、 乗[の]る ん です 。 … 猫[ねこ] の こと は 、 まだ 知[し]りません=知る 。 | {でも But} (he) {乗る+ん+です is riding} {今日 today}. ...(He) {知りません doesn't know} {の+こと+は about} the {猫 cat} {まだ yet}.
+ちなつ> 今日[きょう] は 、 木曜日[もくようび] です 。 猫[ねこ] は 、 海[うみ] で 降[お]ります=降りる 。 | {今日 Today} {です is} {木曜日 Thursday}. The {猫 cat} {降ります gets off} {で at} the {海 sea}.
+ちなつ> 海[うみ] に 、 何時[なんじ] に 着[つ]きます=着く か 。 | {何時+に What time} do (you) {着きます+か arrive} {に at} the {海 sea}?
+サラ> 左回[ひだりまわ]り は 、 十時[じゅうじ] 十八分[じゅうはっぷん] です 。 | {左回り Around to the left} {です is} {十時+十八分 10:18}.
+ちなつ> 右回[みぎまわ]り は 、 十時[じゅうじ] 二十分[にじゅっぷん] です 。 | {右回り Around to the right} {です is} {十時+二十分 10:20}.
+* mark times
+?> サラ | どちら が 、 早[はや]い です か 。 | {どちら Which one} {です+か is} {早い earlier}? | ちなつ
+- right | 左回[ひだりまわ]り の ほう が 、 二分[にふん] 早[はや]い です 。 | {左回り Around to the left} {です is} {二分 two minutes} {ほう+が+早い earlier}.
+- near | 左回[ひだりまわ]り より 、 二分[にふん] 早[はや]い です 。 | (It) {です is} {二分 two minutes} {早い earlier} {より than} {左回り around to the left}. | 左回[ひだりまわ]り より ？ … 右回[みぎまわ]り の ほう が 、 早[はや]い ん です か ？ | {より Than} {左回り around to the left}? ...{右回り Around to the right} {ん+です+か is} {ほう+が+早い earlier}?
+- near | 右回[みぎまわ]り の ほう が 、 二分[にふん] 早[はや]い です 。 | {右回り Around to the right} {です is} {二分 two minutes} {ほう+が+早い earlier}. | え ？ 十八分[じゅうはっぷん] と 二十分[にじゅっぷん] です よ 。 | {え Huh}? (It) {です is} {十八分 eighteen} {と and} {二十分 twenty minutes} (past).
+サラ> … じゃあ 、 二分[にふん] 、 待[ま]ちます=待つ 。 | ...{じゃあ Then} (I'll) {待ちます wait} {二分 two minutes}.
+* titles
+% 橋[はし] の 上[うえ] で | On the Bridge
+[xn5kbus wide cut=fade] The Number 3 to the right. The cat sits in the basket. Kiku and Sota are more nervous than she is.
+* noise motor
++ xn5kcatbasket 192 150 100
+tomoe 104 puzzled pose=sit
+minato 254 sweat
+きく> バス 、 今日[きょう] は 、 海[うみ] だ よ 。 一緒[いっしょ] に 行[い]こう=行く 。 | {バス Bus}, (it) {だ is} the {海 sea} {今日 today}. {行こう Let's go} {一緒+に together}.
+* sound cat-meow
+* wait .5
+[xn5kpass close] The bridge over the river. Two buses pass each other, and for one second, they're side by side. In one window, there's the cat. In the other one, there's Matsumoto.
+* noise motor
+* wait .6
+松本> … バス ！ ！ | ...{バス Bus}!! | off
+* mark bridge
+* sound cat-meow
+* wait .3
+* sound whoosh
+* wait .6
+[xn5kbus wide] The other bus is gone. The cat has both paws on the edge of the basket.
+* noise motor
++ xn5kcatbasket 192 150 100
+tomoe 104 shock pose=sit
+minato 254 shock
+そうた> … 今[いま] 、 見[み]ました=見る か ？ ！ | ...Did (you) {見ました+か see} (that) just {今 now}?!
+きく> 見[み]た=見る よ ！ 運転手[うんてんしゅ]さん ！ 早[はや]く=早い ！ | (I) {見た saw} (it)! {運転手さん Driver}! {早く Quickly}!
+[xn5kfront mid] Chinatsu holds the wheel with both hands. She drives exactly as fast as always.
+* noise motor
+nagisa 170 sweat wear=uniform hat=driver
++ xn5kwheel 170 196 100
+ちなつ> … 早[はや]く=早い 、 行[い]きたい=行く 。 でも 、 バス は 、 安全[あんぜん] が 一番[いちばん] 。 | ...(I) {行きたい want to go} {早く quickly}. {でも But} (for a) {バス bus}, {安全 safety} (is) {一番 number one}. | off
+* wait .6
+% 二分[にふん] | Two Minutes
+[xn5ksea wide cut=wipe] 10:19, at the sea. Sara's bus stands on the other side of the road. She has asked Matsumoto to get off, and he looks around in all directions.
+* noise waves
++ xn5kbus3l 196 158 90 back
+genzo 112 shock
+aisha 196 sweat wear=uniform
+松本> バス が 、 いた=いる ん です ！ 橋[はし] の 上[うえ] に ！ | {バス Bus} {いた+ん+です was} (there)! {上+に On} the {橋 bridge}!
+サラ> はい 。 … 松本[まつもと] さん 、 すみません でした=です 。 | {はい Yes}. ...{松本+さん Mr. Matsumoto}, (I'm) {すみません+でした sorry}.
+サラ> バス は 、 耳[みみ] が いい ん です ね 。 | {バス Bus} (has) {いい+ん+です good} {耳 ears}, doesn't she?
+* react genzo surprised
+[xn5ksea wide] 10:20. The other Number 3 comes, and stops. Sota is the first one out of the door, with the basket in his hand. Matsumoto stands at the stop.
++ xn5kbus3 244 168 92 back
+genzo 76 puzzled
+minato 236 shock from=right by=run in=.6 hold,down hold=xn5kcatbasket,l,90
+* sound bus-door
+松本> すみません ！ バス は 、 どこ です か ！ | {すみません Excuse me}! {どこ+です+か Where is} {バス Bus}?!
+?> 松本 | バス は 、 どこ です か ！ | {どこ+です+か Where is} {バス Bus}?! | そうた
+- right | ここ です ！ バス は 、 ここ です ！ ！ | (She) {です is} {ここ here}! {バス Bus} {です#2 is} {ここ#2 here}!!
+- near | ここ に あります=ある ！ バス は 、 ここ に あります=ある ！ ！ | (It) {あります is} {ここ+に here}! {バス Bus} {あります#2 is} {ここ#2 here}!! | え ？ 「 あります=ある 」 ？ … 「 います=いる 」 です ね ！ どこ です か ！ | {え Huh}? "{あります Arimasu}"? ...(It) {です is} "{います imasu}"! {どこ+です#2+か Where is} (she)?!
+- wrong | あれ です ！ 大[おお]きい バス は 、 あれ です ！ ！ | (It) {です is} {あれ that one}! The {大きい big} {バス bus} {です#2 is} {あれ#2 that one}!! | 大[おお]きい バス … ？ はい 、 乗[の]ります=乗る ！ | The {大きい big} {バス bus}...? {はい Yes}, (I'll) {乗ります get on}!
+&= before
+[xn5kmap2 close] The old man asked, "Where's Bus?" It was the name of his cat. He goes around to the left, and she goes around to the right.
+そうた> … だから 、 会[あ]えない=会う ん です 。 | ...{だから So} (they) {会えない+ん+です can't meet}. | off
+&= good | ここ です ！ | Here! | ここ is where you are. Sota had never shouted in the street before. It was the right word, and the right moment.
+^ 「 ここ 」 は 、 話[はな]す 人[ひと] の 近[ちか]く です 。
+[xn5ksea wide] Everybody at the stop looks at Sota. He holds the basket out, so that the whole street can see it.
++ xn5kbus3 262 168 92 back
+minato 170 happy up,hold hold=xn5kcatbasket,r,100
+* sound cat-meow
+そうた> … あ 。 大[おお]きい 声[こえ] 、 出[で]た=出る 。 | ...{あ Oh}. A {大きい loud} {声 voice} {出た came out}.
+* wait .6
+&= oops | ちがう バス | The Wrong Bus | あれ is far from both people. Matsumoto was very polite, and got on the bus that Sota pointed at.
+^ 「 あれ 」 は 、 二人[ふたり] から 遠[とお]い もの です 。
+[xn5kbus wide] Matsumoto stands in the big bus, and looks under the seats. Chinatsu looks at him from the front.
+genzo 120 puzzled
+nagisa 240 sweat wear=uniform hat=driver
+松本> … 大[おお]きい です ね 。 | ...(It) {です is} {大きい big}, isn't it?
+ちなつ> … 松本[まつもと] さん 。 バス は 、 外[そと] です 。 | ...{松本+さん Mr. Matsumoto}. {バス Bus} {です is} {外 outside}.
+* wait .4
+&= always
+% ベンチ の 右[みぎ] | The Right Half of the Bench
+[xn5ksea wide] The bench by the sea. The cat has jumped up on the left half, and looks at the water. Somebody comes, slowly, from behind.
+* noise waves
++ xn5kbench 170 176 130 back
++ xn5kcatback 138 146 90
+genzo 290 gentle from=right by=walk in=1.4
+* wait .8
+松本> … バス 。 | ...{バス Bus}.
+* wait 1
+[xn5ksea mid] The cat turns her head.
++ xn5kbench 170 240 190 back
++ xn5kcat 124 196 150
+* sound cat-meow
+* wait 1.2
+[xn5ksea wide] Matsumoto sits on the right half of the bench. The cat doesn't move over this time.
++ xn5kbench 170 176 130 back
+genzo 202 gentle pose=sit g=186
++ xn5kcat 144 148 90
+* mark half
+松本> 月曜日[げつようび] は 、 病院[びょういん] 。 火曜日[かようび] は 、 学校[がっこう] 。 … いつも 、 二人[ふたり] で 行[い]った=行く ね 。 | {月曜日 Monday} (was) the {病院 hospital}. {火曜日 Tuesday} (was) the {学校 school}. ...(We) {いつも always} {行った went} {二人+で together}, didn't we?
+* wait .6
+[xn5knote3 close] Chinatsu's notebook. Monday: hospital. Tuesday: school. Wednesday: market. Thursday: the sea.
+* mark places
+松本> 木曜日[もくようび] は 、 海[うみ] 。 … 全部[ぜんぶ] 、 覚[おぼ]えて=覚える いた=いる ん だ ね 。 | {木曜日 Thursday} (was) the {海 sea}. ...(You) {覚えて+いた+ん+だ remembered} {全部 all} (of them), didn't you? | off
+* wait .8
+[xn5ksea wide] The bench again. The cat puts her head on Matsumoto's sleeve.
++ xn5kbench 170 176 130 back
+genzo 196 gentle pose=sit g=186
++ xn5kcat 150 148 90
+松本> … ごめん ね 。 引[ひ]っ越[こ]し の 日[ひ] 、 一緒[いっしょ] に 行[い]きたかった=行く ん だ 。 | ...(I'm) {ごめん sorry}. {引っ越し+の+日 On moving day}, (I) {行きたかった+ん+だ wanted to go} {一緒+に together}.
+* wait .6
+* sound purr
+松本> … 待[ま]って=待つ いた=いる ん だ ね 。 ありがとう 。 | ...(You) {待って+いた+ん+だ were waiting}, weren't you? {ありがとう Thank you}.
+* wait 1.2
+[xn5ksea wide] Two people stand on each side of the bench, and don't say a word. Nobody thinks about the time.
++ xn5kbench 170 176 130 back
+genzo 196 gentle pose=sit g=186
++ xn5kcat 150 148 90
+aisha 30 cry wear=uniform face=1
+nagisa 86 gentle wear=uniform hat=driver face=1
+tomoe 262 love face=-1
+minato 314 gentle face=-1
+サラ> … ちなつ さん 。 もう 、 十一分[じゅういっぷん] です 。 | ...{ちなつ Chinatsu}. (It) {です is} {十一分 eleven minutes} {もう already}.
+* wait .4
+ちなつ> … いい ん です 。 今日[きょう] は 、 いい ん です 。 | ...(That) {ん+です is} {いい okay}. {今日 Today}, (that) {ん#2+です#2 is} {いい#2 okay}.
+* mark late
+[xn5kbus wide] The Number 3 to the right is ready to go. Matsumoto sits by the window. On the seat next to him, there's a basket, and it purrs.
+* noise none
+genzo 104 happy pose=sit
++ xn5kcatbasket 192 150 100
+tomoe 262 happy
+松本> あの 、 この かご … 。 | {あの Um}, {この this} {かご basket}...
+きく> あげる よ 。 私[わたし] は 、 ねぎ だけ だ から 。 | (I'll) {あげる give} (it to you). {から Because} {私 I} (have) {だけ only} {ねぎ leeks}.
+[xn5kfront mid] Chinatsu sits at the wheel. She hasn't started yet. She smiles.
+* noise none
+nagisa 170 happy wear=uniform hat=driver
++ xn5kwheel 170 196 100
+ちなつ> お客[きゃく]さん 。 次[つぎ] は 、 どちら です か 。 | {お客さん Passenger}. {どちら+です+か Where} (to) {次 next}?
+* wait .5
+松本> … うち です 。 二人[ふたり] で 、 ゆっくり 帰[かえ]る ん です 。 | ...(It) {です is} {うち home}. (We) {帰る+ん+です are going home} {ゆっくり slowly}, {二人+で the two of us}. | off
+* sound cat-meow
+* wait 1
+&= next | 猫[ねこ] の 切符[きっぷ] | A Ticket for a Cat
+[xn5koffice wide] Chinatsu stands very straight in the office, with the basket in both hands. Two ears look out of it.
+nagisa 190 solemn wear=uniform hat=driver hold,hold hold=xn5kcatbasket,both,100
+ちなつ> すみません 。 猫[ねこ] の 切符[きっぷ] は 、 ない ん です か 。 | {すみません Excuse me}. {ない+ん+です+か Isn't there} a {猫+の cat's} {切符 ticket}?
+? どちら の バス が 、 二分[にふん] 待[ま]ちました=待つ か 。 | サラ さん の バス が 待[ま]ちました=待つ 。 | ちなつ さん の バス が 待[ま]ちました=待つ 。 | どちら も 待[ま]ちませんでした=待つ 。
+= times | 10:18 is two minutes before 10:20, so the bus to the left had to wait. | Which bus waited for two minutes?
+^ 左回[ひだりまわ]り は 、 十時[じゅうじ] 十八分[じゅうはっぷん] に 着[つ]きました 。 サラ さん の バス です 。
+? 松本[まつもと] さん は 、 橋[はし] の 上[うえ] で 何[なに] を 見[み]ました=見る か 。 | 猫[ねこ] を 見[み]ました=見る 。 | 新[あたら]しい バス を 見[み]ました=見る 。 | 海[うみ] と 船[ふね] を 見[み]ました=見る 。
+= bridge | The two buses were side by side for one second. She was in the other window. | What did Matsumoto see on the bridge?
+^ 「 バス ！ ！ 」 は 、 猫[ねこ] の 名前[なまえ] です 。
+? ベンチ の 右[みぎ] は 、 だれ の 場所[ばしょ] でした=です か 。 | 松本[まつもと] さん の 場所[ばしょ] でした=です 。 | ちなつ さん の 場所[ばしょ] でした=です 。 | きく さん の 場所[ばしょ] でした=です 。
+= half | The cat kept it free on Thursday, and moved over when Chinatsu sat down. This time, she stayed. | Whose place was the right half of the bench?
+^ 猫[ねこ] は 、 いつも 左[ひだり] です 。 右[みぎ] は 、 松本[まつもと] さん の 場所[ばしょ] です 。
+~ 左回りのほうが早い compares two buses. 帰るんです explains where they're going. ここ is near me, and あれ is far from us both.
+^ 「 左回[ひだりまわ]り の ほう が 、 早[はや]い です 」 。 「 二人[ふたり] で 、 ゆっくり 帰[かえ]る んです 」 。

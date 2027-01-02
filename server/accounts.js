@@ -14,19 +14,22 @@ export const keyOfCode = async code => (await promisify((await import('node:cryp
 
 export function createAccounts({ sql, tx, Fail }) {
   const secret = (() => { const r = sql("SELECT value FROM secrets WHERE name='salts'").get(); if (r) return r.value; const v = randomBytes(32).toString('hex'); sql("INSERT INTO secrets VALUES('salts',?)").run(v); return v; })();
-  // Counts wrong tries by address and by account, so guessing is slow from one place or from many.
+  // Counts wrong tries by address (or by device, when it connects from away) and by account, so guessing is slow from one place or from many.
   const wrong = new Map(), MINUTE = 60000;
   const guard = keys => { const now = Date.now(); if (wrong.size > 5000) for (const [k, w] of wrong) if (now - w.t > 15 * MINUTE) wrong.delete(k); for (const [k, max, span] of keys) { const w = wrong.get(k); if (w && w.n >= max && now - w.t < span) throw new Fail(429, 'Too many tries. Wait a few minutes, then try again.'); } };
   const missed = keys => { for (const [k, , span] of keys) { const w = wrong.get(k); wrong.set(k, w && Date.now() - w.t < span ? { n: w.n + 1, t: w.t } : { n: 1, t: Date.now() }); } }, clear = keys => { for (const [k] of keys) wrong.delete(k); };
-  const limits = (req, name) => [[`ip:${req.socket.remoteAddress}`, 10, MINUTE], [`name:${name.toLowerCase()}`, 20, 15 * MINUTE]];
+  const limits = (req, name) => [[req.device ? `device:${req.device}` : `ip:${req.socket.remoteAddress}`, 10, MINUTE], [`name:${name.toLowerCase()}`, 20, 15 * MINUTE]];
   const nameOf = b => String(b.name || '').trim().slice(0, 40), find = name => sql('SELECT * FROM users WHERE name=?').get(name);
   const need = (body, ...keys) => { if (body.password !== undefined) throw new Fail(400, 'This app is out of date. Reload it, then try again.'); for (const k of keys) if (!(k === 'salt' ? SALT : KEY).test(body[k] || '')) throw new Fail(400, 'Something was missing from that. Reload the page, then try again.'); };
   return {
     need,
+    // Ids are used again after an account is deleted, so nothing may be remembered under one.
+    forget: user => { wrong.delete(`confirm:${user.id}`); wrong.delete(`name:${user.name.toLowerCase()}`); },
     // A made-up name gets a steady, believable answer, so this can't be used to find out who has an account.
     salt: body => { const name = nameOf(body), u = find(name); return { salt: u?.salt || createHmac('sha256', secret).update(name.toLowerCase()).digest('hex').slice(0, 32) }; },
     async login(body, req) { need(body, 'key'); const name = nameOf(body), l = limits(req, name); guard(l); missed(l); const u = find(name); if (!await keyMatches(body.key, u?.pass)) throw new Fail(401, "That name and password don't match."); clear(l); return u; },
-    async confirm(user, key, req) { const l = [[`confirm:${user.id}`, 8, MINUTE]]; guard(l); missed(l); if (!await keyMatches(key, user.pass)) throw new Fail(403, 'That isn\'t your password.'); clear(l); },
+    // strict: wrong guesses also count towards the limits for signing in, for the few things that can't be undone.
+    async confirm(user, key, req, strict) { const l = [[`confirm:${user.id}`, 8, MINUTE], ...(strict ? limits(req, user.name) : [])]; guard(l); missed(l); if (!await keyMatches(key, user.pass)) throw new Fail(403, 'That isn\'t your password.'); clear(l); },
     async create(name, body) { need(body, 'salt', 'key', 'recovery'); return { pass: await hashKey(body.key), salt: body.salt, recovery: codeHash(body.recovery) }; },
     // Works with someone's own recovery code or a one-time code from the owner. Either way they choose the new password on their own device.
     async recover(body, req) {

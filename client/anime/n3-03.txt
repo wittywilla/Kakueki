@@ -1,0 +1,380 @@
+# a-n3-3 | N3 | アンコール | Encore
+@ kind anime
+@ series five-minutes-to-the-last-train 3
+@ subtitles first
+@ about For three years, Mimi has sung on the platform to one listener, who is always asleep. Tonight Mimi is giving up.
+@ stamp round stars #7A4FA3 #D9791F | アンコール | 23:55 | guitar 48 54 130; zzz 73 32 56 ink=2
+@ cast くまだ kumada C Kumada
+@ cast ミミ mimi G Mimi
+@ cast 岡田 jii J Okada
+@ cast 田所 attendant P Tadokoro
+@ cast 運転士 mei T The driver
+@ cast 原田 goro R Harada
+@ word アンコール | an encore, one more song
+@ word ぐう | the sound of snoring
+@ word 三年間[さんねんかん] | for three years
+@ word あした | tomorrow
+@ word 歌[うた]い始[はじ]める | to start singing
+@ word 飲[の]みもの | a drink
+@ word 聞[き]き | listening (with ながら, while listening)
+@ word 眠[ねむ]れる | can sleep
+@ word 切符代[きっぷだい] | the price of a ticket
+@ word 逆[ぎゃく] | the opposite
+@ word もらえません | can't get; after 歌って, would you sing?
+@ word ラー | la, singing
+@ word ラーーー | la, singing
+@ word ラーーーー | la, singing
+@ word 前回[ぜんかい] | last time
+@ word 五年前[ごねんまえ] | five years ago
+@ word 二[ふた]つ目[め] | the second
+@ word ラ | la, humming
+@ word ゆうこ | Yuko, a name
+@ word 四分[よんぷん] | four minutes
+@ word 間違[まちが]い電話[でんわ] | a wrong number
+@ word 逆[ぎゃく] | the opposite, the other way around
+[station wide time=night] Mimi, a rabbit, plays a guitar on the platform, with an open guitar case beside them. An old man sits on a bench, fast asleep.
+* clock 23:55
+* noise none
++ bench 262 162 120 back
++ n3mikanbag 312 162 62
++ n3case 158 184 74
+mimi 78 happy hold=guitar,both
+jii 258 sleepy pose=sit face=-1
+* sound lullaby
++ n3notes 164 50 80 id=notes
+* wait 4.5
+* hide notes
+[station wide time=night] Kumada, the bear, is busy with the kettle at his drink stand. It whistles louder than the guitar.
++ stall 150 194 100
++ kettle 92 124 56
++ n3notes 292 46 62 id=far
+kumada 180 plain wear=apron face=-1 k=1.02
+* sound kettle
+* wait 1.8
+* hide far
+[station wide time=night] Mimi has finished the song. The old man on the bench is still fast asleep.
++ bench 262 162 120 back
++ n3mikanbag 312 162 62
++ n3case 158 184 74
+mimi 78 plain hold=guitar,both
+jii 258 sleepy pose=sit face=-1
+ミミ> ありがとう ございました 。 | {ありがとう+ございました Thank you very much}.
+* wait 1.2
+岡田> … ぐう … 。 | ...{ぐう Zzz}...
+* wait .8
+* camera in to=mimi zoom=2 in=0
+mimi sad
+ミミ> 今夜[こんや] も 、 お客[きゃく]さん は 一人[ひとり] 。 | {一人 One} {お客さん listener} {今夜 tonight}, {も too}. | think
+* wait .6
+ミミ> しかも 、 寝[ね]て=寝る いる 。 | {しかも And on top of that}, (they) {寝て+いる are asleep}. | think
+* sound rimshot
+* wait .8
+* titles
+% あと 四分[よんぷん] | Four Minutes Left
+[station mid time=night] Tadokoro, the station worker, comes up to Mimi.
+* clock 23:56
+* noise evening
+mimi 92 shock
+attendant 250 plain wear=uniform from=right by=walk in=1.4
+田所> 駅[えき] で 歌[うた]う の は 、 禁止[きんし] です よ 。 | {歌う Singing} in the {駅 station} {です is} {禁止 prohibited}.
+mimi sweat
+* react mimi bow
+ミミ> すみません 。 聞[き]こえました=聞こえる か 。 | {すみません Sorry}. {聞こえました Did} (you) {聞こえました hear} (me)?
+* wait .8
+[station mid time=night] Tadokoro looks straight ahead, with both hands over both ears.
+mimi 92 puzzled
+attendant 250 plain ear,ear wear=uniform
+* mark ears
+田所> いいえ 。 今[いま] 、 耳[みみ] が 痛[いた]い ん です 。 何[なに] も 聞[き]こえません=聞こえる 。 | {いいえ No}. (My) {耳 ears} {痛い hurt} {今 right now}. (I) {聞こえません can't hear} {何+も anything}.
+ミミ> … 三年間[さんねんかん] 、 ずっと です か 。 | ...{ずっと The whole time}, for {三年間 three years}?
+* wait 1
+田所> … ずっと です 。 | ...{ずっと The whole time}.
+mimi happy
+* wait .8
+[station wide time=night] Mimi stands at the drink stand. Kumada, the bear, is heating something up in the kettle.
+* clock 23:56
++ stall 190 194 100
++ kettle 132 124 56
++ papercuphot 162 131 60
+kumada 220 plain wear=apron k=1.02
+mimi 46 plain
+ミミ> くまだ さん 。 歌[うた]う の は 、 今夜[こんや] が 最後[さいご] です 。 | {くまだ Kumada}. {今夜 Tonight} {です is} the {最後 last time} (I) {歌う will sing}.
+kumada shock
+* wait 1
+kumada sad
+?> くまだ | どうして やめる ん だ い ？ | {どうして Why} {やめる are} (you) {やめる quitting}? | ミミ
+- right | だれ も 聞[き]いて=聞く くれない=くれる から 、 やめる こと に しました=する 。 | {だれ+も Nobody} {聞いて+くれない listens}, {から so} (I) {こと+しました have decided} to {やめる quit}.
+- near | だれ も 聞[き]いて=聞く くれない=くれる から 、 やめる こと に なりました=なる 。 | {だれ+も Nobody} {聞いて+くれない listens}, {から so} (it) {こと+なりました has been decided} that (I) {やめる will quit}. | … だれ が 決[き]めた=決める ん だ い ？ | ...{だれ Who} {決めた decided} (that)?
+ミミ> あした 、 この ギター も 売[う]る つもり です 。 | {あした Tomorrow}, (I) {です am} {つもり planning} to {売る sell} {この this} {ギター guitar}, {も too}.
+kumada plain
+くまだ> … 一人[ひとり] は 、 いる けど ね 。 | ...{いる There is} {一人 one}, {けど though}.
+[station wide time=night] Mimi looks over at the bench. The old man's head is nodding lower and lower.
++ bench 262 162 120 back
++ n3mikanbag 312 162 62
+jii 258 sleepy pose=sit face=-1
+mimi 92 angry down,point
+ミミ> あの 人[ひと] は 、 いつも 寝[ね]て=寝る いる ん です 。 わたし が 歌[うた]い始[はじ]める=歌い始める と 、 すぐ に ！ | {あの That} {人 person} {いる is} {いつも always} {寝て asleep}. {すぐ+に Right away}, {と when} {わたし I} {歌い始める start singing}!
+岡田> … ぐう 。 | ...{ぐう Zzz}.
+mimi cry down,down
+ミミ> 三年間[さんねんかん] 、 最後[さいご] まで 聞[き]いて=聞く くれた=くれる こと が 、 一度[いちど] も ない 。 | In {三年間 three years}, (he) has {一度+も+ない never once} {聞いて+くれた listened} {まで to} the {最後 end}.
+[station wide time=night] Kumada holds out a steaming paper cup to Mimi.
++ stall 190 194 100
++ kettle 132 124 56
+kumada 196 happy hold,down wear=apron k=1.02 hold=papercuphot,l face=-1
+mimi 46 sad
+くまだ> はい 、 はちみつ レモン 。 | {はい Here}, {はちみつ honey} {レモン lemon}.
+ミミ> あの 、 水[みず] で いい です 。 もう 歌[うた]わない=歌う から … 。 | {あの Um}, {水 water} {です is} {いい fine}. (I) {歌わない won't sing} {もう anymore}, {から so}...
+くまだ> まだ 歌[うた]う 顔[かお] を して=する いる よ 。 | (You) {まだ still} {顔+して+いる look like} (you) will {歌う sing}.
+* wait 1
+[paving close time=night] The guitar case, open. In the corner there's one small mandarin orange.
++ n3casemikan 176 120 200
+* wait 1.2
+ミミ> … あ 。 また 、 みかん 。 | ...{あ Oh}. A {みかん mandarin}, {また again}. | off
+[station mid time=night] Mimi holds up the mandarin orange and looks at Kumada.
++ stand 262 236 110
+kumada 250 plain wear=apron
+mimi 95 puzzled down,hold hold=n3mikan,r,90
+ミミ> 毎晩[まいばん] 、 一[ひと]つ 入[はい]って=入る いる ん です 。 くまだ さん でしょう ？ | {一つ One} {入って+いる is in here} {毎晩 every night}. (It) is {くまだ you}, {でしょう right}?
+くまだ> わたし じゃない よ 。 わたし なら 、 飲[の]みもの を 入[い]れる 。 | (It) {じゃない isn't} {わたし me}. {わたし#2 Me}, (I) {入れる would put in} a {飲みもの drink}.
+[station mid time=night] Tadokoro turns around with both hands still over both ears.
+attendant 220 sweat ear,ear wear=uniform
+mimi 92 puzzled down,hold hold=n3mikan,r,90
+田所> わたし でも ありません=ある よ 。 | (It) {ありません isn't} {わたし me}, {でも either}.
+mimi plain
+* wait .8
+ミミ> … 聞[き]こえて=聞こえる いる じゃない です か 。 | ...(You) {聞こえて+いる can hear}, {じゃない right}?
+attendant shock
+* sound record-scratch
+* wait 1
+?? 田所[たどころ] さん は 、 どうして 耳[みみ] を 押[お]さえて=押さえる います=いる か 。 | ミミ の 歌[うた] を 止[と]めたくない=止める から です 。 | 耳[みみ] が 本当[ほんとう] に 痛[いた]い から です 。 | ミミ の 歌[うた] が 嫌[きら]い だ から です 。
+= ears | Singing isn't allowed, so Tadokoro pretends not to hear it, and has done for three years. | Why does Tadokoro have both hands over both ears?
+^ 駅[えき] で 歌[うた]う の は 禁止[きんし] です 。 でも 、 田所[たどころ] さん は 止[と]めたく ない の で 、 三年間[さんねんかん] 、 聞[き]こえない ふり を して います 。
+% あと 三分[さんぷん] | Three Minutes Left
+[station wide time=night] The bench. Next to the sleeping old man is a red net bag, full of mandarin oranges.
+* clock 23:57
++ bench 210 162 120 back
++ n3mikanbag 268 162 76
+jii 196 sleepy pose=sit face=-1
+mimi 64 plain down,hold hold=n3mikan,r,84
+* wait 1
+mimi shock
+* camera in to=286 zoom=1.6 in=1
+* wait 1
+* camera home in=.6
+* mark mikan
+ミミ> … まさか 。 | ...{まさか No way}.
+mimi 104 plain by=walk in=1
+ミミ> あの 、 すみません 。 | {あの Um}, {すみません excuse me}.
+jii tired
+* react jii surprised
+岡田> … ん 。 ああ 、 もう 終[お]わりました=終わる か 。 よく 寝[ね]た=寝る 。 | ...{ん Mm}. {ああ Oh}, is (it) {もう already} {終わりました over}? (I) {寝た slept} {よく well}.
+[station mid time=night] Mimi holds the mandarin orange tight.
+mimi 92 cry down,front hold=n3mikan,r,90
+jii 240 plain
+ミミ> わたし の 歌[うた] は 、 そんな に つまらない です か 。 | {です Is} {わたし my} {歌 singing} {そんな+に that} {つまらない boring}?
+jii shock
+岡田> えっ 。 まさか ！ その 逆[ぎゃく] です よ 。 | {えっ What}? {まさか No way}! (It) {です is} the {その+逆 opposite}!
+* wait .8
+jii sad
+岡田> わたし は ね 、 家[いえ] で は 、 眠[ねむ]れない=眠る ん です 。 | {わたし I} {眠れない can't sleep} at {家 home}, {ね you see}.
+[nightroom wide time=night cut=fade] A dark, quiet room. Okada sits up on a futon. The other futon, next to it, is neatly made and empty.
+* clock none
+* noise none
++ n3futons 170 186 100
+jii 104 tired pose=floor wear=yukata g=172 face=1
+* sound clock-tick
+* wait 1.4
+岡田> 妻[つま] が 亡[な]くなって=亡くなる から 、 静[しず]か すぎる=過ぎる ん です よ 。 | {から Since} (my) {妻 wife} {亡くなって passed away}, (it) has been {すぎる too} {静か quiet}.
+* wait .6
+岡田> 四十年[よんじゅうねん] 、 妻[つま] の 歌[うた] を 聞[き]き ながら 寝[ね]て=寝る いました=いる から ね 。 | For {四十年 forty years}, (I) {寝て+いました fell asleep} {聞き+ながら listening} to (my) {妻 wife's} {歌 singing}, {から+ね you see}.
+[station mid time=night cut=fade] Back on the platform. Okada smiles at Mimi.
+* clock 23:58
+* noise evening
+mimi 92 shock down,front hold=n3mikan,r,90
+jii 240 happy
+岡田> 三年前[さんねんまえ] 、 ここ で あなた の 歌[うた] を 聞[き]いて=聞く … やっと 、 また 眠[ねむ]れる よう に なりました=なる 。 | {三年前 Three years ago}, (I) {聞いて heard} {あなた your} {歌 singing} {ここ here}... and {やっと at last} (I) {眠れる+よう+なりました could sleep} {また again}.
+* mark sleep
+岡田> だから 、 毎晩[まいばん] 、 電車[でんしゃ] で 来[く]る ん です よ 。 ここ へ 、 寝[ね]に=寝る 。 | {だから So} {毎晩 every night}, (I) {来る come} by {電車 train}. {ここ+へ Here}, to {寝に sleep}.
+* wait .6
+mimi cry
+ミミ> … 駅[えき] に 、 寝[ね]に=寝る ？ | ...To the {駅 station}, to {寝に sleep}?
+jii laugh
+岡田> みかん は 、 歌[うた] の 切符代[きっぷだい] です 。 | The {みかん mandarins} {です are} (my) {切符代 ticket money} for the {歌 songs}.
+* wait .8
+mimi laugh
+* react mimi laugh
+* wait .8
+[station wide time=night] Okada stands up from the bench. He looks a little embarrassed.
++ bench 262 162 120 back
++ n3mikanbag 312 162 62
+mimi 92 plain
+jii 212 sweat cheek,down face=-1
+岡田> でも 、 一[ひと]つ だけ … 。 あの 歌[うた] の 終[お]わり を 、 まだ 聞[き]いた=聞く こと が ない ん です 。 | {でも But} {だけ just} {一つ one thing}... (I) {まだ+ない still haven't} {聞いた heard} the {終わり end} of {あの that} {歌 song}.
+* sound train-brake
+mimi shock
+* wait .6
+?> 岡田 | もう 一度[いちど] 、 最後[さいご] まで 歌[うた]って=歌う もらえません=もらう か 。 | {もらえません Could} (you) {歌って sing} (it) {もう+一度 once more}, {まで to} the {最後 end}? | ミミ
+- right | はい 。 最後[さいご] まで 、 起[お]きて=起きる いて=いる ください ね 。 | {はい Yes}. {起きて+いて+ください Please stay awake} {まで until} the {最後 end}.
+- near | はい 。 最後[さいご] まで 、 起[お]きて=起きる いて=いる あげます=あげる ね 。 | {はい Yes}. (I) {起きて+いて will stay awake} {まで until} the {最後 end} {あげます for you}. | 起[お]きて=起きる いる の は 、 わたし の ほう です よ 。 | {の The one} who {起きて+いる stays awake} {です is} {わたし me}.
+- wrong | すみません 。 もう 歌[うた] は やめました=やめる 。 | {すみません Sorry}. (I) have {もう already} {やめました given up} {歌 singing}. | そう です か … 。 じゃあ 、 わたし が 歌[うた]いましょう=歌う 。 | {そう+か I see}... {じゃあ Then} {わたし I} {歌いましょう will sing}.
+&= before
+[station wide time=night weather=rain] Rain. A man in a suit stands on the platform with a red umbrella over him.
+* noise rain
+boss 170 happy umb,down hold=umbrella,l,92
+box> 前回[ぜんかい] 。 五年前[ごねんまえ] 、 子供[こども] の 赤[あか]い 傘[かさ] を あげて=あげる 、 雨[あめ] の 中[なか] へ 出[で]て=出る いった=行く 人[ひと] が いた=いる 。 | {前回 Last time}. {五年前 Five years ago}, {いた there was} {人 someone} who {あげて gave away} (his) {子供 child's} {赤い red} {傘 umbrella} and {出て+いった walked out} into the {雨 rain}.
+[cab mid time=night] The driver sits in the cab of the last train.
+* noise train
+mei 170 sad wear=uniform hat=rail
++ console 170 204 100
+box> 終電[しゅうでん] の 運転士[うんてんし] は 、 その 傘[かさ] を 知[し]って=知る いた=いる 。 | The {終電 last train's} {運転士 driver} {知って+いた knew} {その that} {傘 umbrella}.
+* wait .6
+&= good | アンコール | Encore | 起きていてください asks the other person to stay awake. 起きていてあげます would be Mimi doing it for them. Mimi asked, and Okada did.
+^ 「 起[お]きて いて ください 」 は 、 相手[あいて] に 頼[たの]む 言[い]い方[かた] です 。 「 起[お]きて いて あげます 」 だ と 、 ミミ が 起[お]きて いる こと に なります 。
+[station wide time=night] Okada slaps both cheeks to wake himself up. Kumada hurries over with a paper cup of coffee.
+* clock 23:58
+mimi 74 happy
+jii 176 angry cheek,cheek face=-1
+kumada 290 happy hold,down wear=apron hold=papercuphot,l face=-1
+* sound thump
+岡田> よし 。 今夜[こんや] は 、 絶対[ぜったい] に 寝[ね]ません=寝る よ 。 | {よし All right}. {今夜 Tonight}, (I) {絶対+に absolutely} {寝ません won't sleep}.
+くまだ> じゃあ 、 今夜[こんや] は コーヒー だ ね 。 | {じゃあ Then} {今夜 tonight}, (it) {だ is} {コーヒー coffee}.
+jii happy
+岡田> いつも は 、 牛乳[ぎゅうにゅう] しか くれない=くれる のに 。 | {のに But} {いつも usually} (you) {しか+くれない only give} (me) {牛乳 milk}!
+mimi laugh
+* wait .8
+&= oops for=2 | 岡田[おかだ] さん が 歌[うた]う | Okada Sings | やめました, "I've given it up", was very clear. So clear that somebody else had to sing. Nobody could listen to that for long.
+^ 「 歌[うた] は やめました 」 と 、 はっきり 断[ことわ]った の で 、 岡田[おかだ] さん が 歌[うた]う こと に なりました 。 長[なが]く 聞[き]いて いられる 人[ひと] は 、 だれ も いません でした 。
+[station wide time=night] Okada throws his arms wide and sings at the top of his voice. Mimi's ears go flat, and Kumada covers both ears.
+* clock 23:58
+mimi 74 shock ears=down
+jii 176 proud out,out face=-1
+kumada 300 dizzy ear,ear wear=apron under=1 k=1.02
++ stall 316 194 100 back
+岡田> ラー 、 ラー 、 ラーーー ！ | {ラー La}, {ラー#2 la}, {ラーーー LAAA}! | shout
+* camera shake
+mimi sweat
+ミミ> あの 、 そこ は 、 もっと 低[ひく]い です … 。 | {あの Um}, {そこ that part} {です is} {もっと+低い lower}...
+岡田> ラーーーー ？ | {ラーーーー LAAAA}? | shout
+* camera shake
+mimi angry ears=up
+ミミ> もう ！ わたし が 歌[うた]います=歌う ！ | {もう Oh, come on}! {わたし I} {歌います will sing} (it)!
+jii laugh down,down
+岡田> お願[ねが]い します=する 。 | {お願い+します Please do}.
+&= always
+[station wide time=night] The last train stands with its doors open. Mimi plays the guitar beside it. Okada sits up on the bench, eyes wide open.
+* clock 23:59
+* noise none
++ lasttrainopen 170 158 100 back
++ bench 276 166 110 back
+mimi 92 happy hold=guitar,both
+jii 272 shock pose=sit face=-1
+* sound lullaby
++ n3notes 176 46 80 id=notes
+* wait 4.5
+* hide notes
+[station wide time=night] There's no kettle whistling now, and for the first time Kumada really hears the song. He stops pouring, and the tea runs over the top of the paper cup.
+* clock 23:59
++ stall 150 194 100
++ papercuphot 104 131 64
++ n3spill 104 139 80
+kumada 176 plain hold,down wear=apron k=1.02 hold=kettle,l,60
+* wait .6
+* camera in to=kumada zoom=2.1 in=1
+kumada shock
+* wait .8
+* mark song
+くまだ> … この 歌[うた] 。 | ...{この This} {歌 song}.
+% 十秒[じゅうびょう] | Ten Seconds
+[station mid time=night] Tadokoro looks at a watch, then at Mimi, then at the watch again.
+* clock 0:00
+attendant 220 sweat down,hold hold=stopwatch,r wear=uniform
+mimi 70 happy hold=guitar,both
+田所> 時間[じかん] です 。 … でも 、 歌[うた] が まだ 終[お]わって=終わる いません=いる 。 | (It) {です is} {時間 time}. ...{でも But} the {歌 song} {終わって+いません isn't finished} {まだ yet}.
+* sound clock-tick
+* wait 1
+* sound clock-tick
+* wait 1
+[station wide time=night] The train waits with its doors open. Mimi plays the last notes.
+* clock 0:00
+* noise none
++ lasttrainopen 170 158 100 back
+mimi 120 happy hold=guitar,both
+jii 232 cry face=-1
++ n3notes 174 38 50 id=notes
+* sound lullaby-new
+* wait 3
+* hide notes
+* wait 1
+岡田> … こんな 終[お]わり だった=です ん です ね 。 | ...The {終わり ending} {だった was} {こんな like this}, {ね huh}.
+* sound applause
+* wait 1
+mimi cry
+* react mimi bow
+ミミ> ありがとう ございました 。 | {ありがとう+ございました Thank you very much}.
+[station mid time=night] Okada wipes his eyes. Tadokoro claps, and then quickly covers both ears again.
+* clock 0:00
+jii 92 happy face=1
+attendant 250 sweat ear,ear wear=uniform face=-1
+岡田> あした も 、 寝[ね]に=寝る 来[き]て=来る いい です か 。 | {いい May} (I) {来て come} to {寝に sleep} {あした tomorrow}, {も too}?
+ミミ> はい 。 終[お]わり の 前[まえ] に 、 起[お]こします=起こす ね 。 | {はい Yes}. (I) {起こします will wake} (you) {起こします up} {前 before} the {終わり end}. | off
+田所> 早[はや]く 乗[の]って=乗る ください ！ 何[なに] も 聞[き]こえません=聞こえる けど ！ | {乗って+ください Please get on} {早く quickly}! {けど Though} (I) {聞こえません can't hear} {何+も anything}!
+[station wide time=night] Mimi and Okada stand inside the train. Kumada comes running up to the open doors.
+* clock 0:00
++ lasttrainopen 170 158 100 back
+mimi 143 happy g=162 k=.84 face=1 hold=guitar,both,80
+jii 196 happy g=162 k=.84 face=-1 down,down hold=n3mikanbag,r,60
+kumada 284 sweat wear=apron from=right by=run in=1
+* sound running
+くまだ> ミミ さん ！ その 歌[うた] 、 だれ に 習[なら]った=習う ん だ い ？ | {ミミ Mimi}! {だれ Who} {習った did} (you) {習った learn} {その that} {歌 song} from?
+mimi puzzled
+ミミ> 五年前[ごねんまえ] 、 ここ で 、 男[おとこ] の 人[ひと] が 歌[うた]って=歌う いました=いる 。 途中[とちゅう] で 止[と]まった=止まる から 、 続[つづ]き は わたし が 作[つく]りました=作る 。 | {五年前 Five years ago}, a {男+人 man} {歌って+いました was singing} (it) {ここ here}. (He) {止まった stopped} {途中 halfway}, {から so} {わたし I} {作りました made up} {続き the rest}.
+kumada shock
+* sound doors
+* wait .8
+* sound leave
+* wait 1
+[station wide time=night] The train has gone. Kumada stands alone at the edge of the platform.
+* clock none
+* noise evening
+kumada 220 sad wear=apron face=1
+attendant 90 puzzled wear=uniform face=1
+田所> その 人[ひと] は … 二[ふた]つ目[め] の コップ の ？ | {その That} {人 person}... (the one) with the {二つ目 second} {コップ cup}?
+* wait .8
+kumada 220 sad face=-1
+くまだ> コーヒー を 待[ま]ち=待つ ながら 、 よく 歌[うた]って=歌う いた=いる よ 。 | {ながら While} {待ち waiting} for (his) {コーヒー coffee}, (he) {よく often} {歌って+いた sang}.
+くまだ> いつも 、 途中[とちゅう] まで 。 「 続[つづ]き は 、 うち の 子[こ] が 知[し]って=知る いる 」 と 言[い]って=言う ね 。 | {いつも Always} {途中+まで partway}. "{うち My} {子 kid} {知って+いる knows} {続き the rest}," (he) {言って said}.
+* mark rest
+* wait 1.4
+[cab mid time=night] The driver's cab, running through the dark. The driver is humming under their breath.
+* noise train
+mei 170 sad wear=uniform hat=rail
++ console 170 204 100
+* wait 1
+運転士> … ラ 、 ラ 、 ラ … 。 違[ちが]う 。 | ...{ラ La}, {ラ#2 la}, {ラ#3 la}... {違う Wrong}. | whisper
+* wait .6
+運転士> あの 歌[うた] は 、 そんな 終[お]わり じゃない よ 。 | The {終わり ending} of {あの that} {歌 song} {じゃない isn't} {そんな like that}.
+* camera in to=mei zoom=1.6 in=2
+mei cry
+* sound lullaby-end
+* wait 3
+運転士> … どうして 、 知[し]って=知る いる の ？ お父[とう]さん の 歌[うた] な のに 。 | ...{どうして How} {知って+いる do} (they) {知って+いる know}, {のに when} (it) is {お父さん Dad's} {歌 song}?
+* wait 2
+&= next | 間違[まちが]い電話[でんわ] | Wrong Number
+[station wide time=night] Harada, a man in a polo shirt, sits on the bench with a phone to his ear.
+* clock 23:55
+* noise evening
++ bench 190 162 140 back
+goro 190 sweat cheek,down hold=phone,l,38 pose=sit
+* wait .6
+原田> … いいえ 。 わたし は 、 ゆうこ さん で は ありません=ある 。 | ...No. I am not Yuko.
+? 岡田[おかだ] さん は 、 どうして 毎晩[まいばん] 駅[えき] で 寝[ね]て=寝る いました=いる か 。 | 歌[うた] を 聞[き]く と 、 眠[ねむ]れる=眠る から です 。 | 歌[うた] が つまらない から です 。 | 仕事[しごと] で 疲[つか]れて=疲れる いる から です 。
+= sleep | Home is too quiet to sleep. Listening to Mimi, he could sleep again: 眠れるようになりました. | Why did Okada sleep at the station every night?
+^ 奥[おく]さん が 亡[な]くなって から 、 家[いえ] で は 眠[ねむ]れません でした 。 ミミ の 歌[うた] を 聞[き]いて 、 また 眠[ねむ]れる よう に なりました 。
+? みかん を 入[い]れて=入れる いた=いる の は 、 だれ です か 。 | 岡田[おかだ] さん です 。 | 田所[たどころ] さん です 。 | くまだ です 。
+= mikan | There's a whole bag of them next to him on the bench. He calls them his ticket money. | Who was leaving the mandarins?
+^ 岡田[おかだ] さん の となり に 、 みかん が たくさん 入[はい]った 袋[ふくろ] が ありました 。 歌[うた] の 切符代[きっぷだい] だ と 言[い]って います 。
+? 歌[うた] の 続[つづ]き を 知[し]って=知る いる の は 、 だれ です か 。 | コーヒー の 人[ひと] の 子供[こども] です 。 | くまだ です 。 | 岡田[おかだ] さん です 。
+= rest | The man said his own child knew the rest, and the driver says the song ends differently. Nobody has put the two together yet. | Who knows how the song really ends?
+^ 男[おとこ] の 人[ひと] は 「 続[つづ]き は 、 うち の 子[こ] が 知[し]って いる 」 と 言[い]いました 。 運転士[うんてんし] も 、 本当[ほんとう] の 終[お]わり を 知[し]って いる よう です 。
+~ 〜ことにしました is your own decision, and 〜ことになりました is how things turned out. 〜ようになりました is a change: you couldn't, and now you can.
+^ 「 〜 こと に する 」 は 自分[じぶん] で 決[き]めた とき 、 「 〜 こと に なる 」 は ほか の 人[ひと] や 事情[じじょう] で 決[き]まった とき に 使[つか]います 。 「 〜 よう に なる 」 は 変化[へんか] を 表[あらわ]します 。

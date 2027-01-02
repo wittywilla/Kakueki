@@ -1,5 +1,6 @@
 // Reads the manga, from two panels to sixteen: ink drawings, speech bubbles, and Japanese that can be tapped.
-import { h, fill, go, S, $app, api, card, record, known, jp, speak, hush, sayBtn, sheet, toast, dayId, shuffle, helpAt, muted, speaker, speedBtn, silent } from './core.js';
+import { here } from './where.js';
+import { easyEnough, send, unsaved, h, fill, go, S, $app, api, card, record, known, jp, speak, hush, sayBtn, sheet, toast, dayId, shuffle, helpAt, muted, speaker, speedBtn, silent } from './core.js';
 import { plain, parseTokens } from './text.js';
 import { MANGA, SFX } from './manga-data.js';
 import { MANGA_WORDS } from './manga-words.js';
@@ -7,19 +8,21 @@ import { ROLE } from './cast.js';
 import { spoken as extra } from './talks.js';
 import { draw, heads, settle } from './manga-art.js';
 import { mike } from './mascot.js';
+import { everyone } from './react.js';
 import { sfx } from './sound.js';
-const NAMES = { ハル: 'Haru', ミケ: 'Mike', メイ: 'Mei', 店員: 'the clerk', 部長: 'the boss', 編集者: 'the editor', 電話: 'the voice on the phone', おばあさん: 'the old lady', 子供: 'the child', 駅長: 'the stationmaster', アナウンス: 'the announcement', 先生: 'the teacher', 店主: 'the owner', 担当者: 'the official', 作業員: 'the worker', 冷蔵庫: 'the fridge', 男: 'the man', 金貸し: 'the moneylender', ケン: 'Ken', 旅行者: 'the traveller', おじいさん: 'the old man', 医者: 'the doctor', 美容師: 'the hairdresser', 司書: 'the librarian', 運転手: 'the driver', お巡りさん: 'the police officer', 係の人: 'the staff member', 係員: 'the attendant', ロボット: 'the robot', レジ: 'the till', 悪魔: 'the devil', 声: 'the voice', 石像: 'the statue' };
+const NAMES = { リナ: 'Rina', ソウタ: 'Sota', ナオ: 'Nao', ダイ: 'Dai', アキ: 'Aki', ソウ: 'So', おばあちゃん: 'Aki\'s grandma', ハル: 'Haru', ペン田: 'Section Chief Penda', ポンコツ3号: 'Ponkotsu No. 3', マイマイ: 'Maimai', ミミ: 'Mimi', くまだ: 'Kumada', ミケ: 'Mike', メイ: 'Mei', 店員: 'the clerk', 配達員: 'the delivery driver', 天気予報: 'the weather forecast', 部長: 'the boss', 編集者: 'the editor', 編集長: 'the chief editor', 獣医: 'the vet', 新人: 'the new hire', 電話: 'the voice on the phone', おばあさん: 'the old lady', 子供: 'the child', 駅長: 'the stationmaster', アナウンス: 'the announcement', 先生: 'the teacher', 店主: 'the owner', 担当者: 'the official', 作業員: 'the worker', 冷蔵庫: 'the fridge', 男: 'the man', 金貸し: 'the moneylender', ケン: 'Ken', 旅行者: 'the traveler', おじいさん: 'the old man', 医者: 'the doctor', 美容師: 'the hairdresser', 司書: 'the librarian', 運転手: 'the driver', お巡りさん: 'the police officer', 係の人: 'the staff member', 係員: 'the attendant', ロボット: 'the robot', レジ: 'the self-checkout', 悪魔: 'the devil', 声: 'the voice', 石像: 'the statue' };
 const isRead = m => !!S.data.scenes?.[m.id];
 // The strips by length, so there's something for a two-minute wait and something for a long ride.
 const SIZES = [['Any length', () => true], ['Quick, 2 or 3 panels', m => m.panels.length < 4], ['Four or five panels', m => m.panels.length === 4 || m.panels.length === 5], ['Stories, 6 or more', m => m.panels.length > 5], ['You choose the ending', m => m.pick]];
 const words4 = m => (m.pick ? '' : m.panels.length === 2 ? 'Two panels' : m.panels.length === 4 ? 'Four panels' : `${m.panels.length} panels, about ${Math.max(1, Math.round(m.panels.length / 4))} min`);
+const all = () => MANGA.filter(m => easyEnough(m.level, S.content.most));
 export function mangaTiles() {
-  const shelf = h('div'), show = fits => fill(shelf, ['N5', 'N4', 'N3', 'N2', 'N1'].map(l => tiles(l, MANGA.filter(m => m.level === l && fits(m))))), bs = SIZES.map(([t, f], i) => h('button.btn.quiet', { 'aria-pressed': String(!i), onclick: e => { bs.forEach(b => b.setAttribute('aria-pressed', String(b === e.currentTarget))); show(f); } }, t));
+  const shelf = h('div'), show = fits => fill(shelf, ['N5', 'N4', 'N3', 'N2', 'N1'].map(l => tiles(l, all().filter(m => m.level === l && fits(m))))), bs = SIZES.map(([t, f], i) => h('button.btn.quiet', { 'aria-pressed': String(!i), onclick: e => { bs.forEach(b => b.setAttribute('aria-pressed', String(b === e.currentTarget))); show(f); } }, t));
   show(SIZES[0][1]); return [h('div.msizes', { role: 'group', 'aria-label': 'Length' }, bs), shelf];
 }
 const tiles = (l, all) => all.length > 0 && h('section', h('h2', l), h('div.mtiles', all.map(m => { const art = h('span.mthumb'); art.innerHTML = draw(m.panels.at(-1), true); return h('a.mtile', { href: '#/manga/' + m.id }, art, h('strong', { lang: 'ja' }, plain(m.title)), h('span', m.en), h('small', m.pick ? `${Object.keys(S.data.scenes?.[m.id] || {}).length} of ${m.pick.options.length} endings` : (isRead(m) ? 'Read · ' : '') + words4(m))); })));
 export function readManga(id) {
-  const m = MANGA.find(x => x.id === id), app = $app(); if (!m) return void go('#/library/manga');
+  const m = all().find(x => x.id === id), app = $app(); if (!m) return void go('#/library/manga'); here({ title: m.en, level: m.level });
   const like = MANGA.filter(x => x.level === m.level && !x.long === !m.long), mode = helpAt(like.indexOf(m), like.length), queue = [];
   const words = new Map(); let en = false, up = !['N5', 'N4'].includes(m.level); try { const v = localStorage.getItem('kk-tate'); if (v) up = v === '1'; } catch {}
   document.body.classList.add('playing'); const quit = () => { run = 0; hush(); document.body.classList.remove('playing'); removeEventListener('hashchange', quit); }; setTimeout(() => location.hash === '#/manga/' + id && addEventListener('hashchange', quit));
@@ -57,7 +60,7 @@ export function readManga(id) {
   function question(n) {
     const [q, options, right] = asks[n]; let again = false, over = false; const last = n === asks.length - 1; fill(after);
     const bs = shuffle(options.map((t, i) => [t, i])).map(([t, i]) => { const x = h('button.opt', { onclick: () => {
-      if (over) return; if (i !== right && !again && bs.length > 2) { again = true; x.disabled = true; x.classList.add('near'); x.append(h('span.mark', { 'aria-hidden': 'true' }, '△')); fill(after, h('p.nearnote', { role: 'status' }, h('strong', h('span', { lang: 'ja' }, 'おしい！'), ' Not quite right.'), ' Have another go.')); return; }
+      if (over) return; if (i !== right && !again && bs.length > 2) { again = true; x.disabled = true; x.classList.add('near'); x.append(h('span.mark', { 'aria-hidden': 'true' }, '△')); fill(after, h('p.nearnote', { role: 'status' }, h('strong', h('span', { lang: 'ja' }, 'おしい！'), ' Not quite right.'), ' Try again.')); return; }
       over = true; const ok = i === right; if (ok) sfx('good'); else wrong++; bs.forEach(y => { y.el.disabled = true; if (y.i === right) y.el.classList.add('ok'); }); if (!ok) x.classList.add('no');
       if (last) return done(!wrong); const next = h('button.btn.main.wide', { onclick: () => { question(n + 1); quiz.scrollIntoView({ block: 'start' }); quiz.querySelector('h2').focus({ preventScroll: true }); } }, 'Next question');
       fill(after, h('p.nearnote', { role: 'status' }, h('strong', { lang: 'ja', class: ok ? 'good' : 'bad' }, ok ? 'ばっちり！' : 'どんまい！'), ok ? ' That\'s right.' : ' The answer is the one marked in green.'), next); next.focus({ preventScroll: true });
@@ -66,15 +69,15 @@ export function readManga(id) {
   }
   async function done(ok, end = 'read', note = m.note) {
     const fresh = [...words.values()].filter(v => !known(v.id) && !card(v.id)).slice(0, 10);
-    fill(after, h('div.react', { role: 'status' }, mike(ok ? 'cheer' : 'oops', 72), h('div', h('strong', { class: ok ? 'good' : 'bad' }, m.pick ? 'そうなったか！' : ok ? 'ばっちり！' : 'Not this time'), h('p', note))), h('div.stack', m.pick && h('button.btn.main.wide', { onclick: () => { undo(); } }, 'Go back and choose again'), fresh.length > 0 && h('button.btn.wide', { onclick: e => { record(fresh.map(v => ({ item: v.id, skill: 'recognise', rating: 1, source: 'story' }))); e.currentTarget.replaceWith(h('p.muted', `${fresh.length} words added to your reviews.`)); } }, `Add ${fresh.length} new word${fresh.length === 1 ? '' : 's'} to my reviews`), h('a.btn.wide' + (m.pick ? '' : '.main'), { href: '#/library/manga' }, 'More manga')));
-    try { const r = await api('scenes', { id: m.id, ending: end, day: dayId() }); S.data.scenes = r.scenes; S.data.wallet = r.wallet; } catch { toast('You finished, but we couldn\'t reach the server to save it.'); }
+    fill(after, h('div.react', { role: 'status' }, mike(ok ? 'cheer' : 'oops', 72), h('div', h('strong', { class: ok ? 'good' : 'bad' }, m.pick ? 'そうなったか！' : ok ? 'ばっちり！' : 'Not this time'), h('p', note))), h('div.stack', m.pick && h('button.btn.main.wide', { onclick: () => { undo(); } }, 'Go back and choose again'), fresh.length > 0 && h('button.btn.wide', { onclick: e => { record(fresh.map(v => ({ item: v.id, skill: 'recognise', rating: 1, source: 'story' }))); e.currentTarget.replaceWith(h('p.muted', `${fresh.length} words added to your reviews.`)); } }, `Add ${fresh.length} new word${fresh.length === 1 ? '' : 's'} to my reviews`), h('a.btn.wide' + (m.pick ? '' : '.main'), { href: '#/library/manga' }, 'More manga'))); everyone(after, ok || m.pick ? 'right' : 'almost');
+    try { const r = await send('scenes', { id: m.id, ending: end, day: dayId() }); S.data.scenes = r.scenes; S.data.wallet = r.wallet; } catch (e) { unsaved(e); }
   }
   // A branching manga stops before its last panel, and what you say decides what is drawn there.
   let undo;
   function branch() {
     const box = h('section.panel.mpick'), tail = h('div'), start = queue.length;
     undo = () => { stop(); queue.length = start; fill(tail); fill(after); ask(); box.scrollIntoView({ block: 'center' }); };
-    const ask = () => fill(box, h('h2', m.pick.q), h('div.opts', m.pick.options.map(o => { const b = h('button.opt', { onclick: () => {
+    const ask = () => fill(box, h('h2', /[\u3040-\u30FF]/.test(m.pick.q) ? jp(m.pick.q) : m.pick.q), h('div.opts', m.pick.options.map(o => { const b = h('button.opt', { onclick: () => {
       stop(); box.querySelectorAll('.opt').forEach(x => (x.disabled = true)); b.classList.add('ok'); fill(tail, o.panels.map((x, i) => panel(x, m.panels.length + i))); place();
       requestAnimationFrame(() => tail.scrollIntoView({ block: 'start', behavior: 'smooth' })); done(true, o.end, o.note); if (!muted()) speak(plain(o.jp), { el: b, mode }).then(ok => ok && b.isConnected && !run && queue.length > start && play(start));
     } }, h('span', jp(o.jp), h('span.mtr', { hidden: !en }, o.en))); return b; })));

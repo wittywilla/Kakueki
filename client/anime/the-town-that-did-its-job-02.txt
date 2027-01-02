@@ -1,0 +1,294 @@
+# a-n2-town-2 | N2 | その他[た] 、 必要[ひつよう] な 業務[ぎょうむ] | Other Duties as Required
+@ kind anime
+@ series the-town-that-did-its-job 2
+@ subtitles off
+@ about In April, somebody crossed one line out of every contract in town. It was Kuze, and Kuze meant it kindly. Now the mayor wants the line back by tomorrow. But first, somebody asks Kuze what it meant.
+@ stamp square thick #3B4A6B #9A5B0C | 契約どおりの町 | AND OTHER DUTIES | pencil 48 46 110 turn=-20; paper 76 70 48 ink=2
+@ person kuze hair=fluffy,chestnut skin=2 looks=either glasses=round top=shirt,sky legs=pants,beige shoes=brown
+@ person mayor hair=slick,gray skin=3 looks=masculine age=older body=round beard=moustache top=suit,navy,white legs=pants,navy shoes=black
+@ person hamano hair=pixie,white skin=3 looks=feminine age=older top=blouse,pink legs=pants,gray shoes=white
+@ person ogawa hair=bald,gray skin=4 looks=masculine age=older top=jacket,olive,white legs=pants,brown shoes=charcoal
+@ cast 久世 kuze A Kuze
+@ cast 町長 mayor C The mayor
+@ cast 星野 amara D Hoshino
+@ cast 浜野 hamano G Hamano
+@ cast 立川 nur W Tachikawa
+@ word 久世[くぜ]さん | Kuze (with さん)
+@ word 町長[ちょうちょう] | the mayor of a town
+@ word 業務[ぎょうむ] | work, duties
+@ word 契約[けいやく] | a contract
+@ word 契約書[けいやくしょ] | a contract (the paper)
+@ word その他[た] | other
+@ word 全員分[ぜんいんぶん] | enough for everybody, everybody's
+@ word なくなります | will come to an end
+@ word なくなる | to stop being, to come to an end
+@ word はあ | oh, I see (not convinced)
+@ word 書[か]き足[た]して | adding in writing
+@ word いきません | (わけにはいきません) it won't do
+@ word 九年[きゅうねん] | nine years
+@ word 六十三[ろくじゅうさん] | sixty-three
+@ word 六十三人分[ろくじゅうさんにんぶん] | for sixty-three people
+@ word 全校[ぜんこう] | a whole school
+@ word 児童[じどう] | schoolchildren
+@ word おもしろかった | was good, was interesting
+@ word 四十二[よんじゅうに] | forty-two
+@ word 四十三[よんじゅうさん] | forty-three
+@ word 四十三番目[よんじゅうさんばんめ] | the forty-third
+@ word うれしくない | not happy
+@ word きみ | you (from a boss)
+@ word 久世[くぜ]くん | Kuze (with くん)
+@ word 行[おこな]います | will hold, will carry out
+@ word お答[こた]え | (お答えください) please answer
+@ word 回答[かいとう] | an answer (to a survey)
+@ word 星野[ほしの]さん | Hoshino (with さん)
+@ word 浜野[はまの]さん | Hamano (with さん)
+@ word おけば | (ておけば) if one does it in advance
+@ word 水[みず]たまり | a puddle
+@ word 電話番[でんわばん] | answering the phone as a job
+@ word 草[くさ]取[と]り | weeding
+@ word わからん | don’t understand (the same as わからない)
+@ word 靴[くつ]ひも | shoelaces
+@ word おきます | (ておきます) will do it in advance
+@ word 聞[き]こえん | can’t be heard as (the same as 聞こえない)
+@ word 第七条[だいななじょう] | Article 7
+@ word みろ | (てみろ) try and
+@ word とって | (〜にとって) for, as far as somebody is concerned
+@ word 思[おも]います | think
+@ word 運転[うんてん] | driving
+@ word しかねます | (お答えしかねます) can't do, politely
+@ word なさる | do (honoring the person)
+@ word 業務[ぎょうむ] | a duty, work
+@ word どちら | which of the two
+[office wide] Tuesday morning at the town hall. Kuze stands in front of the mayor's desk with a contract in both hands, and has turned the color of paper.
++ desk 236 168 104
+mayor 236 puzzled
+kuze 90 shock hold=xn2contractred,both
+* clock 9:00
+* noise none
+久世> この 一行[いちぎょう] を 消[け]した=消す の は … 私[わたし] だ 。 | (The one) who {消した crossed out} {この this} {一行 line}... {だ was} {私 me}.
+[tabletop close] The old contract. Under "one" and "two" there was once a third line: "Three: other duties as required." Somebody has crossed it out, twice, in red.
++ xn2contractred 170 102 150
+* mark red
+町長> 「 その他[た] 、 必要[ひつよう] な 業務[ぎょうむ] 」 … ？ いつ の 話[はなし] だ 。 | "{その他 Other} {業務 duties} {必要+な as required}"...? {いつ When} {だ was} (this)? | off
+久世> … 四月[しがつ] です 。 全員分[ぜんいんぶん] 、 消[け]しました=消す 。 | ...(It) {です was} {四月 April}. (I) {消しました crossed (it) out} {全員分 for everybody}. | off
+* sound heartbeat
+* titles
+% 四月[しがつ] の こと | In April
+[office mid cut=fade] April. Kuze is holding up a pen, and looks as happy as somebody icing a cake.
+* clock 16:00
+* noise office
+kuze 92 happy down,hold hold=pen,r
+mayor 248 puzzled
+久世> これ で 、 契約[けいやく] に ない こと まで 、 させられる=する こと は なくなります=なくなる 。 | {これ+で With this}, (people being) {させられる made to do} {まで even} {こと things} {ない not in} (their) {契約 contracts} will {なくなります come to an end}.
+* mark kind
+mayor happy
+町長> よく わからん=わかる が 、 いい こと だ な 。 | (I) {わからん don't understand} (it) {よく well}, {が but} (it) is a {いい good} {こと thing}.
+* sound stamp-thud
+* wait .8
+[xn2townwalk wide] Kuze told everybody in person. Hoshino, Hamano and a dog listened politely.
+amara 176 puzzled wear=station hat=rail
+hamano 262 puzzled wear=hivis hat=cap
+kuze 60 happy
++ xn2towndog 316 176 46
+* noise birds
+久世> これ から は 、 もう 、 余計[よけい] な こと を しなくて=する いい ん です よ ！ | {これ+から+は From now on}, (you) {しなくて+いい don't have to do} {余計+な extra} {こと things} {もう any more}!
+* mark extra
+* wait 1
+星野> … 余計[よけい] な 、 こと 。 | ...{余計+な Extra} {こと things}.
+浜野> … はあ 。 そう です か 。 | ...{はあ Oh}. (Is) {そう that} (so)?
+amara sad
+hamano sad
+* wait 1.2
+?? 星野[ほしの]さん と 浜野[はまの]さん は 、 なぜ 悲[かな]しそう=悲しい な 顔[かお] を した=する の です か 。 | 大切[たいせつ] に して=する いた=いる こと を 、 「 余計[よけい] 」 と 言[い]われた=言う から です 。 | 給料[きゅうりょう] が 、 四月[しがつ] から 下[さ]がる と 聞[き]いた=聞く から です 。 | 契約[けいやく] の 内容[ないよう] が 、 難[むずか]しかった=難しい から です 。
+= extra | Waiting for a late passenger, and saying the whole of "good morning". Kuze meant to set them free of it, and called it "extra". | Why did Hoshino and Hamano look sad?
+^ 「 余計[よけい] な こと 」 は 、 「 必要[ひつよう] が ない だけ で なく 、 しない ほう が いい こと 」 と いう 、 強[つよ]い 言葉[ことば] です 。 二人[ふたり] が 好[す]きで して いた こと を 、 久世[くぜ]さん は そう 呼[よ]んで しまいました 。
+% 「 その他[た] 」 の 中身[なかみ] | What Was in "Other"
+[office mid cut=fade] Now. The mayor is angry, and Kuze is sweating.
+mayor 92 angry
+kuze 248 sweat
+* clock 9:10
+* noise none
+町長> だったら 、 戻[もど]せば=戻す いい 。 一行[いちぎょう] 書[か]き足[た]して=書き足す 、 明日[あした] まで に 、 全員[ぜんいん] の サイン を もらって=もらう こい=来る ！ | {だったら In that case}, {戻せば+いい just put (it) back}. {書き足して Add} the {一行 one line}, and {もらって+こい go and get} {全員+の everybody's} {サイン signature} {まで+に by} {明日 tomorrow}!
+久世> … もらえる=もらう もの なら 。 | ...{もの+なら If} (I) {もらえる can get} (them).
+* wait .8
+[office mid] Kuze doesn't move. It's the first time that the mayor has seen Kuze not move.
+mayor 92 angry
+kuze 248 plain
+町長> あの 一行[いちぎょう] さえ あれば=ある 、 みんな 、 気持[きも]ち よく やって=やる くれる ん だ ！ | {さえ+あれば As long as there's} {あの that} {一行 line}, {みんな everybody} {やって+くれる would do (things)} {気持ち+よく gladly}!
+久世> あの 一行[いちぎょう] さえ あれば=ある 、 何[なん]でも させられる=する ん です よ 。 日曜日[にちようび] の 草[くさ]取[と]り も 、 夜中[よなか] の 電話番[でんわばん] も 。 | {さえ+あれば As long as there's} {あの that} {一行 line}, (people) {させられる can be made to do} {何でも anything}. {草取り Weeding} {日曜日+の on Sundays}. {電話番 Answering the phone} {夜中+の in the middle of the night}.
+mayor puzzled
+町長> だれ が 、 そんな ひどい こと を 。 | {だれ Who} (would do) {そんな such} a {ひどい terrible} {こと thing}?
+* wait .8
+久世> … 町長[ちょうちょう] です 。 | ...(It) {です is} {町長 you}, (sir).
+mayor shock
+* sound rimshot
+* mark mayordid
+* wait 1
+[xn2townwalk mid cut=wipe] Outside the town hall. Hoshino reads the contract from top to bottom, and then from bottom to top.
+kuze 92 sweat
+amara 248 plain wear=station hat=rail hold=xn2contractbus,both
+* clock 12:10
+* noise birds
+星野> 「 その他[た] 」 と いう の は 、 具体的[ぐたいてき] に は 、 何[なん] です か 。 | {具体的+に+は Specifically}, {何 what} {です is} {その他 "other"}?
+久世> … その他[た] は 、 その他[た] です 。 | ..."{その他 Other}" {です is} "{その他#2 other}".
+星野> 中身[なかみ] も 見[み]ないで=見る サイン する わけ に は 、 いきません=いく 。 | (I) {わけ+に+は+いきません can't very well} {サイン+する sign} {見ないで without seeing} {中身+も what's in it}.
+* mark contents
+* wait .6
+?> 星野 | 「 必要[ひつよう] な 」 と いう の は 、 だれ に とって 、 必要[ひつよう] な ん でしょう 。 | {だれ+に+とって For whom} is (it) "{必要+な required}", {ん+でしょう I wonder}? | 久世
+- right | それ を 、 教[おし]えて=教える いただき=いただく に 来[き]ました=来る 。 | (I) {来ました came} to {教えて+いただき+に have you tell me} {それ that}.
+- near | 町長[ちょうちょう] に とって 、 だ と 思[おも]います=思う 。 | (I) {思います think} (it) {だ is} {に+とって for} the {町長 mayor}. | … では 、 バス は 、 町長[ちょうちょう] が 運転[うんてん] なさる ん です か 。 | ...{では Then} (will) the {町長 mayor} {運転+なさる drive} the {バス bus}?
+- wrong | 細[こま]かい こと は 、 いい じゃ ない です か 。 | {いい+じゃ+ない+です+か Who cares about} the {細かい small} {こと details}? | その 細[こま]かい こと を 、 九年[きゅうねん] 、 して=する きました=くる 。 | (I) have {して+きました been doing} {その those} {細かい small} {こと things} for {九年 nine years}.
+* wait .8
+[xn2townwalk mid] Hoshino takes a deep breath. There are four minutes left.
+kuze 92 plain down,hold hold=xn2clip1,r
+amara 248 plain wear=station hat=rail
+星野> … 三人[さんにん] を 、 待[ま]つ こと 。 終点[しゅうてん] で 、 寝[ね]て=寝る いる 人[ひと] を 起[お]こす こと 。 | ...{待つ+こと Waiting for} {三人 three people}. {起こす+こと Waking up} the {人 people} {寝て+いる sleeping} {で at} the {終点 last stop}.
+星野> 雨[あめ] の 日[ひ] は 、 水[みず]たまり の ない 所[ところ] で 、 止[と]まる こと 。 | {雨+の+日 On rainy days}, {止まる+こと stopping} {で at} a {所 place} {ない without} {水たまり puddles}.
+* mark puddle
+kuze sad
+* sound write
+* wait 1
+[xn2townwalk wide cut=wipe] By the crossing. Hamano is smiling, and has a lot to say. Kuze is writing it all down on a clipboard.
+hamano 110 happy
+kuze 240 sweat down,hold hold=xn2clip4,r
+* clock 15:10
+浜野> 「 よう 」 と 、 「 ございます 」 。 それ から 、 靴[くつ]ひも を 結[むす]ぶ こと 。 名前[なまえ] を 、 六十三人分[ろくじゅうさんにんぶん] 、 覚[おぼ]える こと 。 | "{よう -ning}" {と and} "{ございます to you}". {それ+から And then}, {結ぶ+こと tying} {靴ひも shoelaces}. {覚える+こと Remembering} {六十三人分 sixty-three} {名前 names}.
+久世> 六十三[ろくじゅうさん] … 。 全校[ぜんこう] 児童[じどう] です か 。 | {六十三 Sixty-three}... {です Is} (that) the {全校+児童 whole school}?
+浜野> あと 、 犬[いぬ] が 一匹[いっぴき] 。 | {あと And} {一匹 one} {犬 dog}.
+久世> どうして 、 名前[なまえ] まで … 。 | {どうして Why} (the) {名前 names}, {まで even}...?
+浜野> 「 危[あぶ]ない ！ 」 より 、 名前[なまえ] の ほう が 、 子供[こども] は 早[はや]く 止[と]まる の よ 。 | {子供 Children} {止まる stop} {早く faster} for (their) {名前 name} {より than} (for) "{危ない Watch out}!"
+* mark names
+久世> … それ は 、 安全[あんぜん] の ため 、 です よ ね 。 | ...{それ That} {です is} {ため for} {安全+の safety}, {よ+ね right}?
+浜野> さあ 。 楽[たの]しい から よ 。 | {さあ Who knows}? {から Because} (it's) {楽しい fun}.
+* wait .8
+[library mid cut=wipe] The library. Tachikawa answers without looking up. But she has put her pen down.
+kuze 92 plain down,hold hold=xn2clip7,r
+nur 248 plain
+* clock 16:30
+* noise reading
+立川> 傘[かさ] を 貸[か]す こと 。 … 「 おもしろかった=おもしろい です よ 」 と 、 言[い]う こと 。 | {貸す+こと Lending out} {傘 umbrellas}. ...{言う+こと Saying}, "(It) {です was} {おもしろかった good}."
+久世> それ も 、 仕事[しごと] で は 、 なかった=ない ん です ね 。 | {それ That} {で+は+なかった wasn't} (your) {仕事 job}, {も either}, {ね was it}?
+立川> 仕事[しごと] だ と 思[おも]った=思う こと は 、 一度[いちど] も ありません=ある 。 … だから 、 続[つづ]いた=続く ん です 。 | (I) {一度+も+ありません have never once} {思った thought of} (it) {と as} {仕事 work}. ...{だから That's why} (it) {続いた lasted}.
+* mark lasted
+* wait 1
+kuze sad
+久世> … 私[わたし] は 、 これ を 、 「 余計[よけい] 」 だ と 言[い]った=言う ん です 。 四月[しがつ] に 。 | ...{私 I} {言った said} {これ this} {だ was} "{余計 extra}". {に In} {四月 April}.
+* wait 1
+nur sad
+立川> … その 紙[かみ] 、 貸[か]して=貸す ください=くださる 。 コピー 、 して=する おきます=おく 。 | ...(Please) {貸して+ください lend me} {その that} {紙 sheet of paper}. (I) will {コピー+して+おきます make a copy}.
+久世> … それ は 、 業務[ぎょうむ] です か 。 | ...{です Is} {それ that} {業務 a duty}?
+立川> いいえ 。 | {いいえ No}.
+* mark copy
+久世> … では 、 何[なん] です か 。 | ...{では Then} {何 what} {です is} (it)?
+立川> … お答[こた]え しかねます=しかねる 。 | ...(I'm) {お答え+しかねます not able to answer}.
+* sound machine-button
+* wait 1.5
+% 書[か]いた=書く とたん に | The Moment You Write It Down
+[office wide cut=wipe] The mayor reads Kuze's list with his mouth open. It has forty-two lines.
++ desk 236 168 104
+mayor 236 shock hold=xn2otherlist,both
+kuze 90 tired
+* clock 16:50
+* noise none
+町長> 四十二[よんじゅうに] ！ ？ | {四十二 Forty-two}?!
+[tabletop close] The list. "What was in 'other'." The last line is number forty-two: "Saying hello to the dog."
++ xn2otherlist 170 104 150
+* mark list
+町長> なら 、 全部[ぜんぶ] 、 契約[けいやく] に 書[か]け=書く ば いい 。 「 一[いち] 、 『 おはよう ございます 』 と 言[い]う こと 」 。 | {なら Then} {書け+ば+いい just write} {全部 all} (of it) {に in} the {契約 contract}. "{一 One}: {言う+こと say} '{おはよう+ございます good morning}'." | off
+[office mid] Kuze straightens up, looks at the mayor, and bows by exactly fifteen degrees.
+mayor 92 puzzled
+kuze 248 plain
+久世> おはよう ございます 。 … 業務[ぎょうむ] です 。 | {おはよう+ございます Good morning}. ...(This) {です is} {業務 a duty}.
+* wait 1.5
+mayor sad
+町長> … うれしくない=うれしい 。 | ...(I'm) {うれしくない not pleased}.
+町長> 「 業務[ぎょうむ] です 」 を 、 つけない=つける で 、 言[い]って=言う みろ=みる 。 | {言って+みろ Try saying} (it) {つけない+で without} "(This) {です is} {業務 a duty}".
+久世> おはよう ございます 。 | {おはよう+ございます Good morning}.
+* wait .8
+町長> … もう 、 業務[ぎょうむ] に しか 聞[き]こえん=聞こえる 。 | ...{もう Now} (it) {しか+聞こえん only sounds} (like) {業務 a duty}.
+久世> お礼[れい] も 、 同[おな]じ です 。 「 ありがとう ございます 。 第七条[だいななじょう] に よる もの です 」 。 | {お礼 Thank-yous} {です are} the {同じ same}, {も too}. "{ありがとう+ございます Thank you}. (This) {です is} {よる according to} {第七条 Article 7}."
+町長> やめて=やめる くれ=くれる 。 | (Please) {やめて+くれ stop}.
+* wait .6
+久世> 書[か]いた=書く とたん に 、 別[べつ] の もの に なる ん です 。 | {とたん+に The moment} (you) {書いた write (it) down}, (it) {なる turns into} {別+の something} {もの else}.
+* mark moment
+* wait 1
+?> 町長 | 消[け]して=消す も だめ 、 書[か]いて=書く も だめ 。 … じゃあ 、 どう しろ=する と 言[い]う ん だ 。 | {消して+も If (you) cross (it) out}, (it's) {だめ no good}. {書いて+も If (you) write (it) down}, (it's) {だめ#2 no good}. ...{じゃあ Then} {どう+しろ what do you want me to do}? | 久世
+- right | 一人[ひとり] ずつ 、 本人[ほんにん] に 聞[き]く より ほか ありません=ある 。 | (There's) {より+ほか+ありません nothing for it but} to {聞く ask} {一人+ずつ one} {本人 person} (at a time).
+- near | 一人[ひとり] ずつ 、 本人[ほんにん] に 聞[き]く まで も ありません=ある 。 | (There's) {まで+も+ありません no need even} to {聞く ask} {一人+ずつ one} {本人 person} (at a time). | 聞[き]かなくて=聞く いい の か 。 それ は 、 楽[らく] だ な 。 | (I) {聞かなくて+いい don't have to ask}? {それ That}'s {楽 easy}.
+- wrong | 四十二[よんじゅうに] 、 全部[ぜんぶ] 、 町長[ちょうちょう] が なさって=なさる ください 。 | {町長 You}, (please) {なさって+ください do} {全部 all} {四十二 forty-two}. | … 「 よう 」 なら 、 言[い]える=言う 。 | ...(I) {言える can say} "{よう -ning}", {なら at least}.
+&= good | 一人目[ひとりめ] | The First One | 聞くよりほかない: there's nothing for it but to ask. So the mayor asks the person who happens to be standing there.
+^ 「 聞[き]く より ほか ありません 」 は 、 「 聞[き]く 以外[いがい] に 、 方法[ほうほう] が ない 」 と いう 意味[いみ] です 。 「 聞[き]く まで も ありません 」 は 、 「 聞[き]く 必要[ひつよう] が ない 」 と いう 、 反対[はんたい] の 意味[いみ] に なります 。
+[office mid] The mayor thinks it over. Then he puts his hands on his knees, and bends down until he's looking Kuze in the eye.
+mayor 92 plain
+kuze 248 plain
+町長> … で は 、 きみ から 。 久世[くぜ]くん 、 きみ は 、 何[なに] が したい=する ？ | ...{で+は Well then}, {きみ+から starting with you}. {久世くん Kuze}, {何 what} do {きみ you} {したい want to do}?
+kuze shock
+* wait 1.5
+久世> … 聞[き]かれた=聞く こと が 、 ありません=ある でした=です 。 | ...(I) {ありません+でした have never} {聞かれた been asked}.
+* wait 1
+&= oops | 回答[かいとう] は 、 義務[ぎむ] です | Answering Is Compulsory | 聞くまでもありません told the mayor that there was no need to ask. So he's having it done for him, over the loudspeakers.
+^ 「 〜 まで も ない 」 は 、 「 する 必要[ひつよう] が ない 」 と いう 意味[いみ] です 。 「 する より ほか ない 」 と まちがえる と 、 話[はなし] が 反対[はんたい] に なって しまいます 。
+[xn2townwalk wide] The loudspeakers again. Hoshino and Hamano are standing by the crossing with their arms at their sides.
+amara 110 plain wear=station hat=rail
+hamano 236 plain wear=hivis hat=cap
+* noise none
+町長> アンケート を 行[おこな]います=行う 。 自由[じゆう] に 、 お答[こた]え ください 。 なお 、 回答[かいとう] は 、 義務[ぎむ] です 。 | (We) will {行います hold} a {アンケート survey}. {お答え+ください Please answer} {自由+に freely}. {なお Please note} that {回答 answering} {です is} {義務 compulsory}. | off
+* wait 1
+浜野> … 義務[ぎむ] です か 、 業務[ぎょうむ] です か 。 | ...{です Is} (it) {義務 compulsory}, or {です#2 is} (it) {業務 a duty}?
+星野> … どちら も 、 自由[じゆう] で は ありません=ある ね 。 | ...{どちら+も Neither} {で+は+ありません is} {自由 free}, {ね right}?
+* wait 1
+&= always
+% 四十三番目[よんじゅうさんばんめ] | Number Forty-Three
+[xn2square wide cut=fade] After work, in front of the station. Kuze sits on a bench with the list. The dog has come to see what's the matter.
++ bench 150 170 110 back
+kuze 150 tired pose=sit hold=xn2otherlist,r
++ xn2towndog 252 182 60
+* clock 18:10
+* noise crickets
+久世> … 私[わたし] は 、 何[なに] を して=する いる ん だろう 。 もう 、 六時[ろくじ] 過[す]ぎ=過ぎる な のに 。 | ...{何 What} could {私 I} {して+いる be doing}? {のに When} (it) is {もう already} {過ぎ past} {六時 six}.
+* wait .8
+久世> 契約[けいやく] に … ない よ な 。 これ 。 | {これ This}... {ない isn't} {に in} (my) {契約 contract}, {な is it}?
+* mark after
+* sound paper
+[xn2square wide] The list is on the ground, the other way up. The dog looks pleased with itself. Kuze crouches down.
+kuze 96 shock pose=crouch
++ xn2listground 168 178 90
++ xn2towndog 236 176 60
+* wait 1
+[tabletop close] The back of the list. There's one more line, in green ink, in handwriting that isn't Kuze's. "Forty-three: not blaming yourself."
++ xn2otherback 170 104 150
+* mark back
+久世> 「 四十三[よんじゅうさん] 。 自分[じぶん] を 、 責[せ]めない=責める こと 」 … 。 | "{四十三 Forty-three}: {責めない+こと not blaming} {自分 yourself}"... | off
+* wait 1.5
+[xn2square close] Kuze's glasses have misted over.
+kuze C sad
+久世> … だれ 、 です か 。 これ 。 | ...{だれ Who} {です is} {これ this} (from)?
+* wait 2
+&= before
+[xn2townwalk mid] Monday morning. Hamano, by the crossing.
+* noise none
+hamano 92 plain wear=hivis hat=cap
+kuze 248 puzzled
+浜野> 八時[はちじ] 十五分[じゅうごふん] に なりました=なる ので 、 失礼[しつれい] します=する 。 | (It) {なりました is now} {八時+十五分 8:15}, {ので so} {失礼+します excuse me}.
+[library mid] Lunchtime, at the library.
+kuze 92 puzzled
+nur 248 plain
+立川> だれ も 、 怒[おこ]って=怒る いる わけ で は ありません 。 | {わけ+で+は+ありません It isn't that} {だれ+も anybody} {怒って+いる is angry}.
+&= next | 同[おな]じ 三人[さんにん] | The Same Three People
+[xn2townwalk mid] The bus. Hoshino has her eyes on the clock. Then she has them on the road. Then on the clock again.
+* noise none
++ xn2buswall 246 160 100
+kuze 92 puzzled
+amara 250 sad wear=station hat=rail
+星野> … 八時[はちじ] 二十分[にじゅっぷん] 。 発車[はっしゃ] します=する 。 … して=する 、 いい ん です よ ね 。 | ...{八時 Eight} {二十分 twenty}. (We're) {発車+します leaving}. ...(It) {です is} {いい all right} to {して do that}, {ね isn't it}?
+? 久世[くぜ]さん は 、 なぜ 「 その他[た] 、 必要[ひつよう] な 業務[ぎょうむ] 」 を 消[け]しました=消す か 。 | 契約[けいやく] に ない 仕事[しごと] を 、 させられる=する 人[ひと] が いない=いる よう に する ため です 。 | 町[まち] の お金[かね] を 、 少[すこ]し で も 節約[せつやく] する ため です 。 | 町長[ちょうちょう] に 、 消[け]す よう に 命令[めいれい] された=する から です 。
+= kind | Kuze meant well. A line like that can be used to make people do anything. | Why did Kuze cross out "other duties as required"?
+^ 「 その他[た] 、 必要[ひつよう] な 業務[ぎょうむ] 」 と 書[か]いて ある と 、 どんな 仕事[しごと] でも 頼[たの]まれて しまいます 。 久世[くぜ]さん は 、 みんな を 守[まも]りたかった の です 。
+? 「 書[か]いた=書く とたん に 、 別[べつ] の もの に なる 」 と いう の は 、 どういう こと です か 。 | 親切[しんせつ] は 、 義務[ぎむ] に する と 、 親切[しんせつ] で は なくなる と いう こと です 。 | 契約書[けいやくしょ] の 字[じ] は 、 すぐ に 変[か]わって=変わる しまう と いう こと です 。 | 仕事[しごと] は 、 書[か]いて=書く おけば=おく 忘[わす]れない=忘れる と いう こと です 。
+= moment | A good morning that somebody has to say is only a duty. Even the mayor could hear the difference. | What does "it turns into something else the moment you write it down" mean?
+^ 久世[くぜ]さん が 「 業務[ぎょうむ] です 」 と 言[い]って あいさつ する と 、 町長[ちょうちょう] は 、 うれしくない と 言[い]いました 。 同[おな]じ 言葉[ことば] でも 、 気持[きも]ち が 違[ちが]う から です 。
+? 紙[かみ] の 裏[うら] の 一行[いちぎょう] から 、 何[なに] が わかります=わかる か 。 | 久世[くぜ]さん の 気持[きも]ち に 、 気[き]づいて=気づく いる 人[ひと] が います=いる 。 | 町長[ちょうちょう] が 、 久世[くぜ]さん に 怒[おこ]って=怒る います=いる 。 | 仕事[しごと] が 、 あと 四十三[よんじゅうさん] 残[のこ]って=残る います=いる 。
+= back | Somebody saw Kuze's face while they were writing that list, and wrote a line of their own. It isn't in anybody's contract. | What does the line on the back of the paper tell us?
+^ だれ か が 、 久世[くぜ]さん に 知[し]られない よう に 、 やさしい 言葉[ことば] を 書[か]きました 。 久世[くぜ]さん が 自分[じぶん] を 責[せ]めて いる こと を 、 わかって いた の です 。
+~ 〜たとたんに is "the very moment that", and what follows is a surprise. 〜よりほかない is "there's nothing for it but to". 〜までもない is "there's no need even to". The last two look alike and point in opposite directions.
+^ 「 言[い]う まで も ない 」 は 、 「 みんな 知[し]って いる ので 、 言[い]う 必要[ひつよう] が ない 」 と いう 意味[いみ] で 、 よく 使[つか]います 。

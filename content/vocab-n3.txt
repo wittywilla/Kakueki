@@ -1,7 +1,7 @@
 # Relationships|にんげんかんけい|ningen kankei
 関係|かんけい|vs|relationship, connection
 相手|あいて|n|partner, the other person
-仲間|なかま|n|companion, mate
+仲間|なかま|n|companion, buddy (in a group)
 性格|せいかく|n|personality
 態度|たいど|n|attitude
 印象|いんしょう|n|impression
@@ -9,7 +9,7 @@
 頼る|たよる|v5|to rely on
 誘う|さそう|v5|to invite
 断る|ことわる|v5|to refuse
-謝る|あやまる|v5|to apologise
+謝る|あやまる|v5|to apologize
 許す|ゆるす|v5|to forgive, permit
 助ける|たすける|v1|to rescue, help
 認める|みとめる|v1|to acknowledge
@@ -42,7 +42,7 @@
 想像|そうぞう|vs|imagination
 期待|きたい|vs|expectation
 希望|きぼう|vs|hope, wish
-判断|はんだん|vs|judgement
+判断|はんだん|vs|judgment
 比較|ひかく|vs|comparison
 影響|えいきょう|vs|influence
 変化|へんか|vs|change
@@ -60,7 +60,7 @@
 情報|じょうほう|n|information
 常識|じょうしき|n|common sense
 # Subtle feelings|こころ|kokoro
-悔しい|くやしい|adj-i|frustrating, gutting
+悔しい|くやしい|adj-i|frustrating, bitter (after losing)
 懐かしい|なつかしい|adj-i|nostalgic
 羨ましい|うらやましい|adj-i|envious
 恐ろしい|おそろしい|adj-i|terrifying
@@ -75,7 +75,7 @@
 満足|まんぞく|vs|satisfaction
 慌てる|あわてる|v1|to panic, get in a fluster
 落ち着く|おちつく|v5|to calm down
-飽きる|あきる|v1|to get fed up of, lose interest
+飽きる|あきる|v1|to get sick of, lose interest
 # Shades of meaning|ニュアンス|nyuansu
 徐々に|じょじょに|adv|gradually
 突然|とつぜん|adv|out of the blue

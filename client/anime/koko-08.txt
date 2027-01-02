@@ -1,0 +1,305 @@
+# a-koko-8 | N5 | ここ 、 ここ | Here, Here
+@ kind anime
+@ series koko 8
+@ subtitles on
+@ about It's three o'clock all day, and there are seven cups of tea on the table. Then the clock comes off the wall. There's one light left, and nobody is ready for how ordinary it is.
+@ stamp sun double #B2662E #33658A | ここ、ここ | HERE | tea 48 54 120; robot 76 32 50 ink=2
+@ person tetsu hair=short,white skin=3 looks=masculine age=older top=overalls,navy,white shoes=brown glasses=half beard=moustache
+@ cast ココ mame F Koko
+@ cast だいち daichi K Daichi
+@ cast おばあちゃん yone Q Gran
+@ cast ひな hina M Hina
+@ cast てつ tetsu C Tetsu
+@ cast げん - J Gen
+@ word えっ | what?!
+@ word だめ | no good
+@ word 九人[きゅうにん] | nine people
+@ word じゃあ | well then
+@ word じゃありません | isn't
+@ word げん | Gen, a man's name
+@ word お茶[ちゃ] | tea
+@ word ここ | here, this place
+@ word 三時[さんじ] | three o'clock
+@ word 九時[くじ] | nine o'clock
+@ word 大丈夫[だいじょうぶ] | all right
+@ word 湯[ゆ]のみ | a Japanese teacup
+@ word よね | Yone, a woman's name
+@ word お店[みせ] | a shop
+@ word 隣[となり] | next to
+@ word 言葉[ことば] | a word
+[xn5living wide] Three o'clock in the afternoon. There are two teacups on the table, a red one and a blue one. Koko points at the clock.
+* noise home
++ lowtable 120 176 90
++ xn5redcup 92 158 80
++ xn5bluecup 148 158 80
+yone 40 happy feet=slippers
+mame 216 happy down,up face=1
+ココ> 三時[さんじ] です ！ お茶[ちゃ] です ！ | (It) {です is} {三時 three o'clock}! (It) {です#2 is} {お茶 tea}!
+おばあちゃん> はい 。 三時[さんじ] です ね 。 | {はい Yes}. (It) {です is} {三時 three o'clock}, isn't it?
+* sound slurp
+[xn5living wide time=evening cut=wipe] It's evening. There are four teacups on the table, and Koko brings another one. The clock says three.
++ lowtable 120 176 90
++ xn5redcup 90 158 70
++ xn5redcup 106 158 70
++ xn5redcup 122 158 70
++ xn5bluecup 148 158 80
+yone 40 puzzled feet=slippers
+mame 216 happy hold,down hold=xn5redcup,l from=right by=walk in=1
+ココ> 三時[さんじ] です ！ | (It) {です is} {三時 three o'clock}!
+おばあちゃん> … はい 。 三時[さんじ] です … ね 。 | ...{はい Yes}. (It) {です is} {三時 three o'clock}... isn't it?
+[xn5living wide time=night cut=wipe] Night. Now there are seven teacups on the table. Daichi comes in, in his pajamas. The clock says three.
+* noise none
++ lowtable 120 176 90
++ xn5redcup 76 158 60
++ xn5redcup 89 158 60
++ xn5redcup 102 158 60
++ xn5redcup 115 158 60
++ xn5redcup 128 158 60
++ xn5redcup 141 158 60
++ xn5bluecup 158 158 80
+yone 40 tired feet=slippers
+mame 200 happy
+daichi 290 sleepy wear=pajamas feet=slippers from=right by=walk in=1.2
+だいち> … おばあちゃん ？ お茶[ちゃ] ？ | ...{おばあちゃん Gran}? {お茶 Tea}?
+おばあちゃん> 三時[さんじ] です から 。 | {から Because} (it) {です is} {三時 three o'clock}.
+daichi puzzled
+だいち> えっ ？ … 夜[よる] です よ 。 | {えっ Huh}? ...(It) {です is} {夜 night}.
+* wait .8
+* titles
+% 今[いま] 、 何時[なんじ] です か | What Time Is It?
+[xn5living wide time=night] Daichi looks at his phone. It says nine o'clock. Koko looks at the clock on the wall.
+* clock 21:00
+daichi 324 puzzled wear=pajamas feet=slippers hold,down hold=xn5zphone9,l
+mame 196 puzzled
+?> ココ | だいち さん 。 今[いま] 、 何時[なんじ] です か 。 | {だいち Daichi}. {何時 What time} {です is} (it) {今 now}? | だいち
+- right | 九時[くじ] です 。 | (It) {です is} {九時 nine o'clock}.
+- near | 九[きゅう] です 。 | (It) {です is} {九 nine}. | 九人[きゅうにん] です か ？ 九時[くじ] です か ？ | {です Is} (it) {九人 nine people}? {です#2 Is} (it) {九時 nine o'clock}?
+- wrong | 三時[さんじ] です 。 | (It) {です is} {三時 three o'clock}. | はい ！ じゃあ 、 お茶[ちゃ] です ！ | {はい Yes}! {じゃあ Then} (it) {です is} {お茶 tea}!
+* wait .4
+[xn5living wide time=night] Koko stands under the clock and looks up. The clock doesn't tick.
+* clock none
+mame 236 sad
+yone 90 plain feet=slippers
+daichi 300 plain wear=pajamas feet=slippers
+* wait 1
+ココ> … 時計[とけい] さん ？ | ...Mr. {時計 Clock}?
+* wait 1
+ココ> 時計[とけい] さん 、 大丈夫[だいじょうぶ] です か 。 | Mr. {時計 Clock}, {です are} (you) {大丈夫 all right}?
+* wait 1
+yone gentle
+おばあちゃん> … てつ さん です 。 | ...(It) {です is} (a job for) {てつ Tetsu}.
+[xn5zbare wide cut=wipe] The next morning. Tetsu has the clock in both hands. There's an empty nail on the wall. Everybody watches, and Koko can't look.
+* noise birds
+yone 34 plain feet=slippers
+daichi 100 plain feet=slippers
+mame 150 sad cheek,cheek
+tetsu 196 plain feet=slippers hold,hold hold=xn5zclock,both,100
+hina 290 plain feet=slippers
+てつ> はい 。 … はい 、 はい 。 | {はい Yes}. ...{はい#2 Yes}, {はい#3 yes}.
+* sound rattle
+* wait .6
+! カラン
+* sound coin-drop
+tetsu puzzled
+* wait .6
+[tabletop close] A small key, close up. Its paper tag has a number on it: three.
++ xn5zkey3 180 90 220
+* sound keys
+ひな> 三[さん] ！ | {三 Three}! | off
+* wait .8
+[xn5zbare mid] Tetsu holds up the key. Koko looks at it with its mouth open.
+tetsu 236 puzzled hold,down hold=xn5zkey3,l,70
+mame 100 shock
+?> てつ | これ は 、 何[なん] の 鍵[かぎ] です か 。 | {何+の What} {鍵 key} {です is} {これ this}? | ココ
+- right | わたし の 鍵[かぎ] です 。 | (It) {です is} {わたし+の my} {鍵 key}.
+- near | わたし は 、 鍵[かぎ] です 。 | {わたし I} {です am} a {鍵 key}. | えっ ？ … あなた は 、 鍵[かぎ] です か ？ | {えっ Huh}? ...{です Are} {あなた you} a {鍵 key}?
+- wrong | 時計[とけい] の 鍵[かぎ] です 。 | (It) {です is} the {時計+の clock's} {鍵 key}. | 時計[とけい] の 鍵[かぎ] ！ はい 、 はい 。 | The {時計+の clock's} {鍵 key}! {はい Okay}, {はい#2 okay}.
+* wait .4
+&= before
+[xn5zshop wide time=evening] Gen had a friend, and the friend had a key. Two of the three lights in Koko's heart are on.
++ chair 90 186 90 back
++ chair 184 186 90 back
+yone 90 happy pose=sit face=1
+tetsu 184 happy pose=sit face=1
+mame 262 happy face=-1
+ココ> … 三[さん] ？ | ...{三 Three}?
+&= good | 時計[とけい] さん は 、 元気[げんき] です | Mr. Clock Is Fine | You said whose key it was: わたしの鍵. Tetsu fixed the clock the usual way.
+^ 「 わたし の 鍵[かぎ] 」 は 、 「 わたし 」 が 前[まえ] 、 「 鍵[かぎ] 」 が 後[うし]ろ です 。
+[xn5livingam wide] The clock is back on the wall, and it says ten past nine. Koko bows to it.
+* sound clock-tick
+tetsu 300 happy feet=slippers
+yone 50 happy feet=slippers
+mame 200 happy
+てつ> 時計[とけい] さん は 、 元気[げんき] です 。 | Mr. {時計 Clock} {です is} {元気 well}.
+mame happy pose=bow
+ココ> 時計[とけい] さん 、 ありがとう ！ | {ありがとう Thank you}, Mr. {時計 Clock}!
+&= oops for=2 | 三時[さんじ] 、 四時[よじ] 、 五時[ごじ] ！ | Three, Four, Five! | 時計の鍵 is "the clock's key", and it wasn't. The clock tried its best.
+^ 「 時計[とけい] の 鍵[かぎ] 」 じゃありません 。 「 ココ の 鍵[かぎ] 」 です 。
+[xn5zbare wide] The clock spins around in the air. Everybody watches it with their mouths open.
++ xn5zclock 112 50 130 id=c
+* move c 112 54 turn=1080 in=2.4
+yone 50 shock feet=slippers
+mame 130 shock up,up
+tetsu 230 shock feet=slippers
+daichi 300 shock feet=slippers
+* sound clock-strike
+ココ> 三時[さんじ] ！ 四時[よじ] ！ 五時[ごじ] ！ | {三時 Three o'clock}! {四時 Four o'clock}! {五時 Five o'clock}!
+おばあちゃん> お茶[ちゃ] ！ お茶[ちゃ] ！ お茶[ちゃ] ！ | {お茶 Tea}! {お茶#2 Tea}! {お茶#3 Tea}!
+てつ> … 時計[とけい] の 鍵[かぎ] じゃありません ね 。 | ...(It) {じゃありません isn't} the {時計+の clock's} {鍵 key}, is it?
+&= always
+% 三[さん] | Three
+[xn5living wide cut=fade] Three o'clock. It really is, this time. Everybody is in the living room. Gran has the small key in her hand.
+* noise none
+* sound clock-tick
+yone 110 plain feet=slippers down,hold hold=xn5zkey3,r,46
+mame 176 plain face=-1
+daichi 40 plain feet=slippers
+hina 246 plain feet=slippers
+tetsu 306 plain feet=slippers
+* wait .8
+ココ> おばあちゃん 。 どうぞ 。 | {おばあちゃん Gran}. {どうぞ Go ahead}.
+おばあちゃん> … はい 。 | ...{はい Okay}.
+[xn5kokoskin close] Koko's heart, close up. The key turns in the lock.
++ xn5zlights2 170 100 130 id=h
++ xn5key 170 84 130 id=k
+* move k 170 84 turn=90 in=.8
+* sound snap
+* wait .5
+* hide h
+* hide k
++ xn5zheartopen3 170 100 110
+* wait 1.5
+% ここ 、 ここ | Here, Here
+[xn5zcupboard close cut=fade] Inside the cupboard, in the dark. There are two teacups, a red one and a blue one. The door is open a little, and there's light.
+* sound door-slide
+* wait 1
+げん> … ここ 。 ここ 。 | ...{ここ Here}. {ここ#2 Here}. | off
+* mark hide
+* wait 1.2
+ココ> … ここ ？ | ...{ここ Here}? | off
+* wait .8
+おばあちゃん> げん さん ！ どこ です か ！ | {げん Gen}! {どこ Where} {です are} (you)?! | off
+げん> … はい 、 はい ！ ここ 、 ここ ！ | ...{はい Yes}, {はい#2 yes}! {ここ Here}, {ここ#2 here}! | off
+* sound door-slide
+[xn5zcupboard2 close] The same cupboard. Somebody has taken the two teacups out, and the door is open a little.
+* wait 1
+[xn5living mid] Gran and Daichi listen. Gran has her hand on her cheek.
+yone 100 shock cheek,down
+daichi 236 shock
+おばあちゃん> げん さん 、 三時[さんじ] です 。 | {げん Gen}, (it) {です is} {三時 three o'clock}. | off
+* sound pour
+* wait .8
+げん> … あれ ？ | ...{あれ That}? | off
+おばあちゃん> はい 、 あれ です 。 | {はい Yes}, (it) {です is} {あれ that}. | off
+* wait .6
+* sound slurp
+* wait 1.5
+yone gentle
+[xn5living wide] Everybody listens, and nobody moves. Koko's eyes are shut. The clock ticks, and so does the one in the recording.
+yone 110 gentle feet=slippers
+mame 176 sleepy
++ xn5heartglow 176 166 70
+daichi 40 gentle feet=slippers
+hina 246 plain feet=slippers
+tetsu 306 gentle feet=slippers
+* sound clock-tick
+* wait 1.5
+げん> … ここ は 、 いい ね 。 | ...{ここ This place} (is) {いい good}, isn't it? | off
+* mark good
+* wait 1.5
+おばあちゃん> … はい 。 | ...{はい Yes}. | off
+* wait 1.8
+* sound snap
+[xn5living mid] Koko opens its eyes, and looks up at Gran.
+yone 96 cry
+mame 230 plain
+* wait 1
+ココ> 「 ここ 、 ここ 」 … 。 | "{ここ Here}, {ここ#2 here}"...
+mame shock
+ココ> わたし の … 名前[なまえ] です ！ | (It) {です is}... {わたし+の my} {名前 name}!
+* mark name
+* wait 1
+[xn5zopen wide] Koko has run to the cupboard, and opened its doors. It points inside, next to the teacups.
+mame 250 happy down,out face=1 by=run
+yone 110 shock feet=slippers
+daichi 40 shock feet=slippers
+* sound door-slide
+ココ> ココ は 、 ここ ！ ここ ！ | {ココ Koko} (was) {ここ here}! {ここ#2 Here}!
+* mark always
+* wait .8
+yone puzzled
+おばあちゃん> … げん さん ！ | ...{げん Gen}!
+[xn5living wide] Gran has her hands on her hips. She looks up at the photo on the wall, and then she laughs.
+yone 110 angry feet=slippers hip,hip
+daichi 40 happy feet=slippers
+mame 230 happy
+おばあちゃん> 湯[ゆ]のみ の 隣[となり] は … ロボット です か ！ | {の+隣 Next to} the {湯のみ teacups}... {です is} a {ロボット robot}?!
+* wait .8
+yone laugh
+* react yone laugh
+* wait 1
+[xn5living mid] Koko stands in front of Gran. It has one more question.
+yone 96 happy
+mame 236 puzzled
+ココ> おばあちゃん 。 … ココ は 、 だめ です か 。 | {おばあちゃん Gran}. ...{です Is} {ココ Koko} {だめ no good}?
+* wait 1.2
+yone gentle
+おばあちゃん> いいえ 。 ココ は 、 いい ロボット です 。 | {いいえ No}. {ココ Koko} {です is} a {いい good} {ロボット robot}.
+mame love
+* wait .8
+[xn5living wide cut=fade] Gran sits at the low table, and pats the cushion next to her. Hina and Daichi smile.
+* noise birds
++ cushion 98 190 70 back
++ lowtable 190 178 80
++ xn5redcup 172 162 80
++ xn5bluecup 208 162 80
+hina 240 happy feet=slippers
+yone 40 happy pose=seiza feet=slippers down,pat
+mame 140 happy
+daichi 300 happy feet=slippers
+おばあちゃん> ココ 。 ここ 、 ここ 。 | {ココ Koko}. {ここ Here}, {ここ#2 here}.
+mame 98 love by=run
+ココ> はい ！ | {はい Yes}!
+* wait .8
+[xn5living mid] Koko is between Gran and Hina. It looks around.
+yone 90 happy
+mame 170 happy
+hina 256 happy
+ココ> … ここ は 、 いい です ね 。 | ...{ここ This place} {です is} {いい good}, isn't it?
+* mark here
+* wait .8
+おばあちゃん> はい 。 | {はい Yes}.
+* wait 1
+[xn5kokoskin close] Koko's heart, close up. All three lights are on.
++ xn5zlights3 170 100 130
+* sound ding
+* wait 2
+&= next | 箱[はこ] ！ | Box!
+[xn5zwall wide cut=iris] The next day. There are two photos on the wall now: the old one, and a new one of Gran, Koko and Hina. A very small box is on the table.
+* noise birds
+* sound doorbell
++ lowtable 120 176 90
++ xn5parcel 120 158 40
+mame 200 puzzled
+yone 46 smug feet=slippers
+ココ> だれ の 箱[はこ] です か 。 | {だれ+の Whose} {箱 box} {です is} (it)?
+* wait .8
+[xn5zwall mid] Koko has a tiny red umbrella. Hina and Gran laugh.
+mame 170 love down,up hold=umbrella,r,45
+hina 264 laugh
+yone 76 happy
+ひな> ココ の 箱[はこ] です ！ | (It) {です is} {ココ+の Koko's} {箱 box}!
+ココ> わたし の … 傘[かさ] ！ | {わたし+の My}... {傘 umbrella}!
+* sound umbrella-open
+* wait 1
+? ココ の 名前[なまえ] は 、 だれ の 言葉[ことば] です か 。 | げん さん の 「 ここ 、 ここ 」 です 。 | ひな の 「 こんにちは 」 です 。 | てつ さん の 「 はい 、 はい 」 です 。
+= name | When Gen hid the robot, he whispered ここ、ここ, "here, here". When Gran said the same words on Koko's first day, Koko knew them. | Whose words are in Koko's name?
+^ げん さん は 、 ロボット に 「 ここ 、 ここ 」 と 言[い]いました 。 だから 、 名前[なまえ] は ココ です 。
+? 「 ここ 、 ここ 」 。 げん さん の 「 ここ 」 は 、 どこ です か 。 | 湯[ゆ]のみ の 隣[となり] です 。 | 写真[しゃしん] の 後[うし]ろ です 。 | 時計[とけい] の 中[なか] です 。
+= always | Gen hid Koko in the cupboard that day, next to the cups, and Koko heard everything. That's how it knew Gen's name, and which cup was "that". | Gen whispers ここ、ここ as he hides Koko. Where is "here"?
+^ ココ は 、 湯[ゆ]のみ の 隣[となり] でした 。 だから 、 げん さん の 名前[なまえ] も 、 「 あれ 」 も 、 知[し]って いました 。
+? 「 ここ は 、 いい ね 」 。 この 「 ここ 」 は 、 どこ です か 。 | 家[いえ] です 。 よね さん の 隣[となり] です 。 | 修理[しゅうり] の お店[みせ] です 。 | 駅[えき] の 前[まえ] です 。
+= good | It was three o'clock on an ordinary day. He had his tea, and Yone next to him. | Gen says ここは、いいね. Where is "here"?
+^ いつも の 三時[さんじ] です 。 お茶[ちゃ] と 、 よね さん と 、 げん さん 。
+~ 何時ですか asks the time, and 三時です is the answer. いいですね is "It's nice, isn't it?", and いいね is the friendly way to say it.
+^ 数字[すうじ] の 後[あと] に 「 時[じ] 」 です 。 一時[いちじ] 、 二時[にじ] 、 三時[さんじ] 。 四時[よじ] と 九時[くじ] は 、 少[すこ]し 違[ちが]います 。

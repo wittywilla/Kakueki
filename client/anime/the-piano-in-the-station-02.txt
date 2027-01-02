@@ -1,0 +1,336 @@
+# a-n2-piano-2 | N2 | 低[ひく]い いす | The Low Stool
+@ kind anime
+@ series the-piano-in-the-station 2
+@ subtitles off
+@ about Somebody played the end of the tune in the middle of the night, on a stool wound down for a child. On Saturday morning, a girl of seven comes to get her notebook back. She didn't play anything, and nobody has asked her yet.
+@ stamp wavy double #5B3A28 #C98A2B | 待合室のピアノ | ONLY THE END | piano 46 54 92; note 78 28 48 ink=2
+@ person yuki hair=short,brown skin=3 looks=either top=shirt,white legs=pants,navy shoes=black
+@ person rin hair=braid,black skin=3 looks=feminine top=blazer,navy,white legs=skirt,gray shoes=black
+@ person misaki hair=side,black skin=2 looks=masculine glasses=square top=suit,gray legs=pants,gray shoes=black
+@ cast 結城 yuki A Yūki
+@ cast 凛 rin W Rin
+@ cast ノア noa F Noa
+@ cast 駅長 goro R The stationmaster
+@ cast 三崎 misaki K Misaki
+@ word いす | a chair, a stool
+@ word 子[こ]ども | a child
+@ word 違[ちが]いありません | (に違いありません) it must be
+@ word ひざ | a knee
+@ word ご協力[きょうりょく] | (your) cooperation
+@ word 三崎[みさき]さん | Misaki (with さん)
+@ word 楽譜[がくふ] | sheet music
+@ word すてき | lovely
+@ word ママ | Mom
+@ word 守[まも]って | keep (a rule), and...
+@ word はあい | okaaay (an unwilling はい)
+@ word なくした | lost (something)
+@ word なんにも | nothing at all (a casual 何も)
+@ word 聞[き]かせて | let (me) hear
+@ word えっと | um, let me see
+@ word よかった | thank goodness, I'm glad
+@ word 五人[ごにん] | five people
+@ word そろって | all there, complete
+@ word そろったら | once everybody is there
+@ word 私[わたし]だけ | only me
+@ word 仕事中[しごとちゅう] | on duty, at work
+@ word お答[こた]え | an answer (polite)
+@ word つまんない | boring, no fun (casual つまらない)
+@ word だいじょうぶ | okay, all right
+@ word 六人[ろくにん] | six people
+@ word ノアちゃん | Noa (with ちゃん)
+@ word なくさない | don't lose
+@ word 凛[りん]さん | Rin (with さん)
+@ word ました | (past tense, polite)
+@ word はて | now then, let me see (old-fashioned)
+@ word 口笛[くちぶえ] | whistling
+@ word きまり | a rule
+@ word 守[まも]らなくて | not keep (a rule), and...
+@ word そろう | to be all there
+@ word 六本目[ろっぽんめ] | the sixth (long thing, such as a finger)
+@ word 一音[いちおん] | one note, one sound
+@ word 腕[うで] | an arm
+[xn2pianoroom wide] Saturday morning in the waiting room. Yūki is standing near the low piano stool with a broom. The stationmaster is watching with a hot drink.
+* clock 9:10
+* noise none
++ xn2piano 170 152 100 back
++ xn2stoollow 170 194 100 back
+yuki 90 plain wear=station hold=xn2broom,r
+goro 280 plain wear=station hold=papercuphot,r
+結城> この 高[たか]さ です よ 。 弾[ひ]いた=弾く の は 、 子[こ]ども に 違[ちが]いありません=違いない 。 | {この This} {高さ height}. {子ども A child} {違いありません must} have {弾いた played} (it).
+駅長> 夜中[よなか] の 十二時[じゅうにじ] に ？ 子[こ]ども が 、 起[お]きて=起きる いる はず が ない よ 。 | {に At} {十二時 twelve} {夜中 midnight}? {子ども A child} {はず+が+ない can't} (have) {起きて+いる been awake}.
+結城> じゃあ 、 だれ な ん です か 。 | {じゃあ Then} {だれ who} {です is} (it)?
+駅長> … 小[ちい]さい 大人[おとな] 。 | ...A {小さい small} {大人 adult}.
+yuki tired
+* sound rimshot
+* titles
+% いす に 合[あ]う 人[ひと] | Somebody Who Fits the Stool
+[xn2pianoroom wide cut=wipe] Rin has sat down on the low stool, with her back to us. The keys are almost at the height of her chin.
+* clock 9:40
++ xn2piano 170 152 100 back
++ xn2stoollow 170 194 100 back
+rin 170 plain pose=sit back=1
+yuki 290 puzzled wear=station
+凛> 無理[むり] です 。 私[わたし] だ と 、 腕[うで] を 、 こんな に 上[あ]げない=上げる と 、 弾[ひ]けません=弾く 。 | (It) {です is} {無理 impossible}. {だ+と With} {私 me}, (I) {弾けません can't play} {上げない+と without raising} (my) {腕 arms} {こんな+に this high}.
+結城> ご協力[きょうりょく] 、 ありがとう ございます 。 一人[ひとり] 、 減[へ]りました=減る 。 | {ありがとう+ございます Thank you} for (your) {ご協力 cooperation}. (We) {減りました are down} {一人 one person}.
+凛> 先生[せんせい] も 、 いつも 、 いす を 、 低[ひく]く=低い して=する いました=いる 。 背中[せなか] が 、 こう 、 丸[まる]くて=丸い 。 | (Our) {先生 teacher} {いつも always} {低く+して+いました put} the {いす stool} down {低く low}, {も too}. (Her) {背中 back} (was) {丸くて round}, {こう like this}.
+結城> じゃあ 、 先生[せんせい] が ？ | {じゃあ Then} (was it) (your) {先生 teacher}?
+凛> … 今[いま] は 、 八十[はちじゅう] を 過[す]ぎて=過ぎる いる はず です 。 夜中[よなか] に は 、 ちょっと 。 | ...(She) {はず+です should} {過ぎて+いる be past} {八十 eighty} {今 now}. {夜中+に In the middle of the night}, {ちょっと hardly}.
+* wait .6
+* sound door-slide
+[xn2pianoroom mid] Misaki has come in, in a sweater. He sees two people looking at him, and stops.
++ xn2piano 170 204 128 back
+misaki 92 sweat wear=knit
+yuki 248 puzzled wear=station
+結城> 三崎[みさき]さん 。 今日[きょう] 、 土曜日[どようび] です よ ね 。 | {三崎さん Misaki}. {今日 Today} {です is} {土曜日 Saturday}, {ね right}?
+三崎> … 仕事[しごと] です 。 | ...(It) {です is} {仕事 work}.
+結城> スリッパ で ？ | {で In} {スリッパ slippers}?
+* wait .8
+[xn2pianoroom wide] Misaki looks down. He's wearing his slippers from home.
++ xn2piano 170 152 100 back
++ xn2stoollow 170 194 100 back
+misaki 80 shock wear=knit feet=slippers
+rin 190 happy
+yuki 290 plain wear=station
+三崎> … 急[いそ]ぎ=急ぐ の 、 仕事[しごと] です 。 | ...(It) {です is} {急ぎ+の urgent} {仕事 work}.
+* wait .6
+[tabletop close] The old notebook, open. On the left, May 7: "Waiting for the 5:40. We'll do the rest tomorrow." On the right, May 8, and only a row of dots.
++ xn2pianobook 170 106 166
+* sound page-turn
+凛> この 字[じ] … 、 先生[せんせい] です 。 間違[まちが]いない 。 | {この This} {字 handwriting}... (It) {です is} (our) {先生 teacher's}. {間違いない No doubt} (about it). | off
+三崎> ええ 。 私[わたし] の 楽譜[がくふ] に も 、 この 字[じ] で … 「 この 音[おと] も 、 すてき 」 と 。 | {ええ Yes}. On {私 my} {楽譜 sheet music} {も too}, in {この this} {字 handwriting}... "{この#2 This} {音 note} (is) {すてき lovely}, {も#2 too}." | off
+結城> 五年[ごねん] も たって=たつ から 、 どうして 、 今[いま] … 。 | {から After} {五年+も+たって five whole years}, {どうして why} {今 now}...? | off
+* wait .6
+% まだ 、 何[なに]も 聞[き]いて=聞く いません=いる | (We) Haven't Asked Anything Yet
+[xn2pianoroom mid cut=wipe] A small girl, Noa, is standing by the piano, hiding her face behind a book.
+* clock 10:05
++ xn2piano 170 204 128 back
+noa 92 sweat mouth,mouth
++ xn2hidebooklow 92 134 108
+yuki 248 puzzled wear=station
+ノア> … 弾[ひ]いて=弾く ません 。 まだ 、 何[なに]も 聞[き]かれて=聞く ない けど 、 弾[ひ]いて=弾く ません 。 | ...(I) {弾いて+ません didn't play}. (I) {聞かれて+ない haven't been asked} {何も anything} {まだ yet}, {けど but} (I) {弾いて#2+ません#2 didn't play}.
+結城> … うん 。 まだ 、 何[なに]も 聞[き]いて=聞く いない=いる よ 。 | ...{うん Right}. (I) {聞いて+いない haven't asked} {何も anything} {まだ yet}.
+* wait .6
+[xn2pianoroom close] Noa's eyes come up over the top of the book.
+noa C sad mouth,mouth
++ xn2hidebook 170 170 150
+* mark angry
+?> ノア | … 怒[おこ]って=怒る る ？ | Are (you) {怒って+る mad}? | 結城 | off
+- right | 怒[おこ]って=怒る ない よ 。 続[つづ]き が 聞[き]けて=聞く 、 うれしかった=うれしい ん だ 。 | (I'm) {怒って+ない not mad}. (I) {うれしかった was happy} (I) {聞けて got to hear} the {続き rest}.
+- near | 怒[おこ]って=怒る ない よ 。 でも 、 なんで 、 あんな 時間[じかん] に 弾[ひ]いた=弾く の ？ | (I'm) {怒って+ない not mad}. {でも But} {なんで why} did (you) {弾いた play} {に at} {あんな+時間 a time like that}? | … ほら 。 「 なんで 」 って 言[い]った=言う 。 「 なんで 」 は 、 怒[おこ]って=怒る る 人[ひと] の 言葉[ことば] だ よ 。 | ...{ほら See}? (You) {言った said} "{なんで why}". "{なんで#2 Why}" {だ is} a {言葉 word} for {人 people} (who are) {怒って+る mad}.
+- wrong | 怒[おこ]らない=怒る から 、 正直[しょうじき] に 言[い]い=言う なさい 。 | (I) {怒らない won't get mad}, {から so} {言い+なさい tell} (me) {正直+に honestly}. | … それ 、 ママ が 、 怒[おこ]る 前[まえ] に 、 いつも 言[い]う 。 | ...{ママ Mom} {いつも always} {言う says} {それ that} {前+に before} (she) {怒る gets mad}.
+* wait .6
+[xn2pianoroom mid] Noa has come out of hiding. She's pointing across the room.
++ xn2piano 170 204 128 back
+noa 92 plain down,point
+yuki 248 plain wear=station
+ノア> だって 、 「 最後[さいご] まで 弾[ひ]かない=弾く こと 」 って 、 書[か]いて=書く ある から 。 | {だって Because} (it) {って+書いて+ある says}, "{弾かない+こと Don't play} {最後+まで to the end}."
+ノア> だから 、 わたし 、 最後[さいご] しか 、 弾[ひ]いて=弾く ない 。 | {だから So} {わたし I} {弾いて played} {しか+ない only} the {最後 end}.
+yuki shock
+* wait 1
+結城> … 確[たし]か に 、 守[まも]って=守る は いる 。 | ...{確か+に True}, (you) {守って+は+いる did keep} (the rule).
+* mark rule
+* wait .6
+[xn2pianoroom mid] Yūki has squatted down to Noa's height.
++ xn2piano 170 204 128 back
+noa 92 plain
+yuki 248 puzzled wear=station pose=crouch
+結城> あんな 遅[おそ]く=遅い に 、 一人[ひとり] で いた=いる の ？ | {いた Were} (you) {一人+で alone} {あんな that} {遅く late}?
+ノア> ううん 。 ママ が 、 上[うえ] で 掃除[そうじ] してた=する 。 金曜日[きんようび] だけ 、 終電[しゅうでん] の 後[あと] な の 。 | {ううん No}. {ママ Mom} {してた was} {掃除 cleaning} {上+で upstairs}. {金曜日+だけ Only on Fridays}, (it) {な is} {後 after} the {終電 last train}.
+ノア> わたし は 、 事務所[じむしょ] の ソファー で 、 寝[ね]て=寝る た 。 … って いう こと に なって=なる る 。 | {わたし I} {寝て+た was asleep} on the {ソファー sofa} in the {事務所 office}. ...{って+いう+こと+に That's what} (we) {なって+る say}, anyway.
+結城> … それ 、 ママ に は 、 話[はな]そう=話す ね 。 一緒[いっしょ] に 。 | ...{話そう Let's tell} {ママ Mom} {それ that}. {一緒+に Together}.
+noa tired
+ノア> … はあい 。 | ...{はあい Okaaay}.
+* wait .6
+[xn2pianoroom mid] Noa has seen the old notebook on top of the piano, and has forgotten all about hiding.
++ xn2piano 170 204 128 back
++ xn2notebook 170 80 60 back
+noa 92 shock down,point
+yuki 248 plain wear=station
+ノア> あ 、 それ 。 わたし の 。 … おばあちゃん の 。 | {あ Oh}, {それ that}. (It's) {わたし+の mine}. ...(It's) {おばあちゃん+の Grandma's}.
+結城> これ を 、 取[と]り=取る に 来[き]た=来る の ？ | Did (you) {来た come} {取り+に to get} {これ this}?
+ノア> うん 。 なくした=なくす って 言[い]ったら=言う 、 おばあちゃん 、 なんにも 言[い]わない=言う の 。 怒[おこ]られる=怒る より 、 困[こま]る 。 | {うん Yeah}. {言ったら When (I) said} (I) {なくした lost} (it), {おばあちゃん Grandma} {言わない didn't say} {なんにも anything}. (It) {困る bothers} (me) {より more than} {怒られる getting yelled at}.
+* wait .6
+% 前[まえ] が ない | There's Nothing Before It
+[xn2pianoroom wide] Noa climbs onto the low stool, with her back to us. It fits her exactly. Everybody in the waiting room is holding their breath.
+* clock 10:20
++ xn2piano 170 152 100 back
++ xn2stoollow 170 194 100 back
+noa 170 plain pose=sit back=1
+rin 50 puzzled
+misaki 236 plain wear=knit feet=slippers
+yuki 300 plain wear=station
+結城> あの 曲[きょく] 、 もう 一度[いちど] 、 聞[き]かせて=聞かせる くれる ？ | {くれる Could} (you) {聞かせて play} (us) {あの that} {曲 tune} {もう+一度 once more}?
+ノア> いい よ 。 | {いい Sure}.
+* wait .6
+* sound piano-end
+* wait 2.5
+結城> … 一音[いちおん] じゃ 、 なかった=ない ん だ 。 | ...(It) {じゃ+なかった wasn't} {一音 one note}.
+結城> … えっと 、 その 前[まえ] は ？ | ...{えっと Um}, (what about) {前 before} {その that}?
+* mark before
+ノア> 前[まえ] ？ | {前 Before}?
+ノア> 前[まえ] なんて 、 ない よ 。 これ で 、 全部[ぜんぶ] 。 | {ない There's no} "{前+なんて before}". {これ This} (is) {全部 all of it}.
+* sound heartbeat
+* wait 1
+[xn2pianoroom mid] Rin and Misaki look at each other.
++ xn2piano 170 204 128 back
+rin 92 shock
+misaki 248 shock wear=knit
+凛> 私[わたし]たち と 、 反対[はんたい] だ … 。 | (It) {だ is} the {反対 opposite} of {私たち us}...
+三崎> この 子[こ] は 、 終[お]わり しか 、 教[おし]わって=教わる いない=いる 。 | {この This} {子 child} {教わって+いない was taught} {しか only} the {終わり end}.
+* wait .8
+?? ノア の 知[し]って=知る いる 曲[きょく] は 、 凛[りん] たち の 知[し]って=知る いる 曲[きょく] と 、 どう 違[ちが]います=違う か 。 | ノア は 、 最後[さいご] の 二[ふた]つ の 音[おと] だけ を 知[し]って=知る います=いる 。 | ノア は 、 最初[さいしょ] から 最後[さいご] まで 、 全部[ぜんぶ] 知[し]って=知る います=いる 。 | ノア は 、 最後[さいご] の 二[ふた]つ の 音[おと] だけ を 知[し]りません=知る 。
+= before | Rin and Misaki have everything except the end, and Noa has the end and nothing else. She didn't know that there was a beginning. | How is the tune that Noa knows different from the one Rin and Misaki know?
+^ 凛[りん] と 三崎[みさき]さん は 、 最後[さいご] だけ を 知[し]りません 。 ノア は 、 最後[さいご] だけ を 知[し]って います 。 合[あ]わせれば 、 一[ひと]つ の 曲[きょく] に なる はず です 。
+[xn2pianoroom mid] Rin has gone down on one knee beside the piano. It takes her three breaths to ask.
++ xn2piano 170 204 128 back
+noa 92 plain
+rin 248 sad pose=crouch
+凛> … ね 、 それ 、 だれ に 教[おし]わった=教わる の 。 | ...{ね Hey}, {だれ+に who} {教わった taught} (you) {それ that}?
+ノア> おばあちゃん 。 | {おばあちゃん Grandma}.
+* sound heartbeat
+* wait 1
+凛> おばあちゃん … 、 お元気[げんき] ？ | (Is) {おばあちゃん Grandma}... {お元気 well}?
+* mark well
+ノア> うん 。 うるさい くらい 。 ひざ が 悪[わる]い から 、 階段[かいだん] は だめ だ けど 。 | {うん Yeah}. (So much) {くらい that} (she) is {うるさい a pest}. (Her) {ひざ knee} {悪い is bad}, {から so} {階段 stairs} {だ are} {だめ out}, {けど though}.
+* wait 1
+[xn2pianoroom close] Rin has put both hands over her mouth. Her shoulders have come down for the first time in five years.
+rin C sad mouth,mouth
+* wait 1.2
+凛> … よかった 。 ずっと 、 聞[き]けない=聞く まま だった=だ 。 もし … って 、 思[おも]ったら=思う 。 | ...{よかった Thank goodness}. {ずっと All this time}, (I) {聞けない+まま+だった never could ask}. {思ったら When (I) thought}, "{もし What if}..."
+* wait .8
+[xn2pianoroom mid] Misaki is smiling, with his eyes shut tight.
++ xn2piano 170 204 128 back
+misaki 92 happy wear=knit
+yuki 248 happy wear=station
+三崎> 階段[かいだん] … でした=です か 。 … 階段[かいだん] だけ の こと でした=です か 。 | (It) {でした was} the {階段 stairs}? ...(It) {でした#2 was} {だけ+の only} the {階段#2 stairs}?
+凛> ね 、 会[あ]い=会う に 行[い]って=行く も 、 いい ？ | {ね Hey}, {行って+も+いい may (I) go} {会い+に to see} (her)? | off
+* wait .6
+[xn2pianoroom mid] Noa opens her mouth to answer, and shuts it again.
++ xn2piano 170 204 128 back
+noa 92 sweat
+rin 248 plain
+ノア> … それ は 、 五人[ごにん] の 後[あと] 。 | ...{それ+は That's} {後 after} the {五人 five}.
+凛> 五人[ごにん] ？ | {五人 Five}?
+* wait .8
+% 五人[ごにん] | Five
+[xn2pianoroom wide] Rin has wound the stool back up, and is sitting at the piano with her back to us. Noa is standing right beside her.
+* clock 10:40
++ xn2piano 170 152 100 back
++ xn2stool 170 194 100 back
+rin 170 plain pose=sit back=1
+noa 232 plain
+misaki 50 plain wear=knit feet=slippers
+yuki 300 happy wear=station
+* sound piano-tune
+* wait 5
+[xn2pianoroom close] It has gone quiet. Noa looks as if she's in trouble.
+noa C sweat
+* wait 1
+ノア> … だめ 。 | ...{だめ No}.
+結城> え 、 あと 、 二[ふた]つ だけ … ！ | {え What}? {あと+二つ+だけ Just two more}...! | off
+ノア> まだ 、 そろって=そろう ない から 。 おばあちゃん と 、 約束[やくそく] した=する の 。 だれ か の 後[あと] に 弾[ひ]く の は 、 五人[ごにん] 、 そろったら=そろう ね 、 って 。 | {から Because} (they're) {そろって+ない not all here} {まだ yet}. (I) {約束+した promised} {おばあちゃん Grandma}. {って She said}, "{弾く Play} {後+に after} {だれ+か somebody} {そろったら once} {五人 five} are all here."
+* mark five
+[xn2pianoroom mid] Misaki has crouched down to talk to Noa, politely, as if she were a customer.
++ xn2piano 170 204 128 back
+noa 92 plain
+misaki 248 sweat wear=knit pose=crouch
+三崎> あの … 、 私[わたし] 、 二十年[にじゅうねん] 、 続[つづ]き を 待[ま]って=待つ いる ん です が 。 | {あの Um}... {私 I} have been {待って+いる waiting for} the {続き rest} for {二十年 twenty years}.
+ノア> 二十年[にじゅうねん] ？ … じゃあ 、 もう ちょっと 、 待[ま]てる=待つ よ 。 | {二十年 Twenty years}? ...{じゃあ Then} (you) {待てる can wait} {もう+ちょっと a little longer}.
+* wait .8
+[xn2pianoroom mid] Misaki and Rin are trying to work out who the five could be.
++ xn2piano 170 204 128 back
+misaki 92 puzzled wear=knit
+rin 248 puzzled
+三崎> 五人[ごにん] … 。 ほか に も 、 いる=居る と いう こと です か 。 | {五人 Five}... {と+いう+こと+です+か So} {いる there are} {ほか+に+も others}, too?
+凛> 私[わたし]だけ だ と 思[おも]って=思う た のに … 。 三人[さんにん] も 、 知[し]らない=知る 人[ひと] が 。 | (I) {思って+た thought} (it) {だ was} {私だけ only me}, {のに but}... {三人+も as many as three} {人 people} (I) {知らない don't know}.
+* wait .8
+[xn2pianoroom mid] Noa is looking Yūki up and down, from their name tag to their broom.
++ xn2piano 170 204 128 back
+noa 92 puzzled
+yuki 248 sweat wear=station hold=xn2broom,l
+* mark you
+?> ノア | 駅[えき] の 人[ひと] は 、 弾[ひ]かない=弾く の ？ | Don't {駅+の+人 station people} {弾かない play}? | 結城
+- right | うん 。 … まだ 、 弾[ひ]けない=弾く ん だ 。 | {うん No}. ...(I) {弾けない can't play} {まだ yet}.
+- near | うん 。 掃除[そうじ] の 人[ひと] だ から ね 。 | {うん No}. (I) {だ am} the {掃除+の+人 cleaning person}, {から you see}. | ママ も 、 掃除[そうじ] の 人[ひと] だ よ 。 … 掃除[そうじ] の 人[ひと] は 、 弾[ひ]いちゃ=弾く だめ な の ？ | {ママ Mom} {だ is} a {掃除+の+人 cleaning person}, {も too}. ...(So) {掃除+の#2+人#2 cleaning people} {弾いちゃ+だめ mustn't play}?
+- wrong | 仕事中[しごとちゅう] な の で 、 お答[こた]え できません=できる 。 | {な+の+で Since} (I'm) {仕事中 on duty}, (I) {できません can't} {お答え answer}. | … 駅[えき] の 人[ひと] 、 つまんない 。 | ...{駅+の+人 Station people} (are) {つまんない no fun}.
+&= good | 六本目[ろっぽんめ] の 指[ゆび] | The Sixth Finger | 弾けない shuts a door, and まだ弾けない leaves it open. One small word, and somebody of seven heard it.
+^ 「 弾[ひ]けない 」 だけ なら 、 そこ で 終[お]わり です 。 「 まだ 弾[ひ]けない 」 に は 、 「 いつ か 弾[ひ]ける かもしれない 」 と いう 気持[きも]ち が あります 。
+[xn2pianoroom mid] Noa holds up five fingers, thinks about it, and adds one from the other hand.
++ xn2piano 170 204 128 back
+noa 92 happy up,up
+yuki 248 shock wear=station
+ノア> 「 まだ 」 なら 、 だいじょうぶ 。 じゃあ 、 六人[ろくにん] だ ね 。 | {なら If} (it's) "{まだ yet}", (that's) {だいじょうぶ okay}. {じゃあ Then} (it) {だ is} {六人 six}.
+* wait .6
+[xn2pianoroom wide] When they've all gone, Yūki sits down on the stool, back to us, and presses a single key.
++ xn2piano 170 152 100 back
++ xn2stool 170 194 100 back
+yuki 170 plain pose=sit back=1 wear=station
+* wait .8
+* sound piano-note
+* wait 1.5
+結城> … すてき 。 | ...{すてき Lovely}.
+&= oops | つまんない 人[ひと] | No Fun | 掃除の人だから and 仕事中なので are both good reasons. What Noa had asked was whether Yūki wanted to.
+^ ノア は 、 駅[えき] の 人[ひと] を 、 仲間[なかま] に 入[い]れたかった の かもしれません 。 でも 、 仕事[しごと] を 理由[りゆう] に された ので 、 それ 以上[いじょう] 、 聞[き]けません でした 。
+[xn2pianoroom wide] When they've all gone, Yūki is left alone with the broom. They sweep as far as the piano, and stop.
++ xn2piano 170 152 100 back
++ xn2stool 170 194 100 back
+yuki 90 sad wear=station hold=xn2broom,r
+結城> … 弾[ひ]いちゃ=弾く だめ 、 とは 、 書[か]いて=書く ない な 。 | ...(It) {書いて+ない doesn't say} "{弾いちゃ+だめ don't play}", does it?
+* wait 1
+&= always
+% 指[ゆび] 一本[いっぽん] の 人[ひと] | One Finger
+[xn2pianoroomnight wide cut=fade] That evening, in the dark waiting room. The stationmaster has found something on top of the piano, and is holding it out to Yūki.
+* clock 19:30
+* noise none
++ xn2piano 170 152 100 back
++ xn2stool 170 194 100 back
+goro 90 plain wear=station hold=paper,r
+yuki 260 puzzled wear=station
+駅長> ノアちゃん が 、 置[お]いて=置く いった=行く よ 。 「 なくさない=なくす で ね 」 だって 。 | {ノアちゃん Noa} {置いて+いった left} (this). {だって She said}, "{なくさない+で Don't lose} (it)."
+* wait .6
+[tabletop close] A list in the teacher's handwriting, under the word "five". One, the child who runs for the train. Two, the one who watches the trains go. Three, somebody with a good ear. Four, somebody who can't read music. Five, one finger.
++ xn2fivelist 170 104 158
+* mark list
+* sound paper
+* wait 1.5
+結城> 一[いち] は 、 凛[りん]さん 。 二[に] は … 、 三崎[みさき]さん だ 。 | {一 One} (is) {凛さん Rin}. {二 Two}... {だ is} {三崎さん Misaki}. | off
+結城> 三[さん] と 四[よん] は 、 わからない=分かる 。 五[ご] 、 「 指[ゆび] 一本[いっぽん] の 人[ひと] 」 … 。 | {三 Three} {と and} {四 four}, (I) {わからない don't know}. {五 Five}, "the {一本 one}-{指 finger} {人 person}"... | off
+* wait 1.2
+[xn2pianoroomnight mid] Yūki looks up, very slowly. The stationmaster has broken into a sweat.
++ xn2piano 170 204 128 back
+goro 92 sweat wear=station
+yuki 248 shock wear=station
+結城> … 駅長[えきちょう] 。 指[ゆび] 一本[いっぽん] と いえば=言う 、 一度[いちど] だけ 、 弾[ひ]いた=弾く こと が ある って 、 言[い]って ました よ ね 。 | ...{駅長 Sir}. {と+いえば Speaking of} {一本 one} {指 finger}, (you) {言って+ました said} (you) {弾いた+こと+が+ある have played} {一度+だけ just once}, right?
+* sound heartbeat
+* wait 1
+駅長> … はて 。 | ...{はて Now then}...
+&= before
+[xn2pianoroom mid] The waiting room. Yūki and Rin by the old piano.
+* noise none
++ xn2piano 170 204 128 back
+yuki 92 puzzled wear=station
+rin 248 sad
+凛> 続[つづ]き は … 、 知[し]らない=知る ん です 。 ここ まで しか 、 教[おし]わって=教わる なくて 。 | The {続き rest}... (I) {知らない don't know} (it). {しか Only} {教わって learned} {ここ+まで up to here}.
+[xn2pianoroomlate wide] The middle of the night. Yūki is alone in the waiting room, and the stool has been wound down.
++ xn2piano 170 152 100 back
++ xn2stoollow 170 194 100 back
+yuki 80 shock wear=station
+* sound piano-end
+* wait 1.5
+結城> こんな に 低[ひく]く=低い したら=する 、 大人[おとな] は 弾[ひ]けない=弾く のに 。 | {大人 Adults} {弾けない can't play} with (it) {したら set} {こんな this} {低く low}.
+&= next | 耳[みみ] の いい 人[ひと] | By Ear
+[platform mid] The platform, with Rin and Yūki. Somebody further along is whistling.
+rin 92 shock
+yuki 248 puzzled wear=station
+凛> … 今[いま] の 口笛[くちぶえ] 。 あの 曲[きょく] です 。 でも 、 一[ひと]つ だけ 、 音[おと] が 違[ちが]う 。 | ...{今 That} {口笛 whistling} {です is} {あの that} {曲 tune}. {でも But} {一つ+だけ just one} {音 note} {違う is different}.
+? ノア は 、 「 最後[さいご] まで 弾[ひ]かない=弾く こと 」 と いう きまり を 、 どう 考[かんが]えました=考える か 。 | 最後[さいご] だけ を 弾[ひ]けば=弾く 、 きまり を 守[まも]った こと に なる 、 と 考[かんが]えました=考える 。 | 子[こ]ども は 、 きまり を 守[まも]らなくて も いい 、 と 考[かんが]えました=考える 。 | 夜[よる] なら 、 最後[さいご] まで 弾[ひ]いて=弾く も いい 、 と 考[かんが]えました=考える 。
+= rule | "Don't play to the end." She hadn't: she'd played the end, and nothing that leads up to it. | What did Noa make of the rule, "Don't play to the end"?
+^ 「 最後[さいご] まで 」 は 、 途中[とちゅう] を 通[とお]って 終[お]わり に 着[つ]く こと です 。 ノア は 途中[とちゅう] を 弾[ひ]いて いない ので 、 きまり を 守[まも]った つもり でした 。
+? 凛[りん] は 、 先生[せんせい] の こと を 、 なぜ 今[いま] まで だれ に も 聞[き]かなかった=聞く の です か 。 | 悪[わる]い 知[し]らせ=知らせる を 聞[き]く の が 、 怖[こわ]かった=怖い から です 。 | 先生[せんせい] に 、 怒[おこ]って=怒る いた=いる から です 。 | 先生[せんせい] の 名前[なまえ] を 、 忘[わす]れて=忘れる いた=いる から です 。
+= well | Her teacher was very old, and stopped coming from one day to the next. As long as Rin didn't ask, nobody could give her the answer she was afraid of. | Why hadn't Rin asked anybody about her teacher until now?
+^ 凛[りん] は 「 もし … って 、 思[おも]ったら 」 と 言[い]って 、 最後[さいご] まで 言[い]いません でした 。 もし 先生[せんせい] が 亡[な]くなって いたら 、 と 考[かんが]える の が 、 怖[こわ]かった の です 。
+? ノア が 、 最後[さいご] の 音[おと] を 弾[ひ]く の を やめた=やめる の は 、 なぜ です か 。 | 五人[ごにん] そろう まで 、 だれ か の 後[あと] に は 弾[ひ]かない=弾く 、 と 約束[やくそく] した=する から です 。 | みんな の 前[まえ] で 弾[ひ]く の が 、 恥[は]ずかしかった=恥ずかしい から です 。 | いす が 高[たか]くて=高い 、 手[て] が 届[とど]かなかった=届く から です 。
+= five | "Once five are all here" was about playing after somebody else. So far there are two, and Noa. The stationmaster, for some reason, had nothing to say about that. | Why did Noa stop before she played the last notes?
+^ おばあちゃん と の 約束[やくそく] です 。 リスト に は 、 五人[ごにん] の こと が 書[か]いて あります が 、 名前[なまえ] は ありません 。
+~ 〜しか〜ない is "nothing but": it points at everything that's left out. Noa's 最後しか弾いてない means "the end, and not one note more". 〜はずがない is "there's no way". And まだ changes 弾けない from "no" into "not yet".
+^ 「 最後[さいご] しか 弾[ひ]いて ない 」 は 、 「 最後[さいご] だけ を 弾[ひ]いた 」 と いう 意味[いみ] です 。 「 しか 」 の 後[あと] に は 、 いつも 「 ない 」 や 「 ません 」 の 形[かたち] が 来[き]ます 。

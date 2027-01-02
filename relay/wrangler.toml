@@ -1,0 +1,24 @@
+# Cloudflare Workers. README.md has every step. Nothing secret belongs in this file.
+name = "kakueki-relay"
+main = "cloudflare.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Cloudflare keeps a log with addresses unless it's told not to.
+[observability]
+enabled = false
+
+[[ratelimits]]
+name = "LIMIT"
+namespace_id = "1001"
+[ratelimits.simple]
+limit = 5
+period = 60
+
+[vars]
+REPO = "wittywilla/Kakueki"
+PER_DAY = "60"
+# GITHUB_APP and GITHUB_INSTALL are numbers from GitHub. They aren't secret.
+GITHUB_APP = ""
+GITHUB_INSTALL = ""
+# GITHUB_KEY is secret: npx wrangler secret put GITHUB_KEY

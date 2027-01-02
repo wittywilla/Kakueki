@@ -4,10 +4,11 @@ FROM node:24-alpine
 ENV NODE_ENV=production HOST=0.0.0.0 PORT=4649 DATA_DIR=/data
 WORKDIR /app
 
-COPY --chown=node:node package.json start.mjs LICENSE LICENSE-CONTENT CREDITS.md ./
+COPY --chown=node:node package.json start.mjs LICENSE LICENSE-CONTENT LICENSE-VOICES.md CREDITS.md ./
 COPY --chown=node:node server ./server
 COPY --chown=node:node client ./client
 COPY --chown=node:node content ./content
+COPY --chown=node:node docs ./docs
 COPY --chown=node:node scripts ./scripts
 COPY --chown=node:node third_party ./third_party
 

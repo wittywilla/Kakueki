@@ -1,0 +1,288 @@
+# a-koko-3 | N5 | あなた は 、 だれ ？ | Who Are You?
+@ kind anime
+@ series koko 3
+@ subtitles on
+@ about Koko meets another tiny robot. It waves when Koko waves, and it never says a word. Then the doorbell rings, and there's somebody else who does everything Koko does.
+@ stamp flower double #33658A #C4581E | 友達 | FRIEND | robot 38 52 92; heart 72 50 70 ink=2
+@ cast ココ mame F Koko
+@ cast だいち daichi K Daichi
+@ cast おばあちゃん yone Q Gran
+@ cast ひな hina M Hina
+@ word えっ | what?!
+@ word げん | Gen, a man's name
+@ word じゃあ | well then
+@ word じゃありません | isn't
+@ word 鏡[かがみ] | mirror
+@ word よね | Yone, a woman's name
+@ word へ | to
+@ word お茶[ちゃ] | tea
+@ word コン | bump
+[xn5livingam wide] Morning. Daichi has put a tall mirror in the living room. He's very pleased with it, and goes out.
+* noise home
++ xn5mirror 262 188 100 back
+daichi 100 proud feet=slippers
+* sound put-down
+* wait .8
+daichi happy
+daichi offL by=walk in=1
+* wait .5
+[xn5livingam wide] Koko walks up to the mirror, and stops. There's another tiny robot in it, with its mouth wide open.
++ xn5mirror 262 188 100 back id=e
+mame 168 shock face=1 from=left by=walk in=1.6
+* hide e
++ xn5mirrorkoko 262 188 100 back id=a
+* sound char-surprised
+* wait 1
+ココ> あなた は … だれ です か 。 | {あなた You}... {だれ who} {です are} (you)?
+* wait 1.2
+mame plain
+* hide a
++ xn5mirrorplain 262 188 100 back
+ココ> わたし は 、 ココ です 。 あなた は ？ | {わたし I} {です am} {ココ Koko}. And {あなた you}?
+* wait 1.2
+[xn5livingam wide] Koko waves. The other robot waves back. They're both very happy.
++ xn5mirrorwave 262 188 100 back id=a
+mame 150 happy down,wave face=1
+* sound char-happy
+* wait 1
+ココ> わあ ！ | {わあ Wow}!
+mame happy down,up hold=book,r,70
+* hide a
++ xn5mirrorbook 262 188 100 back id=b
+ココ> これ は 、 本[ほん] です 。 | {これ This} {です is} a {本 book}.
+* wait .8
+ココ> あなた の 本[ほん] は ？ | And {あなた+の your} {本 book}?
+* wait 1
+mame love down,down hold=none
+* hide b
++ xn5mirrorlove 262 188 100 back id=c
+ココ> 友達[ともだち] です ！ | (It) {です is} a {友達 friend}!
+* wait .6
+mame 200 happy by=run
+! コン
+* sound thump
+* hide c
++ xn5mirrorplain 262 188 100 back
+mame dizzy
+* wait .8
+* titles
+% 友達[ともだち] | A Friend
+[xn5livingam wide] Koko has gone to get Gran and Daichi. The mirror is on the far side of the room.
++ xn5mirrorwave 262 188 100 back id=a
+yone 96 plain feet=slippers
+daichi 34 plain feet=slippers
+mame 152 happy down,wave
+ココ> おばあちゃん ！ 友達[ともだち] です ！ | {おばあちゃん Gran}! (It) {です is} a {友達 friend}!
+yone puzzled
+おばあちゃん> 友達[ともだち] ？ どこ です か 。 | A {友達 friend}? {どこ Where} {です is} (it)?
+mame happy down,up face=1
+ココ> あれ です ！ | (It) {です is} {あれ that one}!
+* wait .6
+yone smug
+おばあちゃん> あれ は … 鏡[かがみ] です 。 | {あれ That} {です is}... a {鏡 mirror}.
+mame puzzled down,down
+* hide a
++ xn5mirrorplain 262 188 100 back
+ココ> 鏡[かがみ] さん ？ | Mr. {鏡 Mirror}?
+daichi sweat
+だいち> 「 鏡[かがみ] 」 は 、 名前[なまえ] じゃありません 。 | "{鏡 Mirror}" {じゃありません isn't} a {名前 name}.
+[xn5livingam wide] Koko points at the mirror across the room, and looks up at Daichi.
++ xn5mirrorplain 262 188 100 back
+daichi 50 sweat feet=slippers
+mame 124 puzzled down,out face=1
+?> ココ | あれ は 、 だれ です か 。 | {だれ Who} {です is} {あれ that}? | だいち
+- right | あれ は 、 ココ です 。 | {あれ That} {です is} {ココ Koko}.
+- near | あれ は 、 わたし です 。 | {あれ That} {です is} {わたし me}. | だいち さん ？ ！ … だいち さん は 、 ロボット です か 。 | {だいち Daichi}?! ...{だいち#2 Daichi}, {です are} (you) a {ロボット robot}?
+- wrong | あれ は 、 友達[ともだち] です 。 | {あれ That} {です is} a {友達 friend}. | はい ！ 友達[ともだち] です ！ お茶[ちゃ] ！ お茶[ちゃ] ！ | {はい Yes}! (It) {です is} a {友達 friend}! {お茶 Tea}! {お茶#2 Tea}!
+* wait .5
+[xn5livingam wide] Koko is alone in front of the mirror. The one in the mirror looks just as sad.
+* noise none
++ xn5mirrorsad 262 188 100 back
+mame 168 sad face=1
+* wait 1
+ココ> … ココ 。 | ...{ココ Koko}.
+* mark me
+* wait .8
+ココ> 友達[ともだち] じゃありません 。 | (It) {じゃありません isn't} a {友達 friend}.
+* sound char-aww
+* wait 1.2
+% もう 一人[ひとり] | One More
+[xn5livingpre wide cut=fade] The bell rings. Hina, who lives across the street, has brought back Gran's red umbrella. Koko stares.
+mame 110 plain face=1
+* noise birds
++ xn5mirrorplain 262 188 100 back
+* sound doorbell
+おばあちゃん> はい ！ どうぞ ！ | {はい Yes}! {どうぞ Come in}! | off
+hina 200 plain feet=slippers down,hold hold=xn5umbshut,r,80 from=right by=walk in=1.4
+* wait 1
+mame shock
+hina shock
+* mark child
+ひな> … こんにちは 。 | ...{こんにちは Hello}.
+ココ> … こんにちは 。 | ...{こんにちは Hello}.
+[xn5livingpre mid] Koko waves one hand. Hina waves one hand. Koko jumps, and Hina jumps.
+mame 96 happy down,wave
+* wait .6
+hina 246 happy wave,down
+* wait .6
+* react mame hop
+* wait .5
+* react hina hop
+* wait .8
+mame smug
+ココ> … 鏡[かがみ] です 。 | ...(It) {です is} a {鏡 mirror}.
+hina angry down,down
+ひな> いいえ ！ わたし は 、 ひな です ！ | {いいえ No}! {わたし I} {です am} {ひな Hina}!
+mame shock
+* react mame surprised
+ココ> わあ ！ | {わあ Whoa}!
+* wait .6
+hina puzzled
+ひな> あなた は ？ | And {あなた you}?
+mame happy
+ココ> ココ です 。 | (I) {です am} {ココ Koko}.
+* wait .5
+[xn5livingpre mid] Hina crouches down, and looks at the leaf on Koko's head.
+mame 100 plain
+hina 240 puzzled pose=crouch
+?> ひな | ココ は 、 人[ひと] です か 。 | {です Is} {ココ Koko} a {人 person}? | ココ
+- right | いいえ 。 ロボット です 。 | {いいえ No}. (I) {です am} a {ロボット robot}.
+- near | いいえ 。 人[ひと] です 。 | {いいえ No}. (I) {です am} a {人 person}. | いいえ ？ … 人[ひと] です か 。 人[ひと] じゃありません か 。 | {いいえ No}? ...{です Are} (you) a {人 person}? {じゃありません Aren't} (you) a {人#2 person}?
+- wrong | はい 。 人[ひと] です 。 | {はい Yes}. (I) {です am} a {人 person}. | わあ ！ 小[ちい]さい 人[ひと] です ！ | {わあ Wow}! (You) {です are} a {小さい small} {人 person}!
+hina happy pose=none
+ひな> わたし は 、 人[ひと] です 。 | {わたし I} {です am} a {人 person}.
+mame plain
+ココ> … はい 。 | ...{はい Yes}.
+* wait .4
+hina puzzled out,down
+ひな> それ は 、 何[なん] です か 。 | {何 What} {です is} {それ that}?
+mame puzzled up,down
+ココ> これ は … わたし です 。 | {これ This} {です is}... {わたし me}.
+* wait .6
+[xn5livingpre wide] Hina points across the room, at the mirror.
++ xn5mirrorplain 262 188 100 back
+mame 60 plain
+hina 130 puzzled down,out feet=slippers face=1
+ひな> ココ 、 あれ は ？ | {ココ Koko}, and {あれ that}?
+mame sad
+ココ> 鏡[かがみ] です 。 友達[ともだち] じゃありません 。 | (It) {です is} a {鏡 mirror}. (It) {じゃありません isn't} a {友達 friend}.
+* wait .5
+hina proud belly,down
+ひな> 友達[ともだち] は 、 わたし です ！ | {わたし I} {です am} (your) {友達 friend}!
+* sound sparkle
+mame love
+ココ> ひな さん は 、 友達[ともだち] です ！ | {ひな Hina} {です is} (my) {友達 friend}!
+&= before
+[xn5living mid] A key fell out of Gen's blue cup. Gran has no idea what it opens.
+yone 110 puzzled hold,down hold=xn5keytag,l,70
+mame 250 plain
+おばあちゃん> げん さん … これ は 、 何[なん] です か 。 | {げん Gen}... {何 what} {です is} {これ this}?
+&= good | 二人[ふたり] | The Two of Them | You said who was in the mirror, and what Koko is. だれ asks about people, and 何 about things.
+^ 「 だれ 」 は 、 人[ひと] です 。 「 何[なに] 」 は 、 物[もの] です 。 ココ は 人[ひと] じゃありません が 、 友達[ともだち] です 。
+[xn5living wide] Hina kneels at the low table, and Koko stands at the other end. They're drawing, each with a pencil. Gran brings tea.
++ lowtable 170 180 90
++ blank 138 154 34
++ blank 200 154 34
+hina 90 happy pose=seiza feet=slippers down,hold hold=redpencil,r,90
+mame 246 happy hold,down hold=redpencil,l,90
+yone 312 happy feet=slippers hold=xn5redcup,l
+ひな> これ は 、 ココ です 。 | {これ This} {です is} {ココ Koko}.
+ココ> それ は 、 箱[はこ] です 。 | {それ That} {です is} a {箱 box}.
+hina laugh
+ひな> ココ です ！ | (It) {です is} {ココ Koko}!
+* react hina laugh
+&= oops | えっ ？ | Huh? | The one in the mirror was Koko, and Koko is a robot. だれ asks about people, and 何 about things. It's easy to mix them up.
+^ 「 だれ 」 は 、 人[ひと] です 。 「 何[なに] 」 は 、 物[もの] です 。 ココ は 、 ロボット です 。
+[xn5living wide missed=1] Tea time. There's a cup on the floor in front of the mirror, too. Koko bows to it. Hina watches with her mouth open.
++ xn5mirrorbow 262 188 100 back
++ xn5redcup 212 190 80
++ xn5steam 212 170 80
+mame 160 happy pose=bow face=1
+hina 70 shock feet=slippers
+ココ> お茶[ちゃ] です 。 どうぞ 。 | (It) {です is} {お茶 tea}. {どうぞ Here you are}.
+* wait 1.2
+hina puzzled
+ひな> … それ は 、 鏡[かがみ] です 。 | ...{それ That} {です is} a {鏡 mirror}.
+ココ> はい 。 鏡[かがみ] さん です 。 | {はい Yes}. (It) {です is} Mr. {鏡 Mirror}.
+[xn5living wide missed=2] Hina points at Gran, at Daichi, and then at Koko.
+yone 50 happy feet=slippers
+daichi 118 happy feet=slippers
+mame 196 puzzled
+hina 282 happy feet=slippers out,down face=-1
+ひな> 人[ひと] 、 人[ひと] … 人[ひと] ！ | {人 Person}, {人#2 person}... {人#3 person}!
+mame shock
+ココ> いいえ ！ ロボット です ！ | {いいえ No}! (I) {です am} a {ロボット robot}!
+hina shock
+* react hina surprised
+ひな> ロボット ？ ！ | A {ロボット robot}?!
+* wait .6
+&= always
+% よね へ | To Yone
+[xn5livingeve mid cut=fade] Evening. Hina is about to go home. She looks at the back of Koko's head, and then at Koko's back. Something's written there.
+* light evening
+hina 90 plain out,hold hold=xn5umbshut,r,120
+mame 220 plain
+ひな> これ は 、 おばあちゃん の 傘[かさ] です 。 どうぞ 。 | {これ This} {です is} {おばあちゃん Gran's} {傘 umbrella}. {どうぞ Here you are}.
+hina happy down,down hold=none
+mame happy hold,down hold=xn5umbshut,r,110
+ココ> ありがとう ！ | {ありがとう Thank you}!
+mame plain down,down hold=none back=1
+* wait .3
++ xn5tag 220 158 110
+* wait .8
+ひな> … ココ 。 これ は 、 何[なん] です か 。 | ...{ココ Koko}. {何 What} {です is} {これ this}?
+ココ> どれ です か 。 | {どれ Which one} {です is} (it)?
+* wait .8
+[xn5kokoskin close] The small paper label on Koko's back, close up, with old handwriting on it. It says "To Yone".
++ xn5yone 170 98 200
+ひな> 「 よね へ 」 。 | "To {よね Yone}." | off
+* mark yone
+* wait 1
+[xn5livingeve wide] Koko looks at Hina, at Daichi, and at Gran. Gran has put her hand to her cheek.
+* light evening
+* noise none
+hina 110 puzzled feet=slippers
+mame 168 puzzled
+daichi 292 plain feet=slippers face=-1
+yone 40 shock cheek,down feet=slippers
+ココ> よね は 、 だれ です か 。 | {だれ Who} {です is} {よね Yone}?
+* wait 1.4
+[xn5livingeve mid] Gran looks at Koko, and then she smiles a little.
+* light evening
+yone 170 sad
+* wait .8
+おばあちゃん> よね は … | {よね Yone}...
+* wait 1
+おばあちゃん> わたし です 。 | ...{です is} {わたし me}.
+* mark gran
+* wait 1.2
+ココ> おばあちゃん は 、 よね さん です か 。 | {おばあちゃん Gran}, {です are} (you) {よね Yone}? | off
+yone happy
+おばあちゃん> はい 。 よね です 。 | {はい Yes}. (I) {です am} {よね Yone}.
+* wait 1
+[xn5livingeve wide] Daichi has brought the big box back in. They all look at it. Gran looks at the photo on the wall.
+* light evening
++ xn5openbox 300 190 90
+hina 150 shock feet=slippers
+mame 196 shock
+daichi 246 shock feet=slippers
+yone 60 plain feet=slippers
+だいち> えっ … おばあちゃん の 箱[はこ] です か ？ | {えっ What}... {です is} (it) {おばあちゃん Gran's} {箱 box}?
+* wait 1.4
+&= next | よね | Yone
+[xn5kokoskin close] A pink heart, very close up. In the middle of it there's a tiny keyhole.
+* noise none
++ xn5heart 170 100 130
+* sound heartbeat
+ココ> おばあちゃん … 鍵[かぎ] は 、 どれ です か 。 | {おばあちゃん Gran}... {どれ which one} {です is} the {鍵 key}? | off
+? 鏡[かがみ] の 中[なか] は 、 だれ です か 。 | ココ です 。 | ひな です 。 | げん さん です 。
+= me | The other robot was Koko in the mirror. That's why Koko says 友達じゃありません, "It isn't a friend". | Who was in the mirror?
+^ 鏡[かがみ] の 中[なか] の ロボット は 、 ココ です 。 友達[ともだち] じゃありません でした 。
+? ひな は 、 だれ です か 。 | ココ の 友達[ともだち] です 。 | ココ の 鏡[かがみ] です 。 | ロボット です 。
+= child | Hina lives across the street. She does what Koko does, like a mirror, but she's a person, and she's Koko's first friend. | Who's Hina?
+^ ひな は 、 近[ちか]く の 家[いえ] の 子供[こども] です 。 人[ひと] です 。 ココ の 友達[ともだち] です 。
+? よね は 、 だれ です か 。 | おばあちゃん です 。 | ひな です 。 | 写真[しゃしん] の 人[ひと] です 。
+= gran | On Koko's back it says よねへ, "To Yone". Gran says わたしです, "That's me". | Who's Yone?
+^ よね は 、 おばあちゃん の 名前[なまえ] です 。 箱[はこ] は 、 おばあちゃん へ の 箱[はこ] です 。
+~ だれ is "who", and 何 is "what". じゃありません is the opposite of です: 友達です, "it's a friend", and 友達じゃありません, "it isn't a friend".
+^ 「 です 」 の 反対[はんたい] は 、 「 じゃありません 」 です 。 人[ひと] に は 「 だれ 」 、 物[もの] に は 「 何[なに] 」 を 使[つか]います 。

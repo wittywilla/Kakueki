@@ -1,0 +1,196 @@
+# a-room-405-2 | N5 | 四階[よんかい] の 雨[あめ] | Rain on the Fourth Floor
+@ kind anime
+@ series room-405 2
+@ subtitles on
+@ about It's a clear, starry night, and it's raining in Room 405. Only there. Shigeru goes up with an umbrella and a bucket.
+@ stamp drop double #1F5A7A #2B3A78 | ザー、ザー | RAIN INDOORS | umbrella 48 52 120; star 78 32 40 ink=2
+@ cast もも momo E Momo
+@ cast しげる shigeru C Shigeru
+@ cast ぼたん botan V Botan
+@ cast つばさ tsubasa B Tsubasa
+@ cast だれか takumi S Somebody
+@ word 四百五号室[よんひゃくごごうしつ] | Room 405
+@ word 雨[あめ] | rain
+@ word 降[ふ]って | falling (rain, snow)
+@ word 馬[うま] | a horse
+@ word 傘[かさ] | an umbrella
+@ word バケツ | a bucket
+@ word 豆[まめ] | a bean
+@ word あげる | to give (to somebody)
+@ word くれる | to give (to me)
+@ word もらう | to get, to be given
+@ word 十頭[じゅっとう] | ten (big animals)
+@ word 降[ふ]りません | it doesn't fall
+@ word 持[も]ちましょうか | shall I carry it?
+@ word ぬれたくない | don't want to get wet
+@ word 聞[き]こえる | can be heard
+@ word もう一回[いっかい] | one more time
+@ word 四階[よんかい] | the fourth floor
+@ word ザー | Shaa! (heavy rain)
+@ word にんじん | a carrot
+@ word 十一足[じゅういっそく] | eleven pairs (of shoes)
+@ word もも | Momo, a name
+@ word しげる | Shigeru, a name
+@ word ぼたん | Botan, a name
+@ word つばさ | Tsubasa, a name
+[xn5rroom wide time=night] Friday night, in Room 305. Momo listens with her yellow notebook in her hand. The moon is in the window.
++ futon 176 190 100 back
+momo 176 puzzled pose=seiza wear=pajamas hold,hold hold=xn5rbook,both,80
+* noise rain
+* wait .8
+もも> … 雨[あめ] ？ | ...{雨 Rain}?
+* wait .5
+[xn5rroom mid time=night] Momo looks at the window. There isn't a cloud in the sky, only the moon.
+* noise rain
+momo 200 puzzled wear=pajamas face=-1
+* wait .6
+もも> … 雨[あめ] は 、 降[ふ]って=降る いない=いる 。 | ...(It) {降って+いない isn't raining}.
+* wait .6
+momo shock
+もも> … でも 、 四百五号室[よんひゃくごごうしつ] は 、 雨[あめ] だ ！ | ...{でも But} (in) {四百五号室 Room 405} (it) {だ is} {雨 rain}!
+* mark rain
+* titles
+% バケツ と 傘[かさ] | A Bucket and an Umbrella
+[xn5rentry wide cut=fade] Ten minutes later, by the lift in the entrance. Shigeru has a bucket. Botan is in a hurry, and Momo is in her pajamas.
+* noise hall
+shigeru 128 shock down,hold hold=xn5rbucket,r,90
+momo 50 proud wear=pajamas
+botan 236 shock
+ぼたん> 大変[たいへん] です ！ 四階[よんかい] に 、 雨[あめ] が 降[ふ]って=降る います=いる ！ | (It's) {大変+です terrible}! (It) {降って+います is raining} {に on} the {四階 fourth floor}!
+しげる> え ？ 水[みず] です か ！ | {え Huh}? {です Is} (it) {水 water}?!
+もも> ザー 、 ザー と 、 聞[き]こえます=聞こえる 。 | (I) {聞こえます can hear} "{ザー shaa}, {ザー#2 shaa}."
+shigeru sweat
+しげる> … 下[した] の 部屋[へや] は ？ | ...And the {部屋 room} {下 below}?
+もも> 下[した] は 、 わたし の 部屋[へや] です 。 | {下 Below} {です is} {わたし+の my} {部屋 room}.
+* react shigeru surprised
+[xn5rentry wide] Tsubasa rolls out of his room with a red umbrella in his hand. Shigeru already has the bucket and a mop.
+tsubasa 62 happy from=left by=slide in=.8 hold,down hold=xn5rumbshut,l,120
+shigeru 176 sweat hold,hold hold=mop,l,90;xn5rbucket,r,90
+botan 268 puzzled
+つばさ> はい 、 傘[かさ] です 。 しげる さん に 、 あげます=あげる 。 | {はい Here}, (it) {です is} an {傘 umbrella}. (I'll) {あげます give} (it) {に to} (you), {しげる Shigeru}.
+しげる> ありがとう 。 … でも 、 手[て] は 、 二[ふた]つ だけ です ね 。 | {ありがとう Thank you}. ...{でも But} (there) {です are} {だけ only} {二つ two} {手 hands}.
+* sound put-down
+?> ぼたん | バケツ 、 私[わたし] が 持[も]ちましょう=持つ か 。 | {持ちましょう+か Shall} {私 I} {持ちましょう+か carry} the {バケツ bucket}? | しげる
+- right | はい 、 お願[ねが]いします=お願いする 。 私[わたし] は 、 傘[かさ] を 持[も]ちます=持つ 。 | {はい Yes}, {お願いします please}. {私 I} {持ちます will carry} the {傘 umbrella}.
+- near | はい 、 持[も]ちましょう=持つ か 。 | {はい Yes}, {持ちましょう+か shall I carry} (it)? | … え ？ 私[わたし] が 、 聞[き]きました=聞く よ 。 | ...{え Huh}? {私 I} {聞きました asked} (that).
+- near | はい 、 持[も]って=持つ います=いる 。 | {はい Yes}, (I) {持って+います have} (one). | 知[し]って=知る います=いる よ 。 重[おも]くない=重い です か ？ | (I) {知って+います know}. {重くない+です Isn't} (it) {重くない+です heavy}?
+* wait .4
+botan proud
+* mark bucket
+* sound lift-ding
+% ドア の 前[まえ] | In Front of the Door
+[xn5rhall wide cut=wipe] On the fourth floor, in front of Room 405. Shigeru stands under the open red umbrella. The floor is completely dry.
+* noise rain
+shigeru 212 sweat hold,down hold=umbrella,l,80
+botan 84 plain down,hold hold=xn5rbucket,l,90
+momo 304 puzzled wear=pajamas
+* wait .6
+しげる> … 聞[き]こえます=聞こえる ね 。 | ...(I) {聞こえます can hear} (it), yes.
+もも> しげる さん 、 どうして 、 中[なか] で 傘[かさ] です か ？ | {しげる Shigeru}, {どうして why} {です is} (it) an {傘 umbrella} {中+で inside}?
+しげる> ぬれたくない=ぬれる から ね 。 | {から Because} (I) {ぬれたくない don't want to get wet}, you know.
+momo plain
+もも> … なるほど 。 | ...{なるほど I see}.
+[xn5rhall mid] Botan looks at the floor, and then at the ceiling. She has a new theory, and it's a big one.
+* noise rain
+botan 96 puzzled
+momo 232 plain wear=pajamas
+ぼたん> … 分[わ]かりました=分かる 。 馬[うま] の シャワー です ！ | ...(I) {分かりました understand}. (It) {です is} the {馬+の horse's} {シャワー shower}!
+momo love
+もも> 馬[うま] も 、 きれい に なります=なる ね ！ | The {馬 horse} {なります gets} {きれい+に clean}, {も too}!
+* sound char-giggle
+[xn5rhall wide] The sound stops. Nobody moves. Shigeru holds on to the umbrella and calls to the door.
+shigeru 212 sweat hold,down hold=umbrella,l,80
+botan 84 shock down,hold hold=xn5rbucket,l,90
+momo 304 shock wear=pajamas
+* noise none
+* wait 1
+しげる> … すみません 。 管理人[かんりにん] です 。 | ...{すみません Excuse me}. (I) {です am} the {管理人 caretaker}.
+* wait 1
+だれか> … はい ！ 今[いま] 、 豆[まめ] で 、 手[て] が … ！ | ...{はい Yes}! {今 Now}, {豆+で with beans}, (my) {手 hands}...! | off
+momo puzzled
+* react shigeru surprised
+しげる> … 何[なん] と 言[い]いました=言う か 。 | ...{何 What} did (they) {言いました say}?
+?> しげる | もも ちゃん 、 何[なに] が 聞[き]こえた=聞こえる ？ | {もも Momo}, {何 what} could (you) {聞こえた hear}? | もも
+- right | 「 豆[まめ] で 、 手[て] が 」 と 言[い]いました=言う 。 | (They) {言いました said}, "{豆+で With beans}, (my) {手 hands}."
+- near | 「 手[て] は 、 だめ 」 と 言[い]いました=言う 。 | (They) {言いました said}, "{手 Hands} (are) {だめ no good}." | だめ ？ … じゃあ 、 足[あし] は いい の ？ | {だめ No good}? ...{じゃあ Then} (are) {足 feet} {いい okay}?
+- wrong | 「 雨[あめ] で 、 手[て] が 」 と 言[い]いました=言う 。 | (They) {言いました said}, "{雨+で With rain}, (my) {手 hands}." | 雨[あめ] で ？ ！ やっぱり 、 雨[あめ] です ね ！ | {雨+で With rain}?! (So it) {です is} {雨#2 rain} {やっぱり after all}!
+&= before
+[xn5rentry wide] Everybody believed that a horse lived in Room 405. Momo gave it a carrot, and a mandarin orange lay there in the morning.
+tsubasa 44 puzzled
+momo 172 proud wear=sweats hold,hold hold=xn5rmikan,both,90
+shigeru 110 shock wear=work
+botan 244 smug
+もも> 馬[うま] が 、 みかん を くれました=くれる ！ | The {馬 horse} {くれました gave} (me) a {みかん mandarin orange}!
+&= good | 豆[まめ] で 、 手[て] が … | Beans, Hands... | When you tell people what somebody said, put と before 言いました. ましょうか offers help: 持ちましょうか, "shall I carry it?"
+^ 「 と 言[い]いました 」 の 前[まえ] は 、 ほか の 人[ひと] の 言葉[ことば] です 。
+[xn5rhall wide] Everybody in the corridor thinks as hard as they can. It's quiet now.
+shigeru 206 puzzled
+botan 110 puzzled chin,down
+momo 290 puzzled wear=pajamas chin,down
+しげる> … 豆[まめ] と 、 手[て] 。 | ...{豆 Beans} {と and} {手 hands}.
+ぼたん> 馬[うま] は 、 豆[まめ] を 食[た]べます=食べる ね 。 | {馬 Horses} {食べます eat} {豆 beans}, don't they?
+しげる> … ああ ！ | ...{ああ Oh}!
+* wait .6
+&= oops | 雨[あめ] の 用意[ようい] | Ready for the Rain | Through a door, 豆で and 雨で are only one sound apart: まめで, あめで.
+^ 「 豆[まめ] で 」 と 「 雨[あめ] で 」 は 、 似[に]て います 。 ドア の 後[うし]ろ の 声[こえ] は 、 むずかしい です 。
+[xn5rhall wide] Shigeru, Botan and Momo stand in a row under the one red umbrella and wait for the water. Nothing comes.
+shigeru 196 sweat g=196 hold,down hold=umbrella,l,112
+botan 120 sweat g=196 down,hold hold=xn5rbucket,l,90
+momo 246 sweat g=196 wear=pajamas
+* sound clock-tick
+* wait 1.2
+もも> … 降[ふ]りません=降る ね 。 | ...(It) {降りません isn't falling}, is it?
+しげる> … 降[ふ]らない=降る ね 。 | ...(It) {降らない isn't falling}, no.
+* wait .6
+&= always
+% 小[ちい]さい 雨[あめ] | Very Small Rain
+[xn5rbeanfloor close] The bottom of the door of Room 405. Something small, round and brown rolls out from under it.
+* sound wood-tap
+* wait .3
+* sound wood-tap
+* wait 1
+もも> … これ 、 何[なに] ？ | ...{何 What} (is) {これ this}? | off
+* mark bean
+[xn5rhall mid] Momo holds something tiny between two fingers. Botan puts on a wise face.
+momo 226 puzzled wear=pajamas down,hold hold=xn5rbean,r,90
+botan 96 smug
+もも> … 豆[まめ] です 。 馬[うま] に 、 豆[まめ] を もらいました=もらう 。 | ...(It) {です is} a {豆 bean}. (I) {もらいました got} a {豆#2 bean} {に from} the {馬 horse}.
+ぼたん> ほら ね 。 馬[うま] の ご飯[はん] ！ | {ほら See}? The {馬+の horse's} {ご飯 dinner}!
+[xn5ropen wide] A minute later. Everybody has gone home. Now the door of Room 405 stands open, and light falls into the empty corridor.
+* noise hall
+* sound door-open
+* wait .8
+だれか> … あれ ？ だれ も 、 いない=いる … 。 | ...{あれ Huh}? (There) {いない isn't} {だれ+も anybody}... | off
+* wait .8
+[xn5rboard3 close] The notice board. "There's a horse" is crossed out in red, and there's a new line: "It's raining."
+* sound write
+* wait 1
+つばさ> … しげる さん 。 馬[うま] は 、 いません=いる か 。 | ...{しげる Shigeru}. {いません+か Isn't} (there) a {馬 horse}? | off
+しげる> … 今日[きょう] は 、 雨[あめ] です 。 | ...{今日 Today} (it) {です is} {雨 rain}. | off
+つばさ> … 大変[たいへん] です ね 。 | ...(That) {です is} {大変 hard}, isn't it? | off
+[xn5rtray close] Somewhere dark, under one lamp: a wooden tray full of brown beans, next to a microphone. Somebody tips it slowly.
+* sound rattle
+* noise rain
+* wait 1.6
+* noise none
+だれか> … いい 雨[あめ] だ 。 はい 、 もう一回[いっかい] 。 | ...(That) {だ is} {いい good} {雨 rain}. {はい Right}, {もう一回 one more time}. | off
+* wait 1
+&= next | 十一足[じゅういっそく] の 靴[くつ] | Eleven Pairs of Shoes
+[xn5rroom wide time=night] Momo sits up on her futon with her hands over her ears. Above her, it sounds like ten people running.
+* noise none
++ futon 176 190 100 back
+momo 176 shock pose=seiza wear=pajamas ear,ear
+* sound running
+* wait .8
+もも> … 馬[うま] が 、 十頭[じゅっとう] ？ ！ | ...{十頭 Ten} {馬 horses}?!
+? しげる さん は 、 どうして 建物[たてもの] の 中[なか] で 傘[かさ] を 持[も]って=持つ いました=いる か 。 | ぬれたくない=ぬれる から です 。 | 外[そと] に 行[い]きたい=行く から です 。 | 雨[あめ] が 好[す]き だ から です 。
+= rain | He was sure that it was raining in there, and he wanted to stay dry. | Why did Shigeru have an umbrella inside the building?
+^ しげる さん は 、 「 ぬれたくない から ね 」 と 言[い]いました 。
+? だれ が しげる さん に 傘[かさ] を あげました=あげる か 。 | つばさ さん が あげました=あげる 。 | もも が あげました=あげる 。 | しげる さん が もらいました=もらう 。
+= bucket | Tsubasa gave it, and Shigeru got it. Both are true, but the question asks who gave. | Who gave Shigeru an umbrella?
+^ つばさ さん が 、 しげる さん に あげました 。 しげる さん は 、 つばさ さん に もらいました 。
+? ドア の 下[した] から 、 何[なに] が 出[で]ました=出る か 。 | 豆[まめ] が 一[ひと]つ 、 出[で]ました=出る 。 | 水[みず] が 、 たくさん 出[で]ました=出る 。 | 馬[うま] の にんじん が 、 出[で]ました=出る 。
+= bean | The floor stayed dry. One small bean rolled out, and it's the first real clue. | What came out from under the door?
+^ 床[ゆか] に 、 水[みず] は ありません 。 小[ちい]さい 豆[まめ] が 、 一[ひと]つ だけ です 。
+~ 持ちましょうか offers help: "shall I carry it?" ぬれたくない is "don't want to get wet". と言いました tells people what somebody said.
+^ 「 持[も]ちましょう か 」 、 「 ぬれたくない 」 、 「 … と 言[い]いました 」 。

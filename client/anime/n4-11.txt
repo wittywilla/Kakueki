@@ -1,0 +1,290 @@
+# a-n4-11 | N4 | 台風[たいふう] の 日[ひ] | The Day of the Typhoon
+@ kind anime
+@ series the-next-platform-over 11
+@ subtitles on
+@ about A typhoon stops every train, and the bridge is closed. Mimi and Mei are stuck on opposite platforms in the dark. Mei whispers something that nobody could possibly hear.
+@ stamp wavy thick #0B6291 #A33A6B | 台風の日 | NO TRAINS | cloud 50 46 120; wind 50 72 90 ink=2
+@ person mom hair=bob,chestnut skin=2 looks=feminine age=adult glasses=round top=sweater,purple legs=longskirt,gray shoes=brown
+@ cast ミミ mimi G Mimi
+@ cast メイ mei T Mei
+@ cast ケン ken U Ken
+@ word 台風[たいふう] | a typhoon
+@ word 止[と]まりました | stopped
+@ word 階段[かいだん] | stairs
+@ word 通[とお]れません | can't be used, can't get through
+@ word 危[あぶ]ない | dangerous
+@ word 来[こ]ない | doesn't come
+@ word 来[こ]なさそう | looks like it won't come
+@ word 来[き]ます | comes
+@ word みなさん | everybody
+@ word いる | am here, is here (people and animals)
+@ word ある | is here (things)
+@ word 停電[ていでん] | a power cut
+@ word だれか | somebody
+@ word いて | being here (people and animals)
+@ word いや | don't like, don't want
+@ word 声[こえ] | a voice
+@ word 出[だ]した | let out, put out
+@ word 同[おな]じ | the same
+@ word 字[じ] | handwriting, letters
+@ word 風[かぜ] | wind
+@ word さっき | a little while ago
+@ word ふう | (a sigh)
+@ word たい | (the first half of "typhoon")
+@ word わっ | whoa
+@ word きゃっ | eek
+@ word もうすぐ | very soon
+@ word 掲示板[けいじばん] | a notice board
+@ word 線路[せんろ] | the tracks
+@ word 橋[はし] | a bridge
+@ word お知[し]らせ | an announcement
+@ word いた | was, were (people and animals)
+@ word ほどけて | undone, untied
+@ word みる | try (doing)
+@ word 念[ねん] | (念のため) just in case
+@ word 聞[き]こえて | being heard, hearing
+@ word 聞[き]こえます | can hear, can be heard
+@ word すいた | (お腹がすいた) got hungry
+@ word しました | did
+@ word おにぎり | a rice ball
+@ word 梅干[うめぼ]し | a pickled plum
+@ word 気[き] | (食べた気になる) feel as if
+@ word 動[うご]かないで | please don't move
+@ word 小[ちい]さすぎる | too small, too quiet
+@ word 暗[くら]い | dark
+@ word つきました | came on (lights); noticed
+@ word お待[ま]たせ | (sorry for) the wait
+% 電車[でんしゃ] が 来[こ]ない | The Train Doesn't Come
+[platform wide time=evening weather=rain] Evening. Wind and rain blow across platform two. Mei holds on to her hat with both hands.
+* clock 18:20
+* noise heavy-rain
+mei 190 shock head,head wear=overcoat hat=sun
+* sound whoosh
+* wait .6
+メイ> わっ ！ 飛[と]んで=飛ぶ 行[い]かないで=行く ！ | {わっ Whoa}! {飛んで+行かないで Don't fly away}!
+* wait .6
+[station wide time=evening weather=rain] On platform one, Ken leans into the wind with a microphone. Mimi holds on to a drinks machine.
+* noise heavy-rain
++ vending 60 132 124
+mimi 150 shock out,down ears=down hold=bag,r
+ken 250 angry down,hold hold=n4mic,r wear=uniform hat=rail
+ケン> お客様[きゃくさま] に 、 お知[し]らせ します=する ！ 台風[たいふう] の ため 、 電車[でんしゃ] は 、 全部[ぜんぶ] 、 止[と]まりました=止まる 。 | (This) is an {お知らせ announcement} for {お客様 passengers}! {全部 All} the {電車 trains} have {止まりました stopped} {ため because of} the {台風 typhoon}.
+ケン> 今日[きょう] は 、 もう 、 来[き]ません=来る 。 | (They) {来ません won't come} {もう any more} {今日 today}.
+ケン> 橋[はし] は 、 通[とお]れません=通る 。 線路[せんろ] の 近[ちか]く は 、 危[あぶ]ない です 。 | (You) {通れません can't cross} the {橋 bridge}. {近く Near} the {線路 tracks}, (it) {です is} {危ない dangerous}.
+ケン> ベンチ に 座[すわ]って=座る 、 お待[ま]ち ください ！ | {ください Please} {座って sit} on a {ベンチ bench} and {お待ち wait}!
+* wait .5
+[station mid time=evening] Ken lowers the microphone. He can't help himself.
+ken 170 smug down,hold hold=n4mic,r wear=uniform hat=rail
+* wait .6
+ケン> 台風[たいふう] … 。 たい … ふう 。 | {台風 Typhoon}... {たい Tie}... {ふう phew}.
+* sound rimshot
+* wait 1
+! シーン
+* sound whoosh
+* wait .6
+ken sweat
+* titles
+[platform wide time=evening weather=rain] Mei holds up a sign in the wind.
+* noise heavy-rain
+mei 190 puzzled hold,hold hold=memo,both wear=overcoat hat=sun k=.84 g=163
+?> メイ | ミミ ！ 電車[でんしゃ] は 、 来[く]る ？ | {ミミ Mimi}! Will the {電車 train} {来る come}? | ミミ | write
+- right | 今日[きょう] は 、 もう 来[こ]ない=来る そう です 。 | (They) {そう+です say} (it) {来ない won't come} {もう any more} {今日 today}.
+- near | 今日[きょう] は 、 もう 来[こ]なさそう=来る です 。 | (It) {来なさそう+です doesn't seem to be coming} {もう any more} {今日 today}. | 「 来[こ]なさそう=来る 」 ？ … ミミ が 、 そう 思[おも]う だけ ？ じゃ 、 来[く]る かもしれない ね 。 待[ま]って=待つ みる ！ | "{来なさそう Doesn't seem to be coming}"? ...{ミミ Mimi} {だけ just} {思う thinks} {そう so}? {じゃ Then} (it) {かもしれない might} {来る come}. (I) will {待って+みる try waiting}!
+- wrong | もうすぐ 、 来[き]ます=来る 。 | (It) will {来ます come} {もうすぐ soon}. | え ？ でも 、 ケン さん が 「 止[と]まりました=止まる 」 って … 。 | {え Huh}? {でも But} {ケン Ken} {って said}, "(They) have {止まりました stopped}"...
+* wait .5
+[platform wide time=evening weather=rain] Mei sits on bench seven and holds up another sign.
+* clock 18:40
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 196 sad hold,hold hold=memo,both pose=sit wear=overcoat hat=sun face=-1
+メイ> お腹[なか] 、 すいた=すく ね … 。 | (I) am {お腹+すいた hungry}... | write
+* wait .6
+[station wide time=evening weather=rain] Mimi is holding a rice ball, and looks at it.
+mimi 170 plain down,hold hold=onigiri,r,100 k=.93 g=163
+* sound cloth
+* wait .8
+mimi happy hold,hold hold=sketchbook,both,80
+ミミ> おにぎり が 、 一[ひと]つ だけ 、 あります=ある 。 | (I) {あります have} {だけ just} {一つ one} {おにぎり rice ball}. | write
+* wait .5
+[platform wide time=evening weather=rain] Mei leans forward on the bench with a sign.
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 196 love hold,hold hold=memo,both pose=sit wear=overcoat hat=sun face=-1
+メイ> いい なあ ！ 見[み]せて=見せる ！ | {いい Lucky}! {見せて Show} (me)! | write
+メイ> 食[た]べた=食べる 気[き] に なる から ！ | {から Because} (I'll) {気+なる feel as if} (I) {食べた ate}! | write
+* wait .5
+[station wide time=evening weather=rain] Mimi holds the rice ball up.
+mimi 170 happy down,up hold=onigiri,r,100
+* sound pop
+* wait .8
+ミミ> … 梅干[うめぼ]し です 。 | ...(It) {です is} {梅干し pickled plum}. | whisper
+* wait .8
+% 停電[ていでん] | Power Outage
+[station wide time=evening weather=rain] The wind howls. Mimi looks up at the lights.
+* clock 19:00
+mimi 170 puzzled ears=up
+* sound thunder
+* wait .6
+* sound drop
+* clock none
+* light night
+mimi shock
+ミミ> あっ … ！ | {あっ Oh}...!
+* wait .6
+ケン> みなさん ！ 大丈夫[だいじょうぶ] です か ！ 動[うご]かないで=動く ください ！ | {みなさん Everybody}! {です Are} (you) {大丈夫 all right}?! {ください Please} {動かないで don't move}! | off
+* wait .6
+[platform wide time=night weather=rain] Everything is dark. Mei sits on bench seven with her arms wrapped around herself.
+* noise wind
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 196 shock cross,cross pose=sit wear=overcoat hat=sun face=-1
+メイ> きゃっ ！ | {きゃっ Eek}!
+* wait .8
+mei sad
+* wait .8
+[station close time=night weather=rain] In the dark, Mimi's ears turn toward platform two.
+mimi C plain ears=up
+* wait .6
+ミミ> 風[かぜ] の 音[おと] 。 雨[あめ] の 音[おと] 。 … メイ さん の 、 息[いき] の 音[おと] 。 | The {音 sound} of {風 wind}. The {音#2 sound} of {雨 rain}. ...The {音#3 sound} of {メイ Mei's} {息 breath}. | think
+* sound heartbeat
+* wait 1
+[platform mid time=night weather=rain] Mei, on bench seven, whispers into her collar. Even she can hardly hear it.
+* noise none
++ bench 176 196 170 back
++ n4seven 247 152 128 back
+mei 176 sad cross,cross pose=sit wear=overcoat hat=sun face=-1
+* wait .6
+* mark whisper
+メイ> … 一人[ひとり] は 、 いや だ な 。 | ...(I) {いや+だ don't like} being {一人 alone}. | whisper
+* wait .8
+メイ> … だれか 、 いて=いる くれない=くれる か な 。 | ...Won't {だれか somebody} {いて+くれない be here} (for me)? | whisper
+* wait 1
+[station close time=night weather=rain] Mimi's ears shoot up. They call out as loudly as they can.
+mimi C shock ears=up
+* wait .5
+ミミ> メイ さん ！ わたし 、 いる よ ！ … 聞[き]こえる ？ | {メイ Mei}! {わたし I} am {いる here}! ...Can (you) {聞こえる hear} (me)?
+* sound whoosh
+* wait .8
+mimi sad ears=down
+ミミ> … だめ だ 。 わたし の 声[こえ] は 、 小[ちい]さすぎる 。 | ...(It) {だ is} {だめ no good}. {わたし My} {声 voice} is {小さすぎる too small}. | think
+* wait .8
+[station wide time=night weather=rain] Ken comes up to Mimi with an emergency lamp. Mimi is already reaching for their sketchbook.
+* noise wind
+mimi 110 sad hold,down hold=sketchbook,l,54
+ken 250 plain down,hold hold=n4lamp,r,70 from=right by=walk wear=uniform hat=rail
+ケン> え ？ 字[じ] を 書[か]く ん です か ？ こんな に 暗[くら]い のに ？ | {え Huh}? {です Are} (you) {書く writing} {字 letters}? {のに Even though} (it) is {こんな this} {暗い dark}?
+* wait .5
+?> ケン | 向[む]こう の お客様[きゃくさま] に 、 何[なに]か 、 伝[つた]えます=伝える か 。 | Will (you) {伝えます tell} the {お客様 passenger} {向こう over there} {何か something}? | ミミ
+- right | わたし は 、 ここ に 、 いる よ 。 | {わたし I} {いる am} {ここ here}.
+- near | わたし は 、 ここ に 、 ある よ 。 | {わたし I} am {ある located} {ここ here}. | 「 ある 」 ？ … 荷物[にもつ] みたい です ね 。 | "{ある Located}"? ...(That) {です is} {みたい like} {荷物 luggage}.
+- wrong | わたし は 、 もう 、 帰[かえ]る よ 。 | {わたし I} am {帰る going home} {もう now}. | え ？ 外[そと] は 、 台風[たいふう] です よ ！ | {え Huh}? {外 Outside}, (it) {です is} a {台風 typhoon}!
+* wait .5
+ケン> この ライト を 、 使[つか]って=使う ください 。 | {ください Please} {使って use} {この this} {ライト light}.
+&= before
+[gate mid time=evening] Mei's mother looks down.
+* noise crowd
+mom 170 sad wear=overcoat
+ミミ> みんな 、 知[し]って=知る いる 。 みんな 、 メイ さん に 、 言[い]えない=言う 。 | {みんな Everybody} {知って+いる knows}. {みんな#2+言えない Nobody can tell} {メイ Mei}. | off
+&= good | 小[ちい]さい 光[ひかり] | A Small Light | いる is for people and animals, and ある is for things. 来ないそうです is "I hear it isn't coming". Mimi said what Mei needed to hear: ここに、いるよ.
+^ 人[ひと] や 動物[どうぶつ] に は 「 いる 」 、 もの に は 「 ある 」 を 使[つか]います 。 「 来[こ]ない そう です 」 は 、 ほか の 人[ひと] から 聞[き]いた こと です 。 「 ここ に いる よ 」 は 、 メイ が 一番[いちばん] ほしかった 言葉[ことば] でした 。
+[station wide time=night weather=rain] Ken holds the lamp up beside Mimi's sketchbook, as steady as he can.
+* noise wind
+mimi 120 plain hold,hold hold=sketchbook,both,84 k=.93 g=163
+ken 230 proud hold,down hold=n4lamp,l,80 wear=uniform hat=rail k=.9 g=163
+* wait 1.2
+ミミ> わたし は 、 ここ に 、 いる よ 。 | {わたし I} {いる am} {ここ here}. | write
+* wait 1
+&= oops | もう 一度[いちど] | One More Time | いる is for people and animals, and ある is for things. 来ないそうです is "I hear it isn't coming", and 来なさそうです is "it doesn't look like it". The wind was loud, but the message got through.
+^ 人[ひと] や 動物[どうぶつ] に は 「 いる 」 、 もの に は 「 ある 」 を 使[つか]います 。 「 来[こ]ない そう です 」 は 人[ひと] から 聞[き]いた こと で 、 「 来[こ]なさそう です 」 は 自分[じぶん] が 見[み]て 思[おも]った こと です 。 ミミ は 、 もう 一度[いちど] 、 書[か]きました 。
+[platform wide time=night weather=rain missed=1] Mei stands by bench seven, peering into the dark.
++ bench 220 156 120 back
++ n4seven 270 128 90 back
+mei 96 puzzled up,down wear=overcoat hat=sun
+メイ> … 来[こ]ない=来る 、 ね 。 | ...(It) {来ない isn't coming}, is it?
+* wait .8
+[station wide time=night weather=rain missed=2] Ken holds his arms out, so that Mimi can't leave.
+mimi 110 sweat
+ken 240 shock out,out wear=uniform hat=rail
+ケン> まだ 、 帰[かえ]らないで=帰る ください ！ 風[かぜ] が 、 強[つよ]い です ！ | {ください Please} {帰らないで don't go home} {まだ yet}! The {風 wind} {です is} {強い strong}!
+* wait .8
+[station wide time=night weather=rain] Mimi writes again, in much bigger letters. Ken holds up the lamp.
+* noise wind
+mimi 120 angry hold,hold hold=sketchbook,both,100 k=.93 g=163
+ken 230 sweat hold,down hold=n4lamp,l,80 wear=uniform hat=rail k=.9 g=163
+* wait 1
+ミミ> わたし は 、 ここ に 、 いる よ ！ | {わたし I} {いる am} {ここ here}! | write
+* wait 1
+&= always
+% 同[おな]じ 字[じ] | The Same Handwriting
+[platform wide time=night weather=rain] Mei sees a small light across the tracks. She sits up straight on bench seven.
+* noise wind
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 196 shock pose=sit wear=overcoat hat=sun face=-1
+* wait .8
+メイ> 「 ここ に 、 いる よ 」 … 。 | "(I) {いる am} {ここ here}"...
+mei cry
+* wait .8
+メイ> … うん 。 いる 。 ミミ が 、 いる 。 | ...{うん Yeah}. {いる Here}. {ミミ Mimi} {いる#2 is here}. | whisper
+* wait 1
+[station close time=night weather=rain] Mimi has their hand over their mouth.
+* noise none
+mimi C shock down,mouth ears=up
+ミミ> … 今[いま] 、 わたし 、 返事[へんじ] を した=する ？ | ...Did {わたし I} {返事+した answer} {今 just now}? | think
+* wait 1.2
+[platform wide time=evening cut=fade] The lights have come back on. The wind has stopped. Mei yawns on bench seven.
+* clock 21:00
+* noise crickets
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 196 yawn pose=sit wear=overcoat hat=sun face=-1
+ケン> 電気[でんき] が つきました=つく ！ みなさん 、 お待[ま]たせ しました ！ | The {電気 lights} {つきました came on}! {みなさん Everybody}, {お待たせ+しました thank you for waiting}! | off
+* wait .8
+mei plain
+* wait .8
+mei puzzled chin,down
+メイ> … あれ ？ | ...{あれ Huh}?
+* wait .6
+[platform close time=evening] Mei has stopped moving.
+* noise none
+mei C puzzled hat=sun wear=overcoat
+メイ> わたし 、 さっき … 声[こえ] に 、 出[だ]した=出す ？ | {さっき Earlier}, did {わたし I}... {出した say} (that) {声 out loud}? | whisper
+* wait .8
+メイ> 出[だ]した=出す 。 でも 、 とても 、 小[ちい]さい 声[こえ] だった 。 | (I) {出した did}. {でも But} (it) {だった was} a {とても very} {小さい small} {声 voice}. | whisper
+* wait .8
+メイ> 風[かぜ] も 、 雨[あめ] も 、 強[つよ]かった=強い のに … 。 | {のに Even though} the {風 wind} and the {雨 rain} were {強かった strong}... | whisper
+mei shock
+* sound heartbeat
+* wait 1
+[platform wide time=evening] Slowly, Mei turns to the notice board.
++ n4board3 110 100 92 back
+mei 240 shock face=-1 wear=overcoat hat=sun
+* wait 1
+[platform close time=evening] The creased page on the board. It says, "I can hear."
++ n4board3 170 92 170
+* sound heartbeat
+* mark same
+* wait 1.6
+メイ> … ミミ の 字[じ] と 、 同[おな]じ 。 | ...The {同じ same} as {ミミ Mimi's} {字 handwriting}. | off
+* wait 1.6
+&= next | 聞[き]こえて いた の ？ | Could (You) Hear (Me)?
+[platform close time=dawn] Mei's lips move. She's watching something very carefully.
+* noise platform
+mei C plain hat=sun wear=overcoat
+メイ> … ミミ 。 靴[くつ] の ひも が 、 ほどけて=ほどける いる よ 。 | ...{ミミ Mimi}. (Your) {靴+ひも shoelace} is {ほどけて+いる undone}. | whisper
+* wait .5
+[station close time=dawn] Mimi looks puzzled.
+mimi C puzzled ears=up
+ミミ> え ？ | {え Huh}?
+* sound record-scratch
+? ミミ は 、 どうして 「 ここ に いる よ 」 と 書[か]きました=書く か 。 | メイ の 小[ちい]さい 声[こえ] が 聞[き]こえた=聞こえる から です 。 | メイ が 紙[かみ] に 書[か]いて=書く 頼[たの]んだ=頼む から です 。 | ケン が そう 書[か]いて=書く と 言[い]った=言う から です 。
+= whisper | Mei whispered, だれか、いてくれないかな. Mimi answered before they thought about what that would give away. | Why did Mimi write "I'm right here"?
+^ メイ は 、 とても 小[ちい]さい 声[こえ] で 、 「 だれか 、 いて くれない か な 」 と 言[い]いました 。 ミミ は それ を 聞[き]いて 、 すぐ に 返事[へんじ] を 書[か]きました 。
+? 電車[でんしゃ] は 、 どうして 止[と]まりました=止まる か 。 | 台風[たいふう] が 来[き]た=来る から です 。 | 階段[かいだん] が 壊[こわ]れた=壊れる から です 。 | ケン が 電気[でんき] を 消[け]した=消す から です 。
+= | Ken's announcement said so: 台風のため、電車は、全部、止まりました. | Why did the trains stop?
+^ ケン は 、 「 台風[たいふう] の ため 、 電車[でんしゃ] は 全部[ぜんぶ] 止[と]まりました 」 と 言[い]いました 。 風[かぜ] が とても 強[つよ]かった から です 。
+? メイ は 、 最後[さいご] に 、 何[なに] に 気[き] が つきました=つく か 。 | 「 聞[き]こえます 」 と 書[か]いた=書く の は ミミ だ 、 と いう こと です 。 | 帽子[ぼうし] が なくなった=なくなる 、 と いう こと です 。 | ケン が 紙[かみ] を 書[か]いた=書く 、 と いう こと です 。
+= same | The page on the board and Mimi's signs are in the same handwriting: ミミの字と、同じ。 And nobody else could've heard that whisper. | What did Mei realize at the end?
+^ 掲示板[けいじばん] の 紙[かみ] の 字[じ] と 、 ミミ の 字[じ] は 、 同[おな]じ でした 。 メイ は 、 自分[じぶん] の 小[ちい]さい 声[こえ] が ミミ に 聞[き]こえて いた 、 と 気[き] が つきました 。
+~ 来ないそうです passes on what you've heard. 来なさそうです is your own guess from how things look. In a typhoon, it helps to know which one you're getting.
+^ 「 来[こ]ない そう です 」 は 、 ニュース や ほか の 人[ひと] から 聞[き]いた こと を 伝[つた]える 言[い]い方[かた] です 。 「 来[こ]なさそう です 」 は 、 様子[ようす] を 見[み]て 、 自分[じぶん] で そう 思[おも]った とき の 言[い]い方[かた] です 。
