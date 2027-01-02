@@ -109,6 +109,13 @@
 @ season 1 8 | だれ の 昼[ひる]ごはん ？ | Whose Lunch?
 @ about Every day at noon, Mike buys one fish with one coin. And every day, Mike's stomach growls all the way home. So who's eating the fish?
 
+## check-your-pockets | N5 | ポケット を 見[み]て ください | Check Your Pockets
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme check-your-pockets
+@ watch in order
+@ season 1 8 | わたし より | From Me
+@ about At the dry cleaner's, Mei checks everybody's pockets but her own. Then she finds a note in her coat that knows what today is like. It's in her own handwriting, and she doesn't remember writing it.
+
 ## the-cat-who-took-the-bus | N5 | バス に 乗[の]った 猫[ねこ] | The Cat Who Took the Bus
 @ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
 @ theme the-cat-who-took-the-bus

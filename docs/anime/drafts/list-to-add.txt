@@ -1,4 +1,1 @@
-  { id: 'a-pockets-1', level: 'N5', series: 'check-your-pockets', showJa: 'ポケット を 見[み]て ください', show: 'Check Your Pockets', n: 1, title: '寒[さむ]い 日[ひ] の わたし', en: 'Me, on a Cold Day', mins: 4, file: 'check-your-pockets-01.txt', star: ['mei', 'umeko'], bg: 'xn5qstreet' },
-  { id: 'a-pockets-2', level: 'N5', series: 'check-your-pockets', showJa: 'ポケット を 見[み]て ください', show: 'Check Your Pockets', n: 2, title: '雪[ゆき] の 日[ひ] の わたし', en: 'Me, on a Snowy Day', mins: 4, file: 'check-your-pockets-02.txt', star: ['mei', 'jun'], bg: 'xn5qshopdark' },
-  { id: 'a-pockets-3', level: 'N5', series: 'check-your-pockets', showJa: 'ポケット を 見[み]て ください', show: 'Check Your Pockets', n: 3, title: '三十一日[さんじゅういちにち]', en: 'The Thirty-First', mins: 4, file: 'check-your-pockets-03.txt', star: ['umeko', 'jun'], bg: 'xn5qshop' },
-  { id: 'a-pockets-4', level: 'N5', series: 'check-your-pockets', showJa: 'ポケット を 見[み]て ください', show: 'Check Your Pockets', n: 4, title: '元気[げんき] じゃない 日[ひ] の わたし', en: 'Me, on a Bad Day', mins: 4, file: 'check-your-pockets-04.txt', star: ['mei', 'jun'], bg: 'xn5qbedam' },
+
