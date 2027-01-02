@@ -44,7 +44,7 @@ export const PROPS = w(`
   n3seatickets n3slipper n3micstand n3party n3ricecooker
   n3cookersmall n3cookeropen
   n3notebook n3pencilcase n3pencilnote n3log n3complaint
-  n3cake n3cakeplate n3cakeslice n3present n3torch
+  n3cake n3cakeplate n3cakeslice n3present n3torch n3torchoff n3cakebox
   n3textbook n3logbook n3dark n3eyes n3beam n3pawcup
   n3redtag n3gloves n3boxlid n3pawpresent
   n2formview n2formflat n2formcorner n2maze n2record n2recordbig n2button n2jacket n2jacketok n2drawer n2light n2shoe n2tenshoes n2sole n2label n2feetmei n2feetjii n2shoebag n2mixed n2slotwall n2bush n2madeshoe n2redshoe n2blueshoe
@@ -59,7 +59,7 @@ export const HELD = w(`
   dumbbell stopwatch salt alarm alarmring coffee devil oldphoto classphoto resignation oldticket
   openbook stampbook sketchbook memo form formsealed formblank namelist trainplan resignback papercup papercuphot hanko taiyaki ruler redpencil envelope
   x0mikan x0scarf x0folded x0foldquilt
-  n3redumbrella n3redheld n3sign n3mikan n3mikanbag n3number n3handset n3watercup n3tissues n3seatickets n3slipper n3ricecooker n3cookersmall n3pencilcase n3cakeplate n3cakeslice n3torch n3textbook n3logbook n3present n3letternew n3letterold
+  n3redumbrella n3redheld n3sign n3mikan n3mikanbag n3number n3handset n3watercup n3tissues n3seatickets n3slipper n3ricecooker n3cookersmall n3pencilcase n3cakeplate n3cakeslice n3torch n3torchoff n3cakebox n3textbook n3logbook n3present n3letternew n3letterold
   n2formview n2record n2jacket n2jacketok n2label n2shoebag
   n5pad n5fishbook n5croquette n5half n5coins
   n4resume n4radio n4paint

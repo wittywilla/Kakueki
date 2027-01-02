@@ -344,7 +344,7 @@ mei cry
 運転士> … どうして 、 知[し]って=知る いる の ？ お父[とう]さん の 歌[うた] な のに 。 | ...How does anybody know it? It's Dad's song.
 * wait 2
 &= next | 間違[まちが]い電話[でんわ] | Wrong Number, Right Person
-[station wide time=night] Harada, a man in an orange shirt, sits on the bench with a phone to his ear.
+[station wide time=night] Harada, a man in a polo shirt, sits on the bench with a phone to his ear.
 * clock 23:55
 * noise evening
 + bench 190 162 140 back

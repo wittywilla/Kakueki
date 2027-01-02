@@ -21,7 +21,7 @@
 @ word おきます | to do something for now, or ahead of time
 @ word かけ直[なお]し | calling back
 @ word ころ | when, around the time
-[station wide time=night] Harada, a man in an orange shirt, sits on the bench with a phone beside him.
+[station wide time=night] Harada, a man in a polo shirt, sits on the bench with a phone beside him.
 * clock 23:55
 * noise evening
 + bench 190 162 140 back
@@ -38,7 +38,7 @@ goro shock
 * wait 1.4
 原田> 知[し]らない=知る 番号[ばんごう] だ 。 こんな 時間[じかん] に … 。 | I don't know this number. And at this hour... | off
 [station mid time=night] Harada picks up the phone and answers.
-goro 170 puzzled cheek,down hold=phone,l,38
+goro 170 puzzled cheek,down hold=phone,l,38 face=1
 原田> はい 、 もしもし 。 | Yes, hello?
 * wait .8
 男の人> … ゆうこ か 。 切[き]らないで=切る くれ 。 お父[とう]さん だ 。 | ...Yuko? Don't hang up. It's Dad. | phone
@@ -136,7 +136,7 @@ goro 164 cry cheek,down hold=phone,l,38
 * wait .8
 男の人> … わたし と 同[おな]じ です ね 。 | ...Just like me. | phone
 [station mid time=night] Harada holds the phone to the side of his face.
-goro 170 sad cheek,down hold=phone,l,38
+goro 170 sad cheek,down hold=phone,l,38 face=1
 男の人> 娘[むすめ] の 新[あたら]しい 番号[ばんごう] は 、 知[し]って=知る いる ん です 。 看護師[かんごし] で ね 。 今[いま] 、 休[やす]み時間[じかん] の はず です 。 | I do have her new number. She's a nurse, you see. She should be on her break now. | phone
 goro shock
 原田> じゃあ 、 かけて=かける ください ！ 今[いま] すぐ ！ | Then call her! Right now!
@@ -173,7 +173,7 @@ jii 140 angry wear=yukata cheek,down hold=n3handset,l,80 face=1
 jii 140 sweat cheek,out
 男の人> … 手[て] が 、 うるさい です 。 | ...My hand won't keep quiet.
 [station mid time=night] Harada smiles at the phone.
-goro 170 happy cheek,down hold=phone,l,38
+goro 170 happy cheek,down hold=phone,l,38 face=1
 原田> 大丈夫[だいじょうぶ] です 。 練習[れんしゅう] は 、 もう 十分[じゅうぶん] です よ 。 | You'll be fine. You've practiced enough.
 &= oops | かけ直[なお]し | Calling Back | きっと、まだ怒っています was too honest. 怒っているかもしれません, "she may be", would have left him a little room to hope. Harada had to call him back.
 ^ 「 きっと 怒[おこ]って います 」 は 、 少[すこ]し 強[つよ]すぎました 。 「 怒[おこ]って いる かもしれません 」 なら 、 希望[きぼう] が 残[のこ]ります 。 原田[はらだ] さん は 、 急[いそ]いで かけ直[なお]しました 。
@@ -215,7 +215,7 @@ attendant shock
 goro shock
 * wait .6
 [station close time=night] Harada presses the phone close to his ear.
-goro C! sweat cheek,down hold=phone,l,38
+goro C! sweat cheek,down hold=phone,l,38 face=1
 男の人> 出[で]ました=出る ！ ゆうこ が 、 出[で]ました=出る ！ | She answered! Yuko answered! | phone
 * mark late
 原田> なんて 言[い]って=言う いました=いる か ！ | What did she say?
@@ -240,7 +240,7 @@ goro shock
 * clock 0:00
 * noise none
 + lasttrainopen 170 200 130 back
-goro 170 sweat cheek,down hold=phone,l,38
+goro 170 sweat cheek,down hold=phone,l,38 face=1
 * sound phone-ring
 * wait 1.2
 原田> … も 、 もしもし 。 わたし だ けど 。 番号[ばんごう] が 変[か]わって=変わる … 。 | ...H-hello? It's me. I've got a new number...
