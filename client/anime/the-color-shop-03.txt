@@ -1,0 +1,235 @@
+# a-n5-tcs-3 | N5 | 黄色[きいろ] を 少[すこ]し | A Little Yellow
+@ kind anime
+@ series the-color-shop 3
+@ subtitles on
+@ about A crow as black as night only wants a little yellow. Gray thinks they know why. They're wrong.
+@ stamp soft double #C8891E #3F3D6B | 黄色 | A LITTLE YELLOW | bulb 50 54 120
+@ cast はいいろ haiiro I Gray
+@ cast ヤギさん yagi J Yagi
+@ cast クロさん kuro U Kuro
+@ cast ケロ kero Y Kero
+@ cast ペニー penny M Penny
+@ cast ホシロ先生 hoshiro D Hoshiro
+@ word ヤギさん | Yagi (a goat)
+@ word ヤギ | a goat; Yagi
+@ word はいいろ | Gray
+@ word えっ | huh?
+@ word あっ | oh!
+@ word 思[おも]い出[で] | a memory
+@ word 灰色[はいいろ] | gray
+@ word では | well then
+@ word びん | a jar; a bottle
+@ word クロさん | Kuro
+@ word ホシロ先生[せんせい] | Hoshiro
+@ word クロ | Kuro
+@ word うち | a house; home
+@ word 痛[いた]い | ouch; it hurts
+@ word 電気[でんき] | a light
+@ word 窓[まど] | a window
+@ word お母[かあ]さん | a mother
+@ word 子[こ]ども | a child
+@ word うーん | hmm
+% 暗[くら]い 道[みち] | A Dark Street
+[xn5bdarkalley wide] The alley at night. The lamp on the corner is out. The gray cat is walking to work, and can't see a thing.
+* noise evening
++ xn5bpostoff 206 158 96 back
+haiiro 30 sweat from=left by=walk in=2
+* wait .6
+haiiro 176 by=walk in=2.4
+* sound thump
+haiiro dizzy
+はいいろ> 痛[いた]い ！ | Ouch!
+* wait .8
+kuro 290 plain from=right by=walk in=1.6
+haiiro shock
+クロさん> こんばんは 。 | Good evening.
+* wait .6
+はいいろ> … だれ です か 。 黒[くろ]い です 。 見[み]えません=見える 。 | ...Who's there? It's black. I can't see you.
+クロさん> はい 。 わたし は 、 黒[くろ]い です 。 | That's right. I *am* black.
+* sound rimshot
+* wait .8
+* titles
+% どう です か | How Is It?
+[xn5bdarkalley mid] The crow looks up at the lamp. It's dark, and so is everything under it.
+* noise evening
++ xn5bpostoff 171 212 128 back
+haiiro 92 sweat
+kuro 250 plain
+?> クロさん | この 道[みち] は 、 どう です か 。 | What do you think of this street? | はいいろ
+- right | 暗[くら]い です 。 | It's dark.
+- near | 暗[くら]かった=暗い です 。 | It was dark. | 「 暗[くら]かった=暗い 」 ？ 今[いま] も 、 暗[くら]い です よ 。 | It was? It still is, you know.
+- wrong | 明[あか]るい です 。 | It's bright. | 明[あか]るい ？ … では 、 先[さき] に 、 どうぞ 。 | Bright? ...Then after you.
+[xn5bdarkalley wide missed=1] The cat takes one proud step forward, straight into the lamp post again.
++ xn5bpostoff 206 158 96 back
+haiiro 190 dizzy
+kuro 290 sweat
+* sound thump
+はいいろ> … 暗[くら]い です 。 | ...It's dark.
+* wait .8
+[xn5bcolors wide] In the shop. The crow stands very straight in front of the goat.
+* noise home
+haiiro 60 puzzled
+kuro 166 plain
+yagi 276 happy
+クロさん> 黄色[きいろ] を 、 少[すこ]し 、 ください 。 | A little yellow, please.
+* wait .4
+haiiro proud
+はいいろ> わかりました=わかる ！ 黒[くろ] は 、 いや です ね ！ 黄色[きいろ] に なりたい=なる です ね ！ | I get it! You don't like black! You want to be yellow!
+* wait .8
+kuro shock
+クロさん> えっ ？ いいえ 。 | What? No.
+kuro happy
+クロさん> 黒[くろ] は 、 いい 色[いろ] です 。 夜[よる] の 色[いろ] です 。 | Black's a good color. It's the color of the night.
+* mark black
+haiiro shock
+* wait 1
+% 黄色[きいろ]い 窓[まど] | A Yellow Window
+[xn5bcolors mid] The goat shuts his eyes. The crow's voice is very low.
+* noise none
+kuro 92 plain
+yagi 250 happy
+ヤギさん> では 、 黄色[きいろ] の 思[おも]い出[で] を … 。 | Then a yellow memory, please...
+クロさん> 子[こ]ども の とき 、 夜[よる] 、 遅[おそ]く=遅い 帰[かえ]りました=帰る 。 | When I was a child, I came home late one night.
+[xn5byellowwindow wide] A black night and a small house. One window is bright yellow. In it there's the shape of somebody waiting.
+* noise wind
+kuro 50 plain k=.66
+* wait 1.2
+クロさん> とても 、 暗[くら]かった=暗い です 。 でも 、 うち の 窓[まど] が 、 黄色[きいろ] でした=です 。 | It was very dark. But the window of our house was yellow. | off
+* wait .6
+クロさん> お母[かあ]さん が 、 いました=いる 。 | My mother was there. | off
+* wait 1.6
+[xn5bcolors mid] Nobody speaks for a while. The cat rubs their eyes with a paw.
+* noise home
+haiiro 92 cry
+kuro 250 plain
+はいいろ> その 思[おも]い出[で] は 、 もう 、 ありません=ある か 。 ヤギ さん が 、 聞[き]きました=聞く から … 。 | Is that memory gone now? Because Yagi listened to it...
+kuro happy
+* wait .6
+クロさん> あります=ある よ 。 今[いま] は 、 三人[さんにん] で 、 持[も]って=持つ います=いる 。 | It's still here. Now three of us have it.
+* mark three
+* wait 1
+haiiro shock
+* wait 1
+[xn5bcolors wide] The goat puts a jar of yellow on the floor, and next to it, a small light bulb.
+* noise home
+yagi 276 happy
+kuro 176 happy
+haiiro 60 puzzled
++ xn5bjaryellow 226 182 74
++ xn5bbulboff 118 178 52
+* sound put-down
+はいいろ> … 何[なに] に 、 使[つか]います=使う か 。 | ...What's it for?
+クロさん> あの 道[みち] の 、 電気[でんき] です 。 | The light on that street.
+* wait .8
+haiiro love
+* wait .8
+[xn5bdarkalley wide] The corner of the alley. The crow drops something yellow into the lamp. And the whole street turns gold.
+* noise evening
++ xn5bpostoff 206 158 96 back id=post
+haiiro 76 plain
+kuro 276 plain
+* wait 1
+* hide post
++ xn5bposton 206 158 96 back
+* sound sparkle
+haiiro love
+kuro happy
+* wait 1.6
+[xn5bdarkalley mid] The crow looks at the light for a long time. Then he looks at his own dark window across the street.
+* noise evening
++ xn5bposton 171 212 128 back
+haiiro 92 happy
+kuro 250 sad
+クロさん> わたし の うち に は 、 だれ も 、 いません=いる 。 | There's nobody at my house.
+* wait 1
+haiiro sad
+クロさん> でも 、 この 道[みち] は 、 明[あか]るい です 。 … いい です ね 。 | But this street is bright. ...That's nice.
+* wait 1.2
+kuro plain
+?> クロさん | … ただいま 。 | ...I'm home. | はいいろ
+- right | おかえり なさい 。 | Welcome home.
+- near | いってらっしゃい 。 | Have a good day! | 今[いま] 、 帰[かえ]りました=帰る よ ？ | I've only just come back, you know.
+- wrong | いらっしゃいませ ！ | Welcome to our store! | ここ は 、 店[みせ] です か ？ 道[みち] です よ ？ | Is this a store? It's a street.
+&= good | おかえり なさい | Welcome Home | ただいま is "I'm home", and おかえりなさい is the answer. He hadn't heard it in a long time.
+^ 「 ただいま 」 の 答[こた]え は 、 「 おかえり なさい 」 です 。
+[xn5bdarkalley mid] The crow doesn't move. One tear runs down his beak, and it's yellow in the lamplight.
+* noise evening
++ xn5bposton 171 212 128 back
+haiiro 92 happy
+kuro 250 cry
+* wait 1.8
+クロさん> … もう 一度[いちど] 、 お願[ねが]い します=する 。 | ...Could you say that again?
+haiiro laugh
+はいいろ> おかえり なさい ！ | Welcome home!
+* wait 1
+&= oops | いってらっしゃい ！ | Have a Good Day! | To ただいま, you say おかえりなさい. いってらっしゃい is for somebody who's leaving, and いらっしゃいませ is for customers.
+^ 帰[かえ]った 人[ひと] に は 、 「 おかえり なさい 」 と 言[い]います 。
+[xn5bdarkalley wide] The crow turns around politely and starts to leave again. The cat runs after him.
+* noise evening
++ xn5bposton 206 158 96 back
+haiiro 76 happy
+kuro 250 puzzled
+kuro 310 by=walk in=1.6
+クロさん> … では 、 行[い]きます=行く … 。 | ...Well, I'll be off, then...
+haiiro 140 shock by=run in=.8
+はいいろ> ちがいます=違う ！ おかえり なさい ！ おかえり なさい ！ | No! Welcome home! Welcome home!
+kuro shock
+* wait .6
+kuro cry
+* wait 1
+&= always
+% 明[あか]るい 道[みち] | A Bright Street
+[xn5bdarkalley wide] The next night. The lamp is shining. A small frog and a small penguin stop under it on their way home.
+* noise evening
++ xn5bposton 206 158 96 back
+kero 60 happy
+penny 120 happy
+kuro 290 happy
+ケロ> ただいま ！ | I'm home!
+ペニー> ただいま ！ | I'm home!
+kuro laugh
+クロさん> おかえり なさい 。 | Welcome home.
+* wait 1
+[xn5bdarkalley mid] The crow and the cat, side by side under the lamp.
+* noise evening
++ xn5bposton 171 212 128 back
+haiiro 92 happy
+kuro 250 plain
+クロさん> 黒[くろ] は 、 夜[よる] の 色[いろ] 。 黄色[きいろ] は 、 窓[まど] の 色[いろ] 。 | Black's the color of night. Yellow's the color of a window.
+kuro puzzled
+クロさん> 灰色[はいいろ] は 、 何[なん] の 色[いろ] です か 。 | What's gray the color of?
+* mark gray
+haiiro shock
+* wait 1.6
+haiiro sad
+はいいろ> … わかりません=わかる 。 | ...I don't know.
+* wait 1.2
+[xn5bcolorfront wide] Outside the shop. Something small and white comes down out of the dark. Then another one.
+* noise wind
+haiiro 40 plain
+* weather snow
+* wait 1.6
+はいいろ> … 白[しろ]い 。 | ...It's white.
+* wait 1
+&= before | 二[ふた]つ の 青[あお] | Two Blues
+[xn5bcolors wide] The cat and the goat in front of the shelves, and the empty place between black and white.
+* noise home
+haiiro 80 puzzled
+yagi 262 plain
+はいいろ> ヤギ さん 。 ここ は 、 何色[なにいろ] でした=です か 。 | Yagi, what color was here?
+ヤギさん> … お茶[ちゃ] が 、 冷[つめ]たい です ね 。 | ...The tea's cold, isn't it?
+&= next | 何[なに] も ありません=ある | There's Nothing in This Jar
+[xn5bsnow wide] Snow. An owl in round glasses holds up a jar that looks empty.
+hoshiro 170 happy hold,down hold=xn5bjarwhite,l,60
+ホシロ先生> 白[しろ] が 、 ほしい です 。 | I'd like some white.
+? クロ さん は 、 どうして 黄色[きいろ] が ほしかった=ほしい です か 。 | 道[みち] の 電気[でんき] に 使[つか]いたい=使う から 。 | 黄色[きいろ] に なりたい=なる から 。 | 窓[まど] を 塗[ぬ]りたい=塗る から 。
+= black | 黒は、いい色です: Kuro likes being black. The yellow was for the lamp on the corner. | Why did Kuro want yellow?
+^ 黒[くろ] は いい 色[いろ] です 。 黄色[きいろ] は 、 暗[くら]い 道[みち] の ため です 。
+? 思[おも]い出[で] を 話[はな]しました=話す 。 思[おも]い出[で] は 、 どう なりました=なる か 。 | みんな が 持[も]って=持つ います=いる 。 | なくなりました=なくなる 。 | ヤギ さん が 一人[ひとり] で 持[も]って=持つ います=いる 。
+= three | 三人で、持っています: nothing was taken. Kuro still has it, and now Yagi and Gray do too. | He told his memory. What happened to it?
+^ 話[はな]す と 、 思[おも]い出[で] は 、 なくなりません 。 大[おお]きく なります 。
+? 「 灰色[はいいろ] は 、 何[なん] の 色[いろ] です か 」 。 猫[ねこ] は 、 何[なん] と 言[い]いました=言う か 。 | 「 わかりません=わかる 」 | 「 夜[よる] の 色[いろ] です 」 | 「 いや です 」
+= gray | Gray didn't know. It's a question they'll have to answer sooner or later. | Kuro asked what gray is the color of. What did the cat say?
+^ 猫[ねこ] は 、 まだ 知[し]りません 。
+~ For い adjectives, the past is かった: 暗いです (it's dark), 暗かったです (it was dark). Colors like 黄色 use でした: 黄色でした.
+^ 「 暗[くら]い 」 は 今[いま] 、 「 暗[くら]かった 」 は 前[まえ] の こと です 。

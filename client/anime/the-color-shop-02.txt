@@ -1,0 +1,207 @@
+# a-n5-tcs-2 | N5 | 二[ふた]つ の 青[あお] | Two Blues
+@ kind anime
+@ series the-color-shop 2
+@ subtitles on
+@ about A penguin asks for the blue of the sky. They've never been up there. But they've been somewhere just as blue.
+@ stamp soft double #3F7FC4 #8CCBEA | 青 | TWO BLUES | jar 50 54 130
+@ cast はいいろ haiiro I Gray
+@ cast ヤギさん yagi J Yagi
+@ cast ペニー penny M Penny
+@ cast クロさん kuro U Kuro
+@ person blueears animal=cat,gray looks=either top=turtleneck,black legs=longskirt,gray shoes=black accent=ears,sky
+@ word ヤギさん | Yagi (a goat)
+@ word ヤギ | a goat; Yagi
+@ word はいいろ | Gray
+@ word えっ | huh?
+@ word あっ | oh!
+@ word 思[おも]い出[で] | a memory
+@ word 灰色[はいいろ] | gray
+@ word では | well then
+@ word びん | a jar; a bottle
+@ word 空[そら] | the sky
+@ word ペニー | Penny
+@ word クロさん | Kuro
+@ word 耳[みみ] | an ear
+@ word うーん | hmm
+@ word お客[きゃく]さん | a customer
+@ word おもしろい | interesting; funny
+@ word よね | right?; isn't it
+@ word 飛[と]ぶ | to fly
+% 空[そら] の 青[あお] | The Blue of the Sky
+[xn5bcolors wide] The gray cat is dusting the jars, one by one. A small penguin comes in and stands as tall as they can.
+* noise home
+haiiro 70 proud
+yagi 282 plain
+* sound door-slide
+penny 176 happy from=left by=walk in=2
+ペニー> 青[あお] を ください 。 | I'd like blue, please.
+haiiro happy
+はいいろ> いらっしゃいませ ！ はい 、 青[あお] です ね ！ | Welcome! Blue, right!
+* wait .4
+[xn5bcolors mid] The cat holds up two jars, one in each paw: one dark blue, one light blue.
+* noise home
+haiiro 92 happy out,out
++ xn5bjarblue 20 162 74
++ xn5bjarsky 166 162 74
+penny 250 puzzled g=240
+はいいろ> 青[あお] は 、 二[ふた]つ あります=ある 。 空[そら] の 青[あお] と 、 海[うみ] の 青[あお] 。 | We have two blues. The blue of the sky, and the blue of the sea.
+* mark two
+penny happy
+ペニー> 空[そら] ！ 空[そら] の 青[あお] が 、 いい です ！ | The sky! I want the blue of the sky!
+* wait .6
+* titles
+% 飛[と]びません=飛ぶ | I Don't Fly
+[xn5bcolors mid] The goat has a cup of tea in his hand. It's been cold for an hour.
+* noise home
+haiiro 92 proud
+yagi 250 plain hold,down hold=tea,l,60
+* wait .6
+?> ヤギさん | お客[きゃく]さん は 、 どんな 青[あお] が 、 ほしい です か 。 | What kind of blue does our customer want? | はいいろ
+- right | 空[そら] の 青[あお] が 、 ほしい です 。 | The blue of the sky.
+- near | 空[そら] は 、 青[あお]い です 。 | The sky is blue. | そう です ね 。 … で 、 お客[きゃく]さん は ？ | It is, isn't it? ...And the customer?
+- wrong | 海[うみ] の 青[あお] が 、 ほしい です 。 | The blue of the sea. | 海[うみ] ？ … おもしろい です ね 。 | The sea? ...Now that's interesting.
+[xn5bcolors wide missed=1] The penguin jumps up and down, pointing at the ceiling.
+yagi 282 happy
+haiiro 70 sweat
+penny 176 angry up,up
+ペニー> 空[そら] です ！ 上[うえ] です ！ 上[うえ] ！ | The sky! It's up! Up!
+* wait .6
+[xn5bcolors wide] The goat bends down a little, so that his eyes are level with the penguin's.
+* noise home
+yagi 262 happy
+haiiro 60 plain
+penny 176 happy
+ヤギさん> では 、 空[そら] の 思[おも]い出[で] を 、 話[はな]して=話す ください 。 | Then please tell me a memory of the sky.
+* wait .8
+penny plain
+* wait .8
+penny sad
+ペニー> … ありません=ある 。 | ...I don't have one.
+* wait 1
+ペニー> わたし は 、 鳥[とり] です 。 でも 、 飛[と]びません=飛ぶ 。 | I'm a bird. But I don't fly.
+* wait 1
+haiiro sad
+ペニー> だから 、 空[そら] が 、 ほしい です 。 | That's why I want the sky.
+* wait 1.4
+% 海[うみ] の 中[なか] | In the Sea
+[xn5bcolors mid] The cat knows how this feels. They crouch down beside the penguin.
+* noise none
+haiiro 92 plain
+penny 250 sad g=240
+はいいろ> … わたし も 、 赤[あか]い 思[おも]い出[で] が 、 ありませんでした=ある 。 | ...I didn't have a red memory, either.
+はいいろ> 青[あお]い 思[おも]い出[で] は 、 あります=ある か 。 空[そら] じゃ ない 、 青[あお] 。 | Do you have a blue one? A blue that isn't the sky.
+penny puzzled
+ペニー> うーん 。 … 海[うみ] ？ 海[うみ] は 、 毎日[まいにち] です 。 | Hmm. ...The sea? I'm in the sea every day.
+* wait .6
+[xn5bundersea wide] Deep blue on every side. The penguin shoots through the water like a small torpedo, with bubbles all around.
+* noise waves
+penny 60 happy pose=fly
+penny 258 by=slide in=4
+* sound whoosh
+ペニー> 水[みず] の 中[なか] で 、 わたし は 、 とても 速[はや]い です 。 | In the water, I'm really fast. | off
+* wait .6
+[xn5bundersea wide] The penguin rolls over and comes back the other way, faster. There's nothing above them and nothing below them, only blue.
+* noise waves
+penny 258 laugh pose=fly
+penny 82 by=slide in=3
+* sound whoosh
+ペニー> 上[うえ] も 、 下[した] も 、 右[みぎ] も 、 左[ひだり] も 、 青[あお]い です 。 | It's blue above, and below, and right, and left. | off
+* mark around
+* wait 1.2
+[xn5bcolors mid] The goat still has his eyes shut. The cat's mouth is open.
+* noise home
+haiiro 92 shock
+penny 250 happy g=240
+* wait 1
+penny puzzled
+?> ペニー | … え ？ わたし は 、 飛[と]びます=飛ぶ か 。 | ...Huh? Do I fly? | はいいろ
+- right | はい 。 海[うみ] の 中[なか] で 、 飛[と]びます=飛ぶ 。 | Yes. You fly in the sea.
+- near | はい 。 海[うみ] の 上[うえ] で 、 飛[と]びます=飛ぶ 。 | Yes. You fly over the sea. | 上[うえ] ？ わたし 、 重[おも]い です よ ？ | Over it? I'm heavy, you know.
+- wrong | いいえ 。 飛[と]びません=飛ぶ 。 | No, you don't fly. | … です よね 。 でも 、 一回[いっかい] だけ ！ | ...I thought so. But let me try, just once!
+&= good | 海[うみ] の 空[そら] | A Sky in the Sea | 海の中 is "in the sea", and 海の上 is "over the sea". For a penguin, the first one is the sky.
+^ ペニー の 空[そら] は 、 海[うみ] の 中[なか] に あります 。
+[xn5bcolors wide] The penguin holds both wings out and looks at them, first one, then the other, as if they were new.
+* noise home
+penny 176 shock out,out
+haiiro 60 happy
+yagi 282 happy
+* wait 1.2
+penny love
+ペニー> … 飛[と]びます=飛ぶ 。 わたし 、 毎日[まいにち] 、 飛[と]びます=飛ぶ ！ | ...I fly. I fly every day!
+* sound sparkle
+* wait 1
+&= oops | 一回[いっかい] だけ | Just Once | 海の中で飛びます is "you fly in the sea". Over the sea is a different matter.
+^ 上[うえ] は 、 ちょっと むずかしい です 。 中[なか] は 、 上手[じょうず] です 。
+[xn5bcolors wide] The penguin jumps as high as they can, with both wings going. It isn't very high.
+* noise home
+penny 176 proud up,up pose=jump
+haiiro 60 shock
+yagi 282 shock
+* sound whoosh
+* wait .6
+penny 176 dizzy pose=floor
+* sound thump
+* wait 1
+ペニー> … 空[そら] は 、 硬[かた]い です 。 | ...The sky's hard.
+はいいろ> … 床[ゆか] です 。 | ...That's the floor.
+* sound rimshot
+haiiro happy
+はいいろ> ペニー さん の 空[そら] は 、 海[うみ] です よ 。 | Your sky's the sea, Penny.
+penny shock
+* wait 1
+&= always
+% 青[あお]い 耳[みみ] | Blue Ears
+[xn5bcolors wide] The penguin hugs the dark blue jar. It's nearly as big as they are.
+* noise home
+penny 170 love
++ xn5bjarblue 226 182 90
+haiiro 60 happy
+yagi 290 happy
+ペニー> 海[うみ] の 青[あお] を 、 ください 。 | I'd like the blue of the sea, please.
+ヤギさん> はい 。 どうぞ 。 | Certainly. Here you are.
+* wait .8
+[xn5bcolors wide] Later. The shop's quiet. The cat is alone with the light blue jar. Their ears are sky blue, and they look very pleased.
+* noise home
+blueears 120 proud
++ xn5bjarsky 190 182 84
+* sound sparkle
+* wait 1.2
+blueears puzzled
+はいいろ> … 青[あお] は 、 ちょっと 、 寒[さむ]い です 。 | ...Blue's a bit cold. | off
+* wait 1
+[xn5bcolors wide] The goat comes back with fresh tea. The cat's ears are gray again. They're looking at the lower shelf, at the empty place between black and white.
+* noise home
+haiiro 44 puzzled
+yagi 262 plain hold,down hold=tea,l,60
+はいいろ> ヤギ さん 。 ここ は 、 何色[なにいろ] でした=です か 。 | Yagi, what color was here?
+* wait 1.4
+yagi sad
+ヤギさん> … お茶[ちゃ] が 、 冷[つめ]たい です ね 。 | ...The tea's cold, isn't it?
+* mark empty
+haiiro shock
+* wait .6
+はいいろ> 今[いま] の お茶[ちゃ] です よ ！ | You only just made it!
+* wait 1
+&= before | 灰色[はいいろ] の 猫[ねこ] | The Gray Cat
+[xn5bcolors wide] The gray cat and the white goat in front of the jars.
+* noise home
+haiiro 80 happy
+yagi 262 happy
+ヤギさん> 思[おも]い出[で] を 一[ひと]つ 、 話[はな]して=話す ください 。 | Please tell me one memory.
+はいいろ> 赤[あか]い 思[おも]い出[で] が 、 一[ひと]つ 、 あります=ある 。 | I have one red memory.
+&= next | 黄色[きいろ] を 少[すこ]し | A Little Yellow
+[xn5bdarkalley wide] A dark corner of the alley. A crow in a purple vest stands under a lamp that isn't on.
++ xn5bpostoff 236 158 96 back
+kuro 140 plain
+クロさん> 黄色[きいろ] を 、 少[すこ]し 、 ください 。 | A little yellow, please.
+? 店[みせ] に 、 青[あお] は 、 いくつ あります=ある か 。 | 二[ふた]つ | 一[ひと]つ | 三[みっ]つ
+= two | 空の青と、海の青: the blue of the sky and the blue of the sea. | How many blues does the shop have?
+^ 空[そら] の 青[あお] と 、 海[うみ] の 青[あお] です 。
+? ペニー は 、 どこ で 飛[と]びます=飛ぶ か 。 | 海[うみ] の 中[なか] | 海[うみ] の 上[うえ] | 店[みせ] の 中[なか]
+= around | Penny's very fast in the water, with blue on every side. That's flying. | Where does Penny fly?
+^ 水[みず] の 中[なか] で 、 とても 速[はや]い です 。 上[うえ] も 下[した] も 青[あお]い です 。
+? 「 ここ は 、 何色[なにいろ] でした=です か 」 と 聞[き]きました=聞く 。 ヤギ さん は 、 答[こた]えました=答える か 。 | いいえ 、 お茶[ちゃ] の 話[はなし] を しました=する 。 | はい 、 青[あお] と 言[い]いました=言う 。 | はい 、 赤[あか] と 言[い]いました=言う 。
+= empty | He talked about the tea instead. Some questions get an answer like that. | Gray asked what color used to be there. Did Yagi answer?
+^ ヤギ さん は 、 答[こた]えません でした 。 どうして です か 。
+~ どんな asks "what kind of": どんな青 (what kind of blue?). The answer can be a noun with の: 海の青 (the blue of the sea).
+^ 「 どんな 」 の 後[あと] に は 、 もの の 名前[なまえ] が 来[き]ます 。

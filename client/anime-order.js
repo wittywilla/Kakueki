@@ -16,7 +16,7 @@ export const ORDER = {
     "What's This?",
     "Mike's Lunch",
     "Ten Little Umbrellas",
-    "Left, Right, Left",
+    "My Left, Your Right",
     "Good Morning, Goodnight",
     "The Color Shop",
     "My Family Is Big",
