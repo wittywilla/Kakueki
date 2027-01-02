@@ -23,7 +23,7 @@
 @ cast ごま goma F Goma
 @ cast だれか pon E Somebody
 @ about Nine rabbits live in one house with one toilet. It's seven in the morning, and somebody's in there. Mitsu counts the family. They're all in the line.
-@ stamp soft double #3F9C94 #D8434E | 九人 一つ | NINE RABBITS | roll 50 50 120
+@ stamp soft double #3F9C94 #D8434E | 九人 一つ | NINE RABBITS | door 50 50 125
 @ word えっ | huh?
 @ word あっ | oh!
 @ word うち | a house; home

@@ -3,7 +3,7 @@
 @ series sunday-is-closed 7
 @ subtitles on
 @ about Six people who don't know what to do with a day off have all come to see Maimai. There's a little door in Maimai's shell, and a paper on it.
-@ stamp soft double #D8434E #C98A12 | 日曜日 休み | CLOSED TODAY | snail 50 50 140
+@ stamp soft double #D8434E #C98A12 | 日曜日 休み | CLOSED TODAY | door 38 50 115; zzz 66 42 80 ink=2
 @ cast マイマイ maimai T Maimai
 @ cast ふみ fumi D Fumi
 @ cast ごろう goro R Gorō

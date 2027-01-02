@@ -3,7 +3,7 @@
 @ series ten-little-umbrellas 4
 @ subtitles on
 @ about A child brings back an umbrella that the station never lent. Somebody's putting umbrellas out at night, so Nozomi stays up to find out who.
-@ stamp soft dotted #7A6A58 #C4303C | かさ 六本 | 6 → 7 | umbrella 46 46 130; paw 74 72 60 ink=2
+@ stamp soft dotted #7A6A58 #C4303C | かさ 六本 | 6 → 7 | umbrella 36 50 105; mike 66 50 100 ink=2
 @ person nozomi hair=bob,dark skin=2 looks=either top=vest,green,white legs=pants,navy shoes=black
 @ cast のぞみ nozomi P Nozomi
 @ cast ミケ mike n Mike

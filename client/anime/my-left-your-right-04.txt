@@ -3,7 +3,7 @@
 @ series my-left-your-right 4
 @ subtitles on
 @ about Somebody's hiding behind a tree. So is somebody else. On this street, everybody seems to be hiding from somebody.
-@ stamp soft double #7DB46C #C8704A | 後ろ | BEHIND YOU | pot 50 56 130
+@ stamp soft double #7DB46C #C8704A | 後ろ | BEHIND YOU | tree 50 50 130
 @ person yui hair=sideponytail,brown skin=3 looks=feminine age=child top=overalls,green,white legs=pants,green shoes=yellow
 @ cast ゆい yui M Yui
 @ cast れん kai Y Ren

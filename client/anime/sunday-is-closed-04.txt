@@ -3,7 +3,7 @@
 @ series sunday-is-closed 4
 @ subtitles on
 @ about Maimai's foot hurts, and it's the only one they have. The clinic's closed on Thursday afternoons, but the doctor's in the park, working harder than ever.
-@ stamp soft thick #4E947F #6E5C7C | 木曜日 午後 | THURSDAY | clock 46 48 120; snail 76 74 56 ink=2
+@ stamp soft thick #4E947F #6E5C7C | 木曜日 午後 | THURSDAY | clock 50 50 120
 @ cast マイマイ maimai T Maimai
 @ cast プリヤ先生 priya Q Dr. Priya
 @ word プリヤ先生[せんせい] | Dr. Priya

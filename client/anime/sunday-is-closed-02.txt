@@ -3,7 +3,7 @@
 @ series sunday-is-closed 2
 @ subtitles on
 @ about Maimai wants a nice shiny shell, but the barber's closed on Tuesdays. The barber's outside, in a woolly hat, and he won't take it off.
-@ stamp soft dashed #3A66A8 #D8434E | 火曜日 休み | TUESDAY | scissors 44 50 120; snail 74 72 60 ink=2
+@ stamp soft dashed #3A66A8 #D8434E | 火曜日 休み | TUESDAY | scissors 50 50 125
 @ cast マイマイ maimai T Maimai
 @ cast ごろう goro R Gorō
 @ word とこや | a barbershop; a barber

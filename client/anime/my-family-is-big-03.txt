@@ -23,7 +23,7 @@
 @ cast ごま goma F Goma
 @ cast ポン pon E Pon
 @ about A family photo with one face too many. Mitsu asks who it is, and everybody says it's somebody else's friend.
-@ stamp soft double #4A4658 #F0BE3C | 写真 | SAY CHEESE | timer 50 50 110
+@ stamp soft double #4A4658 #F0BE3C | 写真 | SAY CHEESE | camera 50 50 130
 @ word えっ | huh?
 @ word あっ | oh!
 @ word うち | a house; home

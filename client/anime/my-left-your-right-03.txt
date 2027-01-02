@@ -3,7 +3,7 @@
 @ series my-left-your-right 3
 @ subtitles on
 @ about Yui and Ren ask a man the way. He asks them the same thing. He's been looking for his own house for an hour, and he's standing in front of it.
-@ stamp soft double #E08A3C #3C8C5A | まっすぐ | STRAIGHT ON | map 50 50 130
+@ stamp soft double #E08A3C #3C8C5A | まっすぐ | STRAIGHT ON | house 38 54 105; tree 68 50 95 ink=2
 @ person yui hair=sideponytail,brown skin=3 looks=feminine age=child top=overalls,green,white legs=pants,green shoes=yellow
 @ cast ゆい yui M Yui
 @ cast れん kai Y Ren

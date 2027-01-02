@@ -19,7 +19,7 @@
 @ cast ごま goma F Goma
 @ cast ポン pon E Pon
 @ about There are ten rice balls and nine rabbits, and nobody comes to eat the last one. Mitsu can't say why it's so quiet. It's a secret.
-@ stamp soft double #D8434E #3F5484 | 秘密 | IT'S A SECRET | nigiri1 50 50 150
+@ stamp soft double #D8434E #3F5484 | 秘密 | IT'S A SECRET | bubble 50 50 130 text=しー
 @ word えっ | huh?
 @ word あっ | oh!
 @ word うち | a house; home

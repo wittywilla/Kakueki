@@ -3,7 +3,7 @@
 @ series my-left-your-right 1
 @ subtitles on
 @ about The rain has washed the name off a letter. It just says "to the house on the right". Yui and Ren both know exactly which one that is.
-@ stamp soft double #3C8C5A #C9652A | 右 左 | WHOSE RIGHT? | envelope 50 50 130
+@ stamp soft double #3C8C5A #C9652A | 右 左 | WHOSE RIGHT? | letter 50 50 130
 @ person yui hair=sideponytail,brown skin=3 looks=feminine age=child top=overalls,green,white legs=pants,green shoes=yellow
 @ cast ゆい yui M Yui
 @ cast れん kai Y Ren

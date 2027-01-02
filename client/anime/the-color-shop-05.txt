@@ -3,7 +3,7 @@
 @ series the-color-shop 5
 @ subtitles on
 @ about Everybody wants gray today, and it's the one color the shop hasn't got. Hoshiro knows where it went.
-@ stamp soft double #8C8FA0 #3A3648 | 灰色 | GRAY, PLEASE | xn5bjarempty 50 54 130
+@ stamp soft double #8C8FA0 #3A3648 | 灰色 | GRAY, PLEASE | cloud 50 50 130
 @ person koneko animal=cat,white looks=either age=small top=tee,white legs=shorts,cream
 @ person mukashi animal=goat,gray looks=masculine age=adult top=suit,brown,red legs=pants,brown shoes=black
 @ person shirokunaru animal=goat,white looks=masculine age=adult top=suit,brown,red legs=pants,brown shoes=black

@@ -3,7 +3,7 @@
 @ series my-left-your-right 5
 @ subtitles on
 @ about The wind takes the letter up into a tree. Everybody on the street comes to help, and everybody's right is somebody's left.
-@ stamp soft double #5A8FB8 #C8704A | 上 下 | UP AND DOWN | xn5bstrawhat 50 50 150
+@ stamp soft double #5A8FB8 #C8704A | 上 下 | UP AND DOWN | hat 50 50 135
 @ person yui hair=sideponytail,brown skin=3 looks=feminine age=child top=overalls,green,white legs=pants,green shoes=yellow
 @ cast ゆい yui M Yui
 @ cast れん kai Y Ren

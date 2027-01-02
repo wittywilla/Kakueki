@@ -3,7 +3,7 @@
 @ series sunday-is-closed 5
 @ subtitles on
 @ about Maimai's feet, or rather foot, needs a hot bath. The bathhouse is closed on Fridays, and the man who heats everybody's water has never been in it.
-@ stamp soft thick #4F8FD0 #C98A12 | 金曜日 | FRIDAY | bath 46 50 120; snail 76 74 56 ink=2
+@ stamp soft thick #4F8FD0 #C98A12 | 金曜日 | FRIDAY | pail 50 58 115; steam 50 34 70 ink=2
 @ cast マイマイ maimai T Maimai
 @ cast マテオ mateo S Mateo
 @ word マテオ | Mateo

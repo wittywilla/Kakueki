@@ -3,7 +3,7 @@
 @ series my-left-your-right 2
 @ subtitles on
 @ about The mail carrier remembers a red door. Yui and Ren find a blue one, a yellow one and a green one, all on the same house.
-@ stamp soft double #D8434E #3F78B5 | 赤いドア | THE RED DOOR | paint 50 50 130
+@ stamp soft double #D8434E #3F78B5 | 赤いドア | THE RED DOOR | door 40 50 115; brush 66 50 90 ink=2
 @ person yui hair=sideponytail,brown skin=3 looks=feminine age=child top=overalls,green,white legs=pants,green shoes=yellow
 @ cast ゆい yui M Yui
 @ cast れん kai Y Ren

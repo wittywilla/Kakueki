@@ -3,7 +3,7 @@
 @ series the-color-shop 4
 @ subtitles on
 @ about An owl wants white, and the white jar looks empty. So did every letter the owl has sent for thirty years.
-@ stamp soft double #7B8AA0 #3A3648 | 白 | WHITE | jar 50 54 130
+@ stamp soft double #7B8AA0 #3A3648 | 白 | WHITE | paper 50 50 120
 @ cast はいいろ haiiro I Gray
 @ cast ヤギさん yagi J Yagi
 @ cast ホシロ先生 hoshiro D Hoshiro

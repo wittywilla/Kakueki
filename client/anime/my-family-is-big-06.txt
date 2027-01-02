@@ -19,7 +19,7 @@
 @ cast ポン pon E Pon
 @ cast ポンのお父さん ponpapa R Pon's Dad
 @ about Breakfast for eleven. In the hall there's a post where the family marks how tall everybody is, and it has one line more than it should.
-@ stamp soft double #D8434E #C98A12 | 六 | SIX | xn5bheights 50 50 90
+@ stamp soft double #D8434E #C98A12 | 六 | SIX | bunny 36 50 105; rice 67 56 85 ink=2
 @ word えっ | huh?
 @ word あっ | oh!
 @ word うち | a house; home

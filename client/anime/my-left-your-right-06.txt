@@ -3,7 +3,7 @@
 @ series my-left-your-right 6
 @ subtitles on
 @ about Yui and Ren find the girl in the big hat. To find the house on the right, they'll have to stand where she was standing.
-@ stamp soft double #3C8C5A #F59AB5 | 右のうち | THE HOUSE ON THE RIGHT | envelope 50 50 130
+@ stamp soft double #3C8C5A #F59AB5 | 右のうち | THE HOUSE ON THE RIGHT | house 38 54 105; letter 69 54 75 ink=2
 @ person yui hair=sideponytail,brown skin=3 looks=feminine age=child top=overalls,green,white legs=pants,green shoes=yellow
 @ cast ゆい yui M Yui
 @ cast れん kai Y Ren

@@ -4,7 +4,7 @@
 @ subtitles on
 @ about Maimai the snail sets out for the museum while it's open, and gets there when it's closed. Somebody's sitting outside who knows that museum better than anyone.
 @ person fumiguard hair=pixie,gray skin=3 age=older top=blazer,navy,white legs=pants,navy shoes=black mark=lines looks=feminine
-@ stamp soft stars #6E5C7C #D8434E | 月曜日 休み | MONDAY | frame 50 48 130; snail 74 74 60 ink=2
+@ stamp soft stars #6E5C7C #D8434E | 月曜日 休み | MONDAY | building 50 50 125
 @ cast マイマイ maimai T Maimai
 @ cast ふみ fumi D Fumi
 @ word 美術館[びじゅつかん] | an art museum

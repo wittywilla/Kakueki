@@ -3,7 +3,7 @@
 @ series sunday-is-closed 3
 @ subtitles on
 @ about The fish shop's closed on Wednesdays, and the fishmonger has gone fishing. He's very good with fish. So why isn't he catching any?
-@ stamp soft double #2F717C #C98A12 | 水曜日 休み | WEDNESDAY | fish 46 48 130; snail 76 74 56 ink=2
+@ stamp soft double #2F717C #C98A12 | 水曜日 休み | WEDNESDAY | fish 50 50 130
 @ cast マイマイ maimai T Maimai
 @ cast しばお shibao B Shibao
 @ word 魚屋[さかなや] | a fish shop; a fishmonger

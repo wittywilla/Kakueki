@@ -19,7 +19,7 @@
 @ cast ごま goma F Goma
 @ cast ポン pon E Pon
 @ about Ten rice balls for nine rabbits. At breakfast nobody can sit still long enough to be counted, and somebody in a red hat is eating very fast.
-@ stamp soft double #4A4658 #7FA9C8 | 十 | TEN | nigiri1 50 50 150
+@ stamp soft double #4A4658 #7FA9C8 | 十 | TEN | rice 50 50 135
 @ word えっ | huh?
 @ word あっ | oh!
 @ word うち | a house; home

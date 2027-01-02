@@ -3,7 +3,7 @@
 @ series the-color-shop 1
 @ subtitles on
 @ about A shop that sells colors doesn't take money. It takes one memory. A gray cat wants red, and hasn't got a red one.
-@ stamp soft double #6E5C7C #D8434E | 色の店 | THE COLOR SHOP | jar 50 54 130
+@ stamp soft double #6E5C7C #D8434E | 色の店 | THE COLOR SHOP | kitten 38 50 110; brush 68 50 90 ink=2
 @ cast はいいろ haiiro I Gray
 @ cast ヤギさん yagi J Yagi
 @ cast ポンタ ponta R Ponta

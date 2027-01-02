@@ -3,7 +3,7 @@
 @ series the-color-shop 6
 @ subtitles on
 @ about The price of a color is a memory. Nobody has ever paid for gray, because nobody has ever remembered it out loud.
-@ stamp soft double #8C8FA0 #D8434E | 灰色 | GRAY | xn5bjargray 50 54 130
+@ stamp soft double #8C8FA0 #D8434E | 灰色 | GRAY | kitten 38 50 110; heart 68 48 75 ink=2
 @ person redtail animal=cat,gray looks=either top=turtleneck,black legs=longskirt,gray shoes=black accent=tail,red
 @ person koneko animal=cat,white looks=either age=small top=tee,white legs=shorts,cream
 @ person mukashi animal=goat,gray looks=masculine age=adult top=suit,brown,red legs=pants,brown shoes=black

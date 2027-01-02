@@ -3,7 +3,7 @@
 @ series the-color-shop 2
 @ subtitles on
 @ about A penguin asks for the blue of the sky. They've never been up there. But they've been somewhere just as blue.
-@ stamp soft double #3F7FC4 #8CCBEA | 青 | TWO BLUES | jar 50 54 130
+@ stamp soft double #3F7FC4 #8CCBEA | 青 | TWO BLUES | penguin 50 44 115; waves 50 74 90 ink=2
 @ cast はいいろ haiiro I Gray
 @ cast ヤギさん yagi J Yagi
 @ cast ペニー penny M Penny

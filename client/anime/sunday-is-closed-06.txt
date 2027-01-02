@@ -3,7 +3,7 @@
 @ series sunday-is-closed 6
 @ subtitles on
 @ about Maimai has six letters that have to arrive tomorrow. The post office is closed, and the last letter has no name on it.
-@ stamp soft thick #C4303C #4F8FD0 | 土曜日 | SATURDAY | letter 46 50 120; snail 76 74 56 ink=2
+@ stamp soft thick #C4303C #4F8FD0 | 土曜日 | SATURDAY | letter 50 50 130
 @ cast マイマイ maimai T Maimai
 @ cast ヌル nur W Nur
 @ cast ふみ fumi D Fumi
