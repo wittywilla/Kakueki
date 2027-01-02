@@ -7,6 +7,7 @@ import { STAFF, STAFF_HEAD } from './manga-staff.js';
 import { THINGS, THING_HEAD } from './anime-things.js';
 import { peopleKit, made, seated, sizeOf, topOf, PEOPLE, ANIMALS } from './anime-people.js';
 import { SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES } from './anime-sets.js';
+import './anime-sets-n1.js';
 import './anime-sets-zero.js';
 import './anime-sets-n3.js';
 import './anime-sets-n2.js';

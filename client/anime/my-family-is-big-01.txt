@@ -56,20 +56,20 @@ mitsu 182 plain k=.62
 yotsuba 206 plain k=.62
 goma 226 plain k=.62
 * wait .8
-みつ> わたし の 家族[かぞく] は 、 大[おお]きい です 。 | My family is big. | think
+みつ> わたし の 家族[かぞく] は 、 大[おお]きい です 。 | {わたし+の My} {家族 family} is {大きい big}. | think
 * wait .4
-みつ> おじいさん 。 お父[とう]さん 、 お母[かあ]さん 。 | There's Grandpa. Dad and Mom. | think
-みつ> いちこ 、 じろう 、 わたし 、 よつば 、 ごま 。 | Ichiko, Jiro, me, Yotsuba and Goma. | think
+みつ> おじいさん 。 お父[とう]さん 、 お母[かあ]さん 。 | There's {おじいさん Grandpa}. {お父さん Dad} and {お母さん Mom}. | think
+みつ> いちこ 、 じろう 、 わたし 、 よつば 、 ごま 。 | {いちこ Ichiko}, {じろう Jiro}, {わたし me}, {よつば Yotsuba} and {ごま Goma}. | think
 [xn5bdining wide] A long low table with a mountain of rice balls. Grandma is making one more.
 * noise home
 baba 240 happy pose=seiza
 + xn5blongtable 170 168 100
 + xn5bnigiri9 130 154 90
 * wait .6
-みつ> それ から 、 おばあさん 。 九人[きゅうにん] です 。 | And Grandma. That's nine of us. | think
+みつ> それ から 、 おばあさん 。 九人[きゅうにん] です 。 | And {おばあさん Grandma}. {それ That}'s {九人 nine of us}. | think
 [xn5bhallused close] The door, with its red dot.
 * noise none
-みつ> トイレ は 、 一[ひと]つ です 。 | There's one toilet. | think
+みつ> トイレ は 、 一[ひと]つ です 。 | There's {一つ one} {トイレ toilet}. | think
 * mark one
 * sound drum-roll
 * wait .8
@@ -81,10 +81,10 @@ mitsu 92 plain
 papa 250 sweat k=1.3
 * wait .6
 お父さん> もう 、 長[なが]い です ね … 。 | This is taking ages...
-?> お父さん | みつ 、 今[いま] 、 何時[なんじ] です か 。 | Mitsu, what time is it? | みつ
-- right | 七時[しちじ] です 。 | It's seven o'clock.
-- near | 七時間[しちじかん] です 。 | It's seven hours. | 七時間[しちじかん] ！ わたし は 、 七時間[しちじかん] 、 待[ま]ちました=待つ か ！ | Seven hours! Have I been waiting for seven hours?
-- wrong | 十時[じゅうじ] です 。 | It's ten o'clock. | 十時[じゅうじ] ！ 会社[かいしゃ] は 、 八時[はちじ] から です ！ | Ten! I start work at eight!
+?> お父さん | みつ 、 今[いま] 、 何時[なんじ] です か 。 | {みつ Mitsu}, {何時 what time} is it? | みつ
+- right | 七時[しちじ] です 。 | It's {七時 seven o'clock}.
+- near | 七時間[しちじかん] です 。 | It's seven hours. | 七時間[しちじかん] ！ わたし は 、 七時間[しちじかん] 、 待[ま]ちました=待つ か ！ | Seven hours! Have {わたし I} been {待ちました waiting} for seven hours?
+- wrong | 十時[じゅうじ] です 。 | It's ten o'clock. | 十時[じゅうじ] ！ 会社[かいしゃ] は 、 八時[はちじ] から です ！ | Ten! I start work at {八時 eight}!
 [xn5bhallused wide missed=1] Dad starts to run, remembers why he's in the line, and runs back.
 jiji 20 plain k=.62
 papa 56 shock k=.62
@@ -104,18 +104,18 @@ jiro 96 angry k=.86
 mitsu 40 plain k=.86
 ichiko 200 angry k=.86
 * sound knock
-いちこ> まだ です か ！ | Aren't you done yet?
+いちこ> まだ です か ！ | Aren't you done {まだ yet}?
 * wait 1.2
 * sound knock
 * wait .8
-じろう> あっ 。 入[はい]って=入る います=いる ね 。 | Oh. Yep, somebody's in there.
+じろう> あっ 。 入[はい]って=入る います=いる ね 。 | {あっ Oh}. Yep, somebody{います 's in there}.
 * mark knock
 * wait .6
 [xn5bhallused mid] Mitsu looks down the line, and counts on their fingers.
 * noise home
 mitsu 92 puzzled
 jiro 250 angry
-みつ> 一人[ひとり] 、 二人[ふたり] 、 三人[さんにん] … 。 | One, two, three... | think
+みつ> 一人[ひとり] 、 二人[ふたり] 、 三人[さんにん] … 。 | {一人 One}, {二人 two}, {三人 three}... | think
 * wait .6
 [xn5bhallused wide] The whole line, from Grandpa to little Goma.
 * noise home
@@ -127,23 +127,23 @@ jiro 156 plain k=.62
 mitsu 182 puzzled k=.62
 yotsuba 206 plain k=.62
 goma 226 plain k=.62
-みつ> ここ に 、 八人[はちにん] 。 | That's eight of us here. | think
+みつ> ここ に 、 八人[はちにん] 。 | That's {八人 eight of us} {ここ here}. | think
 [xn5bdining wide] Grandma, at the table, waves at somebody.
 * noise home
 baba 240 happy down,up pose=seiza
 + xn5blongtable 170 168 100
 + xn5bnigiri9 130 154 90
-みつ> 台所[だいどころ] に 、 おばあさん 。 九人[きゅうにん] 。 | Grandma's in the kitchen. Nine. | think
+みつ> 台所[だいどころ] に 、 おばあさん 。 九人[きゅうにん] 。 | {おばあさん Grandma}'s in the {台所 kitchen}. {九人 Nine}. | think
 * wait .6
 [xn5bhallused mid] Mitsu stops counting. Their ears go stiff.
 * noise none
 mitsu 92 shock
 * sound heartbeat
 * wait 1
-みつ> … みんな 、 います=いる 。 | ...Everybody's here.
+みつ> … みんな 、 います=いる 。 | ...{みんな Everybody}{います 's here}.
 * wait .8
 mitsu sweat
-みつ> じゃあ 、 中[なか] は … だれ です か ？ | Then who's... in there?
+みつ> じゃあ 、 中[なか] は … だれ です か ？ | {じゃあ Then} {だれ who}'s... {中 in there}?
 * mark who
 * sound record-scratch
 * wait 1
@@ -164,15 +164,15 @@ goma 226 shock k=.62
 mitsu 150 puzzled
 pon 420 plain
 * wait 1
-だれか> … すみません 。 | ...Excuse me. | off
+だれか> … すみません 。 | ...{すみません Excuse me}. | off
 mitsu shock
 * wait .6
-だれか> 紙[かみ] が 、 ありません=ある 。 | There isn't any paper. | off
+だれか> 紙[かみ] が 、 ありません=ある 。 | {ありません There isn't} any {紙 paper}. | off
 * wait 1
-?> だれか | … 紙[かみ] 、 お願[ねが]い します=する 。 | ...Could I have some paper, please? | みつ
-- right | はい 、 どうぞ 。 | Sure, here you are.
-- near | はい 、 ください 。 | Yes, please give me some. | … わたし も 、 ありません=ある 。 | ...I haven't got any, either.
-- wrong | いいえ 、 けっこう です 。 | No, thank you. | … えっ 。 こまります=困る … 。 | ...What? But I need some...
+?> だれか | … 紙[かみ] 、 お願[ねが]い します=する 。 | ...Could I have some {紙 paper}, please? | みつ
+- right | はい 、 どうぞ 。 | Sure, {はい here you are}.
+- near | はい 、 ください 。 | {はい Yes}, {ください please} give me some. | … わたし も 、 ありません=ある 。 | ...{わたし I} {ありません haven't got} any, {も either}.
+- wrong | いいえ 、 けっこう です 。 | {いいえ No}, thank you. | … えっ 。 こまります=困る … 。 | ...{えっ What}? But I need some...
 &= good | はい 、 どうぞ | Here You Are | はい、どうぞ is what you say when you hand something over. It works for paper, tea, seats, and anything else somebody needs.
 ^ 「 どうぞ 」 は 、 やさしい 言葉[ことば] です 。
 [xn5bhallused wide] The door opens just a crack. Mitsu rolls the paper across the floor. It goes in, and the door shuts.
@@ -184,7 +184,7 @@ mitsu 120 happy k=.86
 * hide roll
 * sound door-close
 * wait .6
-だれか> ありがとう ！ | Thank you! | off
+だれか> ありがとう ！ | {ありがとう Thank you}! | off
 * wait .8
 &= oops | ください ！ | Please Give Me Some! | どうぞ is for giving, and ください is for asking. When two people say ください, nobody gets anything.
 ^ 「 ください 」 と 言[い]う 人[ひと] が 二人[ふたり] で は 、 紙[かみ] は 来[き]ません 。
@@ -195,10 +195,10 @@ mitsu 120 puzzled k=.86
 + xn5bleaf 214 174 60
 * wait 1.2
 mitsu shock
-みつ> … 葉[は]っぱ ？ | ...A leaf?
+みつ> … 葉[は]っぱ ？ | ...A {葉っぱ leaf}?
 * wait .6
 mitsu sweat
-みつ> あっ ！ 紙[かみ] です ね ！ はい 、 どうぞ ！ | Oh! Paper, right! Here you are!
+みつ> あっ ！ 紙[かみ] です ね ！ はい 、 どうぞ ！ | {あっ Oh}! {紙 Paper}, right! {はい Here you are}!
 * sound whoosh
 * wait .6
 &= always
@@ -224,7 +224,7 @@ jiro 50 shock k=.86
 + xn5bleaf 176 178 60
 * mark leaf
 * wait 1.8
-じろう> … だれ も 、 いません=いる 。 | ...There's nobody there.
+じろう> … だれ も 、 いません=いる 。 | ...There's {だれ+も nobody} there.
 * wait .6
 jiro dizzy
 * wait .6
@@ -244,9 +244,9 @@ baba 250 happy pose=seiza
 mitsu 50 puzzled pose=seiza
 + xn5blongtable 170 168 100
 + xn5bnigiri10 150 154 84
-みつ> おばあさん 。 トイレ に 、 だれか … 。 | Grandma, there was somebody in the...
+みつ> おばあさん 。 トイレ に 、 だれか … 。 | {おばあさん Grandma}, there was {だれか somebody} in the...
 baba plain
-おばあさん> さあ 、 朝[あさ]ご飯[はん] です よ ！ | All right, breakfast is ready!
+おばあさん> さあ 、 朝[あさ]ご飯[はん] です よ ！ | {さあ All right}, {朝ご飯 breakfast} is ready!
 * wait 1
 mitsu sweat
 * wait 1
@@ -256,7 +256,7 @@ jiro 80 happy pose=seiza
 pon 180 happy pose=seiza hat=ears
 baba 270 happy pose=seiza
 + xn5blongtable 170 168 100
-みつ> 一人[ひとり] 、 二人[ふたり] … 十人[じゅうにん] ？ | One, two... ten? | think
+みつ> 一人[ひとり] 、 二人[ふたり] … 十人[じゅうにん] ？ | {一人 One}, {二人 two}... {十人 ten}? | think
 ? みつ の 家族[かぞく] は 、 何人[なんにん] です か 。 | 九人[きゅうにん] | 八人[はちにん] | 十人[じゅうにん]
 = who | Eight in the line and Grandma in the kitchen: 九人. And that was the trouble, because somebody was in the toilet, too. | How many are there in Mitsu's family?
 ^ おばあさん は 、 台所[だいどころ] に いました 。 だから 、 九人[きゅうにん] です 。

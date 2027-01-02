@@ -54,33 +54,33 @@ ponpapa 218 sweat pose=seiza k=.8
 baba 296 happy pose=seiza k=.8
 + xn5blongtable 170 168 110
 + xn5bnigiri10 166 154 70
-ポンのお父さん> おはよう ございます 。 … 大[おお]きい 家族[かぞく] です ね 。 | Good morning. ...What a big family.
-みつ> 今日[きょう] は 、 十一人[じゅういちにん] です ！ | There are eleven of us today!
+ポンのお父さん> おはよう ございます 。 … 大[おお]きい 家族[かぞく] です ね 。 | {おはよう+ございます Good morning}. ...What a {大きい big} {家族 family}.
+みつ> 今日[きょう] は 、 十一人[じゅういちにん] です ！ | There are {十一人 eleven} of us {今日 today}!
 * mark eleven
 * wait .6
 [xn5bdining mid] Pon's dad turns to Mitsu. He lowers his voice.
 * noise crowd
 mitsu 92 happy
 ponpapa 250 plain
-?> ポンのお父さん | 息子[むすこ] は 、 毎日[まいにち] 、 ここ へ 、 来[き]ました=来る か 。 | Did my son come here every day? | みつ
-- right | はい 、 毎日[まいにち] 、 来[き]ました=来る 。 | Yes, he came every day.
-- near | はい 、 毎年[まいとし] 、 来[き]ました=来る 。 | Yes, he came every year. | 毎年[まいとし] ？ わたし たち は 、 先月[せんげつ] 、 来[き]ました=来る よ 。 | Every year? We only moved here last month.
-- wrong | 息子[むすこ] さん は 、 だれ です か 。 | Who's your son? | … ポン です 。 そこ です 。 | ...Pon. Right there.
+?> ポンのお父さん | 息子[むすこ] は 、 毎日[まいにち] 、 ここ へ 、 来[き]ました=来る か 。 | Did my {息子 son} {来ました come} {ここ here} {毎日 every day}? | みつ
+- right | はい 、 毎日[まいにち] 、 来[き]ました=来る 。 | {はい Yes}, he {来ました came} {毎日 every day}.
+- near | はい 、 毎年[まいとし] 、 来[き]ました=来る 。 | {はい Yes}, he {来ました came} {毎年 every year}. | 毎年[まいとし] ？ わたし たち は 、 先月[せんげつ] 、 来[き]ました=来る よ 。 | {毎年 Every year}? {わたし+たち We} only moved {来ました here} last month.
+- wrong | 息子[むすこ] さん は 、 だれ です か 。 | {だれ Who}'s your {息子 son}? | … ポン です 。 そこ です 。 | ...{ポン Pon}. Right {そこ there}.
 [xn5bdining mid missed=1] Pon waves from across the table with a rice ball.
 * noise crowd
 pon 92 laugh up,down
 ponpapa 250 sweat
-ポン> 毎日[まいにち] です ！ 七時[しちじ] に ！ | Every day! At seven!
+ポン> 毎日[まいにち] です ！ 七時[しちじ] に ！ | {毎日 Every day}! At {七時 seven}!
 * wait .6
 [xn5bdining mid] Pon's dad puts his head down. His shoulders shake.
 * noise none
 mitsu 92 plain
 ponpapa 250 cry
 * wait 1
-ポンのお父さん> … 一人[ひとり] じゃ なかった=ない です ね 。 | ...So he wasn't alone.
+ポンのお父さん> … 一人[ひとり] じゃ なかった=ない です ね 。 | ...So he {なかった wasn't} {一人 alone}.
 * mark alone
 * wait 1.2
-ポンのお父さん> ありがとう ございます 。 | Thank you so much.
+ポンのお父さん> ありがとう ございます 。 | {ありがとう+ございます Thank you so much}.
 * wait .8
 * titles
 % 柱[はしら] | The Post
@@ -89,20 +89,20 @@ ponpapa 250 cry
 + xn5bheights 110 92 86 back
 mitsu 210 happy k=.86
 pon 114 happy
-みつ> わたし たち の 、 名前[なまえ] です 。 | These are our names.
+みつ> わたし たち の 、 名前[なまえ] です 。 | These are {わたし+たち+の our} {名前 names}.
 [xn5bhall close] The top of the post: Ichiko, Jiro, Mitsu, Yotsuba and Goma, each with a line.
 * noise none
 + xn5bheights 170 122 140
 * wait 1
-みつ> いちこ は 、 一[いち] 。 じろう は 、 二[に] 。 | Ichiko is one. Jiro is two. | off
-みつ> みつ は 、 三[さん] 。 よつば は 、 四[よん] 。 ごま は 、 五[ご] 。 | Mitsu is three. Yotsuba is four. Goma is five. | off
+みつ> いちこ は 、 一[いち] 。 じろう は 、 二[に] 。 | {いちこ Ichiko} is {一 one}. {じろう Jiro} is {二 two}. | off
+みつ> みつ は 、 三[さん] 。 よつば は 、 四[よん] 。 ごま は 、 五[ご] 。 | {みつ Mitsu} is {三 three}. {よつば Yotsuba} is {四 four}. {ごま Goma} is {五 five}. | off
 * mark names
 * wait .8
 [xn5bhall mid] Pon is looking at something lower down. Much lower down.
 * noise home
 mitsu 92 happy
 pon 250 puzzled
-ポン> … みつ さん 。 下[した] に 、 もう 一[ひと]つ 、 あります=ある 。 | ...Mitsu. There's one more, at the bottom.
+ポン> … みつ さん 。 下[した] に 、 もう 一[ひと]つ 、 あります=ある 。 | ...{みつ Mitsu}. {あります There's} {もう+一つ one more}, at the {下 bottom}.
 mitsu puzzled
 * wait 1
 [xn5bhall close] The bottom of the post. Under Goma there's a red line, and one more name: Pon.
@@ -114,17 +114,17 @@ mitsu puzzled
 * noise none
 mitsu 92 shock
 pon 250 shock
-?> ポン | … 六[ろく] は 、 だれ です か 。 | ...Who's number six? | みつ
-- right | 六[ろく] は 、 ポン くん です 。 | Number six is you, Pon.
-- near | 六[ろく] は 、 六時[ろくじ] です 。 | Six is six o'clock. | 六時[ろくじ] ？ 朝[あさ]ご飯[はん] は 、 七時[しちじ] です よ 。 | Six o'clock? But breakfast's at seven.
-- wrong | わかりません=わかる 。 | I don't know. | 「 ポ 」 … 「 ン 」 … 。 … わたし です か ！ | "Po"... "n"... It's me?!
+?> ポン | … 六[ろく] は 、 だれ です か 。 | ...{だれ Who}'s number {六 six}? | みつ
+- right | 六[ろく] は 、 ポン くん です 。 | Number {六 six} is you, {ポン Pon}.
+- near | 六[ろく] は 、 六時[ろくじ] です 。 | {六 Six} is {六時 six o'clock}. | 六時[ろくじ] ？ 朝[あさ]ご飯[はん] は 、 七時[しちじ] です よ 。 | {六時 Six o'clock}? But {朝ご飯 breakfast}'s at {七時 seven}.
+- wrong | わかりません=わかる 。 | {わかりません I don't know}. | 「 ポ 」 … 「 ン 」 … 。 … わたし です か ！ | "Po"... "n"... It's {わたし me}?!
 &= good | 六[ろく] は ポン くん | Number Six | いち, に, さん, よん, ご, ろく. The five children are named after one to five. Nobody thought there'd be a six. Well, one person did.
 ^ いちこ 、 じろう 、 みつ 、 よつば 、 ごま 。 それ から 、 ポン です 。
 [xn5bhall mid] Pon throws both arms around Mitsu's middle, which is as far up as he can reach.
 * noise home
 mitsu 130 love
 pon 186 cry
-ポン> 六[ろく] です ！ わたし は 、 六[ろく] です ！ | I'm six! I'm number six!
+ポン> 六[ろく] です ！ わたし は 、 六[ろく] です ！ | {わたし I}'m {六 six}! I'm number {六#2 six}!
 * sound sparkle
 * wait 1.2
 &= oops | 「 ポ 」 … 「 ン 」 … | Po... n... | 六 by itself is the number six. 六時 is six o'clock. In this family, 六 is a person.
@@ -134,7 +134,7 @@ pon 186 cry
 mitsu 92 happy
 pon 250 puzzled
 ポン> ポ … ン … 。 | Po... n...
-みつ> はい 。 ポン 。 | Yes. Pon.
+みつ> はい 。 ポン 。 | {はい Yes}. {ポン Pon}.
 pon cry
 * wait 1.2
 &= always
@@ -145,11 +145,11 @@ mitsu 60 plain
 baba 262 happy pose=seiza
 + xn5blongtable 170 168 100
 + xn5bnigiri9 160 154 80
-みつ> おばあさん 。 いつ から 、 知[し]って=知る いました=いる か 。 | Grandma, how long have you known?
+みつ> おばあさん 。 いつ から 、 知[し]って=知る いました=いる か 。 | {おばあさん Grandma}, {いつ how long} have you {知って+いました known}?
 * wait 1
-おばあさん> 最初[さいしょ] の 日[ひ] から です 。 | Since the first day.
+おばあさん> 最初[さいしょ] の 日[ひ] から です 。 | {から Since} the {最初 first} day.
 mitsu shock
-おばあさん> おにぎり は 、 いつも 、 十[とお] でした=です よ 。 | There were always ten rice balls, you know.
+おばあさん> おにぎり は 、 いつも 、 十[とお] でした=です よ 。 | There were {いつも always} {十 ten} {おにぎり rice balls}, you know.
 * mark first
 * wait 1.6
 mitsu laugh
@@ -163,14 +163,14 @@ jiro 100 angry k=.62
 mitsu 134 plain k=.62
 pon 164 happy k=.72
 goma 192 happy k=.62
-お父さん> もう 、 八時[はちじ] です … ！ | It's eight already...!
+お父さん> もう 、 八時[はちじ] です … ！ | It's {八時 eight} {もう already}...!
 * wait .8
-みつ> … ポン くん も 、 います=いる ね 。 … あれ ？ | ...Pon's here, too. ...Huh? | think
+みつ> … ポン くん も 、 います=いる ね 。 … あれ ？ | ...{ポン Pon}{います 's here}, {も too}. ...{あれ Huh}? | think
 * mark who
 * sound knock
 * wait 1
 mitsu shock
-みつ> 中[なか] は … だれ です か ？ | Then who's... in there?
+みつ> 中[なか] は … だれ です か ？ | Then {だれ who}'s... {中 in there}?
 * sound knock
 * wait 1.4
 [xn5bhallopen wide] The door is open. Grandpa is in there, fast asleep.
@@ -179,7 +179,7 @@ jiji 262 sleepy k=.72
 mitsu 90 laugh k=.86
 pon 150 laugh
 * sound door-open
-おじいさん> … みんな 、 友達[ともだち] です … 。 | ...Everybody's my friend...
+おじいさん> … みんな 、 友達[ともだち] です … 。 | ...{みんな Everybody}'s my {友達 friend}...
 * sound rimshot
 * wait 1.6
 &= before | 一人[ひとり] 、 いません=いる | One Missing
@@ -189,8 +189,8 @@ mitsu 66 happy k=.66
 jiro 108 happy k=.66
 pon 200 cry k=.9 wear=pajamas
 baba 306 happy k=.66
-ポン> うさぎ じゃ ない です … 。 | I'm not a rabbit...
-みつ> 知[し]って=知る います=いる ！ | We know!
+ポン> うさぎ じゃ ない です … 。 | I{じゃ+ない 'm not} a {うさぎ rabbit}...
+みつ> 知[し]って=知る います=いる ！ | We {知って+います know}!
 &= next | いただきます | Let's Eat
 [xn5bdining wide] The long table, and somebody small in a red hat.
 * noise crowd
@@ -199,8 +199,8 @@ pon 170 proud hat=ears
 baba 270 happy pose=seiza
 + xn5blongtable 170 168 100
 + xn5bnigiri10 166 154 70
-ポン> わたし は 、 うさぎ です 。 | I'm a rabbit.
-みつ> はい 。 うさぎ です ね 。 | Yes. You certainly are.
+ポン> わたし は 、 うさぎ です 。 | {わたし I}'m a {うさぎ rabbit}.
+みつ> はい 。 うさぎ です ね 。 | {はい Yes}. You certainly are.
 ? 柱[はしら] に 、 名前[なまえ] が いくつ あります=ある か 。 | 六[むっ]つ | 五[いつ]つ | 九[ここの]つ
 = names | Five children, and one line more in red: いちこ, じろう, みつ, よつば, ごま, ポン. | How many names are on the post?
 ^ 子[こ]ども の 名前[なまえ] が 五[いつ]つ 、 それ から 「 ポン 」 です 。

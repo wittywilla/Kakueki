@@ -52,8 +52,8 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 | 10 | My First Local Train | はじめての 各駅 | Haru, an old stamp book and twelve stations. *Episodes 0 and 1 are made.* |
 | 11 | The Little Zoo Next Door | となりの 小さい どうぶつえん | The animals go home at five, like everybody else, and live in the flats next door. |
 | 12 | Can You Swim? | およげますか | A penguin who can't swim joins a beginners' class and tells nobody. |
-| 13 | The Lost Left Shoe | 左の くつ | A left shoe looks for its right one across a whole town. |
-| 14 | Grandpa's Camera | おじいさんの カメラ | Each photo in an old camera leads Mei to a place in town, and to somebody there. |
+| 13 | Where's My Right? | わたしの 右は どこ？ | A left shoe looks for its right one across a whole town. *Was The Lost Left Shoe: The Lost Shoe is a picture book.* |
+| 14 | One Photo Left | あと 一枚 | Each photo in an old camera leads Mei to a place in town, and to somebody there. *Was Grandpa's Camera: a short film has that name, and there's a picture book called おじいちゃんの カメラ.* |
 | 15 | Two Bento | おべんとうが 二つ | Somebody leaves a second bento on Haru's desk each day. |
 | 16 | The Quiet Drum | しずかな たいこ | A shy child is given the biggest drum in the festival. |
 | 17 | Room 203 | 二〇三ごうしつ | A new neighbor is never seen, only heard. The whole building has a theory. |
@@ -116,7 +116,7 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 | Step | Series | Japanese | What it's about |
 | --- | --- | --- | --- |
 | 1 | The New Transfer | 異動の 季節 | A Tokyo planner is sent to a branch office with three staff and a goat. |
-| 2 | The Complaints Desk | お客様相談室 | Every complaint is really about something else. |
+| 2 | The Complaints Desk | お客様相談室の 三人 | Every complaint is really about something else. |
 | 3 | The Landlord's Handbook | 大家さんの 心得 | Somebody of twenty-four inherits a block of flats, and everybody in it. |
 | 4 | Ward Nine | 九階の ナースステーション | One night shift, and the small kindnesses nobody writes in the log. |
 | 5 | The Shopping Street Election | 商店街 選挙 | A tiny election with four candidates and very long memories. |
@@ -132,9 +132,9 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 | 15 | The Village That Moved | 引っ越した 村 | A whole village moved for a dam. Once a year, the water drops. |
 | 16 | The Substitute Parents | 親の 代理 | Two strangers attend a school meeting as somebody's parents, and get elected to the committee. |
 | 17 | Minutes of the Meeting | 議事録 | A company's decline, told only through who takes the notes. |
-| 18 | The Piano in the Station | 駅ピアノ | One piano, many players, and a tune nobody will finish. |
-| 19 | The Appraiser | 鑑定人の 目 | Is it real? The harder question is whether the owner wants to know. |
-| 20 | The Silent Strike | 静かな ストライキ | One morning, everybody in a town does exactly what their contract says. |
+| 18 | The Piano in the Station | 待合室の ピアノ | One piano, many players, and a tune nobody will finish. |
+| 19 | The Appraiser's Eye | 鑑定人の 目 | Is it real? The harder question is whether the owner wants to know. |
+| 20 | The Town That Did Its Job | 契約どおりの 町 | *Was The Silent Strike: a 2026 thriller is called Silent Strike.* One morning, everybody in a town does exactly what their contract says. |
 
 ## N1
 

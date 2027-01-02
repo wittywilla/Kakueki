@@ -19,12 +19,12 @@
 * noise birds
 maimai 84 proud from=left by=slide in=2.2
 + xn5bletters 170 176 76
-マイマイ> 急行[きゅうこう] です ！ 手紙[てがみ] です ！ | Express! Letters!
+マイマイ> 急行[きゅうこう] です ！ 手紙[てがみ] です ！ | {急行 Express}! {手紙 Letters}!
 * wait .8
 [xn5batbank close] The paper on the door. It says: Closed Saturdays.
 + xn5bsignsat 170 100 170
 * wait 1.6
-マイマイ> 土曜日[どようび] … 。 | Saturday... | off
+マイマイ> 土曜日[どようび] … 。 | {土曜日 Saturday}... | off
 * sound sad-sting
 * titles
 % 明日[あした] です | It's Tomorrow
@@ -33,21 +33,21 @@ maimai 84 proud from=left by=slide in=2.2
 maimai 92 sad
 nur 264 plain
 + xn5bmailbox 182 206 104 back
-マイマイ> 手紙[てがみ] を 、 出[だ]したい=出す です 。 | I want to mail some letters.
-ヌル> ポスト に 、 入[い]れて=入れる ください 。 月曜日[げつようび] に 、 行[い]きます=行く 。 | Please put them in the mailbox. They'll go on Monday.
+マイマイ> 手紙[てがみ] を 、 出[だ]したい=出す です 。 | I {出したい want to mail} some {手紙 letters}.
+ヌル> ポスト に 、 入[い]れて=入れる ください 。 月曜日[げつようび] に 、 行[い]きます=行く 。 | {入れて+ください Please put} them in the {ポスト mailbox}. They'll {行きます go} on {月曜日 Monday}.
 maimai shock
-マイマイ> 月曜日[げつようび] ！ だめ です ！ パーティー です ！ | Monday! That's no good! It's for a party!
+マイマイ> 月曜日[げつようび] ！ だめ です ！ パーティー です ！ | {月曜日 Monday}! That's {だめ no} good! It's for a {パーティー party}!
 * wait .6
 nur puzzled
-?> ヌル | パーティー は 、 いつ です か 。 | When's the party? | マイマイ
-- right | 明日[あした] です 。 | It's tomorrow.
-- near | 昨日[きのう] です 。 | It's yesterday. | 昨日[きのう] ！ … もう 、 終[お]わりました=終わる ね 。 | Yesterday! ...Then it's over.
-- wrong | わたし の うち です 。 | It's at my house. | はい 。 … 「 いつ 」 です か 。 | Yes. ...I mean, when?
+?> ヌル | パーティー は 、 いつ です か 。 | {いつ When}'s the {パーティー party}? | マイマイ
+- right | 明日[あした] です 。 | It's {明日 tomorrow}.
+- near | 昨日[きのう] です 。 | It's {昨日 yesterday}. | 昨日[きのう] ！ … もう 、 終[お]わりました=終わる ね 。 | {昨日 Yesterday}! ...Then it's {終わりました over}.
+- wrong | わたし の うち です 。 | It's at {わたし+の my} {うち house}. | はい 。 … 「 いつ 」 です か 。 | {はい Yes}. ...I mean, {いつ when}?
 [xn5batbank mid missed=1] Maimai counts on their eyes: today, tomorrow. There are just enough eyes.
 * noise birds
 maimai 92 dizzy
 nur 250 sweat
-マイマイ> 今日[きょう] … 明日[あした] … 。 日曜日[にちようび] です ！ | Today... tomorrow... It's Sunday!
+マイマイ> 今日[きょう] … 明日[あした] … 。 日曜日[にちようび] です ！ | {今日 Today}... {明日 tomorrow}... It's {日曜日 Sunday}!
 * wait .6
 [xn5batbank mid] Nur looks at the letters in front of Maimai, for a long time.
 * noise birds
@@ -56,10 +56,10 @@ nur 250 plain
 + xn5bletters 172 176 90
 * wait 1.2
 nur proud
-ヌル> … わたし が 、 持[も]って=持つ 行[い]きます=行く 。 | ...I'll take them.
+ヌル> … わたし が 、 持[も]って=持つ 行[い]きます=行く 。 | ...{わたし I}'ll take them.
 maimai shock
-マイマイ> でも 、 休[やす]み です よ 。 | But it's your day off.
-ヌル> はい 。 だから 、 急行[きゅうこう] です 。 | Yes. So I can be an express.
+マイマイ> でも 、 休[やす]み です よ 。 | {でも But} it's your {休み day off}.
+ヌル> はい 。 だから 、 急行[きゅうこう] です 。 | {はい Yes}. {だから So} I can be an {急行 express}.
 * mark express
 * sound whistle
 * wait .6
@@ -71,15 +71,15 @@ nur offR by=run in=1.6
 * sound running
 * wait .6
 maimai 60 proud from=left by=slide in=3
-マイマイ> 急行[きゅうこう] … です … 。 | Express... too...
+マイマイ> 急行[きゅうこう] … です … 。 | {急行 Express}... too...
 * sound cricket
 * wait .6
 [xn5batmuseum wide] The museum. Fumi the guard gets a letter, and she can't believe it.
 * noise birds
 fumi 120 shock down,hold hold=xn5bletter,r,60
 nur 250 happy
-ヌル> 手紙[てがみ] です ！ | A letter for you!
-ふみ> わたし に ？ … ありがとう ございます ！ | For me? ...Thank you so much!
+ヌル> 手紙[てがみ] です ！ | A {手紙 letter} for you!
+ふみ> わたし に ？ … ありがとう ございます ！ | For {わたし me}? ...{ありがとう+ございます Thank you so much}!
 * wait .6
 [n5river wide] The river. Shibao has a letter in one paw, and waves with the other.
 * noise stream
@@ -95,16 +95,16 @@ nur 250 laugh
 * noise crickets
 nur 250 tired
 maimai 92 happy
-ヌル> みんな 、 とても 、 うれしかった です よ 。 | They were all so happy.
+ヌル> みんな 、 とても 、 うれしかった です よ 。 | They were {みんな all} {とても so} {うれしかった happy}.
 * wait .8
 nur plain
 * wait .6
-ヌル> 手紙[てがみ] は 、 いい です ね 。 | It's nice, getting a letter.
+ヌル> 手紙[てがみ] は 、 いい です ね 。 | It's {いい nice}, getting a {手紙 letter}.
 maimai plain
-マイマイ> ヌル さん は 、 手紙[てがみ] を 、 もらいます=もらう か 。 | Do you get letters, Nur?
+マイマイ> ヌル さん は 、 手紙[てがみ] を 、 もらいます=もらう か 。 | Do you get {手紙 letters}, {ヌル Nur}?
 * wait 1.2
 nur sad
-ヌル> … いいえ 。 一度[いちど] も 。 | ...No. Not once.
+ヌル> … いいえ 。 一度[いちど] も 。 | ...{いいえ No}. Not {一度 once}.
 * mark never
 * wait 1.2
 % 六[むっ]つ 目[め] の 手紙[てがみ] | The Sixth Letter
@@ -113,12 +113,12 @@ nur sad
 maimai 92 plain
 nur 250 puzzled
 + xn5bletter 172 172 110
-ヌル> 名前[なまえ] が 、 ありません=ある 。 | There's no name on it.
+ヌル> 名前[なまえ] が 、 ありません=ある 。 | {ありません There's no} {名前 name} on it.
 * wait .8
-?> ヌル | この 手紙[てがみ] は 、 だれ に です か 。 | Who's this letter for? | マイマイ
+?> ヌル | この 手紙[てがみ] は 、 だれ に です か 。 | {だれ Who}'s {この this} {手紙 letter} for? | マイマイ
 - right | ヌル さん に です 。 | It's for you.
-- near | ヌル さん から です 。 | It's from you. | わたし から ？ … 書[か]きませんでした=書く よ 。 | From me? ...I didn't write it.
-- wrong | わかりません=わかる 。 | I don't know. | じゃあ 、 聞[き]きます=聞く ！ みんな に 、 聞[き]きます=聞く ！ | Then I'll ask! I'll ask everybody!
+- near | ヌル さん から です 。 | It's {から from} you. | わたし から ？ … 書[か]きませんでした=書く よ 。 | {から From} {わたし me}? ...I {書きませんでした didn't write} it.
+- wrong | わかりません=わかる 。 | {わかりません I don't know}. | じゃあ 、 聞[き]きます=聞く ！ みんな に 、 聞[き]きます=聞く ！ | {じゃあ Then} I'll {聞きます ask}! I'll {聞きます#2 ask} {みんな everybody}!
 &= good | ヌル さん に | For Nur | に points to who it's for, and から points to who it's from. In the morning Maimai didn't know Nur's name yet, and brought six letters anyway.
 ^ 「 ヌル さん に 」 は 、 ヌル さん が もらいます 。
 [xn5batbank mid time=evening] Nur holds the letter very carefully, in case it breaks.
@@ -126,7 +126,7 @@ nur 250 puzzled
 maimai 92 happy
 nur 250 cry front,down hold=xn5bletter,l,90
 * wait 1.6
-ヌル> … わたし に 。 | ...For me.
+ヌル> … わたし に 。 | ...For {わたし me}.
 * wait 1
 &= oops | だれ に です か | Who's It For? | に points to who it's for, and から points to who it's from. When you don't know, 聞きます is a good plan. It just takes longer.
 ^ 「 だれ に 」 と 「 だれ から 」 は 、 反対[はんたい] です 。
@@ -134,9 +134,9 @@ nur 250 cry front,down hold=xn5bletter,l,90
 * noise crickets
 maimai 84 tired
 nur 250 dizzy down,hold hold=xn5bletter,r,60
-ヌル> みんな 、 「 わたし じゃ ない 」 と … 。 | They all said, "It isn't mine"...
+ヌル> みんな 、 「 わたし じゃ ない 」 と … 。 | They {みんな all} said, "It {じゃ+ない isn't} mine"...
 * wait .8
-マイマイ> … ヌル さん に です 。 | ...It's for you, Nur.
+マイマイ> … ヌル さん に です 。 | ...It's for you, {ヌル Nur}.
 nur shock
 * wait 1.2
 nur cry
@@ -148,24 +148,24 @@ nur cry
 + xn5binvite 170 100 190
 * sound paper
 * wait 1.2
-ヌル> 「 日曜日[にちようび] に 、 来[き]て=来る ください 。 マイマイ 」 | "Please come on Sunday. Maimai." | off
+ヌル> 「 日曜日[にちようび] に 、 来[き]て=来る ください 。 マイマイ 」 | "{来て+ください Please come} on {日曜日 Sunday}. {マイマイ Maimai}." | off
 * mark invite
 * wait 1.6
 [xn5bfrontnight wide] Nur puts the letter in her pocket, takes it out, and looks at it again.
 * noise crickets
 maimai 84 happy
 nur 250 love down,hold hold=xn5bletter,r,60
-ヌル> うち は 、 どこ です か 。 | Where's your house?
+ヌル> うち は 、 どこ です か 。 | {どこ Where}'s your {うち house}?
 * wait .8
 maimai puzzled
-マイマイ> … ここ です 。 | ...It's here.
+マイマイ> … ここ です 。 | ...It's {ここ here}.
 nur puzzled
 * wait .8
-マイマイ> おやすみなさい ！ | Good night!
+マイマイ> おやすみなさい ！ | {おやすみなさい Good night}!
 maimai offL by=slide in=3
 * wait 1
 nur shock
-ヌル> … ここ ？ | ...Here?
+ヌル> … ここ ？ | ...{ここ Here}?
 * wait 1.2
 &= before | 金曜日[きんようび] の お風呂屋[ふろや] | Friday: The Bathhouse
 [xn5batbath wide time=night] Mateo and Maimai, with their feet in one warm tub.
@@ -174,12 +174,12 @@ nur shock
 mateo 250 happy pose=sit
 maimai 120 love
 + xn5btub 206 186 84
-マイマイ> 日曜日[にちようび] は 、 休[やす]み です か 。 | Are you off on Sunday?
+マイマイ> 日曜日[にちようび] は 、 休[やす]み です か 。 | Are you off on {日曜日 Sunday}?
 &= next | 日曜日[にちようび] は 休[やす]み です | Sunday Is Closed
 [park wide] The park on Sunday morning. Maimai is there, and there's a very small door in their shell.
 maimai 130 proud
 + xn5bshelldoor 112 152 70
-マイマイ> いらっしゃいませ ！ | Welcome!
+マイマイ> いらっしゃいませ ！ | {いらっしゃいませ Welcome}!
 ? 郵便局[ゆうびんきょく] は 、 いつ 手紙[てがみ] を 持[も]って=持つ 行[い]きます=行く か 。 | 月曜日[げつようび] | 土曜日[どようび] | 日曜日[にちようび]
 = | 月曜日に、行きます: that's a day after the party. | When would the post office take the letters?
 ^ 土曜日[どようび] と 日曜日[にちようび] は 、 休[やす]み です 。 月曜日[げつようび] に 、 行[い]きます 。

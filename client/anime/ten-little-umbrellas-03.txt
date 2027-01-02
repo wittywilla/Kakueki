@@ -28,11 +28,11 @@
 + xn5bstand8 190 174 92 back
 nozomi 292 happy hat=rail
 boss 70 angry from=left by=walk in=1.8
-黒田> 黒[くろ]い 傘[かさ] は 、 あります=ある か 。 | Do you have a black umbrella?
-のぞみ> はい ！ あります=ある ！ | Yes! We do!
+黒田> 黒[くろ]い 傘[かさ] は 、 あります=ある か 。 | Do you {あります have} a {黒い black} {傘 umbrella}?
+のぞみ> はい ！ あります=ある ！ | {はい Yes}! We do!
 nozomi sweat
 * wait .6
-のぞみ> … 二本[にほん] 、 あります=ある 。 | ...We have two.
+のぞみ> … 二本[にほん] 、 あります=ある 。 | ...We {あります have} {二本 two}.
 [xn5bcorner mid] Nozomi holds up two black umbrellas, one in each hand.
 boss 92 puzzled
 nozomi 240 sweat up,up hold=xn5bshutblack,l,90;xn5bshutblack,r,90 hat=rail
@@ -40,38 +40,38 @@ nozomi 240 sweat up,up hold=xn5bshutblack,l,90;xn5bshutblack,r,90 hat=rail
 * camera in to=nozomi zoom=1.3 in=1
 * wait .6
 * camera home in=0
-黒田> 同[おな]じ です ね 。 | They're the same.
+黒田> 同[おな]じ です ね 。 | They're {同じ the same}.
 のぞみ> 同[おな]じ です ね … 。 | They are, aren't they...
 boss angry out,down
-黒田> これ は 、 わたし の です 。 | This one's mine.
+黒田> これ は 、 わたし の です 。 | {これ This} one's {わたし+の mine}.
 ?> 黒田 | そう です ね ？ | Isn't it? | のぞみ
-- right | すみません 。 わかりません=わかる 。 | I'm sorry. I don't know.
-- near | すみません 。 忘[わす]れました=忘れる 。 | I'm sorry. I forgot. | 何[なに] を 忘[わす]れました=忘れる か 。 | What did you forget?
-- wrong | はい 、 そう です 。 | Yes, it is. | よし 。 | Good.
+- right | すみません 。 わかりません=わかる 。 | {すみません I'm sorry}. {わかりません I don't know}.
+- near | すみません 。 忘[わす]れました=忘れる 。 | {すみません I'm sorry}. I {忘れました forgot}. | 何[なに] を 忘[わす]れました=忘れる か 。 | {何 What} did you forget?
+- wrong | はい 、 そう です 。 | {はい Yes}, it is. | よし 。 | Good.
 [xn5bcorner wide missed=1] Kuroda has one of the black umbrellas and is leaving. A man in a flat cap is standing right in the way, with the other one.
 + xn5bstand6 200 174 92 back
 boss 60 angry hold=xn5bshutblack,r,90
 isamu 142 angry hat=flat hold=xn5bshutblack,l,90
 nozomi 292 shock hat=rail
 * sound record-scratch
-白田> 待[ま]って=待つ ください 。 | Wait, please.
-白田> それ は 、 わたし の です ！ | That one's mine!
+白田> 待[ま]って=待つ ください 。 | {待って+ください Wait}, please.
+白田> それ は 、 わたし の です ！ | {それ That} one's {わたし+の mine}!
 [xn5bcorner wide] Two serious men stand face to face, each with a black umbrella. One is Kuroda. The other, Shirota, wears a flat cap. Nozomi is between them.
 + xn5bstand6 124 174 84 back
 boss 48 angry hold=xn5bshutblack,l,90
 isamu 270 angry hat=flat hold=xn5bshutblack,r,90 face=-1
 nozomi 200 sweat hat=rail
 mike 322 plain k=.8
-白田> わたし の 傘[かさ] は 、 黒[くろ]い です 。 | My umbrella is black.
-黒田> わたし の 傘[かさ] も 、 黒[くろ]い です 。 | My umbrella is black, too.
-白田> 長[なが]い です 。 | It's long.
-黒田> わたし の も 、 長[なが]い です 。 | Mine's long, too.
+白田> わたし の 傘[かさ] は 、 黒[くろ]い です 。 | {わたし+の My} {傘 umbrella} is {黒い black}.
+黒田> わたし の 傘[かさ] も 、 黒[くろ]い です 。 | {わたし+の My} {傘 umbrella} is {黒い black}, {も too}.
+白田> 長[なが]い です 。 | It's {長い long}.
+黒田> わたし の も 、 長[なが]い です 。 | {わたし+の Mine}'s {長い long}, {も too}.
 * wait 1
-白田> とても 、 いい 傘[かさ] です 。 | It's a very good umbrella.
+白田> とても 、 いい 傘[かさ] です 。 | It's a {とても very} {いい good} {傘 umbrella}.
 boss shock
-黒田> わたし の も です ！ | So is mine!
+黒田> わたし の も です ！ | So is {わたし+の mine}!
 * wait .8
-ミケ> … 仲[なか] が いい です ね 。 | ...You two get along well.
+ミケ> … 仲[なか] が いい です ね 。 | ...You two {仲 get along} well.
 黒田> よくない=いい です ！ | We do not!
 白田> よくない=いい です ！ | We do not!
 % 中[なか] に ある 物[もの] | What's Inside
@@ -80,17 +80,17 @@ boss shock
 nozomi 92 puzzled chin,down hat=rail
 mike 246 plain
 * wait .8
-のぞみ> 外[そと] は 、 同[おな]じ です 。 | The outsides are the same.
-ミケ> じゃあ 、 中[なか] は ？ | So what about the insides?
+のぞみ> 外[そと] は 、 同[おな]じ です 。 | The {外 outsides} are {同じ the same}.
+ミケ> じゃあ 、 中[なか] は ？ | {じゃあ So} what about the {中 insides}?
 * react nozomi surprised
 nozomi shock
-のぞみ> 中[なか] ！ | The insides!
+のぞみ> 中[なか] ！ | The {中 insides}!
 [xn5bcorner mid] Kuroda and Shirota both pull their umbrellas close.
 boss 92 shock up,down hold=xn5bshutblack,l,90
 isamu 248 shock down,up hat=flat hold=xn5bshutblack,r,90
-のぞみ> 傘[かさ] を 、 開[あ]けて=開ける ください ！ | Please open your umbrellas! | off
-黒田> だめ です 。 | No.
-白田> だめ です 。 | No.
+のぞみ> 傘[かさ] を 、 開[あ]けて=開ける ください ！ | {開けて+ください Please open} your {傘 umbrellas}! | off
+黒田> だめ です 。 | {だめ No}.
+白田> だめ です 。 | {だめ No}.
 * wait 1.2
 boss sweat
 isamu sweat
@@ -114,28 +114,28 @@ boss out,down hold=xn5bopenblack,l,100 k=.94 g=194
 * noise platform
 boss 92 sweat
 nozomi 246 love hat=rail
-のぞみ> 太陽[たいよう] です ！ かわいい です ね ！ | It's a sun! How cute!
+のぞみ> 太陽[たいよう] です ！ かわいい です ね ！ | It's a {太陽 sun}! How {かわいい cute}!
 * wait 1
-?> のぞみ | だれ の 絵[え] です か 。 | Whose picture is it? | 黒田
-- right | 娘[むすめ] の 絵[え] です 。 | It's my daughter's picture.
-- near | 娘[むすめ] は 、 絵[え] です 。 | My daughter is a picture. | えっ 。 娘[むすめ] さん は 、 人[ひと] です よ ね ？ | Huh? Your daughter's a person, right?
-- wrong | わかりません=わかる 。 わたし の 傘[かさ] じゃ ありません=ある 。 | I don't know. This isn't my umbrella. | えっ 、 違[ちが]います=違う か 。 | Oh, it isn't?
+?> のぞみ | だれ の 絵[え] です か 。 | {だれ+の Whose} {絵 picture} is it? | 黒田
+- right | 娘[むすめ] の 絵[え] です 。 | It's my {娘 daughter}'s {絵 picture}.
+- near | 娘[むすめ] は 、 絵[え] です 。 | My {娘 daughter} is a {絵 picture}. | えっ 。 娘[むすめ] さん は 、 人[ひと] です よ ね ？ | {えっ Huh}? Your {娘 daughter}'s a {人 person}, right?
+- wrong | わかりません=わかる 。 わたし の 傘[かさ] じゃ ありません=ある 。 | {わかりません I don't know}. This {じゃ+ありません isn't} {わたし+の my} {傘 umbrella}. | えっ 、 違[ちが]います=違う か 。 | Oh, it isn't?
 &= good | 二[ふた]つ の 絵[え] | Two Pictures | 娘の絵 is a picture by your daughter. の goes between the person and the thing that's theirs.
 ^ 「 娘[むすめ] の 絵[え] 」 です 。 人[ひと] が 先[さき] 、 もの が 後[あと] です 。
 [xn5bcorner mid] Shirota takes one step toward Kuroda. He isn't angry any more.
 boss 92 sad
 isamu 248 plain hat=flat
-黒田> 四[よん] 歳[さい] です 。 雨[あめ] の 日[ひ] は 、 太陽[たいよう] が ない から … 。 | She's four. There's no sun on rainy days, so...
+黒田> 四[よん] 歳[さい] です 。 雨[あめ] の 日[ひ] は 、 太陽[たいよう] が ない から … 。 | She's {四 four}. There's no {太陽 sun} on rainy days, so...
 * wait 1
 isamu love
-白田> … わたし の も 、 見[み]て=見る ください 。 | ...Please look at mine, too.
+白田> … わたし の も 、 見[み]て=見る ください 。 | ...{見て+ください Please look} at {わたし+の mine}, {も too}.
 * sound umbrella-open
 [tone close] The inside of the other black umbrella. It has a white cat on it, with pink whiskers.
 + xn5binsidecat 170 102 100
 * sound sparkle
 * wait 1.4
-白田> 孫[まご] の 絵[え] です 。 | It's my grandchild's picture. | off
-ミケ> … わたし です か 。 | ...Is that me? | off
+白田> 孫[まご] の 絵[え] です 。 | It's my {孫 grandchild}'s {絵 picture}. | off
+ミケ> … わたし です か 。 | ...Is that {わたし me}? | off
 &= oops | わたし の です ！ | It's Mine! | わたしの傘じゃありません means "it's not my umbrella". Kuroda was only shy, and it didn't last long.
 ^ 黒田[くろだ] さん は 、 少[すこ]し 恥[は]ずかしかった です 。 でも 、 大切[たいせつ] な 傘[かさ] です 。
 [xn5bcorner wide] Shirota has opened his own umbrella and is showing it to everybody, very proud. Kuroda watches from the side.
@@ -144,14 +144,14 @@ boss 60 sad
 isamu 136 proud hat=flat
 + xn5binsidecat 206 92 50
 nozomi 282 love hat=rail
-白田> わたし の は 、 猫[ねこ] です 。 孫[まご] の 絵[え] です ！ | Mine has a cat. My grandchild painted it!
-のぞみ> かわいい ！ | So cute!
+白田> わたし の は 、 猫[ねこ] です 。 孫[まご] の 絵[え] です ！ | {わたし+の Mine} has a {猫 cat}. My {孫 grandchild} painted it!
+のぞみ> かわいい ！ | So {かわいい cute}!
 * wait 1
 * camera in to=boss zoom=1.7 in=.8
 boss angry
 * wait .6
-黒田> … わたし の です ！ | ...It's mine!
-黒田> 太陽[たいよう] は 、 わたし の です ！ 娘[むすめ] の 絵[え] です ！ | The sun is mine! It's my daughter's picture!
+黒田> … わたし の です ！ | ...It's {わたし+の mine}!
+黒田> 太陽[たいよう] は 、 わたし の です ！ 娘[むすめ] の 絵[え] です ！ | The {太陽 sun} is {わたし+の mine}! It's my {娘 daughter}'s {絵 picture}!
 * camera home in=0
 * react nozomi laugh
 nozomi laugh
@@ -162,26 +162,26 @@ nozomi laugh
 boss 84 happy hold=xn5bshutblack,l,90
 isamu 156 happy hat=flat hold=xn5bshutblack,r,90
 nozomi 282 happy hat=rail
-黒田> いい 猫[ねこ] です ね 。 | That's a good cat.
-白田> いい 太陽[たいよう] です ね 。 | That's a good sun.
+黒田> いい 猫[ねこ] です ね 。 | That's a {いい good} {猫 cat}.
+白田> いい 太陽[たいよう] です ね 。 | That's a {いい good} {太陽 sun}.
 * wait .6
 isamu offR by=walk in=2.4 wait=no
 boss offL by=walk in=2
 * wait .6
-のぞみ> さようなら ！ | Goodbye!
+のぞみ> さようなら ！ | {さようなら Goodbye}!
 [xn5bcorner wide] Back in the lost and found. Nozomi changes the number on the board. Mike is thinking.
 * noise platform
 + xn5bstand6 176 174 96 back
 nozomi 60 happy hat=rail
 mike 296 puzzled
 * sound stamp-thud
-のぞみ> 六本[ろっぽん] です ！ | Six!
+のぞみ> 六本[ろっぽん] です ！ | {六本 Six}!
 * wait .8
-ミケ> … 黒田[くろだ] さん の 傘[かさ] は 、 どちら でした=です か 。 | ...Which umbrella was Kuroda's?
+ミケ> … 黒田[くろだ] さん の 傘[かさ] は 、 どちら でした=です か 。 | ...{どちら Which} {傘 umbrella} was {黒田 Kuroda}'s?
 nozomi plain
 * wait 1.4
 nozomi shock
-のぞみ> … あっ 。 | ...Oh.
+のぞみ> … あっ 。 | ...{あっ Oh}.
 [room wide cut=wipe time=evening] That evening, in Kuroda's home. He opens his black umbrella for his small daughter, and there's a white cat inside. Kuroda is frozen.
 * noise none
 boss 274 shock
@@ -189,7 +189,7 @@ hina 84 puzzled k=.9
 + xn5binsidecat 178 84 58
 * wait 1.6
 * mark swap
-黒田> … 猫[ねこ] です ね 。 | ...It's a cat.
+黒田> … 猫[ねこ] です ね 。 | ...It's a {猫 cat}.
 * wait .8
 hina love up,up
 * react hina cheer
@@ -199,14 +199,14 @@ boss laugh
 [xn5bcorner mid] Nozomi and Mike look at a pair of glasses and laugh.
 nozomi 92 laugh hat=rail
 mike 246 happy
-のぞみ> 明日[あした] は 、 黒[くろ]い 傘[かさ] です 。 | Tomorrow, the black umbrella.
-ミケ> … どちら の ？ | ...Which one?
+のぞみ> 明日[あした] は 、 黒[くろ]い 傘[かさ] です 。 | {明日 Tomorrow}, the {黒い black} {傘 umbrella}.
+ミケ> … どちら の ？ | ...{どちら Which one}?
 &= next | 一本[いっぽん] 、 多[おお]い です | One Too Many
 [xn5bcorner wide] A child holds out a white umbrella with red thread on the handle. Nozomi doesn't know it.
 + xn5bstand6 186 174 92 back
 noa 84 happy up,down hold=xn5bshutthread,l,90
 nozomi 292 puzzled hat=rail
-のぞみ> それ は 、 駅[えき] の 傘[かさ] じゃ ありません=ある よ 。 | That isn't one of the station's umbrellas.
+のぞみ> それ は 、 駅[えき] の 傘[かさ] じゃ ありません=ある よ 。 | {それ That} {じゃ+ありません isn't} one of the {駅 station}'s {傘 umbrellas}.
 ? 二本[にほん] の 黒[くろ]い 傘[かさ] は 、 どこ が 違[ちが]います=違う か 。 | 中[なか] の 絵[え] | 色[いろ] | 長[なが]さ
 = | Both are black, and both are long. Only the pictures inside are different: a sun and a cat. | What's different about the two black umbrellas?
 ^ 外[そと] は 、 同[おな]じ です 。 中[なか] の 絵[え] が 違[ちが]います 。 太陽[たいよう] と 猫[ねこ] です 。

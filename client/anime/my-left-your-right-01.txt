@@ -24,27 +24,27 @@
 kai 120 happy
 yui 176 happy
 hayato 268 sweat hold=xn5bletter,l,80 wear=work hat=cap from=right by=run in=1.6
-はやと> すみません ！ | Excuse me!
+はやと> すみません ！ | {すみません Excuse me}!
 yui plain
-ゆい> はい 。 | Yes?
-はやと> この 手紙[てがみ] 、 雨[あめ] で 、 名前[なまえ] が 、 消[き]えました=消える 。 | The rain washed the name off this letter.
+ゆい> はい 。 | {はい Yes}?
+はやと> この 手紙[てがみ] 、 雨[あめ] で 、 名前[なまえ] が 、 消[き]えました=消える 。 | {雨 The rain} washed the {名前 name} off {この this} {手紙 letter}.
 * wait .6
 kai shock
 れん> えっ ！ | Oh no!
-はやと> お願[ねが]い です 。 手伝[てつだ]って=手伝う ください ！ | Please, can you help me?
+はやと> お願[ねが]い です 。 手伝[てつだ]って=手伝う ください ！ | Please, can you {手伝って+ください help} me?
 * sound paper
 * wait .5
 [tone close] The letter. The name has run into a blue smudge. Only a few words are left: to the house on the right.
 * noise none
 + xn5bletterfront 170 100 190
 * wait 1.8
-ゆい> 「 右[みぎ] の うち へ 」 。 | "To the house on the right." | off
+ゆい> 「 右[みぎ] の うち へ 」 。 | "To the {うち house} on the {右 right}." | off
 [xn5btwo wide] The mail carrier is already running away down the street, waving. Yui and Ren stand very straight.
 * noise birds
 kai 116 proud
 yui 196 proud hold=xn5bletter,r,70
-ゆい> 右[みぎ] の うち ！ | The house on the right!
-れん> 簡単[かんたん] です ！ | Easy!
+ゆい> 右[みぎ] の うち ！ | The {うち house} on the {右 right}!
+れん> 簡単[かんたん] です ！ | {簡単 Easy}!
 * wait .6
 * titles
 % 右[みぎ] は どっち ？ | Which Way Is Right?
@@ -58,23 +58,23 @@ kai down,out
 + xn5bmigil 84 56 100
 + xn5bmigir 256 56 100
 * sound pop
-ゆい> こっち ！ | This way!
-れん> こっち ！ | This way!
+ゆい> こっち ！ | {こっち This way}!
+れん> こっち ！ | {こっち This way}!
 * wait 1.4
 yui puzzled
-ゆい> … れん くん 。 それ は 、 左[ひだり] です よ 。 | ...Ren, that's left.
-れん> いいえ 。 右[みぎ] です ！ | No. It's right!
+ゆい> … れん くん 。 それ は 、 左[ひだり] です よ 。 | ...{れん Ren}, {それ that}'s {左 left}.
+れん> いいえ 。 右[みぎ] です ！ | {いいえ No}. It's {右 right}!
 * wait .6
-?> れん | ゆい さん 。 右[みぎ] は 、 どっち です か 。 | Yui, which way is right? | ゆい
-- right | こっち です 。 わたし の 右[みぎ] です 。 | This way. It's my right.
-- near | こっち です 。 わたし の 左[ひだり] です 。 | This way. It's my left. | 左[ひだり] ？ 手紙[てがみ] は 、 「 右[みぎ] 」 です よ 。 | Left? The letter says "right", you know.
-- wrong | ごめん なさい 。 そっち です 。 | Sorry. It's that way. | そう です ！ こっち です ！ | That's right! This way!
+?> れん | ゆい さん 。 右[みぎ] は 、 どっち です か 。 | {ゆい Yui}, {どっち which way} is {右 right}? | ゆい
+- right | こっち です 。 わたし の 右[みぎ] です 。 | {こっち This way}. It's {わたし+の my} {右 right}.
+- near | こっち です 。 わたし の 左[ひだり] です 。 | {こっち This way}. It's {わたし+の my} {左 left}. | 左[ひだり] ？ 手紙[てがみ] は 、 「 右[みぎ] 」 です よ 。 | {左 Left}? The {手紙 letter} says "{右 right}", you know.
+- wrong | ごめん なさい 。 そっち です 。 | {ごめん+なさい Sorry}. It's {そっち that way}. | そう です ！ こっち です ！ | {そう That's right}! {こっち This way}!
 [xn5btwo wide missed=1] Now they've both changed their minds. They point in opposite directions again, the other way around.
 kai 232 happy out,down back=1
 yui 108 happy down,out
 * sound pop
-ゆい> じゃあ 、 そっち ！ | That way, then!
-れん> じゃあ 、 そっち ！ | That way, then!
+ゆい> じゃあ 、 そっち ！ | {そっち That way}, {じゃあ then}!
+れん> じゃあ 、 そっち ！ | {そっち That way}, {じゃあ then}!
 * wait 1
 yui shock
 * wait .6
@@ -85,12 +85,12 @@ yui 204 plain down,out back=1
 + xn5bmigil 84 56 100
 + xn5bmigir 256 56 100
 * sound pop
-れん> … こっち 。 | ...This way.
-ゆい> … こっち 。 | ...This way.
+れん> … こっち 。 | ...{こっち This way}.
+ゆい> … こっち 。 | ...{こっち This way}.
 * wait 1.2
 * sound boing
 kai dizzy
-れん> 右[みぎ] は 、 二[ふた]つ あります=ある か ！ | Are there two rights?!
+れん> 右[みぎ] は 、 二[ふた]つ あります=ある か ！ | {あります Are there} {二つ two} rights?!
 * wait .8
 [xn5btwo mid] Yui thinks. She walks over and stands right next to Ren, facing the same way.
 * noise birds
@@ -98,19 +98,19 @@ kai 92 puzzled g=256
 yui 250 puzzled chin,down g=256
 * wait 1
 yui 196 plain
-ゆい> れん くん の 右[みぎ] は ？ | Ren, where's your right?
+ゆい> れん くん の 右[みぎ] は ？ | {れん Ren}, where's your {右 right}?
 kai plain out,down
-れん> こっち 。 | This way.
+れん> こっち 。 | {こっち This way}.
 yui out,down
-ゆい> わたし の 右[みぎ] も … こっち ！ | And my right is... this way, too!
+ゆい> わたし の 右[みぎ] も … こっち ！ | And {わたし+の my} {右 right} is... {こっち this way}, {も too}!
 * mark same
 * react yui surprised
 kai shock
-れん> あっ ！ 同[おな]じ です ！ | Oh! They're the same!
+れん> あっ ！ 同[おな]じ です ！ | {あっ Oh}! They're {同じ the same}!
 * wait .8
 kai happy
 yui happy
-ゆい> じゃあ 、 右[みぎ] の うち へ 、 行[い]きましょう=行く ！ | Then let's go to the house on the right!
+ゆい> じゃあ 、 右[みぎ] の うち へ 、 行[い]きましょう=行く ！ | {じゃあ Then} {行きましょう let's go} to the {うち house} on the {右 right}!
 % 三年[さんねん] 、 待[ま]ちました=待つ | I've Waited Three Years
 [xn5bdoorplain wide] They knock at a wooden door. It opens at once. An old man with a white beard looks out.
 * noise birds
@@ -120,25 +120,25 @@ kai 106 happy
 * wait .8
 * sound door-open
 samuel 292 plain
-サムエルさん> はい ？ | Yes?
-ゆい> こんにちは 。 手紙[てがみ] です 。 | Hello. We have a letter.
+サムエルさん> はい ？ | {はい Yes}?
+ゆい> こんにちは 。 手紙[てがみ] です 。 | {こんにちは Hello}. We have a {手紙 letter}.
 samuel shock
 * wait 1
-サムエルさん> … 手紙[てがみ] ！ | ...A letter!
+サムエルさん> … 手紙[てがみ] ！ | ...A {手紙 letter}!
 [xn5bdoorplain mid] The old man's hands are shaking. His eyes are wet.
 * noise none
 yui 92 plain g=256
 samuel 250 cry
-サムエルさん> 三年[さんねん] 、 待[ま]ちました=待つ 。 | I've waited three years.
+サムエルさん> 三年[さんねん] 、 待[ま]ちました=待つ 。 | I've {待ちました waited} {三年 three years}.
 yui shock
-サムエルさん> 毎日[まいにち] 、 ここ で 、 待[ま]ちました=待つ 。 | Every day, I waited here.
+サムエルさん> 毎日[まいにち] 、 ここ で 、 待[ま]ちました=待つ 。 | {毎日 Every day}, I {待ちました waited} {ここ here}.
 * mark waited
 * wait 1
 samuel love
-?> サムエルさん | それ は 、 わたし の 手紙[てがみ] です か 。 | Is that my letter? | ゆい
-- right | わかりません=わかる 。 「 右[みぎ] の うち へ 」 です 。 | I don't know. It says "to the house on the right".
-- near | わかりました=わかる 。 「 右[みぎ] の うち へ 」 です 。 | I understand. It says "to the house on the right". | わかりました ？ わたし の です か 、 わたし の じゃ ない です か ？ | You understand? So is it mine, or isn't it?
-- wrong | はい 、 そう です ！ | Yes, it is! | よかった ！ | Hooray!
+?> サムエルさん | それ は 、 わたし の 手紙[てがみ] です か 。 | Is {それ that} {わたし+の my} {手紙 letter}? | ゆい
+- right | わかりません=わかる 。 「 右[みぎ] の うち へ 」 です 。 | {わかりません I don't know}. It says "to the {うち house} on the {右 right}".
+- near | わかりました=わかる 。 「 右[みぎ] の うち へ 」 です 。 | {わかりました I understand}. It says "to the {うち house} on the {右 right}". | わかりました ？ わたし の です か 、 わたし の じゃ ない です か ？ | {わかりました You understand}? So is it {わたし+の mine}, or {じゃ+ない isn't} it?
+- wrong | はい 、 そう です ！ | {はい Yes}, it is! | よかった ！ | {よかった Hooray}!
 &= good | 右[みぎ] の うち じゃ ない です | Not the House on the Right | わかりません is "I don't know". It can be hard to say, and it was the kindest thing to say here.
 ^ 「 わかりません 」 は 、 いい 言葉[ことば] です 。 うそ じゃ ない です から 。
 [xn5bdoorplain mid] The old man looks at the letter for a long time. Then he turns around and looks out at the street, the way he always does.
@@ -146,10 +146,10 @@ samuel love
 yui 92 sad g=256
 samuel 250 plain
 * wait 1.6
-サムエルさん> わたし は 、 いつも 、 ここ から 、 外[そと] を 見[み]ます=見る 。 | I always look out from here.
-サムエルさん> ここ は 、 左[ひだり] の うち です 。 | From here, mine's the house on the left.
+サムエルさん> わたし は 、 いつも 、 ここ から 、 外[そと] を 見[み]ます=見る 。 | {わたし I} {いつも always} {見ます look} {外 out} {から from} {ここ here}.
+サムエルさん> ここ は 、 左[ひだり] の うち です 。 | From {ここ here}, mine's the {うち house} on the {左 left}.
 yui shock
-サムエルさん> わたし の 手紙[てがみ] じゃ ありません=ある 。 | It isn't my letter.
+サムエルさん> わたし の 手紙[てがみ] じゃ ありません=ある 。 | It {じゃ+ありません isn't} {わたし+の my} {手紙 letter}.
 &= oops | よかった ！ | Hooray! | はい、そうです is "yes, it is". Yui didn't want to make him sad. But he read the front for himself.
 ^ ゆい さん は 、 やさしい です 。 でも 、 「 わかりません 」 は 、 もっと やさしい です 。
 [xn5bdoorplain wide] The old man dances right out of the door with the letter over his head.
@@ -158,14 +158,14 @@ yui 50 sweat
 kai 100 sweat
 samuel 292 laugh up,up hold=xn5bletter,l,80
 * react samuel happy
-サムエルさん> 手紙[てがみ] ！ 手紙[てがみ] ！ 右[みぎ] の … 。 | A letter! A letter! To the... right...
+サムエルさん> 手紙[てがみ] ！ 手紙[てがみ] ！ 右[みぎ] の … 。 | A {手紙 letter}! A {手紙#2 letter}! To the... {右 right}...
 samuel plain
 * wait 1.4
 * sound sad-sting
 samuel sad hold=none
-サムエルさん> … わたし の うち は 、 左[ひだり] です 。 | ...My house is on the left.
+サムエルさん> … わたし の うち は 、 左[ひだり] です 。 | ...{わたし+の My} {うち house} is on the {左 left}.
 yui cry
-ゆい> ごめん なさい … 。 | I'm sorry...
+ゆい> ごめん なさい … 。 | {ごめん+なさい I'm sorry}...
 &= always
 % もう 一[ひと]つ の 手紙[てがみ] | One More Letter
 [xn5btwo wide time=evening] Evening. Yui and Ren sit down by the road. They aren't talking.
@@ -173,10 +173,10 @@ yui cry
 yui 224 sad pose=crouch
 kai 112 sad pose=crouch
 * wait 1.6
-れん> … 三年[さんねん] 。 | ...Three years.
+れん> … 三年[さんねん] 。 | ...{三年 Three years}.
 * wait 1
 yui plain
-ゆい> れん くん 。 紙[かみ] が 、 あります=ある か 。 | Ren, do you have some paper?
+ゆい> れん くん 。 紙[かみ] が 、 あります=ある か 。 | {れん Ren}, do you {あります have} some {紙 paper}?
 kai happy
 れん> あります=ある ！ | I do!
 [tabletop close] A letter drawn by two children. It has a man with a white beard, a heart, and some very wobbly writing.
@@ -198,7 +198,7 @@ samuel shock
 * react samuel surprised
 * wait 1
 samuel cry
-サムエルさん> … わたし の 手紙[てがみ] です 。 | ...It's my letter.
+サムエルさん> … わたし の 手紙[てがみ] です 。 | ...It's {わたし+の my} {手紙 letter}.
 * wait 1
 samuel love
 * wait 1
@@ -219,7 +219,7 @@ momo puzzled
 yui 50 happy
 kai 106 happy
 satsuki 300 plain hold,down hold=xn5bbrush,l,80
-さつき> 昨日[きのう] は 、 青[あお] でした=です よ 。 | It was blue yesterday. | off
+さつき> 昨日[きのう] は 、 青[あお] でした=です よ 。 | It was {青 blue} {昨日 yesterday}. | off
 ? ゆい さん と れん くん は 、 どうして 違[ちが]う うち を 見[み]ました=見る か 。 | 反対[はんたい] を 見[み]て=見る いました=いる から 。 | 手紙[てがみ] が 二[ふた]つ あります=ある から 。 | 右[みぎ] を 知[し]らない=知る から 。
 = same | They were face to face, so Yui's right was Ren's left. When they stood side by side, it was the same. | Why did Yui and Ren point at different houses?
 ^ ゆい さん の 右[みぎ] は 、 れん くん の 左[ひだり] です 。 となり に 立[た]つ と 、 同[おな]じ です 。

@@ -66,3 +66,43 @@
 @ theme my-family-is-big
 @ season 1 6 | 十人目[じゅうにんめ] | Number Ten
 @ about Nine rabbits, one toilet. One morning all nine are standing in the line, and somebody's in there.
+## the-new-transfer | N2 | 異動[いどう] の 季節[きせつ] | The New Transfer
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-new-transfer
+@ season 1 10 | 三[さん]か月[げつ] | Three Months
+@ about Miura is sent from Tokyo to an office with three staff and a goat. She has three months, and an envelope she can't show anyone.
+## the-shopping-street-election | N2 | 商店街[しょうてんがい] 選挙[せんきょ] | The Shopping Street Election
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-shopping-street-election
+@ season 1 8 | 十四軒[じゅうよんけん] の 一票[いっぴょう] | Fourteen Shops, One Vote Each
+@ about A shopping street with fourteen shops holds its first election in thirty years. Somebody puts in a fifteenth vote, for Eguchi, who isn't even standing.
+## the-village-that-moved | N2 | 引[ひ]っ越[こ]した 村[むら] | The Village That Moved
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-village-that-moved
+@ season 1 6 | 一年[いちねん] に 一日[いちにち] | One Day a Year
+@ about A whole village moved up the hill for a dam. One day a year the water drops, and everybody goes home. Each year, the old village is a little tidier than they left it.
+## the-town-that-did-its-job | N2 | 契約[けいやく]どおり の 町[まち] | The Town That Did Its Job
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-town-that-did-its-job
+@ season 1 7 | 以上[いじょう] | That Is All
+@ about One morning, everybody in a small town does exactly what their contract says, and nothing more. Nobody's angry and nobody's on strike. So why has the town stopped working?
+## the-complaints-desk | N2 | お客様[きゃくさま] 相談室[そうだんしつ] の 三人[さんにん] | The Complaints Desk
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-complaints-desk
+@ season 1 10 | 四番[よんばん] の 電話[でんわ] | The Fourth Phone
+@ about Three people in a basement answer the complaints for a company whose kettles sing. Every Thursday at three, somebody rings to say that hers is singing the wrong song.
+## snow-day-sun-day | N5 | ゆき の 日[ひ] 、 はれ の 日[ひ] | Snow Day, Sun Day
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme snow-day-sun-day
+@ season 1 6 | ひまわり より | From, Sunflower
+@ about A child who has never seen winter writes a letter for a snowman. By the time the snow has melted, there's an answer in the tin.
+## the-little-zoo-next-door | N5 | となり の 小[ちい]さい どうぶつえん | The Little Zoo Next Door
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-little-zoo-next-door
+@ season 1 6 | 動物[どうぶつ] は 、 五[ご]ひき | Five Animals
+@ about At five o'clock the bear puts on a coat and goes home. Taku is new here, and he counts four animals. The robot at the ticket window counts five.
+## one-photo-left | N5 | あと 一枚[いちまい] | One Photo Left
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme one-photo-left
+@ season 1 6 | 二十四枚[にじゅうよんまい] 目[め] | Number Twenty-Four
+@ about Mei's grandfather gives her an old camera with one photo left to take. Twenty-three are already on the film, and there isn't a face in any of them.

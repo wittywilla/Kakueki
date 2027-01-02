@@ -51,9 +51,9 @@ baba 300 plain pose=seiza k=.8
 + xn5bnigiri1 194 154 84
 * sound clock-tick
 * wait 1.4
-おばあさん> … おにぎり が 、 一[ひと]つ 、 あります=ある ね 。 | ...There's one rice ball left.
+おばあさん> … おにぎり が 、 一[ひと]つ 、 あります=ある ね 。 | ...{あります There's} {一つ one} {おにぎり rice ball} left.
 * wait 1
-みつ> … ポン くん … 。 | ...Pon... | think
+みつ> … ポン くん … 。 | ...{ポン Pon}... | think
 * mark left
 * wait .8
 [xn5bhall wide] Mitsu is on the way out, with something behind their back. Grandma is in the hall.
@@ -66,15 +66,15 @@ baba 220 happy k=.86
 * noise home
 mitsu 92 sweat
 baba 250 happy
-?> おばあさん | みつ 、 どこ へ 、 行[い]きます=行く か 。 | Mitsu, where are you going? | みつ
-- right | 散歩[さんぽ] に 、 行[い]きます=行く 。 | I'm going for a walk.
-- near | 散歩[さんぽ] に 、 来[き]ます=来る 。 | I'm coming for a walk. | 「 来[き]ます=来る 」 ？ もう 、 ここ に 、 います=いる よ 。 | Coming? You're already here.
-- wrong | トイレ に 、 行[い]きます=行く 。 | I'm going to the toilet. | トイレ は 、 後[うし]ろ です よ 。 | The toilet's behind you.
+?> おばあさん | みつ 、 どこ へ 、 行[い]きます=行く か 。 | {みつ Mitsu}, {どこ where} are you {行きます going}? | みつ
+- right | 散歩[さんぽ] に 、 行[い]きます=行く 。 | I'm {行きます going} for a {散歩 walk}.
+- near | 散歩[さんぽ] に 、 来[き]ます=来る 。 | I'm {来ます coming} for a {散歩 walk}. | 「 来[き]ます=来る 」 ？ もう 、 ここ に 、 います=いる よ 。 | {来ます Coming}? You're {もう already} {ここ here}.
+- wrong | トイレ に 、 行[い]きます=行く 。 | I'm {行きます going} to the {トイレ toilet}. | トイレ は 、 後[うし]ろ です よ 。 | The {トイレ toilet}'s {後ろ behind} you.
 [xn5bhall mid missed=1] Mitsu's whole face gives up.
 * noise home
 mitsu 92 dizzy
 baba 250 laugh
-みつ> さ … 散歩[さんぽ] です ！ | A... a walk!
+みつ> さ … 散歩[さんぽ] です ！ | A... a {散歩 walk}!
 * wait .6
 [xn5bhall wide] Mitsu runs off. Grandma waits a moment. Then she takes a rice ball out from behind her own back.
 * noise home
@@ -95,8 +95,8 @@ mitsu 84 plain from=left by=walk in=1.6 k=.8
 papa 30 sweat from=left by=walk in=1.2 k=.8
 * wait .6
 mitsu shock
-みつ> … お父[とう]さん ？ | ...Dad?
-お父さん> さ … 散歩[さんぽ] です ！ | J-just out for a walk!
+みつ> … お父[とう]さん ？ | ...{お父さん Dad}?
+お父さん> さ … 散歩[さんぽ] です ！ | J-just out for a {散歩 walk}!
 * wait .4
 [xn5bnextdoor wide] Jiro walks in from the right, whistling. He sees them, and stops.
 * noise birds
@@ -104,7 +104,7 @@ papa 40 sweat k=.8
 mitsu 90 shock k=.8
 jiro 292 shock from=right by=walk in=1.4 k=.8
 * wait .6
-じろう> … 散歩[さんぽ] です 。 | ...I'm out for a walk.
+じろう> … 散歩[さんぽ] です 。 | ...I'm out for a {散歩 walk}.
 * sound cricket
 * wait .6
 [xn5bnextdoor wide] Ichiko comes. Yotsuba comes. Grandma comes. Not one of them looks like somebody out for a walk.
@@ -115,20 +115,20 @@ jiro 108 sweat k=.66
 ichiko 196 sweat from=right by=walk in=1 k=.66
 yotsuba 240 sweat from=right by=run in=1 k=.66
 baba 296 happy from=right by=walk in=1.4 k=.66
-いちこ> 散歩[さんぽ] です ！ | A walk!
-よつば> 散歩[さんぽ] です ！ | A walk!
+いちこ> 散歩[さんぽ] です ！ | A {散歩 walk}!
+よつば> 散歩[さんぽ] です ！ | A {散歩 walk}!
 * wait .6
-おばあさん> わたし も 、 散歩[さんぽ] です 。 | I'm out for a walk, too.
+おばあさん> わたし も 、 散歩[さんぽ] です 。 | {わたし I}'m out for a {散歩 walk}, {も too}.
 * mark walk
 * wait 1.2
 [xn5bnextdoor mid] Dad clears his throat.
 * noise birds
 mitsu 92 sweat
 papa 250 sweat k=1.3
-?> お父さん | … みつ も 、 ポン くん を 、 知[し]って=知る います=いる か 。 | ...Mitsu, do you know Pon, too? | みつ
-- right | はい 。 秘密[ひみつ] でした=です 。 | Yes. It was a secret.
-- near | はい 。 知[し]りません=知る 。 | Yes. I don't know him. | 「 はい 」 ？ 「 知[し]りません=知る 」 ？ … どっち です か 。 | Yes? You don't? ...Which is it?
-- wrong | ポン くん は 、 うさぎ です ！ | Pon's a rabbit! | はい 。 うさぎ です 。 みんな 、 知[し]って=知る います=いる 。 | Yes. He's a rabbit. Everybody knows that.
+?> お父さん | … みつ も 、 ポン くん を 、 知[し]って=知る います=いる か 。 | ...{みつ Mitsu}, do you {知って+います know} {ポン Pon}, {も too}? | みつ
+- right | はい 。 秘密[ひみつ] でした=です 。 | {はい Yes}. It was a {秘密 secret}.
+- near | はい 。 知[し]りません=知る 。 | {はい Yes}. I {知りません don't know} him. | 「 はい 」 ？ 「 知[し]りません=知る 」 ？ … どっち です か 。 | {はい Yes}? You don't? ...{どっち Which} is it?
+- wrong | ポン くん は 、 うさぎ です ！ | {ポン Pon}'s a {うさぎ rabbit}! | はい 。 うさぎ です 。 みんな 、 知[し]って=知る います=いる 。 | {はい Yes}. He's a {うさぎ rabbit}. {みんな Everybody} knows that.
 &= good | みんな の 秘密[ひみつ] | Everybody's Secret | 秘密でした is "it was a secret". Six people had been keeping it from each other, and every one of them did it perfectly.
 ^ みんな 、 ポン くん に 、 「 秘密[ひみつ] です 」 と 言[い]いました 。
 [xn5bnextdoor wide] They all point at each other.
@@ -139,9 +139,9 @@ jiro 108 shock k=.66 down,out
 ichiko 196 shock k=.66 out,down
 yotsuba 240 shock k=.66 out,down
 baba 296 happy k=.66
-じろう> わたし も 、 秘密[ひみつ] ！ | It was a secret for me, too!
-いちこ> わたし も ！ | Me, too!
-よつば> わたし も ！ | Me, too!
+じろう> わたし も 、 秘密[ひみつ] ！ | It was a {秘密 secret} for {わたし me}, {も too}!
+いちこ> わたし も ！ | {わたし Me}, {も too}!
+よつば> わたし も ！ | {わたし Me}, {も too}!
 * sound pop
 * wait 1
 &= oops | うさぎ です ね | He's a Rabbit, All Right | After はい, say 知っています, "I know him". 知りません goes with いいえ. Nobody in this family can keep a straight face, anyway.
@@ -154,7 +154,7 @@ jiro 108 plain k=.66
 ichiko 196 plain k=.66
 yotsuba 240 laugh k=.66
 baba 296 happy k=.66
-よつば> 耳[みみ] は 、 帽子[ぼうし] の 中[なか] です ！ | His ears are in his hat!
+よつば> 耳[みみ] は 、 帽子[ぼうし] の 中[なか] です ！ | His {耳 ears} are {中 in} his {帽子 hat}!
 * sound rimshot
 * wait 1
 &= always
@@ -163,10 +163,10 @@ baba 296 happy k=.66
 * noise birds
 mitsu 92 puzzled
 goma 250 happy
-ごま> ごま は 、 みんな に 、 言[い]いました=言う よ 。 | I told everybody.
+ごま> ごま は 、 みんな に 、 言[い]いました=言う よ 。 | I {言いました told} {みんな everybody}.
 * wait 1
 mitsu shock
-ごま> みんな 、 聞[き]きませんでした=聞く 。 | Nobody listened.
+ごま> みんな 、 聞[き]きませんでした=聞く 。 | {聞きませんでした Nobody listened}.
 * mark goma
 * wait 1.4
 [xn5bnextdoor wide] The door opens a little. Pon looks out, in his pajamas. His two small round ears are there for everybody to see.
@@ -177,17 +177,17 @@ jiro 108 happy k=.66
 pon 226 tired k=.9 wear=pajamas
 baba 296 happy k=.66
 * sound door-open
-ポン> … ねつ が 、 あります=ある 。 | ...I've got a fever.
+ポン> … ねつ が 、 あります=ある 。 | ...I've got a {ねつ fever}.
 * mark fever
 pon shock
 * wait 1
-ポン> … あっ 。 耳[みみ] … 。 | ...Oh. My ears...
+ポン> … あっ 。 耳[みみ] … 。 | ...{あっ Oh}. My {耳 ears}...
 * wait 1
 [xn5bnextdoor mid] Pon covers his ears with both hands. His eyes fill up.
 * noise none
 mitsu 92 plain
 pon 250 cry up,up wear=pajamas
-ポン> ごめん なさい 。 うさぎ じゃ ない です … 。 | I'm sorry. I'm not a rabbit...
+ポン> ごめん なさい 。 うさぎ じゃ ない です … 。 | {ごめん+なさい I'm sorry}. I{じゃ+ない 'm not} a {うさぎ rabbit}...
 * wait 1.2
 [xn5bnextdoor wide] Every rabbit says it at the same moment.
 * noise none
@@ -197,8 +197,8 @@ jiro 108 happy k=.66
 pon 200 shock k=.9 wear=pajamas
 ichiko 262 happy k=.66
 baba 306 happy k=.66
-みつ> 知[し]って=知る います=いる ！ | We know!
-おばあさん> 知[し]って=知る います=いる よ 。 | We know, dear.
+みつ> 知[し]って=知る います=いる ！ | We {知って+います know}!
+おばあさん> 知[し]って=知る います=いる よ 。 | We {知って+います know}, dear.
 * sound sparkle
 * wait 1
 pon cry
@@ -208,13 +208,13 @@ pon cry
 * noise none
 mitsu 92 happy
 pon 250 sweat
-ポン> … みんな に 、 言[い]います=言う か 。 | ...Are you going to tell everyone?
-みつ> いいえ 。 秘密[ひみつ] です 。 | No. It's a secret.
+ポン> … みんな に 、 言[い]います=言う か 。 | ...Are you going to {言います tell} {みんな everyone}?
+みつ> いいえ 。 秘密[ひみつ] です 。 | {いいえ No}. It's a {秘密 secret}.
 &= next | 六[ろく] | Number Six
 [xn5bhall wide] A wooden post in the hall, with a mark for how tall everybody is.
 + xn5bheights 120 92 86 back
 mitsu 124 puzzled k=.86
-みつ> 一[いち] 、 二[に] 、 三[さん] 、 四[よん] 、 五[ご] … 六[ろく] ？ | One, two, three, four, five... six? | think
+みつ> 一[いち] 、 二[に] 、 三[さん] 、 四[よん] 、 五[ご] … 六[ろく] ？ | {一 One}, {二 two}, {三 three}, {四 four}, {五 five}... {六 six}? | think
 ? みつ は 、 どうして 散歩[さんぽ] に 行[い]きました=行く か 。 | ポン くん に 会[あ]いたい=会う から 。 | 公園[こうえん] が 好[す]き だ=です から 。 | トイレ が ない=ある から 。
 = left | There was one rice ball left over, and Mitsu knew whose it was. | Why did Mitsu go for a "walk"?
 ^ おにぎり は 、 ポン くん の です 。 みつ は 、 持[も]って 行[い]きました 。

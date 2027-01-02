@@ -38,14 +38,14 @@ haiiro 30 sweat from=left by=walk in=2
 haiiro 176 by=walk in=2.4
 * sound thump
 haiiro dizzy
-はいいろ> 痛[いた]い ！ | Ouch!
+はいいろ> 痛[いた]い ！ | {痛い Ouch}!
 * wait .8
 kuro 290 plain from=right by=walk in=1.6
 haiiro shock
-クロさん> こんばんは 。 | Good evening.
+クロさん> こんばんは 。 | {こんばんは Good evening}.
 * wait .6
-はいいろ> … だれ です か 。 黒[くろ]い です 。 見[み]えません=見える 。 | ...Who's there? It's black. I can't see you.
-クロさん> はい 。 わたし は 、 黒[くろ]い です 。 | That's right. I *am* black.
+はいいろ> … だれ です か 。 黒[くろ]い です 。 見[み]えません=見える 。 | ...{だれ Who}'s there? It's {黒い black}. I {見えません can't see} you.
+クロさん> はい 。 わたし は 、 黒[くろ]い です 。 | That's right. {わたし I} *am* {黒い black}.
 * sound rimshot
 * wait .8
 * titles
@@ -55,31 +55,31 @@ haiiro shock
 + xn5bpostoff 171 212 128 back
 haiiro 92 sweat
 kuro 250 plain
-?> クロさん | この 道[みち] は 、 どう です か 。 | What do you think of this street? | はいいろ
-- right | 暗[くら]い です 。 | It's dark.
-- near | 暗[くら]かった=暗い です 。 | It was dark. | 「 暗[くら]かった=暗い 」 ？ 今[いま] も 、 暗[くら]い です よ 。 | It was? It still is, you know.
-- wrong | 明[あか]るい です 。 | It's bright. | 明[あか]るい ？ … では 、 先[さき] に 、 どうぞ 。 | Bright? ...Then after you.
+?> クロさん | この 道[みち] は 、 どう です か 。 | {どう What} do you think of {この this} {道 street}? | はいいろ
+- right | 暗[くら]い です 。 | It's {暗い dark}.
+- near | 暗[くら]かった=暗い です 。 | It was {暗かった dark}. | 「 暗[くら]かった=暗い 」 ？ 今[いま] も 、 暗[くら]い です よ 。 | It was? It still is, you know.
+- wrong | 明[あか]るい です 。 | It's {明るい bright}. | 明[あか]るい ？ … では 、 先[さき] に 、 どうぞ 。 | {明るい Bright}? ...{では Then} after you.
 [xn5bdarkalley wide missed=1] The cat takes one proud step forward, straight into the lamp post again.
 + xn5bpostoff 206 158 96 back
 haiiro 190 dizzy
 kuro 290 sweat
 * sound thump
-はいいろ> … 暗[くら]い です 。 | ...It's dark.
+はいいろ> … 暗[くら]い です 。 | ...It's {暗い dark}.
 * wait .8
 [xn5bcolors wide] In the shop. The crow stands very straight in front of the goat.
 * noise home
 haiiro 60 puzzled
 kuro 166 plain
 yagi 276 happy
-クロさん> 黄色[きいろ] を 、 少[すこ]し 、 ください 。 | A little yellow, please.
+クロさん> 黄色[きいろ] を 、 少[すこ]し 、 ください 。 | {少し A little} {黄色 yellow}, {ください please}.
 * wait .4
 haiiro proud
-はいいろ> わかりました=わかる ！ 黒[くろ] は 、 いや です ね ！ 黄色[きいろ] に なりたい=なる です ね ！ | I get it! You don't like black! You want to be yellow!
+はいいろ> わかりました=わかる ！ 黒[くろ] は 、 いや です ね ！ 黄色[きいろ] に なりたい=なる です ね ！ | {わかりました I get it}! You don't like {黒 black}! You {なりたい want to be} {黄色 yellow}!
 * wait .8
 kuro shock
-クロさん> えっ ？ いいえ 。 | What? No.
+クロさん> えっ ？ いいえ 。 | {えっ What}? {いいえ No}.
 kuro happy
-クロさん> 黒[くろ] は 、 いい 色[いろ] です 。 夜[よる] の 色[いろ] です 。 | Black's a good color. It's the color of the night.
+クロさん> 黒[くろ] は 、 いい 色[いろ] です 。 夜[よる] の 色[いろ] です 。 | {黒 Black}'s a {いい good} {色 color}. It's the {色#2 color} of the {夜 night}.
 * mark black
 haiiro shock
 * wait 1
@@ -88,24 +88,24 @@ haiiro shock
 * noise none
 kuro 92 plain
 yagi 250 happy
-ヤギさん> では 、 黄色[きいろ] の 思[おも]い出[で] を … 。 | Then a yellow memory, please...
-クロさん> 子[こ]ども の とき 、 夜[よる] 、 遅[おそ]く=遅い 帰[かえ]りました=帰る 。 | When I was a child, I came home late one night.
+ヤギさん> では 、 黄色[きいろ] の 思[おも]い出[で] を … 。 | {では Then} a {黄色 yellow} {思い出 memory}, please...
+クロさん> 子[こ]ども の とき 、 夜[よる] 、 遅[おそ]く=遅い 帰[かえ]りました=帰る 。 | When I was a {子ども child}, I {帰りました came home} {遅く late} one {夜 night}.
 [xn5byellowwindow wide] A black night and a small house. One window is bright yellow. In it there's the shape of somebody waiting.
 * noise wind
 kuro 50 plain k=.66
 * wait 1.2
-クロさん> とても 、 暗[くら]かった=暗い です 。 でも 、 うち の 窓[まど] が 、 黄色[きいろ] でした=です 。 | It was very dark. But the window of our house was yellow. | off
+クロさん> とても 、 暗[くら]かった=暗い です 。 でも 、 うち の 窓[まど] が 、 黄色[きいろ] でした=です 。 | It was {とても very} {暗かった dark}. {でも But} the {窓 window} of our {うち house} was {黄色 yellow}. | off
 * wait .6
-クロさん> お母[かあ]さん が 、 いました=いる 。 | My mother was there. | off
+クロさん> お母[かあ]さん が 、 いました=いる 。 | My {お母さん mother} was there. | off
 * wait 1.6
 [xn5bcolors mid] Nobody speaks for a while. The cat rubs their eyes with a paw.
 * noise home
 haiiro 92 cry
 kuro 250 plain
-はいいろ> その 思[おも]い出[で] は 、 もう 、 ありません=ある か 。 ヤギ さん が 、 聞[き]きました=聞く から … 。 | Is that memory gone now? Because Yagi listened to it...
+はいいろ> その 思[おも]い出[で] は 、 もう 、 ありません=ある か 。 ヤギ さん が 、 聞[き]きました=聞く から … 。 | Is {その that} {思い出 memory} gone now? {から Because} {ヤギ Yagi} {聞きました listened} to it...
 kuro happy
 * wait .6
-クロさん> あります=ある よ 。 今[いま] は 、 三人[さんにん] で 、 持[も]って=持つ います=いる 。 | It's still here. Now three of us have it.
+クロさん> あります=ある よ 。 今[いま] は 、 三人[さんにん] で 、 持[も]って=持つ います=いる 。 | It's still here. {今 Now} {三人 three of us} {持って+います have} it.
 * mark three
 * wait 1
 haiiro shock
@@ -118,8 +118,8 @@ haiiro 60 puzzled
 + xn5bjaryellow 226 182 74
 + xn5bbulboff 118 178 52
 * sound put-down
-はいいろ> … 何[なに] に 、 使[つか]います=使う か 。 | ...What's it for?
-クロさん> あの 道[みち] の 、 電気[でんき] です 。 | The light on that street.
+はいいろ> … 何[なに] に 、 使[つか]います=使う か 。 | ...{何 What}'s it for?
+クロさん> あの 道[みち] の 、 電気[でんき] です 。 | The {電気 light} on {あの that} {道 street}.
 * wait .8
 haiiro love
 * wait .8
@@ -140,16 +140,16 @@ kuro happy
 + xn5bposton 171 212 128 back
 haiiro 92 happy
 kuro 250 sad
-クロさん> わたし の うち に は 、 だれ も 、 いません=いる 。 | There's nobody at my house.
+クロさん> わたし の うち に は 、 だれ も 、 いません=いる 。 | There's {だれ+も nobody} at {わたし+の my} {うち house}.
 * wait 1
 haiiro sad
-クロさん> でも 、 この 道[みち] は 、 明[あか]るい です 。 … いい です ね 。 | But this street is bright. ...That's nice.
+クロさん> でも 、 この 道[みち] は 、 明[あか]るい です 。 … いい です ね 。 | {でも But} {この this} {道 street} is {明るい bright}. ...That's {いい nice}.
 * wait 1.2
 kuro plain
-?> クロさん | … ただいま 。 | ...I'm home. | はいいろ
-- right | おかえり なさい 。 | Welcome home.
-- near | いってらっしゃい 。 | Have a good day! | 今[いま] 、 帰[かえ]りました=帰る よ ？ | I've only just come back, you know.
-- wrong | いらっしゃいませ ！ | Welcome to our store! | ここ は 、 店[みせ] です か ？ 道[みち] です よ ？ | Is this a store? It's a street.
+?> クロさん | … ただいま 。 | ...{ただいま I'm home}. | はいいろ
+- right | おかえり なさい 。 | {おかえり+なさい Welcome home}.
+- near | いってらっしゃい 。 | Have a good day! | 今[いま] 、 帰[かえ]りました=帰る よ ？ | I've only just {帰りました come back}, you know.
+- wrong | いらっしゃいませ ！ | {いらっしゃいませ Welcome} to our store! | ここ は 、 店[みせ] です か ？ 道[みち] です よ ？ | Is {ここ this} a {店 store}? It's a {道 street}.
 &= good | おかえり なさい | Welcome Home | ただいま is "I'm home", and おかえりなさい is the answer. He hadn't heard it in a long time.
 ^ 「 ただいま 」 の 答[こた]え は 、 「 おかえり なさい 」 です 。
 [xn5bdarkalley mid] The crow doesn't move. One tear runs down his beak, and it's yellow in the lamplight.
@@ -158,9 +158,9 @@ kuro plain
 haiiro 92 happy
 kuro 250 cry
 * wait 1.8
-クロさん> … もう 一度[いちど] 、 お願[ねが]い します=する 。 | ...Could you say that again?
+クロさん> … もう 一度[いちど] 、 お願[ねが]い します=する 。 | ...Could you say that {もう+一度 again}?
 haiiro laugh
-はいいろ> おかえり なさい ！ | Welcome home!
+はいいろ> おかえり なさい ！ | {おかえり+なさい Welcome home}!
 * wait 1
 &= oops | いってらっしゃい ！ | Have a Good Day! | To ただいま, you say おかえりなさい. いってらっしゃい is for somebody who's leaving, and いらっしゃいませ is for customers.
 ^ 帰[かえ]った 人[ひと] に は 、 「 おかえり なさい 」 と 言[い]います 。
@@ -170,9 +170,9 @@ haiiro laugh
 haiiro 76 happy
 kuro 250 puzzled
 kuro 310 by=walk in=1.6
-クロさん> … では 、 行[い]きます=行く … 。 | ...Well, I'll be off, then...
+クロさん> … では 、 行[い]きます=行く … 。 | ...Well, I'll be off, {では then}...
 haiiro 140 shock by=run in=.8
-はいいろ> ちがいます=違う ！ おかえり なさい ！ おかえり なさい ！ | No! Welcome home! Welcome home!
+はいいろ> ちがいます=違う ！ おかえり なさい ！ おかえり なさい ！ | {ちがいます No}! {おかえり+なさい Welcome home}! {おかえり#2+なさい#2 Welcome home}!
 kuro shock
 * wait .6
 kuro cry
@@ -185,43 +185,43 @@ kuro cry
 kero 60 happy
 penny 120 happy
 kuro 290 happy
-ケロ> ただいま ！ | I'm home!
-ペニー> ただいま ！ | I'm home!
+ケロ> ただいま ！ | {ただいま I'm home}!
+ペニー> ただいま ！ | {ただいま I'm home}!
 kuro laugh
-クロさん> おかえり なさい 。 | Welcome home.
+クロさん> おかえり なさい 。 | {おかえり+なさい Welcome home}.
 * wait 1
 [xn5bdarkalley mid] The crow and the cat, side by side under the lamp.
 * noise evening
 + xn5bposton 171 212 128 back
 haiiro 92 happy
 kuro 250 plain
-クロさん> 黒[くろ] は 、 夜[よる] の 色[いろ] 。 黄色[きいろ] は 、 窓[まど] の 色[いろ] 。 | Black's the color of night. Yellow's the color of a window.
+クロさん> 黒[くろ] は 、 夜[よる] の 色[いろ] 。 黄色[きいろ] は 、 窓[まど] の 色[いろ] 。 | {黒 Black}'s the {色 color} of {夜 night}. {黄色 Yellow}'s the {色#2 color} of a {窓 window}.
 kuro puzzled
-クロさん> 灰色[はいいろ] は 、 何[なん] の 色[いろ] です か 。 | What's gray the color of?
+クロさん> 灰色[はいいろ] は 、 何[なん] の 色[いろ] です か 。 | {何 What}'s {灰色 gray} the {色 color} of?
 * mark gray
 haiiro shock
 * wait 1.6
 haiiro sad
-はいいろ> … わかりません=わかる 。 | ...I don't know.
+はいいろ> … わかりません=わかる 。 | ...{わかりません I don't know}.
 * wait 1.2
 [xn5bcolorfront wide] Outside the shop. Something small and white comes down out of the dark. Then another one.
 * noise wind
 haiiro 40 plain
 * weather snow
 * wait 1.6
-はいいろ> … 白[しろ]い 。 | ...It's white.
+はいいろ> … 白[しろ]い 。 | ...It's {白い white}.
 * wait 1
 &= before | 二[ふた]つ の 青[あお] | Two Blues
 [xn5bcolors wide] The cat and the goat in front of the shelves, and the empty place between black and white.
 * noise home
 haiiro 80 puzzled
 yagi 262 plain
-はいいろ> ヤギ さん 。 ここ は 、 何色[なにいろ] でした=です か 。 | Yagi, what color was here?
-ヤギさん> … お茶[ちゃ] が 、 冷[つめ]たい です ね 。 | ...The tea's cold, isn't it?
+はいいろ> ヤギ さん 。 ここ は 、 何色[なにいろ] でした=です か 。 | {ヤギ Yagi}, {何色 what color} was {ここ here}?
+ヤギさん> … お茶[ちゃ] が 、 冷[つめ]たい です ね 。 | ...The {お茶 tea}'s {冷たい cold}, isn't it?
 &= next | 何[なに] も ありません=ある | There's Nothing in This Jar
 [xn5bsnow wide] Snow. An owl in round glasses holds up a jar that looks empty.
 hoshiro 170 happy hold,down hold=xn5bjarwhite,l,60
-ホシロ先生> 白[しろ] が 、 ほしい です 。 | I'd like some white.
+ホシロ先生> 白[しろ] が 、 ほしい です 。 | I'd {ほしい like} some {白 white}.
 ? クロ さん は 、 どうして 黄色[きいろ] が ほしかった=ほしい です か 。 | 道[みち] の 電気[でんき] に 使[つか]いたい=使う から 。 | 黄色[きいろ] に なりたい=なる から 。 | 窓[まど] を 塗[ぬ]りたい=塗る から 。
 = black | 黒は、いい色です: Kuro likes being black. The yellow was for the lamp on the corner. | Why did Kuro want yellow?
 ^ 黒[くろ] は いい 色[いろ] です 。 黄色[きいろ] は 、 暗[くら]い 道[みち] の ため です 。

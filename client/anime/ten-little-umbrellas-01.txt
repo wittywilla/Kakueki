@@ -23,29 +23,29 @@
 mike 292 plain
 * wait .8
 nozomi 62 happy from=left by=walk in=1.6 hat=rail
-のぞみ> おはよう ございます ！ | Good morning!
-ミケ> おはよう ございます 。 | Good morning.
+のぞみ> おはよう ございます ！ | {おはよう+ございます Good morning}!
+ミケ> おはよう ございます 。 | {おはよう+ございます Good morning}.
 nozomi shock
 * react nozomi surprised
-のぞみ> えっ 。 傘[かさ] が … | Huh? The umbrellas...
+のぞみ> えっ 。 傘[かさ] が … | {えっ Huh}? The {傘 umbrellas}...
 * camera in to=176 zoom=1.5 in=1
-のぞみ> 一[いち] 、 二[に] 、 三[さん] … | One, two, three... | off
-のぞみ> … 八[はち] 、 九[きゅう] 、 十[じゅう] ！ | ...eight, nine, ten! | off
+のぞみ> 一[いち] 、 二[に] 、 三[さん] … | {一 One}, {二 two}, {三 three}... | off
+のぞみ> … 八[はち] 、 九[きゅう] 、 十[じゅう] ！ | ...{八 eight}, {九 nine}, {十 ten}! | off
 * camera home in=0
-のぞみ> 傘[かさ] が 十本[じゅっぽん] あります=ある ！ | There are ten umbrellas!
+のぞみ> 傘[かさ] が 十本[じゅっぽん] あります=ある ！ | {あります There are} {十本 ten} {傘 umbrellas}!
 mike sleepy
-ミケ> はい 。 忘[わす]れ物[もの] です 。 | Yes. People left them behind.
+ミケ> はい 。 忘[わす]れ物[もの] です 。 | {はい Yes}. People left them behind.
 [xn5bcornerwet mid] Nozomi stands beside Mike and rolls up one sleeve.
 nozomi 92 puzzled hat=rail
 mike 246 plain
-のぞみ> だれ の 傘[かさ] です か 。 | Whose are they?
-ミケ> わかりません=わかる 。 | I don't know.
+のぞみ> だれ の 傘[かさ] です か 。 | {だれ+の Whose} are they?
+ミケ> わかりません=わかる 。 | {わかりません I don't know}.
 * wait .6
 nozomi proud up,hip
-のぞみ> じゃあ 、 わたし が 聞[き]きます=聞く 。 | Then I'll ask.
-のぞみ> 十本[じゅっぽん] 、 全部[ぜんぶ] ！ | About all ten!
+のぞみ> じゃあ 、 わたし が 聞[き]きます=聞く 。 | {じゃあ Then} {わたし I}'ll {聞きます ask}.
+のぞみ> 十本[じゅっぽん] 、 全部[ぜんぶ] ！ | About {全部 all} {十本 ten}!
 mike smug
-ミケ> … 全部[ぜんぶ] です か 。 | ...All of them?
+ミケ> … 全部[ぜんぶ] です か 。 | ...{全部 All of them}?
 * titles
 % 大[おお]きい 人[ひと] | Somebody Big
 [xn5bcornerwet wide cut=wipe] The floor shakes. A very big bear comes in. Nozomi looks up at them.
@@ -59,15 +59,15 @@ mike 308 plain
 * sound thump
 * camera shake
 kumada 48 plain from=left by=walk in=1.8
-くまだ> すみません 。 | Excuse me.
+くまだ> すみません 。 | {すみません Excuse me}.
 nozomi shock
 * wait .6
 nozomi happy
-のぞみ> はい ！ | Yes!
-?> くまだ | わたし の 傘[かさ] 、 あります=ある か 。 | Is my umbrella here? | のぞみ
-- right | どんな 傘[かさ] です か 。 | What kind of umbrella is it?
-- near | どんな くま です か 。 | What kind of bear is it? | … 大[おお]きい くま です 。 | ...A big bear.
-- wrong | いいえ 、 ありません=ある 。 | No, it isn't. | そう です か … 。 | I see...
+のぞみ> はい ！ | {はい Yes}!
+?> くまだ | わたし の 傘[かさ] 、 あります=ある か 。 | Is {わたし+の my} {傘 umbrella} here? | のぞみ
+- right | どんな 傘[かさ] です か 。 | {どんな What kind of} {傘 umbrella} is it?
+- near | どんな くま です か 。 | {どんな What kind of} bear is it? | … 大[おお]きい くま です 。 | ...A {大きい big} bear.
+- wrong | いいえ 、 ありません=ある 。 | {いいえ No}, it {ありません isn't}. | そう です か … 。 | I see...
 [xn5bcornerwet wide missed=1] Kumada turns to go. Mike has pulled out a tiny yellow umbrella.
 + xn5bstand9 170 174 90 back
 + xn5bshutsmall 302 166 130
@@ -78,18 +78,18 @@ kumada shock
 [xn5bcornerwet mid] Kumada looks down, a little shy.
 kumada 92 plain
 nozomi 246 plain hat=rail
-くまだ> 黄色[きいろ] の 傘[かさ] です 。 | It's a yellow umbrella.
+くまだ> 黄色[きいろ] の 傘[かさ] です 。 | It's a {黄色 yellow} {傘 umbrella}.
 kumada sweat
-くまだ> 小[ちい]さい です 。 | It's small.
+くまだ> 小[ちい]さい です 。 | It's {小さい small}.
 nozomi puzzled
 * wait .8
 nozomi plain up,down hold=xn5bshutsmall,l,130
 * sound pop
-のぞみ> … これ です か 。 | ...This one?
+のぞみ> … これ です か 。 | ...{これ This} one?
 * camera in to=kumada zoom=1.6 in=0
 kumada love
 * react kumada happy
-くまだ> それ です ！ | That's the one!
+くまだ> それ です ！ | {それ That}'s the one!
 * camera home in=0
 [xn5bcornerwet wide] Kumada opens the tiny umbrella and holds it over their own head. It covers one ear. Nozomi and Mike stare.
 + xn5bstand9 156 174 90 back
@@ -98,18 +98,18 @@ nozomi 254 shock hat=rail
 mike 314 shock
 * sound umbrella-open
 * wait 2
-のぞみ> … 小[ちい]さい です ね 。 | ...It's small, isn't it?
-くまだ> はい 。 小[ちい]さい です 。 | Yes. It's small.
+のぞみ> … 小[ちい]さい です ね 。 | ...It's {小さい small}, isn't it?
+くまだ> はい 。 小[ちい]さい です 。 | {はい Yes}. It's {小さい small}.
 * wait .8
-のぞみ> くまだ さん は 、 大[おお]きい です ね 。 | And you're big.
-くまだ> はい 。 大[おお]きい です 。 | Yes. I'm big.
+のぞみ> くまだ さん は 、 大[おお]きい です ね 。 | And you're {大きい big}.
+くまだ> はい 。 大[おお]きい です 。 | {はい Yes}. I'm {大きい big}.
 * wait 1.2
-ミケ> … 頭[あたま] だけ です ね 。 | ...Just your head, then.
+ミケ> … 頭[あたま] だけ です ね 。 | ...{だけ Just} your {頭 head}, then.
 kumada laugh down,down hold=xn5bshutsmall,l,110
 * react kumada laugh
-くまだ> いいえ 、 いいえ ！ わたし じゃ ありません=ある 。 | No, no! It's not for me.
+くまだ> いいえ 、 いいえ ！ わたし じゃ ありません=ある 。 | {いいえ No}, {いいえ#2 no}! It's {じゃ+ありません not} for {わたし me}.
 kumada love
-くまだ> 友達[ともだち] の 傘[かさ] です 。 | It's my friend's.
+くまだ> 友達[ともだち] の 傘[かさ] です 。 | It's my {友達 friend}'s.
 % 小[ちい]さい 友達[ともだち] | A Small Friend
 [park wide weather=rain cut=wipe] The park in heavy rain. Kumada hurries along, soaking wet. Nozomi follows with a big orange umbrella, and Mike keeps under it.
 * noise heavy-rain
@@ -119,25 +119,25 @@ mike -40 sweat
 kumada 268 sweat from=left by=run in=1.8 hold=xn5bshutsmall,l,110 wait=no
 mike 150 sweat from=left by=run in=2.2 wait=no
 nozomi 104 sweat from=left by=run in=2.3 out,down hold=xn5bopenorange,l,100 k=.94 g=194 hat=rail
-のぞみ> 友達[ともだち] は 、 どこ です か 。 | Where's your friend?
-くまだ> あそこ です ！ | Over there!
+のぞみ> 友達[ともだち] は 、 どこ です か 。 | {どこ Where}'s your {友達 friend}?
+くまだ> あそこ です ！ | {あそこ Over there}!
 kumada offR by=run
 [park mid weather=rain] Kumada bends down and looks at something near the ground.
 kumada 176 sad pose=crouch
-くまだ> ごめんなさい 。 寒[さむ]い です か 。 | I'm sorry. Are you cold?
-のぞみ> … だれ です か 。 | ...Who is it? | off
+くまだ> ごめんなさい 。 寒[さむ]い です か 。 | {ごめんなさい I'm sorry}. Are you {寒い cold}?
+のぞみ> … だれ です か 。 | ...{だれ Who} is it? | off
 [park wide weather=rain] On the grass is one small pink flower in a pot, drooping in the rain. Kumada kneels beside it.
 + xn5bwetflower 196 190 120
 kumada 120 love pose=kneel
 * wait 1.6
-くまだ> わたし の 友達[ともだち] です 。 | This is my friend.
+くまだ> わたし の 友達[ともだち] です 。 | This is {わたし+の my} {友達 friend}.
 mike 306 shock from=right by=walk in=1
 nozomi 268 shock from=right by=walk in=1 out,down hold=xn5bopenorange,l,100 k=.94 g=194 hat=rail
 * wait .8
-?> くまだ | かわいい です ね 。 | Cute, right? | のぞみ
-- right | はい 、 かわいい です 。 | Yes, very cute.
-- near | はい 、 怖[こわ]い です 。 | Yes, very scary. | えっ 。 怖[こわ]い です か 。 | Huh? Scary?
-- wrong | いいえ 、 小[ちい]さい です 。 | No, it's small. | 小[ちい]さい … 。 | Small...
+?> くまだ | かわいい です ね 。 | {かわいい Cute}, right? | のぞみ
+- right | はい 、 かわいい です 。 | {はい Yes}, very {かわいい cute}.
+- near | はい 、 怖[こわ]い です 。 | {はい Yes}, very scary. | えっ 。 怖[こわ]い です か 。 | {えっ Huh}? Scary?
+- wrong | いいえ 、 小[ちい]さい です 。 | {いいえ No}, it's {小さい small}. | 小[ちい]さい … 。 | {小さい Small}...
 &= good | 小[ちい]さい 傘[かさ] | The Small Umbrella | かわいい is cute and 怖い is scary. They sound alike, so take your time with them.
 ^ 「 かわいい 」 と 「 怖[こわ]い 」 は 、 音[おと] が 近[ちか]い です 。 ゆっくり 言[い]いましょう 。
 [park wide weather=rain] Kumada opens the tiny umbrella over the flower. It fits perfectly.
@@ -147,19 +147,19 @@ kumada 120 happy pose=kneel out,down
 mike 306 happy
 nozomi 268 happy out,down hold=xn5bopenorange,l,100 k=.94 g=194 hat=rail
 * sound sparkle
-くまだ> もう 、 大丈夫[だいじょうぶ] です よ 。 | You're all right now.
+くまだ> もう 、 大丈夫[だいじょうぶ] です よ 。 | You're {大丈夫 all right} now.
 * wait .8
 mike plain
-ミケ> くまだ さん は 、 寒[さむ]い です か 。 | Kumada, are you cold?
+ミケ> くまだ さん は 、 寒[さむ]い です か 。 | {くまだ Kumada}, are you {寒い cold}?
 kumada laugh
-くまだ> はい 、 とても ！ | Yes, very!
+くまだ> はい 、 とても ！ | {はい Yes}, {とても very}!
 [park wide weather=rain] Nozomi holds the big orange umbrella over Kumada. Mike sits by the flower, under the small one.
 + xn5bflower 196 190 120
 + xn5bopensmall 208 124 100
 kumada 132 love pose=kneel
 nozomi 72 happy down,out hold=xn5bopenorange,r,112 k=.94 g=194 hat=rail
 mike 240 love
-のぞみ> みんな 、 傘[かさ] の 下[した] です ね 。 | Now everybody's under an umbrella.
+のぞみ> みんな 、 傘[かさ] の 下[した] です ね 。 | Now {みんな everybody}'s {下 under} an {傘 umbrella}.
 * wait 1.4
 &= oops | 大[おお]きい 花[はな] | A Big Flower | 小さい is small, and 大きい is big. Kumada took "small" very seriously.
 ^ 「 小[ちい]さい 」 と 「 大[おお]きい 」 です 。 くまだ さん は 、 がんばりました 。
@@ -168,8 +168,8 @@ mike 240 love
 kumada 110 angry up,down
 mike 306 puzzled
 nozomi 268 sweat out,down hold=xn5bopenorange,l,100 k=.94 g=194 hat=rail
-くまだ> じゃあ 、 大[おお]きく=大きい します=する ！ | Then I'll make it big!
-のぞみ> えっ ？ | Huh?
+くまだ> じゃあ 、 大[おお]きく=大きい します=する ！ | {じゃあ Then} I'll make it {大きく big}!
+のぞみ> えっ ？ | {えっ Huh}?
 [park wide cut=wipe] One week later. The sun is out. The flower is taller than Nozomi. Kumada stands beside it, very proud.
 * noise birds
 + xn5bflower 190 196 270
@@ -178,13 +178,13 @@ nozomi 276 shock hat=rail
 mike 318 shock
 * sound boing
 * wait 1.4
-くまだ> 大[おお]きい です ね ！ | Big, isn't it?
-のぞみ> … はい 。 とても 大[おお]きい です 。 | ...Yes. It's very big.
+くまだ> 大[おお]きい です ね ！ | {大きい Big}, isn't it?
+のぞみ> … はい 。 とても 大[おお]きい です 。 | ...{はい Yes}. It's {とても very} {大きい big}.
 * wait .8
-ミケ> 傘[かさ] は 、 小[ちい]さい です ね 。 | Now the umbrella's small.
+ミケ> 傘[かさ] は 、 小[ちい]さい です ね 。 | Now the {傘 umbrella}'s {小さい small}.
 kumada shock
 * react kumada surprised
-くまだ> あっ 。 | Oh.
+くまだ> あっ 。 | {あっ Oh}.
 &= always
 % 九本[きゅうほん] | Nine
 [xn5bcorner wide cut=wipe] Later, back in the lost and found. The sun has come out. Nozomi changes the number on the board.
@@ -193,30 +193,30 @@ kumada shock
 nozomi 60 happy hat=rail
 mike 296 plain
 * sound stamp-thud
-のぞみ> 九本[きゅうほん] です ！ | Nine!
-ミケ> あと 、 九本[きゅうほん] です ね 。 | Nine to go.
+のぞみ> 九本[きゅうほん] です ！ | {九本 Nine}!
+ミケ> あと 、 九本[きゅうほん] です ね 。 | {九本 Nine} to go.
 nozomi puzzled
 * wait .8
-のぞみ> ミケ さん 。 この 赤[あか]い 傘[かさ] は ？ | Mike, what about this red umbrella?
+のぞみ> ミケ さん 。 この 赤[あか]い 傘[かさ] は ？ | {ミケ Mike}, what about {この this} {赤い red} {傘 umbrella}?
 * camera in to=mike zoom=1.6 in=0
 mike shock
 * noise none
 * wait 1.2
 mike plain
-ミケ> … だれ の 傘[かさ] か 、 わかります=わかる 。 | ...I know whose that one is.
+ミケ> … だれ の 傘[かさ] か 、 わかります=わかる 。 | ...{わかります I know} {だれ+の whose} that one is.
 * camera in to=nozomi zoom=1.8 in=0
 nozomi shock
-のぞみ> えっ ！ だれ の です か 。 | What? Whose?!
+のぞみ> えっ ！ だれ の です か 。 | {えっ What}? {だれ+の Whose}?!
 * camera in to=mike zoom=1.9 in=0
 * wait 1.6
 * mark red
-ミケ> まだ 、 言[い]いません=言う 。 | I'm not telling you yet.
+ミケ> まだ 、 言[い]いません=言う 。 | I'm {言いません not telling} you {まだ yet}.
 &= next | おばあさん と 青[あお]い 傘[かさ] | The Lady and the Blue Umbrella
 [xn5bcorner wide] An old lady in purple shakes her head at a row of umbrellas. Nozomi is tired.
 + xn5bstand9 176 174 96 back
 gran 66 plain
 nozomi 296 tired hat=rail
-ミケ> 次[つぎ] は 、 青[あお]い 傘[かさ] です 。 | Next up is the blue one. | off
+ミケ> 次[つぎ] は 、 青[あお]い 傘[かさ] です 。 | {次 Next} up is the {青い blue} one. | off
 ? 黄色[きいろ] の 傘[かさ] は 、 だれ の 傘[かさ] です か 。 | くまだ さん の 友達[ともだち] の 傘[かさ] | くまだ さん の 傘[かさ] | ミケ の 傘[かさ]
 = | Kumada says 友達のかさです, "It's my friend's". The friend is a flower. | Whose is the yellow umbrella?
 ^ くまだ さん は 「 友達[ともだち] の 傘[かさ] です 」 と 言[い]いました 。 友達[ともだち] は 、 花[はな] です 。

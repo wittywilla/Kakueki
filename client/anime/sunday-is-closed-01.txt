@@ -20,19 +20,19 @@
 maimai -30 proud
 maimai 150 proud by=slide in=5 wait=no
 * wait .8
-マイマイ> 急行[きゅうこう] です ！ 急行[きゅうこう] です よ ！ | Express! Express coming through!
+マイマイ> 急行[きゅうこう] です ！ 急行[きゅうこう] です よ ！ | {急行 Express}! {急行#2 Express} coming through!
 * wait 1.6
 * react maimai happy
-マイマイ> 美術館[びじゅつかん] へ 、 行[い]きます=行く ！ | I'm going to the museum!
-マイマイ> 大[おお]きい 絵[え] を 、 見[み]ます=見る ！ | I'm going to see a big picture!
+マイマイ> 美術館[びじゅつかん] へ 、 行[い]きます=行く ！ | I'm {行きます going} to the {美術館 museum}!
+マイマイ> 大[おお]きい 絵[え] を 、 見[み]ます=見る ！ | I'm going to {見ます see} a {大きい big} {絵 picture}!
 [xn5batmuseum wide] The front of a museum. The big doors are shut, and there's a paper on them. Maimai arrives, out of breath.
 * noise birds
 maimai 70 tired from=left by=slide in=3
 * wait .5
 maimai happy
-マイマイ> こんにちは ！ | Hello!
+マイマイ> こんにちは ！ | {こんにちは Hello}!
 * wait 1.4
-マイマイ> … こんにちは ？ | ...Hello?
+マイマイ> … こんにちは ？ | ...{こんにちは Hello}?
 maimai puzzled
 * sound knock
 * wait 1
@@ -40,7 +40,7 @@ maimai puzzled
 + xn5bsignmon 170 100 170
 * sound boing
 * wait 2
-マイマイ> 月曜日[げつようび] は … 休[やす]み … 。 | Closed... on Mondays... | off
+マイマイ> 月曜日[げつようび] は … 休[やす]み … 。 | {休み Closed}... on {月曜日 Mondays}... | off
 * titles
 % ふみ さん | Fumi
 [xn5batmuseum wide] An older woman in a red sweater is sitting on a bench by the door, with a drawing pad. Maimai hasn't noticed her.
@@ -48,35 +48,35 @@ maimai puzzled
 + bench 268 176 86 back
 fumi 268 plain pose=sit hold=xn5bpad,r,90
 maimai 84 sad
-ふみ> 今日[きょう] は 、 休[やす]み です よ 。 | It's closed today.
+ふみ> 今日[きょう] は 、 休[やす]み です よ 。 | It's {休み closed} {今日 today}.
 maimai shock
 * react maimai surprised
-マイマイ> えっ ！ | Huh?!
-?> ふみ | 今日[きょう] は 、 何曜日[なんようび] です か 。 | What day is it today? | マイマイ
-- right | 月曜日[げつようび] です … 。 | It's Monday...
-- near | 月曜日[げつようび] でした=です … 。 | It was Monday... | まだ 、 月曜日[げつようび] です よ 。 | It's still Monday, you know.
-- wrong | 日曜日[にちようび] です ！ | It's Sunday! | 日曜日[にちようび] は 、 昨日[きのう] です 。 | Sunday was yesterday.
+マイマイ> えっ ！ | {えっ Huh}?!
+?> ふみ | 今日[きょう] は 、 何曜日[なんようび] です か 。 | What day is it {今日 today}? | マイマイ
+- right | 月曜日[げつようび] です … 。 | It's {月曜日 Monday}...
+- near | 月曜日[げつようび] でした=です … 。 | It was {月曜日 Monday}... | まだ 、 月曜日[げつようび] です よ 。 | It's {まだ still} {月曜日 Monday}, you know.
+- wrong | 日曜日[にちようび] です ！ | It's {日曜日 Sunday}! | 日曜日[にちようび] は 、 昨日[きのう] です 。 | {日曜日 Sunday} was {昨日 yesterday}.
 [xn5batmuseum wide missed=1] Maimai looks at the paper on the door, then at Fumi, then at the paper again.
 + bench 268 176 86 back
 fumi 268 happy pose=sit hold=xn5bpad,r,90
 maimai 84 dizzy
-マイマイ> 昨日[きのう] … 。 昨日[きのう] は 、 日曜日[にちようび] … 。 今日[きょう] は … 。 | Yesterday... yesterday was Sunday... so today is...
+マイマイ> 昨日[きのう] … 。 昨日[きのう] は 、 日曜日[にちようび] … 。 今日[きょう] は … 。 | {昨日 Yesterday}... {昨日#2 yesterday} was {日曜日 Sunday}... so {今日 today} is...
 maimai shock
 [xn5batmuseum mid] Maimai counts on their own two eyes. First one goes down, then the other.
 * noise birds
 maimai 96 sad
 fumi 250 plain
-マイマイ> わたし は 、 土曜日[どようび] に 、 うち を 出[で]ました=出る 。 | I left home on Saturday.
+マイマイ> わたし は 、 土曜日[どようび] に 、 うち を 出[で]ました=出る 。 | {わたし I} {出ました left} {うち home} on {土曜日 Saturday}.
 fumi shock
-マイマイ> 土曜日[どようび] は 、 開[あ]いて=開く います=いる 。 日曜日[にちようび] も 、 開[あ]いて=開く います=いる 。 | It's open on Saturday. It's open on Sunday, too.
+マイマイ> 土曜日[どようび] は 、 開[あ]いて=開く います=いる 。 日曜日[にちようび] も 、 開[あ]いて=開く います=いる 。 | It's {開いて+います open} on {土曜日 Saturday}. It's {開いて#2+います#2 open} on {日曜日 Sunday}, {も too}.
 * wait .6
 maimai cry
-マイマイ> 急行[きゅうこう] で 、 来[き]ました=来る ！ | I came by express!
+マイマイ> 急行[きゅうこう] で 、 来[き]ました=来る ！ | I {来ました came} by {急行 express}!
 * wait 1
 fumi puzzled
-ふみ> うち は 、 どこ です か 。 | Where do you live?
+ふみ> うち は 、 どこ です か 。 | {どこ Where} do you live?
 maimai plain
-マイマイ> あそこ です 。 | Over there.
+マイマイ> あそこ です 。 | {あそこ Over there}.
 [park wide] The park, and a lamp not far away at all. It's about a minute's walk.
 * noise birds
 * sound sad-sting
@@ -86,66 +86,66 @@ maimai plain
 * noise birds
 fumi 246 happy
 maimai 96 plain
-ふみ> わたし は 、 ここ で 働[はたら]いて=働く います=いる 。 | I work here.
+ふみ> わたし は 、 ここ で 働[はたら]いて=働く います=いる 。 | {わたし I} {働いて+います work} {ここ here}.
 maimai shock
-ふみ> 三十年[さんじゅうねん] 。 | Thirty years.
+ふみ> 三十年[さんじゅうねん] 。 | {三十年 Thirty years}.
 maimai love
-マイマイ> じゃあ 、 毎日[まいにち] 、 絵[え] を 見[み]ます=見る か ！ | So you see the picture every day!
+マイマイ> じゃあ 、 毎日[まいにち] 、 絵[え] を 見[み]ます=見る か ！ | {じゃあ So} you {見ます see} the {絵 picture} {毎日 every day}!
 fumi plain
 * wait 1.6
-ふみ> … いいえ 。 | ...No.
+ふみ> … いいえ 。 | ...{いいえ No}.
 maimai puzzled
 [museum wide cut=fade time=evening] Another day, inside the museum. Fumi stands very straight. The pictures are on the wall behind her.
 * noise none
 fumi 196 plain
 * wait 1
-ふみ> 絵[え] は 、 わたし の 後[うし]ろ です 。 | The picture's behind me. | off
-ふみ> わたし は 、 いつも 、 人[ひと] を 見[み]て=見る います=いる 。 | I'm always watching the people. | off
+ふみ> 絵[え] は 、 わたし の 後[うし]ろ です 。 | The {絵 picture}'s {後ろ behind} {わたし me}. | off
+ふみ> わたし は 、 いつも 、 人[ひと] を 見[み]て=見る います=いる 。 | {わたし I}'m {いつも always} {見て watching} the {人 people}. | off
 * camera in to=fumi zoom=1.8 in=2
-ふみ> 三十年[さんじゅうねん] 、 人[ひと] の 顔[かお] を 見[み]ました=見る 。 | For thirty years, I've watched people's faces. | off
+ふみ> 三十年[さんじゅうねん] 、 人[ひと] の 顔[かお] を 見[み]ました=見る 。 | For {三十年 thirty years}, I've {見ました watched} {人 people}'s {顔 faces}. | off
 * wait .8
 [xn5batmuseum mid cut=fade] Maimai looks up at Fumi with very big eyes.
 * noise birds
 fumi 246 sad
 maimai 96 shock
-マイマイ> 絵[え] を 、 見[み]ません=見る か ！ | You don't look at it?!
-ふみ> 仕事[しごと] です から 。 | It's my job.
+マイマイ> 絵[え] を 、 見[み]ません=見る か ！ | You {見ません don't look} at it?!
+ふみ> 仕事[しごと] です から 。 | It's my {仕事 job}.
 * wait 1.2
 * mark back
 maimai sad
-マイマイ> どんな 顔[かお] です か 。 | What are they like, the faces?
+マイマイ> どんな 顔[かお] です か 。 | {どんな What} are they like, the {顔 faces}?
 * wait .6
 fumi love
-ふみ> みんな 、 いい 顔[かお] です 。 | They're all good faces.
-ふみ> 絵[え] を 見[み]る 人[ひと] の 顔[かお] は 、 いい です よ 。 | A person looking at a picture has a good face.
+ふみ> みんな 、 いい 顔[かお] です 。 | They're {みんな all} {いい good} {顔 faces}.
+ふみ> 絵[え] を 見[み]る 人[ひと] の 顔[かお] は 、 いい です よ 。 | A {人 person} {見る looking} at a {絵 picture} has a {いい good} {顔 face}.
 [xn5batmuseum wide] Fumi opens the pad and begins to draw. Maimai looks up at the sky.
 + bench 268 176 86 back
 fumi 268 happy pose=sit hold=xn5bpad,r,90
 maimai 84 love
 * sound write
-ふみ> 空[そら] を 見[み]て=見る ください 。 大[おお]きい 、 青[あお]い 絵[え] です 。 | Look at the sky. It's a big blue picture.
+ふみ> 空[そら] を 見[み]て=見る ください 。 大[おお]きい 、 青[あお]い 絵[え] です 。 | {見て+ください Look} at {空 the sky}. It's a {大きい big} {青い blue} {絵 picture}.
 * wait 1.4
-マイマイ> … 大[おお]きい です ね 。 | ...It's big.
+マイマイ> … 大[おお]きい です ね 。 | ...It's {大きい big}.
 * sound write
 * wait 1
-ふみ> 大[おお]きい 絵[え] も 、 青[あお]い です よ 。 | The big picture's blue, too, you know.
+ふみ> 大[おお]きい 絵[え] も 、 青[あお]い です よ 。 | The {大きい big} {絵 picture}'s {青い blue}, {も too}, you know.
 maimai plain
 * wait .6
-?> ふみ | いつか 、 わたし も 、 絵[え] を 見[み]たい=見る です 。 | I'd like to see the picture someday, too. | マイマイ
-- right | 一緒[いっしょ] に 、 見[み]ましょう=見る ！ | Let's look at it together!
-- near | 一緒[いっしょ] に 、 見[み]ました=見る ！ | We looked at it together! | えっ 。 まだ 、 見[み]て=見る いません=いる よ 。 | Huh? We haven't yet.
-- wrong | 月曜日[げつようび] に 、 どうぞ 。 | How about a Monday? | 月曜日[げつようび] … 。 | A Monday...
+?> ふみ | いつか 、 わたし も 、 絵[え] を 見[み]たい=見る です 。 | {わたし I}'d like to see the {絵 picture} {いつか someday}, {も too}. | マイマイ
+- right | 一緒[いっしょ] に 、 見[み]ましょう=見る ！ | {見ましょう Let's look} at it together!
+- near | 一緒[いっしょ] に 、 見[み]ました=見る ！ | We {見ました looked} at it together! | えっ 。 まだ 、 見[み]て=見る いません=いる よ 。 | {えっ Huh}? We haven't {まだ yet}.
+- wrong | 月曜日[げつようび] に 、 どうぞ 。 | How about a {月曜日 Monday}? | 月曜日[げつようび] … 。 | A {月曜日 Monday}...
 &= good | 一緒[いっしょ] に 、 見[み]ましょう=見る | Together | 見ましょう is "let's look". 見ました is "looked". One small sound changes everything.
 ^ 「 見[み]ましょう 」 は 、 これから です 。 「 見[み]ました 」 は 、 もう 終[お]わりました 。
 [xn5batmuseum mid] Fumi stops drawing. Her pencil stays in the air.
 fumi 246 shock
 maimai 96 happy
 * wait 1.4
-ふみ> … 火曜日[かようび] は ？ 火曜日[かようび] は 、 開[あ]いて=開く います=いる 。 | ...How about Tuesday? It's open on Tuesdays.
+ふみ> … 火曜日[かようび] は ？ 火曜日[かようび] は 、 開[あ]いて=開く います=いる 。 | ...How about {火曜日#2 Tuesday}? It's {開いて+います open} on {火曜日 Tuesdays}.
 maimai proud
-マイマイ> 火曜日[かようび] ！ じゃあ 、 今[いま] 、 行[い]きます=行く ！ | Tuesday! Then I'll set off right now!
+マイマイ> 火曜日[かようび] ！ じゃあ 、 今[いま] 、 行[い]きます=行く ！ | {火曜日 Tuesday}! {じゃあ Then} I'll set off {今 right now}!
 fumi puzzled
-ふみ> … ここ です よ 。 | ...It's right here.
+ふみ> … ここ です よ 。 | ...It's right {ここ here}.
 * wait .8
 fumi laugh
 * react fumi laugh
@@ -162,12 +162,12 @@ maimai 84 happy
 maimai plain
 * wait .8
 maimai shock
-マイマイ> … あっ ！ 休[やす]み です ！ | ...Oh! It's closed!
+マイマイ> … あっ ！ 休[やす]み です ！ | ...{あっ Oh}! It's {休み closed}!
 fumi laugh
 * react fumi laugh
-ふみ> 火曜日[かようび] に 、 見[み]ましょう=見る 。 ね ？ | Let's look at it on a Tuesday. All right?
+ふみ> 火曜日[かようび] に 、 見[み]ましょう=見る 。 ね ？ | {見ましょう Let's look} at it on a {火曜日 Tuesday}. All right?
 maimai love
-マイマイ> はい ！ | Yes!
+マイマイ> はい ！ | {はい Yes}!
 &= always
 % ふみ さん の 絵[え] | Fumi's Picture
 [xn5batmuseum mid] Fumi has finished. She holds the drawing out to Maimai.
@@ -175,31 +175,31 @@ maimai love
 fumi 246 happy
 maimai 96 plain
 * sound paper
-ふみ> はい 、 どうぞ 。 | Here. This is for you.
+ふみ> はい 、 どうぞ 。 | {どうぞ Here}. This is for you.
 maimai puzzled
 [tone close] Fumi's drawing. It's Maimai, looking up, with wide eyes and a small smile.
 * noise none
 + xn5bdrawing 170 100 150
 * sound sparkle
 * wait 2
-マイマイ> … わたし です か 。 | ...Is that me? | off
-ふみ> はい 。 いい 顔[かお] です 。 | Yes. It's a good face. | off
+マイマイ> … わたし です か 。 | ...Is that {わたし me}? | off
+ふみ> はい 。 いい 顔[かお] です 。 | {はい Yes}. It's a {いい good} {顔 face}. | off
 [xn5batmuseum wide] Maimai holds the drawing on top of their shell. Fumi is standing beside them.
 * noise birds
 + xn5bdrawing 64 84 50 id=pic
 maimai 84 love
 fumi 232 happy
-マイマイ> ありがとう ございます ！ | Thank you very much!
-マイマイ> うち に 、 置[お]きます=置く ね 。 | I'll keep it at home.
+マイマイ> ありがとう ございます ！ | {ありがとう+ございます Thank you very much}!
+マイマイ> うち に 、 置[お]きます=置く ね 。 | I'll keep it at {うち home}.
 * wait .5
 * move pic 66 138 in=.6 by=drop
 * hide pic
 * sound pop
 * wait .8
 fumi shock
-ふみ> … うち に ？ | ...At home?
+ふみ> … うち に ？ | ...At {うち home}?
 maimai smug
-マイマイ> はい 。 中[なか] は 、 広[ひろ]い です よ 。 | Yes. It's roomy inside.
+マイマイ> はい 。 中[なか] は 、 広[ひろ]い です よ 。 | {はい Yes}. It's {広い roomy} {中 inside}.
 * mark shell
 * wait 1
 fumi puzzled
@@ -208,14 +208,14 @@ fumi puzzled
 * noise crickets
 maimai 90 happy
 maimai 150 happy by=slide in=4 wait=no
-マイマイ> 明日[あした] は 、 火曜日[かようび] 。 とこや へ 、 行[い]きます=行く ！ | Tomorrow's Tuesday. I'm going to the barber!
+マイマイ> 明日[あした] は 、 火曜日[かようび] 。 とこや へ 、 行[い]きます=行く ！ | {明日 Tomorrow}'s {火曜日 Tuesday}. I'm {行きます going} to the {とこや barber}!
 * wait .8
-マイマイ> 急行[きゅうこう] です ！ | Express!
+マイマイ> 急行[きゅうこう] です ！ | {急行 Express}!
 &= next | 火曜日[かようび] の とこや | Tuesday: The Barber
 [xn5batbarber wide] A barbershop with its shutter down. A big man in a woolly hat is standing in front of it.
 maimai 84 shock
 goro 262 sweat hat=beanie
-マイマイ> 火曜日[かようび] も … 休[やす]み ？ | It's closed... on Tuesdays, too?
+マイマイ> 火曜日[かようび] も … 休[やす]み ？ | It's {休み closed}... on {火曜日 Tuesdays}, {も too}?
 ? マイマイ は 、 どうして 月曜日[げつようび] に 来[き]ました=来る か 。 | 土曜日[どようび] に 出[で]ました=出る 。 でも 、 遅[おそ]い です 。 | 月曜日[げつようび] が 好[す]き です 。 | 日曜日[にちようび] は 、 休[やす]み です 。
 = | Maimai left on Saturday, when it was open. It's a one-minute walk, but Maimai's a snail. | Why did Maimai come on a Monday?
 ^ マイマイ は 、 土曜日[どようび] に うち を 出[で]ました 。 急行[きゅうこう] です が 、 遅[おそ]い です 。

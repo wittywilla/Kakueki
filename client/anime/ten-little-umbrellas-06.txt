@@ -30,21 +30,21 @@
 + xn5bstand1 176 174 96 back
 nozomi 60 puzzled hat=rail
 mike 300 plain
-のぞみ> ミケ さん 。 これ は 、 だれ の 傘[かさ] です か 。 | Mike, whose umbrella is this?
+のぞみ> ミケ さん 。 これ は 、 だれ の 傘[かさ] です か 。 | {ミケ Mike}, {だれ+の whose} {傘 umbrella} is {これ this}?
 * wait 1
-ミケ> 知[し]って=知る います=いる 。 | I know.
+ミケ> 知[し]って=知る います=いる 。 | I {知って+います know}.
 nozomi shock
-のぞみ> えっ ！ だれ です か ！ | What! Who?!
+のぞみ> えっ ！ だれ です か ！ | {えっ What}! {だれ Who}?!
 * wait .8
 mike smug
-ミケ> 見[み]て=見る ください 。 | Take a look.
+ミケ> 見[み]て=見る ください 。 | Take a {見て+ください look}.
 [xn5bcorner mid] Nozomi picks the red umbrella up and turns it over.
 * noise birds
 nozomi 120 puzzled hold,down hold=xn5bshutred,l,100 hat=rail
 mike 262 plain
 * wait 1.2
 nozomi plain
-のぞみ> … 名前[なまえ] が 、 あります=ある 。 | ...There's a name on it.
+のぞみ> … 名前[なまえ] が 、 あります=ある 。 | ...{あります There's} a {名前 name} on it.
 [tabletop close] The handle of the umbrella. There's a label on it, and a name in a small child's writing: Nozomi.
 * noise none
 + xn5bname 170 100 170
@@ -55,7 +55,7 @@ nozomi 120 shock hat=rail
 mike 262 plain
 * sound heartbeat
 * wait 1.2
-のぞみ> … わたし ？ | ...Me?
+のぞみ> … わたし ？ | ...{わたし Me}?
 * mark name
 * titles
 % 二十年前[にじゅうねんまえ] | Twenty Years Ago
@@ -64,13 +64,13 @@ mike 262 plain
 jii 60 happy
 nozomi 240 shock hold,down hold=xn5bshutred,l,90 hat=rail
 * wait .8
-駅長さん> 二十年前[にじゅうねんまえ] 、 とても 強[つよ]い 雨[あめ] が 、 降[ふ]りました=降る 。 | Twenty years ago, it rained very hard.
+駅長さん> 二十年前[にじゅうねんまえ] 、 とても 強[つよ]い 雨[あめ] が 、 降[ふ]りました=降る 。 | {二十年前 Twenty years ago}, it {降りました rained} {とても very} {強い hard}.
 [xn5bfrontnight wide weather=rain cut=fade] Twenty years ago. Rain, wind, and a very small child in front of the station, holding a red umbrella that's blown inside out.
 * noise heavy-rain
 chibi 104 cry down,hold hold=xn5bbrokenred,r,90
 * sound thunder
 * wait 1.6
-駅長さん> 小[ちい]さい 子[こ] が 、 泣[な]いて=泣く いました=いる 。 | There was a small child, crying. | off
+駅長さん> 小[ちい]さい 子[こ] が 、 泣[な]いて=泣く いました=いる 。 | {いました There was} a {小さい small} {子 child}, crying. | off
 jii 262 plain from=right by=walk in=1.6
 * wait .8
 [xn5bfrontnight wide weather=rain] The stationmaster holds out a white umbrella. There's red thread around the handle. The child looks up.
@@ -78,32 +78,32 @@ jii 262 plain from=right by=walk in=1.6
 chibi 130 shock
 jii 226 happy hold,down hold=xn5bopenthread,l,70
 * wait 1
-駅長さん> 傘[かさ] を 、 貸[か]しました=貸す 。 白[しろ]い 傘[かさ] です 。 | I lent them an umbrella. A white one. | off
+駅長さん> 傘[かさ] を 、 貸[か]しました=貸す 。 白[しろ]い 傘[かさ] です 。 | I {貸しました lent} them an {傘 umbrella}. A {白い white} one. | off
 chibi happy
 * wait 1.6
 [xn5bcorner mid cut=fade] Nozomi is looking at the red umbrella, not at anybody.
 * noise birds
 jii 92 happy
 nozomi 250 sad hold,down hold=xn5bshutred,l,100 hat=rail
-駅長さん> 赤[あか]い 傘[かさ] は 、 わたし が 直[なお]しました=直す 。 | I mended the red one.
+駅長さん> 赤[あか]い 傘[かさ] は 、 わたし が 直[なお]しました=直す 。 | {わたし I} {直しました mended} the {赤い red} one.
 * wait .8
-?> 駅長さん | この 傘[かさ] は 、 だれ の です か 。 | So whose umbrella is this? | のぞみ
-- right | わたし の です 。 | It's mine.
-- near | わたし は 、 傘[かさ] です 。 | I'm an umbrella. | … よく 話[はな]す=話す 傘[かさ] です ね 。 | ...You talk a lot, for an umbrella.
-- wrong | わかりません=わかる 。 | I don't know. | … 名前[なまえ] を 、 もう 一度[いちど] 、 読[よ]んで=読む ください 。 | ...Please read the name one more time.
+?> 駅長さん | この 傘[かさ] は 、 だれ の です か 。 | So {だれ+の whose} {傘 umbrella} is {この this}? | のぞみ
+- right | わたし の です 。 | It's {わたし+の mine}.
+- near | わたし は 、 傘[かさ] です 。 | {わたし I}'m an {傘 umbrella}. | … よく 話[はな]す=話す 傘[かさ] です ね 。 | ...You talk {よく a lot}, for an {傘 umbrella}.
+- wrong | わかりません=わかる 。 | {わかりません I don't know}. | … 名前[なまえ] を 、 もう 一度[いちど] 、 読[よ]んで=読む ください 。 | ...{ください Please} read the {名前 name} {もう+一度 one more time}.
 [xn5bcorner wide missed=1] Mike walks over and sits down on Nozomi's feet, quite heavily.
 * noise birds
 jii 60 happy
 nozomi 226 sweat hold,down hold=xn5bshutred,l,90 hat=rail
 mike 246 smug k=.7
-ミケ> のぞみ さん 。 あなた の です よ 。 | Nozomi. It's yours.
+ミケ> のぞみ さん 。 あなた の です よ 。 | {のぞみ Nozomi}. It's {あなた+の yours}.
 [xn5bcorner mid] Nozomi is crying, and holding on to the red umbrella.
 * noise none
 jii 92 plain
 nozomi 250 cry hold,down hold=xn5bshutred,l,100 hat=rail
-のぞみ> あの 日[ひ] 、 とても 、 うれしかった です 。 | I was so happy that day.
+のぞみ> あの 日[ひ] 、 とても 、 うれしかった です 。 | I was {とても so} {うれしかった happy} {あの that} day.
 * wait .6
-のぞみ> だから 、 この 駅[えき] が 、 好[す]き です 。 | That's why I love this station.
+のぞみ> だから 、 この 駅[えき] が 、 好[す]き です 。 | {だから That's why} I {好き love} {この this} {駅 station}.
 * mark why
 * wait 1.2
 jii happy
@@ -114,14 +114,14 @@ jii happy
 jii 92 happy down,out
 nozomi 250 puzzled hat=rail
 + xn5bthread 168 150 110
-駅長さん> わたし は 、 もう すぐ 、 駅[えき] の 仕事[しごと] を やめます=やめる 。 | I'm going to stop working soon.
+駅長さん> わたし は 、 もう すぐ 、 駅[えき] の 仕事[しごと] を やめます=やめる 。 | {わたし I}'m going to {やめます stop} working {すぐ soon}.
 nozomi shock
-駅長さん> この 糸[いと] を 、 どうぞ 。 | I'd like you to have this thread.
+駅長さん> この 糸[いと] を 、 どうぞ 。 | I'd like you to have {この this} {糸 thread}.
 * wait .8
-?> 駅長さん | この 仕事[しごと] は 、 好[す]き です か 。 | Do you like this job? | のぞみ
-- right | はい 、 大好[だいす]き です 。 | Yes, I love it.
-- near | はい 、 大好[だいす]き でした=です 。 | Yes, I used to love it. | 「 でした=です 」 ？ … 今日[きょう] まで です か 。 | Used to? ...Until today?
-- wrong | いいえ 。 雨[あめ] が 嫌[きら]い です 。 | No. I don't like the rain. | そう です か 。 … わたし も です 。 | I see. ...Neither do I.
+?> 駅長さん | この 仕事[しごと] は 、 好[す]き です か 。 | Do you {好き like} {この this} {仕事 job}? | のぞみ
+- right | はい 、 大好[だいす]き です 。 | {はい Yes}, I love it.
+- near | はい 、 大好[だいす]き でした=です 。 | {はい Yes}, I used to love it. | 「 でした=です 」 ？ … 今日[きょう] まで です か 。 | Used to? ...{まで Until} {今日 today}?
+- wrong | いいえ 。 雨[あめ] が 嫌[きら]い です 。 | {いいえ No}. I don't like {雨 the rain}. | そう です か 。 … わたし も です 。 | I see. ...{も Neither} do {わたし I}.
 &= good | 大好[だいす]き です | I Love It | 好きです is for now, and 好きでした is for then. Nozomi's been here a week, and already knows which one it is.
 ^ 「 大好[だいす]き です 」 は 、 今[いま] の 気持[きも]ち です 。
 [xn5bcorner wide] Nozomi ties red thread around the handle of an orange umbrella. It's the one they came to work with.
@@ -129,7 +129,7 @@ nozomi shock
 nozomi 100 happy hold,down hold=xn5bshutorange,l,90 hat=rail
 mike 250 happy
 + xn5bthread 172 178 80
-のぞみ> わたし の 傘[かさ] も 、 貸[か]します=貸す ！ | I'll lend mine, too!
+のぞみ> わたし の 傘[かさ] も 、 貸[か]します=貸す ！ | I'll {貸します lend} {わたし+の mine}, {も too}!
 mike love
 * wait 1
 &= oops | 糸[いと] と 猫[ねこ] | A Cat and a Reel of Thread | 好きです is for now, and 好きでした is for then. 嫌い is the opposite of 好き, and both of them take が.
@@ -144,9 +144,9 @@ mike 212 laugh by=run in=.5
 * sound boing
 * wait 1
 mike sweat
-ミケ> … すみません 。 | ...Sorry.
+ミケ> … すみません 。 | ...{すみません Sorry}.
 nozomi laugh
-のぞみ> 糸[いと] は 、 わたし が 持[も]ちます=持つ 。 | I'll look after the thread.
+のぞみ> 糸[いと] は 、 わたし が 持[も]ちます=持つ 。 | {わたし I}'ll look after the {糸 thread}.
 * wait .6
 &= always
 % ゼロ | Zero
@@ -155,11 +155,11 @@ nozomi laugh
 + xn5bstand0 176 174 96 back
 nozomi 60 plain hat=rail
 mike 300 plain
-のぞみ> … ゼロ です 。 | ...Zero.
+のぞみ> … ゼロ です 。 | ...{ゼロ Zero}.
 * wait 1
-ミケ> 終[お]わり です ね 。 | That's the end, then.
+ミケ> 終[お]わり です ね 。 | That's {終わり the end}, then.
 nozomi sad
-のぞみ> もう 、 だれ も 、 来[き]ません=来る ね 。 | Nobody's going to come anymore.
+のぞみ> もう 、 だれ も 、 来[き]ません=来る ね 。 | {だれ+も Nobody}'s going to come {もう anymore}.
 * sound cricket
 * wait 1.6
 * sound knock
@@ -172,13 +172,13 @@ gran 30 happy k=.74 down,hold hold=xn5bshutblue,r,90
 boss 92 happy k=.74 down,hold hold=xn5bshutblack,r,90
 isamu 156 happy k=.74 hat=flat down,hold hold=xn5bshutblack,r,90
 noa 212 laugh k=.8 down,hold hold=xn5bshutgreen,r,90
-うめ> こんにちは 。 傘[かさ] を 、 返[かえ]します=返す 。 | Hello. I'm returning an umbrella.
+うめ> こんにちは 。 傘[かさ] を 、 返[かえ]します=返す 。 | {こんにちは Hello}. I'm {返します returning} an {傘 umbrella}.
 [xn5bcorner mid] Nozomi looks at Ume's blue umbrella, and doesn't understand at all.
 * noise crowd
 gran 92 happy down,hold hold=xn5bshutblue,r,90
 nozomi 250 puzzled hat=rail
-のぞみ> えっ 。 でも 、 それ は 、 うめ さん の です よ 。 | Huh? But that's yours, Ume.
-うめ> はい 。 だから 、 貸[か]します=貸す 。 | Yes. So I'm lending it.
+のぞみ> えっ 。 でも 、 それ は 、 うめ さん の です よ 。 | {えっ Huh}? {でも But} {それ that}'s yours, {うめ Ume}.
+うめ> はい 。 だから 、 貸[か]します=貸す 。 | {はい Yes}. {だから So} I'm {貸します lending} it.
 * wait .8
 nozomi shock
 [xn5bcorner wide] Kuroda and Shirota hold out their two black umbrellas at the same moment.
@@ -186,9 +186,9 @@ nozomi shock
 boss 70 proud down,hold hold=xn5bshutblack,r,90
 isamu 170 happy hat=flat down,hold hold=xn5bshutblack,r,90
 noa 262 laugh
-黒田> わたし も 。 | Me, too.
-白田> わたし も です 。 | So am I.
-ナナ> わたし も ！ | Me, too!
+黒田> わたし も 。 | {わたし Me}, {も too}.
+白田> わたし も です 。 | So am {わたし I}.
+ナナ> わたし も ！ | {わたし Me}, {も too}!
 * wait .6
 [xn5bcorner wide] The stand is full. There are ten umbrellas, each with a red thread around the handle. The board says: Please take one.
 * noise birds
@@ -197,12 +197,12 @@ nozomi 52 cry hat=rail
 mike 304 happy
 * sound sparkle
 * wait 1.2
-のぞみ> 一[いち] 、 二[に] 、 三[さん] … 。 | One, two, three...
+のぞみ> 一[いち] 、 二[に] 、 三[さん] … 。 | {一 One}, {二 two}, {三 three}...
 * wait .6
 nozomi laugh
-のぞみ> また 、 十本[じゅっぽん] です ！ | Ten again!
+のぞみ> また 、 十本[じゅっぽん] です ！ | {十本 Ten} {また again}!
 * mark ten
-ミケ> はい 。 でも 、 忘[わす]れ物[もの] じゃ ない です 。 | Yes. But nobody forgot these.
+ミケ> はい 。 でも 、 忘[わす]れ物[もの] じゃ ない です 。 | {はい Yes}. {でも But} nobody forgot these.
 * wait 1.8
 &= before | みんな 、 来[き]ました=来る | Everybody at Once
 [xn5bcorner wide] The stand, with one red umbrella in it.
@@ -210,14 +210,14 @@ nozomi laugh
 + xn5bstand1 176 174 96 back
 nozomi 60 smug hat=rail
 mike 290 plain
-ミケ> 白[しろ]い 傘[かさ] は 、 どこ です か 。 | Where's the white umbrella?
-のぞみ> … ニャー 。 | ...Meow.
+ミケ> 白[しろ]い 傘[かさ] は 、 どこ です か 。 | {どこ Where}'s the {白い white} {傘 umbrella}?
+のぞみ> … ニャー 。 | ...{ニャー Meow}.
 &= next | 雨[あめ] の 日[ひ] に | On a Rainy Day
 [xn5bfront wide weather=rain] Rain. Nozomi stands by the door of the station with an orange umbrella, ready to lend.
 * noise rain
 nozomi 150 happy out,down hold=xn5bopenorange,l,100 k=.94 g=194 hat=rail
 mike 262 happy
-のぞみ> 傘[かさ] 、 あります=ある よ ！ どうぞ ！ | We've got umbrellas! Please take one!
+のぞみ> 傘[かさ] 、 あります=ある よ ！ どうぞ ！ | We've got {傘 umbrellas}! {どうぞ Please} take one!
 ? 赤[あか]い 傘[かさ] は 、 だれ の です か 。 | のぞみ さん の | 駅長[えきちょう]さん の | ミケ の
 = name | There's a name on the handle, written by a very small Nozomi: のぞみ. | Whose is the red umbrella?
 ^ 傘[かさ] に 、 「 のぞみ 」 と 書[か]いて あります 。 二十年前[にじゅうねんまえ] の 字[じ] です 。

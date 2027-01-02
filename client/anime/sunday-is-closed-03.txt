@@ -20,25 +20,25 @@ maimai -30 smug
 + spark 300 60 50
 maimai 150 smug by=slide in=5 wait=no
 * wait .6
-マイマイ> 急行[きゅうこう] です ！ ぴかぴか の 急行[きゅうこう] です ！ | Express! A shiny express!
+マイマイ> 急行[きゅうこう] です ！ ぴかぴか の 急行[きゅうこう] です ！ | {急行 Express}! A {ぴかぴか shiny} {急行#2 express}!
 * wait 1.4
 maimai happy
-マイマイ> 今日[きょう] は 、 魚屋[さかなや] へ 行[い]きます=行く 。 | Today I'm going to the fish shop.
-マイマイ> 大[おお]きい お皿[さら] が 、 ほしい です 。 | I want a big plate.
+マイマイ> 今日[きょう] は 、 魚屋[さかなや] へ 行[い]きます=行く 。 | {今日 Today} I'm {行きます going} to the {魚屋 fish shop}.
+マイマイ> 大[おお]きい お皿[さら] が 、 ほしい です 。 | I {ほしい want} a {大きい big} {お皿 plate}.
 [xn5batmarket wide] The fish shop. Its wide shutter is down, and the white boxes outside are empty.
 * noise birds
 maimai 76 tired from=left by=slide in=2.6
 * wait .5
 maimai plain
 * wait 1
-マイマイ> … 魚[さかな] が 、 ありません=ある 。 | ...There aren't any fish.
+マイマイ> … 魚[さかな] が 、 ありません=ある 。 | ...{ありません There aren't} any {魚 fish}.
 maimai puzzled
-マイマイ> 今日[きょう] は 、 水曜日[すいようび] … 。 水曜日[すいようび] … 。 | Today's Wednesday... Wednesday...
+マイマイ> 今日[きょう] は 、 水曜日[すいようび] … 。 水曜日[すいようび] … 。 | {今日 Today}'s {水曜日 Wednesday}... {水曜日#2 Wednesday}...
 [xn5batmarket close] The paper on the shutter. It says: Closed on Wednesdays.
 + xn5bsignwed 170 100 170
 * sound boing
 * wait 1.8
-マイマイ> やっぱり ！ | I knew it! | off
+マイマイ> やっぱり ！ | {やっぱり I knew it}! | off
 * titles
 % 川[かわ] の しばお さん | Shibao at the River
 [n5river wide] A river outside town. A dog in a red hoodie sits on the bank with a fishing rod. Maimai slides up beside him.
@@ -47,36 +47,36 @@ maimai puzzled
 shibao 272 plain pose=sit hold=xn5brod,l,80
 maimai 64 puzzled from=left by=slide in=3
 * wait .6
-マイマイ> すみません 。 魚屋[さかなや] さん です か 。 | Excuse me. Are you the fishmonger?
+マイマイ> すみません 。 魚屋[さかなや] さん です か 。 | {すみません Excuse me}. Are you the fishmonger?
 shibao shock
-しばお> しーっ ！ | Shh!
+しばお> しーっ ！ | {しーっ Shh}!
 maimai shock
 * wait 1.4
 shibao plain
-しばお> … はい 。 しばお です 。 | ...Yes. I'm Shibao.
+しばお> … はい 。 しばお です 。 | ...{はい Yes}. I'm {しばお Shibao}.
 maimai happy
-?> マイマイ | 魚[さかな] は 、 何匹[なんびき] 、 釣[つ]りました=釣る か 。 | How many fish have you caught? | しばお
+?> マイマイ | 魚[さかな] は 、 何匹[なんびき] 、 釣[つ]りました=釣る か 。 | How many {魚 fish} have you caught? | しばお
 - right | 一匹[いっぴき] も 、 釣[つ]って=釣る いません=いる 。 | I haven't caught a single one.
-- near | 一匹[いっぴき] も 、 食[た]べて=食べる いません=いる 。 | I haven't eaten a single one. | 食[た]べません=食べる か ！ でも 、 何匹[なんびき] 、 釣[つ]りました=釣る か ？ | You don't eat them! But how many did you catch?
-- wrong | 百[ひゃっ] 匹[ぴき] です 。 | A hundred. | 百[ひゃっ] 匹[ぴき] ！ どこ です か ！ | A hundred! Where are they?!
+- near | 一匹[いっぴき] も 、 食[た]べて=食べる いません=いる 。 | I haven't eaten a single one. | 食[た]べません=食べる か ！ でも 、 何匹[なんびき] 、 釣[つ]りました=釣る か ？ | You don't eat them! {でも But} how many did you catch?
+- wrong | 百[ひゃっ] 匹[ぴき] です 。 | A hundred. | 百[ひゃっ] 匹[ぴき] ！ どこ です か ！ | A hundred! {どこ Where} are they?!
 [n5river wide missed=1] Shibao looks at the empty grass on his left. He looks at the empty grass on his right.
 + bench 272 178 80 back
 shibao 272 sweat pose=sit hold=xn5brod,l,80
 maimai 64 puzzled
-しばお> … みんな 、 帰[かえ]りました=帰る 。 | ...They all went home.
+しばお> … みんな 、 帰[かえ]りました=帰る 。 | ...They {みんな all} {帰りました went home}.
 [n5river mid] Maimai and Shibao look at the water together. Nothing moves.
 * noise stream
 maimai 92 plain
 shibao 250 plain
 * wait 2
-マイマイ> 魚[さかな] は 、 いません=いる か 。 | Aren't there any fish?
-しばお> います=いる よ 。 たくさん います=いる 。 | There are. There are lots.
+マイマイ> 魚[さかな] は 、 いません=いる か 。 | Aren't there any {魚 fish}?
+しばお> います=いる よ 。 たくさん います=いる 。 | {います There are}. {います#2 There are} {たくさん lots}.
 * wait 1
 * sound splash
 maimai shock
-マイマイ> あっ ！ 大[おお]きい です ！ | Oh! That's a big one!
+マイマイ> あっ ！ 大[おお]きい です ！ | {あっ Oh}! That's a {大きい big} one!
 shibao love
-しばお> 大[おお]きい です ね 。 | It is big, isn't it?
+しばお> 大[おお]きい です ね 。 | It is {大きい big}, isn't it?
 * wait 1
 maimai puzzled
 マイマイ> … 釣[つ]りません=釣る か ？ | ...Aren't you going to catch it?
@@ -91,25 +91,25 @@ shibao 276 sweat out,down hold=xn5brod,l,60
 * noise none
 + xn5blineend 170 100 160
 * wait 2
-マイマイ> … 針[はり] が 、 ありません=ある 。 | ...There's no hook. | off
-しばお> しーっ 。 | Shh. | off
+マイマイ> … 針[はり] が 、 ありません=ある 。 | ...{ありません There's no} {針 hook}. | off
+しばお> しーっ 。 | {しーっ Shh}. | off
 [n5river mid] Shibao looks around to see if anybody heard.
 * noise stream
 maimai 92 shock
 shibao 250 sad
-しばお> わたし は 、 毎日[まいにち] 、 魚[さかな] を 売[う]ります=売る 。 | I sell fish every day.
-しばお> 魚[さかな] は 、 仕事[しごと] です 。 | Fish are my job.
+しばお> わたし は 、 毎日[まいにち] 、 魚[さかな] を 売[う]ります=売る 。 | {わたし I} {売ります sell} {魚 fish} {毎日 every day}.
+しばお> 魚[さかな] は 、 仕事[しごと] です 。 | {魚 Fish} are my {仕事 job}.
 * wait 1
 shibao love
-しばお> でも 、 水曜日[すいようび] は 、 友達[ともだち] です 。 | But on Wednesdays, they're my friends.
+しばお> でも 、 水曜日[すいようび] は 、 友達[ともだち] です 。 | {でも But} on {水曜日 Wednesdays}, they're my {友達 friends}.
 * mark friends
 maimai love
 * wait 1.2
 * sound splash
-マイマイ> … 魚[さかな] は 、 わかります=わかる か 。 | ...Do the fish know?
+マイマイ> … 魚[さかな] は 、 わかります=わかる か 。 | ...Do the {魚 fish} {わかります know}?
 * wait .8
 shibao puzzled
-しばお> 木曜日[もくようび] に は 、 言[い]いません=言う 。 | I don't mention it on Thursdays.
+しばお> 木曜日[もくようび] に は 、 言[い]いません=言う 。 | I don't mention it on {木曜日 Thursdays}.
 * wait 1
 [n5river wide] They sit side by side. Something round and silver jumps out of the water between them and falls back in.
 + bench 272 178 80 back
@@ -121,10 +121,10 @@ maimai 64 happy
 * hide jump
 * sound splash
 * wait .8
-?> しばお | マイマイ さん も 、 釣[つ]りませんか=釣る 。 | Maimai, would you like to fish, too? | マイマイ
-- right | はい 、 でも 、 針[はり] は 、 いりません=要る 。 | Yes, but I don't need a hook.
-- near | はい 、 でも 、 針[はり] は 、 ありません=ある 。 | Yes, but there isn't a hook. | はい 、 ありません=ある 。 … いります=要る か ？ | No, there isn't. ...Do you need one?
-- wrong | はい ！ 大[おお]きい 針[はり] を ください ！ | Yes! Give me a big hook, please! | 大[おお]きい 針[はり] … 。 | A big hook...
+?> しばお | マイマイ さん も 、 釣[つ]りませんか=釣る 。 | {マイマイ Maimai}, would you like to fish, {も too}? | マイマイ
+- right | はい 、 でも 、 針[はり] は 、 いりません=要る 。 | {はい Yes}, {でも but} I {いりません don't need} a {針 hook}.
+- near | はい 、 でも 、 針[はり] は 、 ありません=ある 。 | {はい Yes}, {でも but} {ありません there isn't} a {針 hook}. | はい 、 ありません=ある 。 … いります=要る か ？ | No, {ありません there isn't}. ...Do you {いります need} one?
+- wrong | はい ！ 大[おお]きい 針[はり] を ください ！ | {はい Yes}! Give me a {大きい big} {針 hook}, {ください please}! | 大[おお]きい 針[はり] … 。 | A {大きい big} {針 hook}...
 &= good | 針[はり] は いりません=要る | No Hook, Thank You | ありません is "there isn't one". いりません is "I don't need one". Only one sound is different, and it made Shibao very happy.
 ^ 「 ありません 」 は 、 ない です 。 「 いりません 」 は 、 なくて いい です 。
 [n5river wide] Shibao's tail won't stop. He gives the rod to Maimai, and it stands up straight on the shell.
@@ -133,9 +133,9 @@ shibao 250 love pose=sit
 maimai 96 proud
 + xn5brod 44 92 46
 * react shibao happy
-しばお> 友達[ともだち] です ！ | You're a friend!
+しばお> 友達[ともだち] です ！ | You're a {友達 friend}!
 * sound splash
-マイマイ> 急行[きゅうこう] で 、 釣[つ]ります=釣る ！ | I'll fish by express!
+マイマイ> 急行[きゅうこう] で 、 釣[つ]ります=釣る ！ | I'll {釣ります fish} by {急行 express}!
 * wait 1.6
 shibao laugh
 しばお> ゆっくり で いい です よ 。 | There's no hurry.
@@ -149,35 +149,35 @@ maimai plain
 * wait .8
 * sound splash
 maimai shock
-マイマイ> … いいえ ！ いりません=要る ！ 針[はり] は 、 いりません=要る ！ | ...No! I don't need one! No hook!
+マイマイ> … いいえ ！ いりません=要る ！ 針[はり] は 、 いりません=要る ！ | ...{いいえ No}! I {いりません don't need} one! No {針 hook}!
 * wait .8
-マイマイ> 魚[さかな] さん 、 すみません ！ | Sorry, fish!
+マイマイ> 魚[さかな] さん 、 すみません ！ | {すみません Sorry}, {魚 fish}!
 shibao laugh
 * react shibao laugh
 * sound splash
-しばお> 魚[さかな] も 、 笑[わら]って=笑う います=いる よ 。 | The fish are laughing, too.
+しばお> 魚[さかな] も 、 笑[わら]って=笑う います=いる よ 。 | The {魚 fish} are {笑って+います laughing}, {も too}.
 &= always
 % お皿[さら] | The Plate
 [n5river wide time=evening] The sun's going down over the river. Shibao has something for Maimai.
 * noise crickets
 maimai 84 plain
 shibao 250 happy
-しばお> お皿[さら] が 、 ほしい です ね 。 | You wanted a plate, right?
+しばお> お皿[さら] が 、 ほしい です ね 。 | You wanted a {お皿 plate}, right?
 maimai shock
-マイマイ> はい ！ 大[おお]きい お皿[さら] ！ | Yes! A big plate!
+マイマイ> はい ！ 大[おお]きい お皿[さら] ！ | {はい Yes}! A {大きい big} {お皿 plate}!
 [tone close] A big white plate. There's a blue fish painted in the middle of it.
 * noise none
 + xn5bplate 170 100 190
 * sound sparkle
 * wait 1.6
-しばお> この お皿[さら] は 、 魚屋[さかなや] で 、 使[つか]いません=使う 。 | I don't use this plate in the shop. | off
-しばお> 魚[さかな] が 、 もう います=いる から 。 | There's already a fish on it. | off
+しばお> この お皿[さら] は 、 魚屋[さかなや] で 、 使[つか]いません=使う 。 | I {使いません don't use} {この this} {お皿 plate} in the shop. | off
+しばお> 魚[さかな] が 、 もう います=いる から 。 | {います There's} {もう already} a {魚 fish} on it. | off
 [n5river wide time=evening] The plate is on top of Maimai's shell. It's wider than the shell is.
 * noise crickets
 maimai 84 love
 shibao 250 happy
 + xn5bplate 62 86 76 id=dish
-マイマイ> ありがとう ございます ！ | Thank you very much!
+マイマイ> ありがとう ございます ！ | {ありがとう+ございます Thank you very much}!
 * wait .5
 * move dish 66 140 in=.6 by=drop
 * hide dish
@@ -186,27 +186,27 @@ shibao 250 happy
 * sound pick-up
 * wait .5
 shibao shock
-しばお> えっ 。 | Huh?
+しばお> えっ 。 | {えっ Huh}?
 maimai smug
-マイマイ> 中[なか] は 、 広[ひろ]い です よ 。 | It's roomy inside.
+マイマイ> 中[なか] は 、 広[ひろ]い です よ 。 | It's {広い roomy} {中 inside}.
 * mark shell
 * wait 1
-マイマイ> しばお さん 、 日曜日[にちようび] は 、 何[なに] を します=する か 。 | Shibao, what do you do on Sundays?
+マイマイ> しばお さん 、 日曜日[にちようび] は 、 何[なに] を します=する か 。 | {しばお Shibao}, {何 what} do you do on {日曜日 Sundays}?
 shibao puzzled
-しばお> 日曜日[にちようび] ？ 魚[さかな] を 、 売[う]ります=売る 。 … どうして ？ | Sundays? I sell fish. ...Why?
+しばお> 日曜日[にちようび] ？ 魚[さかな] を 、 売[う]ります=売る 。 … どうして ？ | {日曜日 Sundays}? I {売ります sell} {魚 fish}. ...{どうして Why}?
 * wait .8
 maimai sweat
-マイマイ> … いい 天気[てんき] です ね 。 | ...Nice weather, isn't it?
+マイマイ> … いい 天気[てんき] です ね 。 | ...{いい Nice} {天気 weather}, isn't it?
 &= before
 [xn5batbarber wide time=evening] The barber looks for a red chair that isn't there any more. Maimai looks pleased.
 maimai 84 smug
 goro 252 shock
-マイマイ> 中[なか] です 。 広[ひろ]い です よ 。 | Inside. It's roomy.
+マイマイ> 中[なか] です 。 広[ひろ]い です よ 。 | {中 Inside}. It's {広い roomy}.
 &= next | 木曜日[もくようび] の 午後[ごご] | Thursday Afternoon
 [xn5batclinic wide] A clinic with its doors shut. Maimai the snail has a bandage on their one and only foot.
 maimai 84 cry
 + xn5bbandage 104 176 60
-マイマイ> 足[あし] が 、 痛[いた]い です ！ | My foot hurts!
+マイマイ> 足[あし] が 、 痛[いた]い です ！ | My {足 foot} {痛い hurts}!
 ? しばお さん は 、 どうして 針[はり] を 使[つか]いません=使う か 。 | 水曜日[すいようび] は 、 魚[さかな] が 友達[ともだち] だ から 。 | 針[はり] を 忘[わす]れた=忘れる から 。 | 魚[さかな] が いない=いる から 。
 = friends | He sells fish on all the other days. On Wednesdays he just wants to sit with them. | Why doesn't Shibao use a hook?
 ^ しばお さん は 、 毎日[まいにち] 、 魚[さかな] を 売[う]ります 。 でも 、 水曜日[すいようび] は 、 友達[ともだち] です 。

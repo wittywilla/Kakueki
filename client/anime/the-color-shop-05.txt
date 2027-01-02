@@ -35,25 +35,25 @@
 kero 166 happy
 haiiro 60 happy
 yagi 276 plain
-はいいろ> いらっしゃいませ ！ 緑[みどり] です か ？ | Welcome! Is it green?
-ケロ> いいえ 。 | No.
+はいいろ> いらっしゃいませ ！ 緑[みどり] です か ？ | {いらっしゃいませ Welcome}! Is it {緑 green}?
+ケロ> いいえ 。 | {いいえ No}.
 haiiro puzzled
-はいいろ> … 赤[あか] です か ？ | ...Is it red?
-ケロ> いいえ 。 雨[あめ] の 雲[くも] を 、 かきたい=かく です 。 | No. I want to draw a rain cloud.
+はいいろ> … 赤[あか] です か ？ | ...Is it {赤 red}?
+ケロ> いいえ 。 雨[あめ] の 雲[くも] を 、 かきたい=かく です 。 | {いいえ No}. I {かきたい want to draw} a {雨 rain} {雲 cloud}.
 * wait .6
 [xn5bcolors mid] Kero looks up at the shelves, and then straight at the cat.
 * noise rain
 haiiro 92 plain
 kero 250 happy
-?> ケロ | 灰色[はいいろ] を 、 ください ！ | I'd like gray, please! | はいいろ
-- right | すみません 。 灰色[はいいろ] は 、 ありません=ある 。 | I'm sorry. We haven't got any gray.
-- near | すみません 。 灰色[はいいろ] は 、 いません=いる 。 | I'm sorry. Gray isn't here. | えっ ？ 灰色[はいいろ] の 猫[ねこ] は 、 います=いる よ ！ | Huh? There's a gray cat right here!
-- wrong | はい 、 どうぞ ！ | Yes, here you are! | … この びん は 、 空[から] です よ 。 | ...This jar's empty.
+?> ケロ | 灰色[はいいろ] を 、 ください ！ | {ください I'd like} {灰色 gray}, please! | はいいろ
+- right | すみません 。 灰色[はいいろ] は 、 ありません=ある 。 | {すみません I'm sorry}. We {ありません haven't got} any {灰色 gray}.
+- near | すみません 。 灰色[はいいろ] は 、 いません=いる 。 | {すみません I'm sorry}. {灰色 Gray} {いません isn't here}. | えっ ？ 灰色[はいいろ] の 猫[ねこ] は 、 います=いる よ ！ | {えっ Huh}? {います There's} a {灰色 gray} {猫 cat} right here!
+- wrong | はい 、 どうぞ ！ | {はい Yes}, {どうぞ here you are}! | … この びん は 、 空[から] です よ 。 | ...{この This} {びん jar}'s {空 empty}.
 [xn5bcolors mid missed=1] Kero points at the cat. The cat looks behind them to see who's there.
 * noise rain
 haiiro 92 puzzled
 kero 250 laugh out,down
-ケロ> ここ です ！ 灰色[はいいろ] ！ | Right here! Gray!
+ケロ> ここ です ！ 灰色[はいいろ] ！ | Right {ここ here}! {灰色 Gray}!
 * wait .6
 [xn5bcolors wide] Penny the penguin has come in, too, and Hoshiro the owl. They're all soaked.
 * noise rain
@@ -62,8 +62,8 @@ kero 104 plain k=.8
 penny 164 happy k=.8
 hoshiro 226 happy k=.8
 yagi 296 sad k=.8
-ペニー> 灰色[はいいろ] を 、 ください ！ 石[いし] の 色[いろ] です 。 | Gray, please! It's for a stone.
-ホシロ先生> わたし も 、 灰色[はいいろ] を 、 ください 。 鉛筆[えんぴつ] の 色[いろ] です 。 | I'd like gray, too, please. The color of a pencil.
+ペニー> 灰色[はいいろ] を 、 ください ！ 石[いし] の 色[いろ] です 。 | {灰色 Gray}, {ください please}! It's for a {石 stone}.
+ホシロ先生> わたし も 、 灰色[はいいろ] を 、 ください 。 鉛筆[えんぴつ] の 色[いろ] です 。 | {わたし I}'d like {灰色 gray}, {も too}, {ください please}. The {色 color} of a {鉛筆 pencil}.
 * mark everybody
 * wait .6
 [xn5bcolors mid] Yagi puts down a cup of cold tea. He doesn't look at anybody.
@@ -71,12 +71,12 @@ yagi 296 sad k=.8
 haiiro 92 puzzled
 yagi 250 sad
 + tea 176 182 50
-ヤギさん> … 灰色[はいいろ] は 、 ありません=ある 。 | ...We haven't got any gray.
+ヤギさん> … 灰色[はいいろ] は 、 ありません=ある 。 | ...We {ありません haven't got} any {灰色 gray}.
 * wait 1
 haiiro plain
-はいいろ> どうして です か 。 | Why not?
+はいいろ> どうして です か 。 | {どうして Why} not?
 * wait 1.2
-ヤギさん> … お茶[ちゃ] が 、 冷[つめ]たい です ね 。 | ...The tea's cold, isn't it?
+ヤギさん> … お茶[ちゃ] が 、 冷[つめ]たい です ね 。 | ...The {お茶 tea}'s {冷たい cold}, isn't it?
 yagi 300 sad by=walk in=1
 yagi offR by=walk in=1
 * wait .6
@@ -86,17 +86,17 @@ yagi offR by=walk in=1
 * noise rain
 haiiro 92 plain
 hoshiro 250 plain
-ホシロ先生> 四十年前[よんじゅうねんまえ] 、 ヤギ さん は 、 灰色[はいいろ] でした=です 。 | Forty years ago, Yagi was gray.
-はいいろ> はい 。 写真[しゃしん] を 、 見[み]ました=見る 。 | Yes. I saw the photo.
+ホシロ先生> 四十年前[よんじゅうねんまえ] 、 ヤギ さん は 、 灰色[はいいろ] でした=です 。 | {四十年前 Forty years ago}, {ヤギ Yagi} was {灰色 gray}.
+はいいろ> はい 。 写真[しゃしん] を 、 見[み]ました=見る 。 | {はい Yes}. I {見ました saw} the {写真 photo}.
 * wait .6
-ホシロ先生> 雪[ゆき] の 日[ひ] でした=です 。 | It was a snowy day.
+ホシロ先生> 雪[ゆき] の 日[ひ] でした=です 。 | It was a {雪 snowy} day.
 [xn5bsnowfront wide cut=fade] Forty years ago, at night, in the snow. In front of the shop there's a kitten, so white that there's hardly any kitten there.
 * noise wind
 koneko 200 sad
 * wait 1.4
 mukashi 76 shock from=left by=walk in=1.6
-ホシロ先生> 店[みせ] の 前[まえ] に 、 子猫[こねこ] が 、 いました=いる 。 | There was a kitten in front of the shop. | off
-ホシロ先生> 色[いろ] が 、 ありませんでした=ある 。 | It didn't have any color. | off
+ホシロ先生> 店[みせ] の 前[まえ] に 、 子猫[こねこ] が 、 いました=いる 。 | {いました There was} a {子猫 kitten} {前 in front} of the {店 shop}. | off
+ホシロ先生> 色[いろ] が 、 ありませんでした=ある 。 | It {ありませんでした didn't have} any {色 color}. | off
 * mark kitten
 * wait 1
 [xn5bsnowfront wide] The gray goat kneels in the snow. He puts a jar down in front of the kitten. It's full of gray.
@@ -105,7 +105,7 @@ mukashi 116 happy pose=kneel
 koneko 236 puzzled
 + xn5bjargray 180 184 84
 * wait 1.2
-ホシロ先生> ヤギ さん は 、 灰色[はいいろ] を 、 全部[ぜんぶ] 、 あげました=あげる 。 | Yagi gave it his gray. All of it. | off
+ホシロ先生> ヤギ さん は 、 灰色[はいいろ] を 、 全部[ぜんぶ] 、 あげました=あげる 。 | {ヤギ Yagi} {あげました gave} it his {灰色 gray}. {全部 All of it}. | off
 * mark gave
 * sound sparkle
 * wait 1.6
@@ -119,9 +119,9 @@ haiiro 220 sleepy k=.58 wear=blanket
 * noise rain
 haiiro 120 shock front,front
 * wait 2
-はいいろ> … わたし です か 。 | ...Is it me?
+はいいろ> … わたし です か 。 | ...Is it {わたし me}?
 * wait 1
-ホシロ先生> はい 。 | Yes. | off
+ホシロ先生> はい 。 | {はい Yes}. | off
 * wait 1
 haiiro cry
 * wait 1.4
@@ -131,20 +131,20 @@ haiiro 92 cry
 yagi 250 shock
 + tea 176 182 50
 * wait 1
-?> ヤギさん | … どうして 、 泣[な]いて=泣く います=いる か 。 | ...Why are you crying? | はいいろ
-- right | うれしい です から 。 | Because I'm happy.
-- near | 楽[たの]しい です から 。 | Because I'm having fun. | 楽[たの]しい ？ … でも 、 泣[な]いて=泣く います=いる よ 。 | Fun? ...But you're crying.
-- wrong | お茶[ちゃ] が 、 冷[つめ]たい です から 。 | Because the tea's cold. | 今日[きょう] は 、 温[あたた]かい です よ 。 | It's hot today.
+?> ヤギさん | … どうして 、 泣[な]いて=泣く います=いる か 。 | ...{どうして Why} are you {泣いて+います crying}? | はいいろ
+- right | うれしい です から 。 | {から Because} I'm {うれしい happy}.
+- near | 楽[たの]しい です から 。 | {から Because} I'm having {楽しい fun}. | 楽[たの]しい ？ … でも 、 泣[な]いて=泣く います=いる よ 。 | {楽しい Fun}? ...{でも But} you're {泣いて+います crying}.
+- wrong | お茶[ちゃ] が 、 冷[つめ]たい です から 。 | {から Because} the {お茶 tea}'s {冷たい cold}. | 今日[きょう] は 、 温[あたた]かい です よ 。 | It's {温かい hot} {今日 today}.
 &= good | うれしい です | Happy | うれしい is being happy about something that's happened. 楽しい is having a good time. This was the first one.
 ^ 「 うれしい 」 は 、 今[いま] の 気持[きも]ち です 。
 [xn5bcolors mid] Yagi looks at the cat, and then at the place where the owl was standing. He understands.
 * noise rain
 haiiro 92 cry
 yagi 250 sweat
-ヤギさん> … ホシロ 先生[せんせい] です ね 。 | ...Hoshiro told you, didn't they?
+ヤギさん> … ホシロ 先生[せんせい] です ね 。 | ...{ホシロ Hoshiro} told you, didn't they?
 * wait .8
 haiiro laugh
-はいいろ> はい 。 | Yes.
+はいいろ> はい 。 | {はい Yes}.
 yagi happy
 * wait 1
 &= oops | 温[あたた]かい お茶[ちゃ] | Hot Tea | 楽しい is having a good time, and うれしい is being happy about something. You can cry from うれしい. Nobody cries from cold tea.
@@ -154,10 +154,10 @@ yagi happy
 haiiro 92 sad
 yagi 250 happy
 + tea 158 182 62
-はいいろ> … 温[あたた]かい です 。 | ...It's warm.
+はいいろ> … 温[あたた]かい です 。 | ...It's {温かい warm}.
 haiiro cry
 yagi sweat
-ヤギさん> えっ ！ また です か ！ | What! Again?!
+ヤギさん> えっ ！ また です か ！ | {えっ What}! {また Again}?!
 * wait .8
 &= always
 % 空[から] の びん | The Empty Jar
@@ -165,9 +165,9 @@ yagi sweat
 * noise rain
 haiiro 240 plain
 + xn5bjarempty 105 98 72
-はいいろ> 明日[あした] 、 みんな 、 また 、 来[き]ます=来る 。 | Everybody's coming back tomorrow.
+はいいろ> 明日[あした] 、 みんな 、 また 、 来[き]ます=来る 。 | {みんな Everybody}'s {来ます coming back} {明日 tomorrow}.
 * wait .8
-はいいろ> 灰色[はいいろ] の 思[おも]い出[で] … 。 | A memory of gray...
+はいいろ> 灰色[はいいろ] の 思[おも]い出[で] … 。 | A {思い出 memory} of {灰色 gray}...
 * mark jar
 haiiro puzzled
 * wait 1.4
@@ -177,16 +177,16 @@ haiiro proud
 [tabletop close] An old photo. A young goat, in a brown jacket. And the goat is gray.
 * noise none
 + xn5bgoatphoto 170 100 190
-はいいろ> … この ヤギ さん は 、 灰色[はいいろ] です 。 | ...This goat is gray. | off
+はいいろ> … この ヤギ さん は 、 灰色[はいいろ] です 。 | ...{この This} {ヤギ goat} is {灰色 gray}. | off
 * wait 1
-ヤギさん> 昔[むかし] です 。 | That was a long time ago. | off
+ヤギさん> 昔[むかし] です 。 | That was {昔 a long time ago}. | off
 &= next | 灰色[はいいろ] は どんな 色[いろ] です か | What Gray Is For
 [xn5bcolors wide] The cat is standing in front of an empty jar, with their eyes shut. Everybody's waiting.
 haiiro 80 sleepy
 kero 200 puzzled k=.8
 penny 250 puzzled k=.8
 + xn5bjarempty 140 180 90
-はいいろ> 灰色[はいいろ] は … 。 | Gray is...
+はいいろ> 灰色[はいいろ] は … 。 | {灰色 Gray} is...
 ? ケロ は 、 どうして 灰色[はいいろ] が ほしい です か 。 | 雨[あめ] の 雲[くも] を かきたい=かく から 。 | 石[いし] を かきたい=かく から 。 | 猫[ねこ] に なりたい=なる から 。
 = | 雨の雲を、かきたいです: Kero wants to draw a rain cloud. Penny wanted gray for a stone. | Why does Kero want gray?
 ^ 雨[あめ] の 雲[くも] は 、 灰色[はいいろ] です 。
