@@ -39,5 +39,6 @@ test('everybody is drawn in color, in every mood, with pink heart eyes', () => {
 test('places keep their own colors: blue sea, green trees, a red torii, and a moon in the library only at night', () => {
   assert.match(place('beach', true), /M-10 210V[^>]*fill="#F7E3B0"/); assert.match(place('shrine', true), /M45 162L50[^>]*fill="#E5573F"/);
   assert.match(place('park', true), /M112 208Q150[^>]*fill="#EBD9B4"/); assert.match(place('class', true), /#3F6B57/);
+  for (const wide of [true, false]) { assert.match(place('shrine', wide), /<rect x="140" y="92"[^>]*fill="#6B4A38"/); assert.match(place('mountain', wide), /<rect x="-12" y="127"[^>]*fill="#B5D59A"\/><path d="M-10 128L52/); }
   assert.match(place('library', true, 'night'), /#2E3468.*#FFF3C4/s); assert.doesNotMatch(place('library', true), /#2E3468/);
 });

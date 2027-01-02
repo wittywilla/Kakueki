@@ -67,8 +67,8 @@ const CLOUD = 'M-30 9q-11-1', EARTH = '#EBD9B4', VERMILION = '#E5573F', SUNNY = 
 const LAND = {
   park: s => shapes(s, [['M112 208Q150', EARTH], ['M-6 0q3-24', '#A67B58']]),
   beach: s => shapes(s, [['M-10 210V', '#F7E3B0'], ['M28 184l3-6', '#F29A7A'], ['M282 176q6-9', '#FFD3C0']]).replace(/(<ellipse cx="\d+" cy="30" rx="15" ry="15" fill=")[^"]*/, `$1${SUNNY}`),
-  mountain: (s, time, wide) => (wide ? `<rect x="-60" y="151" width="460" height="120" fill="#BFDDA4"/>` : '') + shapes(s, [['M24 128L150', '#93B59B'], ['M136 46q14-12', '#FFFFFF'], ['M146 208q26-22', EARTH]]),
-  shrine: s => boxAt(shapes(s, [['M45 162L50', VERMILION], ['M273 162l5', VERMILION], ['M59 14h3', '#BF4030'], ['M26 12h288', VERMILION]]), 34, 28, VERMILION),
+  mountain: (s, time, wide) => (wide ? `<rect x="-60" y="151" width="460" height="120" fill="#BFDDA4"/>` : '') + shapes(s, [['M24 128L150', '#93B59B'], ['M136 46q14-12', '#FFFFFF'], ['M146 208q26-22', EARTH]]).replace('<path d="M-10 128L52', '<rect x="-12" y="127" width="460" height="25" fill="#B5D59A"/>$&'), // grass behind the dips in the front hill
+  shrine: s => boxAt(boxAt(shapes(s, [['M-13-49h26', '#C9CDD2'], ['M45 162L50', VERMILION], ['M273 162l5', VERMILION], ['M59 14h3', '#BF4030'], ['M26 12h288', VERMILION]]), 34, 28, VERMILION), 140, 92, '#6B4A38'), // a dim hall behind the rope
   class: s => boxAt(s, 50, 40, '#3F6B57'),
   // Glass shows the hour: blue by day, orange at dusk, and a moon at night where the cloud was.
   library: (s, time) => shape(s, 'M146 112V34', { night: '#2E3468', evening: '#F7C48D' }[time] || '#CDEBF7').replace(/<g transform="translate\(168 62\)[^>]*>.*?<\/g>/, g => (time === 'night' ? `<circle cx="180" cy="32" r="7" fill="#FFF3C4"/>` : g)),
