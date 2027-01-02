@@ -75,7 +75,7 @@ Checked on 1 January 2027. Apple's page doesn't say how it treats the word "free
 
 ## Building for a store
 
-`client/stores.js` decides. Each app we package must add `KakuekiApp/<version> (<store>)` to its user agent, for example `KakuekiApp/1.0 (steam)`. Only `github`, `itch` and `flathub` show the buttons. A missing or unknown name hides them, and so does any web view we don't recognise.
+`client/stores.js` decides. Each app we package must add `KakuekiApp/<version> (<store>)` to its user agent, for example `KakuekiApp/1.0 (steam)`. Only `github`, `itch` and `flathub` show the buttons. A missing or unknown name hides them, and so does any web view we don't recognize.
 
 Both [phone and tablet apps](MOBILE.md), Kakueki and Kakueki Lite, do this already, as `apple`, `google` and `github`. It works the same whether the app is using a server or not.
 

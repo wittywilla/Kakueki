@@ -19,7 +19,7 @@ There are two apps for iPhone, iPad and Android. **If you're not sure, get Kakue
 
 You can have both at once. On a computer, get [the desktop app](DESKTOP.md), which has everything inside too.
 
-Both are early tests, and neither is in a store yet. Android has a download. For iPhone and iPad, you build the app yourself on a Mac.
+Both are early tests, and neither is in a store yet. Android has a download. On iPhone and iPad, you can install either one [with AltStore](ALTSTORE.md), or build it yourself on a Mac.
 
 - [Install a test version](#install-a-test-version)
 - [Start studying](#start-studying)
@@ -50,7 +50,9 @@ You need Android 8 or later.
 
 The apps are built for iOS and iPadOS 15 and later. They haven't been tested on a real older device yet, so [tell us](https://github.com/wittywilla/Kakueki/issues) if something goes wrong on yours. Before 16.4, **Say this** uses a simpler check and can't show you which sound to fix.
 
-You also need a Mac with Xcode, because Apple doesn't let people pass apps around as files.
+**The easier way is [AltStore](ALTSTORE.md).** It installs Kakueki or Kakueki Lite from a file, with a free Apple Account.
+
+To build the app yourself, you need a Mac with Xcode.
 
 1. For Kakueki, pack the course first: run `node mobile/tools/pack.mjs` in the project folder. It downloads about 520 MB once. Kakueki Lite doesn't need this.
 2. Open `mobile/ios/Kakueki.xcodeproj`.
@@ -76,7 +78,7 @@ You also need a Mac with Xcode, because Apple doesn't let people pass apps aroun
 
 **To move to a new device,** or get your progress back, install Kakueki there and choose **Restore my data** in the same place. You see what's in the file first. It replaces the progress and settings on that device.
 
-**From a server to this device:** Kakueki can also restore a file exported from a server. Your points are worked out again, and things you bought in the shop don't come along. It doesn't work the other way: a server can't load an exported file.
+**From a server to this device:** Kakueki can also restore a file exported from a server. Your points are worked out again, and things you bought in the shop don't come along. The other way round, **Load progress** on a server adds what you've learned from an exported file, without your points, stamps or test results.
 
 **In Kakueki Lite,** or when Kakueki is connected to a server, your progress is on the server, so your phone's backup doesn't include it. The server's owner [looks after the backups](SERVER.md#backups).
 

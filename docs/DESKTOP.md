@@ -26,6 +26,20 @@ Each system has two versions. The **installed** one is best for most people. The
 
 The Mac version needs macOS 13 or later. Every download is about 100 to 130 MB. The voice is a separate download of 380 MB, which the app fetches when you press **Get the voice**. The recordings belong to the makers of each voice, and anybody who gets the file has to follow [their terms](VOICES.md#what-the-voices-terms-say).
 
+### Kakueki Lite for computers
+
+**Only get this one if you have a Kakueki server.** It's a tiny app that opens your server in a window of its own. It has no lessons inside, and it can't do anything without a server.
+
+| System | Installed | Portable |
+|---|---|---|
+| Mac with an M-series chip | `mac-apple-silicon.dmg` | `mac-apple-silicon-portable.zip` |
+| Mac with an Intel chip | `mac-intel.dmg` | `mac-intel-portable.zip` |
+| Windows 10 and 11 | `windows-x64-setup.exe` | `windows-x64-portable.exe` |
+| Windows on ARM | `windows-arm64-setup.exe` | `windows-arm64-portable.exe` |
+| Ubuntu, Debian and Mint | `linux-x64.deb` or `linux-arm64.deb` | |
+
+Their names start with `Kakueki-Lite`. Open it the same way as Kakueki, then type your server's address.
+
 ## 2. Open it the first time
 
 Kakueki is free and made by volunteers, and it doesn't have a paid certificate from Apple or Microsoft yet. So your computer will stop it once and ask if you trust it. That's normal for a small project, and you're right to think about it: only say yes if you got the file from Kakueki's own page.

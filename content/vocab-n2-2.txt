@@ -121,7 +121,7 @@
 賃金|ちんぎん|n|wages
 待遇|たいぐう|vs|how staff are treated, pay and conditions
 肩書き|かたがき|n|job title
-組織|そしき|vs|organisation
+組織|そしき|vs|organization
 # Getting work done|じつむ|jitsumu
 業務|ぎょうむ|n|day-to-day work, operations
 企画|きかく|vs|planning a project
@@ -466,7 +466,7 @@
 影響力|えいきょうりょく|n|clout, power to influence
 生活費|せいかつひ|n|living costs
 交通費|こうつうひ|n|travel expenses
-人件費|じんけんひ|n|labour costs
+人件費|じんけんひ|n|labor costs
 価値観|かちかん|n|your values
 人生観|じんせいかん|n|outlook on life
 責任感|せきにんかん|n|sense of responsibility
@@ -561,7 +561,7 @@
 慌ただしい|あわただしい|adj-i|hurried, hectic
 そそっかしい|そそっかしい|adj-i|scatterbrained
 厚かましい|あつかましい|adj-i|asking too much of someone, shameless
-几帳面|きちょうめん|adj-na|very careful and organised
+几帳面|きちょうめん|adj-na|very careful and organized
 無口|むくち|adj-na|quiet, not a big talker
 頑固|がんこ|adj-na|stubborn
 強気|つよき|adj-na|bold, bullish
@@ -629,7 +629,7 @@
 # Traffic and transport|こうつう|koutsuu
 混雑|こんざつ|vs|congestion, crowding
 運賃|うんちん|n|fare
-運休|うんきゅう|vs|service cancelled (trains, buses)
+運休|うんきゅう|vs|service canceled (trains, buses)
 遅延|ちえん|vs|delay (of trains)
 通過|つうか|vs|going through without stopping
 停車|ていしゃ|vs|stopping (trains, cars)
@@ -713,7 +713,7 @@
 創立|そうりつ|vs|founding (a school, a company)
 保証|ほしょう|vs|guarantee
 補償|ほしょう|vs|compensation
-解約|かいやく|vs|cancelling a contract
+解約|かいやく|vs|canceling a contract
 拡大|かくだい|vs|expanding, making bigger
 縮小|しゅくしょう|vs|cutting back, making smaller
 達成|たっせい|vs|achieving a goal

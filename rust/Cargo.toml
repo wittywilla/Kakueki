@@ -1,9 +1,9 @@
 [workspace]
-members = ["course", "server", "app", "pack", "program", "device"]
+members = ["course", "server", "app", "lite", "pack", "program", "device"]
 resolver = "3"
 
 [workspace.package]
-version = "0.1.1-alpha"
+version = "0.2.0-alpha"
 edition = "2024"
 license = "MPL-2.0"
 publish = false
