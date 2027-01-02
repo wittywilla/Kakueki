@@ -1,0 +1,273 @@
+# a-bento-1 | N5 | 二[ふた]つ目[め] の お弁当[べんとう] | The Second Lunch
+@ kind anime
+@ series bento 1
+@ subtitles on
+@ about Aoki started at this office two weeks ago, and eats alone on the stairs. Then there's a lunchbox on Aoki's desk. It's tiny and yellow, and it isn't Aoki's.
+@ stamp soft double #A9743F #3F6B57 | いただきます | LET'S EAT | bento 50 54 130; heart 76 28 38 ink=2
+@ person aoki hair=side,dark skin=2 looks=masculine top=suit,navy,yellow legs=pants,navy shoes=brown
+@ person kuroda hair=lowbun,black skin=2 looks=feminine glasses=square top=blazer,charcoal,white legs=pants,charcoal shoes=black
+@ person hanae hair=curly,gray skin=3 looks=feminine age=older height=short top=overalls,blue,white shoes=white
+@ cast 青木 aoki H Aoki
+@ cast 黒田 kuroda W Kuroda
+@ cast 西村 goro R Nishimura
+@ cast 掃除の人 hanae Q The cleaner
+@ word 二[ふた]つ目[め] | second
+@ word 西村[にしむら] | Nishimura, a family name
+@ word 青木[あおき] | Aoki, a family name
+@ word 黒田[くろだ] | Kuroda, a family name
+@ word じゃありません | isn't
+@ word いけません | mustn't
+@ word く | the kana "ku"
+@ word ろ | the kana "ro"
+@ word だ | the kana "da"
+@ word ごろう | Goro, a name
+@ word くろだ | Kuroda, a name
+@ word お弁当[べんとう] | a packed lunch
+@ word お弁当箱[べんとうばこ] | a lunchbox
+@ word 二週間前[にしゅうかんまえ] | two weeks ago
+@ word 三十五年前[さんじゅうごねんまえ] | thirty-five years ago
+@ word 二年生[にねんせい] | a second grader
+@ word 卵焼[たまごや]き | rolled egg
+@ word 黒板[こくばん] | blackboard
+@ word 字[じ] | handwriting, letters
+@ word 給食[きゅうしょく] | school lunch
+@ word 味[あじ] | a taste
+@ word お昼[ひる] | noon, lunch
+@ word えっ | what?!
+@ word じゃあ | well then
+@ word 掃除[そうじ] | cleaning
+[xn5office wide] An office with a green blackboard and a wooden wall. It's noon. Nishimura jumps up behind a desk. Kuroda, the chief, doesn't look up. Aoki stands in between with a bag.
+* clock 12:00
+* noise office
++ xn5desk 76 196 90
++ xn5laptop 60 158 90
++ xn5desk 260 196 90
++ xn5laptop 276 158 90
+goro 96 plain
+kuroda 250 plain
+aoki 172 plain hold=bag,r,60
+* sound school-bell
+* wait .8
+goro love up,up
+西村> お昼[ひる] です ！ お昼[ひる] です よ ！ | It's noon! It's lunchtime! | shout
+kuroda angry
+黒田> 西村[にしむら] さん 、 大[おお]きい 声[こえ] で 話[はな]さない=話す で ください 。 | Nishimura, please don't talk so loudly.
+goro sweat down,down
+西村> … はい 。 | ...Sorry.
+* camera in to=aoki zoom=1.7 in=.8
+青木> 青木[あおき] です 。 二週間前[にしゅうかんまえ] に 、 この 会社[かいしゃ] に 来[き]ました=来る 。 | I'm Aoki. I started here two weeks ago. | think
+* camera home in=.5
+goro happy down,out
+西村> 青木[あおき] さん ！ 一緒[いっしょ] に 食[た]べません=食べる か 。 | Aoki! Do you want to eat with us?
+aoki sweat
+青木> あ … いいえ 。 大丈夫[だいじょうぶ] です 。 | Oh... no. I'm fine.
+aoki offR by=walk in=1.4
+goro sad
+[xn5stairs wide] Aoki sits alone on the old wooden stairs, and takes out one rice ball.
+* noise none
+aoki 150 tired pose=sit g=186 hold,hold hold=onigiri,r
+青木> 会社[かいしゃ] の 人[ひと] と 、 まだ 話[はな]して=話す いません=いる 。 | I haven't really talked to anybody at work yet. | think
+* wait .6
+青木> 何[なに] を 話[はな]します=話す か … 。 | What would I say...? | think
+* wait .8
+青木> … いただきます 。 | ...Time to eat.
+aoki eat hold,bite hold=onigiri,r
+* sound munch
+* wait .8
+hanae 292 happy gloves=1 hold=xn5bucket,l from=right by=walk in=1.6
+aoki plain hold,hold hold=onigiri,r
+掃除の人> こんにちは 。 | Hello.
+青木> こんにちは 。 | Hello.
+hanae puzzled
+掃除の人> … お昼[ひる] ご飯[はん] は 、 それ だけ です か 。 | ...Is that all you're having for lunch?
+aoki sweat
+青木> はい 。 これ だけ です 。 | Yes. Just this.
+* wait .8
+hanae sad
+掃除の人> … そう です か 。 | ...I see.
+* mark gloves
+* wait .8
+hanae offR by=walk in=1.4
+* wait .4
+* titles
+% 黄色[きいろ]い お弁当箱[べんとうばこ] | The Yellow Lunchbox
+[xn5office wide cut=fade] The next day, at noon. On Aoki's desk there's a tiny yellow lunchbox. Nishimura looks at it over Aoki's shoulder.
+* clock 12:00
++ xn5desk 170 196 90
++ xn5obkuroda 170 158 90
+aoki 142 shock
+goro 222 plain
+* sound school-bell
+青木> えっ … 。 | What...?
+西村> 青木[あおき] さん の お弁当[べんとう] です か 。 小[ちい]さい です ね ！ | Is that your lunch, Aoki? It's tiny!
+aoki puzzled
+青木> いいえ 。 わたし の じゃありません 。 | No. It isn't mine.
+[tabletop close] A note, close up, in a careful, round hand.
++ xn5obnote 170 98 160
+* sound paper
+* wait .6
+青木> 「 一人[ひとり] で 食[た]べない=食べる で ください 。 」 | "Please don't eat alone." | off
+* mark note
+* wait 1
+[tabletop close] The lid of the yellow lunchbox, close up. There's a name on it, in a child's big letters.
++ xn5obkuroda 170 140 320
+西村> 「 く 」 … 「 ろ 」 … 「 だ 」 。 | "Ku"... "ro"... "da". | off
+* wait .8
+[xn5office mid] Aoki and Nishimura look at each other in horror.
+aoki 100 shock
+goro 240 shock
+西村> 黒田[くろだ] さん ？ ！ | Kuroda?! | whisper
+青木> 黒田[くろだ] さん の お弁当[べんとう] … ？ | This is Kuroda's lunch...? | whisper
+西村> 食[た]べて=食べる は いけません=いける よ ！ 怖[こわ]い です から ！ | You mustn't eat it! She's scary! | whisper
+aoki sweat
+青木> 食[た]べて=食べる いません=いる ！ | I haven't! | whisper
+* wait .5
+[xn5office wide] Kuroda stands right behind them, with her arms crossed.
++ xn5desk 110 196 90
++ xn5obkuroda 110 158 90
+aoki 80 shock
+goro 30 shock
+kuroda 250 angry cross,cross
+* sound sad-sting
+?> 黒田 | 青木[あおき] さん 。 何[なに] を して=する います=いる か 。 | Aoki. What are you doing? | 青木
+- right | お弁当[べんとう] を 見[み]て=見る います=いる 。 | I'm looking at a lunchbox.
+- near | お弁当[べんとう] を 見[み]て=見る ください 。 | Please look at the lunchbox. | … はい 。 見[み]ました=見る 。 何[なに] を して います=いる か 。 | ...All right, I've looked. So what are you doing?
+- wrong | お弁当[べんとう] を 食[た]べて=食べる います=いる 。 | I'm eating a lunchbox. | 今[いま] ？ ！ 口[くち] に 何[なに] も ありません=ある よ ！ | Right now?! There's nothing in your mouth!
+* wait .6
+% くろだ | Kuroda
+[xn5office mid] Kuroda has picked up the tiny yellow lunchbox. She holds it in both hands, and doesn't move.
+* clock none
+* noise none
+kuroda 200 shock hold,hold hold=xn5obkuroda,both
+aoki 70 sweat
+* wait 1.4
+黒田> … これ は 、 わたし の お弁当箱[べんとうばこ] です 。 | ...This is my lunchbox.
+aoki puzzled
+青木> でも 、 とても 小[ちい]さい です 。 | But it's very small.
+kuroda sad
+黒田> はい 。 三十五年前[さんじゅうごねんまえ] の わたし の です 。 | Yes. I had it thirty-five years ago.
+* wait .8
+黒田> わたし は 、 ここ の 二年生[にねんせい] でした=です 。 | I was in second grade here.
+青木> ここ の ？ | Here?
+[xn5office wide] Kuroda points at the big green blackboard on the wall.
++ xn5desk 110 196 90
+kuroda 290 plain up,down hold=xn5obkuroda,r
+aoki 110 puzzled
+黒田> ここ は 、 学校[がっこう] でした=です 。 | This used to be a school.
+* wait .6
+aoki shock
+* react aoki surprised
+青木> ああ ！ だから 、 黒板[こくばん] が あります=ある ね ！ | Oh! So that's why there's a blackboard!
+[tabletop close] The lunchbox is open. There's rice in it, with rolled egg and a tiny sausage cut like an octopus.
++ xn5lunchegg 170 100 190
+* sound box
+* wait 1
+黒田> … 卵焼[たまごや]き 。 | ...Rolled egg. | off
+* wait .8
+[xn5office mid] Aoki gives Kuroda the note. She reads it slowly.
+aoki 90 plain
+kuroda 246 plain hold=xn5obslip,l
+黒田> 「 一人[ひとり] で 食[た]べない=食べる で ください 。 」 | "Please don't eat alone."
+* wait 1
+aoki sweat
+青木> わたし は 、 いつ も 一人[ひとり] です 。 | I always eat alone.
+kuroda sad
+黒田> … わたし も です 。 | ...So do I.
+* wait .8
+kuroda puzzled
+?> 黒田 | … 青木[あおき] さん 、 どう します=する か 。 | ...What shall we do, Aoki? | 青木
+- right | 一緒[いっしょ] に 食[た]べません=食べる か 。 | Would you like to eat together?
+- near | 一緒[いっしょ] に 食[た]べました=食べる か 。 | Did we eat together? | 食[た]べました=食べる ？ … いつ です か 。 まだ です よ 。 | Did we...? When? We haven't yet.
+- wrong | 一人[ひとり] で 食[た]べて=食べる ください 。 | Please eat by yourself. | … はい 。 分[わ]かりました=分かる 。 | ...Yes. I see.
+&= good | 一緒[いっしょ] に | Together | You said what you were doing, and asked her to join you. 食べませんか is a kind way to invite somebody.
+^ 「 一緒[いっしょ] に 食[た]べませんか 」 は 、 やさしい 聞[き]き方[かた] です 。 「 食[た]べました=食べる か 」 は 、 もう 終[お]わった こと です 。
+[xn5office wide] Aoki and Kuroda sit side by side at one desk, with the yellow lunchbox between them. Kuroda takes a bite of rolled egg, and stops.
++ xn5stool 120 196 100 back
++ xn5stool 220 196 100 back
++ xn5desk 170 196 96
++ xn5obkuroda 170 156 90
+aoki 110 plain pose=sit
+kuroda 230 eat pose=sit hold,bite hold=chopsticks,r
+* sound munch
+* wait 1.2
+kuroda shock
+黒田> … 甘[あま]い 。 | ...It's sweet.
+* wait .8
+kuroda cry
+黒田> わたし は 、 甘[あま]い 卵焼[たまごや]き が 、 一番[いちばん] 好[す]き でした=です 。 | I liked sweet rolled egg best of all.
+aoki happy
+* wait .6
+goro 300 love from=right by=walk in=1
+西村> わたし も 食[た]べたい=食べる です ！ | I want some, too!
+kuroda angry
+黒田> だめ です 。 | No.
+aoki happy
+青木> 一[ひと]つ 、 どうぞ 。 | Here, have one.
+aoki laugh
+* sound char-giggle
+&= oops | 二人[ふたり] で 一人[ひとり] | Alone, Side by Side | 食べませんか invites somebody. 食べてください tells them to do it. So Kuroda did, by herself, and very politely.
+^ 「 食[た]べて=食べる ください 」 は 、 お願[ねが]い です 。 「 食[た]べませんか 」 は 、 一緒[いっしょ] に 、 です 。
+[xn5office wide] Kuroda sits at the desk on the far right, and Aoki at the one on the far left. They eat with their backs to each other. Nishimura stands in the middle, and looks from one to the other.
++ xn5stool 50 196 100 back
++ xn5stool 290 196 100 back
++ xn5desk 20 196 80
++ xn5desk 320 196 80
+aoki 56 sad pose=sit face=-1 hold,hold hold=onigiri,l
+kuroda 284 sad pose=sit face=1 hold,hold hold=xn5obkuroda,r
+goro 170 puzzled
+西村> … 二人[ふたり] で 、 一人[ひとり] です ね 。 | ...You're both alone, together.
+* wait 1
+kuroda sweat face=-1
+* wait .6
+黒田> … 青木[あおき] さん 。 卵焼[たまごや]き を 食[た]べて=食べる も いい です よ 。 | ...Aoki. You may have some rolled egg.
+aoki happy face=1
+青木> はい ！ | Thank you!
+&= always
+% だれ が 作[つく]りました=作る か | Who Made It?
+[xn5officepm mid cut=fade] Ten past three. Kuroda holds the empty lunchbox, and can't put it away.
+* noise none
+kuroda 220 plain hold,hold hold=xn5obkuroda,both
+aoki 84 plain
+黒田> この 味[あじ] は … 学校[がっこう] の 給食[きゅうしょく] の 味[あじ] です 。 | This taste... it's the taste of our school lunches.
+aoki puzzled
+青木> だれ が 作[つく]りました=作る か 。 | Who made it?
+kuroda sad
+黒田> 分[わ]かりません=分かる 。 給食[きゅうしょく] は 、 もう ありません=ある から 。 | I don't know. There aren't any school lunches now.
+* mark taste
+* wait .8
+青木> メモ は ？ | And the note?
+黒田> この 字[じ] は 、 知[し]って=知る います=いる 。 でも … だれ の 字[じ] です か 。 | I know this handwriting. But... whose is it?
+* wait 1
+[xn5officenight wide time=night] Night. The office is dark, and nobody's there. There's one desk in the moonlight.
+* noise crickets
++ xn5desk 170 196 100
+* wait 1.2
+* sound door-slide
+* wait .8
+[tabletop close time=night] The top of the desk, close up. A hand in a yellow rubber glove puts down a lunchbox. This one's blue.
++ xn5obgoro -120 150 200 id=blue
++ xn5glove -220 128 130 id=hand
+* move blue 190 150 in=1.2 wait=no
+* move hand 90 128 in=1.2
+* sound put-down
+* wait .8
+* move hand -220 128 in=1
+* wait 1
+&= next | ごろう | Goro
+[xn5office wide] Nishimura holds a blue lunchbox over his head, and dances. Kuroda and Aoki stare at him.
+* noise none
+goro 170 love up,up hold=xn5obgoro,r
+aoki 60 shock
+kuroda 280 shock
+西村> わたし の です ！ わたし の 名前[なまえ] です ！ | It's mine! That's my name!
+? 黄色[きいろ]い お弁当箱[べんとうばこ] は 、 だれ の です か 。 | 黒田[くろだ] さん の です 。 | 青木[あおき] さん の です 。 | 西村[にしむら] さん の です 。
+= note | The lid says くろだ in a child's letters. Kuroda had it in second grade, in this very building. | Whose is the yellow lunchbox?
+^ 黒田[くろだ] さん は 、 三十五年前[さんじゅうごねんまえ] 、 この 学校[がっこう] の 二年生[にねんせい] でした 。
+? メモ に 、 何[なん] と ありました=ある か 。 | 一人[ひとり] で 食[た]べない=食べる で ください 。 | 大[おお]きい 声[こえ] で 話[はな]さない=話す で ください 。 | 一人[ひとり] で 食[た]べて=食べる ください 。
+= note | 食べないでください means "please don't eat", and 一人で is "alone". | What did the note say?
+^ 「 食[た]べない=食べる で ください 」 は 、 「 だめ です 」 の やさしい 言[い]い方[かた] です 。
+? お弁当[べんとう] は 、 どんな 味[あじ] でした=です か 。 | 学校[がっこう] の 給食[きゅうしょく] の 味[あじ] です 。 | 西村[にしむら] さん の 料理[りょうり] の 味[あじ] です 。 | 青木[あおき] さん の おにぎり の 味[あじ] です 。
+= taste | Kuroda knows that taste from school. But the school closed, so who's still cooking like that? | What did the lunch taste like?
+^ 黒田[くろだ] さん は 、 「 学校[がっこう] の 給食[きゅうしょく] の 味[あじ] です 」 と 言[い]いました 。 学校[がっこう] は 、 もう ありません 。
+~ 〜ています is for what somebody's doing now: 見ています, "I'm looking". 〜ないでください asks somebody not to: 食べないでください. And 〜ませんか is an invitation: 一緒に食べませんか.
+^ 今[いま] の こと は 「 見[み]て=見る います 」 。 だめ な こと は 「 食[た]べない=食べる で ください 」 。 一緒[いっしょ] に 、 は 「 食[た]べませんか 」 です 。

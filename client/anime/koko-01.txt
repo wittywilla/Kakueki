@@ -3,7 +3,7 @@
 @ series koko 1
 @ subtitles on
 @ about A box comes for Daichi and his grandmother, and neither of them ordered anything. Something small climbs out. It knows one question, and asks it about everything.
-@ stamp round double #33658A #C4581E | はこ | BOX | robot 50 50 120; sparkle 76 28 40 ink=2
+@ stamp round double #33658A #C4581E | はこ | BOX | robot 46 50 110; box 76 34 44 ink=2
 @ cast ココ mame F Koko
 @ cast だいち daichi K Daichi
 @ cast おばあちゃん yone Q Gran

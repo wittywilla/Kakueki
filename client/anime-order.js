@@ -27,7 +27,7 @@ export const ORDER = {
     "Can You Swim?",
     "The Lost Left Shoe",
     "Grandpa's Camera",
-    "Two Bento",
+    "The Bento on My Desk",
     "The Quiet Drum",
     "Room 203",
     "The Cat Who Took the Bus",

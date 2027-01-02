@@ -54,7 +54,7 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 | 12 | Can You Swim? | およげますか | A penguin who can't swim joins a beginners' class and tells nobody. |
 | 13 | The Lost Left Shoe | 左の くつ | A left shoe looks for its right one across a whole town. |
 | 14 | Grandpa's Camera | おじいさんの カメラ | Each photo in an old camera leads Mei to a place in town, and to somebody there. |
-| 15 | Two Bento | おべんとうが 二つ | Somebody leaves a second bento on Haru's desk each day. |
+| 15 | The Bento on My Desk | 机の 上の おべんとう | Somebody leaves an old lunchbox on a new worker's desk each day, with somebody's name on it. (Was *Two Bento*, which is a real picture book's title.) |
 | 16 | The Quiet Drum | しずかな たいこ | A shy child is given the biggest drum in the festival. |
 | 17 | Room 203 | 二〇三ごうしつ | A new neighbor is never seen, only heard. The whole building has a theory. |
 | 18 | The Cat Who Took the Bus | バスに のった ねこ | A driver notices that the same cat gets off somewhere new each day. |

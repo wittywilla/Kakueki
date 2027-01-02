@@ -1,0 +1,226 @@
+# a-bento-2 | N5 | 梅干[うめぼ]し | The Pickled Plum
+@ kind anime
+@ series bento 2
+@ subtitles on
+@ about Nishimura asks everybody to lunch, every single day. But today there's a lunchbox with his own name on it, and he runs away.
+@ stamp round dashed #C8394A #3F6B57 | うめぼし | SOUR! | bento 48 56 120; plum 76 30 44 ink=2
+@ person aoki hair=side,dark skin=2 looks=masculine top=suit,navy,yellow legs=pants,navy shoes=brown
+@ person kuroda hair=lowbun,black skin=2 looks=feminine glasses=square top=blazer,charcoal,white legs=pants,charcoal shoes=black
+@ person hanae hair=curly,gray skin=3 looks=feminine age=older height=short top=overalls,blue,white shoes=white
+@ cast 青木 aoki H Aoki
+@ cast 黒田 kuroda W Kuroda
+@ cast 西村 goro R Nishimura
+@ cast 掃除の人 hanae Q The cleaner
+@ word 西村[にしむら] | Nishimura, a family name
+@ word 青木[あおき] | Aoki, a family name
+@ word 黒田[くろだ] | Kuroda, a family name
+@ word 取[と]りかえっこ | a swap
+@ word さくら | Sakura, a name
+@ word じゃありません | isn't
+@ word 給食[きゅうしょく] | school lunch
+@ word ごろう | Goro, a man's name
+@ word お弁当[べんとう] | a packed lunch
+@ word お弁当箱[べんとうばこ] | a lunchbox
+@ word 掃除[そうじ] | cleaning
+@ word 梅干[うめぼ]し | a pickled plum, very sour
+@ word いなりずし | rice in sweet fried tofu
+@ word 三十五年前[さんじゅうごねんまえ] | thirty-five years ago
+@ word 二十年前[にじゅうねんまえ] | twenty years ago
+@ word お昼[ひる] | noon, lunch
+@ word えっ | what?!
+@ word じゃあ | well then
+@ word すっぱい | sour
+@ word 踊[おど]る | to dance
+@ word すいて | hungry (お腹がすいて)
+@ word 卵焼[たまごや]き | rolled egg
+@ word 字[じ] | handwriting, letters
+[xn5office wide] Noon. Nishimura dances around a desk with a blue lunchbox over his head. Aoki and Kuroda stare at him.
+* clock 12:00
+* noise office
++ xn5desk 300 196 90
+goro 150 love up,up hold=xn5obgoro,r
+aoki 60 shock
+kuroda 250 angry
+* sound school-bell
+西村> ごろう ！ わたし の 名前[なまえ] です ！ | Goro! That's my name!
+黒田> 西村[にしむら] さん 。 会社[かいしゃ] で 、 踊[おど]らない=踊る で ください 。 | Nishimura. Please don't dance in the office.
+goro 196 happy by=hop down,down hold=xn5obgoro,both
+西村> わたし も 、 この 学校[がっこう] でした=です ！ 二十年前[にじゅうねんまえ] です ！ | I went to this school, too! Twenty years ago!
+aoki puzzled
+青木> これ も 、 わたし の 机[つくえ] に ありました=ある 。 | This one was on my desk, too.
+西村> じゃあ 、 メモ も あります=ある か ？ | So is there a note, too?
+[tabletop close] The same note as yesterday, in the same careful hand.
++ xn5obnote 170 98 160
+* sound paper
+青木> 「 一人[ひとり] で 食[た]べない=食べる で ください 。 」 | "Please don't eat alone." | off
+* mark note
+* wait .8
+[xn5office mid] Nishimura opens the blue lunchbox a little, and looks in. He stops smiling.
+goro 110 happy hold,hold hold=xn5obgoro,both
+aoki 244 happy
+青木> じゃあ 、 西村[にしむら] さん 、 一緒[いっしょ] に 食[た]べません=食べる か 。 | Well then, Nishimura, shall we eat together?
+* sound box
+goro shock
+* wait 1
+goro sweat
+西村> あ … 今日[きょう] は … ちょっと … 。 | Oh... today's... a bit...
+* wait .6
+goro offL by=run in=.7
+* sound running
+aoki shock
+青木> … えっ ？ | ...What?
+* titles
+% どこ に 行[い]きました=行く か | Where Did He Go?
+[xn5stairs wide cut=wipe] Nishimura runs up the old stairs with the blue lunchbox. He sits down at the top, all alone.
+* noise none
+goro 70 sweat hold=xn5obgoro,both from=left by=run in=.8
+goro 190 sweat by=run in=1
+* wait .4
+goro 190 sad pose=sit g=186 hold,hold hold=xn5obgoro,both
+* sound char-aww
+* wait .8
+西村> … どう します=する か 。 | ...What do I do?
+[xn5office mid] Back in the office, Kuroda looks around the room.
+* noise office
+kuroda 236 puzzled
+aoki 90 plain
+?> 黒田 | 西村[にしむら] さん は 、 どこ に 行[い]きました=行く か 。 | Where did Nishimura go? | 青木
+- right | 階段[かいだん] に 行[い]きました=行く 。 | He went to the stairs.
+- near | 階段[かいだん] に 行[い]きます=行く 。 | He's going to go to the stairs. | いつ です か 。 … もう 、 いません=いる よ 。 | When? ...He's already gone.
+- wrong | 西村[にしむら] さん は 、 階段[かいだん] です 。 | Nishimura is a staircase. | … 青木[あおき] さん 、 疲[つか]れて=疲れる います=いる か 。 | ...Aoki, are you tired?
+* wait .5
+[xn5stairs wide] The stairs. Nishimura sits with the lunchbox, and the cleaner is there with her bucket. Aoki comes up.
+* noise none
+goro 210 sad pose=sit g=186 hold,hold hold=xn5obgoro,both
+hanae 300 happy gloves=1 hold=xn5bucket,l
+aoki 90 plain from=left by=walk in=1.2
+青木> 西村[にしむら] さん 。 一人[ひとり] です か 。 | Nishimura. Are you on your own?
+goro sweat
+西村> 青木[あおき] さん … 。 はい 。 一人[ひとり] です 。 | Aoki... Yes. I am.
+青木> ここ に 座[すわ]って=座る も いい です か 。 | Can I sit here?
+西村> … どうぞ 。 | ...Go ahead.
+掃除の人> こんにちは 。 今日[きょう] は 、 二人[ふたり] です ね 。 | Hello. There are two of you today.
+aoki happy
+青木> はい 。 | Yes.
+hanae puzzled
+掃除の人> 子供[こども] の 時[とき] 、 何[なに] が 好[す]き でした=です か 。 | What did you like when you were a child?
+青木> わたし です か 。 … おばあちゃん の いなりずし です 。 | Me? ...My grandma's sweet tofu rice.
+hanae happy
+掃除の人> そう です か 。 いい です ね 。 | Is that so? How nice.
+* mark asked
+hanae offR by=walk in=1.4
+* wait .5
+[tabletop close] The blue lunchbox, open. In the middle of the white rice there's one big red pickled plum.
++ xn5lunchplum 170 100 190
+* sound sad-sting
+西村> … 梅干[うめぼ]し が あります=ある 。 | ...There's a pickled plum in it. | off
+青木> 大[おお]きい です ね 。 | It's a big one. | off
+西村> はい … 。 とても 、 大[おお]きい です … 。 | Yes... It's very big... | off
+* wait .8
+% 梅干[うめぼ]し | The Plum
+[xn5stairs mid] Nishimura holds the lunchbox as far away as he can, in both hands. Aoki looks into it.
+goro 110 sad hold,hold hold=xn5obgoro,both
+aoki 244 plain
+西村> わたし は 、 梅干[うめぼ]し が 嫌[きら]い です 。 すっぱい です から 。 | I hate pickled plums. They're so sour.
+aoki puzzled
+青木> でも 、 いつ も 「 何[なん] でも 食[た]べて=食べる ください 」 と 言[い]います=言う ね 。 | But you're always telling us to eat everything.
+goro sweat
+西村> … はい 。 言[い]います=言う 。 | ...Yes. I do say that.
+* wait .8
+goro puzzled
+?> 西村 | 青木[あおき] さん は 、 梅干[うめぼ]し を 食[た]べた=食べる こと が あります=ある か 。 | Aoki, have you ever eaten a pickled plum? | 青木
+- right | はい 。 食[た]べた=食べる こと が あります=ある 。 | Yes. I've eaten them before.
+- near | はい 。 食[た]べて=食べる います=いる 。 | Yes. I'm eating one. | 今[いま] ？ ！ … どこ に あります=ある か ？ | Right now?! ...Where is it?
+- wrong | いいえ 。 会[あ]った=会う こと が ありません=ある 。 | No. I've never met one. | 会[あ]いません=会う よ ！ 食[た]べます=食べる よ ！ | You don't meet them! You eat them!
+&= before
+[xn5office wide] A lunchbox came for Kuroda. She and Aoki had never eaten together before.
+kuroda 230 happy hold=xn5obkuroda,both
+aoki 110 happy
+黒田> これ は 、 学校[がっこう] の 給食[きゅうしょく] の 味[あじ] です 。 | This is the taste of our school lunches.
+&= good | 取[と]りかえっこ | A Fair Trade | 食べたことがあります says you've done it before. Nishimura has found somebody who isn't afraid of a plum.
+^ 「 食[た]べた こと が あります 」 は 、 前[まえ] に 食[た]べました=食べる 、 です 。 今[いま] は 、 「 食[た]べて=食べる います 」 です 。
+[xn5stairs wide] Nishimura and Aoki sit side by side on the stairs, and both look very happy.
+goro 120 love pose=sit g=186 hold,hold hold=xn5obgoro,both
+aoki 226 eat pose=sit g=186 hold,bite hold=chopsticks,r
+青木> 梅干[うめぼ]し は 、 わたし が 食[た]べます=食べる 。 | I'll eat the plum.
+西村> じゃあ 、 卵焼[たまごや]き を どうぞ ！ | Then have the rolled egg, too!
+goro cry
+西村> 青木[あおき] さん … ！ ありがとう ございます ！ | Aoki...! Thank you so much!
+aoki sweat
+* react aoki surprised
+青木> … すっぱい ！ | ...Sour!
+goro laugh
+* sound char-giggle
+&= oops | 花[はな] の ご飯[はん] | Lunch for a Flower | 食べています is for right now, and 食べたことがあります is for before. Nishimura got no help, so he found some.
+^ 「 食[た]べて=食べる います 」 は 、 今[いま] です 。 「 食[た]べた こと が あります 」 は 、 前[まえ] の こと です 。
+[xn5office wide] Nishimura stands by the plant in the office, and looks left and right. He has something behind his back.
+* noise office
++ plant 200 190 120
+goro 150 smug
+kuroda 292 plain
+西村> … どうぞ 。 | ...Here you are. | whisper
+* sound put-down
+* wait 1
+kuroda angry
+黒田> 西村[にしむら] さん 。 花[はな] は 、 梅干[うめぼ]し を 食[た]べません=食べる よ 。 | Nishimura. Flowers don't eat pickled plums.
+goro shock
+西村> わあ ！ | Aah!
+* wait .5
+goro sweat
+西村> でも 、 お腹[なか] が すいて います=いる よ ！ | But it's hungry!
+&= always
+% 花[はな] に | For the Flowers
+[xn5officepm wide cut=fade] Ten past three. The blue lunchbox is empty. Kuroda, Aoki and Nishimura stand around the desk.
+* noise office
++ xn5desk 170 196 90
++ xn5obgoro 170 158 90
+kuroda 270 plain
+aoki 100 plain
+goro 40 happy
+西村> ごちそうさま でした=です ！ | That was delicious!
+青木> … あ 。 お弁当箱[べんとうばこ] の 下[した] に 、 メモ が あります=ある 。 | ...Oh. There's a note under the lunchbox.
+* sound paper
+[tabletop close] A second note, in the same careful hand.
++ xn5obnoteplum 170 98 160
+黒田> 「 梅干[うめぼ]し を 、 花[はな] に あげない=あげる で ください 。 」 | "Please don't give the plum to the flowers." | off
+* mark plum
+* wait 1.2
+[xn5officepm mid] Aoki and Kuroda both turn to Nishimura. He has gone very pale.
+aoki 60 puzzled
+kuroda 290 puzzled
+goro 176 shock
+* react goro surprised
+黒田> 西村[にしむら] さん … 。 | Nishimura...
+goro sweat
+西村> … 子供[こども] の 時[とき] 、 毎日[まいにち] 、 花[はな] に あげました=あげる 。 | ...When I was a child, I gave mine to the flowers. Every day.
+* wait .8
+西村> でも 、 だれ も 知[し]りません=知る ！ | But nobody knows about that!
+* wait .8
+kuroda plain
+黒田> わたし は 、 三十五年前[さんじゅうごねんまえ] 。 西村[にしむら] さん は 、 二十年前[にじゅうねんまえ] 。 | I was here thirty-five years ago. You were here twenty years ago.
+黒田> 先生[せんせい] です か 。 | Could it be a teacher?
+goro puzzled
+西村> 先生[せんせい] は 、 毎年[まいとし] 変[か]わりました=変わる 。 | The teachers changed every year.
+* wait .6
+aoki plain
+青木> … 一人[ひとり] 、 知[し]って=知る います=いる ね 。 | ...One person does.
+* mark one
+* noise none
+* wait 1.4
+&= next | さくら | Sakura
+[xn5office wide] Aoki holds a pink lunchbox upside down. Nothing comes out.
++ xn5desk 250 196 90
+aoki 120 shock hold,hold hold=xn5obsakura,both,100,180
+goro 250 puzzled
+青木> … 何[なに] も ありません=ある ！ | ...There's nothing in it!
+? 西村[にしむら] さん は 、 どうして 階段[かいだん] に 行[い]きました=行く か 。 | 梅干[うめぼ]し が 嫌[きら]い です から 。 | お弁当[べんとう] が 嫌[きら]い です から 。 | 青木[あおき] さん が 嫌[きら]い です から 。
+= note | He always tells people to eat everything, and he hates plums. He didn't want anybody to see. | Why did Nishimura go to the stairs?
+^ 西村[にしむら] さん は 、 梅干[うめぼ]し が 嫌[きら]い です 。 でも 、 言[い]いません でした 。
+? 子供[こども] の 時[とき] 、 西村[にしむら] さん は 、 梅干[うめぼ]し を どう しました=する か 。 | 花[はな] に あげました=あげる 。 | 黒田[くろだ] さん に あげました=あげる 。 | 毎日[まいにち] 食[た]べました=食べる 。
+= plum | 花にあげました, "I gave them to the flowers", every day for years. | What did Nishimura do with his plums as a child?
+^ 毎日[まいにち] 、 花[はな] に あげました 。 でも 、 だれ か が 見[み]て=見る いました=いる 。
+? 青木[あおき] さん は 、 だれ に 「 いなりずし が 好[す]き です 」 と 言[い]いました=言う か 。 | 掃除[そうじ] の 人[ひと] に 言[い]いました=言う 。 | 黒田[くろだ] さん に 言[い]いました=言う 。 | 花[はな] に 言[い]いました=言う 。
+= asked | The cleaner asked, and she seemed pleased with the answer. Remember that. | Who did Aoki tell about the sweet tofu rice?
+^ 階段[かいだん] で 、 掃除[そうじ] の 人[ひと] が 聞[き]きました 。 青木[あおき] さん は 答[こた]えました 。
+~ 〜たことがあります means you've done something at least once: 食べたことがあります, "I've eaten it before". For what's happening now, use 〜ています.
+^ 前[まえ] に した こと は 、 「 〜 た こと が あります 」 です 。 今[いま] して いる こと は 、 「 〜 て います 」 です 。

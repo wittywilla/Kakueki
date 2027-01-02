@@ -148,10 +148,11 @@ add('xn5heartlights', heart('#F0708A', o(0, -26, 7, 7, '#5A2436', 1.6) + p('M-4-
 
 // ---------- The Bento on My Desk ----------
 // An office in what used to be a primary school: the blackboard, the wooden wall and the big windows have stayed.
-const office5 = () => all('#F3EBD3') + flat(-60, 104, 460, 48, '#C99A62') + many(23, i => L(`M${-50 + i * 20} 104v48`, 1, '#A97B48')) + L('M-60 104H400', 2.4)
+const office5 = (h, m) => all('#F3EBD3') + flat(-60, 104, 460, 48, '#C99A62') + many(23, i => L(`M${-50 + i * 20} 104v48`, 1, '#A97B48')) + L('M-60 104H400', 2.4)
   + many(2, i => b(-40 + i * 54, 14, 50, 82, '#FFFDF5', 1, 2.4) + flat(-36 + i * 54, 18, 42, 74, '#C4E4F0') + L(`M${-15 + i * 54} 14v82M${-40 + i * 54} 52h50`, 2)) + b(86, 16, 176, 78, '#A9743F', 2, 2.8) + b(92, 22, 164, 64, '#3F6B57', 1, 1.6) + flat(86, 88, 176, 6, '#8A5A30') + L('M86 88h176', 1.6)
-  + say(174, 42, 10, 'きょうの よてい', '#F4F4E8') + say(150, 60, 9, '1:00 かいぎ', '#F4F4E8') + say(154, 76, 9, '3:00 でんわ', '#F7D98A') + b(206, 84, 14, 5, '#FFFDF5', 1, 1.2) + b(224, 84, 10, 4, '#F0A0A8', 1, 1.2) + o(296, 36, 16, 16, '#FFFDF5', 2.6) + L('M296 36V25M296 36h8', 2.2);
-SET_PLACES.xn5office = wide => wide ? office5() + floor('#D7AC74') + L('M-60 166H400M-60 182H400M10 152v14M90 152v14M170 152v14M250 152v14M50 166v16M130 166v16M210 166v16M290 166v16M10 182v40M90 182v40M170 182v40M250 182v40', 1, '#B3854E') : near(office5());
+  + say(174, 42, 10, 'きょうの よてい', '#F4F4E8') + say(150, 60, 9, '1:00 かいぎ', '#F4F4E8') + say(154, 76, 9, '3:00 でんわ', '#F7D98A') + b(206, 84, 14, 5, '#FFFDF5', 1, 1.2) + b(224, 84, 10, 4, '#F0A0A8', 1, 1.2) + at(60, -6, 1, clock5(h, m));
+const officeAt = (h, m) => wide => wide ? office5(h, m) + floor('#D7AC74') + L('M-60 166H400M-60 182H400M10 152v14M90 152v14M170 152v14M250 152v14M50 166v16M130 166v16M210 166v16M290 166v16M10 182v40M90 182v40M170 182v40M250 182v40', 1, '#B3854E') : near(office5(h, m));
+Object.assign(SET_PLACES, { xn5office: officeAt(12, 0), xn5officepm: officeAt(15, 10), xn5officeam: officeAt(9, 0), xn5officenight: officeAt(21, 0) });
 // The old school stairs, seen from below, and the room where the lunchboxes sleep.
 const stairs5 = () => all('#F3EBD3') + flat(-60, 70, 460, 90, '#C99A62') + L('M-60 70H400', 2.2) + b(216, 8, 84, 54, '#FFFDF5', 1, 2.4) + flat(220, 12, 76, 46, '#C4E4F0') + L('M258 8v54', 2) + many(5, i => b(-70, 88 + i * 24, 480, 26, ['#D9B07A', '#DDB683', '#E1BC8B', '#E5C294', '#E9C89C'][i], 0, 2) + L(`M-60 ${93 + i * 24}H400`, 1, '#B3854E'));
 SET_PLACES.xn5stairs = wide => wide ? stairs5() : near(stairs5());
@@ -162,21 +163,24 @@ add('xn5desk', b(-48, -42, 96, 7, WOOD, 1, 2.6) + b(-44, -35, 88, 22, '#E8BC84',
 add('xn5laptop', b(-17, -22, 34, 22, '#A7B2BC', 2, 2.2) + o(0, -11, 2.6, 2.6, '#FFFDF5', 1) + b(-20, -3, 40, 4, '#8C98A4', 1, 1.8), [20, 24]);
 // Children's lunchboxes, each with a name in a child's big letters. Shut, and in the hand.
 const lunch = (word, c, mark) => b(-25, -22, 50, 22, c, 7, 2.4) + L('M-25-13h50', 1.8) + b(-15, -20, 30, 14, '#FFFDF5', 2, 1.6) + say(0, -9.5, word.length > 3 ? 7 : 8.6, word) + (mark || '');
-for (const [name, word, c] of [['kuroda', 'くろだ', '#F7D257'], ['goro', 'ごろう', '#7FB2E0'], ['sakura', 'さくら', '#F5AEC0'], ['aoki', 'あおき', '#8CC78A']]) add('xn5b' + name, lunch(word, c), [26, 23], [0, -11, 80, 0]);
-add('xn5bbig', b(-34, -20, 68, 20, '#9C5A3C', 4, 2.4) + L('M-34-11h68', 1.8) + p('M-8-20q8-10 16 0z', '#F4EBDD', 1.8), [35, 26], [0, -10, 80, 0]);
+for (const [name, word, c] of [['kuroda', 'くろだ', '#F7D257'], ['goro', 'ごろう', '#7FB2E0'], ['sakura', 'さくら', '#F5AEC0'], ['aoki', 'あおき', '#8CC78A']]) add('xn5ob' + name, lunch(word, c), [26, 23], [0, -11, 80, 0]);
+add('xn5obbig', b(-34, -20, 68, 20, '#9C5A3C', 4, 2.4) + L('M-34-11h68', 1.8) + p('M-8-20q8-10 16 0z', '#F4EBDD', 1.8), [35, 26], [0, -10, 80, 0]);
 // Open lunches, seen from above: rolled egg and a little sausage, plain rice with a pickled plum, one with nothing in it, and Aoki's own.
 const tray5 = (c, more) => b(-62, -36, 124, 72, c, 14, 3) + b(-55, -29, 110, 58, '#FFFDF5', 9, 2) + L('M4-29v58', 1.8) + more, rice5 = p('M-50-20q0-5 5-5h42v49h-42q-5 0-5-5z', '#FFFFFF', 1.4) + many(14, i => L(`M${-44 + (i * 17) % 38} ${-18 + (i * 11) % 38}l3 1`, 1.2, '#D9D9D2'));
 const egg5 = (x, y) => b(x, y, 20, 14, '#FFD65C', 4, 2) + L(`M${x + 5} ${y + 7}q5-6 9 0q-2 5-6 2`, 1.4, '#E0A52E'), saus = (x, y) => p(`M${x} ${y}q-7 2-7 9l3 7l3-4l3 5l3-5l3 4l3-7q0-7-11-9z`, '#E8735A', 1.8) + o(x - 2, y + 7, 1, 1) + o(x + 4, y + 7, 1, 1), green5 = (x, y) => o(x, y, 8, 7, '#6DAA5A', 1.8) + o(x - 4, y - 3, 3, 3, '#86C072', 0);
 add('xn5lunchegg', tray5('#F7D257', rice5 + egg5(9, -24) + egg5(31, -24) + egg5(9, -7) + saus(42, -5) + green5(18, 18) + green5(36, 20)), [64, 38]);
 add('xn5lunchplum', tray5('#7FB2E0', rice5 + o(-24, 0, 7, 7, '#C8394A', 2) + egg5(9, -24) + p('M34-24l12 20h-20z', '#FFFFFF', 1.8) + b(29, -11, 10, 8, '#2F3A34', 1, 1.2) + green5(16, 8) + saus(40, 4)), [64, 38]);
 add('xn5lunchempty', b(-62, -36, 124, 72, '#F5AEC0', 14, 3) + b(-55, -29, 110, 58, '#FFFDF5', 9, 2) + L('M4-29v58', 1.8), [64, 38]);
-add('xn5lunchaoki', tray5('#8CC78A', rice5 + p('M9-22q10-6 18 0q8 4 18-2l2 16q-16 7-38 0z', '#E8B53C', 2) + o(18, -16, 3, 2, '#5A3A22', 0) + o(34, -12, 4, 2.4, '#5A3A22', 0) + p('M12 8l30-2l-4 14l-24 2z', '#4A332A', 2) + green5(44, 20)), [64, 38]);
+const inari5 = (x, y) => p(`M${x - 14} ${y + 8}q-3-12 6-15q8-3 16 0q9 3 6 15q-14 5-28 0z`, '#C98A45', 2.2) + L(`M${x - 8} ${y + 1}q8-4 16 0`, 1.2, '#9A6430');
+add('xn5lunchaoki', b(-62, -36, 124, 72, '#8CC78A', 14, 3) + b(-55, -29, 110, 58, '#FFFDF5', 9, 2) + inari5(-34, -12) + inari5(0, -12) + inari5(-34, 13) + inari5(0, 13) + L('M21-29v58', 1.8) + egg5(28, -22) + egg5(28, -4) + green5(38, 19), [64, 38]);
 // What the notes say, in pencil, in a round and careful hand.
 const pencil5 = (lines, size = 12) => b(-62, -32, 124, 66, '#FFFDF2', 2, 2.4) + many(3, i => L(`M-54 ${-10 + i * 18}h108`, .8, '#C8D4DC')) + lines.map((t, i) => say(0, -14 + i * 18 + (lines.length < 3 ? 9 : 0), size, t, '#55504C')).join('');
-add('xn5bnote', pencil5(['ひとりで', 'たべないで ください。']), [64, 35]);
-add('xn5bnotemake', pencil5(['きょうは、', 'つくって ください。']), [64, 35]);
-add('xn5bnotelast', pencil5(['はなえさんへ', 'ひとりで', 'たべないで ください。'], 11), [64, 35]);
-add('xn5bslip', b(-10, -7, 20, 14, '#FFFDF2', 1, 1.6) + L('M-6-3h12M-6 2h9', 1.2, '#55504C'), [11, 8], [0, 5, 100, 0]);
+add('xn5obnote', pencil5(['ひとりで', 'たべないで ください。']), [64, 35]);
+add('xn5obnotemake', pencil5(['きょうは、', 'つくって ください。']), [64, 35]);
+add('xn5obnoteplum', pencil5(['うめぼしを、', '花に あげないで', 'ください。'], 11), [64, 35]);
+add('xn5bossplate', b(-30, -11, 60, 22, '#FFFDF5', 2, 2.2) + say(0, 5, 13, '社長 佐倉'), [31, 12]);
+add('xn5obnotelast', pencil5(['はなえさんへ', 'ひとりで', 'たべないで ください。'], 11), [64, 35]);
+add('xn5obslip', b(-10, -7, 20, 14, '#FFFDF2', 1, 1.6) + L('M-6-3h12M-6 2h9', 1.2, '#55504C'), [11, 8], [0, 5, 100, 0]);
 // A yellow rubber glove on a blue sleeve: somebody who cleans.
 add('xn5glove', p('M-70-12h44v24h-44z', '#6C9BD2', 2.4) + b(-30, -15, 12, 30, '#F2C230', 3, 2.2) + p('M-19-12q14-4 26-3q20 0 22 5q1 4-8 4q10 1 9 6q-2 4-12 3q4 4-2 6q-14 4-35 0z', '#FFD94A', 2.4), [72, 18]);
-add('xn5bucket', p('M-15-26h30l-4 26h-22z', '#7FA6CC', 2.4) + o(0, -26, 15, 3.6, '#DCEFF8', 2) + L('M-15-26q15-22 30 0', 2), [17, 40], [0, -38, 80, 0]);
+add('xn5bucket', p('M-15-26h30l-4 26h-22z', '#7FA6CC', 2.4) + o(0, -26, 15, 3.6, '#DCEFF8', 2) + L('M-15-26q15-22 30 0', 2) + b(-11, -19, 22, 10, '#FFFDF5', 1, 1.2) + say(0, -11.5, 6.4, 'はなえ'), [17, 40], [0, -38, 80, 0]);

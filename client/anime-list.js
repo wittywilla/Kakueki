@@ -33,4 +33,8 @@ export const ANIME = [
   { id: 'a-koko-2', level: 'N5', series: 'koko', showJa: 'ココ 、 これ は なに ？', show: 'What\'s This, Koko?', n: 2, title: 'あれ は 、 どれ ？', en: 'Which One Is "That"?', mins: 3, file: 'koko-02.txt', star: ['yone', 'mame'], bg: 'xn5living' },
   { id: 'a-koko-3', level: 'N5', series: 'koko', showJa: 'ココ 、 これ は なに ？', show: 'What\'s This, Koko?', n: 3, title: 'あなた は 、 だれ ？', en: 'Who Are You?', mins: 3, file: 'koko-03.txt', star: ['mame', 'hina'], bg: 'xn5living' },
   { id: 'a-koko-4', level: 'N5', series: 'koko', showJa: 'ココ 、 これ は なに ？', show: 'What\'s This, Koko?', n: 4, title: 'よね', en: 'Yone', mins: 3, file: 'koko-04.txt', star: ['yone', 'mame'], bg: 'xn5living' },
+  { id: 'a-bento-1', level: 'N5', series: 'bento', showJa: '机[つくえ] の 上[うえ] の お弁当[べんとう]', show: 'The Bento on My Desk', n: 1, title: '二[ふた]つ目[め] の お弁当[べんとう]', en: 'The Second Lunch', mins: 4, file: 'bento-01.txt', star: ['aoki', 'kuroda'], bg: 'xn5office' },
+  { id: 'a-bento-2', level: 'N5', series: 'bento', showJa: '机[つくえ] の 上[うえ] の お弁当[べんとう]', show: 'The Bento on My Desk', n: 2, title: '梅干[うめぼ]し', en: 'The Pickled Plum', mins: 4, file: 'bento-02.txt', star: ['goro', 'aoki'], bg: 'xn5office' },
+  { id: 'a-bento-3', level: 'N5', series: 'bento', showJa: '机[つくえ] の 上[うえ] の お弁当[べんとう]', show: 'The Bento on My Desk', n: 3, title: '何[なに] も ない お弁当[べんとう]', en: 'The Empty Lunchbox', mins: 4, file: 'bento-03.txt', star: ['aoki', 'goro'], bg: 'xn5office' },
+  { id: 'a-bento-4', level: 'N5', series: 'bento', showJa: '机[つくえ] の 上[うえ] の お弁当[べんとう]', show: 'The Bento on My Desk', n: 4, title: 'お名前[なまえ] は ？', en: 'What\'s Your Name?', mins: 4, file: 'bento-04.txt', star: ['hanae', 'aoki'], bg: 'xn5office' },
 ];
