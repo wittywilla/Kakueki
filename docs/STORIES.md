@@ -117,6 +117,7 @@ After the view: `time=` day, dawn, evening or night · `weather=` none, rain, sn
 - `* react haru surprised`. The reactions are the same as in the rest of the app.
 - `* titles` plays the opening titles here. Without it, they come first.
 - `* clock 23:55` shows a clock on the screen, until `* clock none`.
+- The clock, the sound words and the notes find their own place on the picture, clear of everybody's face, so you don't have to leave room. In a tight shot with no room, the clock waits out of sight, and a note is shown by itself for a moment. To keep a clock in view, show it in a wide shot.
 - A camera move with `in=0` is a cut: `* camera in to=haru zoom=2.2 in=0`
 - `* move lost 200 150 in=1 by=arc` moves a thing that was given `id=lost`, and `* hide lost` removes it.
 - `* mark hat` names a moment, so that a question can play it again.
