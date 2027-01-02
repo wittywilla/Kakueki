@@ -32,3 +32,6 @@ Taku starts work at the smallest zoo in Japan. At five o'clock a bell rings, and
 - The apartment house is called どうぶつ荘. Kumada is in 102, Taku in 103, Mimi in 201. The director lives above the office.
 - The lion is called レオ and sends postcards from the hot spring. The postcards say only "Hot."
 - Here these four are actors playing zoo animals, as in every series from the troupe.
+- From episodes 5 and 6: the map that visitors get has five rooms, くま, うさぎ, ライオン, かたつむり and ひと. The woman with the red umbrella comes on Wednesdays and eats her lunch outside Taku's window at twelve.
+- Taku's room looks out of a green house with a big window (`xn5cpersonhouse`). The new sign says 人。ここの みんなが 好きです。
+- Ponkotsu sells Taku an adult's ticket at last, and Leo a child's one. Leo (voice R) comes back as a visitor, and is only ever seen from behind.
