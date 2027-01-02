@@ -6,8 +6,8 @@ import { diorama } from './diorama.js';
 import { colourTrain, FRIENDS } from './train.js';
 import { KINDS } from './art.js';
 import { mike } from './mascot.js';
-import { react } from './react.js';
-import { portrait, held, PEOPLE } from './station-people.js';
+import { react, REACTIONS } from './react.js';
+import { portrait, held, poseOf, PEOPLE } from './station-people.js';
 import { PLACES, WIDTH, WHO, TRAIN, SPOTS, DOORS, dayPlan, dayKey, clock, segAt, spotOf, trainAt, nextTrains, rejoin } from './station-life.js';
 
 export const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -85,11 +85,13 @@ export function stationScene({ line = 'N5', onTap, onChange, onTrain, things = [
   const plan = (id, m) => { const o = over.get(id); if (o) { if (o.hold) return o.hold; const s = o.steps.length && m < o.steps.at(-1).to ? segAt(o.steps, m) : null; if (s) return s; over.delete(id); } return segAt(today().people[id], m); };
   const place = (f, x, y) => `translate(${(x * k).toFixed(1)}px,${(y * k).toFixed(1)}px)`;
   const dress = (f, s) => {
-    const left = s.do === 'walk' && s.x2 < s.x, mood = f.id === 'mike' ? MOOD[s.do] || 'happy' : f.id === 'maimai' ? String(left) : 'as is';
-    if (f.mood !== mood) { f.mood = mood; if (f.id === 'mike') { const m = mike(mood, 100); m.removeAttribute('role'); m.removeAttribute('aria-label'); m.style.width = ''; f.body.replaceChildren(m); } else { f.body.innerHTML = portrait(f.id, left); clean(f.body); } f.hand = null; }
+    const left = s.do === 'walk' && s.x2 < s.x, mood = f.id === 'mike' ? MOOD[s.do] || 'happy' : f.id === 'maimai' ? String(left) : poseOf(s, f.id);
+    if (f.mood !== mood) { f.mood = mood; if (f.id === 'mike') { const m = mike(mood, 100); m.removeAttribute('role'); m.removeAttribute('aria-label'); m.style.width = ''; f.body.replaceChildren(m); } else { f.body.innerHTML = portrait(f.id, left, mood || undefined); clean(f.body); } f.hand = null; }
     const hand = held(s, f.id) + (FX[s.do] || ''); if (f.hand !== hand) { f.hand = hand; f.body.querySelector('.st-hold')?.remove(); if (hand) { const e = h('span.st-hold'); e.innerHTML = (held(s, f.id) ? `<span class="st-item" data-do="${s.do}">${held(s, f.id)}</span>` : '') + (FX[s.do] || ''); f.body.append(e); } }
     f.el.dataset.at = s.at || ''; f.el.className = 'st-who' + (s.do === 'walk' ? ' walking' : '') + (SEATED.has(s.at) && s.do !== 'walk' && s.y < 340 ? ' seated' : '') + (ASLEEP.has(s.do) ? ' dozing' : '') + (held(s, f.id) ? ' holding' : '') + (held1 === f.id ? ' talking' : '');
   };
+  // Nobody waves or claps with their hands full: they smile instead.
+  const respond = (id, name) => react(folk.get(id).body, REACTIONS[name]?.paws && held(plan(id, minute()), id) ? 'happy' : name);
   function put(f, m) {
     const s = plan(f.id, m); if (f.seg === s && f.k === k) return false; const first = !f.seg; f.seg = s; f.k = k; f.move?.cancel(); f.move = null;
     if (s.off) { f.el.classList.add('gone'); f.el.hidden = slow || first; if (!f.el.hidden) setTimeout(() => f.seg === s && (f.el.hidden = true), 350); return true; }
@@ -136,14 +138,14 @@ export function stationScene({ line = 'N5', onTap, onChange, onTrain, things = [
   const afterHold = e => { if (!e.detail && awake) again(); }; addEventListener('kk-hold', afterHold);
   const start = () => { size(); wake(); tick(); };
   return {
-    el: view, start, look, minute, day: today, react: (id, name) => react(folk.get(id).body, name),
+    el: view, start, look, minute, day: today, react: respond,
     now: id => plan(id, minute()), here: () => { const m = minute(); return WHO.filter(id => !plan(id, m).off); },
     see: id => { const m = minute(), s = plan(id, m); if (!s.off) look(spotOf(s, m).x); },
     visible: id => { const m = minute(), s = plan(id, m); if (s.off) return false; const x = stage.offsetLeft + spotOf(s, m).x * k - view.scrollLeft; return x > 30 && x < view.clientWidth - 30; },
     // Someone who's being talked to stays where they are. Afterwards they pick up their day again, a little late.
     hold(id) { const m = minute(), s = plan(id, m); if (s.off) return null; const at = spotOf(s, m), sit = s.do !== 'walk'; held1 = id; over.set(id, { hold: { ...s, do: sit ? (ASLEEP.has(s.do) || s.do === 'chat' ? 'stand' : s.do) : 'stand', x: at.x, y: at.y, from: m, to: Infinity, at: s.at, food: s.food } }); tick(); return s; },
     release() { const id = held1; if (!id) return; held1 = null; const o = over.get(id), m = minute(); if (!o?.hold) return; const steps = rejoin(today(), id, o.hold, m + .03); steps.unshift({ ...o.hold, from: m, to: steps[0]?.from ?? m + .03 }); over.set(id, { steps }); tick(); },
-    wave(id, on) { folk.get(id).el.classList.toggle('st-hi', on); if (on) react(folk.get(id).body, 'wave'); },
+    wave(id, on) { folk.get(id).el.classList.toggle('st-hi', on); if (on) respond(id, 'wave'); },
     stop() { live = false; awake = false; clearTimeout(timer); removeEventListener('kk-hold', afterHold); eye.disconnect(); fit.disconnect(); document.removeEventListener('visibilitychange', wake); less.removeEventListener('change', lessNow); },
   };
 }

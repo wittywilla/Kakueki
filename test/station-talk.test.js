@@ -65,3 +65,11 @@ test('mistakes in a station file are explained', () => {
   const bad = (s, re) => assert.throws(() => parseStation(s, 'f.txt'), re), ok = '@ a | mike | N5\n> はい 。|Yes.\n- ね 。|Hm.\n= はい 。|Yes.\n- うん 。|Yes.';
   assert.equal(parseStation(ok).length, 1); bad(ok.replace('mike', 'rex'), /line 1: nobody is called "rex"/); bad(ok.replace('N5', 'N6'), /no level "N6"/); bad(ok.replace('| N5', '| N5 | moon:full'), /"moon:full" isn't something/); bad(ok + '\n' + ok, /used twice/); bad('> はい 。|Yes.', /before the first/); bad(ok.replace('> はい', '> 猫'), /every kanji needs its reading/); bad('@ a | mike | N5\n> はい 。|Yes.', /one or two choices/); bad(ok.replace('|Yes.', ''), /Japanese \| English/); bad('@ a | mike | N5\n> はい 。|Yes.\n- ね 。|Hm.', /two or three answers/); bad(ok + '\nhello', /isn't in the format/);
 });
+
+test('everyone has two arms at most, and paws where they hold things', async () => {
+  const { portrait, poseOf, held } = await import('../client/station-people.js'), { ARMS } = await import('../client/arms.js'), own = ['penda', 'ponkotsu', 'maimai'];
+  for (const id of WHO.filter(x => x !== 'mike')) for (const s of [{ do: 'stand' }, { do: 'sit' }, { do: 'read' }, { do: 'knit' }, { do: 'sweep' }, { do: 'phone' }, { do: 'stretch' }, { do: 'point' }, { do: 'eat', food: 'onigiri' }]) {
+    const pose = poseOf(s, id), n = portrait(id, false, pose || undefined).split('class="a-arm ').length - 1; if (own.includes(id)) { assert.equal(pose, '', id); assert.ok(n <= 2); continue; }
+    assert.equal(n, 2, `${id} ${s.do}`); for (const p of pose.split(' ')) assert.ok(ARMS[p] || /^-?[\d.]+,-?[\d.]+$/.test(p), p); if (held(s, id)) assert.match(pose, /\d,\d/, `${id} ${s.do} reaches what's held`);
+  }
+});

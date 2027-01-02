@@ -1,6 +1,7 @@
 // Who lives around My Station: what they're called, how they look, which voice they have, and what to say about what they're doing.
 // What they do all day is in station-life.js. What they say is in content/station-*.txt. All original characters, drawn for Kakueki.
 import { animal, staffArt, icon } from './art.js';
+import { bothArms } from './arms.js';
 
 // voice is a letter from CAST in cast.js. about is one line for the list, never a spoiler.
 export const PEOPLE = {
@@ -22,6 +23,8 @@ export const PEOPLE = {
 const r = (x, y, w, h, f, rx = 0, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${rx}" ${more}/>`, c = (x, y, q, f, more = '') => `<circle cx="${x}" cy="${y}" r="${q}" fill="${f}" ${more}/>`, p = (d, f = 'none', more = '') => `<path d="${d}" fill="${f}" ${more}/>`;
 const ln = (d, s, w = 2) => p(d, 'none', `stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"`);
 const HAT = /<path d="M-20-20q20-20 40 0l-2 5q-18-7-36 0z"[^>]*\/><rect x="-20" y="-19"[^>]*\/><circle cx="0" cy="-23"[^>]*\/>/;
+// Arms come from arms.js, in the colour of the fur, so that everybody in the app has the same ones. They're put in here: behind the body, or in front of it and the clothes.
+const BODY = /<path (?=d="M-24 58q-2-44 24-44t24 44z")/, limbs = (s, kind, poses, fur) => { const [behind, before] = bothArms(kind, poses, fur); return s.replace(BODY, behind + '$&').replace(/(<\/g>){3}$/, before + '$&'); };
 // An animal from art.js with other colours, clothes on its front and something on its head.
 const dressed = (kind, { dye = {}, front = '', worn = '', bare = false, feet = '#8A6A4C' }) => { let s = animal(kind, 0, 0, 1, '', feet, worn); if (bare) s = s.replace(HAT, ''); for (const [a, b] of Object.entries(dye)) s = s.replaceAll(a, b); return s.replace('<g class="a-head">', front + '<g class="a-head">'); };
 const apron = (q, edge) => p('M-15 58q0-30 15-30t15 30z', q) + p('M-9 30q9 5 18 0v6q-9 5-18 0z', edge) + r(-7, 43, 14, 9, edge, 2);
@@ -41,8 +44,13 @@ const LOOK = {
   haru: () => dressed('shiba', { dye: { '#E0A050': '#6E5A52', '#2F9A63': '#E9B93F' }, feet: '#4E3F3A', front: ln('M-4 31v9M4 31v8', '#FFF8E6', 2), worn: ln('M-26-6q-2-26 26-26t26 26', '#2F7FC1', 4.5) + r(-32, -12, 9, 17, '#2F7FC1', 4) + r(23, -12, 9, 17, '#2F7FC1', 4) }),
   sora: () => dressed('shiba', { dye: { '#2F9A63': '#5FA8D3' }, feet: '#B87B34', front: ln('M-12 32v22M12 32v22', '#C4402F', 4.5), worn: p('M-23-15q2-19 23-19t23 19z', '#FFD23F') + p('M-28-14q28-9 56 0l-3 5q-25-7-50 0z', '#F0B818') }),
 };
+// How someone holds their arms while they do something: the left of the picture, then the right. A pair of numbers is where the paw goes, which is where held() puts it. Penda, Ponkotsu and Maimai have arms of their own, or none.
+const ARMED = { mimi: 'rabbit', kumada: 'bear', akari: 'redpanda', sato: 'shiba', nao: 'tanuki', haruko: 'rabbit', haru: 'shiba', sora: 'shiba' };
+const POSE = { sit: 'together', nap: 'together', sleep: 'together', stretch: 'up', greet: 'down wave', point: 'down 43,12', board: 'down chin' };
+export const poseOf = (s, id) => { if (!ARMED[id]) return ''; if (!held(s, id)) return POSE[s.do] || 'down'; const small = id === 'sora'; return BOTH.includes(s.do) && !s.food ? (small ? '-16,36 16,36' : '-17,34 17,34') : s.do === 'sweep' ? '22.5,38 26,19' : small ? 'down 18,39' : 'down 20,35'; };
 // Everyone but Mike, who comes from mascot.js. Feet are at 0,62. Sora is small.
-export const portrait = (id, left = false) => `<svg viewBox="-50 -72 100 136" aria-hidden="true" focusable="false">${id === 'sora' ? `<g transform="translate(0 15) scale(.76)">${LOOK[id]()}</g>` : LOOK[id](left)}</svg>`;
+const look = (id, left, pose) => (ARMED[id] ? limbs(LOOK[id](), ARMED[id], pose, PAW[id]) : LOOK[id](left));
+export const portrait = (id, left = false, pose = 'down') => `<svg viewBox="-50 -72 100 136" aria-hidden="true" focusable="false">${id === 'sora' ? `<g transform="translate(0 15) scale(.76)">${look(id, left, pose)}</g>` : look(id, left, pose)}</svg>`;
 
 // ---- what they're holding ----
 const K = '#3A2B2B', draw = s => `<svg viewBox="0 0 48 48" aria-hidden="true">${s}</svg>`;
@@ -58,11 +66,11 @@ const HOLD = {
   tickets: draw(r(8, 16, 32, 18, '#F9CDB8', 3, 'stroke="#A85A3A" stroke-width="2"') + ln('M15 25h12', '#A85A3A', 2)),
 };
 // Paws go round whatever's held, in the colour of whoever's holding it: one underneath, or both sides of a book or some knitting. Penda has a wing, Ponkotsu an arm, and Maimai neither.
-const PAW = { mimi: '#F3EDEA', kumada: '#9C6B46', akari: '#B8532F', sato: '#E0A050', nao: '#A98B68', haruko: '#DAD2D8', haru: '#6E5A52', sora: '#E0A050', penda: '#57447D' }, BOTH = ['read', 'knit'];
-const paw = (x, y, f) => `<ellipse cx="${x}" cy="${y}" rx="9" ry="7.5" fill="${f}" stroke="#3A2B2B" stroke-opacity=".28" stroke-width="1.6"/>`;
+const PAW = { mimi: '#F3EDEA', kumada: '#9B6B48', akari: '#B9562F', sato: '#E0A050', nao: '#A98A6B', haruko: '#DAD2D8', haru: '#6E5A52', sora: '#E0A050', penda: '#57447D' }, BOTH = ['read', 'knit'];
+const paw = (x, y, f) => `<ellipse cx="${x}" cy="${y}" rx="8.5" ry="7.5" fill="${f}"/><ellipse cx="${x}" cy="${y}" rx="8.5" ry="7.5" fill="#2A1A1A" fill-opacity=".13" stroke="#3A2B2B" stroke-opacity=".2" stroke-width="1.4"/>`; // the same shade as the arm
 export function held(s, id) {
   const food = s.food && ['eat', 'drink', 'chat'].includes(s.do), art = food ? (s.food === 'sakana' ? FISH : id === 'penda' && s.food === 'coffee' ? '' : icon(s.food)) : HOLD[s.do] || ''; if (!art) return '';
-  const f = PAW[id]; return art + (f ? `<svg class="st-paws" viewBox="0 0 48 48" aria-hidden="true">${!food && BOTH.includes(s.do) ? paw(3, 32, f) + paw(45, 32, f) : paw(s.do === 'sweep' ? 26 : 8, s.do === 'sweep' ? 14 : 36, f)}</svg>` : '');
+  const f = PAW[id]; return art + (f ? `<svg class="st-paws" viewBox="0 0 48 48" aria-hidden="true">${!food && BOTH.includes(s.do) ? paw(3, 32, f) + paw(45, 32, f) : s.do === 'sweep' && !food ? paw(26, 14, f) + (ARMED[id] ? paw(23, 41, f) : '') : paw(8, 36, f)}</svg>` : '');
 }
 
 // ---- what they're doing, in words ----
