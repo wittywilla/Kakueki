@@ -2,11 +2,12 @@
 // Drawn like the rest (manga-props.js), but already in colour. All original.
 import { K, W, G, M, p, o, b } from './manga-props.js';
 import { N2_TURNED, N2_PROPS, N2_GRIPS, N2_DIMS, N2_PLACES } from './anime-sets-new-n2.js';
+import { N5C_PROPS, N5C_GRIPS, N5C_DIMS, N5C_PLACES } from './anime-sets-new-n5c.js';
 const L = (d, w = 2, s = K) => p(d, 'none', w, s), many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
 const say = (x, y, size, s, fill = K, more = '') => `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" text-anchor="middle" fill="${fill}" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif" ${more}>${s}</text>`;
 const flat = (x, y, w, h, f, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${more}/>`;
 const INK = '#2A2433', RED = '#D2485A', WOOD = '#DDAA70', DARKWOOD = '#B98050', CREAM = '#FFF6E2', BLUE = '#2C4E86', PINK = '#F5A3B8';
-// SET_HOLDS says how a thing is held, when its shape doesn't make that plain: 'level' has to stay upright (food, drinks), 'hang' hangs from a handle, 'flat' is like a book, 'long' is held across the body.
+// SET_HOLDS says how a thing is held, when its shape doesn't make that plain: 'level' has to stay upright (food, drinks), 'hang' hangs from a handle, 'flat' is like a book, 'long' is a pole, 'umbrella' is an open umbrella.
 // SET_TURNED is for a flag with writing on it: the same flag flying the other way, since writing can't be mirrored.
 export const SET_PROPS = {}, SET_GRIPS = {}, SET_DIMS = {}, SET_PLACES = {}, SET_HOLDS = {}, SET_TURNED = {};
 const add = (name, art, [w, h], grip) => { SET_PROPS[name] = art; SET_DIMS[name] = [w, h]; if (grip) SET_GRIPS[name] = grip; };
@@ -123,6 +124,8 @@ SET_PLACES.cab = () => all('#AEB9C4') + b(46, -20, 248, 124, '#1B2547', 8, 3.4) 
 // A tall window for the library is part of manga-props.js. This is a wide lake behind a dam, in the evening.
 SET_PLACES.lake = wide => all('#F9D5B4') + o(250, 52, 15, 15, '#FFF3C4', 0) + p('M-60 96q50-60 100-26t84-34t90 30t86-20t100 34v60H-60z', '#8A94B8', 2) + p('M-60 110q70-34 130-14t120-10t210 10v40H-60z', '#6E8A86', 2) + flat(-60, 116, 460, 150, '#7FA9C4') + L('M-60 116H400', 2.2) + many(16, i => L(`M${(i * 83) % 340} ${124 + (i * 17) % (wide ? 32 : 70)}h${14 + i % 3 * 8}`, 1.600, '#CDE3EA')) + (wide ? p('M-60 168q60-10 120-4t130-3t210 6v100H-60z', '#C9B48E', 2.4) : '');
 Object.assign(SET_PROPS, N2_PROPS); Object.assign(SET_GRIPS, N2_GRIPS); Object.assign(SET_DIMS, N2_DIMS); Object.assign(SET_PLACES, N2_PLACES);
+Object.assign(SET_PROPS, N5C_PROPS); Object.assign(SET_GRIPS, N5C_GRIPS); Object.assign(SET_DIMS, N5C_DIMS); Object.assign(SET_PLACES, N5C_PLACES);
 // How the new N2 things are held: the flag and the broom like a pole, and the bag by its handle.
 Object.assign(SET_HOLDS, { xn2flag: 'long', xn2broom: 'long', xn2bagenv: 'hang' });
 Object.assign(SET_TURNED, N2_TURNED);
+Object.assign(SET_HOLDS, { n2newopen: 'umbrella', n2oldopen: 'umbrella', xn5cyellowup: 'umbrella', xn5cnavyup: 'umbrella', xn5cblackup: 'umbrella', xn5cfishbox: 'level', xn5cfishboxshut: 'level', xn5ctin: 'level', xn5ctinopen: 'level', xn5ctinempty: 'level', xn5cteacup: 'level' });

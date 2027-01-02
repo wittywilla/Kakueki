@@ -174,10 +174,11 @@ const ring = (x, y, r) => Array.from({ length: 16 }, (_, i) => [x + r * Math.cos
 // How a thing is carried by somebody who's walking or running. The arm that carries it stays nearly still and the other one swings.
 // flat: held against the side or the chest. hang: straight down from the hand. over: an umbrella. rest: in front of the body, upright, as for a cup or a phone.
 const FLAT = new Set('box cake photo paper blank book map scroll sketchbook stampbook openbook basket papers shogi calculator cakebox classphoto oldphoto scales clock sign showcase trophy gift'.split(' ')), HANG = new Set('bag suitcase trash lantern kettle pan shoes club mop guitar dumbbell robot'.split(' '));
-const carried = n => (SET_HOLDS[n] === 'level' ? 'rest' : SET_HOLDS[n] === 'hang' || SET_HOLDS[n] === 'flat' ? SET_HOLDS[n] : FLAT.has(n) ? 'flat' : HANG.has(n) ? 'hang' : n === 'umbrella' ? 'over' : 'rest');
+const brolly = n => n === 'umbrella' || SET_HOLDS[n] === 'umbrella';
+const carried = n => (SET_HOLDS[n] === 'level' ? 'rest' : SET_HOLDS[n] === 'hang' || SET_HOLDS[n] === 'flat' ? SET_HOLDS[n] : FLAT.has(n) ? 'flat' : HANG.has(n) ? 'hang' : brolly(n) ? 'over' : 'rest');
 // Things that have to stay upright, so they can't hang from a lowered hand like a book can.
 const LEVEL = new Set('box cake cakebox basket scales trophy gift tea teabowl soup bowl coffee cup papercup papercuphot glass ramen rice bento pudding cup plant daruma bonsai laptop openbook showcase sushi tin jug mikan wilt onigiri watermelon tofu'.split(' '));
-const level = n => SET_HOLDS[n] === 'level' || LEVEL.has(n), long = n => SET_HOLDS[n] === 'long' || LONG.test(n);
+const level = n => SET_HOLDS[n] === 'level' || LEVEL.has(n), long = n => SET_HOLDS[n] === 'long' || brolly(n) || LONG.test(n);
 // Long thin things are held across the body or over the head on purpose. At the ears, mouth and eyes a thing belongs at the face.
 // Solid all the way to its sides, so the near side is as good a place for the hand as any, and the arm doesn't have to cross it.
 const SQUARE = new Set('box cakebox cake gift jug wilt basket scales showcase laptop tofu papercup papercuphot glass cup coffee trophy tin'.split(' '));
@@ -191,7 +192,7 @@ function reachOf(v, mirror) { const [flip, back] = wayRound(v, mirror), [w, h, c
 function clear(v, arms, limb, { side, P, q, mirror, world }) {
   const i = v.i; if (i === 2) return; const s = v.out = side || i ? 1 : -1, a = arms[i], named = q.a ? a.n : 'down'; if (v.at || P.flat || q.a && ATFACE.test(named)) return;
   // The shaft of an umbrella or a mop goes up beside the head, not through the arm.
-  const how = carried(v.n), low = a.y > -66; if (long(v.n)) { if (low && (POLE.test(v.n) || SET_HOLDS[v.n] === 'long') && !CHEST.test(named)) arms[i] = limb(i, side ? [v.n === 'umbrella' ? 20 : 30, -78] : [(v.n === 'umbrella' ? 31 : 37) * s, /umbrella/.test(v.n) ? -80 : -66]); return; } let b = reachOf(v, mirror), hx = a.x, hy = a.y, dx = 0, dy = 0;
+  const how = carried(v.n), low = a.y > -66; if (long(v.n)) { if (low && (POLE.test(v.n) || brolly(v.n) || SET_HOLDS[v.n] === 'long') && !CHEST.test(named)) arms[i] = limb(i, side ? [brolly(v.n) ? 20 : 30, -78] : [(brolly(v.n) ? 31 : 37) * s, /umbrella/.test(v.n) || brolly(v.n) ? -80 : -66]); return; } let b = reachOf(v, mirror), hx = a.x, hy = a.y, dx = 0, dy = 0;
   const inner = () => (s > 0 ? hx + dx + b[0] : -(hx + dx + b[2])), top = () => hy + dy + b[1], bottom = () => hy + dy + b[3];
   // How far out the nearer edge has to be: past the face, past the shoulder, or anywhere.
   const push = () => { const d = Math.max(0, need() - inner()), outer = s > 0 ? hx + dx + b[2] : -(hx + dx + b[0]); return s * (q.room ? Math.min(d, Math.max(0, q.room[s > 0 ? 1 : 0] - outer)) : d); };
@@ -346,7 +347,7 @@ function person(name, mood, q, mirror) {
   const fit = { ...base, ...(worn.sleeve && { bare: 0, main: worn.sleeve }), ...(worn.leg && { short: 0, skin: 0, ...(mk && { fall: 0 }) }), ...worn }, broad = base.w || 1; if (fit.leg === 'skin') { fit.leg = skin; fit.skin = 1; }
   // Somebody in a headscarf keeps arms and legs covered, whatever they put on.
   if (mk?.hair[0] === 'scarf') { fit.bare = 0; if (fit.short) { fit.leg = fit.short; fit.short = fit.skin = 0; } else if (fit.skin) { fit.leg = KIT.tights(); fit.skin = 0; } }
-  const held = holds.map(v => [v.i, inHand(v, arms, R.two, mirror), v.n === 'umbrella' && v.i !== 2]);
+  const held = holds.map(v => [v.i, inHand(v, arms, R.two, mirror), brolly(v.n) && v.i !== 2]);
   const wearing = { name, wear: (adult || q.wear === 'swim') && WEAR[q.wear] ? q.wear : '' }, dye = (k, s) => tint({ k, ...wearing }, s), fur = s => base.fur ? s.replaceAll(W, base.fur) : s, paw = s => base.paw ? s.replaceAll(W, base.paw) : fur(s), capped = q.hat === 'swim';
   const arm = i => { const { sx, sy, ex, ey, x, y, dir, fore, s, n } = arms[i], wx = r1(x - fore[0] * 3), wy = r1(y - fore[1] * 3), bent = Math.hypot(x - ex, y - ey) > 4; const line = `M${sx} ${sy}L${ex} ${ey}` + (bent ? `L${wx} ${wy}` : ''), cuff = `M${sx} ${sy}L${r1(sx + (ex - sx) * .6)} ${r1(sy + (ey - sy) * .6)}`; return [(fit.bare ? dye('skin', tube(line, 8, skin)) + dye('sleeve', tube(cuff, (fit.sleevew || 9) + 1.5, fit.sleeve || W)) : dye('sleeve', tube(line, fit.sleevew || 9, fit.sleeve || W))) + (i === spill ? splash((ex + wx) / 2, (ey + wy) / 2, Math.atan2(wy - ey, wx - ex) * 57.3) : ''), held.filter(v => v[0] === i && !v[2]).map(v => v[1]).join(''), dye(q.gloves === 1 || q.gloves === (i ? 'r' : 'l') ? 'glove' : 'skin', paw(hand(x, y, dir, s, n === 'point' && q.a, n === 'pray' && q.a, holds.some(v => v.i === i && v.n === 'glass'))))]; };
   // A spill on a sleeve (`stain=1`) goes on the arm that is raised higher.

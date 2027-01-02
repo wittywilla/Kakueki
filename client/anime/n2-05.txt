@@ -1,0 +1,393 @@
+# a-n2-5 | N2 | ポンコツ 、 更新[こうしん] される=する | Ponkotsu Is Updated
+@ kind anime
+@ series section-chief-penda-works-late 5
+@ subtitles off
+@ about The latest system has arrived, under a sheet. It's fast, it's polite, and it has the same bandage on its head as Ponkotsu. Ponkotsu is nowhere to be found, and somebody's on the way to switch it off.
+@ stamp octagon dashed #3B7A57 #B3352B | 更新済み | TEN MINUTES, PLEASE | robot 50 46 130; clock 78 34 40 ink=2
+@ cast ペン田 penda C Penda
+@ cast 青木 ken B Aoki
+@ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
+@ cast 作業員 clerk T Technician
+@ word ポンコツ | Ponkotsu (an old, worn-out machine)
+@ word 初[はじ]めまして | How do you do?
+@ word 4号[よんごう] | No. 4
+@ word 3号[さんごう] | No. 3
+@ word ばんそうこう | a bandage
+@ word 落[お]とし主[ぬし] | the person who lost something
+@ word タコ | an octopus
+@ word 合[あ]わせて | matching, fitting to
+@ word おきます | do something ready for later (after て)
+@ word いれられる | can make (tea)
+@ word でしょうか | a politer ですか
+@ word 遠慮[えんりょ]なく | without holding back
+@ word 手順[てじゅん] | a procedure
+@ word ー | a sound drawn out, as when shouting
+@ word 品名[ひんめい] | the name of an item
+@ word つく | to tell (a lie)
+@ word 眉毛[まゆげ] | eyebrows
+@ word 伸[の]びて | growing longer
+@ word 1号[いちごう] | No. 1
+@ word 2号[にごう] | No. 2
+@ word シール | a sticker
+@ word 申請書[しんせいしょ] | an application form
+@ word 七百三十枚[ななひゃくさんじゅうまい] | 730 sheets
+@ word 確率[かくりつ] | the chance of something
+@ word スイッチ | a switch
+@ word 判[はん] | a name stamp, used to sign things
+@ word 発展的[はってんてき] | progressive, for growth
+@ word 解消[かいしょう] | dissolving, clearing up
+@ word いれました | made (tea)
+@ word 七分[ななふん] | seven minutes
+@ word こいつ | this one (rough, fond)
+@ word たちました | (time) passed
+@ word 一日分[いちにちぶん] | one day's worth
+@ word 十一年前[じゅういちねんまえ] | eleven years ago
+@ word お前[まえ] | you, familiar
+@ word 知[し]り合[あ]い | somebody you know
+@ word なくした | lost
+@ word 工具[こうぐ] | tools
+@ word 二年分[にねんぶん] | two years' worth
+[lostoffice wide] Something tall stands in the middle of the office, under a white sheet. Penda and Aoki keep a careful distance.
+* clock 8:50
+* noise office
++ n2covered 170 146 108
+ken 50 puzzled
+penda 292 puzzled
+* wait .8
+青木> 係長[かかりちょう] 。 昨日[きのう] まで 、 こんな 物[もの] 、 ありました=ある か 。 | Chief, was this here yesterday?
+ペン田> ない=ある 。 … 「 最新[さいしん] の システム 。 触[さわ]らないで=触る ください=下さる 」 と 書[か]いて=書く ある 。 | No. ..."The latest system. Please do not touch," it says.
+* wait .8
+* camera in to=penda zoom=1.5 in=.8
+penda plain
+* wait .8
+* sound robot-beep
+! ピッ
+* wait .6
+penda shock
+ペン田> … 今[いま] 、 「 ピッ 」 と 言[い]った=言う な 。 | ...It said "beep" just now.
+* wait .6
+ポンコツ3号> … 言[い]って=言う いません=いる 。 | ...No, it didn't. | off
+* sound rimshot
+* wait .8
+* titles
+% 最新[さいしん] の システム | The Latest System
+[lostoffice wide] The sheet lies on the floor. Where it stood is Ponkotsu, with a card hanging from its front: "No. 4", written by hand.
+* noise office
++ n2sheet 176 190 70 back
+ponkotsu 176 proud
+ken 50 puzzled
+penda 292 puzzled
++ n2card4 176 172 62
+* sound cloth
+* wait .8
+ポンコツ3号> 初[はじ]めまして 。 最新[さいしん] の システム 、 ポンコツ 4号[よんごう] です 。 | How do you do? I'm the latest system. Ponkotsu No. 4.
+* wait .8
+青木> … 3号[さんごう] は 、 どこ に 行[い]った=行く の ？ | ...Where's No. 3?
+* wait .5
+ポンコツ3号> 遠[とお]い 所[ところ] へ 、 引[ひ]っ越[こ]しました=引っ越す 。 | It moved. To somewhere far away.
+* wait .8
+[lostoffice mid] Aoki looks closely at the robot's head. The bandage is exactly where it always was.
+ken 92 puzzled
+ponkotsu 240 plain
+青木> その ばんそうこう 、 3号[さんごう] と 同[おな]じ です ね 。 | That bandage is the same as No. 3's.
+* wait .8
+ponkotsu sweat
+ポンコツ3号> … 最新[さいしん] の 、 ばんそうこう です 。 | ...It's the latest bandage.
+* sound rimshot
+* wait .6
+ken plain
++ n2shoe 168 184 74
+青木> じゃあ 、 一[ひと]つ 、 質問[しつもん] 。 この 靴[くつ] の 落[お]とし主[ぬし] は ？ | Then here's a question. Who lost this shoe?
+* wait .6
+ponkotsu happy
+ポンコツ3号> タコ です 。 | An octopus.
+* wait 1.2
+ponkotsu shock
+ポンコツ3号> … 人間[にんげん] です 。 | ...A human.
+* react ken laugh
+[lostoffice mid] Penda has listened to all of it with a perfectly serious face.
+penda 240 plain
+ken 92 laugh
+* wait .8
+ペン田> … なるほど 。 最新[さいしん] は 、 違[ちが]う な 。 | ...I see. The latest one really is different.
+ken puzzled
+青木> え 、 係長[かかりちょう] … ？ | What? Chief...?
+* camera in to=penda zoom=1.6 in=.8
+ペン田> 合[あ]わせて=合わせる やれ=やる 。 何[なに] か 、 わけ が ある ん だろう 。 | Play along. There must be some reason for it. | whisper
+* wait .6
+ken offL by=walk
+* wait .8
+ponkotsu 92 proud from=left by=slide
+ペン田> … 3号[さんごう] に は 、 長[なが]い 間[あいだ] 、 世話[せわ] に なった=なる 。 | ...No. 3 looked after us for a long time.
+* wait .8
+ponkotsu shock
+* wait .6
+ponkotsu sad
+ポンコツ3号> … 伝[つた]えて=伝える おきます=おく 。 | ...I'll let it know.
+* wait 1
+[lostoffice mid] Penda holds a bowl of tea. Ponkotsu waits for a verdict.
+penda 240 plain hold=teabowl,both
+ponkotsu 92 proud
+ペン田> 最新[さいしん] なら 、 お茶[ちゃ] も いれられる=いれる ん だ な 。 | So the latest one can make tea, too.
+* wait .8
+penda tired
+ペン田> … 冷[さ]めて=冷める いる ぞ 。 | ...This is cold.
+* wait .6
+ponkotsu sweat
+ポンコツ3号> … 最新[さいしん] の 、 冷[つめ]たさ=冷たい です 。 | ...It's the latest kind of cold.
+* sound rimshot
+* wait 1
+[lostoffice mid cut=fade] A technician in a cap stands in the doorway with a toolbox.
+* clock 9:30
++ doorway 92 250 150 back
+clerk 92 happy
++ n2toolbox 92 184 70
+ken 250 plain
+* sound knock
+作業員> おはよう ございます 。 更新[こうしん] の 作業[さぎょう] に 参[まい]りました=参る 。 | Good morning. I'm here to do the update.
+青木> 更新[こうしん] … ？ もう 、 終[お]わった=終わる ん じゃ ない=ある ん です か 。 | The update...? Isn't that already done?
+* wait .6
+作業員> いいえ 、 これから です 。 まず 、 3号[さんごう] の 電源[でんげん] を 切[き]らせて=切る いただきます=いただく 。 | No, we're just about to start. First I'll need to switch No. 3 off.
+* sound record-scratch
+ken shock
+* wait 1
+[lostoffice close] Ponkotsu's eyes have stopped moving.
+* noise none
+ponkotsu C shock
+* sound heartbeat
+* wait 1.6
+[lostoffice mid] The technician takes a step into the room. Aoki is standing in the way without having decided to.
++ doorway 92 250 150 back
+clerk 92 plain
+ken 250 sweat
+* noise office
+* mark power
+?> 作業員 | 十分[じゅっぷん] ほど 、 切[き]る だけ です 。 何[なに] か 、 問題[もんだい] でも ？ | It'll only be off for ten minutes or so. Is there a problem? | 青木
+- right | 電源[でんげん] を 切[き]らず=切る に 済[す]ませる=済む 方法[ほうほう] は 、 ない=ある でしょうか 。 | Isn't there any way to do it without switching it off?
+- near | 電源[でんげん] を 切[き]らず=切る に は いられない=いる ん でしょうか 。 | Can't you help switching things off? | … そんな 趣味[しゅみ] は 、 ありません=ある けど 。 | ...It's not a hobby of mine.
+- wrong | どうぞ 。 遠慮[えんりょ]なく 、 切[き]って=切る ください=下さる 。 | Go ahead. Switch it off, by all means. | では 、 遠慮[えんりょ]なく 。 3号[さんごう] は 、 どちら です か 。 | By all means, then. Which one is No. 3?
+[lostoffice wide] The technician checks a sheet of paper. Behind them, something orange is rolling out of the picture as quietly as it can.
+clerk 70 plain hold=paper,both
+ken 170 sweat
+ponkotsu 270 sweat
+作業員> 手順[てじゅん] で は 、 一度[いちど] 切[き]る こと に なって=なる いる ん です よ 。 | According to the procedure, it has to be switched off once.
+* wait .4
+ponkotsu offR by=slide in=1.4
+* sound slide-up
+* wait 1.2
+ken shock face=1
+青木> … あれ ？ ポンコツ ？ | ...Huh? Ponkotsu?
+* wait .6
+ken sweat face=-1
+青木> すみません 。 十分[じゅっぷん] だけ 、 待[ま]って=待つ いただけます=いただく か 。 | I'm sorry. Could you give us just ten minutes?
+作業員> … 十分[じゅっぷん] だけ 、 です ね 。 | ...Just ten minutes, right?
+% 忘[わす]れ物[もの] | Lost Property
+[lostoffice wide cut=wipe] Aoki searches the office. There are shelves, umbrellas and boxes everywhere, and nobody in between.
+* clock 9:50
+* noise office
+ken 60 puzzled from=left by=run
+* sound footsteps
+青木> ポンコツ ー ！ | Ponkotsu!
+* wait .5
+penda 276 plain from=right by=walk
+ペン田> … 青木[あおき] くん 。 あの 棚[たな] の 、 いちばん 下[した] を 見[み]ろ=見る 。 | ...Aoki. Take a look at the bottom shelf over there.
+* wait .8
+[tabletop close] A label tied on with string, close up. Every line has been filled in, in very straight letters.
+* noise none
++ n2tagself 170 100 156
+* sound paper
+* wait 1.2
+* mark tag
+青木> 「 品名[ひんめい] 、 機械[きかい] 。 落[お]とし主[ぬし] 、 不明[ふめい] 。 見[み]つけた=見つける 場所[ばしょ] 、 ここ 」 … 。 | "Item: a machine. Owner: unknown. Found: here"... | off
+* wait .8
+[lostoffice mid] Ponkotsu sits between two boxes with the label on its front, trying to look like something somebody left behind.
+* noise office
++ n2boxes 60 184 84
+ponkotsu 170 sweat
++ n2boxes 284 184 84
++ n2tag 170 184 100
+* wait .8
+ポンコツ3号> … 私[わたし] は 、 忘[わす]れ物[もの] です 。 | ...I'm lost property.
+* wait .8
+ポンコツ3号> 規則[きそく] に より 、 三[さん]か月[げつ] は 、 捨[す]てられません=捨てる 。 | Under the rules, I can't be thrown away for three months.
+* wait 1
+[lostoffice mid] Aoki talks to Ponkotsu quietly, the way you'd talk to somebody under a table.
+ponkotsu 240 sad
+ken 92 sad
+青木> 十分[じゅっぷん] だけ だ よ 。 すぐ 、 また つく よ 。 | It's only ten minutes. You'll be back on right away.
+* wait .8
+ポンコツ3号> … 前[まえ] も 、 「 十分[じゅっぷん] だけ 」 でした 。 | ...It was "only ten minutes" last time, too.
+ken puzzled
+青木> 前[まえ] … ？ | Last time...?
+* wait .8
+* camera in to=ponkotsu zoom=1.6 in=1.2
+ポンコツ3号> 目[め] が 覚[さ]めたら=覚める 、 二年[にねん] 、 たって=たつ いました=いる 。 | When I woke up, two years had gone by.
+* mark years
+* wait 1
+ポンコツ3号> 係長[かかりちょう] の 眉毛[まゆげ] が 、 伸[の]びて=伸びる いました=いる 。 | The chief's eyebrows had grown.
+* wait 1.4
+?? ポンコツ は 、 なぜ 自分[じぶん] に 「 忘[わす]れ物[もの] 」 の 札[ふだ] を つけました か 。 | 忘[わす]れ物[もの] なら 、 すぐ に は 捨[す]てられない=捨てる から です 。 | 自分[じぶん] の 持[も]ち主[ぬし] を 、 探[さが]して=探す ほしかった から です 。 | 青木[あおき] を 、 笑[わら]わせたかった=笑う から です 。
+= tag | Lost property has to be kept for three months. It was the safest thing Ponkotsu could think of to be. | Why did Ponkotsu put a lost property label on itself?
+^ 忘[わす]れ物[もの] は 、 三[さん]か月[げつ] 保管[ほかん] する 決[き]まり です 。 電源[でんげん] を 切[き]られて 捨[す]てられる の が 怖[こわ]くて 、 忘[わす]れ物[もの] の ふり を した の です 。
+% 電源[でんげん] | The Switch
+[tabletop close] The sticker on the back of the machine, with one corner peeling. Under the 3 there's a 2, and under the 2 there's a 1.
+* noise none
++ n2stickers 170 100 150
+* sound page-turn
+* wait 1.2
+* mark stickers
+青木> 1号[いちごう] 、 2号[にごう] 、 3号[さんごう] … 。 全部[ぜんぶ] 、 同[おな]じ 機械[きかい] だった ん だ 。 | No. 1, No. 2, No. 3... They were all the same machine. | off
+* wait .6
+ポンコツ3号> 更新[こうしん] の たび に 、 シール が 、 新[あたら]しく=新しい なります=なる 。 | Every time I'm updated, I get a new sticker. | off
+* wait 1.2
+[lostoffice mid] Penda has come closer. They're looking at the wall rather than at Ponkotsu.
+penda 240 plain
+ponkotsu 92 sad
+* noise office
+ペン田> … 二年[にねん] 、 動[うご]かなかった=動く の は 、 予算[よさん] が 切[き]れた=切れる から だ 。 | ...It was two years because the budget ran out.
+* wait .8
+ペン田> 毎日[まいにち] 、 申請書[しんせいしょ] を 出[だ]した=出す 。 七百三十枚[ななひゃくさんじゅうまい] だ 。 | I handed in a request every day. Seven hundred and thirty of them.
+* wait .8
+ponkotsu shock
+ポンコツ3号> … 初[はじ]めて 、 聞[き]きました=聞く 。 | ...Nobody ever told me that.
+ペン田> 聞[き]かれなかった=聞く から な 。 | Well, nobody ever asked.
+* wait 1.2
+ponkotsu puzzled
+* camera in to=ponkotsu zoom=1.5 in=.8
+?> ポンコツ3号 | … 切[き]った=切る あと 、 また 、 つけて=つける くれます=くれる か 。 | ...After you switch me off, will you switch me on again? | ペン田
+- right | つける に 決[き]まって=決まる いる だろう 。 | Of course I will.
+- near | つける と は 限[かぎ]らない=限る だろう 。 | It doesn't follow that I will. | … 確率[かくりつ] を 、 教[おし]えて=教える ください=下さる 。 | ...Please tell me the probability.
+- wrong | それ は 、 予算[よさん] に よる な 。 | That depends on the budget. | … 札[ふだ] を 、 もう 一枚[いちまい] つけます=つける 。 | ...I'll put on one more label.
+&= before
+[lostoffice mid time=evening] Ponkotsu, asking Aoki a question very quietly.
+* noise none
+ponkotsu 240 sad
+ken 92 sad
+ポンコツ3号> 機械[きかい] も 、 発展的[はってんてき] に 、 解消[かいしょう] されます=する か 。 | Do machines get progressively dissolved as well?
+* wait .8
+青木> … しない=する よ 。 | ...No.
+* wait .6
+&= good | ここ です | It's Right Here | 〜に決まっている means the speaker has no doubt at all. 〜とは限らない leaves room for the opposite, and that was the last thing Ponkotsu needed to hear.
+^ 「 〜 に 決[き]まって いる 」 は 「 絶対[ぜったい] に そう だ 」 、 「 〜 と は 限[かぎ]らない 」 は 「 そう で ない 場合[ばあい] も ある 」 と いう 意味[いみ] です 。
+[lostoffice mid] Ponkotsu turns around, slowly, until its back is to Penda.
+ponkotsu 92 plain face=-1
+penda 240 plain
+* wait 1
+ポンコツ3号> … スイッチ は 、 ここ です 。 | ...The switch is right here.
+* wait .8
+ペン田> 知[し]って=知る いる 。 | I know.
+&= oops | 約束[やくそく] の 申請書[しんせいしょ] | A Form for a Promise | 〜に決まっている means the speaker has no doubt at all. 〜とは限らない leaves room for the opposite. Ponkotsu asked for it in writing.
+^ 「 〜 に 決[き]まって いる 」 は 「 絶対[ぜったい] に そう だ 」 、 「 〜 と は 限[かぎ]らない 」 は 「 そう で ない 場合[ばあい] も ある 」 と いう 意味[いみ] です 。
+[lostoffice wide] Penda is writing at the desk as fast as a flipper can go. Ponkotsu stands beside it, checking every sheet.
++ desk 210 166 110
++ n2promise 196 150 50
+penda 250 sweat hold=pen,l
+ponkotsu 92 puzzled
+* sound paper
+ペン田> 「 必[かなら]ず 、 つけます=つける 」 。 … これ で 、 三枚目[さんまいめ] だ 。 | "I will definitely switch it on." ...That's the third one.
+* wait .6
+ポンコツ3号> 判[はん] が 、 曲[ま]がって=曲がる います=いる 。 | The stamp's crooked.
+* wait .6
+penda angry
+ペン田> つける に 決[き]まって=決まる いる だろう ！ | Of course I'm going to switch you on!
+ponkotsu happy
+ポンコツ3号> … 信[しん]じます=信じる 。 | ...I believe you.
+&= always
+[tabletop close] The switch, close up. It has two positions, and the word for "off" has been covered with a small bandage.
+* noise none
++ n2switch 170 100 130
+* wait 1.4
+* sound slide-down
+* wait 1
+[lostoffice wide cut=fade] The machine stands dark and silent. Penda is next to it, with a flipper on its shoulder. Neither of them has moved.
+* clock 10:20
+* sound clock-tick
++ n2dark 184 130 115
+penda 104 plain face=1 down,out
+clerk 300 plain
+* wait 1.4
+青木> 係長[かかりちょう] 。 お茶[ちゃ] 、 いれました=いれる けど 。 | Chief. I made you some tea. | off
+ペン田> 後[あと] で いい 。 あと 、 七分[ななふん] だ 。 | Later. Seven more minutes.
+* wait .6
+作業員> いつも 、 こう やって=やる 、 お待[ま]ち=待つ に なる ん です か 。 | Do you always wait with it like this?
+ペン田> こいつ は 、 暗[くら]い 所[ところ] が 苦手[にがて] な ん だ 。 | This one's not good with the dark.
+* wait 1.6
+[lostoffice mid cut=fade] The same place, ten minutes later. One eye comes on, and then the other.
+* clock 10:30
+* noise office
+penda 92 plain
+ponkotsu 240 sleepy
+* sound robot-beep
+* wait 1
+ponkotsu puzzled
+ポンコツ3号> … ピッ 。 何年[なんねん] 、 たちました=たつ か 。 | ...Beep. How many years has it been?
+* wait .8
+ペン田> 十分[じゅっぷん] だ 。 | Ten minutes.
+* wait .8
+ponkotsu plain
+* camera in to=penda zoom=1.6 in=.6
+ポンコツ3号> … 眉毛[まゆげ] 、 確認[かくにん] 。 伸[の]びて=伸びる いません=いる 。 | ...Checking eyebrows. They haven't grown. | off
+* sound sparkle
+* wait 1
+[lostoffice mid] The technician holds out a shiny new sticker that says "No. 4".
+* noise office
+clerk 92 happy hold=n2sticker4,both
+penda 250 plain
+作業員> では 、 最後[さいご] に 、 新[あたら]しい シール を 。 | And to finish, the new sticker.
+* wait .4
+青木> … 更新[こうしん] って 、 それ だけ です か 。 | ...Is that all there is to the update? | off
+作業員> 予算[よさん] の 都合[つごう] で 、 今年[ことし] は シール だけ です 。 | For budget reasons, it's just the sticker this year.
+* sound rimshot
+* wait .6
+ペン田> シール は 、 いらん=いる 。 こいつ の 名前[なまえ] は 、 もう ある 。 | We don't need the sticker. This one already has a name.
+* wait 1.2
+[lostoffice mid] The technician reads down a long sheet on the way out, and stops.
++ doorway 92 250 150 back
+clerk 92 puzzled hold=paper,both
+ken 250 happy
+作業員> あ=ある 、 一[ひと]つ だけ 。 記録[きろく] が 、 一日分[いちにちぶん] 、 抜[ぬ]けて います=いる 。 | Oh, just one thing. There's one day missing from the records.
+青木> いつ の です か 。 | Which day?
+* wait .6
+作業員> 十一年前[じゅういちねんまえ] の 、 二月[にがつ] 九日[ここのか] です 。 | February 9, eleven years ago.
+* sound sad-sting
+* mark missing
+ken plain
+* wait 1.4
+[lostoffice mid] Aoki turns to Ponkotsu. Ponkotsu is looking at the ceiling.
+ken 92 puzzled
+ponkotsu 240 plain
+青木> ポンコツ 、 何[なに] か 知[し]ってる=知る ？ | Ponkotsu, do you know anything about that?
+* wait 1.2
+ponkotsu sweat
+ポンコツ3号> … 故障[こしょう] です 。 古[ふる]い 、 故障[こしょう] です 。 | ...It's a fault. A very old fault.
+* wait 1.2
+[lostoffice mid time=night cut=fade] Everybody has gone home. Ponkotsu stands alone in the dark, and a strip of paper slides out of its mouth.
+* noise none
+* sound clock-tick
+ponkotsu C plain
++ n2record 170 184 90 id=strip
+* wait 1.6
+* sound paper
+* move strip 170 158 in=1 by=slide
+* hide strip
+ponkotsu sad
+* wait 2
+&= next | 九回[きゅうかい] 帰[かえ]って=帰る きた 傘[かさ] | The Umbrella That Came Back Nine Times
+[lostoffice mid] The slot in the wall rattles. Penda already knows what it is.
+* noise rain
+penda 92 tired
++ mailslot 250 100 110 back
+* sound door-slide
+ペン田> … また 、 お前[まえ] か 。 | ...You again.
+青木> 知[し]り合[あ]い です か 。 | Do you two know each other? | off
+? 作業員[さぎょういん] は 、 何[なに] を しに=する 来[き]ました=来る か 。 | 更新[こうしん] の ため に 、 一度[いちど] 電源[でんげん] を 切[き]り=切る に 来[き]ました=来る 。 | 古[ふる]い 機械[きかい] を 、 捨[す]て=捨てる に 来[き]ました=来る 。 | なくした=なくす 工具[こうぐ] を 、 探[さが]し=探す に 来[き]ました=来る 。
+= power | The technician only needed ten minutes. To Ponkotsu, that sounded very familiar. | What did the technician come to do?
+^ 手順[てじゅん] で は 、 更新[こうしん] の 前[まえ] に 一度[いちど] 、 十分[じゅっぷん] ほど 電源[でんげん] を 切[き]る こと に なって いました 。
+? 前[まえ] に 電源[でんげん] を 切[き]った=切る とき 、 なぜ 二年[にねん] も かかりました=かかる か 。 | 予算[よさん] が 、 なくなった から です 。 | スイッチ が 、 壊[こわ]れた=壊れる から です 。 | みんな が 、 ポンコツ を 忘[わす]れた=忘れる から です 。
+= years | The budget ran out. Penda hadn't forgotten: they handed in a request every single day. | Why did it take two years last time?
+^ 予算[よさん] が 切[き]れて しまった の です 。 その 間[あいだ] 、 ペン田[だ] は 毎日[まいにち] 、 申請書[しんせいしょ] を 出[だ]し 続[つづ]けて いました 。
+? 記録[きろく] に ついて=つく 、 何[なに] が わかりました か 。 | 十一年前[じゅういちねんまえ] の 一日分[いちにちぶん] だけ が 、 ありません=ある でした 。 | 二年分[にねんぶん] の 記録[きろく] が 、 全部[ぜんぶ] 消[き]えて=消える いました=いる 。 | 新[あたら]しい シール の 記録[きろく] が 、 間違[まちが]って=間違う いました=いる 。
+= missing | One day is gone: February 9, eleven years ago. Ponkotsu calls it "an old fault". | What did they find out about the records?
+^ ペン田[だ] の 手紙[てがみ] と 同[おな]じ 、 十一年前[じゅういちねんまえ] の 二月[にがつ] 九日[ここのか] の 分[ぶん] だけ が 、 抜[ぬ]けて いました 。
+~ 〜ずに済ませる is to manage without doing something: 切らずに済ませる, "to get by without switching it off". 〜ずにはいられない is the opposite problem: you can't stop yourself.
+^ 「 〜 ず に 済[す]ませる 」 は 「 しない で 終[お]わらせる 」 、 「 〜 ず に は いられない 」 は 「 どうしても して しまう 」 と いう 意味[いみ] です 。

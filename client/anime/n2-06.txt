@@ -1,0 +1,363 @@
+# a-n2-6 | N2 | 九回[きゅうかい] 帰[かえ]って=帰る きた 傘[かさ] | The Umbrella That Came Back Nine Times
+@ kind anime
+@ series section-chief-penda-works-late 6
+@ subtitles off
+@ about One old blue umbrella has been handed in eight times in eleven years, and tonight makes nine. Somebody has tied slips of paper inside it. The oldest slip is written to a penguin.
+@ stamp drop beads #33477A #0B6291 | 九回目 | PASS IT ON | penguin 50 54 110; umbrella 50 30 80 ink=2
+@ cast ペン田 penda C Penda
+@ cast 青木 ken B Aoki
+@ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
+@ cast 会社員 haru n Office worker
+@ word 手放[てばな]しません | won't let go of
+@ word やつ | one, a fellow (rough, fond)
+@ word お前[まえ] | you, familiar
+@ word 十一年[じゅういちねん] | eleven years
+@ word 九回目[きゅうかいめ] | the ninth time
+@ word 毎回[まいかい] | every time
+@ word 三百一本[さんびゃくいっぽん] | 301 (long, thin things)
+@ word 三回目[さんかいめ] | the third time
+@ word 省略[しょうりゃく] | leaving out, abbreviating
+@ word ぬれず | without getting wet
+@ word ぬれません | didn't get wet (with でした)
+@ word 受[う]かりました | passed, got in
+@ word プロポーズ | a marriage proposal
+@ word ペンギン | a penguin
+@ word いくらでも | as many as you like
+@ word お預[あず]かり口[ぐち] | the slot where lost things are handed in
+@ word ぬれて | getting wet
+@ word ぬれる | to get wet
+@ word くせ | even though (with に, blaming somebody)
+@ word あきらめて | giving up
+@ word なくした | lost
+@ word 返却[へんきゃく] | giving something back
+@ word かぎり | unless (after ない), as long as
+@ word 申請書[しんせいしょ] | an application form
+@ word 十一年前[じゅういちねんまえ] | eleven years ago
+@ word 遺失物係[いしつぶつがかり] | the lost property section
+@ word やんだ | (rain) stopped
+@ word ポンコツ | Ponkotsu (an old, worn-out machine)
+@ word 十人目[じゅうにんめ] | the tenth person
+[lostoffice wide time=evening] Evening, and raining hard outside. Penda is staring at the slot in the wall, and the slot is staring back.
+* clock 17:28
+* noise rain
++ mailslot 292 96 100 back
+penda 190 plain face=1
+ken 70 happy
+* sound clock-tick
+青木> 今日[きょう] は 雨[あめ] です から 、 みんな 、 傘[かさ] を 手放[てばな]しません=手放す よ 。 | It's raining today. Nobody's going to let go of their umbrella.
+* wait .5
+ペン田> … いや 。 来[く]る 。 こんな 日[ひ] に 、 必[かなら]ず 帰[かえ]って=帰る くる やつ が いる 。 | ...No. It'll come. There's one that always comes home on a day like this.
+* clock 17:29
+* wait .8
+* sound door-slide
+! ガコン
++ n2oldshut 292 112 74 id=drop turn=70
+* move drop 284 178 in=.6 by=drop
+* sound thump
+* wait .8
+penda tired
+ペン田> … また 、 お前[まえ] か 。 | ...You again.
+* wait .6
+ken puzzled
+青木> 傘[かさ] に 、 あいさつ しました=する ？ | Did you just say hello to an umbrella?
+* wait .6
+* titles
+% 九回目[きゅうかいめ] | The Ninth Time
+[lostoffice mid time=evening] Penda holds an old blue umbrella in both flippers. It's been mended in three places.
+* noise rain
+penda 240 plain hold=n2oldshut,both
+ken 92 puzzled
+ペン田> 十一年[じゅういちねん] で 、 九回目[きゅうかいめ] だ 。 持[も]ち主[ぬし] に 返[かえ]して=返す も 、 また ここ に 戻[もど]って=戻る くる 。 | This makes nine times in eleven years. I return it to its owner, and back it comes.
+* wait .6
+ken puzzled
+青木> その 持[も]ち主[ぬし] って 、 だれ な ん です か 。 | So who's the owner?
+* wait .5
+ペン田> 毎回[まいかい] 、 違[ちが]う 。 | It's somebody different every time.
+* react ken surprised
+[lostoffice mid time=evening] Ponkotsu reads from a strip of its own paper, looking rather pleased.
+ken 92 puzzled
+ponkotsu 240 proud
+* sound robot-beep
+ポンコツ3号> ピッ 。 傘[かさ] が 、 一本[いっぽん] 増[ふ]えました=増える 。 残[のこ]り=残る 、 三百一本[さんびゃくいっぽん] です 。 | Beep. Umbrellas: plus one. Three hundred and one to go.
+青木> どんな 人[ひと] が 、 持[も]って=持つ いた=いる の ？ | What sort of people had it?
+ポンコツ3号> ピッ 。 一回目[いっかいめ] 、 学生[がくせい] 。 二回目[にかいめ] 、 花屋[はなや] 。 三回目[さんかいめ] 、 犬[いぬ] です 。 | Beep. The first time, a student. The second time, a florist. The third time, a dog.
+* wait .6
+青木> … 犬[いぬ] ？ | ...A dog?
+ポンコツ3号> 犬[いぬ] を 連[つ]れた=連れる 人[ひと] です 。 省略[しょうりゃく] しました=する 。 | A person with a dog. I abbreviated.
+* sound rimshot
+* wait .6
+ken happy
+青木> それ で 、 十一年[じゅういちねん] も 、 名前[なまえ] の ない=ある まま な ん です ね 。 | So it's gone eleven years without anybody's name on it.
+* wait .8
+[lostoffice wide time=evening] Aoki opens the umbrella to dry it. Out of the top, a whole row of paper slips swings down.
+ken 110 shock down,hold hold=n2oldopen,r k=.78 g=190
+penda 224 puzzled k=.78 g=190
+ponkotsu 300 puzzled k=.78 g=190
+* sound umbrella-open
+* wait 1.2
+青木> 係長[かかりちょう] 。 中[なか] に 、 何[なに] か 、 結[むす]んで=結ぶ あります=ある 。 | Chief. There's something tied inside.
+* wait .6
+ペン田> … 開[ひら]いた=開く の は 、 初[はじ]めて だ 。 人[ひと] の 傘[かさ] は 、 勝手[かって] に 開[あ]けない=開ける 。 | ...I've never opened it. You don't go opening other people's umbrellas.
+* wait .8
+[tabletop close time=evening] Three of the slips, close up, each in somebody else's writing.
+* noise rain
++ n2strips 170 100 156
+* sound paper
+* wait 1
+* mark strips
+青木> 「 面接[めんせつ] に 、 ぬれず=ぬれる に 行[い]けました=行く 。 落[お]ちました=落ちる けど 。 次[つぎ] の 人[ひと] へ 。 」 | "I got to my interview dry. I didn't get the job, though. Over to the next person." | off
+* wait .5
+青木> 「 犬[いぬ] と 入[はい]りました=入る 。 犬[いぬ] だけ 、 ぬれません=ぬれる でした 。 次[つぎ] の 人[ひと] へ 。 」 | "I shared it with my dog. Only the dog stayed dry. Over to the next person." | off
+* wait .5
+青木> 「 また 会[あ]いました=会う ね 。 今度[こんど] は 、 受[う]かりました=受かる 。 次[つぎ] の 人[ひと] へ 。 」 | "We meet again. This time I got the job. Over to the next person." | off
+* wait .8
+[tabletop close time=evening] Two more slips, tied together with the same piece of string.
+* noise rain
++ n2stripstwo 170 100 156
+* wait .8
+青木> 「 この 傘[かさ] の 中[なか] で 、 プロポーズ しました=する 。 返事[へんじ] は 、 まだ です 。 次[つぎ] の 人[ひと] へ 。 」 | "I proposed under this umbrella. I'm still waiting for an answer. Over to the next person." | off
+* wait .5
+ペン田> … どう なった=なる 。 次[つぎ] を 、 読[よ]め=読む 。 | ...Well? What happened? Read the next one. | off
+* wait .6
+青木> 「 返事[へんじ] を 、 もらいました=もらう 。 これから は 、 二人[ふたり] で 一本[いっぽん] です 。 次[つぎ] の 人[ひと] へ 。 」 | "I got my answer. From now on it's one umbrella for the two of us. Over to the next person." | off
+* sound sparkle
+* wait .8
+[lostoffice mid time=evening] Aoki looks up. Penda is blinking rather a lot.
+ken 92 happy
+penda 240 love
+青木> 忘[わす]れ物[もの] じゃ なかった=ない ん です 。 みんな で 、 貸[か]し=貸す 合[あ]って=合う いた=いる ん です よ 。 | It was never lost at all. People have been lending it to each other.
+* wait .8
+penda plain
+ペン田> … では 、 いちばん 最初[さいしょ] に 貸[か]した=貸す の は 、 だれ だ 。 | ...Then who was the first to lend it?
+* wait .6
+[tabletop close time=evening] The oldest slip, brown at the edges. The writing is round and careful, and some of it has run, as if it once got wet.
+* noise none
++ n2stripold 170 100 156
+* sound page-turn
+* wait 1.4
+* mark old
+青木> 「 ペンギン の 駅員[えきいん] さん へ 。 ぬれず=ぬれる に 、 帰[かえ]れました=帰る 。 … 箱[はこ] が 見[み]つかったら=見つかる 、 教[おし]えて=教える ください=下さる 。 」 | "Dear penguin at the station. I got home dry. ...If you find the box, please let me know." | off
+* wait 1.6
+[lostoffice mid time=evening] Aoki has stopped moving. Penda's eyes go, just for a moment, to the top of the shelves.
+* noise rain
+ken 92 plain
+penda 240 shock
+ペン田> … 子供[こども] の 字[じ] だ な 。 | ...That's a child's writing.
+* wait 1
+penda sad
+ペン田> … 名前[なまえ] も 、 住所[じゅうしょ] も 、 書[か]いて=書く いない=いる 。 | ...There's no name on it, and no address.
+* wait .8
+* camera in to=ken zoom=1.6 in=1
+ken sad
+青木> … 急[いそ]いで=急ぐ いた=いる ん でしょう=だ ね 。 きっと 。 | ...They must have been in a hurry. I expect.
+* wait .8
+* camera home in=.6
+ポンコツ3号> ピッ 。 「 箱[はこ] 」 と は 、 何[なん] です か 。 | Beep. What is "the box"? | off
+* wait .8
+penda plain
+ペン田> … さあ な 。 箱[はこ] なら 、 ここ に は いくらでも ある 。 | ...Who knows. There's no end of boxes in here.
+* wait 1.2
+?? この 傘[かさ] は 、 なぜ 何度[なんど] も 遺失物係[いしつぶつがかり] に 戻[もど]って=戻る きました か 。 | 人[ひと] から 人[ひと] へ 貸[か]される=貸す うち=うつ に 、 また 届[とど]けられた=届ける から です 。 | 持[も]ち主[ぬし] が 、 何度[なんど] も 電車[でんしゃ] に 忘[わす]れた=忘れる から です 。 | 壊[こわ]れて=壊れる いて=いる 、 だれ も 使[つか]いたがらなかった=使う から です 。
+= strips | Each person used it, tied on a slip, and passed it on. Now and then it ended up back at Lost Property. | Why did this umbrella keep coming back to Lost Property?
+^ 傘[かさ] を 借[か]りた 人[ひと] が 、 お礼[れい] を 書[か]いて 「 次[つぎ] の 人[ひと] へ 」 と 渡[わた]して いました 。 傘[かさ] は 、 忘[わす]れられて いた の で は ありません でした 。
+% 次[つぎ] の 人[ひと] | The Next Person
+[station wide time=evening weather=rain cut=wipe] The way out of the station. Somebody with nothing to keep them dry is standing at the edge of the roof, looking up at the rain.
+* clock 17:45
+* noise rain
+haru 236 puzzled wear=overcoat face=1
+ken 20 plain from=left by=run
+ken 84 puzzled
+* wait .6
+青木> あの 、 すみません 。 さっき 、 お預[あず]かり口[ぐち] に 、 青[あお]い 傘[かさ] を … 。 | Um, excuse me. Did you just put a blue umbrella through the slot...?
+haru shock face=-1
+* wait .6
+会社員> あ=ある … はい 。 入[い]れました=入れる 。 | Oh... Yes. That was me.
+[station mid time=evening weather=rain] The office worker laughs, a little embarrassed.
+haru 250 sweat wear=overcoat
+ken 92 plain
+* camera in to=haru zoom=1.5 in=.8
+?> 会社員 | こんな 大雨[おおあめ] の 日[ひ] に 、 変[へん] です よ ね 。 | It's a strange thing to do in weather like this, isn't it? | 青木
+- right | ぬれて=ぬれる しまう のに 、 返[かえ]して=返す くださった=くださる ん です ね 。 | You gave it back, even though you'd get wet.
+- near | ぬれる くせ に 、 返[かえ]して=返す くださった=くださる ん です ね 。 | You gave it back, when you know perfectly well you'll get wet. | … あの 、 なんで 私[わたし] 、 怒[おこ]られて=怒る いる ん でしょう=だ 。 | ...Um, why am I in trouble?
+- wrong | はい 、 とても 変[へん] です 。 | Yes, very strange. | … です よ ね 。 走[はし]って=走る 帰[かえ]ります=帰る 。 | ...I thought so. I'll just run for it.
+[station mid time=evening weather=rain] They both look out at the rain. It isn't getting any lighter.
+haru 250 plain wear=overcoat
+ken 92 plain
+会社員> 先月[せんげつ] 、 雨[あめ] の 日[ひ] に 、 知[し]らない=知る 人[ひと] が 貸[か]して=貸す くれた=くれる ん です 。 「 次[つぎ] の 人[ひと] に 」 って 。 | Last month, somebody I'd never met lent it to me in the rain. "For the next person," they said.
+* wait .5
+ken puzzled
+青木> どんな 人[ひと] でした か 。 | What were they like?
+会社員> エプロン の まま で 、 花[はな] の 匂[にお]い が しました=する 。 | They still had their apron on, and they smelled of flowers.
+* react ken happy
+* mark next
+* wait .6
+haru sweat
+会社員> それ から 一[いっ]か月[げつ] 、 傘[かさ] の ない=ある 人[ひと] を 、 ずっと 探[さが]して=探す いた=いる ん です けど 。 | I've been looking for somebody without an umbrella for a month now.
+* wait .5
+haru tired
+会社員> 雨[あめ] の 日[ひ] って 、 みんな 、 傘[かさ] を 持[も]って=持つ いる ん です よ 。 | The trouble is, when it rains, everybody has one.
+* sound rimshot
+* react ken laugh
+* wait .8
+会社員> だから 、 あきらめて=あきらめる 、 お返[かえ]し しました=する 。 | So I gave up and handed it in.
+* wait .6
+ken puzzled
+青木> … 今[いま] 、 傘[かさ] 、 お持[も]ち=持つ です か 。 | ...Do you have an umbrella with you now?
+* wait 1
+haru shock
+会社員> … あ=ある 。 | ...Oh.
+* wait .8
+ken proud
+青木> ここ で 、 待[ま]って=待つ いて=いる ください=下さる 。 五分[ごふん] で 、 戻[もど]ります=戻る 。 | Please wait right here. I'll be back in five minutes.
+会社員> え ？ … はい 。 | What? ...All right.
+* wait .6
+% 最初[さいしょ] の 人[ひと] | The First Person
+[lostoffice mid time=evening cut=fade] Penda has been wiping the umbrella dry. They stop at the handle.
+* noise rain
+penda C puzzled hold=n2oldshut,both
+* sound cloth
+* wait 1.2
+[tabletop close time=evening] The handle, close up. Somebody carved a name into it once. Eleven years of hands have worn it almost smooth.
+* noise none
++ n2handle 170 100 156
+* wait 1.6
+* mark handle
+ペン田> … 「 ペン 」 … 。 | ..."Pen"... | off
+* wait .8
+ペン田> … これ は 、 私[わたし] の 傘[かさ] だ 。 | ...This is my umbrella. | off
+* wait 1.2
+[station wide time=night weather=rain cut=fade] Eleven years ago, at night. A child is crying on the platform. Penda stands in front of them, holding a brand-new blue umbrella.
+* noise rain
+kid 96 cry k=.84 g=190
+penda 226 puzzled hold,down hold=n2newopen,l k=.84 g=190
+* wait 1
+ペン田> 雨[あめ] の 晩[ばん] だった 。 子供[こども] が 一人[ひとり] 、 泣[な]いて=泣く いた=いる 。 | It was raining that night. There was a child, all alone, crying. | off
+* wait .8
+ペン田> 何[なに] か を 、 なくした=なくす と 言[い]って=言う な 。 | They'd lost something, they said. | off
+* wait .8
+[station wide time=night weather=rain] The child has the umbrella now. Penda has turned to go, with rain running off their cap.
+* noise rain
+kid 96 sad down,hold hold=n2newopen,r
+penda 250 sweat face=1
+* wait .8
+ペン田> 「 家[いえ] が 近[ちか]い から 、 いい 」 と 言[い]った=言う 。 … 嘘[うそ] だ 。 二時間[にじかん] 、 歩[ある]いた=歩く 。 | "I live close by, so I don't need it," I said. ...That was a lie. I walked for two hours. | off
+penda offR by=walk in=2.5
+ペン田> 貸[か]した=貸す こと も 、 忘[わす]れて=忘れる いた=いる 。 … あの 晩[ばん] は 、 私[わたし] も 、 大事[だいじ] な 物[もの] を なくした=なくす から な 。 | I'd even forgotten I lent it. ...I lost something important that night, too. | off
+* wait 1.4
+[lostoffice mid time=evening cut=fade] Aoki is back, standing just inside the office. Penda is still holding the umbrella.
+* noise rain
+ken 92 sad
+penda 240 plain hold=n2oldshut,both
+ペン田> 入[い]れた=入れる 人[ひと] に は 、 会[あ]えた=会う の か 。 | Did you find the one who handed it in?
+青木> はい 。 … 今[いま] 、 ぬれて=ぬれる います=いる 。 | Yes. ...They're getting wet right now.
+* wait .6
+青木> … その 子[こ] 、 ちゃんと 帰[かえ]れました=帰る よ 。 | ...That child got home all right.
+* wait .6
+ペン田> なぜ 、 わかる 。 | How do you know?
+* wait 1.2
+ken happy
+青木> … 紙[かみ] に 、 そう 書[か]いて=書く ありました=ある から 。 | ...It said so on the slip.
+* wait 1
+[lostoffice mid time=evening] Ponkotsu rolls up. It has already filled in the paperwork for returning things.
+ponkotsu 92 proud from=left by=slide
+penda 240 plain hold=n2oldshut,both
+* sound robot-beep
+* camera in to=ponkotsu zoom=1.4 in=.6
+?> ポンコツ3号 | ピッ 。 持[も]ち主[ぬし] 、 判明[はんめい] 。 ペン田[だ] 係長[かかりちょう] 。 … 返却[へんきゃく] 、 しますか=する 。 | Beep. Owner identified: Section Chief Penda. ...Return it? | ペン田
+- right | 必要[ひつよう] な 人[ひと] が いる かぎり 、 貸[か]して=貸す おこう=おく 。 | As long as there's somebody who needs it, let's keep lending it.
+- near | 必要[ひつよう] な 人[ひと] が いない=いる かぎり 、 貸[か]して=貸す おこう=おく 。 | Unless there's somebody who needs it, let's keep lending it. | … 必要[ひつよう] な 人[ひと] が 来[き]たら=来る 、 貸[か]さない=貸す 、 と いう こと です か 。 | ...So if somebody needs it, we don't lend it to them?
+- wrong | 今度[こんど] こそ 、 鍵[かぎ] を かけて しまって=仕舞う おこう=おく 。 | This time, let's lock it away for good. | … 傘[かさ] が 、 がっかり して=する います=いる 。 | ...The umbrella is disappointed.
+&= before
+[lostoffice mid] Ponkotsu, looking at the ceiling.
+* noise none
+ken 92 puzzled
+ponkotsu 240 sweat
+青木> 十一年前[じゅういちねんまえ] の 、 二月[にがつ] 九日[ここのか] の 記録[きろく] だけ 、 ない=ある … ？ | Only February 9, eleven years ago, is missing...?
+* wait .6
+ポンコツ3号> … 故障[こしょう] です 。 古[ふる]い 、 故障[こしょう] です 。 | ...It's a fault. A very old fault.
+* wait 1
+&= good | 十人目[じゅうにんめ] へ | To Number Ten | 〜かぎり means "for as long as". 〜ないかぎり turns it around: "unless". Penda has had this umbrella back for five minutes, and that was plenty.
+^ 「 〜 かぎり 」 は 「 その 間[あいだ] は ずっと 」 、 「 〜 ない かぎり 」 は 「 もし そう で なければ 」 と いう 意味[いみ] です 。
+[station mid time=evening weather=rain] Penda holds the umbrella out to the office worker, who takes half a step back.
+haru 92 shock wear=overcoat
+penda 240 proud hold=n2oldshut,both
+* wait .8
+ペン田> 次[つぎ] の 人[ひと] は 、 あなた です 。 | The next person is you.
+* wait .8
+haru love
+会社員> でも 、 次[つぎ] の 人[ひと] を 探[さが]す の 、 大変[たいへん] です よ 。 | But finding the next person is really hard, you know.
+ペン田> 急[いそ]ぎません=急ぐ 。 十一年[じゅういちねん] 、 かけて ください=下さる 。 | There's no hurry. Take eleven years.
+* sound sparkle
+&= oops | 借[か]ります=借りる ！ | I'm Borrowing This! | 〜かぎり means "for as long as". 〜ないかぎり turns it around: "unless". Ponkotsu went to look for a lock, so Aoki had to be quick.
+^ 「 〜 かぎり 」 は 「 その 間[あいだ] は ずっと 」 、 「 〜 ない かぎり 」 は 「 もし そう で なければ 」 と いう 意味[いみ] です 。
+[lostoffice wide time=evening] Aoki takes the umbrella out of Penda's flippers and runs.
+penda 236 shock
+ken 120 proud hold=n2oldshut,r
+青木> 係長[かかりちょう] 。 これ 、 借[か]ります=借りる ！ | Chief, I'm borrowing this!
+ken offL by=run
+* sound running
+* wait .6
+penda sweat
+ペン田> 待[ま]て=待つ ！ … 申請書[しんせいしょ] は ！ | Wait! ...What about the form?
+* wait .6
+ポンコツ3号> ピッ 。 省略[しょうりゃく] しました=する 。 | Beep. I abbreviated. | off
+* sound rimshot
+&= always
+[station wide time=evening weather=rain] A blue umbrella goes off into the rain with the office worker under it. There's one more slip tied inside than there was this morning.
+* noise rain
+haru 130 happy wear=overcoat down,hold hold=n2oldopen,r face=1 k=.78 g=190
+* wait .8
+haru offR by=walk in=3.5
+* sound footsteps
+* wait 2
+[tabletop close time=evening] The new slip, close up. The writing is square and serious, and the last line has been crossed out and written again.
+* noise rain
++ n2stripnew 170 100 156
+* wait 1
+* mark new
+ペン田> 「 返却[へんきゃく] は 、 不要[ふよう] 。 … ただし 、 たまに は 、 顔[かお] を 見[み]せる こと 。 」 | "No need to return it. ...But do drop in once in a while." | off
+* wait 1.4
+[lostoffice wide time=evening] Aoki changes the number on the whiteboard. Ponkotsu is counting on its own.
+* noise rain
++ n2board41 192 96 104 back
+ken 34 happy
+ponkotsu 106 puzzled
+penda 300 proud
+ポンコツ3号> ピッ 。 一本[いっぽん] 増[ふ]えて=増える 、 一本[いっぽん] 減[へ]りました=減る 。 … 今日[きょう] の 成果[せいか] は 、 ゼロ です 。 | Beep. One came in and one went out. ...Today's result is zero.
+* wait .6
+ken puzzled
+青木> 係長[かかりちょう] 、 さっき の 紙[かみ] 、 何[なん] て 書[か]いた=書く ん です か 。 | Chief, what did you write on that slip?
+ペン田> … 業務[ぎょうむ] 連絡[れんらく] だ 。 | ...A business matter.
+* react ken laugh
+* wait .6
+ペン田> … いい 一日[いちにち] だった 。 | ...It was a good day.
+* wait 1.4
+[station wide time=night weather=rain cut=fade] Late at night. Aoki stands alone at the spot where the child was standing, eleven years later.
+* noise rain
+* mark wet
+ken 96 plain
+* wait 2
+* camera in to=ken zoom=1.8 in=2
+ken happy
+* wait .6
+青木> … ぬれません=ぬれる でした よ 。 係長[かかりちょう] 。 | ...I didn't get wet, Chief. | whisper
+* wait 2.4
+&= next | 在宅[ざいたく] 勤務[きんむ] | Working from Home
+[lostoffice mid] A laptop on a desk. Everybody is supposed to be at home today.
+* noise office
+ken 92 sweat
++ desk 170 190 150
++ laptop 190 160 60
+青木> おはよう ございます 。 今日[きょう] は 、 家[いえ] から です 。 | Good morning. I'm at home today.
+ペン田> … 後[うし]ろ に 、 傘[かさ] が 見[み]える ぞ 。 | ...I can see umbrellas behind you. | off
+? 会社員[かいしゃいん] は 、 なぜ 大雨[おおあめ] の 日[ひ] に 傘[かさ] を 返[かえ]しました=返す か 。 | 渡[わた]す 相手[あいて] が 、 見[み]つからなかった=見つかる から です 。 | 新[あたら]しい 傘[かさ] を 、 買[か]った=買う から です 。 | 雨[あめ] が やんだ=やむ と 、 思[おも]った=思う から です 。
+= next | They'd been looking for somebody without an umbrella for a whole month. On rainy days, everybody has one. | Why did the office worker hand in the umbrella on such a wet day?
+^ 「 次[つぎ] の 人[ひと] に 」 と 言[い]われて 一[いっ]か月[げつ] 探[さが]しました が 、 雨[あめ] の 日[ひ] は みんな 傘[かさ] を 持[も]って いて 、 渡[わた]せません でした 。
+? この 傘[かさ] を 最初[さいしょ] に 貸[か]した=貸す の は 、 だれ でした か 。 | ペン田[だ] です 。 | 花屋[はなや] です 。 | 駅[えき] で 泣[な]いて=泣く いた=いる 子供[こども] です 。
+= handle | The name on the handle is almost gone, but it's Penda's. It was their own umbrella all along. | Who was the first person to lend the umbrella?
+^ 持[も]つ ところ に 、 ペン田[だ] の 名前[なまえ] が 彫[ほ]って ありました 。 十一年前[じゅういちねんまえ] の 雨[あめ] の 晩[ばん] に 、 泣[な]いて いる 子供[こども] に 貸[か]した の です 。
+? 青木[あおき] は 、 なぜ その 子供[こども] が 無事[ぶじ] に 帰[かえ]れた=帰る と わかった の でしょう=だ か 。 | 青木[あおき] 自身[じしん] が 、 その 子供[こども] だった から です 。 | 子供[こども] の 家族[かぞく] に 、 電話[でんわ] で 聞[き]いた=聞く から です 。 | ポンコツ の 記録[きろく] に 、 残[のこ]って=残る いた=いる から です 。
+= wet | Aoki says it was on the slip. At the end, alone in the rain, Aoki says: "I didn't get wet." | How did Aoki know that the child got home all right?
+^ 最後[さいご] に 、 だれ も いない 駅[えき] で 「 ぬれません でした よ 」 と つぶやきました 。 あの 子供[こども] は 、 青木[あおき] だった の です 。
+~ 〜のに and 〜くせに both mean "even though", but くせに blames the person. Say it to somebody kind and they'll wonder what they did wrong.
+^ 「 〜 のに 」 は 、 予想[よそう] と 違[ちが]う こと を 言[い]います 。 「 〜 くせ に 」 も 似[に]て います が 、 相手[あいて] を 責[せ]める 気持[きも]ち が 入[はい]ります 。
