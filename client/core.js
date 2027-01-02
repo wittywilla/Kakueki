@@ -155,9 +155,14 @@ function speakVox(text, { rate, pace: fixed, kana, role, me }) {
   if (me) player.onplaying = () => { const step = () => { if (reading !== me) return; if (player.duration) me.frac(player.currentTime / player.duration); requestAnimationFrame(step); }; step(); };
   // Only the line that's playing now may clear the player. A line that was cut off reports back late, and mustn't touch the one after it.
   return new Promise(done => {
-    const fin = r => { if (turn === mineNow) { turn = null; player.onended = player.onerror = player.onplaying = null; stopPlayer = null; document.dispatchEvent(new CustomEvent('kk-voice', { detail: false })); } done(r); };
+    let watch = 0; const fin = r => { clearInterval(watch); if (turn === mineNow) { turn = null; player.onended = player.onerror = player.onplaying = null; stopPlayer = null; document.dispatchEvent(new CustomEvent('kk-voice', { detail: false })); } done(r); };
     stopPlayer = r => { player.pause(); fin(r); }; player.onended = () => fin(true); player.onerror = () => fin('failed');
     player.src = lineAt(q); player.preservesPitch = true; player.defaultPlaybackRate = player.playbackRate = v.recorded ? speed : 1; player.play().catch(e => fin(e.name === 'AbortError' || e.name === 'NotAllowedError' ? false : 'failed'));
+    // A browser may never say that a clip has ended, and everything after it would wait for ever. So this moves on a second after the end, or after six seconds without moving. A clip that's paused or still loading is left alone. It starts with the clip, or the one before would count as ended.
+    let was = -1, still = 0; watch = setInterval(() => {
+      const t = player.currentTime, end = player.ended || player.duration - t < .1; if (t !== was || (!end && (player.paused || player.readyState < 3))) { was = t; still = 0; return; }
+      if (++still >= (end ? 4 : 24)) { player.pause(); fin(true); } // counted, not timed, so waking from sleep doesn't skip a line
+    }, 250);
   });
 }
 // Kept on the device, not the account: a phone on the train may be silent while the PC is not.
