@@ -35,6 +35,7 @@ import { serverPage } from './server.js';
 import { auth, accountButtons, codeNotice } from './account.js';
 import { insidePanel, ISSUES } from './inside.js';
 import { tour } from './tour.js';
+import { startAway } from './away.js';
 import { startPermissions, toOffer, permissionsPage, permissionsPanel, setReminders, pauseReminders } from './permissions.js';
 import { todayCard, lineNow } from './today.js';
 import { japaneseFont } from './fonts.js';
@@ -128,7 +129,7 @@ function route() {
 const nameTab = () => { const t = document.querySelector('#app h1, #app .gname')?.textContent.trim(); document.title = t && location.hash.length > 2 ? `${t} · Kakueki` : 'Kakueki'; };
 async function boot() {
   try { let st; try { st = await api('status'); } catch (e) { if (e.status) throw e; }
-    if (st && !st.user) { pauseReminders(); return auth(st, boot); } await loadAll(); findVoices(); await flush(); await startPermissions(); if (location.hash.length < 3) { const to = !S.settings.tour && !S.cards.size ? '#/welcome' : toOffer().length ? '#/permissions' : null; if (to) history.replaceState(null, '', to); } route(); }
+    if (st && !st.user) { pauseReminders(); return auth(st, boot); } await loadAll(); findVoices(); await flush(); await Promise.all([startPermissions(), startAway()]); if (location.hash.length < 3) { const to = !S.settings.tour && !S.cards.size ? '#/welcome' : toOffer().length ? '#/permissions' : null; if (to) history.replaceState(null, '', to); } route(); }
   catch (e) { fill($app(), h('main.auth', mike('sleepy', 150), h('h1', e.data?.inside ? 'Kakueki couldn\'t start' : 'No connection'), h('p', e.status ? e.message : 'Kakueki can\'t reach its server. Is it running?'), h('button.btn.main', { onclick: boot }, 'Try again'))); }
 }
 addEventListener('hashchange', () => { document.querySelector('#sheet-root dialog')?.close(); route(); }); addEventListener('kk-line', () => (line = null));
