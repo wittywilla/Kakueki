@@ -154,7 +154,7 @@ mei 170 shock wear=parka down,hold hold=xn5qgloves,r,120 feet=socks
 * wait .8
 めい> … 「 ほら ね 。 」 | ..."{ほら See}?" | off
 * wait 1
-[xn5qroomnight mid] Mei holds the gloves, and talks to the piece of paper.
+[xn5qroomnight mid] Mei holds the gloves, and tells herself off.
 mei 170 angry wear=parka down,hold hold=xn5qgloves,r,120 feet=socks
 めい> うるさい よ 、 わたし ！ | (You) {うるさい are annoying}, {わたし me}!
 * wait .8

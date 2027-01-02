@@ -166,7 +166,7 @@ mei 286 plain wear=parka from=right by=walk in=1.2
 うめこ> おはよう 。 じゃあ 、 今日[きょう] は 、 座[すわ]って=座る できる 仕事[しごと] ね 。 | {おはよう Good morning}. {じゃあ Then} {今日 today}, {仕事 work} (you) {できる can} (do) {座って sitting}.
 めい> じゅん さん 、 スープ 、 ありがとう ございました 。 | {じゅん Jun}, {ありがとう+ございました thank you} (for) the {スープ soup}.
 * wait .4
-[xn5qtag close] Mei sits at the counter and writes on a small paper tag. It's tied to the button of a clean coat, where anybody can see it.
+[xn5qtag close] Mei's handwriting on a small paper tag. It's tied to the button of a clean coat, where anybody can see it.
 * sound write
 * mark tag
 めい> 「 今日[きょう] は 、 寒[さむ]い です ね 。 … 」 | "(It) {寒い+です is cold} {今日 today}, isn't it?..." | off
@@ -189,7 +189,7 @@ mei 170 happy hold,down hold=xn5qpen,l,100
 めい> 元気[げんき] な 日[ひ] の わたし から 、 元気[げんき] じゃない 日[ひ] の わたし へ 。 | {から From} {わたし+から me} (on a) {元気+な good} {日 day}, {へ to} {わたし#2 me} (on a) {日#2 day} (that) {じゃない isn't}. | off
 * wait 1.2
 &= next | だれ か の 字[じ] | Somebody Else's Handwriting
-[xn5qmycoat2 close] Mei's coat, by the door of the shop. There's a piece of paper in the pocket. The letters on it are big and strong.
+[xn5qmycoat2 close] Mei's coat again, a few days later. There's a piece of paper in the pocket. The letters on it are big and strong.
 * wait .8
 めい> … わたし の 字[じ] じゃない 。 | ...(This) {じゃない isn't} {わたし+の my} {字 handwriting}. | off
 * wait .6
