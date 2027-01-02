@@ -178,7 +178,7 @@ ken 250 plain hold,down hold=mop,l,70 from=right by=walk wear=uniform hat=rail
 &= before
 [station close time=dawn] Sora looks up at Mimi.
 * noise birds
-kid C plain hat=ears k=3.1 g=391
+kid C plain hat=oneear k=3.1 g=391
 ミミ> ソラ さん は 、 言[い]って=言う くれた=くれる 。 「 それ は 、 うるさい ね 」 。 | {ソラ Sora} {言って+くれた said} (it) to (me). "{それ That} is {うるさい noisy}, isn't it." | think
 &= good | 隣[となり] の ベンチ | The Next Bench | 言えません is "I can't say it", and 言いません is "I won't". Mimi said "can't", and "yet", and Ken heard both words.
 ^ 「 言[い]えません 」 は 、 言[い]いたい けれど できない とき の 言葉[ことば] です 。 「 言[い]いません 」 は 、 言[い]わない と 決[き]めた とき の 言葉[ことば] です 。 ケン は 、 ミミ の 気持[きも]ち が わかりました 。

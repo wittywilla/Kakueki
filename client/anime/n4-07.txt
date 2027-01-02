@@ -156,7 +156,7 @@ mimi 120 happy down,hold hold=n4flaps,r,84
 ソラ> … 片方[かたほう] で 、 いい 。 | ...{片方 One side} is {いい fine}.
 * wait .6
 [station mid time=dawn] Sora puts on the hat. Their shoulders slowly come down.
-kid 170 plain hat=ears k=2.2 g=290
+kid 170 plain hat=oneear k=2.2 g=290
 * wait 1
 kid sleepy
 ソラ> … ふう 。 | ...{ふう Phew}.
@@ -165,7 +165,7 @@ kid sleepy
 * noise none
 * clock 8:10
 + bench 190 156 140 back
-kid 222 sleepy pose=sit hat=ears
+kid 222 sleepy pose=sit hat=oneear
 mimi 152 plain pose=sit
 * mark quiet
 * wait 2.4
@@ -191,7 +191,7 @@ ken 280 happy hip,hip wear=uniform hat=rail
 ^ 「 静[しず]か に して あげる 」 は 、 ソラ の ため に 自分[じぶん] が 静[しず]か に する こと です 。 「 静[しず]か に させる 」 は 、 ほか の 人[ひと] を 静[しず]か に する こと です 。 ミミ は 、 何[なに] も 聞[き]かないで 、 隣[となり] に いました 。
 [station wide time=dawn] Sora holds up a small sign for Ken to see.
 * noise platform
-kid 110 happy hold,hold hold=memo,both hat=ears
+kid 110 happy hold,hold hold=memo,both hat=oneear
 ken 240 plain wear=uniform hat=rail
 ソラ> ケン さん 、 かっこいい 。 | {ケン Ken}, (you) are {かっこいい cool}. | write
 * wait .5
@@ -204,7 +204,7 @@ ken cry
 [station wide time=dawn missed=1] Sora edges away from Mimi along the bench.
 * noise platform
 + bench 190 156 140 back
-kid 236 puzzled pose=sit hat=ears
+kid 236 puzzled pose=sit hat=oneear
 mimi 138 sweat pose=sit
 ソラ> … まだ 、 聞[き]かないで=聞く ね 。 | ...{聞かないで Don't ask} {まだ yet}, OK?
 * wait .8
@@ -221,7 +221,7 @@ mei 180 sweat mouth,mouth wear=overcoat hat=sun
 * sound boing
 * wait .5
 [station close time=dawn] Sora laughs.
-kid C laugh hat=ears k=3.1 g=391
+kid C laugh hat=oneear k=3.1 g=391
 ソラ> あはは ！ | {あはは Haha}!
 * react kid laugh
 * wait .6
@@ -230,7 +230,7 @@ kid C laugh hat=ears k=3.1 g=391
 [station wide time=dawn] Sora swings their legs on the bench beside Mimi.
 * noise birds
 + bench 190 156 140 back
-kid 222 plain pose=sit hat=ears
+kid 222 plain pose=sit hat=oneear
 mimi 152 plain pose=sit
 * wait .6
 ソラ> 家[いえ] は 、 音[おと] が いっぱい 。 学校[がっこう] も 、 音[おと] が いっぱい 。 | {家 Home} is {いっぱい full} of {音 noise}. {学校 School} is {いっぱい#2 full} of {音#2 noise}, {も too}.
@@ -242,7 +242,7 @@ mimi C happy
 ミミ> … うん 。 | ...{うん Mm-hm}. | whisper
 * wait .6
 [station close time=dawn] Sora looks up.
-kid C puzzled hat=ears k=3.1 g=391
+kid C puzzled hat=oneear k=3.1 g=391
 ソラ> うさぎ さん は 、 耳[みみ] が 大[おお]きい ね 。 … 全部[ぜんぶ] 、 聞[き]こえる の ？ | {うさぎ Rabbit}, (your) {耳 ears} are {大きい big}. ...Can (you) {聞こえる hear} {全部 everything}?
 [station close time=dawn] Mimi goes stiff.
 * noise none
@@ -254,7 +254,7 @@ mimi sad ears=down
 * wait 1
 [station close time=dawn] Sora thinks about it.
 * noise platform
-kid C plain hat=ears k=3.1 g=391
+kid C plain hat=oneear k=3.1 g=391
 * wait .8
 * mark noisy
 ソラ> … それ は 、 うるさい ね 。 | ...{それ That} is {うるさい noisy}, isn't it.
@@ -269,7 +269,7 @@ mimi cry
 * wait 1
 [station close time=dawn] Mimi wears the red hat. Their long ears stick straight out of the top.
 * noise birds
-mimi C cry hat=ears
+mimi C cry hat=oneear
 ミミ> 三年生[さんねんせい] の とき 、 だれ も 、 そう 言[い]って=言う くれなかった=くれる 。 | {とき When} (I) was in {三年生 third grade}, {だれ+も+言って+くれなかった nobody said} {そう that} (to me). | think
 * wait 1.2
 &= next | 三年生[さんねんせい] の とき 、 聞[き]いた こと | Heard in Third Grade
