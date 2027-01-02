@@ -67,7 +67,7 @@ quest('v-online', '網', 'ネット に つなぐ', 'Getting online', 'Passwords
     gap('Check it works in your phone.', 'この 携帯[けいたい] ＿＿ 使[つか]えます=使う か。', ['で', 'に', 'へ'], 'Will it work in this phone?|で marks the thing you use it with.')),
 }),
 quest('v-luggage', '荷', '荷物[にもつ] を 預[あず]ける', 'Travel without the bag', 'Send it ahead, or leave it behind.', {
-  send: part('N4', 'post', 'rabbit', 'Send your suitcase ahead', 'You\'re going from Tokyo to Kyoto by way of three temples and a mountain. The suitcase isn\'t keen.', 'Sent a suitcase to the next hotel', ['case', 'car', 'bunny'], ['かばんの一人旅', 'The suitcase travels alone', 'cheer', 'It\'ll be waiting in Kyoto, well rested.'],
+  send: part('N4', 'post', 'rabbit', 'Send your suitcase ahead', 'You\'re going from Tokyo to Kyoto by way of three temples and a mountain. The suitcase isn\'t keen.', 'Sent a suitcase to the next hotel', ['case', 'truck', 'bunny'], ['かばんの一人旅', 'The suitcase travels alone', 'cheer', 'It\'ll be waiting in Kyoto, well rested.'],
     gap('Say what you want.', 'この 荷物[にもつ] を 京都[きょうと] の ホテル に ＿＿ です。', ['送[おく]りたい=送る', '飲[の]みたい=飲む', '習[なら]いたい=習う'], 'I\'d like to send this bag to my hotel in Kyoto.|〜たいです says what you want to do.'),
     fillIn('Fill in the label for Robin.', ['Robin is going to the Momiji Hotel in Kyoto', 'Arriving there on the 14th', 'The bag holds clothes'], ['お届[とど]け先[さき]', 'Deliver to', 'もみじ ホテル', '東京駅[とうきょうえき]', 'ロビン'], ['お届[とど]け 希望日[きぼうび]', 'Delivery date', '十四日[じゅうよっか]', '四日[よっか]', '二十四日[にじゅうよっか]'], ['品名[ひんめい]', 'Contents', '衣類[いるい]', '食品[しょくひん]', '書類[しょるい]']),
     say('店員', '壊[こわ]れやすい もの は 入[はい]って=入る います か。', 'Is there anything fragile in it?'),
