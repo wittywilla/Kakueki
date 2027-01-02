@@ -8,7 +8,7 @@
 その 日[ひ] に 残[のこ]った パン を 集[あつ]めて 、 夜[よる] 八時[はちじ] から 半額[はんがく] で 売[う]る の だ 。|They gather up the day's leftover bread and sell it at half price from eight in the evening.
 
 仕事帰[しごとがえ]り の 人[ひと] に 人気[にんき] で 、 一時間[いちじかん] も しない うち に 売[う]り切[き]れて しまう と いう 。|It's popular with people on their way home from work, and apparently sells out in under an hour.
-捨[す]てる パン は 、 先月[せんげつ] に 比[くら]べて 九割[きゅうわり] も 減[へ]った 。|The amount of bread thrown away has fallen by ninety per cent compared with last month.
+捨[す]てる パン は 、 先月[せんげつ] に 比[くら]べて 九割[きゅうわり] も 減[へ]った 。|The amount of bread thrown away has fallen by ninety percent compared with last month.
 
 ある 店主[てんしゅ] は 、 こう 語[かた]る 。|One shop owner puts it like this.
 「 一生[いっしょう]懸命[けんめい] 焼[や]いた パン を 捨[す]てる の は 、 本当[ほんとう] に つらかった 。 今[いま] は 、 安心[あんしん] して 焼[や]く こと が できます 。 」|"It was so hard to throw away bread I'd put my heart into. Now I can bake with an easy mind."
@@ -19,25 +19,25 @@
 ?9 どんな 問題[もんだい] が あります か 。 | 昼[ひる] に 買[か]わない 客[きゃく] が いる | パン が まずく なった | 店[みせ] が 閉[し]まった
 * 食[た]べ物[もの] を 無駄[むだ] に しない ため に 、 何[なに] か して います か 。|Do you do anything to avoid wasting food?
 + 買[か]い物[もの] の 前[まえ] に 、 冷蔵庫[れいぞうこ] の 中[なか] を 確認[かくにん] する ように して います 。|I make sure I check the fridge before I go shopping.
-+ 余[あま]った 料理[りょうり] は 、 次[つぎ] の 日[ひ] の お弁当[べんとう] に します 。|I turn leftovers into the next day's packed lunch.
++ 余[あま]った 料理[りょうり] は 、 次[つぎ] の 日[ひ] の お弁当[べんとう] に します 。|I turn leftovers into the next day's boxed lunch.
 + 気[き] を つけて いる つもり です が 、 つい 買[か]いすぎて しまいます 。|I do try to be careful, but I can't help buying too much.
 ~ Articles end in だ and 〜る, without です or ます. 〜という at the end of a sentence means "it is said that".
 
-@ w-n3-trains | N3 | Trains | Feature | 一両[いちりょう] だけ の 電車[でんしゃ]|The one-carriage train | train-in | ゲンさん
-山[やま] の 中[なか] を 、 一両[いちりょう] だけ の 電車[でんしゃ] が 走[はし]って いる 。|Through the mountains runs a train with just one carriage.
+@ w-n3-trains | N3 | Trains | Feature | 一両[いちりょう] だけ の 電車[でんしゃ]|The one-car train | train-in | ゲンさん
+山[やま] の 中[なか] を 、 一両[いちりょう] だけ の 電車[でんしゃ] が 走[はし]って いる 。|Through the mountains runs a train with just one car.
 乗客[じょうきゃく] が 減[へ]り続[つづ]け 、 五年[ごねん] 前[まえ] に は なくなる はず だった 路線[ろせん] だ 。|Passenger numbers kept falling, and the line was supposed to close five years ago.
 
 救[すく]った の は 、 地元[じもと] の 高校生[こうこうせい] たち だった 。|It was saved by local high school students.
 「 電車[でんしゃ] が なくなったら 、 学校[がっこう] に 通[かよ]えない 」 。 彼[かれ]ら は 駅[えき] を 掃除[そうじ] し 、 花[はな] を 植[う]え 、 車内[しゃない] で 小[ちい]さな 音楽会[おんがくかい] を 開[ひら]いた 。|"Without the train, we can't get to school." They cleaned the stations, planted flowers, and held little concerts on board.
 
-その 様子[ようす] が 話題[わだい] に なり 、 週末[しゅうまつ] に は 遠[とお]く から 客[きゃく] が 来[く]る ように なった 。|People started talking about it, and passengers began to come from far away at weekends.
+その 様子[ようす] が 話題[わだい] に なり 、 週末[しゅうまつ] に は 遠[とお]く から 客[きゃく] が 来[く]る ように なった 。|People started talking about it, and passengers began to come from far away on weekends.
 
 %% 一日[いちにち] の 乗客数[じょうきゃくすう]|Passengers a day | 
 % 五年[ごねん] 前[まえ] | Five years ago | 48
 % 三年[さんねん] 前[まえ] | Three years ago | 95
 % 今年[ことし] | This year | 210
 
-最初[さいしょ] の 高校生[こうこうせい] たち は 、 もう 卒業[そつぎょう] した 。|The first students have already left school.
+最初[さいしょ] の 高校生[こうこうせい] たち は 、 もう 卒業[そつぎょう] した 。|The first students have already graduated.
 しかし 、 そのうち の 一人[ひとり] は 今[いま] 、 この 電車[でんしゃ] を 運転[うんてん] して いる 。|But one of them now drives this very train.
 「 毎朝[まいあさ] 、 後輩[こうはい] たち を 乗[の]せる の が 楽[たの]しみ です 」 と 笑[わら]った 。|"I look forward to picking up the younger students every morning," the driver says with a smile.
 ?2 この 路線[ろせん] は 、 五年[ごねん] 前[まえ] どう なる 予定[よてい] でした か 。 | なくなる | 新[あたら]しく なる | 長[なが]く なる
@@ -48,7 +48,7 @@
 + バス です 。 車[くるま] を 持[も]って いない ので 。|The bus, because I don't have a car.
 + 小[ちい]さい 本屋[ほんや] です 。 もう 一軒[いっけん] しか 残[のこ]って いません 。|A little bookshop. It's the only one left.
 
-@ w-n3-seasons | N3 | Seasons | Living | 桜[さくら] の 日[ひ] を 当[あ]てる 人[ひと]|The person who predicts the blossom | park-room | 森
+@ w-n3-seasons | N3 | Seasons | Living | 桜[さくら] の 日[ひ] を 当[あ]てる 人[ひと]|The person who predicts the blossoms | park-room | 森
 春[はる] が 近[ちか]づく と 、 「 桜[さくら] は いつ 咲[さ]きます か 」 と いう 電話[でんわ] が 鳴[な]り始[はじ]める 。|As spring draws near, the phone starts ringing: "When will the cherry trees bloom?"
 答[こた]える の は 、 公園[こうえん] で 三十年[さんじゅうねん] 働[はたら]く 木村[きむら]さん だ 。|The one who answers is Kimura, who's worked at the park for thirty years.
 
@@ -59,8 +59,8 @@
 去年[きょねん] は 、 コンピューター の 予想[よそう] は 二日[ふつか] ずれた が 、 木村[きむら]さん は ぴったり 当[あ]てた 。|Last year, the computer was two days out, but Kimura got it exactly right.
 
 「 花[はな] は 、 急[いそ]がせて も 咲[さ]きません 。 人[ひと] も 同[おな]じ です ね 」 と 木村[きむら]さん は 話[はな]す 。|"You can't hurry a flower into bloom. People are the same," says Kimura.
-今年[ことし] の 予想[よそう] は 、 三月[さんがつ] 二十八日[にじゅうはちにち] 。|This year's prediction is 28 March.
-本人[ほんにん] は その 日[ひ] 、 仕事[しごと] を 休[やす]んで 、 家族[かぞく] と お花見[はなみ] を する つもり だ 。|That day, Kimura plans to take time off and have a picnic under the blossom with the family.
+今年[ことし] の 予想[よそう] は 、 三月[さんがつ] 二十八日[にじゅうはちにち] 。|This year's prediction is March 28.
+本人[ほんにん] は その 日[ひ] 、 仕事[しごと] を 休[やす]んで 、 家族[かぞく] と お花見[はなみ] を する つもり だ 。|That day, Kimura plans to take time off and have a picnic under the blossoms with the family.
 ?3 木村[きむら]さん は 毎朝[まいあさ] 何[なに] を します か 。 | つぼみ の 大[おお]きさ を 書[か]く | 桜[さくら] の 写真[しゃしん] を 送[おく]る | 電話[でんわ] を かける
 ?6 去年[きょねん] の 予想[よそう] は どう でした か 。 | コンピューター より 正[ただ]しかった | 二日[ふつか] 遅[おく]れた | 大[おお]きく 外[はず]れた
 ?7 木村[きむら]さん の 言葉[ことば] の 意味[いみ] は どれ です か 。 | 人[ひと] も 急[いそ]がせない ほう が いい | 花[はな] は 早[はや]く 咲[さ]かせる べき だ | 人[ひと] は 花[はな] が 好[す]き だ
@@ -70,8 +70,8 @@
 + 料理[りょうり] です 。 急[いそ]ぐ と 、 必[かなら]ず 失敗[しっぱい] します 。|Cooking. When I hurry, it always goes wrong.
 
 @ w-n3-animals | N3 | Animals | Science corner | カラス は 顔[かお] を 覚[おぼ]える|Crows never forget a face | park-room | 先生
-ごみ を 散[ち]らかす カラス は 、 町[まち] の 嫌[きら]われ者[もの] だ 。|Crows scatter rubbish about, and nobody in town likes them.
-しかし 、 実[じつ] は 非常[ひじょう] に 頭[あたま] の いい 鳥[とり] だ と いう こと を 、 ご存[ぞん]じ だろう か 。|But did you know that they're actually very clever birds?
+ごみ を 散[ち]らかす カラス は 、 町[まち] の 嫌[きら]われ者[もの] だ 。|Crows scatter trash about, and nobody in town likes them.
+しかし 、 実[じつ] は 非常[ひじょう] に 頭[あたま] の いい 鳥[とり] だ と いう こと を 、 ご存[ぞん]じ だろう か 。|But did you know that they're actually very smart birds?
 
 カラス は 、 人[ひと] の 顔[かお] を 見分[みわ]ける こと が できる 。|Crows can tell people's faces apart.
 自分[じぶん] を いじめた 人[ひと] の 顔[かお] を 覚[おぼ]えて いて 、 何年[なんねん] も 後[あと] に 鳴[な]いて 仲間[なかま] に 知[し]らせる こと も ある 。|They remember the face of anyone who's been cruel to them, and may cry out to warn the others even years later.
@@ -79,14 +79,14 @@
 道具[どうぐ] も 使[つか]う 。|They use tools, too.
 硬[かた]い 木[き] の 実[み] を 道路[どうろ] に 置[お]いて 、 車[くるま] に 割[わ]らせる カラス も いる の だ 。|Some even put hard nuts on the road and let cars crack them.
 
-では 、 ごみ を 守[まも]る に は どう すれば いい の か 。|So how can we protect our rubbish?
+では 、 ごみ を 守[まも]る に は どう すれば いい の か 。|So how can we protect our trash?
 カラス は におい で は なく 、 目[め] で 食[た]べ物[もの] を 探[さが]す 。 つまり 、 中[なか] が 見[み]えなければ いい わけ だ 。|Crows look for food with their eyes, not by smell. In other words, they just mustn't be able to see inside.
 新聞紙[しんぶんし] で 包[つつ]む だけ で も 、 効果[こうか] が ある 。|Simply wrapping it in newspaper helps.
 この 新聞[しんぶん] も 、 読[よ]み終[お]わったら ぜひ 使[つか]って ほしい 。|Once you've finished this one, please do put it to use.
-?4 カラス は 、 いじめた 人[ひと] を どう します か 。 | 顔[かお] を 覚[おぼ]えて いる | すぐ に 忘[わす]れる | 友達[ともだち] に なる
+?4 カラス は 、 いじめた 人[ひと] の 何[なに] を 覚[おぼ]えて います か 。 | 顔[かお] | 声[こえ] | 名前[なまえ]
 ?6 カラス は どう やって 木[き] の 実[み] を 割[わ]ります か 。 | 車[くるま] に 割[わ]らせる | 石[いし] で たたく | 水[みず] に 入[い]れる
 ?8 ごみ を 守[まも]る ため に 、 何[なに] が 大切[たいせつ] です か 。 | 中[なか] を 見[み]せない こと | におい を 消[け]す こと | 早[はや]く 出[だ]す こと
-* あなた が 「 頭[あたま] が いい 」 と 思[おも]う 動物[どうぶつ] は 何[なん] です か 。|Which animal do you think is clever?
+* あなた が 「 頭[あたま] が いい 」 と 思[おも]う 動物[どうぶつ] は 何[なん] です か 。|Which animal do you think is smart?
 + 犬[いぬ] です 。 人[ひと] の 気持[きも]ち が 分[わ]かる ような 気[き] が します 。|Dogs. I feel as if they understand how people feel.
 + 猫[ねこ] です 。 働[はたら]かなくて も 、 ご飯[はん] が もらえます から 。|Cats, because they get fed without working.
 + カラス です 。 この 記事[きじ] を 読[よ]んで 、 びっくり しました 。|Crows. I was amazed when I read this article.
@@ -116,21 +116,21 @@
 * 休[やす]み が もう 一日[いちにち] 増[ふ]えたら 、 何[なに] を したい です か 。|If you had one more day off, what would you do?
 + 何[なに] も しない で 、 ゆっくり 寝[ね]たい です 。|I'd do nothing and have a good long sleep.
 + 前[まえ] から やりたかった こと を 始[はじ]めたい です 。|I'd start something I've wanted to do for ages.
-+ 休[やす]み より 、 毎日[まいにち] 早[はや]く 帰[かえ]れる ほう が いい です 。|I'd sooner go home early every day than have more days off.
++ 休[やす]み より 、 毎日[まいにち] 早[はや]く 帰[かえ]れる ほう が いい です 。|I'd rather go home early every day than have more days off.
 
 @ w-n3-tech | N3 | Technology | Opinion | 地図[ちず] を 見[み]ない 日[ひ]|A day without the map | street-room | 佐藤
-先日[せんじつ] 、 携帯[けいたい] を 家[いえ] に 忘[わす]れた まま 出[で]かけて しまった 。|The other day, I went out and left my phone at home.
-友人[ゆうじん] の 新[あたら]しい 家[いえ] へ 行[い]く 途中[とちゅう] で 、 それ に 気[き]がついた 。|I realised on my way to a friend's new house.
+先日[せんじつ] 、 携帯[けいたい] を 家[いえ] に 置[お]いた まま 出[で]かけて しまった 。|The other day, I went out and left my phone at home.
+友人[ゆうじん] の 新[あたら]しい 家[いえ] へ 行[い]く 途中[とちゅう] で 、 それ に 気[き]がついた 。|I realized on my way to a friend's new house.
 
 地図[ちず] が ない と 、 どこ へ 行[い]けば いい の か 、 まったく 分[わ]からない 。|Without a map, I had no idea where to go.
-しかたなく 、 交番[こうばん] や 店[みせ] の 人[ひと] に 道[みち] を 聞[き]きながら 歩[ある]いた 。|There was nothing for it but to walk along asking the way at police boxes and shops.
+しかたなく 、 交番[こうばん] や 店[みせ] の 人[ひと] に 道[みち] を 聞[き]きながら 歩[ある]いた 。|I had no choice but to walk along asking for directions at police boxes and shops.
 
 すると 、 不思議[ふしぎ] な こと に 、 町[まち] が いつも と 違[ちが]って 見[み]えた 。|And then, strangely enough, the town looked different.
 古[ふる]い 看板[かんばん] 、 焼[や]きたて の パン の 匂[にお]い 、 猫[ねこ] の 集[あつ]まる 階段[かいだん] 。|Old shop signs, the smell of fresh bread, steps where the cats gather.
 画面[がめん] ばかり 見[み]て いたら 、 気[き]がつかなかった だろう 。|If I'd been staring at a screen, I'd never have noticed.
 
 約束[やくそく] の 時間[じかん] に は 、 三十分[さんじゅっぷん] も 遅[おく]れた 。|I was half an hour late.
-しかし 、 友人[ゆうじん] に 町[まち] の 話[はなし] を したら 、 「 私[わたし] より 詳[くわ]しい ね 」 と 笑[わら]われた 。|But when I told my friend about the neighbourhood, they laughed and said I knew it better than they did.
+しかし 、 友人[ゆうじん] に 町[まち] の 話[はなし] を したら 、 「 私[わたし] より 詳[くわ]しい ね 」 と 笑[わら]われた 。|But when I told my friend about the neighborhood, they laughed and said I knew it better than they did.
 ?1 何[なに] が ありました か 。 | 携帯[けいたい] を 忘[わす]れた | 道[みち] が なくなった | 友人[ゆうじん] が 来[こ]なかった
 ?4 どう やって 行[い]きました か 。 | 人[ひと] に 道[みち] を 聞[き]いた | 地図[ちず] を 買[か]った | タクシー に 乗[の]った
 ?7 この 人[ひと] が 言[い]いたい こと は 何[なん] です か 。 | 画面[がめん] を 見[み]ない と 、 気[き]がつく こと が ある | 携帯[けいたい] は いつも 必要[ひつよう] だ | 約束[やくそく] は 守[まも]る べき だ
@@ -141,17 +141,17 @@
 
 @ w-n3-town | N3 | Our town | Town news | 空[あ]き家[や] が みんな の 家[いえ] に|An empty house for everyone | home-room | アオイ
 十年[じゅうねん] も 空[あ]いて いた 古[ふる]い 家[いえ] に 、 明[あ]かり が 戻[もど]った 。|The lights are back on in an old house that had stood empty for ten years.
-名前[なまえ] は 「 みんな の 家[いえ] 」 。 近所[きんじょ] の 人[ひと] なら 、 だれ でも 自由[じゆう] に 使[つか]える 。|It's called "Everyone's House", and anyone in the neighbourhood is free to use it.
+名前[なまえ] は 「 みんな の 家[いえ] 」 。 近所[きんじょ] の 人[ひと] なら 、 だれ でも 自由[じゆう] に 使[つか]える 。|It's called "Everyone's House", and anyone in the neighborhood is free to use it.
 
-きっかけ は 、 一人[ひとり] の 小学生[しょうがくせい] の 質問[しつもん] だった 。|It all began with a question from a primary school pupil.
+きっかけ は 、 一人[ひとり] の 小学生[しょうがくせい] の 質問[しつもん] だった 。|It all began with a question from an elementary school student.
 「 どうして だれ も 使[つか]わない 家[いえ] が ある のに 、 遊[あそ]ぶ 場所[ばしょ] が ない の ？ 」|"Why are there houses nobody uses, but nowhere for us to play?"
-それ を 聞[き]いた 大人[おとな] たち が 、 持[も]ち主[ぬし] に 相談[そうだん] し 、 半年[はんとし] かけて 直[なお]した の だ 。|The adults who heard it talked to the owner, and spent six months doing it up.
+それ を 聞[き]いた 大人[おとな] たち が 、 持[も]ち主[ぬし] に 相談[そうだん] し 、 半年[はんとし] かけて 直[なお]した の だ 。|The adults who heard it talked to the owner, and spent six months fixing it up.
 
 今[いま] で は 、 昼[ひる] は お年寄[としよ]り が お茶[ちゃ] を 飲[の]み 、 夕方[ゆうがた] に なる と 子供[こども] たち が 宿題[しゅくだい] を し に 来[く]る 。|Now older people drink tea there in the daytime, and children come in the evening to do their homework.
 算数[さんすう] を 教[おし]える 人[ひと] も いれば 、 逆[ぎゃく] に 、 携帯[けいたい] の 使[つか]い方[かた] を 教[おそ]わる 人[ひと] も いる 。|Some of them teach arithmetic, while others get lessons in using their phones.
 
 持[も]ち主[ぬし] の 男性[だんせい] は 、 「 家[いえ] も 喜[よろこ]んで いる と 思[おも]います 」 と 目[め] を 細[ほそ]めた 。|"I think the house is happy, too," said the owner with a smile.
-あの 小学生[しょうがくせい] の 次[つぎ] の 質問[しつもん] は 、 「 どうして 大人[おとな] は 昼寝[ひるね] して いい の ？ 」 だ そう だ 。|As for that pupil, the next question is, "Why are grown-ups allowed to nap?"
+あの 小学生[しょうがくせい] の 次[つぎ] の 質問[しつもん] は 、 「 どうして 大人[おとな] は 昼寝[ひるね] して いい の ？ 」 だ そう だ 。|As for that student, the next question is, "Why are grown-ups allowed to nap?"
 ?2 だれ が この 家[いえ] を 使[つか]えます か 。 | 近所[きんじょ] の 人[ひと] なら だれ でも | 小学生[しょうがくせい] だけ | 持[も]ち主[ぬし] の 家族[かぞく]
 ?4 小学生[しょうがくせい] は 何[なに] を 不思議[ふしぎ] に 思[おも]いました か 。 | 空[あ]いた 家[いえ] は ある のに 、 遊[あそ]ぶ 場所[ばしょ] が ない こと | 家[いえ] が とても 古[ふる]い こと | 大人[おとな] が いつも 忙[いそが]しい こと
 ?7 お年寄[としよ]り は 子供[こども] たち から 何[なに] を 教[おそ]わって います か 。 | 携帯[けいたい] の 使[つか]い方[かた] | 算数[さんすう] | お茶[ちゃ] の 入[い]れ方[かた]
@@ -162,7 +162,7 @@
 
 @ w-n3-language | N3 | Language | Culture | 雨[あめ] の 名前[なまえ] は いくつ ある ？|How many words for rain? | street-room | ハナ
 日本語[にほんご] に は 、 雨[あめ] を 表[あらわ]す 言葉[ことば] が 四百[よんひゃく] 以上[いじょう] ある と 言[い]われて いる 。|Japanese is said to have more than four hundred words for rain.
-雨[あめ] の 多[おお]い 国[くに] ならでは の こと だろう 。|Only to be expected, perhaps, in such a rainy country.
+雨[あめ] の 多[おお]い 国[くに] だ から こそ だろう 。|Perhaps it's precisely because it rains so much here.
 
 春[はる] に 静[しず]か に 降[ふ]る 雨[あめ] は 「 春雨[はるさめ] 」 、 夏[なつ] の 夕方[ゆうがた] に 急[きゅう] に 降[ふ]る 雨[あめ] は 「 夕立[ゆうだち] 」 と いう 。|Soft spring rain is harusame. A sudden shower on a summer evening is yūdachi.
 晴[は]れて いる のに 降[ふ]る 雨[あめ] は 、 「 狐[きつね] の 嫁入[よめい]り 」 だ 。|Rain that falls while the sun's shining is "a fox's wedding".

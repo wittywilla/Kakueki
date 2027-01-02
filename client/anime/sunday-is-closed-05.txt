@@ -141,7 +141,7 @@ maimai 110 love
 * wait 1.4
 マテオ> みんな は 、 毎日[まいにち] 、 これ です か 。 いい です ね … 。 | {みんな Everybody} (gets) {これ this} {毎日 every day}? (That) {です#2 is} {いい nice}...
 * wait .8
-&= oops | 寒[さむ]い 、 冷[つめ]たい | Cold (Weather), Cold (Things) | 寒い is for the weather, and 冷たい is for things you touch. Water, hands and ice cream are 冷たい. Winter is 寒い.
+&= oops for=2 | 寒[さむ]い 、 冷[つめ]たい | Cold (Weather), Cold (Things) | 寒い is for the weather, and 冷たい is for things you touch. Water, hands and ice cream are 冷たい. Winter is 寒い.
 ^ 冬[ふゆ] は 「 寒[さむ]い 」 です 。 水[みず] は 「 冷[つめ]たい 」 です 。
 [xn5batbath wide time=evening] Maimai puts the end of their foot into the tub, to check.
 * noise crickets

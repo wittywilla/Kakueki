@@ -146,7 +146,7 @@ gran love
 gran laugh
 * react gran laugh
 うめ> はい 、 お茶[ちゃ] も ！ | {はい Yes}, {お茶 tea}, {も too}!
-&= oops | 忘[わす]れ物[もの] です | Something Left Behind | さようなら sounds final, even to a friend. また、来てください is the warm way to see somebody off.
+&= oops for=2 | 忘[わす]れ物[もの] です | Something Left Behind | さようなら sounds final, even to a friend. また、来てください is the warm way to see somebody off.
 ^ 「 さようなら 」 は 、 少[すこ]し さびしい です 。 「 また 、 来[き]て ください 」 は 、 うれしい です ね 。
 [xn5bcornerwet wide] Ume walks out. The blue umbrella is still in Nozomi's hand.
 + xn5bstand8 196 174 90 back

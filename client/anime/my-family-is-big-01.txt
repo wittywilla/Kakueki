@@ -187,7 +187,7 @@ mitsu 120 happy k=.86 feet=slippers
 * wait .6
 だれか> ありがとう ！ | {ありがとう Thank you}! | off
 * wait .8
-&= oops | けっこう です | No, Thank You | いいえ、けっこうです turns down something you're offered. Nobody was offering anything here: somebody was asking. To hand something over, say はい、どうぞ.
+&= oops for=2 | けっこう です | No, Thank You | いいえ、けっこうです turns down something you're offered. Nobody was offering anything here: somebody was asking. To hand something over, say はい、どうぞ.
 ^ 「 どうぞ 」 は 、 何[なに]か を あげる 時[とき] の 言葉[ことば] です 。
 [xn5bhallused wide] Something comes out under the door, very politely. It's a green leaf.
 * noise none

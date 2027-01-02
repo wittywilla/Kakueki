@@ -119,7 +119,7 @@ yagi 250 happy
 ヤギさん> まだ 、 です か 。 … いい です ね 。 まだ 。 | {まだ Not yet}, {です is} (it)? ...(That) {です#2 is} {いい nice}. {まだ#2 Not yet}.
 haiiro puzzled
 * wait 1
-&= oops | 赤[あか]い … 魚[さかな] ？ | A Red... Fish? | まだ、ありません would be "not yet". If you say たくさん, somebody's going to ask to hear one.
+&= oops for=2 | 赤[あか]い … 魚[さかな] ？ | A Red... Fish? | まだ、ありません would be "not yet". If you say たくさん, somebody's going to ask to hear one.
 ^ 「 たくさん あります 」 と 言[い]う と 、 「 一[ひと]つ 、 話[はな]して ください 」 と 言[い]われます 。
 [xn5bcolors mid] The cat's eyes go left, then right. They're making it up as they go along.
 * noise home

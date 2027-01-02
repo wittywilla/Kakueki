@@ -123,7 +123,7 @@ hoshiro 250 sweat g=232 hold=xn5bwriting,both,80
 * wait .8
 hoshiro happy
 * wait .8
-&= oops | まだ 、 白[しろ]い です | Still White | 何も、書かないでください is "please don't write anything". That would make thirty-one blank pages. 「元気ですか」と書いてください is "please write 'How are you?'".
+&= oops for=2 | まだ 、 白[しろ]い です | Still White | 何も、書かないでください is "please don't write anything". That would make thirty-one blank pages. 「元気ですか」と書いてください is "please write 'How are you?'".
 ^ 白[しろ]い 紙[かみ] が 、 三十年[さんじゅうねん] です 。 今年[ことし] は 、 言葉[ことば] を 書[か]きます 。
 [xn5bcolors wide] The owl, the cat and the goat all stare at the white paper on the floor. Nobody moves.
 * noise none

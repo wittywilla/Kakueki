@@ -162,7 +162,7 @@ kuro 250 cry
 haiiro laugh
 はいいろ> おかえり なさい ！ | {おかえり+なさい Welcome home}!
 * wait 1
-&= oops | いってらっしゃい ！ | Have a Good Day! | To ただいま, you say おかえりなさい. いってらっしゃい is for somebody who's leaving, and いらっしゃいませ is for customers.
+&= oops for=2 | いってらっしゃい ！ | Have a Good Day! | To ただいま, you say おかえりなさい. いってらっしゃい is for somebody who's leaving, and いらっしゃいませ is for customers.
 ^ 帰[かえ]った 人[ひと] に は 、 「 おかえり なさい 」 と 言[い]います 。
 [xn5bdarkalley wide] The crow turns around politely and starts to leave again. The cat runs after him.
 * noise evening

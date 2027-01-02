@@ -148,7 +148,7 @@ haiiro laugh
 はいいろ> はい 。 | {はい Yes}.
 yagi happy
 * wait 1
-&= oops | 温[あたた]かい お茶[ちゃ] | Hot Tea | 楽しい is having a good time, and うれしい is being happy about something. You can cry from うれしい. Nobody cries from cold tea.
+&= oops for=2 | 温[あたた]かい お茶[ちゃ] | Hot Tea | 楽しい is having a good time, and うれしい is being happy about something. You can cry from うれしい. Nobody cries from cold tea.
 ^ うれしい 時[とき] に 、 泣[な]く 人[ひと] も います 。
 [xn5bcolors mid] Yagi gives the cat a cup of tea. This time it really is hot.
 * noise rain

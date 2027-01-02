@@ -137,7 +137,7 @@ isamu love
 * wait 1.4
 白田> 孫[まご] の 絵[え] です 。 | (It) {です is} (my) {孫 grandchild}'s {絵 picture}. | off
 ミケ> … わたし です か 。 | ...{です Is} (it) {わたし me}? | off
-&= oops | わたし の です ！ | Mine! | わたしの傘じゃありません means "it's not my umbrella". Kuroda was only shy, and it didn't last long.
+&= oops for=2 | わたし の です ！ | Mine! | わたしの傘じゃありません means "it's not my umbrella". Kuroda was only shy, and it didn't last long.
 ^ 黒田[くろだ] さん は 、 少[すこ]し 恥[は]ずかしかった です 。 でも 、 大切[たいせつ] な 傘[かさ] です 。
 [xn5bcorner wide] Shirota has opened his own umbrella and is showing it to everybody, very proud. Kuroda watches from the side.
 + xn5bstand6 262 174 80 back

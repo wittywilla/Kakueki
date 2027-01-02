@@ -127,7 +127,7 @@ pon 186 cry
 ポン> 六[ろく] です ！ わたし は 、 六[ろく] です ！ | {六 Six}! {わたし I} {です#2 am} (number) {六#2 six}!
 * sound sparkle
 * wait 1.2
-&= oops | 「 ポ 」 … 「 ン 」 … | Po... n... | 六 by itself is the number six, and 六人 is six people. In this family, 六 is one person.
+&= oops for=2 | 「 ポ 」 … 「 ン 」 … | Po... n... | 六 by itself is the number six, and 六人 is six people. In this family, 六 is one person.
 ^ 「 六[ろく] 」 は 数[かず] です 。 「 六人[ろくにん] 」 は 人[ひと] の 数[かず] です 。
 [xn5bhall mid] Pon reads it again. And again. Mitsu reads it with him.
 * noise home

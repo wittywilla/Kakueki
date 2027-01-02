@@ -157,7 +157,7 @@ samuel 250 plain
 サムエルさん> ここ は 、 左[ひだり] の うち です 。 | {ここ This} {です is} the {うち house} on the {左 left}.
 yui shock
 サムエルさん> わたし の 手紙[てがみ] じゃ ない です 。 | (It) {じゃ+ない+です isn't} {わたし+の my} {手紙 letter}.
-&= oops | よかった ！ | Hooray! | はい、そうです is "yes, it is". Yui didn't want to make him sad. But he read the front for himself.
+&= oops for=2 | よかった ！ | Hooray! | はい、そうです is "yes, it is". Yui didn't want to make him sad. But he read the front for himself.
 ^ ゆい さん は 、 やさしい です 。 でも 、 「 わかりません 」 は 、 もっと やさしい です 。
 [xn5bdooropen wide] The old man dances right out of the door with the letter over his head.
 * noise birds

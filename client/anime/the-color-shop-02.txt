@@ -130,7 +130,7 @@ penny love
 ペニー> … 飛[と]べます=飛ぶ 。 わたし 、 毎日[まいにち] 、 飛[と]びます=飛ぶ ！ | ...(I) {飛べます can fly}. {わたし I} {飛びます fly} {毎日 every day}!
 * sound sparkle
 * wait 1
-&= oops | 一回[いっかい] だけ | Just Once | 海の中で飛べます is "you can fly in the sea". Over the sea is a different matter.
+&= oops for=2 | 一回[いっかい] だけ | Just Once | 海の中で飛べます is "you can fly in the sea". Over the sea is a different matter.
 ^ 空[そら] は 、 ちょっと むずかしい です 。 でも 、 海[うみ] の 中[なか] で は 、 とても 速[はや]い です 。
 [xn5bcolors wide] The penguin jumps as high as they can, with both wings going. It isn't very high.
 * noise home

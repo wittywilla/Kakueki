@@ -140,7 +140,7 @@ maimai 96 proud
 * wait 1.6
 shibao laugh
 しばお> ゆっくり で いい です よ 。 | {ゆっくり Slow} {です is} {いい fine}, you know.
-&= oops | 大[おお]きい 針[はり] | A Big Hook | いりません means "I don't need it". Maimai asked for a hook instead, and then thought about it.
+&= oops for=2 | 大[おお]きい 針[はり] | A Big Hook | いりません means "I don't need it". Maimai asked for a hook instead, and then thought about it.
 ^ しばお さん は 、 少[すこ]し びっくり しました 。 でも 、 マイマイ も 、 魚[さかな] が 好[す]き です 。
 [n5river mid] Shibao's ears go flat. Maimai looks at him, then at the water, then back at him.
 maimai 92 happy

@@ -126,7 +126,7 @@ nozomi 110 shock from=left by=walk in=1.2 hat=rail
 mike sweat
 * wait 1
 ミケ> … ニャー 。 | ...{ニャー Meow}.
-&= oops | 寝[ね]て=寝る いました=いる | (Nozomi) Was Sleeping | 寝ています is sleeping. Nozomi said so, and then it came true.
+&= oops for=2 | 寝[ね]て=寝る いました=いる | (Nozomi) Was Sleeping | 寝ています is sleeping. Nozomi said so, and then it came true.
 ^ 「 寝[ね]て います 」 と 言[い]いました 。 本当[ほんとう] に 、 寝[ね]ました 。
 [xn5bcornerlate wide] Nozomi is fast asleep on a bench. Mike pulls the blanket up over them.
 + bench 100 176 90 back

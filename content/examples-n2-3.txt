@@ -21,7 +21,7 @@
 - 彼[かれ] は {臙脂色[えんじいろ]} の ネクタイ を 締[し]めて いた 。|He was wearing a deep crimson tie.
 ! The kanji are rare. You'll usually see えんじ色.
 @ 鶯色|うぐいすいろ
-- この 和菓子[わがし] は {鶯色[うぐいすいろ]} の 粉[こな] が かかって いる 。|This Japanese sweet is dusted with a brownish-green powder.
+- この 和菓子[わがし] に は {鶯色[うぐいすいろ]} の 粉[こな] が かかって いる 。|This Japanese sweet is dusted with a brownish-green powder.
 ! The warbler itself is a dull brownish green. Many people picture a brighter green.
 @ 小豆色|あずきいろ
 - 駅前[えきまえ] に {小豆色[あずきいろ]} の 屋根[やね] の 家[いえ] が ある 。|There's a house with a red-bean brown roof in front of the station.
@@ -31,9 +31,9 @@
 - 昔[むかし] の 画家[がか] は 石[いし] を 砕[くだ]いて {顔料[がんりょう]} を 作[つく]った 。|Painters once made pigments by crushing stones.
 ! A 染料 soaks in. A 顔料 is a powder that sits on the surface.
 @ 染める|そめる
-- 夏休[なつやす]み に 髪[かみ] を 茶色[ちゃいろ] に {染[そ]めた} 。|I dyed my hair brown over the summer holidays.
+- 夏休[なつやす]み に 髪[かみ] を 茶色[ちゃいろ] に {染[そ]めた} 。|I dyed my hair brown over summer break.
 @ 鮮やか|あざやか
-- 秋[あき] に なる と 、 山[やま] が {鮮[あざ]やか} な 赤[あか] に 変[か]わる 。|In autumn the hills turn a vivid red.
+- 秋[あき] に なる と 、 山[やま] が {鮮[あざ]やか}な 赤[あか] に 変[か]わる 。|In autumn the hills turn a vivid red.
 @ 淡い|あわい
 - 部屋[へや] の 壁[かべ] を {淡[あわ]い} 緑色[みどりいろ] に 塗[ぬ]った 。|I painted the walls of my room a pale green.
 @ 色合い|いろあい
@@ -43,6 +43,6 @@
 @ 腹黒い|はらぐろい
 - 彼[かれ] は 笑顔[えがお] だ が 、 実[じつ] は {腹黒[はらぐろ]い} 。|He's all smiles, but he's really a schemer.
 @ 真っ赤な嘘|まっかなうそ
-- 病気[びょうき] だ と いう の は {真[ま]っ赤[か]な嘘[うそ]} だった 。|Being ill was an outright lie.
+- 病気[びょうき] だ と いう の は {真[ま]っ赤[か]な嘘[うそ]} だった 。|The story about being ill was an outright lie.
 @ 赤の他人|あかのたにん
 - {赤[あか]の他人[たにん]} に そこ まで 話[はな]す 必要[ひつよう] は ない 。|There's no need to tell a complete stranger that much.

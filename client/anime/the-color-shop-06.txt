@@ -137,7 +137,7 @@ haiiro 92 happy down,hold hold=xn5bjarred,r,70
 yagi 250 happy
 はいいろ> わたし の 色[いろ] です から 。 | {から Because} (it) {です is} {わたし+の my} {色 color}.
 * wait 1.4
-&= oops | 赤[あか] も いい です | Red Is Nice, Too | 灰色がいいです is "I'd like gray". 灰色はいいです often means "no gray, thanks". The cat tried the red on once more, just to be sure. It was raining.
+&= oops for=2 | 赤[あか] も いい です | Red Is Nice, Too | 灰色がいいです is "I'd like gray". 灰色はいいです often means "no gray, thanks". The cat tried the red on once more, just to be sure. It was raining.
 ^ 雨[あめ] の 日[ひ] 、 赤[あか] は 、 すぐ 消[き]えます 。
 [xn5bcolorfront wide weather=rain] The cat goes out with a bright red tail, just once.
 * noise heavy-rain

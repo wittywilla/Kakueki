@@ -106,7 +106,7 @@ yui 80 happy
 * move hat 256 182 in=1.6 by=drop
 * wait .6
 ゆい> やった ！ | {やった Hooray}!
-&= oops | 右[みぎ] … 左[ひだり] … | Right... Left... | Face to face, your left is the other person's right. Say whose left it is, and nobody has to do the sum.
+&= oops for=2 | 右[みぎ] … 左[ひだり] … | Right... Left... | Face to face, your left is the other person's right. Say whose left it is, and nobody has to do the sum.
 ^ 前[まえ] に いる 人[ひと] の 左[ひだり] は 、 わたし の 右[みぎ] です 。
 [xn5btwo wide] Daichi turns the flag to the left, to the right, and all the way around. Then he sneezes, and everything falls down at once.
 * noise wind

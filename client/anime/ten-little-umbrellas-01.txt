@@ -163,7 +163,7 @@ nozomi 72 happy down,out hold=xn5bopenorange,r,112 k=.94 g=192 hat=rail
 mike 240 love
 のぞみ> みんな 、 傘[かさ] の 下[した] です ね 。 | {みんな Everybody} {です is} {下 under} an {傘 umbrella}.
 * wait 1.4
-&= oops | 大[おお]きい 花[はな] | A Big Flower | かわいいですね asks you to agree. いいえ、小さいです says no, and calls the friend small. Kumada took it very seriously.
+&= oops for=2 | 大[おお]きい 花[はな] | A Big Flower | かわいいですね asks you to agree. いいえ、小さいです says no, and calls the friend small. Kumada took it very seriously.
 ^ 「 かわいい です ね 」 の 答[こた]え は 、 「 はい 、 かわいい です 」 です 。
 [xn5bparkrain wide weather=rain] Kumada looks at the flower, then stands up and makes a fist.
 + xn5bwetflower 184 190 120

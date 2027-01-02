@@ -144,7 +144,7 @@ baba 296 happy k=.66 hold,down hold=tea,l,60
 よつば> わたし も ！ | {わたし Me}, {も too}!
 * sound pop
 * wait 1
-&= oops | うさぎ です ね | A Rabbit, All Right | After はい, say 知っています, "I know him". 知りません goes with いいえ. Nobody in this family can keep a straight face, anyway.
+&= oops for=2 | うさぎ です ね | A Rabbit, All Right | After はい, say 知っています, "I know him". 知りません goes with いいえ. Nobody in this family can keep a straight face, anyway.
 ^ 「 はい 、 知[し]って います 」 。 「 いいえ 、 知[し]りません 」 。
 [xn5bnextdoor wide] They all nod, very seriously. Nobody believes it. Nobody ever has.
 * noise birds

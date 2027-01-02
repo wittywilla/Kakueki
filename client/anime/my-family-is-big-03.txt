@@ -124,7 +124,7 @@ papa 250 sweat k=1.3
 * sound cricket
 mitsu puzzled
 * wait 1
-&= oops | 九人[きゅうにん] です ね | Nine People, Right? | The photo has ten people in it: 十人います. 十 by itself is for things, and 九人 is one short.
+&= oops for=2 | 九人[きゅうにん] です ね | Nine People, Right? | The photo has ten people in it: 十人います. 十 by itself is for things, and 九人 is one short.
 ^ もう 一度[いちど] 、 見[み]て ください 。 赤[あか]い 帽子[ぼうし] の 子[こ] が います 。
 [xn5bdining mid] Dad answers very fast, and doesn't look at the photo at all.
 * noise home

@@ -167,7 +167,7 @@
         "こしょう"
       ],
       "answer": 1,
-      "explain": "Something you do every day is a habit: しゅうかん. よやく is a booking, such as a table at a restaurant."
+      "explain": "Something you do every day is a habit: しゅうかん. よやく is a reservation, such as a table at a restaurant."
     },
     {
       "id": "n4d-l-13",
@@ -243,12 +243,12 @@
       "id": "n4d-l-18",
       "section": "language",
       "type": "paraphrase",
-      "stem": "あした、先生の おたくに <u>うかがいます</u>。",
+      "stem": "<u>あした、先生の おたくに うかがいます。</u>",
       "options": [
-        "行きます",
-        "手紙を 書きます",
-        "電話します",
-        "とまります"
+        "あした、先生の おたくに 行きます。",
+        "あした、先生の おたくに 手紙を 書きます。",
+        "あした、先生の おたくに 電話します。",
+        "あした、先生の おたくに とまります。"
       ],
       "answer": 0,
       "explain": "うかがいます is the humble word for visiting someone. It can also mean to ask or to hear, but with おたくに it's \"go\"."
@@ -257,12 +257,12 @@
       "id": "n4d-l-19",
       "section": "language",
       "type": "paraphrase",
-      "stem": "この 料理は <u>かんたんに</u> 作れます。",
+      "stem": "<u>この 料理は かんたんに 作れます。</u>",
       "options": [
-        "時間が かかって、むずかしいです",
-        "お金が かかりません",
-        "一人では 作れません",
-        "すぐに できて、むずかしく ありません"
+        "この 料理は 時間が かかって、むずかしいです。",
+        "この 料理は お金が かかりません。",
+        "この 料理は 一人では 作れません。",
+        "この 料理は すぐに できて、むずかしく ありません。"
       ],
       "answer": 3,
       "explain": "かんたん is simple, so it isn't hard. It doesn't say anything about the price."
@@ -271,12 +271,12 @@
       "id": "n4d-l-20",
       "section": "language",
       "type": "paraphrase",
-      "stem": "きのうの パーティーで、食べ物が <u>のこりました</u>。",
+      "stem": "<u>きのうの パーティーで、食べ物が のこりました。</u>",
       "options": [
-        "少ししか ありませんでした",
-        "ぜんぶは 食べませんでした",
-        "とても おいしかったです",
-        "すぐに なくなりました"
+        "きのうの パーティーの 食べ物は、少ししか ありませんでした。",
+        "きのうの パーティーの 食べ物は、ぜんぶは 食べませんでした。",
+        "きのうの パーティーの 食べ物は、とても おいしかったです。",
+        "きのうの パーティーの 食べ物は、すぐに なくなりました。"
       ],
       "answer": 1,
       "explain": "のこります means some was left at the end, so people didn't eat it all. なくなります is the opposite."
@@ -285,12 +285,12 @@
       "id": "n4d-l-21",
       "section": "language",
       "type": "paraphrase",
-      "stem": "友だちに、<u>旅行に さそわれました</u>。",
+      "stem": "<u>友だちに、旅行に さそわれました。</u>",
       "options": [
-        "友だちが 「旅行に 行って くる」と 言いました",
-        "友だちが 「いっしょに 旅行に 行こう」と 言いました",
-        "友だちが 「旅行に 行かないで」と 言いました",
-        "友だちが 「旅行は どうだった」と 聞きました"
+        "友だちが 「旅行に 行って くる」と 言いました。",
+        "友だちが 「いっしょに 旅行に 行こう」と 言いました。",
+        "友だちが 「旅行に 行かないで」と 言いました。",
+        "友だちが 「旅行は どうだった」と 聞きました。"
       ],
       "answer": 1,
       "explain": "さそいます is to invite, and さそわれました is the passive: you were asked to come. 行って くる is only about your friend going."
@@ -383,15 +383,15 @@
       "id": "n4d-l-28",
       "section": "language",
       "type": "grammar",
-      "stem": "日本に 来て 一年、やっと 漢字の 新聞が 読める（　）。",
+      "stem": "むずかしい 漢字でも、辞書が（　）読めます。",
       "options": [
-        "ことに しました",
-        "ように なりました",
-        "ように しました",
-        "つもりです"
+        "あるのに",
+        "あれば",
+        "あるまま",
+        "あるように"
       ],
       "answer": 1,
-      "explain": "読める ように なりました says you couldn't read it before, but now you can. ことに しました is for something you decide, and you can't just decide to be able to read."
+      "explain": "あれば means \"if there is one\": with a dictionary, you can read even hard kanji. のに means \"even though\", so it would need something that doesn't go as you'd expect."
     },
     {
       "id": "n4d-l-29",
@@ -606,7 +606,7 @@
         "林さんの ところへ、ちがう シャツを とりに 行く。"
       ],
       "answer": 0,
-      "explain": "北野さん has already sent the right shirts. 山川さん only has to ring 林さん and say they'll arrive tomorrow morning."
+      "explain": "北野さん has already sent the right shirts. 山川さん only has to call 林さん and say they'll arrive tomorrow morning."
     },
     {
       "id": "n4d-r-02",
@@ -651,7 +651,7 @@
         "おくさんに たのまれたから"
       ],
       "answer": 3,
-      "explain": "The chair at home made a loud noise, and the wife said なおして. Mending chairs for the neighbours came later."
+      "explain": "The chair at home made a loud noise, and the wife said なおして. Fixing chairs for the neighbors came later."
     },
     {
       "id": "n4d-r-05",
@@ -681,7 +681,7 @@
         "わかい 人は、新しい ものを 買った ほうが いい。"
       ],
       "answer": 2,
-      "explain": "The last lines give it away: buying new is easy, but mending something makes you love it more. かんたん is about buying, not about mending."
+      "explain": "The last lines give it away: buying new is easy, but fixing something makes you love it more. かんたん is about buying, not about fixing."
     },
     {
       "id": "n4d-r-07",
@@ -717,49 +717,49 @@
       "id": "n4d-h-01",
       "section": "listening",
       "type": "task",
-      "stem": "この 人は、これから どこへ 行きますか。",
+      "stem": "この 人は、この あと まず どこへ 行きますか。",
       "script": [
         {
           "voice": "N",
-          "text": "電話で、二人が話しています。この人は、これからどこへ行きますか。"
+          "text": "市役所で、二人が話しています。この人は、このあとまずどこへ行きますか。"
         },
         {
           "voice": "A",
-          "text": "もしもし。今、駅に着いたんだけど、雨がすごくて。"
+          "text": "すみません。カードを作りたいんですが、ここでいいですか。"
         },
         {
           "voice": "B",
-          "text": "迎えに行こうか。傘も持っていくよ。"
+          "text": "はい。こちらの紙を書いてください。写真はお持ちですか。"
         },
         {
           "voice": "A",
-          "text": "ううん、大丈夫。駅の中の喫茶店で待とうと思ったんだけど、いっぱいなんだ。"
+          "text": "あ、写真もいるんですか。じゃあ、写真屋に行かないといけませんね。"
         },
         {
           "voice": "B",
-          "text": "じゃあ、隣の本屋は？九時まであいているよ。"
+          "text": "いえ、一階の入口の横に、写真を撮る機械がありますよ。すぐにできます。"
         },
         {
           "voice": "A",
-          "text": "あ、そうだね。読みたい本もあるし、雨が弱くなるまでそこにいるよ。"
+          "text": "よかった。じゃあ、先に撮ってきます。お金は、どこで払えばいいですか。"
         },
         {
           "voice": "B",
-          "text": "わかった。帰るとき、電話してね。"
+          "text": "カードができてから、三階でお願いします。"
         },
         {
           "voice": "N",
-          "text": "この人は、これからどこへ行きますか。"
+          "text": "この人は、このあとまずどこへ行きますか。"
         }
       ],
       "options": [
-        "コンビニ",
+        "しゃしん屋",
+        "三がい",
         "家",
-        "きっさてん",
-        "本屋"
+        "一かいの 入口"
       ],
       "answer": 3,
-      "explain": "The café is full, so they'll wait in the bookshop until the rain eases off. そこにいるよ points back to the bookshop."
+      "explain": "They need a photo first, and there's a photo machine by the entrance on the first floor. They thought they'd have to go to a photo shop. Paying on the third floor comes after the card is made."
     },
     {
       "id": "n4d-h-02",

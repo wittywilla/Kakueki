@@ -109,7 +109,7 @@ daichi sad pose=bow
 kai laugh
 れん> いい です よ ！ 簡単[かんたん] です ！ | (That) {です is} {いい all right}! {簡単 Easy}!
 * wait .8
-&= oops | おめでとう ！ | Congratulations! | ごめんなさい is "I'm sorry". ごめんください is what you call out at somebody's front door, and おめでとう is for good news.
+&= oops for=2 | おめでとう ！ | Congratulations! | ごめんなさい is "I'm sorry". ごめんください is what you call out at somebody's front door, and おめでとう is for good news.
 ^ 「 ごめん ください 」 と 「 ごめん なさい 」 は 、 ちがいます 。
 [xn5btwo wide] Daichi practices. He throws both arms in the air. Ren claps, because he can't think what else to do.
 * noise birds

@@ -151,7 +151,7 @@ pon 250 love hat=ears
 * wait .8
 mitsu puzzled
 * wait .6
-&= oops | 帽子[ぼうし] の 中[なか] | Inside the Hat | どうですか asks what you think. とても、いいです is an answer. 耳がありませんね is true, but it's the one thing he hoped nobody would notice.
+&= oops for=2 | 帽子[ぼうし] の 中[なか] | Inside the Hat | どうですか asks what you think. とても、いいです is an answer. 耳がありませんね is true, but it's the one thing he hoped nobody would notice.
 ^ 「 どう です か 」 の 答[こた]え は 、 「 いい です 」 です 。
 [xn5bdining mid] The one in the red hat puts both hands up to it, in case it falls off.
 * noise home

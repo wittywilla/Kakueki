@@ -129,7 +129,7 @@ nur 250 cry front,down hold=xn5bletter,l,90
 * wait 1.6
 ヌル> … わたし に 。 | ...For {わたし me}.
 * wait 1
-&= oops | だれ に です か | Who Is (It) For? | に points to who it's for, and から points to who it's from. When you don't know, 聞きます is a good plan. It just takes longer.
+&= oops for=2 | だれ に です か | Who Is (It) For? | に points to who it's for, and から points to who it's from. When you don't know, 聞きます is a good plan. It just takes longer.
 ^ 「 だれ に 」 と 「 だれ から 」 は 、 反対[はんたい] です 。
 [xn5batbank wide time=night] Night. Nur has asked everybody in town. Maimai has finally caught up.
 * noise crickets

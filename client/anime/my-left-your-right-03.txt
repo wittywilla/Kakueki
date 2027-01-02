@@ -151,7 +151,7 @@ kofi laugh
 yui laugh
 * sound sparkle
 * wait 1
-&= oops | 鳥[とり] の うち | A Bird's House | 木の前 is "in front of the tree", and 木の上 is "on top of the tree". All the roofs here are blue, so the tree's the thing to look for.
+&= oops for=2 | 鳥[とり] の うち | A Bird's House | 木の前 is "in front of the tree", and 木の上 is "on top of the tree". All the roofs here are blue, so the tree's the thing to look for.
 ^ うち は 、 木[き] の 前[まえ] です 。 上[うえ] じゃ ない です 。
 [xn5bcrossing wide] Kofi has walked all the way back to the tree, and is looking up into the leaves.
 * noise birds

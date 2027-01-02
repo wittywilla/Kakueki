@@ -108,7 +108,7 @@ kai 250 shock g=256
 れん> … 簡単[かんたん] です ね 。 | ...{簡単 Easy}, huh?
 * sound rimshot
 * wait .8
-&= oops | だれ も いません=いる | There's Nobody In | わたしのうち is "my house", and あなたのうち is "your house". Yui had to go and knock to be sure.
+&= oops for=2 | だれ も いません=いる | There's Nobody In | わたしのうち is "my house", and あなたのうち is "your house". Yui had to go and knock to be sure.
 ^ 「 わたし の 」 と 「 あなた の 」 は 、 反対[はんたい] です 。
 [xn5bdoorplain wide] Yui runs across the street and knocks at the house on the right. She waits. Ren comes up behind her.
 * noise birds

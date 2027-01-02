@@ -140,7 +140,7 @@ priya sleepy
 * wait 1
 maimai love
 マイマイ> … 急行[きゅうこう] です ね 。 | ...(That) {です is} an {急行 express}, huh?
-&= oops | 次[つぎ] の 人[ひと] | The Next Person | 大丈夫です is easy to say, even when it isn't quite true. Next time, she could try 眠いです, "I'm sleepy".
+&= oops for=2 | 次[つぎ] の 人[ひと] | The Next Person | 大丈夫です is easy to say, even when it isn't quite true. Next time, she could try 眠いです, "I'm sleepy".
 ^ 先生[せんせい] は 、 すぐ 「 大丈夫[だいじょうぶ] です 」 と 言[い]います 。 でも 、 眠[ねむ]い です 。
 [park wide] Dr. Priya calls for the next patient. There's nobody there. She's talking to a street lamp.
 + bench 252 176 90 back

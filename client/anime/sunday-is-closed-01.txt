@@ -152,7 +152,7 @@ fumi puzzled
 fumi laugh
 * react fumi laugh
 maimai laugh
-&= oops | 月曜日[げつようび] は … | On a Monday... | 月曜日 is Monday, and the museum's closed on Mondays. Maimai had just read the paper, too.
+&= oops for=2 | 月曜日[げつようび] は … | On a Monday... | 月曜日 is Monday, and the museum's closed on Mondays. Maimai had just read the paper, too.
 ^ 月曜日[げつようび] は 、 休[やす]み です 。 でも 、 ふみ さん は 笑[わら]いました 。
 [xn5batmuseum wide] Fumi looks at Maimai. She looks at the paper on the door. She looks at Maimai again.
 + bench 268 176 86 back

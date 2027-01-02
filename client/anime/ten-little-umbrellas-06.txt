@@ -135,7 +135,7 @@ mike 250 happy
 のぞみ> わたし の 傘[かさ] も 、 貸[か]します=貸す ！ | (I) {貸します will lend} {わたし+の my} {傘 umbrella}, {も too}!
 mike love
 * wait 1
-&= oops | 糸[いと] と 猫[ねこ] | Thread and a Cat | 好きです is for now, and 好きでした is for then. 嫌い is the opposite of 好き, and both of them take が.
+&= oops for=2 | 糸[いと] と 猫[ねこ] | Thread and a Cat | 好きです is for now, and 好きでした is for then. 嫌い is the opposite of 好き, and both of them take が.
 ^ 「 雨[あめ] が 好[す]き です 」 。 「 雨[あめ] が 嫌[きら]い です 」 。
 [xn5bcorner wide] The reel rolls across the floor. Mike's eyes go round. Mike is a cat, after all.
 * noise birds

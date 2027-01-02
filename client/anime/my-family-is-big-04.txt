@@ -154,7 +154,7 @@ pon 250 happy
 mitsu laugh
 pon laugh
 * wait .8
-&= oops | 言[い]いません=言う ！ | Not Telling! | 言いません is "I won't tell", 言いませんでした is "I didn't tell", and 言います is "I'll tell".
+&= oops for=2 | 言[い]いません=言う ！ | Not Telling! | 言いません is "I won't tell", 言いませんでした is "I didn't tell", and 言います is "I'll tell".
 ^ 秘密[ひみつ] の 時[とき] は 、 「 言[い]いません 」 です よ 。
 [xn5bquietroom mid] Pon has put his hat back on and pulled it down over his eyes. Mitsu lifts the edge of it.
 * noise none

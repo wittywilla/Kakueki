@@ -152,7 +152,7 @@ satsuki laugh
 さつき> 明日[あした] も ！ 明日[あした] も です ね ！ | {明日 Tomorrow}, {も too}! {明日#2 Tomorrow}, {も#2 too}, right?!
 yui laugh
 * wait 1
-&= oops | もっと 、 もっと ！ | More, More! | The answer to また、来ますか is はい、明日も来ます. 昨日 is yesterday, and 来ません is "won't come".
+&= oops for=2 | もっと 、 もっと ！ | More, More! | The answer to また、来ますか is はい、明日も来ます. 昨日 is yesterday, and 来ません is "won't come".
 ^ 「 来[き]ません 」 と 聞[き]く と 、 さつき さん は 、 もっと 塗[ぬ]ります 。
 [xn5bdooryellow wide] Satsuki is painting so fast that the door's yellow again already. She's too busy to hear a word.
 * noise birds

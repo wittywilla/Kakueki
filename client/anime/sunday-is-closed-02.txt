@@ -142,7 +142,7 @@ maimai 272 proud k=.5 g=104 face=-1
 goro shock
 ごろう> … 何時[なんじ] です か 。 | ...{何時 What time} {です is} (it)?
 マイマイ> 五時[ごじ] です 。 五時間[ごじかん] でした=です ！ | {五時 Five o'clock}. (That) {でした was} {五時間 five hours}!
-&= oops | 一分[いっぷん] ？ | One Minute? | 一分 is one minute. For Maimai, one minute is about the time it takes to say "express".
+&= oops for=2 | 一分[いっぷん] ？ | One Minute? | 一分 is one minute. For Maimai, one minute is about the time it takes to say "express".
 ^ 一分[いっぷん] は 、 短[みじか]い です 。 マイマイ は 、 ゆっくり です 。
 [xn5batbarber wide cut=wipe] One minute later. Maimai has moved about as far as a coin is wide.
 * noise birds

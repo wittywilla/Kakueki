@@ -142,7 +142,7 @@ ken offL by=run in=1
 nozomi shock
 のぞみ> … ケン さん ！ 忘[わす]れ物[もの] ！ | ...{ケン Ken}! (You) {忘れ物 forgot something}!
 * wait .8
-&= oops | 手[て] は 、 二[ふた]つ | Two Hands | 紫の傘 is a purple umbrella. Put what it's like first, then の, then the thing. 全部 means every one of them.
+&= oops for=2 | 手[て] は 、 二[ふた]つ | Two Hands | 紫の傘 is a purple umbrella. Put what it's like first, then の, then the thing. 全部 means every one of them.
 ^ 「 紫[むらさき] 」 、 「 の 」 、 「 傘[かさ] 」 です 。
 [xn5bcornerwet wide] Ken's in a hurry, and doesn't wait to hear the rest. He's leaving with an umbrella in each hand. Neither of them is purple.
 * noise rain
