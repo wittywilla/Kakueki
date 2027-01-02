@@ -67,7 +67,7 @@ botan L laugh; goro R happy head,down; + table 170 190 110
 ナオ> 「 そう か 」 で いい よ 。|"I see" is fine.
 ダイ> そう か 。|I see.
 [cafe mid] A waiter puts one pudding on the table. Nao and Dai both stare at it.
-goro 60 shock; botan 284 shock; clerk 172 sweat wear=apron; + table 172 186 126; pudding 116 156 120
+goro 60 shock; botan 284 shock; attendant 172 sweat wear=apron; + table 172 186 126; pudding 116 156 120
 店員> すみません 、 プリン は 、 これ が 最後[さいご] です 。|I'm sorry, that's our last pudding.
 ナオ> … これ は 、 大変[たいへん] だ 。|...Now this is serious.
 ? ナオ は 、 いつ 薬[くすり] を 飲[の]みます=飲む か 。 | 毎日[まいにち] 、 昼[ひる]ご飯[はん] の 後[あと] です 。 | 友達[ともだち] に 会[あ]う 日[ひ] だけ です 。 | プリン を 食[た]べた=食べる 後[あと] です 。

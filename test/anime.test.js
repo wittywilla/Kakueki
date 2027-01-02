@@ -12,7 +12,7 @@ test('the series file covers every level, and each series has a studio and a son
 });
 test('the list and the episode files agree', () => {
   assert.deepEqual(ANIME.map(a => a.file).sort(), readdirSync(new URL('../client/anime/', import.meta.url)).filter(f => f.endsWith('.txt') && f !== 'series.txt').sort()); assert.equal(new Set(ANIME.map(a => a.id)).size, ANIME.length);
-  for (const a of ANIME) { const r = load(a); assert.deepEqual(r.problems, [], a.file); const [m] = r.stories; assert.deepEqual([m.id, m.level, m.series, m.number, m.title, m.en, m.kind], [a.id, a.level, a.series, a.n, a.title, a.en, 'anime']); assert.ok(series.some(s => s.id === m.series && (s.id === MIXED || s.level === m.level || m.id === 'a-new-1' && s.level === 'N5'))), a.id); assert.ok(a.star.length <= 2); }
+  for (const a of ANIME) { const r = load(a); assert.deepEqual(r.problems, [], a.file); const [m] = r.stories; assert.deepEqual([m.id, m.level, m.series, m.number, m.title, m.en, m.kind], [a.id, a.level, a.series, a.n, a.title, a.en, 'anime']); assert.ok(series.some(s => s.id === m.series && (s.id === MIXED || s.level === m.level || m.id === 'a-new-1' && s.level === 'N5')), a.id); assert.ok(a.star.length <= 2); }
 });
 test('every episode has questions to answer, two endings, and a quiz with explanations', () => {
   for (const a of ANIME) { const [m] = load(a).stories, talks = lines(m).filter(t => t.t === 'talk'); assert.ok(talks.length >= 2, a.id); assert.ok(talks.every(t => t.as && m.cast[t.who]), a.id); assert.ok(talks.some(t => t.options.some(o => o.kind === 'wrong')) && talks.some(t => t.options.some(o => o.kind === 'near')), a.id); assert.deepEqual(m.endings.map(e => e.end), ['good', 'oops']); assert.ok(m.asks.length >= 3 && m.asks.every(q => q.why && q.en && q.o.length === 3), a.id); }
@@ -74,3 +74,4 @@ test('rain and snow still show when motion is off', () => { const css = readFile
 test('the Japanese-only class on the page restyles nothing but the words', () => {
   const dir = new URL('../client/', import.meta.url);
   for (const f of readdirSync(dir).filter(x => x.endsWith('.css') && x !== 'anime.css')) assert.ok(!/(^|[\s,{}])\.onlyja\b/.test(readFileSync(new URL(f, dir), 'utf8')), `${f} styles .onlyja, which the anime player puts on the whole page`);
+});

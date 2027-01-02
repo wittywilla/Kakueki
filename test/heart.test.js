@@ -48,5 +48,5 @@ test('parental controls leave the support page alone', () => {
 });
 
 test('the page of people to talk to opens for somebody who isn\'t signed in, or can\'t reach their account', () => {
-  const app = file('app.js'); assert.match(app, /!st\.user\) return needsTalk\(\) \? talkAlone\(\) : auth\(/); assert.match(app, /catch \(e\) \{ if \(needsTalk\(\)\) return talkAlone\(\);/);
+  const app = file('app.js'); assert.match(app, /!st\.user\) \{ tidyUp\(\); pauseReminders\(\); return needsTalk\(\) \? talkAlone\(\) : auth\(/); assert.match(app, /catch \(e\) \{ if \(needsTalk\(\)\) return talkAlone\(\);/);
 });
