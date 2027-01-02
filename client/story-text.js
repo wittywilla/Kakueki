@@ -1,7 +1,7 @@
 // Reads the plain-text script behind every manga and anime. docs/STORIES.md describes the format line by line.
 // A script is data, never code: each name must be on a list in story-names.js, each number has a range, and words are only ever shown as text.
-// Works in the browser and in Node, and needs nothing else. Problems come back as a list of { line, message } instead of stopping at the first.
-import { CAST, suits } from './cast.js';
+// Works in the browser and in Node, and needs no page. Problems come back as a list of { line, message } instead of stopping at the first.
+import { CAST, suits } from './cast.js'; import { parseTokens } from './text.js';
 import { PEOPLE, ANIMALS, lookOf, made, topOf } from './anime-people.js';
 import { LEVELS, FIGURES, MOODS, POSES, ARMS, WEAR, HATS, VIEWS, BACKGROUNDS, TIMES, WEATHER, CUTS, SOUNDS, NOISES, CAMERA, WAYS, PATHS, HOW, REACTIONS, STAMP_SHAPES, STAMP_BORDERS, WHO, PROPS, HELD, MAX } from './story-names.js';
 const ID = /^(?!constructor$)[a-z0-9][a-z0-9-]{0,47}$/, NUM = /^-?(\d+\.?\d*|\.\d+)$/, KANJI = /[\u3400-\u9FFF々〆]/, KANA = /^[ぁ-ゖァ-ヺーゝゞヽヾ・ー]+$/, SHORT = /^[\p{L}\p{N}！？!?…★♥♪ー〜]{1,4}$/u;
@@ -19,6 +19,17 @@ const from = (set, what, v) => (sets[set].has(v) ? v : no(`"${v.slice(0, 40)}" i
 let built = {};
 const who_ = v => (Object.hasOwn(built, v) ? built[v] : from('FIGURES', 'character', v)), called = f => Object.keys(built).find(k => built[k] === f) || f;
 const number = (v, what, lo, hi) => { if (!NUM.test(v)) no(`${what} should be a number, but it says "${String(v).slice(0, 30)}".`); const n = +v; if (n < lo || n > hi) no(`${what} should be between ${lo} and ${hi}, but it's ${v}.`); return n; };
+// The English of a spoken line, with the parts that go with a Japanese word marked: "{帽子 My hat} {ありません is gone}." They light up together while the line is spoken.
+// Two words are joined with +, and 駅#2 is the second 駅 in the line. Comes back as the plain English, and the same in pieces, each with the places of its words.
+const paired = (s, jp, max) => {
+  const src = (s || '').trim(); if (!/[{}]/.test(src)) return { en: text(src, 'The English', max) };
+  const words = parseTokens(jp).map(t => t.surface), at = []; let last = 0; const put = t => { if (/[{}]/.test(t)) no('Each { in the English needs its own }, like {帽子 My hat}.'); if (t) at.push([t]); };
+  for (const m of src.matchAll(/\{([^{}]*)\}/g)) {
+    put(src.slice(last, m.index)); last = m.index + m[0].length; const i = m[1].indexOf(' '), en = m[1].slice(i + 1).trim(); if (i < 1 || !en) no(`"${m[0].slice(0, 40)}" needs a Japanese word, a space and the English that goes with it, like {帽子 My hat}.`);
+    at.push([en, m[1].slice(0, i).split('+').map(w => { const [word, n = 1] = w.split('#'), found = words.flatMap((x, k) => (x === word ? [k] : []))[n - 1]; if (found === undefined) no(`"${w.slice(0, 20)}" isn't a word in this line. Write it just as it is in the Japanese, without its reading: ${words.filter(x => /[\p{L}\p{N}]/u.test(x)).join(' ').slice(0, 120)}`); return found; })]);
+  }
+  put(src.slice(last)); return { en: text(at.map(x => x[0]).join(''), 'The English', max), at };
+};
 const text = (s, what, max) => { s = (s || '').trim(); if (!s) no(`${what} is missing.`); if (s.length > max) no(`${what} is too long: ${s.length} characters, and the most is ${max}.`); return s; };
 // Japanese, with a reading on every kanji: 駅[えき] へ 行[い]きます=行く 。
 function japanese(s, what, max = MAX.text) {
@@ -156,11 +167,11 @@ export function parseStories(src) {
       else if (line[0] === '%') { need('A chapter'); if (!anime()) no('Chapters are for anime.'); close(); const [jp, en] = fields(body); chapter = { jp: japanese(jp, 'The name of the chapter', MAX.title), en: text(en, 'The English name', MAX.title) }; }
       else if (line[0] === '!') { scene('A sound word'); const [word, side, ...more] = fields(body), t = text(word, 'The sound word', 12); if (more.length || side !== undefined && !['left', 'right'].includes(side)) no('After the sound word, you can say which side it goes on: left or right.'); if (anime()) step({ t: 'sfx', text: t }); else { const pos = side ? SFX_AT[side === 'left' ? 0 : 1] : SFX_AT[(m.panels.length + m.id.length) % 4]; p.sfx = [t, ...pos]; } }
       else if (line[0] === '*') { scene('A line that starts with *'); if (!anime()) no('Lines that start with * are for anime. Add "@ kind anime" under the title to use them.'); step(action(body)); }
-      else if (line.startsWith('?>')) { scene('A question to answer'); if (!anime()) no('Answering for a character (?>) is for anime.'); const [name, jp, en, as, how] = fields(line.slice(2)); if (!name || name.length > 20) no('After ?> comes who is asking, then | and the Japanese, the English and who answers.'); if (++spoken > MAX.lines) no(`A story can have up to ${MAX.lines} spoken lines.`); step(talk = { t: 'talk', who: name, ...(who(name) && { figure: who(name) }), jp: japanese(jp, 'The Japanese'), en: text(en, 'The English', MAX.english), ...(as && { as, ...(who(as) && { asFigure: who(as) }) }), ...(how && { asHow: from('HOW', 'way to say something', how) }), options: [], n: talks.length + 1 }); talks.push([at, talk]); return_ = 1; }
+      else if (line.startsWith('?>')) { scene('A question to answer'); if (!anime()) no('Answering for a character (?>) is for anime.'); const [name, jp, en, as, how] = fields(line.slice(2)); if (!name || name.length > 20) no('After ?> comes who is asking, then | and the Japanese, the English and who answers.'); if (++spoken > MAX.lines) no(`A story can have up to ${MAX.lines} spoken lines.`); step(talk = { t: 'talk', who: name, ...(who(name) && { figure: who(name) }), jp: japanese(jp, 'The Japanese'), ...paired(en, jp, MAX.english), ...(as && { as, ...(who(as) && { asFigure: who(as) }) }), ...(how && { asHow: from('HOW', 'way to say something', how) }), options: [], n: talks.length + 1 }); talks.push([at, talk]); return_ = 1; }
       else if (line.startsWith('- ')) {
         if (!talk) no('An answer that starts with - goes straight under a question that starts with ?>.'); if (talk.options.length >= MAX.options) no(`A question can have up to ${MAX.options} answers.`); const [kind, jp, en, back, backEn] = fields(line.slice(1)); if (!['right', 'near', 'wrong'].includes(kind)) no(`An answer is right, near or wrong, not "${kind.slice(0, 20)}".${near(kind, ['right', 'near', 'wrong'])}`);
         if (kind !== 'right' && !back) no(`What does ${talk.who} say to that? A ${kind} answer needs a reply: the Japanese, then | and the English.`); if (++spoken > MAX.lines) no(`A story can have up to ${MAX.lines} spoken lines.`);
-        talk.options.push({ kind, jp: japanese(jp, 'The answer'), en: text(en, 'The English', MAX.english), ...(back && { back: { jp: japanese(back, 'The reply'), en: text(backEn, 'The English for the reply', MAX.english) } }) }); return_ = 1;
+        talk.options.push({ kind, jp: japanese(jp, 'The answer'), ...paired(en, jp, MAX.english), ...(back && { back: { jp: japanese(back, 'The reply'), ...paired(backEn, back, MAX.english) } }) }); return_ = 1;
       }
       else if (line.startsWith('&=')) {
         need('An ending'); close(); if (!anime()) no('Endings that start with &= are for anime. In a manga, use &? and &.'); const [end, jp, en, note] = fields(line.slice(2));
@@ -180,8 +191,8 @@ export function parseStories(src) {
       // The note just above, in Japanese, for anyone who has turned English off.
       else if (line[0] === '^') { if (!aside) no('A line that starts with ^ goes under a line with a note in it, and says the same in Japanese.'); aside[aside === ask ? 'whyJa' : 'noteJa'] = japanese(body, 'The note in Japanese', MAX.note); aside = null; }
       else if (/^[^|;]+?> /.test(line) || /^[^\s|;]+>$/.test(line)) {
-        scene('A spoken line'); const i = line.indexOf('>'), name = line.slice(0, i).trim(), f = fields(line.slice(i + 1)), how = f[2] ? from('HOW', 'way to say something', f[2]) : 'talk'; if (f.length > 3) no('A spoken line has the Japanese, then | and the English. There\'s one | too many here.'); const jp = japanese(f[0], 'The Japanese'), en = text(f[1], 'The English', MAX.english); if (name.length > 20) no('That name is too long.');
-        if (++spoken > MAX.lines) no(`A story can have up to ${MAX.lines} spoken lines.`); if (anime()) step({ t: 'say', who: name === 'box' ? '' : name, ...(name !== 'box' && who(name) && { figure: who(name) }), jp, en, ...(how !== 'talk' && { how }) }); else p.say.push(name === 'box' ? ['box', '', jp, en] : ['r', name, jp, en, how]);
+        scene('A spoken line'); const i = line.indexOf('>'), name = line.slice(0, i).trim(), f = fields(line.slice(i + 1)), how = f[2] ? from('HOW', 'way to say something', f[2]) : 'talk'; if (f.length > 3) no('A spoken line has the Japanese, then | and the English. There\'s one | too many here.'); const jp = japanese(f[0], 'The Japanese'), { en, at: pieces } = anime() ? paired(f[1], f[0], MAX.english) : { en: text(f[1], 'The English', MAX.english) }; if (name.length > 20) no('That name is too long.');
+        if (++spoken > MAX.lines) no(`A story can have up to ${MAX.lines} spoken lines.`); if (anime()) step({ t: 'say', who: name === 'box' ? '' : name, ...(name !== 'box' && who(name) && { figure: who(name) }), jp, en, ...(pieces && { at: pieces }), ...(how !== 'talk' && { how }) }); else p.say.push(name === 'box' ? ['box', '', jp, en] : ['r', name, jp, en, how]);
       }
       else {
         scene('This line'); const began = p.steps?.length > 0; let things = prop_ && !anime();
