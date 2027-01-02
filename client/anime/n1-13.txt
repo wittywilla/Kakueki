@@ -1,0 +1,457 @@
+# a-n1-13 | N1 | 湖[みずうみ] の ほとり で | The Edge of the Lake
+@ kind anime
+@ series the-moonlit-timetable 13
+@ subtitles off
+@ about Thirteen minutes past midnight, under a full moon. Three people have waited fifty years for one more minute.
+@ stamp ticket double #A83833 #26305C | 月見沢 | 0:13 ON TIME | rails 50 54 110; star 78 28 34 ink=2
+@ cast 月島 mei T Tsukishima
+@ cast 源 jii C Gen
+@ cast 母 gran G Tsukishima's mother
+@ cast 佐々木 boss U Sasaki
+@ cast 車掌 clerk B The conductor
+@ cast ミケ mike n Mike
+@ word 聞[き]き返[かえ]された | was asked to say it again
+@ word 五十年[ごじゅうねん]ぶり | for the first time in fifty years
+@ word 立[た]ち会[あ]う | to be there as a witness
+@ word 立[た]ち向[む]かう | to stand up to
+@ word よしなさい | stop that (an order)
+@ word 勝[か]てない | can't win
+@ word ピクニック | a picnic
+@ word たい焼[や]き | a fish-shaped cake
+@ word 泥[どろ] | mud
+@ word 原[はら] | Hara (a name)
+@ word お嬢[じょう]ちゃん | a little girl
+@ word フミ | Fumi (a name)
+@ word 敷居[しきい] | a doorsill, a threshold
+@ word 四分[よんぷん] | four minutes
+@ word 六分[ろっぷん] | six minutes
+@ word 早[はや]め | a little early
+@ word 出[で]よう | let's leave
+@ word 食[く]う | to eat (rough)
+@ word 六[むっ]つ目[め] | the sixth one
+@ word 取[と]っとけ | keep it (rough)
+@ word いただこう | I will have (one)
+@ word 行[い]きなさい | go (an order)
+@ word 俺[おれ] | I, casual and often used by men
+@ word 出[だ]せ | send it out! (an order)
+@ word 詫[わ]びて | apologizing
+@ word 引[ひ]っ掛[か]かる | to catch on something
+@ word 直[なお]して | fixing
+@ word おけば | (直しておけば) if only (it) had been
+@ word 抱[かか]えて | carrying in one's arms
+@ word ニャー | meow
+@ word 定刻[ていこく] | the time on the timetable
+@ word 月見沢[つきみざわ] | Tsukimizawa
+@ word 六百二十回[ろっぴゃくにじゅっかい] | 620 times
+@ word 待[ま]った | waited
+@ word 食[く]って | eating (rough)
+@ word お久[ひさ]しぶり | it has been a long time
+@ word なられました | (大きくなられました) have become (polite)
+@ word 経[た]ちました | have passed (time)
+@ word 指令[しれい] | an order
+@ word 止[と]まれ | stop! (an order)
+@ word おった | was there (rough)
+@ word 閉[し]めなくて | not shutting
+@ word さーん | Mr., Ms. (calling out)
+@ word 待[ま]っとる | is waiting (rough)
+@ word お連[つ]れ | (お連れします) bring somebody (humble)
+@ word 直[なお]せる | can correct
+@ word 合鍵[あいかぎ] | a spare key
+@ word 遺失[いしつ] | lost (property)
+@ word 一名[いちめい] | one person
+@ word 補助員[ほじょいん] | an assistant
+@ word 異存[いぞん] | an objection
+@ word 坂道[さかみち] | a sloping road
+@ word 動[うご]かなかった | didn't move
+@ word 叫[さけ]んだ | shouted
+@ word 乗[の]り遅[おく]れて | missing (the train)
+@ word ほしくない | don't want (somebody) to
+@ word おきたい | want to (do in advance)
+@ word 資料室[しりょうしつ] | a records room
+@ word 置[お]かれる | is put
+@ word 見[み] | (見に) to see
+@ word 足音[あしおと] | footsteps
+@ word 零時[れいじ] | midnight
+@ word 十三分[じゅうさんぷん] | thirteen minutes past
+% 母[はは] の 足音[あしおと] | Her Footsteps
+[n1bankmoon wide cut=fade] The bank above the lake, late at night. Tsukishima's mother comes along the path in a coat, out of breath.
+* clock 23:10
+* noise crickets
+mei 84 shock g=184 wear=overcoat
+gran 176 sweat g=184 wear=overcoat from=right by=walk in=2.4
+* wait 2.6
+母> … 満月[まんげつ] の 晩[ばん] は 、 どうせ 、 眠[ねむ]れない=眠る の 。 | ...I can never sleep when the moon's full, anyway.
+mei sad
+月島> お母[かあ]さん 。 … タクシー で 、 来[き]た=来る の 。 | Mom. ...Did you come by taxi?
+母> 運転手[うんてんしゅ] さん に 、 湖[みずうみ] まで 、 と 言[い]ったら=言う 、 二度[にど] 、 聞[き]き返[かえ]された わ 。 | I told the driver, "To the lake." He asked me twice.
+* wait 1
+[n1bankmoon mid] Her mother looks past her, down at the water in the moonlight. Her face is very quiet.
+* clock none
+* noise crickets
+gran 250 plain wear=overcoat
+mei 92 sad wear=overcoat
+* wait 1
+?> 母 | … こんな 夜中[よなか] に 、 何[なに] を する つもり な の 。 | ...What are you going to do out here, at this time of night? | 月島
+- right | 五十年[ごじゅうねん]ぶり の 列車[れっしゃ] に 、 立[た]ち会[あ]う の 。 | We're going to be there to see a train. The first in fifty years.
+- near | 五十年[ごじゅうねん]ぶり の 列車[れっしゃ] に 、 立[た]ち向[む]かう の 。 | We're going to stand up to a train. The first in fifty years. | 立[た]ち向[む]かう ？ よしなさい 、 列車[れっしゃ] に は 、 勝[か]てない わ 。 | Stand up to it? Don't be silly. You can't beat a train.
+- wrong | 夜[よる] の ピクニック 。 | It's a night picnic. | … たい焼[や]き で ？ 泥[どろ] の 中[なか] で ？ | ...With taiyaki? In the mud?
+gran plain
+* mark witness
+* wait 1
+母> … 私[わたし] も 、 立[た]ち会[あ]う わ 。 一度[いちど] 、 乗[の]った=乗る 列車[れっしゃ] だ もの 。 | ...Then I'll be there, too. After all, I've been on it once.
+mei shock
+* mark aboard
+* wait 2
+[n1bankmoon wide] Gen has come up behind them, with his cap in front of his chest. He and Tsukishima's mother look at each other.
+* noise crickets
+mei 52 plain g=184 wear=overcoat
+gran 112 plain g=184 wear=overcoat
+jii 196 plain g=184 wear=overcoat
+* wait 1.6
+源> … 原[はら] さん の 、 お嬢[じょう]ちゃん か 。 | ...Are you the Haras' little girl?
+gran happy
+* wait .8
+母> フミ です 。 … あなた が 、 源[げん] さん 。 | I'm Fumi. ...And you're Gen.
+mei puzzled
+月島> どうして 、 名前[なまえ] を 知[し]って=知る いる の 。 | How do you know his name?
+母> 車掌[しゃしょう] さん が 、 教[おし]えて=教える くれた=くれる の 。 「 この 列車[れっしゃ] は 、 源[げん] と いう 男[おとこ] が 引[ひ]いた=引く 線[せん] です 」 って 。 | The conductor told me. "A man named Gen drew the line for this train," he said.
+* mark knewname
+jii sad
+* wait 1.6
+[n1moonhouse wide cut=fade] The top of the hill, where the house used to be. Tsukishima's mother stands at the long flat stone. Tsukishima waits beside her.
+* clock 23:35
+* noise wind
+gran 150 plain g=184 wear=overcoat
+mei 84 plain g=184 wear=overcoat
+* wait 1.6
+母> … 小[ちい]さい 。 こんな に 、 小[ちい]さな 家[いえ] だった=です かしら 。 | ...It's so small. Was our house always this small?
+月島> 敷居[しきい] だけ 、 ちゃんと 、 残[のこ]って=残る いる の 。 | The doorsill's still here.
+* wait 1
+[n1moonhouse mid] Her mother puts the toe of her shoe in the hollow, halfway along. She laughs, and then she doesn't.
+* clock none
+* noise wind
+gran 110 laugh wear=overcoat
+mei 250 happy wear=overcoat
+母> … 本当[ほんとう] 。 半分[はんぶん] の ところ=所 。 | ...So it is. Right at the halfway.
+* wait 1.2
+gran sad
+母> ここ から 、 四分[よんぷん] 。 … 今[いま] の 足[あし] なら 、 六分[ろっぷん] は かかる わ ね 。 | Four minutes from here. ...It'd take me six, these days.
+月島> だから 、 今日[きょう] は 、 早[はや]め に 出[で]よう 。 | So let's leave early tonight.
+* mark early
+gran happy
+* wait 1.6
+% だれ の 一分[いっぷん] | Whose Minute
+[n1moonstation wide cut=fade] The four of them stand on the stone platform in the moonlight.
+* clock 23:50
+* noise wind
+mei 84 plain g=150 k=.8 wear=overcoat
+gran 138 plain g=150 k=.8 wear=overcoat
+jii 204 plain g=150 k=.8 wear=overcoat hat=flat
+boss 262 plain g=150 k=.8
+* wait 1.6
+源> … 食[く]う か 。 | ...Want one?
+母> 真[ま]ん中[なか] から 、 いただきます 。 | I'll start in the middle, thank you.
+mei happy
+* wait .8
+月島> 源[げん] さん 。 六[むっ]つ目[め] は 。 | Gen. What about the sixth one?
+源> … 遅[おく]れて=遅れる 来[く]る 人[ひと] の 分[ぶん] だ 。 取[と]っとけ 。 | ...That's for whoever's running late. Keep it safe.
+* mark sixth
+* wait 1.2
+佐々木> … では 、 私[わたし] は 、 普通[ふつう] の を 一[ひと]つ 、 いただこう 。 | ...In that case, I'll just have an ordinary one.
+* wait 1.8
+母> … 母[はは] は ね 、 先[さき] に 行[い]きなさい 、 って 言[い]った=言う の 。 「 戸[と] を 閉[し]めて=閉める から 、 行[い]く から 」 って 。 | ...My mother told me to go on ahead. "I'll just shut the door, and then I'll come," she said.
+* mark goahead
+* wait 1.4
+[n1moonstation mid] Her mother looks up the hill as she talks. Tsukishima stands close beside her.
+* clock none
+* noise wind
+gran 150 sad wear=overcoat
+mei 250 sad wear=overcoat
+母> 四分[よんぷん] 、 止[と]まる から 、 間[ま]に合[あ]う って 。 … 三分[さんぷん] で 、 ドア が 閉[し]まった=閉まる 。 | She said it stopped for four minutes, so she'd make it. ...After three, the doors closed.
+* mark three
+* wait 2
+[n1moonstation mid] Gen has gone down on both knees on the cold stone. He's put his cap down in front of him.
+* noise wind
+jii 190 sad pose=seiza g=196 wear=overcoat
+* wait 1.4
+源> … その 一分[いっぷん] を 、 盗[ぬす]んだ=盗む の は 、 俺[おれ] だ 。 俺[おれ] が 、 電話[でんわ] で 、 出[だ]せ と 言[い]った=言う 。 | ...I'm the one who stole that minute. I told them to send it. Over the telephone.
+* wait 1
+源> 詫[わ]びて 済[す]む こと じゃ ない 。 … 申[もう]し訳[わけ] なかった=ない 。 | No apology could make up for it. ...I'm so very sorry.
+* mark sorry
+* wait 2.6
+[n1moonstation mid] Fumi doesn't say anything for a while. Then she crouches down, too, so that she can see his face.
+* noise wind
+gran 110 plain pose=crouch wear=overcoat
+jii 236 sad pose=seiza g=196 wear=overcoat
+* wait 1.6
+母> … 一分[いっぷん] じゃ 、 なかった=ない の よ 。 | ...It wasn't only your minute.
+jii puzzled
+母> うち=家 の 戸[と] は 、 半分[はんぶん] で 引[ひ]っ掛[か]かる でしょう 。 閉[し]める の に 、 いつも 、 一分[いっぷん] かかる の 。 | You see, our door sticks halfway. It always took a minute to get it shut.
+* mark doorminute
+* wait 1.8
+[n1moonstation mid] The moon is very bright. Tsukishima has put her hand over her mouth.
+* noise wind
+mei 150 shock wear=overcoat mouth,down
+* wait 1
+母> 直[なお]して おけば よかった=いい 、 と 、 五十年[ごじゅうねん] 、 思[おも]って=思う いた=いる 。 … あの 戸[と] の せい だ 、 って 。 | For fifty years, I've thought, if only we'd had it fixed. ...I blamed the door. | off
+* wait 1.4
+母> 源[げん] さん の 一分[いっぷん] と 、 うち=家 の 戸[と] の 一分[いっぷん] 。 … 二人[ふたり] で 、 同[おな]じ 一分[いっぷん] を 、 抱[かか]えて いた=いる の ね 。 | Your minute, and our door's minute. ...We've been carrying the same one, the two of us. | off
+* mark shared
+mei cry
+* wait 2.6
+?? 母[はは] は 、 祖母[そぼ] が 列車[れっしゃ] に 乗[の]り遅[おく]れた=乗り遅れる の を 、 何[なに] の せい だ と 思[おも]って=思う きた=くる か 。 | 途中[とちゅう] で 引[ひ]っ掛[か]かる 、 家[いえ] の 戸[と] 。 | 電話[でんわ] で 指令[しれい] を 出[だ]した=出す 、 源[げん] さん 。 | 駅[えき] まで の 、 暗[くら]い 坂道[さかみち] 。
+= doorminute | The door of their house stuck halfway, and took a minute to shut. She never knew about Gen's order until tonight. | What had Tsukishima's mother always blamed for her own mother missing the train?
+^ 「 直[なお]して おけば よかった 」 と 、 五十年[ごじゅうねん] 、 家[いえ] の 戸[と] の せい に して きました 。 源[げん] さん の 指令[しれい] の こと は 、 今夜[こんや] まで 知[し]りません でした 。
+[n1moonstation wide] Sasaki helps Gen to his feet. Mike walks along the edge of the platform, and stops. Their tail goes up.
+* clock 0:12
+* noise none
+mei 84 plain g=150 k=.8 wear=overcoat
+gran 138 plain g=150 k=.8 wear=overcoat
+jii 204 plain g=150 k=.8 wear=overcoat hat=flat
+boss 250 plain g=150 k=.8
+mike 300 plain g=150 k=.6
+* wait 1.6
+ミケ> ニャー 。 | Meow.
+mei shock
+月島> … 定刻[ていこく] 、 です 。 | ...It's on time.
+* mark ontime
+* wait 2
+% 零時[れいじ] 十三分[じゅうさんぷん] | 0:13
+[tone close] A clock, close up. It's thirteen minutes past midnight.
+* noise none
++ n1clock013 170 100 120
+* sound clock-tick
+* wait 2
+* sound train-pass
+* wait 2
+* sound train-brake
+* wait 2
+[n1redtrain wide] A red carriage stands at the platform, with warm light in its windows. Its door is open. The conductor stands in front of it. He raises his hand to his cap.
+* clock 0:13
+* noise none
+clerk 212 plain g=184 wear=uniform hat=rail
+mei 52 shock g=184 wear=overcoat
+* wait 2.4
+車掌> 月見沢[つきみざわ] 。 月見沢[つきみざわ] です 。 … 四分[よんぷん] 、 停車[ていしゃ] いたします=いたす 。 | Tsukimizawa. This is Tsukimizawa. ...We will stop here for four minutes.
+* mark arrive
+* wait 2
+[n1redtrain mid] Gen stands in front of the train he drew. He doesn't move, and he doesn't blink.
+* clock none
+* noise none
+jii 92 shock hat=flat wear=overcoat
+* wait 2.4
+源> … 赤[あか]い なあ 。 | ...It's so red.
+* wait 1.2
+jii cry
+源> きれい だ 。 … 六百二十回[ろっぴゃくにじゅっかい] 、 待[ま]った かい が 、 あった=ある 。 | It's beautiful. ...It was worth waiting six hundred and twenty times.
+* mark worth
+* wait 2.4
+[n1redwindow wide] One of the windows, close up. A young woman is eating a fish-shaped cake. She's started at the tail, and she's laughing.
+* noise none
+* wait 3.4
+源> … しっぽ から 、 食[く]って いる 。 | ...She's starting at the tail. | off
+* mark tail
+* wait 3
+[n1redtrain mid] Fumi and the conductor stand face to face. He hasn't aged a day.
+* noise none
+gran 92 plain wear=overcoat
+clerk 250 plain wear=uniform hat=rail
+母> 車掌[しゃしょう] さん 。 … お久[ひさ]しぶり です 。 | Hello again. ...It's been a long time.
+* wait .8
+clerk happy
+車掌> 大[おお]きく=大きい 、 なられました ね 。 | My, how you've grown.
+* mark grown
+gran cry
+* wait 2
+[n1redtrain mid] Her mother has gone as far as the open door. She isn't looking in. She's looking back, up the hill.
+* clock 0:15
+* noise none
+gran 250 plain wear=overcoat
+mei 92 plain wear=overcoat
+* wait 1.4
+月島> 二分[にふん] … 。 | Two minutes... | think
+* wait 1.6
+[n1redtrain mid] The conductor looks at his watch. Then he looks at Tsukishima.
+* clock 0:16
+* noise none
+clerk 250 plain wear=uniform hat=rail down,hold hold=stopwatch,r
+mei 92 shock wear=overcoat
+* wait 1.2
+* mark ask
+?> 車掌 | … 三分[さんぷん] 、 経[た]ちました 。 指令[しれい] に より 、 発車[はっしゃ] いたします=いたす 。 | ...Three minutes have passed. By order, we will now depart. | 月島
+- right | 恐[おそ]れ入[い]ります が 、 あと 一分[いっぷん] 、 お待[ま]ち=待つ いただけません=いただく か 。 | I'm very sorry to trouble you, but could you possibly wait one more minute?
+- near | 恐[おそ]れ入[い]ります が 、 あと 一分[いっぷん] 、 お待[ま]ち=待つ して=する いただけません=いただく か 。 | I'm very sorry to trouble you, but could I humbly wait one more minute for you? | … お待[ま]ち=待つ する の は 、 どちら でしょう か 。 私[わたし] か 、 お客様[きゃくさま] か 。 | ...Which of us will be doing the waiting, ma'am? You, or I?
+- wrong | 止[と]まれ ！ | Stop! | … 止[と]まって=止まる おります=おる 。 | ...We are stopped, ma'am.
+clerk plain
+* wait 2
+&= before
+[n1fogbank mid] Gen, by the bell in the fog, with his cap off. Tsukishima won't let him finish.
+* noise wind
+jii 250 sad
+mei 92 plain wear=overcoat
+源> 謝[あやま]る 相手[あいて] が 、 ずっと 、 目[め] の 前[まえ] に おった と は な 。 | So the person I owed it to was right in front of me all along.
+月島> まだ 、 早[はや]い です 。 謝[あやま]る なら 、 駅[えき] で 、 お願[ねが]い します=する 。 | It's too early. If you're going to apologize, please do it at the station.
+[n1bankmoon mid] Tsukishima stands on the bank in the moonlight with her phone in her hand.
+* noise crickets
+mei 130 shock wear=overcoat down,hold hold=phone,r
+月島> … 母[はは] から だ 。 | ...It's my mother. | think
+&= good | あと 一分[いっぷん] | One More Minute | お待ちいただく is the other person waiting, for your sake. お待ちする is you, humbly, waiting for them. You asked for one minute, and you asked in the right direction.
+^ 「 お待[ま]ち いただけません か 」 は 、 相手[あいて] に 待[ま]って もらう とき の 言[い]い方[かた] 、 「 お待[ま]ち する 」 は 、 自分[じぶん] が 待[ま]つ とき の 、 へりくだった 言[い]い方[かた] です 。
+[n1redtrain mid] The conductor's hands are at his sides again. Something in his face has changed.
+* clock none
+* noise none
+clerk 250 happy wear=uniform hat=rail
+mei 92 sad wear=overcoat
+車掌> 承知[しょうち] いたしました=いたす 。 … 時刻表[じこくひょう] で は 、 四分[よんぷん] と なって=なる おります=おる ので 。 | Certainly. ...The timetable does say four.
+* wait 2
+&= oops | 止[と]まって=止まる おります=おる | We Are Stopped | お待ちいただく is the other person waiting, for your sake. お待ちする is you, humbly, waiting for them. It didn't come out quite right, but some things get through all the same.
+^ 「 お待[ま]ち いただけません か 」 は 、 相手[あいて] に 待[ま]って もらう とき の 言[い]い方[かた] 、 「 お待[ま]ち する 」 は 、 自分[じぶん] が 待[ま]つ とき の 、 へりくだった 言[い]い方[かた] です 。 それ でも 、 気持[きも]ち は 届[とど]きました 。
+[n1redtrain mid] Tsukishima bows, as low as she can. When she looks up, the conductor has taken off his cap.
+* clock none
+* noise none
+clerk 250 happy wear=uniform
+mei 92 cry wear=overcoat
+月島> … 一分[いっぷん] だけ 。 お願[ねが]い します=する 。 | ...Just one minute. Please.
+車掌> その 一分[いっぷん] は 、 もともと 、 この 駅[えき] の もの で ございます 。 | That minute, ma'am, has belonged to this station all along.
+* wait 2
+&= always
+[n1moonstation wide] The hill, the path, and the gray stones at the top of it, all white in the moonlight. Nothing's moving.
+* clock none
+* noise wind
+gran 138 sad g=150 k=.8 wear=overcoat
+* wait 2
+母> … お母[かあ]さん ！ | ...Mother! | shout
+* wait 2.4
+母> 戸[と] は 、 閉[し]めなくて いい から ！ … 開[あ]けた=開ける まま で 、 いい から ！ | You don't have to shut the door! ...You can leave it open! | shout
+* mark leaveopen
+* wait 3.4
+[n1moonstation mid] Gen calls, too. His voice is hoarse, and it carries a long way.
+* noise wind
+jii 150 cry wear=overcoat
+源> 原[はら] さーん ！ 列車[れっしゃ] は 、 待[ま]っとる ぞ ！ … 今度[こんど] は 、 待[ま]っとる ！ | Mrs. Hara! The train's waiting! ...This time, it's waiting! | shout
+* mark waiting
+* wait 3
+[n1redtrain wide] Everybody's listening. The conductor has the list open in his hand. He doesn't cross anything out.
+* clock 0:17
+* noise none
+clerk 212 plain g=184 wear=uniform hat=rail down,hold hold=n1crewlist,r,34
+gran 92 sad g=184 wear=overcoat
+mei 40 sad g=184 wear=overcoat
+* wait 2
+車掌> … お一人[ひとり] 、 まだ の よう です ね 。 | ...We seem to be one short.
+mei plain
+* wait 1
+月島> はい 。 … 必[かなら]ず 、 お連[つ]れ します=する 。 | Yes. ...I'll bring her. I promise.
+* mark promise
+* wait 1.2
+車掌> では 、 次[つぎ] の 満月[まんげつ] に 。 | Until the next full moon, then.
+* wait 1.6
+[n1redshut wide] The train has shut itself up again. Gen stands as straight as a soldier, with his hand raised to his cap.
+* clock none
+* noise none
+jii 92 happy g=184 hat=flat wear=overcoat down,wave
+* sound train-pass
+* wait 1.4
+源> 定刻[ていこく] … 発車[はっしゃ] 。 | Departing... on time.
+* mark departure
+* wait 3
+[n1moonstation wide] The track, the moon, and five of them in a row. Not one of them can speak. Sasaki's the first.
+* clock 0:20
+* noise wind
+mei 64 plain g=150 k=.8 wear=overcoat
+gran 116 happy g=150 k=.8 wear=overcoat
+jii 180 happy g=150 k=.8 wear=overcoat hat=flat
+boss 240 shock g=150 k=.8
+mike 292 sleepy g=150 k=.6
+* wait 1.6
+佐々木> … 風[かぜ] が 、 通[とお]った=通る な 。 | ...There was quite a wind just then.
+mei smug
+月島> はい 。 赤[あか]い 風[かぜ] が 。 | Yes. A red one.
+* mark wind
+boss cry
+* wait 2.4
+% 窓口[まどぐち] | The Window
+[n1lineday wide cut=fade] The next morning. Sun on the big window. Gen and Mike sit on the sill, and there's one cake left between them.
+* clock 9:00
+* noise birds
+jii 110 happy pose=sit g=150 k=.72 hat=flat
+mike 236 happy g=150 k=.62
++ taiyaki 176 144 34
+* wait 1.6
+源> 水[みず] は 、 もう 、 戻[もど]った=戻る そう だ 。 | They say the water's already back.
+* wait 1
+[tone close] An open notebook. After all those yellow circles there's one red one.
+* clock none
+* noise none
++ n1moonred 170 100 190
+* wait 2.2
+源> 赤[あか] は 、 まだ 直[なお]せる 線[せん] だ 。 … これ で いい 。 | Red's for what can still be corrected. ...That'll do. | off
+* mark redcircle
+* wait 1.4
+[library mid] Tsukishima's phone buzzes. She reads the message, and then reads it again.
+* noise none
+mei 150 puzzled down,hold hold=phone,r
+* sound phone-buzz
+* wait 1
+月島> 「 合鍵[あいかぎ] を 、 作[つく]りました=作る 。 戸[と] は 、 その まま です 。 」 | "I've had a key cut for you. The door's staying as it is."
+mei happy
+月島> … 今日[きょう] は 、 米[こめ] の 話[はなし] じゃ ない 。 | ...Well. It isn't about rice today. | think
+* mark sparekey
+* wait 1.4
+[library mid] Tsukishima holds out the key to the empty room. Director Sasaki doesn't take it.
+* noise none
+boss 92 plain
+mei 250 plain down,out hold=key,r,50
+月島> お世話[せわ] に なりました=なる 。 | Thank you for everything.
+* wait 1
+佐々木> 「 廃棄[はいき] できない=できる もの 、 一点[いってん] 。 窓[まど] 。 」 … 君[きみ] の 報告書[ほうこくしょ] だ が 、 本社[ほんしゃ] が 、 困[こま]って=困る いて=いる ね 。 | "Items that cannot be thrown out: one. The window." ...Your report has head office in a fix.
+mei sweat
+* wait .8
+boss smug
+佐々木> 窓[まど] が 残[のこ]る なら 、 窓口[まどぐち] を 置[お]く しか ない 、 と いう こと に なった=なる 。 | If the window has to stay, they've decided that somebody had better sit at it.
+mei shock
+* mark counter
+* wait 1.4
+[tone close] A wooden board, with fresh ink on it.
+* noise none
++ n1lostsign 170 100 180
+* wait 2
+月島> 「 遺失[いしつ] 列車[れっしゃ] 係[がかり] 」 … 。 | "Lost Trains"... | off
+* mark losttrains
+佐々木> 係員[かかりいん] は 、 一名[いちめい] 。 それ と 、 補助員[ほじょいん] が 、 一匹[いっぴき] 。 … 異存[いぞん] は 。 | Staff: one. And one assistant, with paws. ...Any objections? | off
+* wait 1
+[n1lineday wide] Tsukishima is at the window with her white gloves on. Gen's outside on the sill. He breaks the last cake in two, and holds out the tail.
+* clock 14:00
+* noise birds
+mei 236 happy gloves=1 pose=sit g=150 k=.72
+jii 110 happy pose=sit g=150 k=.72 hat=flat down,out hold=taiyaki,r
+mike 176 happy g=150 k=.62
+* wait 1
+月島> 二時[にじ] 、 ちょうど です 。 | Two o'clock exactly.
+源> いや 。 … 一分[いっぷん] 、 早[はや]い 。 | No. ...You're a minute early.
+* wait 1
+mei laugh
+月島> では 、 待[ま]ちましょう=待つ 。 | Then let's wait.
+* mark letswait
+* wait 3
+&= next | 最初[さいしょ] の 乗客[じょうきゃく] | The First Passenger
+[library wide time=evening] The records room, nearly empty. Tsukishima lifts her head. Somewhere, somebody's playing an organ, very badly.
+* noise none
+mei 150 shock
+* sound phone-ring
+* wait 1
+月島> はい 、 遺失[いしつ] 列車[れっしゃ] 係[がかり] です 。 … 忘[わす]れ物[もの] 、 です か 。 | Lost Trains, good evening. ...You've left something behind?
+? 母[はは] が 、 源[げん] さん の 名前[なまえ] を 知[し]って=知る いた=いる の は なぜ か 。 | 列車[れっしゃ] の 中[なか] で 、 車掌[しゃしょう] に 教[おし]えて=教える もらった=もらう から 。 | 月島[つきしま] が 、 前[まえ] に 電話[でんわ] で 話[はな]した=話す から 。 | 村[むら] で 、 源[げん] さん と 同[おな]じ 学校[がっこう] だった=です から 。
+= knewname | The conductor told her, on the train, whose line it was. She'd kept the name for fifty years without ever saying why. | How did Tsukishima's mother know Gen's name?
+^ 五十年[ごじゅうねん] 前[まえ] 、 列車[れっしゃ] の 中[なか] で 、 「 源[げん] と いう 男[おとこ] が 引[ひ]いた 線[せん] です 」 と 聞[き]いて いました 。
+? 車掌[しゃしょう] が 、 一分[いっぷん] 待[ま]つ こと に した=する 理由[りゆう] は 何[なに] か 。 | 時刻表[じこくひょう] に は 、 もともと 四分[よんぷん] 停車[ていしゃ] と ある から 。 | 源[げん] さん から 、 新[あたら]しい 指令[しれい] が 出[で]た=出る から 。 | 列車[れっしゃ] が 、 故障[こしょう] して=する 動[うご]かなかった から 。
+= ask | The train was always supposed to stop for four minutes. Tsukishima wasn't asking for an extra one. She was asking for the one that had been taken. | Why could the conductor agree to wait one more minute?
+^ 時刻表[じこくひょう] の 停車[ていしゃ] 時間[じかん] は 、 初[はじ]め から 四分[よんぷん] です 。 足[た]りなかった 一分[いっぷん] を 、 返[かえ]して もらった の です 。
+? 母[はは] が 、 坂[さか] の 上[うえ] に 向[む]かって=向かう 「 開[あ]けた=開ける まま で いい 」 と 叫[さけ]んだ の は なぜ か 。 | 戸[と] を 閉[し]めて=閉める いる 間[あいだ] に 、 乗[の]り遅[おく]れて ほしくない から 。 | 家[いえ] の 中[なか] に 、 風[かぜ] を 通[とお]して おきたい=おきる から 。 | あと で 、 自分[じぶん] が 家[いえ] に 戻[もど]る つもり だ から 。
+= leaveopen | Her mother stayed behind to shut a door that stuck. She'd wanted to tell her for fifty years that it didn't matter. | Why did Tsukishima's mother shout that the door could be left open?
+^ 祖母[そぼ] は 、 戸[と] を 閉[し]める ため に 残[のこ]り 、 列車[れっしゃ] に 乗[の]り遅[おく]れました 。 戸[と] など 、 どう でも いい 、 早[はや]く 来[き]て 、 と 伝[つた]えた の です 。
+? 資料室[しりょうしつ] に 「 窓口[まどぐち] 」 が 置[お]かれる こと に なった=なる の は なぜ か 。 | 廃棄[はいき] できない=できる 「 窓[まど] 」 が 、 残[のこ]る と 報告[ほうこく] された=する から 。 | 資料[しりょう] を 見[み] に 来[く]る 人[ひと] が 、 急[きゅう] に 増[ふ]えた=増える から 。 | 源[げん] さん が 、 本社[ほんしゃ] に 手紙[てがみ] を 書[か]いた=書く から 。
+= counter | 窓 is a window in a wall, and 窓口 is the window where you go to ask for something. Head office couldn't argue with either. | Why did the records room get a service window?
+^ 「 窓[まど] 」 と 「 窓口[まどぐち] 」 を かけた しゃれ です 。 窓[まど] は 捨[す]てられない 、 と 書[か]いた 月島[つきしま] の 報告[ほうこく] が 、 役[やく] に 立[た]ちました 。
+~ 立ち会う is to be there when something happens, as a witness. 立ち向かう is to face something and fight it. You 立ち会う a birth, a signing, or a last train.
+^ 「 立[た]ち会[あ]う 」 は その 場[ば] に いて 見届[みとど]ける こと 、 「 立[た]ち向[む]かう 」 は 恐[おそ]れず に 向[む]かって いく こと です 。 出産[しゅっさん] や 契約[けいやく] 、 最後[さいご] の 列車[れっしゃ] に は 、 「 立[た]ち会[あ]う 」 を 使[つか]います 。

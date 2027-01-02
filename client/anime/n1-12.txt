@@ -164,7 +164,7 @@ boss plain
 * mark speak
 * wait 1
 % 霧[きり] | Fog
-[n1fogbank wide cut=fade] The bank, late in the afternoon. The fog's so thick that the bell under its little roof is only a shape. The keeper runs up with a flashlight.
+[n1fogbank wide cut=fade] The bank, late in the afternoon. The fog's so thick that the bell under its little roof is only a shape. The keeper comes running.
 * clock 17:20
 * noise wind
 mei 60 sweat g=184 wear=overcoat
@@ -204,7 +204,7 @@ mei 92 puzzled wear=overcoat
 mei shock
 月島> 三[みっ]つ 鳴[な]らして 、 休[やす]んで 、 一[ひと]つ 。 | Three, then a rest, then one. | think
 * wait 1.2
-[n1fogbank wide] Tsukishima stands under the bell with the rope in her hand. Sasaki holds the light for her.
+[n1fogbank wide] Tsukishima stands under the bell with the rope in her hand. Sasaki stands by.
 * clock 17:31
 * noise wind
 mei 232 proud g=184 wear=overcoat down,out
@@ -304,7 +304,7 @@ mei 92 cry wear=overcoat
 源> … ああ 、 分[わ]かった=分かる 。 もう 、 動[うご]かん よ 。 … 月島[つきしま] さん 、 泣[な]く な 。 | ...All right, all right. I'll stay put. ...Don't cry, Tsukishima.
 * wait 1.8
 &= always
-[n1fogbank wide cut=fade] They've sat down by the bell. Gen has a blanket round him. The keeper has brought a cup of something hot.
+[n1fogbank wide cut=fade] They've sat down by the bell. Gen has a blanket round him. The keeper has brought him something hot to drink.
 * clock 18:10
 * noise wind
 jii 92 plain g=184 pose=sit wear=blanket
@@ -392,7 +392,7 @@ jii shock
 mei 150 happy wear=overcoat
 月島> 零時[れいじ] 十三分[じゅうさんぷん] に 、 なって=なる いません=いる 。 … 謝[あやま]る なら 、 駅[えき] で 、 お願[ねが]い します=する 。 | It isn't thirteen minutes past midnight yet. ...If you're going to apologize, please do it at the station.
 * wait 2
-[n1bankmoon wide time=night cut=fade] The fog has lifted. There's a full moon, and it's shining on the water. All five of them stand on the bank and look down.
+[n1bankmoon wide cut=fade] The fog has lifted. There's a full moon, and it's shining on the water. All five of them stand on the bank and look down.
 * clock 21:30
 * noise crickets
 mei 84 plain g=184 wear=overcoat
@@ -413,7 +413,7 @@ boss happy
 * wait 1.4
 佐々木> … いい 字[じ] を 、 お書[か]き ください=下さる 。 | ...I hope it goes smoothly.
 * wait 2
-[n1bankmoon mid time=night] Tsukishima's phone is buzzing in her hand. She looks at the name on it, and stops breathing.
+[n1bankmoon mid] Tsukishima's phone is buzzing in her hand. She looks at the name on it, and stops breathing.
 * clock none
 * noise crickets
 mei 130 shock wear=overcoat down,hold hold=phone,r
@@ -423,7 +423,7 @@ mei 130 shock wear=overcoat down,hold hold=phone,r
 * mark mother
 * wait 2.6
 &= next | 湖[みずうみ] の ほとり で | The Edge of the Lake
-[n1lowstation wide time=night] The old stone platform, in the moonlight. Gen and Tsukishima stand on it. There isn't a sound.
+[n1moonstation wide] The old stone platform, in the moonlight. Gen and Tsukishima stand on it. There isn't a sound.
 * noise none
 jii 126 plain g=150 k=.82 hat=flat wear=overcoat
 mei 210 plain g=150 k=.82 wear=overcoat
