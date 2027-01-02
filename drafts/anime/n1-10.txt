@@ -94,7 +94,7 @@
 [office mid cut=fade] Director Sasaki sits at his desk with a sheet of paper. Tsukishima stands in front of him, very straight.
 * clock 9:05
 * noise office
-boss 92 plain down,hold hold=paper,r
+boss 92 plain hold=paper,both
 mei 256 plain
 + desk 110 200 90
 * wait 1
@@ -106,10 +106,10 @@ mei shock
 mei puzzled
 月島> 理由[りゆう] は 、 何[なん] と 。 | What reason did you give?
 * wait .8
-[office close] Sasaki holds the sheet of paper at arm's length, and then a little further.
+[office mid] Sasaki holds the sheet of paper at arm's length, and frowns at it.
 * clock none
 * noise office
-boss 150 puzzled down,out hold=paper,r
+boss 130 puzzled down,out hold=paper,r
 佐々木> 例[れい] の 、 十一箱[じゅういっぱこ] の 目録[もくろく] だ 。 備考[びこう] 欄[らん] の 字[じ] が 小[ちい]さすぎて 、 読[よ]む の に 、 ひと月[つき] は かかる 。 | It's that list of the eleven boxes. The writing under "Remarks" is so small that it'll take a month to read.
 * mark remarks
 * wait 1
@@ -256,7 +256,7 @@ mike 236 puzzled g=186 k=.7
 月島> 一分[いっぷん] と は 、 どの くらい だろう 。 … 始[はじ]め=始める 。 | How long is a minute, really? ...Go. | think
 * sound clock-tick
 * wait 3
-[library mid time=evening] Her eyes are shut. Her lips move a little, as if she were counting.
+[library mid time=evening] She keeps quite still. Her lips move a little, as if she were counting.
 * clock none
 * noise none
 mei 170 plain down,hold hold=stopwatch,r
@@ -301,7 +301,7 @@ haru shock
 clerk 134 sad wear=uniform hat=rail
 車掌> 発車[はっしゃ] まで 、 あと 一分[いっぷん] ございます 。 | We have one minute left before departure.
 * wait 2
-[n1nightoffice mid time=night] The young man has shut his eyes. He holds the receiver with both hands.
+[n1nightoffice mid time=night] The young man doesn't move. The receiver is still at his ear.
 * noise none
 haru 150 sad wear=uniform hat=rail ear,down hold=n1receiver,l
 + desk 200 206 120
@@ -359,7 +359,7 @@ mei happy
 * wait 1.6
 &= oops | 済[す]まない こと | Things That Aren't Over | 〜ずに済む means you were lucky not to have to do something. 済む is also "to be over", and for Gen this never has been. You stayed at the window, though, and that was what he needed.
 ^ 「 〜 ず に 済[す]む 」 は 、 いや な こと を しなくて よかった 、 と いう 意味[いみ] です 。 「 待[ま]って いたら 、 澄子[すみこ] さん が 降[お]りて いました 」 と 、 事実[じじつ] の もう 半分[はんぶん] を 伝[つた]えれば 十分[じゅうぶん] でした 。
-[n1linewane mid time=night] Mike jumps up on the sill and leans against Gen's arm. Gen looks down at them.
+[n1linewane mid time=night] Mike comes and leans against Gen's arm. Gen looks down at them.
 * noise crickets
 jii 92 puzzled hat=flat
 mike 166 plain g=190 k=1.1
@@ -413,7 +413,7 @@ jii happy
 源> … で 。 あんた 、 見[み]た=見る ん だろう 。 列車[れっしゃ] を 。 | ...So. You've seen it, haven't you? The train.
 mei shock
 * wait 2.4
-[n1linewane mid time=night] Tsukishima grips the edge of the sill. Gen isn't angry. He's only waiting.
+[n1linewane mid time=night] Tsukishima looks down at the sill. Gen isn't angry. He's only waiting.
 * clock none
 * noise crickets
 jii 92 plain hat=flat
@@ -426,7 +426,7 @@ mei 262 sad wear=overcoat
 * wait 1.6
 月島> 赤[あか] でした=です 。 | Red.
 * wait 1.4
-[n1linewane wide time=night] Gen stands at the sill with his cap against his chest. Out there, there's only grass and a rusted track.
+[n1linewane wide time=night] Gen stands at the sill. He's taken off his cap. Out there, there's only grass and a rusted track.
 * noise crickets
 jii 110 happy
 mei 236 sad wear=overcoat

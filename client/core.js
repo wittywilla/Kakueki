@@ -237,10 +237,10 @@ export function lookup(tok) {
 export function jp(text, { tap, more } = {}) {
   if (!/[\u3040-\u30ff\u3400-\u9fff]/.test(text) && /[a-z] [a-z]/i.test(text)) return h('span', { lang: 'en' }, text); // English keeps its spaces
   // Lines break between phrases: a particle or 。 stays with its word, and an opening bracket with the next one.
-  const wrap = h('span.jp', { lang: 'ja' }); let group, size = 0, open = false;
-  for (const t of parseTokens(text)) {
+  const wrap = h('span.jp', { lang: 'ja' }); let group, size = 0, open = false, n = -1;
+  for (const t of parseTokens(text)) { n++;
     const opens = t.punct && /^[「『（(【]/.test(t.surface), joins = group && (open || (t.punct && !opens && size < 14) || (PARTICLES.has(t.surface) && size + t.surface.length <= 10));
-    if (!joins) { wrap.append(h('wbr'), group = h('span.phrase')); /* Firefox needs to be told it can break the line here */ group.say = { chars: 0, beats: 0 }; size = 0; } size += t.surface.length;
+    if (!joins) { wrap.append(h('wbr'), group = h('span.phrase')); /* Firefox needs to be told it can break the line here */ group.say = { chars: 0, beats: 0, from: n }; size = 0; } group.say.to = n; size += t.surface.length;
     group.say.chars += t.surface.length; group.say.beats += t.punct ? (/[。！？…]/.test(t.surface) ? 3 : 1.5) : t.kana.replace(/[ゃゅょぁぃぅぇぉャュョァィゥェォ]/g, '').length; open = opens;
     const kids = t.segs.map(s => s.r && !hideReading(s, t.lemma) ? h('ruby', s.t, h('rt', s.r)) : s.t);
     const info = tap && !t.punct && (lookup(t) || more?.(t));

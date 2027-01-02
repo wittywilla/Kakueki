@@ -14,7 +14,9 @@ This is for developers, and for anyone writing another server for Kakueki. Learn
 | `client/stamp-format.js` | What's allowed in a stamp |
 | `client/stamp-rules.js` | Who has earned what |
 | `client/stamp-sync.js` | Exports, and putting two books together |
-| `client/my-stamps.js`, `notebook.js`, `press.js` | The stamp book, and the slip for a new stamp |
+| `client/my-stamps.js`, `notebook.js`, `notebook-words.js`, `press.js` | The stamp book, its words in both languages, and the stamp that lands on the screen |
+| `client/book/`, `scripts/paper.js` | The paper and the worn ink, and what makes them |
+| `scripts/anime-stamps.js` | Writes `client/stamp-anime.js` from the episodes. Run it after adding one |
 | `client/server-stamps.js` | The owner's stamp maker |
 | `server/stamps.js`, `server/picture.js` | Saving, and uploaded pictures |
 
@@ -51,7 +53,7 @@ The whole thing is at most 6,000 characters as JSON. Hidden letters and ones tha
 |---|---|
 | `shape`, `border` | One of the names in `SHAPES` and `BORDERS` |
 | `ink`, `ink2` | `#RRGGBB`, with a contrast of at least 3 to 1 on `#FFFBF0` |
-| `finish` | Optional: `silver`, `gold` or `shimmer` |
+| `finish` | Optional: `silver`, `gold`, `shimmer` or `foil`. `foil` is Kakueki's own only (`OUR_FINISHES`), for finishing a whole anime series. In an owner's stamp it's dropped or refused |
 | `parts` | Up to 12. `part` is a name in `PARTS`. `x` and `y` are 0 to 100, `size` 30 to 300, `turn` -180 to 180. `ink: 2` uses the second ink. `mood` is for faces. `text` is up to 3 letters, for parts in `HOLDS` |
 | `top`, `bottom`, `big` | Words, up to 14, 22 and 4 letters |
 | `picture` | `{ id, look, size }` for an uploaded picture. `look` is `ink` or `color`, `size` is 30 to 200 |
@@ -64,6 +66,7 @@ The whole thing is at most 6,000 characters as JSON. Hidden letters and ones tha
 | Id | For |
 |---|---|
 | `s:<scene>` or `s:<scene>:<ending>` | Anything saved in `scenes` |
+| `s:season:<series>:<n>`, `s:series:<series>` | A season of an anime, or the whole series. A series with one season has only the second |
 | `j:<story>` | A story |
 | `stop:<line>:<name>` | A stop. The name is in small letters with dashes, as `stopKey()` makes it. The stop's number isn't used, because it changes when another stop is added |
 | `stop:own:<six>` | A stop that the owner made |
@@ -74,6 +77,10 @@ The whole thing is at most 6,000 characters as JSON. Hidden letters and ones tha
 | `place:<name>`, `place:region:<name>` | Somewhere in Japan, or a whole region |
 | `own:<server>:<six>` | An owner's stamp. The server's number is 8 letters and digits, kept in `secrets` as `stamp-server` |
 
+**Anime.** Every listed episode has a stamp, for either ending (`good` or `oops`). It comes from the row in `scenes` that finishing an episode saves. A row in `watched` never earns one, because anyone can mark an episode by hand. Until a stamp is earned, the book calls it "Episode 4", so its title gives nothing away. `n` in a season or series comes from `@ season` in `client/anime/series.txt`, and episode 0 isn't counted.
+
+**Pictures keep clear of the words.** `clashes()` in `stamp-draw.js` lists any picture that runs into the lettering, the border or another picture. A test asks it about every stamp of ours, and one placed by hand that clashes is laid out again by `arrange()`.
+
 ## Earning
 
 | `earn` | Earned when | Dated |
@@ -81,6 +88,7 @@ The whole thing is at most 6,000 characters as JSON. Hidden letters and ones tha
 | `{ when: 'scene', id, ending }` | There's a row in `scenes`. Without `ending`, any will do | `last` |
 | `{ when: 'any', of }` | There's a row for any of these scenes | The earliest |
 | `{ when: 'all', of }` | There's a row for every one of these scenes, up to 200 | The last one |
+| `{ when: 'season', of, n }` | `of` holds `n` scenes and there's a row for every one. While `of` is shorter than `n`, more episodes are still to come, and nobody can earn it. Kakueki's own only | The last one |
 | `{ when: 'story', id }` | There's a row in `journeys` | `last` |
 | `{ when: 'stop', id }` | Everything at the stop has been answered once, right or wrong | The last thing met |
 | `{ when: 'met', of }` | Every one of these course items has been answered once, right or wrong, up to 200 | The last one met |

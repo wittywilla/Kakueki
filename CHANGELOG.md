@@ -2,10 +2,16 @@
 
 ## Next
 
+- **A stamp for every anime episode**, whichever way it ends. It lands on the end screen, and episodes you finished before are already in your book. Finish a whole season for a gold stamp, and a whole series for a big one in rainbow foil. They wait until the last planned episode is out, and the book shows how far along you are.
+- **The stamp book looks and feels like a real one**, with stitched paper pages that turn, colored tabs, washi tape, and ink that's pressed a little unevenly. Every empty place says how to fill it, and the whole book can be read in Japanese only.
 - **A stamp book.** Every stop, line, story, conversation, manga and article now has its own stamp, more than 900 in all, in a book with tabs, pages that turn and a cover you can choose. Stamps for everything you've already done are inside.
 - **Special stamps** in silver, gold and shimmering ink, for whole lines, long runs of study days, and a few surprises. They come from what you do, never from luck.
 - **Server owners can make their own stamps**, with pictures, shapes, inks and words, or a picture of their own. [How to make one](docs/SERVER.md#your-own-stamps).
 - A side quest, manga or conversation you finish without a connection is now saved, and sent when you're back online.
+- **See how the sentence fits together:** in an anime with English subtitles, the part of the English that goes with what's being said lights up with the Japanese. *Hello, Mike* and *My First Local Train* have it so far.
+- In an anime's quiz, the answer you tap is read out loud.
+- Fixed: in *Hello, Mike* episode 4, the folded blanket was drawn over the bear walking past the bench.
+- **Whose voices these are:** wherever you can get the voice, and in Settings, Kakueki now says who the recordings belong to, and links to every voice's terms in English and easy Japanese. You can read it offline.
 - **A much bigger cast for the stories:** 40 new people, 10 new animals, a small household robot and a talking sneaker, and a way to build more people and animals in a story's script, with all kinds of hair, skin, ages and bodies, glasses, hearing aids, canes, wheelchairs and headscarves. There are 18 new voices too. [People for stories](docs/PEOPLE.md).
 - **Anime is easier to pick.** One big button starts or continues the right episode, and every series has its own page, from easiest to hardest. You can search, mark an episode or a whole series as watched or not watched, and undo it. Your marks and your place follow your account to your other devices.
 - When an episode ends, the main button is the next episode. Everything else says what it does.

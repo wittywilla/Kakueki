@@ -152,7 +152,7 @@ The last few hundred things the server has said since it started, with private d
 
 ## Natural voices and speech recognition
 
-Kakueki has its own recorded voice for the whole course. The owner adds it with one press of **Get the voice**, on the map, in Settings or on the server page. The server downloads it once from GitHub, checks that it's the right file, and keeps it in `recordings` in the data folder. When an update comes with a newer recording, the same place offers it.
+Kakueki has its own recorded voice for the whole course. The owner adds it with one press of **Get the voice**, on the map, in Settings or on the server page. The server downloads it once from GitHub, checks that it's the right file, and keeps it in `recordings` in the data folder. When an update comes with a newer recording, the same place offers it. The recordings belong to the makers of each voice, and anybody who gets the file has to follow [their terms](VOICES.md#what-the-voices-terms-say).
 
 **Sound-by-sound listening** lets **Say this** show people which sound to fix. The owner adds it in **Settings > Speaking**. The server downloads 138 MB once, from Hugging Face and jsDelivr, checks every byte, and keeps it in `listening` in the data folder. After that, each person can add it to their own device from your server. The listening happens on their device, so nobody's voice is sent anywhere. It runs fastest over `https://` or on `localhost`.
 

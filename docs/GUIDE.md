@@ -142,6 +142,8 @@ Open it from the map, from your IC card page, or with the **Stamps** tab in Read
 - An empty place shows the outline and how to earn it. A question mark is a surprise.
 - Choose any stamp to see it large, with its story, the words in it, and a link to where it came from.
 - **Silver, gold and shimmering ink** are for the harder ones, such as a whole line or a hundred days of study, and for some surprises. None of them depend on luck. The ones for a date come round again every year.
+- **Every anime episode has a stamp**, whichever way it ends. You have to watch to the end: marking an episode as watched doesn't count. A whole season earns a gold stamp, and a whole series earns a big one in **rainbow foil**. If more episodes are still coming, the book says so, and the stamp waits for the last one.
+- **日本語だけ (Japanese only)** at the top turns the whole book into easy Japanese.
 - You keep a stamp for good once you have it. Stamps for things you did before the book existed are already inside.
 - **Change the cover** to pick a colour and a name.
 - Your stamps go wherever your progress goes: **Export my data**, backups, and a new device.
