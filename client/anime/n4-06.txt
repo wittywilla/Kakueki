@@ -6,7 +6,7 @@
 @ stamp drop double #0B6291 #A33A6B | 雨のホーム | 12 STEPS | umbrella 50 50 130; drops 50 80 50 ink=2
 @ cast ミミ mimi G Mimi
 @ cast メイ mei T Mei
-@ cast ケン ken B Ken
+@ cast ケン ken U Ken
 @ cast ソラ kid P Sora
 @ word 屋根[やね] | a roof
 @ word 工事中[こうじちゅう] | under construction
@@ -98,7 +98,6 @@ ken 250 plain from=right by=walk wear=uniform hat=rail
 mimi 90 plain down,hold hold=n4closed,r,84 wear=scarf
 ken 270 happy out,down wear=uniform hat=rail
 kid 180 happy up,up from=left by=run
-* sound running
 ケン> ソラ さん です 。 とても 、 速[はや]い です よ 。 | This is Sora. They're very fast.
 ソラ> 持[も]って=持つ いく ！ | I'll take it!
 * wait .5
@@ -132,7 +131,6 @@ mei puzzled
 * noise rain
 mimi 110 shock wear=scarf
 kid 220 tired hold,down hold=n4closed,l,84 from=right by=run
-* sound running
 ソラ> はあ 、 はあ … 。 返[かえ]す って 。 | Hah, hah... She says you should have it.
 * wait .5
 mimi angry

@@ -6,7 +6,7 @@
 @ stamp scallop beads #0B6291 #A33A6B | ケンの冗談 | HA HA HA | mic 42 56 120; bubble 68 42 60 ink=2
 @ cast ミミ mimi G Mimi
 @ cast メイ mei T Mei
-@ cast ケン ken B Ken
+@ cast ケン ken U Ken
 @ cast 子供 kid P A child
 @ word 冗談[じょうだん] | a joke
 @ word まいります | is coming (humble)

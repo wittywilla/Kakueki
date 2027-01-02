@@ -6,7 +6,7 @@
 @ stamp soft dashed #0B6291 #A33A6B | 三年生のとき | SHHH... | paper 50 52 120; pencil 76 40 60 ink=2
 @ cast ミミ mimi G Mimi
 @ cast メイ mei T Mei
-@ cast ケン ken B Ken
+@ cast ケン ken U Ken
 @ cast アキ kid P Aki
 @ word 三年生[さんねんせい] | third grade, a third grader
 @ word 引[ひ]っ越[こ]す | to move (to a new home)
@@ -98,7 +98,6 @@ mimi shock hold=none down,down
 * wait .8
 [n4hall wide time=evening] A long school hallway. Small Mimi walks along it with their ears down.
 mimi 90 sad ears=down k=.8 g=186 from=left by=walk in=2
-* sound footsteps
 アキ> しーっ 。 ミミ が 来[き]た=来る 。 | Shh. Mimi's coming. | off
 * wait .6
 mimi cry

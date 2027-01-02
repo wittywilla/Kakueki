@@ -6,7 +6,7 @@
 @ stamp ticket single #0B6291 #A33A6B | だれの紙？ | I CAN HEAR | paper 46 54 120; bubble 76 36 50 ink=2
 @ cast ミミ mimi G Mimi
 @ cast メイ mei T Mei
-@ cast ケン ken B Ken
+@ cast ケン ken U Ken
 @ cast ソラ kid P Sora
 @ word 看板[かんばん] | a sign
 @ word 紙[かみ] | paper

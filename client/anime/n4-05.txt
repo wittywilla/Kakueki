@@ -6,7 +6,7 @@
 @ stamp flower double #0B6291 #A33A6B | 向こうの帽子 | MENDED | hat 50 52 130; heart 74 32 40 ink=2
 @ cast ミミ mimi G Mimi
 @ cast メイ mei T Mei
-@ cast ケン ken B Ken
+@ cast ケン ken U Ken
 @ word 破[やぶ]れて | torn
 @ word 帽子屋[ぼうしや] | a hat shop, a hat maker
 @ word 直[なお]せる | can fix, can mend
@@ -166,7 +166,6 @@ ken 235 happy hold,down hold=memo,l,56 wear=uniform hat=rail
 * clock 8:11
 mei 284 puzzled wear=overcoat
 ken 70 proud down,hold hold=n4grabhat,r,100 from=left by=walk in=2 wear=uniform hat=rail
-* sound footsteps
 ケン> お届[とど]け物[もの] です 。 | Special delivery.
 * wait .8
 mei laugh

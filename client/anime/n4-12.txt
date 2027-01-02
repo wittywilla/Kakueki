@@ -6,7 +6,7 @@
 @ stamp round double #0B6291 #A33A6B | 聞こえていたの？ | 24 STEPS | bunny 46 54 120; bubble 76 38 50 ink=2
 @ cast ミミ mimi G Mimi
 @ cast メイ mei T Mei
-@ cast ケン ken B Ken
+@ cast ケン ken U Ken
 @ cast ソラ kid P Sora
 @ word 靴[くつ] | shoes
 @ word ひも | a lace, a string
@@ -129,7 +129,6 @@ kid 110 plain
 * clock 8:13
 mimi 120 angry from=left by=run wear=scarf
 ken 260 shock out,out wear=uniform hat=rail
-* sound running
 ?> ケン | お客様[きゃくさま] ！ 急[いそ]いで=急ぐ 、 どこ へ 行[い]く ん です か ！ | Where are you going in such a hurry?! | ミミ
 - right | 向[む]こう の ホーム へ 、 行[い]かなければ=行く なりません=なる ！ | I have to go to the other platform!
 - near | 向[む]こう の ホーム へ 、 行[い]かなくても=行く いい です ！ | I don't have to go to the other platform! | え ？ じゃ 、 どうして 走[はし]って=走る いる ん です か ？ | Huh? Then why are you running?
@@ -228,18 +227,29 @@ mimi 170 cry ears=down pose=bow wear=scarf
 * wait 1.4
 [platform wide time=dawn] A train has pulled in behind Mei. Its doors are open.
 * clock 8:16
-+ trainopen 250 160 100 back
++ trainopen 250 160 100 back id=train
 * sound train-brake
-mei 120 cry wear=overcoat hat=sun
-* wait 1.2
+mei 120 sad wear=overcoat hat=sun
+* wait 1
 * sound doors
-* wait .8
+* wait .6
 mei 250 by=walk
 * wait .8
-[platform wide time=dawn] Platform two is empty. Only the sign is left.
+[platform wide time=dawn] Mei is standing inside the train, looking out through the open doors.
++ trainopen 250 160 100 back
+mei 250 sad under=1 wear=overcoat hat=sun
+* wait 1
+* sound doors
+* wait .8
+[carriage wide time=day] Mei has sat down in the train. She's holding her hat on her knees.
+* noise train-ride
+mei 170 sad hold,hold hold=hat,both,70 pose=sit wear=overcoat face=-1
+* wait 1.4
+[platform wide time=dawn] The platform is quiet. Her sign is on bench seven. She's left it behind on purpose.
 * noise none
-* sound train-pass
-+ n4heard 200 178 60 turn=8
++ bench 196 156 120 back
++ n4seven 246 128 90 back
++ n4heard 176 132 62 turn=-4
 * wait 2
 [n4bridge mid time=dawn] Mimi stands alone on the bridge. Their ears are up. They're listening as hard as they can.
 * clock none

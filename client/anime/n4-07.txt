@@ -6,7 +6,7 @@
 @ stamp wavy dotted #0B6291 #A33A6B | ソラの遠回り | 4 MINUTES | clock 50 54 110; note 76 30 40 ink=2
 @ cast ミミ mimi G Mimi
 @ cast メイ mei T Mei
-@ cast ケン ken B Ken
+@ cast ケン ken U Ken
 @ cast ソラ kid P Sora
 @ word 遠回[とおまわ]り | the long way around
 @ word 歩[ある]いて | on foot, walking
@@ -59,7 +59,6 @@ kid 200 sad ear,ear pose=sit
 + bench 200 156 120 back
 kid 200 sad ear,ear pose=sit
 ken 90 shock out,down from=left by=run wear=uniform hat=rail
-* sound running
 ケン> ソラ さん ！ お腹[なか] が 痛[いた]い です か ？ 頭[あたま] です か ？ | Sora! Does your stomach hurt? Is it your head?
 * wait .5
 ken puzzled chin,down
@@ -92,7 +91,6 @@ mimi proud
 + bench 220 156 120 back
 kid 220 sad ear,ear pose=sit
 mimi 110 happy hold=bag,l from=left by=walk wear=scarf
-* sound footsteps
 ミミ> あの … 。 | Um... | whisper
 * wait .4
 kid angry
@@ -121,7 +119,6 @@ kid plain down,down
 [station mid time=dawn] Ken marches in with a microphone.
 * noise platform
 ken 170 proud down,hold hold=mic,r,70 from=right by=walk wear=uniform hat=rail
-* sound footsteps
 ケン> 元気[げんき] が ない とき は 、 冗談[じょうだん] です ！ 大[おお]きい 声[こえ] で … | When you're feeling down, you need a joke! A nice loud one...
 [station wide time=dawn] Mimi jumps up with their hands out to stop Ken.
 mimi 130 shock out,out wear=scarf

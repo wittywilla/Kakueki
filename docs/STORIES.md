@@ -66,9 +66,9 @@ Put a reading after every kanji: `駅[えき]`. Put spaces between words, so tha
 
 ### Settings
 
-`@ kind anime` or `manga` · `@ series id number` · `@ cast name figure voice English name` · `@ word 傘[かさ] | umbrella` · `@ subtitles on`, `first` or `off` · `@ stamp` · `@ about` · `@ by`
+`@ kind anime` or `manga` · `@ series id number` · `@ person name hair=… skin=… looks=…` · `@ cast name figure voice English name` · `@ word 傘[かさ] | umbrella` · `@ subtitles on`, `first` or `off` · `@ stamp` · `@ about` · `@ by`
 
-Voices are n, B, T, U, C, G and P, or `-` for nobody. Two people in an episode shouldn't share one. A series also has `@ studio Japanese | English`, `@ theme name`, and `@ season number episodes | Japanese | English` for each season.
+Each voice is a letter, listed in [Voices](VOICES.md), or `-` for nobody. Two people in an episode shouldn't share one. There are 40 ready-made people, 10 animals and a small robot to use, and `@ person` builds a new one from parts. [People for stories](PEOPLE.md) shows them all. A series also has `@ studio Japanese | English`, `@ theme name`, and `@ season number episodes | Japanese | English` for each season.
 
 `@ stamp wavy double #0B6291 #A33A6B | 欠番 | 0:13 | train 50 52 140; cloud 74 28 44 ink=2` is the stamp people earn by finishing the episode: shape, border and two inks, then the words at the top and bottom, then up to 12 pictures with their place and size. After changing one of ours, run `node scripts/anime-stamps.js`.
 
@@ -78,7 +78,7 @@ Voices are n, B, T, U, C, G and P, or `-` for nobody. Two people in an episode s
 
 Place is L, C, R or a number. `C!` is a close-up. After the mood come the arms, left then right, and then any of these: `pose=` `wear=` `hold=thing,hand,size,turn` `face=1` (right) or `-1` (left) `lean=` `tilt=` `sign=` `lcd=`.
 
-For the people with arms and legs there's also `hat=` (sun, flat, rail, news or ears), `gloves=1` (or `l` or `r` for one hand), `feet=slippers`, `specs=up` and `back=1`, which shows them from behind. Mimi's ears move with `ears=up` or `down`. `g=` is where the feet are, from 0 to 200, and `k=` is the size. `under=1` puts somebody behind the things marked `back`, such as inside a train.
+For the people with arms and legs there's also `hat=` (sun, flat, rail, news, ears, chef, beanie, cap, hardhat, headband or swim), `gloves=1` (or `l` or `r` for one hand), `feet=slippers`, `specs=up` and `back=1`, which shows them from behind. Mimi's ears move with `ears=up` or `down`. `g=` is where the feet are, from 0 to 200, and `k=` is the size. `under=1` puts somebody behind the things marked `back`, such as inside a train.
 
 In an anime, people stay until the scene ends, so you only write what changes: `haru happy`. To bring somebody in, add `from=left` or `from=right`. To send them off, write `offL` or `offR` in place of the place. `by=` is walk, run, hop or slide, `in=2` takes two seconds, and `wait=no` lets the next line start at once. `hold=none`, `pose=none` and `wear=none` take something away.
 
@@ -103,6 +103,10 @@ After the view: `time=` day, dawn, evening or night · `weather=` none, rain, sn
 
 Everything a scene's description names has to be in its picture. `test/anime-scenes.test.js` checks this for our own episodes. Somebody who talks while they're out of the picture needs `| off` after the line.
 
+### The order in the library
+
+The library lists series in the order of `ANIME-SERIES.md`. After you add a series there, or change a title or a step, run `node scripts/anime-order.js`. A series' title must be the same in both places, or a test fails.
+
 ### Answers and endings
 
 Add `| write` after who answers if they write it instead of saying it.
@@ -110,6 +114,14 @@ Add `| write` after who answers if they write it instead of saying it.
 A `?>` question has exactly one `right` answer. After a `near` answer, the other person checks what was meant, and the learner tries again. After a `wrong` one, the learner can take it back or go with it. If any answer is left wrong, the story ends with `oops`. Keep that ending kind and funny, never a punishment. Anything that later episodes rely on goes in `&= always`.
 
 ## Sounds
+
+In an anime, much of the sound takes care of itself:
+
+- Footsteps play when somebody walks or runs, and fit the floor and the character.
+- Every place has a quiet background of its own. `* noise` chooses another one, which lasts until the next `* noise` or until the story moves to a different kind of place. `* noise none` is for a silence that means something.
+- `* react`, and picking up, putting down, sitting, jumping or changing clothes, each have a small, soft sound. If you put a `* sound` right next to one of these, yours plays instead.
+
+So write `* sound` for what only your scene has: a door, a stamp, a cup, a train coming in. Everything gets quieter by itself while somebody speaks.
 
 Use sounds by name: `* sound page-turn` once, or `* noise rain` in the background. The full list is in `client/story-names.js`. A name whose sound isn't in the app yet stays silent.
 

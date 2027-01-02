@@ -4,11 +4,12 @@
 @ subtitles on
 @ about There's a cake on bench seven with Mei's name on it, and nobody saw who left it. Nobody except Mimi, who heard a voice just like hers.
 @ stamp flower dotted #0B6291 #A33A6B | 一人分のケーキ | HAPPY BIRTHDAY | cake 50 54 120; heart 50 30 40 ink=2
+@ person mom hair=bob,chestnut skin=2 looks=feminine age=adult glasses=round top=sweater,purple legs=longskirt,gray shoes=brown
 @ cast ミミ mimi G Mimi
 @ cast メイ mei T Mei
-@ cast ケン ken B Ken
+@ cast ケン ken U Ken
 @ cast ソラ kid P Sora
-@ cast お母さん gran n Mei's mother
+@ cast お母さん mom V Mei's mother
 @ word 一人分[ひとりぶん] | enough for one person
 @ word 誕生日[たんじょうび] | a birthday
 @ word おめでとう | happy (birthday), congratulations
@@ -43,7 +44,7 @@
 + bench 196 156 120 back
 + n4seven 246 128 90 back
 + n4cakebox 176 138 66
-gran 100 plain wear=overcoat
+mom 100 plain wear=overcoat
 * sound cloth
 * wait 1
 お母さん> … メイ 、 お誕生日[たんじょうび] おめでとう 。 | ...Happy birthday, Mei. | whisper
@@ -54,9 +55,9 @@ mimi 190 shock ears=up hold=bag,l wear=scarf
 ミミ> … 今[いま] の 声[こえ] 。 メイ さん に 、 似[に]て=似る いる 。 | ...That voice. It sounds like Mei's. | think
 * titles
 [platform mid time=dawn] The older woman looks across, startled. She puts a hand to her lips.
-gran 170 shock wear=overcoat
+mom 170 shock wear=overcoat
 * wait .6
-gran happy down,mouth
+mom happy down,mouth
 お母さん> … お願[ねが]い 。 言[い]わないで=言う ね 。 | ...Please. Don't tell her. | whisper
 * wait .8
 [station close time=dawn] Mimi stares. Their ears are standing straight up.
@@ -183,7 +184,7 @@ mei plain
 [gate wide time=evening cut=wipe] Evening, at the ticket gate. The older woman is waiting.
 * clock 18:10
 * noise crowd
-gran 240 plain wear=overcoat
+mom 240 plain wear=overcoat
 mimi 100 shock hold=bag,l from=left by=walk wear=scarf
 * wait .6
 お母さん> … 今日[きょう] は 、 ありがとう 。 耳[みみ] の いい 、 お友達[ともだち] 。 | ...Thank you for today. Mei's friend with the good ears.
@@ -191,7 +192,7 @@ mimi 100 shock hold=bag,l from=left by=walk wear=scarf
 mimi puzzled
 ミミ> … どうして 、 わたし の 耳[みみ] の こと を ？ | ...How do you know about my ears?
 * wait .5
-gran happy
+mom happy
 お母さん> 朝[あさ] 、 わたし が 話[はな]した=話す とき 、 お耳[みみ] が 、 ぴん と 立[た]った=立つ から 。 | When I whispered this morning, they shot straight up.
 * wait .5
 [gate close time=evening] Mimi's ears droop. They're a little embarrassed.
@@ -200,17 +201,17 @@ mimi C sweat ears=down wear=scarf
 mimi happy
 * wait .8
 [gate mid time=evening] The older woman looks down.
-gran 170 sad wear=overcoat
+mom 170 sad wear=overcoat
 * wait .8
 * mark known
 お母さん> … 仕事[しごと] が なくなった=なくなる こと 、 知[し]って=知る います=いる 。 最初[さいしょ] の 週[しゅう] から 。 | ...I know she lost her job. I've known since the first week.
 * wait 1
-gran plain
+mom plain
 お母さん> あの 子[こ] が 、 自分[じぶん] で 言[い]う まで 、 待[ま]って=待つ いる の 。 | I'm waiting until she tells me herself.
 * wait 1
 [gate wide time=evening] Mimi and the older woman stand side by side without talking.
 mimi 120 sad ears=down wear=scarf
-gran 230 plain wear=overcoat
+mom 230 plain wear=overcoat
 ミミ> … みんな 、 知[し]って=知る いる 。 | ...Everybody knows. | think
 * wait .6
 ミミ> みんな 、 メイ さん に 、 言[い]えない=言う 。 | And nobody can tell her. | think

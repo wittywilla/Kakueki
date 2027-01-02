@@ -4,9 +4,10 @@
 @ subtitles on
 @ about A typhoon stops every train, and the stairs are closed. Mimi and Mei are stuck on opposite platforms in the dark. Mei whispers something that nobody could possibly hear.
 @ stamp wavy thick #0B6291 #A33A6B | 台風の日 | NO TRAINS | cloud 50 46 120; wind 50 72 90 ink=2
+@ person mom hair=bob,chestnut skin=2 looks=feminine age=adult glasses=round top=sweater,purple legs=longskirt,gray shoes=brown
 @ cast ミミ mimi G Mimi
 @ cast メイ mei T Mei
-@ cast ケン ken B Ken
+@ cast ケン ken U Ken
 @ word 台風[たいふう] | a typhoon
 @ word 止[と]まりました | stopped
 @ word 階段[かいだん] | stairs
@@ -127,7 +128,7 @@ ken 250 plain down,hold hold=n4lamp,r,70 from=right by=walk wear=uniform hat=rai
 &= before
 [gate mid time=evening] Mei's mother looks down.
 * noise crowd
-gran 170 sad wear=overcoat
+mom 170 sad wear=overcoat
 ミミ> みんな 、 知[し]って=知る いる 。 みんな 、 メイ さん に 、 言[い]えない=言う 。 | Everybody knows. And nobody can tell her. | off
 &= good | 小[ちい]さい 光[ひかり] | A Small Light | いる is for people and animals, and ある is for things. 来ないそうです is "I hear it isn't coming". Mimi said the two words that Mei needed: ここに、いるよ.
 ^ 人[ひと] や 動物[どうぶつ] に は 「 いる 」 、 もの に は 「 ある 」 を 使[つか]います 。 「 来[こ]ない そう です 」 は 、 ほか の 人[ひと] から 聞[き]いた こと です 。 「 ここ に いる よ 」 は 、 メイ が 一番[いちばん] ほしかった 言葉[ことば] でした 。
@@ -140,8 +141,10 @@ ken 230 proud hold,down hold=n4lamp,l,80 wear=uniform hat=rail
 * wait 1
 &= oops | 荷物[にもつ] で は ありません | Not Luggage | いる is for people and animals, and ある is for things. 来ないそうです is "I hear it isn't coming", and 来なさそうです is "it doesn't look like it". The wind was loud, but the message got through.
 ^ 人[ひと] や 動物[どうぶつ] に は 「 いる 」 、 もの に は 「 ある 」 を 使[つか]います 。 「 来[こ]ない そう です 」 は 人[ひと] から 聞[き]いた こと で 、 「 来[こ]なさそう です 」 は 自分[じぶん] が 見[み]て 思[おも]った こと です 。 ミミ は 、 もう 一度[いちど] 、 書[か]きました 。
-[platform wide time=night weather=rain missed=1] Mei stands at the edge of the platform, peering into the dark.
-mei 190 puzzled up,down wear=overcoat hat=sun
+[platform wide time=night weather=rain missed=1] Mei stands by bench seven, peering into the dark.
++ bench 220 156 120 back
++ n4seven 270 128 90 back
+mei 96 puzzled up,down wear=overcoat hat=sun
 メイ> … 来[こ]ない=来る 、 ね 。 | ...It's not coming, is it?
 * wait .8
 [station wide time=night weather=rain missed=2] Ken is holding out a luggage tag to Mimi.
