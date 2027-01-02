@@ -6,6 +6,7 @@ import { PROPS, GRIPS, DIMS, BGS } from './manga-props.js';
 import { STAFF, STAFF_HEAD } from './manga-staff.js';
 import { THINGS, THING_HEAD } from './anime-things.js';
 import { peopleKit, made, seated, sizeOf, topOf, PEOPLE, ANIMALS } from './anime-people.js';
+import { CLOCK } from './story-names.js';
 import { SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES } from './anime-sets.js';
 import './anime-sets-n1.js';
 import './anime-sets-zero.js';
@@ -177,7 +178,7 @@ const ring = (x, y, r) => Array.from({ length: 16 }, (_, i) => [x + r * Math.cos
 // How a thing is carried by somebody who's walking or running. The arm that carries it stays nearly still and the other one swings.
 // flat: held against the side or the chest. hang: straight down from the hand. over: an umbrella. rest: in front of the body, upright, as for a cup or a phone.
 const FLAT = new Set('box cake photo paper blank book map scroll sketchbook stampbook openbook basket papers shogi calculator cakebox classphoto oldphoto scales clock sign showcase trophy gift'.split(' ')), HANG = new Set('bag suitcase trash lantern kettle pan shoes club mop guitar dumbbell robot'.split(' '));
-const carried = n => (FLAT.has(n) ? 'flat' : HANG.has(n) ? 'hang' : n === 'umbrella' ? 'over' : 'rest');
+const carried = n => (FLAT.has(n.split('@')[0]) ? 'flat' : HANG.has(n) ? 'hang' : n === 'umbrella' ? 'over' : 'rest');
 // The bones of a figure: where the hips, knees, feet, shoulders, elbows and hands are. Upper-body points are given in the
 // upper body's own frame (it leans about the hips); `world` turns them into figure units.
 function rig(q, mirror) {
@@ -420,7 +421,7 @@ const PROP = {
   chair: p('M-24-54v104M-24-6h46v56M-24 20h46', 'none', 6) + b(-28, -8, 54, 9, W, 2, 2.6) + b(-28, -54, 9, 42, W, 2, 2.6),
   key: o(0, -14, 10, 10, W, 3.4) + o(0, -14, 3.5, 3.5, K) + p('M0-4v28M0 14h9M0 22h7', 'none', 4.4),
   mop: p('M0-60V30', 'none', 5) + p('M-16 30h32l5 22q-21 8-42 0z', DOTS, 3),
-  clock: o(0, 0, 40, 40, W, 4) + p('M0-33v5M0 33v-5M33 0h-5M-33 0h5', 'none', 3) + p('M0 0v-24M0 0h18', 'none', 5) + o(0, 0, 3, 3, K),
+  clock: '', // drawn by face() below, which can show any time
   fridge: b(-28, -48, 56, 104, W, 5, 3) + p('M-28-12h56', 'none', 3) + p('M18-36v14M18-2v20', 'none', 4),
   fridgeopen: b(-28, -48, 56, 104, W, 5, 3) + b(-22, -42, 44, 92, G, 2, 2) + p('M-22-14h44M-22 16h44', 'none', 2.4) + p('M28-46l26 9v92l-26 7z', W, 3) + p('M33-30l15 5v18l-15-3zM33 6l15 3v18l-15 2z', 'none', 2) + spark(-1, 0, .7) + spark(-11, -28, .4) + spark(10, 32, .45),
   umbrella: p('M0-6v66q0 9 7 9t7-7', 'none', 4) + p('M-48 0q4-42 48-42t48 42q-8-9-16 0q-8-9-16 0q-8-9-16 0q-8-9-16 0q-8-9-16 0q-8-9-16 0z', W, 3) + p('M-48 0q4-42 48-42t48 42q-8-9-16 0q-8-9-16 0q-8-9-16 0q-8-9-16 0q-8-9-16 0q-8-9-16 0z', DENSE, 3) + p('M0-42v-7', 'none', 4),
@@ -490,6 +491,9 @@ Object.assign(PROP, PROPS, SET_PROPS); Object.assign(GRIP, GRIPS, SET_GRIPS); Ob
   PROP.track = [-150, -110, -70, -30, 10, 50, 90, 130].map(x => p(`M${x}-14l-10 24h22l6-24z`, G, 1.6)).join('') + b(-180, -14, 360, 4, M, 0, 1.6) + b(-180, 4, 360, 6, M, 0, 1.8) + [-128, -52, 30, 112].map(x => p(`M${x} 4q-2-12-8-16M${x} 4q0-14 3-20M${x} 4q3-10 9-13`, 'none', 1.8)).join('');
   // Wall clocks at two times stories need: just before half past five, and eight sharp.
   const face = (h, m) => o(0, 0, 40, 40, W, 3.4) + Array.from({ length: 12 }, (_, i) => `<g transform="rotate(${i * 30})">${p(i % 3 ? 'M0-35v4' : 'M0-35v7', 'none', i % 3 ? 1.6 : 2.6)}</g>`).join('') + `<g transform="rotate(${h * 30 + m / 2})">${p('M0 4v-22', 'none', 4)}</g><g transform="rotate(${m * 6})">${p('M0 6v-34', 'none', 2.8)}</g>` + o(0, 0, 2.6, 2.6, K, 0);
+  // A plain clock says 10:10. clock@6:30 says half past six, and every time of day is drawn when a script asks for it.
+  PROP.clock = face(10, 10); const timed = (all, make) => Object.setPrototypeOf(all, new Proxy({}, { get: (_, n) => { const t = typeof n === 'string' && CLOCK.exec(n); return t ? (all[n] = make(+t[1] % 12, +t[2])) : undefined; } }));
+  timed(DIM, () => DIM.clock); timed(GRIP, () => GRIP.clock); timed(PROP, face);
   PROP.clockfive = face(5, 29); PROP.clockeight = face(8, 0);
   // The times the N5 and N4 strips say out loud, and a calendar with one day circled.
   PROP.clocknine = face(9, 0); PROP.clockten = face(10, 0); PROP.clocktwelve = face(12, 1); PROP.clockninefifty = face(9, 50); for (const n of ['clocknine', 'clockten', 'clocktwelve', 'clockninefifty']) DIM[n] = [40, 40];
@@ -585,7 +589,7 @@ export const heads = x => {
 };
 // Bodies and solid props, so a sound word can keep off them as well.
 const SOLID = { clock: 40, cake: 45, calendar: 42, laptop: 50, photo: 46, book: 20, phone: 20, broken: 45, tail: 50, cup: 16, flash: 30 };
-const solids = x => [...figs(x).map(f => { const h = headBox(f), flat = pose(f.q).flat; return flat ? { left: f.at - 85 * f.k, right: f.at + 85 * f.k, top: f.g - 40 * f.k, bottom: f.g } : { left: h.left - 4 * f.k, right: h.right + 4 * f.k, top: h.bottom, bottom: Math.min(200, f.g) }; }), ...(x.prop || []).filter(v => SOLID[v[0]]).map(([n, at, y, size = 100]) => { const r = SOLID[n] * size / 100; return { left: at - r, right: at + r, top: y - r, bottom: y + r }; })];
+const solids = x => [...figs(x).map(f => { const h = headBox(f), flat = pose(f.q).flat; return flat ? { left: f.at - 85 * f.k, right: f.at + 85 * f.k, top: f.g - 40 * f.k, bottom: f.g } : { left: h.left - 4 * f.k, right: h.right + 4 * f.k, top: h.bottom, bottom: Math.min(200, f.g) }; }), ...(x.prop || []).filter(v => SOLID[v[0].split('@')[0]]).map(([n, at, y, size = 100]) => { const r = SOLID[n.split('@')[0]] * size / 100; return { left: at - r, right: at + r, top: y - r, bottom: y + r }; })];
 // What an anime needs: one figure on its own with its feet at the origin, one prop, and a background by itself.
 // On film Mike sits lower in a middle shot, cut off by the frame like everyone else, so he never hangs in the air.
 export const headOf = headBox, placed = x => figs(x, 1), figure = f => { LW = 2.4 / Math.sqrt(f.k); try { return OWN[f.n] ? staff(f, f.mirror) : f.n === 'mike' ? cat(f.mood, f.k > 2 ? { ...f.q, close: 1 } : f.q, f.mirror) : person(f.n, f.mood, f.q, f.mirror); } finally { LW = 2.4; } };

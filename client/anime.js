@@ -4,7 +4,7 @@ import { choose, placeIn, putPlace, sendNow } from './watched.js';
 import { takeStart } from './anime-library.js';
 import { endScreen } from './anime-end.js';
 import { plain, parseTokens } from './text.js';
-import { parseStories } from './story-text.js';
+import { parseStories, endingOf, deciderOf } from './story-text.js';
 import { ANIME } from './anime-list.js';
 import { MANGA_WORDS } from './manga-words.js';
 import { spoken as extra } from './talks.js';
@@ -154,7 +154,7 @@ export async function watchAnime(id) {
     if (me === token && ok !== true) { const ms = (beats.length * (note ? 190 : 130) + (note ? 1300 : 500)) / pace()[0]; if (still()) await wait(ms); else { const t0 = performance.now(); while (me === token && performance.now() - t0 < ms) { frac((performance.now() - t0) / ms); await wait(70); } } }
     pairUp(t, null); note && note.remove(); if (g) { g.pose.classList.remove('talking'); mouth('-'); } if (me === token) await wait(260);
   }
-  // Somebody asks, and the learner answers for a character. Near misses can always be said again. Only an answer that's left wrong changes the ending.
+  // Somebody asks, and the learner answers for a character. Near misses can always be said again. Only an answer that's left wrong can change the ending.
   async function question(t, me) {
     await talk(t, me); if (me !== token) return; const left = shuffle(t.options), who = nameOf(t.as || 'ハル'); delete answers[t.n];
     for (;;) {
@@ -171,7 +171,7 @@ export async function watchAnime(id) {
   const ask = box => new Promise(r => { fill(sub, box); screen.classList.add('asking'); box.querySelectorAll('[data-pick]').forEach(b => b.addEventListener('click', () => { screen.classList.remove('asking'); fill(sub); r(/^\d+$/.test(b.dataset.pick) ? +b.dataset.pick : b.dataset.pick); })); box.querySelector('h3').focus({ preventScroll: true }); });
   // ---------- Playing ----------
   const fuzz = async (ms = 260) => { if (still()) return; screen.classList.add('fuzz'); await wait(ms); screen.classList.remove('fuzz'); };
-  const endOf = () => (m.endings ? (Object.values(answers).includes(false) ? 'oops' : 'good') : 'done'), fits = x => (x.missed === undefined || answers[x.missed] === false) && (x.got === undefined || answers[x.got] !== false);
+  const endOf = () => endingOf(m, answers), fits = x => (x.missed === undefined || answers[x.missed] === false) && (x.got === undefined || answers[x.got] !== false);
   // Whoever is already there when a scene opens is on stage from its first frame, even if the script sets the light or the sound first.
   async function setUp(me) { const list = reel[at.s].steps; opening = true; while (me === token && list[at.i] && (/^(prop|clock|light|weather|noise|sound)$/.test(list[at.i].t) || list[at.i].t === 'fig' && !list[at.i].from && !list[at.i].off && !figs.has(list[at.i].name))) { if (list[at.i].t === 'sound') sfx(list[at.i].name); else await act(list[at.i], me); at.i++; } opening = false; }
   // A scene opens with the background it chose, rather than with the place's own one for a moment first.
@@ -236,7 +236,7 @@ export async function watchAnime(id) {
   async function finish() {
     const end = endOf(), e = m.endings?.find(x => x.end === end), fresh = [...words.values()].filter(v => !known(v.id) && !card(v.id)).slice(0, 10); done = true; sfx(end === 'oops' ? 'melody' : 'win');
     cardBox.className = 'tvcard c-ending c-' + end; fill(cardBox, h('div', h('span.tvstamp', { lang: 'ja' }, end === 'oops' ? '珍' : '良'), h('h2', { lang: 'ja' }, jp(e?.jp || m.title)), h('small', T(end === 'good' || end === 'oops' ? end : 'end'), h('span.tv-en', `: ${e?.en || m.en}`))));
-    const other = m.endings && !seen(a)[end === 'good' ? 'oops' : 'good'], rewatch = (s, i) => { fill(cardBox); cardBox.className = 'tvcard'; fill(sub); line = null; done = false; jump(s, i); play(); }, firstAsk = base.flatMap((x, s) => x.steps.map((t, i) => [s, i, t])).find(x => x[2].t === 'talk');
+    const other = m.endings && !seen(a)[end === 'good' ? 'oops' : 'good'], rewatch = (s, i) => { fill(cardBox); cardBox.className = 'tvcard'; fill(sub); line = null; done = false; jump(s, i); play(); }, firstAsk = base.flatMap((x, s) => x.steps.map((t, i) => [s, i, t])).find(x => x[2].t === 'talk' && x[2].n === deciderOf(m, answers));
     // What was asked on the way and in the quiz, with the answers that fit.
     const answers_ = () => [...base.flatMap(x => x.steps).filter(t => t.t === 'talk').map(t => { const o = t.options.find(o => o.kind === 'right'); return [[h('b', callOf(t.who)), ' ', J(t.jp), sounds(t.jp), h('span.tven.always', t.en)], [J(o.jp), sounds(o.jp), h('span.tven.always', o.en)]]; }), ...m.asks.map(x => [[J(x.q), x.en && h('span.tven.always', x.en)], [J(x.o[x.right]), x.oEn && h('span.tven.always', x.oEn[x.right])], x.why && both(x.why, x.whyJa || pair('right')[1])])];
     fill(sub, endScreen({ a, good: end !== 'oops', ending: [T(end === 'good' || end === 'oops' ? end : 'end'), h('span.tv-en', `: ${e?.en || m.en}`)], lead: T(end === 'oops' ? 'scenic' : 'just'), note: both(e?.note || m.note, e?.noteJa || m.noteJa), seenOther: !other, fresh, replay: firstAsk && (() => { answers = {}; rewatch(firstAsk[0], firstAsk[1]); }), again: () => { answers = {}; rewatch(0, 0); }, answers: answers_ })); sub.querySelector('h3').focus({ preventScroll: true });

@@ -297,7 +297,7 @@ Say this to reassure someone, or to tell them they needn't bother.
 # N2
 @ ざるを得ない|Have no choice but to
 Swap ない for ざるを得ない, so 行かない becomes 行かざるを得ない. する is the odd one out and becomes せざるを得ない. You don't want to do it, but the situation leaves you no choice. It's formal. ほかない only says there's no other option, while ざるを得ない adds that you'd rather not.
-- 台風[たいふう] で 、 旅行[りょこう] を {中止[ちゅうし] せざる を 得[え]ない} 。|With this typhoon coming, we've got no choice but to cancel the trip.|中止[ちゅうし] し 気味[ぎみ] だ,中止[ちゅうし] した きり だ,中止[ちゅうし] し つつ も
+- 台風[たいふう] で 、 旅行[りょこう] を {中止[ちゅうし] せざる を 得[え]ない} 。|With this typhoon coming, we've got no choice but to cancel the trip.|中止[ちゅうし] し 気味[ぎみ] だ,中止[ちゅうし] し 次第[しだい] だ,中止[ちゅうし] し つつ も
 - 証拠[しょうこ] が ここ まで そろえば 、 彼[かれ] も {認[みと]め ざる を 得[え]ない} だろう 。|With this much evidence, he'll have no choice but to admit it.|認[みと]める 次第[しだい],認[みと]めた きり,認[みと]め つつ も
 @ にすぎない|Nothing more than
 Use it after the plain form or a noun, without だ. You're saying that something is less important, or smaller, than people make out. にほかならない also follows a noun, but it does the opposite and gives the thing more weight.
@@ -329,7 +329,7 @@ Use it after the plain form, or straight after a noun or な-adjective without �
 - こんな に 重[おも]い の だ から 、 箱[はこ] の 中身[なかみ] は 本[ほん] {に 違[ちが]いない} 。|It's this heavy, so it must be books in the box.|に 先立[さきだ]つ,に わたる,に 応[おう]じる
 @ ものの|Although
 Use it after the plain form. な-adjectives take な or である, and nouns take である. The first part is true, but it doesn't lead where you'd expect. It's formal and calm, while のに often sounds let down or annoyed. Don't confuse it with ものだから, which gives a reason.
-- 買[か]った {ものの} 、 一度[いちど] も 使[つか]って いない 。|I bought it, but I haven't used it even once.|ものなら,ものだから,もので
+- 買[か]った {ものの} 、 一度[いちど] も 使[つか]って いない 。|I bought it, but I haven't used it even once.|ものなら,ものだから,とたん に
 - 頭[あたま] で は 分[わ]かって いる {ものの} 、 なかなか 実行[じっこう] できない 。|I know it in my head, but I just can't seem to put it into practice.|ものなら,うえ は,ばかり か
 @ からには|Now that; since
 Use it after the plain form. Nouns and な-adjectives take である. Once you've said it, the rest of the sentence is about what you're determined to do or have to do. Plain から can give any reason at all. 以上は works the same way as からには and is a little more formal.
@@ -337,8 +337,8 @@ Use it after the plain form. Nouns and な-adjectives take である. Once you'v
 - 日本[にほん] に 来[き]た {から に は} 、 富士山[ふじさん] に 登[のぼ]って みたい 。|Now that I've come all the way to Japan, I want to climb Mount Fuji.|ばかり に,とたん に,わり に
 @ からといって|Just because
 Use it after the plain form, keeping だ after nouns and な-adjectives. A negative such as とは限らない or わけではない comes afterward, because you're saying that one thing doesn't prove the other. からには looks similar, but it leads to what you should do.
-- 高[たか]い {から と いって} 、 質[しつ] が いい と は 限[かぎ]らない 。|Just because it's expensive doesn't mean it's any good.|から に は,から こそ,から して
-- 日本人[にほんじん] だ {から と いって} 、 みんな が 敬語[けいご] を 正[ただ]しく 使[つか]える わけ で は ない 。|Just because people are Japanese doesn't mean they can all use polite language correctly.|から に は,から こそ,おかげ で
+- 高[たか]い {から と いって} 、 質[しつ] が いい と は 限[かぎ]らない 。|Just because it's expensive doesn't mean it's any good.|から に は,うえ は,から して
+- 日本人[にほんじん] だ {から と いって} 、 みんな が 敬語[けいご] を 正[ただ]しく 使[つか]える わけ で は ない 。|Just because people are Japanese doesn't mean they can all use polite language correctly.|から に は,ばかり に,おかげ で
 @ がたい|Hard to (emotionally)
 Add it to the ます-stem when something's hard to do in your heart or mind, like 信じがたい or 許しがたい. It's formal. For things that are physically hard, such as small print or tough meat, use にくい instead: 読みにくい, 食べにくい.
 - 彼[かれ] の 話[はなし] は {信[しん]じ} がたい 。|His story is hard to believe.|信[しん]じる,信[しん]じて,信[しん]じた
@@ -350,7 +350,7 @@ You'll meet this in formal writing, after nouns for emotions such as 怒り, 同
 - 突然[とつぜん] の 知[し]らせ に 、 驚[おどろ]き {を 禁[きん]じ得[え]なかった} 。|I couldn't help being astonished at the sudden news.|を もの とも しなかった,を 余儀[よぎ]なく した,まで も なかった
 @ を余儀なくされる|Be forced to
 Circumstances leave you no choice, and you're the one who has to live with it. It's formal and turns up a lot in the news.
-- 選手[せんしゅ] は けが で 引退[いんたい] {を 余儀[よぎ]なく された} 。|The athlete was forced to retire because of an injury.|を 余儀[よぎ]なく した,を 禁[きん]じ得[え]なかった,に は 及[およ]ばなかった
+- 選手[せんしゅ] は けが で 引退[いんたい] {を 余儀[よぎ]なく された} 。|The athlete was forced to retire because of an injury.|を 余儀[よぎ]なく した,を 禁[きん]じ得[え]なかった,を もの とも しなかった
 - 大雪[おおゆき] で 、 大会[たいかい] は 中止[ちゅうし] {を 余儀[よぎ]なく された} 。|The tournament had to be called off because of heavy snow.|を 余儀[よぎ]なく した,を 禁[きん]じ得[え]なかった,を もの とも しなかった
 @ や否や|No sooner … than
 This goes after the dictionary form. It's literary, and you can't use it for things you're planning to do yourself.

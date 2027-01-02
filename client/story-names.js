@@ -30,6 +30,8 @@ export const REACTIONS = w('happy hop clap cheer nod love proud laugh relieved t
 export const STAMP_SHAPES = w('round square soft wavy scallop flower clover hexagon octagon ticket plum shield sun drop'), STAMP_BORDERS = w('double single thick dotted dashed rails beads stars lace none');
 // What people are called in scripts, and which figure plays them. A script can add its own with @ cast.
 export const WHO = { ハル: 'haru', ミケ: 'mike', メイ: 'mei', 店員: 'attendant', 配達員: 'attendant', 駅長: 'clerk', 作業員: 'attendant', 部長: 'boss', 店主: 'boss', 担当者: 'boss', 金貸し: 'boss', 男: 'haru', おばあさん: 'gran', 先生: 'gran', 子供: 'kid', ケン: 'ken', 旅行者: 'ken', おじいさん: 'jii', 医者: 'boss', 編集者: 'boss', 編集長: 'gran', 獣医: 'boss', 新人: 'nagisa', 美容師: 'mei', 司書: 'mei', 運転手: 'clerk', お巡りさん: 'clerk', 係の人: 'clerk', 係員: 'attendant', ペン田: 'penda', ポンコツ3号: 'ponkotsu', マイマイ: 'maimai', ミミ: 'mimi', くまだ: 'kumada' };
+// A clock can be told the time: clock@6:30. Without one it says 10:10, for scenes where nobody says what time it is.
+export const CLOCK = /^clock@([01]?\d|2[0-3]):([0-5]\d)$/;
 export const PROPS = w(`
   clocknine clockten clocktwelve clockninefifty calcircle photojump trainstopped barewall socksfeet shirtline daypane windowopen windowpull frontdoor frontajar doorleaf trainside trainleaves umbrellashut pajamapocket yunomi yunomihot bathdoor chairbits chairleg screw signwall bentofish bentomeat lunchshelf doorslit daypack neckcam comb
   house cupboard flowers dandelion pot potcool box chair key mop clock fridge fridgeopen umbrella broken cake camera tail photo train calendar laptop phone pudding cup onigiri table desk counter futon
@@ -40,7 +42,7 @@ export const PROPS = w(`
   stamp card liftin liftgap notice noticelong noticeone paperball calculator onestar mikan bowl buswin tin wilt cakebox statuenose slip radish checkout dumbbell stopwatch salt treadmill taxi
   van rearmirror alarm alarmring coffee chest devil devilsad devilhold water oldphoto kingcat diagram classphoto resignation track clockfive clockeight oldticket
   pawold pawpage lastpage openbook stampbook sketchbook memo rejected lakemap finger finger2 form formsealed formblank formflat formblankflat formsealedflat namelist trainplan resignback papercup papercuphot inkpad hanko taiyaki taiyakibag mailbag envelopebag tray ruler redpencil lamp ledgers slippers mailslot envelope lowtable stampdesk armchair doorway shutdoor stand stall trainopen trainshut lasttrain lasttrainopen lasttrainwindow traininside traindoors console
-  x0news x0newssnow x0newslap x0quilt x0quiltsnow x0folded x0mikan x0peel x0snowcat x0moon x0scarf x0scarfon x0foldquilt
+  x0news x0newssnow x0newslap x0quilt x0lapquilt x0quiltsnow x0folded x0mikan x0peel x0snowcat x0moon x0scarf x0scarfon x0foldquilt
   n3redumbrella n3redheld n3shoe n3rackone n3rack n3racksign n3racksignone n3signdown n3sign n3handle
   n3notes n3mikan n3mikanbag n3case n3casemikan n3futons n3spill
   n3ringing n3number n3phonetable

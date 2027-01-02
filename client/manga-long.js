@@ -15,7 +15,7 @@ haru R shock; mike L proud up-r
 haru 110 sleepy pose=bed face=-1 g=188; mike 292 happy; + futon 126 188 115; zzz 90 122 100
 ミケ> ハル 、 起[お]きて=起きる ください 。|Haru, wake up, please.
 [shock mid] Haru sits up in a panic. Mike points at a clock that says three.
-haru R shock cheek,cheek; mike 72 happy point; + clock 164 84 62 back
+haru R shock cheek,cheek; mike 72 happy point; + clock@3:00 164 84 62 back
 ! ガーン
 ハル> まだ 夜中[よなか] の 三時[さんじ] です よ ！|It's still three in the morning!
 ミケ> はい 。 遊[あそ]びましょう=遊ぶ 。|Yes. Let's play.
@@ -51,7 +51,7 @@ mei R happy; mike 170 happy hold hold=spoon,c,120; haru 60 sweat down,head
 ~ と joins nouns in a complete list: milk and eggs and bread. プリンに入っています: it's true, puddings are made of milk and eggs.
 
 # m-l-rusuban | N5 | ミケ の 一日[いちにち] | Mike's day
-[room mid] Haru waves goodbye with a bag in hand. Mike waves back.
+[room mid] Haru waves goodbye at the door. Mike waves back.
 haru R happy down,wave; mike L happy up-r
 ハル> 行[い]って きます 。|I'm heading out.
 ミケ> 行[い]って らっしゃい 。|See you later.
@@ -67,7 +67,7 @@ box> 十時[じゅうじ] から 十二時[じゅうにじ] まで 、 寝[ね]�
 mike C! smug glass; + daypane 0 0 100 back
 ! ジー
 ミケ> 鳥[とり] が います=いる 。|There's a bird.
-[room wide] Mike eats from a bowl, perfectly happy.
+[room wide] Mike eats a rice ball at the table, perfectly happy.
 mike 170 cream; + table 170 184 70 back; onigiri 226 160 110
 ! モグモグ
 box> 一時[いちじ] に 、 昼[ひる]ご飯[はん] を 食[た]べました=食べる 。|Had lunch at one.
@@ -162,7 +162,7 @@ haru R shock; mike L smug up-r hold=key,r
 ! キラキラ
 ハル> ミケ ！ それ 、 私[わたし] の 鍵[かぎ] です ！|Mike! That's my key!
 ミケ> 朝[あさ] 、 ここ に ありました=ある よ 。|It was here this morning.
-[room mid] Everyone drinks tea. Haru hangs the key around their neck on a ribbon.
+[room mid] Inside at last, everyone drinks tea.
 mei R happy; mike 170 happy; haru 60 happy down,hold hold=yunomi,r,110
 メイ> ハル さん は 、 朝[あさ] 、 鍵[かぎ] を 持[も]って=持つ いません=いる でした ね 。|So you never had the key this morning, Haru.
 ? ハル は 、 最初[さいしょ] に どこ を 探[さが]しました=探す か 。 | 会社[かいしゃ] です 。 | 本屋[ほんや] です 。 | メイ の 家[いえ] です 。
@@ -290,7 +290,7 @@ gran 262 happy hold,hold hold=onigiri,l,76;onigiri,r,76 g=298; haru 134 happy g=
 ~ 〜ないでください is "please don't". You'll hear 走らないでください in every big station.
 
 # m-l-samui | N4 | 窓[まど] を 閉[し]めて=閉める | Close the window
-[room wide] Mei hugs her arms. Haru stands by a wide-open window, with the curtain blowing into the room.
+[room wide] Mei hugs their own arms. Haru stands by a wide-open window, with the curtain blowing into the room.
 mei 276 sad belly,belly; haru 184 happy; + barewall 170 152 100 back; windowopen 74 92 92 back
 メイ> ちょっと 寒[さむ]く=寒い ない ？|Isn't it a little cold?
 ハル> そう ？ 私[わたし] は 平気[へいき] だ よ 。|Is it? I'm fine.
@@ -340,7 +340,7 @@ haru 240 sad pose=crouch face=-1; mike 100 sleepy g=180; + box 100 184 110
 ミケ> この 箱[はこ] は 、 とても いい 椅子[いす] です 。|This box makes a very good chair.
 ? 椅子[いす] は 、 どのくらい で できる はず でした か 。 | 十分[じゅっぷん]=:ten minutes | 一時間[いちじかん] | 三時間[さんじかん]
 ? ハル が 座[すわ]る と 、 どう なりました=なる か 。 | 椅子[いす] が 壊[こわ]れた=壊れる 。 | 眠[ねむ]って=眠る しまった 。 | ミケ が 怒[おこ]った=怒る 。
-~ できる means both "can do" and "be finished". 十分でできます: it can be done in ten minutes, says the box.
+~ できる means both "can do" and "be finished". 十分でできます: it can be done in ten minutes, says the sheet.
 
 # m-l-shashin | N4 | 三枚[さんまい] 目[め] の 写真[しゃしん] | The third photo
 [window mid] Haru, Mei and Mike stand by a window. Haru holds a camera.
@@ -359,15 +359,15 @@ mike C! yawn
 haru 240 sweat pose=run face=-1; mei 100 happy; mike 50 happy; + puff 300 184 110
 ! ダダダ
 ハル> 十秒[じゅうびょう] しか ない から 、 急[いそ]がない=急ぐ と ！|I've only got ten seconds. Gotta hurry!
-[shock wide] Haru trips. Mei and Mike turn around in shock.
-haru 220 shock pose=fall face=-1; mei 90 shock; mike 40 shock; + flash 300 40 110
+[shock wide] Haru trips. Mei and Mike turn around and burst out laughing.
+haru 220 shock pose=fall face=-1; mei 90 laugh; mike 40 laugh; + flash 300 40 110
 ! ズコッ
 ハル> あっ ！|Ah!
 [tone mid] The three of them look at the third photo in silence. It shows Haru flat out in mid-air, with Mei and Mike laughing.
 haru 264 puzzled mouth,mouth hold=photojump,both,54 face=1; mei 160 puzzled down,chin; mike 54 happy
 ! シーン
 メイ> … これ 、 一番[いちばん] いい ね 。|…This is the best one.
-[room wide] The photo hangs on the wall. It shows Haru in mid-air, and everyone laughing.
+[room wide] The photo hangs on the wall. It shows Haru in mid-air, and the other two laughing.
 haru 292 happy head,down; mike 50 happy; + barewall 170 152 100 back; photojump 166 72 110 back
 ハル> どうして これ を 飾[かざ]る の ？|Why are we putting this one up?
 ミケ> 見[み]る と 、 笑[わら]って=笑う しまう から です 。|Because it makes me laugh every time I see it.
@@ -492,7 +492,7 @@ mike 110 happy hold g=160 hold=book,c,44; haru 260 angry hip,hip; + box 110 184 
 haru C! happy hold,down hold=book,l,64
 ハル> あ 、 これ 、 懐[なつ]かしい な 。 ちょっと だけ …|Oh, this takes me back. Just a quick look…
 [tone wide] Two hours later. Haru and Mike are both reading.
-haru 240 happy pose=floor hold=book,both,80 face=-1; mike 84 happy hold hold=book,c,44; + clock 170 60 60 back
+haru 240 happy pose=floor hold=book,both,80 face=-1; mike 84 happy hold hold=book,c,44; + clock@3:00 170 60 60 back
 ! シーン
 box> 二時間[にじかん] 後[ご]|Two hours later
 [shock mid] Mei stands over them.
@@ -536,7 +536,7 @@ haru 74 dizzy pose=walk hold=box,both,60; mei 200 dizzy pose=walk hold=box,both,
 ~ お世話になりました thanks people, and places, that have looked after you. Say it when you leave a job, a home or a host.
 
 # m-l-sugu | N3 | すぐ 行[い]く | On my way
-[cafe mid] Mei waits at a café table, phone to her ear.
+[cafe mid] Mei waits at a café table, phone to one ear.
 mei R puzzled ear,down hold=phone,l; + table 120 190 60
 メイ> 今[いま] 、 どこ ？ もう 三十分[さんじゅっぷん] も 待[ま]ってる=待つ ん だ けど 。|Where are you? I've been waiting for half an hour.
 ハル> ごめん 、 今[いま] 出[で]た=出る ところ ！|Sorry, I've just left!
@@ -580,7 +580,7 @@ haru C! eat hold,down hold=manjuopen,l wear=work
 haru R happy hold,hold hold=pudding,l;spoon,r; mike L smug
 ! ジー
 ハル> 一[ひと]つ 食[た]べた=食べる なら 、 二[ふた]つ 食[た]べて=食べる も 同[おな]じ だ よ ね 。|If I've had one, I may as well have two.
-[tone wide] The next day, the same announcement. Mike holds up a calendar with thirty crosses on it.
+[tone wide] The next day, a new announcement: tomorrow, this time. Mike holds up a calendar with thirty crosses on it.
 haru 276 proud up,hip; mike 66 sleepy up-r k=1.3 hold=calendar30,r,78
 ハル> 明日[あした] から 、 本当[ほんとう] に やめる ！|I really am giving up, from tomorrow!
 ミケ> その 「 明日[あした] 」 、 三十回[さんじゅっかい] 目[め] です 。|That's the thirtieth "tomorrow".
@@ -599,7 +599,7 @@ haru R puzzled ear,down; mike L sweat; + box 170 176 90
 [tone mid] Haru imagines something terrible.
 haru C! shock head,head
 ハル> まさか 、 危[あぶ]ない もの じゃ ない よ ね ？|It couldn't be something dangerous, could it?
-[shock mid] Haru opens the box at arm's length, eyes shut. Mike hides behind a cushion.
+[shock mid] Haru opens the box at arm's length, eyes shut. Mike shrinks back.
 haru R sweat reach,down; mike L shock; + box 170 176 90
 ! ドキドキ
 ハル> いち 、 に の … さん ！|One, two… three!
@@ -714,7 +714,7 @@ haru R happy up,up wear=work; mike L smug
 [room wide] Mei lies on the sofa behind a book and doesn't look up. Haru has just started to get up from the floor.
 mei 108 plain pose=lie face=-1 g=150 hold,hold hold=book,both,70; haru 268 happy pose=crouch face=1; + sofalong 120 184 104 back
 メイ> 立[た]った=立つ ついで に 、 お茶[ちゃ] を お願[ねが]い 。 あ 、 窓[まど] も 閉[し]めて=閉める 。|While you're up, could you get some tea? Oh, and shut the window.
-[shock mid] Haru stands with a cup, a book and a cushion. Everyone wants something.
+[shock mid] Haru stands with a cup in one hand and a book in the other. The errands keep coming.
 haru C! dizzy hold,hold hold=cup,l,110;book,r,70
 ! グルグル
 ハル> トイレ に 行[い]きたかった=行く だけ なの に …|I only wanted to go to the bathroom…
@@ -949,7 +949,7 @@ boss 158 shock pose=crouch face=-1 wear=kimono specs=off g=184; haru 20 shock po
 [nightroom mid] Mike bows. Haru is already fast asleep.
 mike R proud; haru 90 sleepy pose=bed face=-1 g=188 k=1.1; + futon 110 188 110; zzz 60 120 100
 ミケ> お後[あと] が よろしい よう で 。… おや 。|And there my turn must end… Oh.
-? 男[おとこ] は 、 取[と]り立[た]て を どう かわそう と しました=する か 。 | 居留守[いるす] を 使[つか]った=使う 。 | 大晦日[おおみそか] まで 待[ま]って=待つ くれ と 頼[たの]んだ=頼む 。 | 飼[か]い猫[ねこ] に 返事[へんじ] を させた=する 。
+? 男[おとこ] は 、 取[と]り立[た]て を どう かわそう と しました=する か 。 | 居留守[いるす] を 使[つか]った=使う 。 | 金[かね] を 半分[はんぶん] だけ 返[かえ]した=返す 。 | 飼[か]い猫[ねこ] に 返事[へんじ] を させた=する 。
 ? 金貸[かねか]し は なぜ 取[と]り立[た]て を やめました=やめる か 。 | 返事[へんじ] の おかしさ=おかしい に 負[ま]けた=負ける から 。 | 本当[ほんとう] に 化[ば]け猫[ねこ] だ と 信[しん]じて=信じる 、 怖[こわ]く=怖い なった=なる から 。 | 男[おとこ] の 貧[まず]しい 暮[く]らし に 同情[どうじょう] した=する から 。
 ? 話[はなし] の 落[お]ち=落ちる は 何[なん] です か 。 | 金貸[かねか]し に も 借[か]り=借りる が あった こと 。 | 返事[へんじ] を した=する の が 、 本当[ほんとう] に 猫[ねこ] だった こと 。 | 猫[ねこ] が 男[おとこ] の 借金[しゃっきん] を 肩代[かたが]わり した=する こと 。
 ~ This is told in the manner of rakugo, comic tales performed sitting down. お後がよろしいようで is a traditional closing line: the next act seems to be ready.

@@ -90,7 +90,7 @@ haru 130 plain
 haru 164 love up,up pose=jump g=206 by=hop in=.7
 ハル> 三[さん] ！ | {三 Three}!
 * sound sparkle
-&= oops | 四[よん] | Four | さようなら is "goodbye", and いいえ is "no". Mike took Haru at their word. はい is "yes", and ありがとう is "thank you".
+&= oops for=2 | 四[よん] | Four | さようなら is "goodbye". Mike took Haru at their word. どうぞ is "go ahead", and ありがとう is "thank you".
 ^ 「 さようなら 」 は 、 帰[かえ]る とき の 言葉[ことば] です 。 ミケ は 待[ま]ちました よ 。
 [station wide] The doors are shut. The train hasn't moved, and Haru is still on the platform.
 + trainshut 232 160 100 back
@@ -133,7 +133,7 @@ mike 236 sweat
 = ok | はい is "yes". 大丈夫 means "all right", and with ？ it asks "are you all right?" | On the train, Mike asked if Haru was all right. What did Haru say? | Yes! | No. | Goodbye.
 ^ 「 はい ！ 大丈夫[だいじょうぶ] です ！ 」 と 言[い]いました 。
 ? ハル が 帰[かえ]った=帰る 朝[あさ] 、 ミケ は いくつ まで 数[かぞ]えました=数える か 。 | 三[さん] | 一[いち] | 二[に]
-= | Haru turned back three mornings in a row, and each time Mike counted: 一, 二, 三. | How high did Mike count while Haru kept turning back? | Three | One | Two
-^ 一[いち] 、 二[に] 、 三[さん] 。 三日[みっか] でした 。
+= | Haru turned back three mornings in a row, and each time Mike counted: 一, 二, 三. On the fourth morning, Haru didn't go home. | How high did Mike count while Haru kept turning back? | Three | One | Two
+^ 一[いち] 、 二[に] 、 三[さん] 。 三日[みっか] でした 。 四日目[よっかめ] は 、 帰[かえ]りません でした 。
 ~ おはよう is good morning, ありがとう is thank you, はい is yes and いいえ is no. 一, 二, 三 is one, two, three.
 ^ 「 おはよう 」 「 ありがとう 」 「 はい 」 「 いいえ 」 。 一[いち] 、 二[に] 、 三[さん] 。 もう 、 わかります ね 。

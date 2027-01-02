@@ -7,7 +7,7 @@ const W = 480, H = 300, some = (n, f) => Array.from({ length: n }, (_, i) => f(i
 
 // ---- things, each in a 48 x 48 square ----
 const box = (x, y, w, h, q, band, mark) => r(x, y, w, h, '#FFFFFF', 2, edge()) + r(x, y, w, h * .36, q, 2) + r(x, y + h * .3, w, h * .1, q) + (mark || '') + (band ? ln(`M${x + 4} ${y + h - 5}h${w - 8}`, band, 2) : '');
-const pads = (q, dark, s) => r(8, 10, 32, 29, q, 5, edge(dark)) + r(11, 19, 26, 13, '#FFFFFF', 3) + t(24, 28.5, s, dark, 8.5) + ln('M17 14h14', '#FFFFFF', 2.5);
+const pads = (q, dark, s) => r(8, 10, 32, 29, q, 5, edge(dark)) + r(11, 19, 26, 13, '#FFFFFF', 3) + t(24, 28, s, dark, s.length > 2 ? 7.4 : 8.5) + ln('M17 14h14', '#FFFFFF', 2.5);
 const PICS = {
   cold: () => box(7, 13, 34, 24, '#3B86BE', '#AEB9BE', c(17, 30, 3.4, '#F2C14E') + c(26, 30, 3.4, '#F2C14E')), stomach: () => box(7, 13, 34, 24, '#3A9560', '#AEB9BE', p('M20 26q6-1 6 3q5 0 4 5h-9q-4-3-1-8z', '#F0A5A0')),
   eyedrops: () => p('M19 20h10l3 6v14q0 3-3 3H19q-3 0-3-3V26z', '#BFE3F2', edge('#5D96AD')) + p('M20 20l1-12h6l1 12z', '#3B86BE') + e(24, 34, 5, 3, '#FFFFFF') + c(24, 34, 1.8, '#2E3A43'),

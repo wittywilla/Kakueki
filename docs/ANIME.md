@@ -23,7 +23,7 @@ My First Local Train also has an **episode 0**, for somebody who knows no Japane
 5. **Questions belong to the scene.** The learner answers when a character really has to, and the answer matters to that character.
 6. **The good and the funny ending meet again.** `&= always` plays after both, and holds everything later episodes rely on. Never mention in a later episode which ending somebody saw.
 7. **Nobody is ever mocked** for their Japanese, body, age, job or who they love. Jokes come from what people want.
-8. **The same troupe plays in every series.** Studio Norikoshi has a small company of actors, so Haru in one series isn't Haru in another. Only Mike is always the station cat, and no series ever explains it.
+8. **The same troupe plays in every series.** Studio Norikoshi has a small company of actors, so Haru in one series isn't Haru in another. Only Mike is always the station cat, and no series ever explains it. How much Mike talks is set for each series: all day long in one, a single line that may not have been heard in another. Don't "correct" it. Hello, Mike and My First Local Train share a station and most of their cast, but they're separate tellings: what happens in one hasn't happened in the other.
 9. People are "they" in English unless the story says otherwise.
 10. Before you finish, add new facts to that series' list below.
 
@@ -38,17 +38,17 @@ Haru's grandmother has an old stamp book. It has room for the stamps of twelve s
 | Who | Wants | Hides | Is afraid of | Changes |
 | --- | --- | --- | --- | --- |
 | **Haru** | To do one thing alone | That they've turned back at the gate, again and again | Getting lost with nobody to ask | From asking Mike everything to being the one others ask |
-| **Mike**, the station cat | The cap to mean something | How old he is, and that he isn't the first Mike | Being forgotten | Gives the cap away |
-| **Grandma (Chiyo)** | The book finished | Why she never went to the last stop | That she left it too late | Gets on a train again |
+| **Mike**, the station cat | The cap to mean something | How old they are, and that they aren't the first Mike | Being forgotten | Gives the cap away |
+| **Grandma (Chiyo)** | The book finished | Why she never went to the last stop | That she left it too late | Gets on this line again |
 | **Maimai**, a snail | To ride an express, once | They've never been on time for anything | Being left behind | Finds out who was waiting for them |
 | **Ponkotsu No. 3**, at the gate | To beep correctly | It was due to be replaced years ago | The new gate | Gets a name for its wrong beep |
 | **Kenzō**, at the last stop | To say sorry | That he writes to the book | That she won't come | Stops waiting and goes to meet her |
 
 **What really happened:** Fifty years ago, Chiyo and Kenzō were best friends, collecting the stamps together. One stop before the end they argued, over something so small that they remember it differently. Chiyo went home. Kenzō went on, and stayed: he looks after the last station, Hoshimidai. Station cats have always carried small things up and down the line. That's how his message got into the book.
 
-**Mike's age:** the paw in the old book belongs to Mike's grandmother. "Mike" is what every cat with the cap is called.
+**Mike's age:** the paw in the old book belongs to the first Mike, Mike's great-great-grandmother. "Mike" is what every cat with the cap is called.
 
-**Running jokes:** when a question is awkward, Mike says ニャー and pretends to be an ordinary cat. Maimai asks whether each train is an express. Ponkotsu beeps wrongly in a new way. Haru says 一人で, and Mike counts himself.
+**Running jokes:** when a question is awkward, Mike says ニャー and pretends to be an ordinary cat. Maimai asks whether each train is an express. Ponkotsu beeps wrongly in a new way. Haru says 一人で, and Mike counts one cat.
 
 **Shape:** Season 1, out to the last stop (1 to 12). It ends as Kenzō opens the door and Haru doesn't know what to say. Season 2, the way back (13 to 24): bringing the two together, who remember two different arguments. Season 3, Haru's own book (25 to 36): a new line, a new traveller who keeps turning back at the gate, and the cap.
 
@@ -56,7 +56,7 @@ Haru's grandmother has an old stamp book. It has room for the stamps of twelve s
 
 **More facts, from episode 2 on:** In the old book each station has two pages: notes on the left, the stamp on the right. The notes are in two kinds of handwriting, Chiyo's small and neat in blue ink, and Kenzō's big and crooked in pencil (episode 2). · Grandma's way out of a question is tea: she pours it without a word (episode 2), or says お茶、飲む？, the way Mike's is ニャー. · Mimi looks after the library at Toshokan-mae. You can talk downstairs: the quiet room is upstairs. · Grandma speaks plainly to Haru (見て, 飲む？), except for the line that sends Haru off, 電車に乗ってください. · Mike calls Haru ハル, without さん. · Ponkotsu leaves the gate on their lunch break. Nobody knows whether robots eat. · Ken has the croquette stall at Ichiba (voice U). Fifty years ago it was his father's. On Saturdays two children bought one croquette and shared it, and Chiyo always got the bigger half (episode 3). · Mike can only play rock. · The new writing on the last page is Kenzō's, in black ink. First 待っています, then コロッケは、おいしかったですか (episode 3). Haru doesn't know yet how it gets there.
 
-**Episodes:** 1 The Stamp Book · 2 The Quiet One at the Library: nobody may speak, so everything is mimed · 3 Three Hundred Yen: one stall, two things Haru wants · 4 The River Has No Bridge: the stamp is on the other bank · 5 Haru Is a Teacher Today, by mistake · 6 Hot Water: Ponkotsu on holiday · 7 The Long Tunnel, in the dark, by voices only · 8 Apples for a Bear: Kumada, who forgets he's been introduced · 9 The Sea, Again · 10 Maimai Is Early · 11 Snow, and Grandma's name · 12 The Last Stop · 13 The Man with the Key · 14 Two Stories · 15 A Letter by Cat · 16 The Wrong Birthday · 17 Grandma Turns Back · 18 Ponkotsu's Last Day, part one · 19 Part two · 20 The Express · 21 What Kenzō Forgot · 22 Halfway · 23 Both Platforms · 24 The Twelfth Stamp · 25 A New Line · 26 The Girl at the Gate · 27 Mike Is Missing · 28 The First Mike · 29 A Very Small Festival · 30 Haru Gets Lost on Purpose · 31 The Map Is Wrong · 32 Night Train · 33 Kumada Wakes Up · 34 Everyone's Book · 35 The Cap · 36 My First Local Train
+**Episodes:** 1 The Stamp Book · 2 The Quiet One at the Library: nobody may speak, so everything is mimed · 3 Three Hundred Yen: one stall, and two of them who each want something · 4 The River Has No Bridge: the stamp is on the other bank · 5 Haru Is a Teacher Today, by mistake · 6 Hot Water: Ponkotsu on holiday · 7 The Long Tunnel, in the dark, by voices only · 8 Apples for a Bear: Kumada, who forgets he's been introduced · 9 The Sea, Again · 10 Maimai Is Early · 11 Snow, and Grandma's name · 12 The Last Stop · 13 The Man with the Key · 14 Two Stories · 15 A Letter by Cat · 16 The Wrong Birthday · 17 Grandma Turns Back · 18 Ponkotsu's Last Day, part one · 19 Part two · 20 The Express · 21 What Kenzō Forgot · 22 Halfway · 23 Both Platforms · 24 The Twelfth Stamp · 25 A New Line · 26 The Girl at the Gate · 27 Mike Is Missing · 28 The First Mike · 29 A Very Small Festival · 30 Haru Gets Lost on Purpose · 31 The Map Is Wrong · 32 Night Train · 33 Kumada Wakes Up · 34 Everyone's Book · 35 The Cap · 36 My First Local Train
 
 ---
 
@@ -78,7 +78,7 @@ Every morning they wait on opposite platforms for trains going opposite ways. Th
 
 **Shape:** Season 1 (1 to 12), signs across the tracks: Mimi knows something, and can't say how. It ends when a sign is held up to Mimi: 聞こえていたの？ Season 2 (13 to 24), an empty platform: Mei is gone, and Mimi has to go looking, by asking strangers. Season 3 (25 to 36), the same side: a hat shop, a stage, and the last day of the old station.
 
-**Facts:** Mimi waits on platform 1, for the 8:12. Mei is on platform 2, for the 8:16 to the city. · They've had four minutes each weekday since the hat blew off. · Mei is "she". · Mei says she works at a company, and that her boss is funny. · There's no voice at the other end of Mei's phone. Mimi knows from episode 1, and hasn't said so. · On the morning in episode 1, Mei doesn't get on. She eats her packed lunch at 8:20. · Mimi carries a sketchbook.
+**Facts:** Mimi waits on platform 1, for the 8:12. Mei is on platform 2, for the 8:16 to the city. · They've had four minutes each weekday since the hat blew off. · Mei is "she". · Mei says she works at a company, and that her boss is funny. · There's no voice at the other end of Mei's phone. Mimi knows from episode 1, and hasn't said so. · On the morning in episode 1, Mei doesn't get on. She eats her packed lunch at 8:20. · That morning Mimi misses the 8:12 too, without meaning to. In episode 2 they let it go on purpose. · Mimi carries a sketchbook.
 
 **Episodes:** 1 The Person on the Phone · 2 The Morning (I) Didn't Get On · 3 Bench Number Seven · 4 Ken's Joke · 5 The Hat on the Other Side · 6 Rain on One Platform · 7 Sora's Long Way Round · 8 What Mimi Heard in Third Grade · 9 A Sign Nobody Wrote · 10 Mei's Birthday Cake for One · 11 Typhoon, with no trains · 12 You Could Hear Me · 13 Platform 2 Is Empty · 14 Lost Property · 15 Asking People · 16 The Mother · 17 Ken's Empty Theatre · 18 A Hat for Somebody's Head · 19 Sora Shouts · 20 Wrong Town, part one · 21 Part two · 22 The Interview · 23 The Phone Rings · 24 The Stairs · 25 The Same Bench · 26 Too Close to Talk · 27 Earmuffs · 28 Hats Mended Here · 29 The First Customer · 30 Ken's Real Theatre · 31 Mimi Says No · 32 Mei's First Day · 33 Two Different Trains · 34 The Station Will Close · 35 The Last 8:12 · 36 The Next Platform Over
 

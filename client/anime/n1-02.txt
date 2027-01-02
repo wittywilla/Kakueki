@@ -214,7 +214,7 @@ jii 110 happy pose=sit g=151 k=.82 hat=flat down,chin
 mike 210 smug pose=loaf g=151 k=.8
 源> 単線[たんせん] で 、 向[む]こう から 来[く]る 列車[れっしゃ] を 待[ま]つ 。 機関車[きかんしゃ] を つなぐ 。 蒸気[じょうき] の 時代[じだい] なら 、 水[みず] を 足[た]す 。 | On a {単線 single track}, {待つ waiting} for the {列車 train} {来る coming} from the {向こう other way}. {つなぐ Coupling on} an {機関車 engine}. {なら In} the {時代 days} of {蒸気 steam}, {足す adding} {水 water}.
 * wait .6
-[library mid] Tsukishima has the crew's rule book open in both hands. She's crossing things off in her head.
+[library mid] Tsukishima has the engine depot's ledger for that month open in both hands. She's crossing things off in her head.
 * noise office
 mei 170 plain hold=n1ledgeropen,both gloves=1
 + ledgers 292 200 110
@@ -332,14 +332,15 @@ mei 158 happy pose=sit hold=tea,r by=walk
 * wait 1
 月島> … 渋[しぶ]い です 。 | ...(It) {です is} {渋い bitter}.
 * react jii laugh
-&= oops | 関係者[かんけいしゃ] 以外[いがい] | Staff Only | いたしかねます is a polite "I can't", and 承知いたしました is "certainly". You're allowed to refuse politely. It can be hard to take a "certainly" back, but there's sometimes a window.
+&= oops for=2 | 関係者[かんけいしゃ] 以外[いがい] | Staff Only | いたしかねます is a polite "I can't", and 承知いたしました is "certainly". You're allowed to refuse politely. It can be hard to take a "certainly" back, but there's sometimes a window.
 ^ 「 いたしかねます 」 は 丁重[ていちょう] な 断[ことわ]り 、 「 承知[しょうち] いたしました 」 は 引[ひ]き受[う]ける 返事[へんじ] です 。 一度[いちど] 引[ひ]き受[う]けた こと を 覆[くつがえ]す の は 難[むずか]しい もの です が 、 抜[ぬ]け道[みち] は ある よう です 。
-[library mid time=evening] Back at the office. There's a new sign on the door of the records room: staff only. Tsukishima hangs her head.
-* clock 18:30
+[library mid time=evening] The next evening, at the office. There's a new sign on the door of the records room: staff only. Tsukishima hangs her head.
+* clock 17:40
 * noise crickets
 + shutdoor 92 250 150 back
 + n1staffonly 92 138 60
 mei 236 sad
+box> 翌日[よくじつ] の 夕方[ゆうがた] 。 | {翌日+夕方 The next evening}. | write
 月島> 約束[やくそく] は 、 約束[やくそく] です から … 。 | A {約束 promise} {です is} a {約束#2 promise}, {から so}...
 [n1linedusk wide] The big window is wide open. Gen sits on the sill with a fish-shaped cake in his hand. Mike has one too.
 jii 110 happy pose=sit g=151 k=.82 hat=flat hold=taiyaki,r,95
@@ -354,6 +355,14 @@ mei 170 puzzled down,out hold=n1staffonly,r,80
 * wait 1
 mei laugh
 月島> … 条件[じょうけん] に は 、 反[はん]して=反する いません=いる ね 。 | ...(It) {反して+いません isn't against} the {条件 condition}, {ね is it}?
+[lake wide time=evening cut=fade] Back to the evening before, at the lake. Tsukishima stands at the edge of the water. Gen is dozing on the bench behind her.
+* clock none
+* noise wind
++ bench 272 166 86 back
+jii 272 sleepy pose=sit g=166 k=.9 hat=flat
+mei 130 plain wear=overcoat
+box> 前日[ぜんじつ] の 夕方[ゆうがた] 。 | {前日+夕方 The evening before}. | write
+* wait .6
 &= always
 % 通話[つうわ] 時間[じかん] | Length of Call
 [lake wide time=evening] The sun is almost down. Tsukishima stands at the edge of the lake with a phone to her ear. Gen is dozing on the bench behind her.
@@ -402,7 +411,7 @@ mei puzzled
 * wait 1
 月島> 知[し]らない=知る の なら 、 知[し]らない=知る と 、 言[い]えば=言う いい 。 四分[よんぷん] も 、 要[い]らない=要る 。 | {なら If} (she) {知らない doesn't know}, (she) {言えば+いい can say} {知らない#2 so}. {四分 Four minutes} {要らない aren't needed}. | think
 * wait 1.6
-[lake mid time=evening] Gen has come up beside her. In his open hand is a stub of red pencil.
+[lake mid time=evening] Gen has come up beside her. In his open hand is another stub of red pencil.
 jii 84 plain down,out hat=flat hold=redpencil,r,95
 mei 262 sad wear=overcoat
 * wait 1

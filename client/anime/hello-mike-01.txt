@@ -135,7 +135,7 @@ mike 288 puzzled
 * sound sparkle
 mike love
 * react mike hop
-&= oops | ハル です … | (I) Am Haru... | いいえ is "no", and はい is "yes". Mike said "(I) am Haru", so now there are two Harus.
+&= oops for=2 | ハル です … | (I) Am Haru... | いいえ is "no", and はい is "yes". Mike said "(I) am Haru", so now there are two Harus.
 ^ 「 いいえ 、 ハル です 。 」 駅[えき] に 、 ハル が 二人[ふたり] います 。
 [platform wide] Grandma and Ponkotsu smile at Mike. The real Haru is standing behind them.
 gran 116 happy

@@ -204,8 +204,8 @@ box> 次[つぎ] は 、 公園前[こうえんまえ] 。 公園前[こうえ�
 - right | すみません 。 次[つぎ] で 降[お]ります=降りる 。 | {すみません Sorry}, (I) am {降ります getting off} {次 at the next one}.
 - near | すみません 。 次[つぎ] で 乗[の]ります=乗る 。 | {すみません Sorry}, (I) am {乗ります getting on} {次 at the next one}. | えっ 。 もう 、 乗[の]って=乗る いますよ=いる 。 | {えっ Huh}? (You) {いますよ are} {もう already} {乗って on}.
 - wrong | はい 、 行[い]きましょう=行く 。 | {はい Yes}, {行きましょう let's go}. | わあ ！ 初[はじ]めて の 友達[ともだち] です ！ | {わあ Wow}! (My) {初めて first} {友達 friend}!
-&= good | 初[はじ]めて の 駅[えき] | The First Stop | You told Ponkotsu where you were going, and got off in time. へ marks where you're going, and から where you've come from.
-^ 「 へ 」 は 行[い]く 所[ところ] 、 「 から 」 は 来[き]た 所[ところ] です 。 ポンコツ に 行[い]く 所[ところ] を 言[い]って 、 次[つぎ] の 駅[えき] で 降[お]りました 。
+&= good | 初[はじ]めて の 駅[えき] | The First Stop | You got off at the very next stop. へ marks where you're going, and から where you've come from.
+^ 「 へ 」 は 行[い]く 所[ところ] 、 「 から 」 は 来[き]た 所[ところ] です 。 ハル は 、 次[つぎ] の 駅[えき] で 降[お]りました 。
 [park wide cut=iris] A sunny park in front of the station. Haru comes running in, arms in the air.
 * noise birds
 mike 262 plain
@@ -217,8 +217,8 @@ haru puzzled down,down
 ハル> … あれ 。 簡単[かんたん] でした=です ね 。 | ...{あれ Oh}. (That) {でした was} {簡単 easy}.
 mike happy
 ミケ> はい 。 三日[みっか] と 、 五分[ごふん] でした=です 。 | {はい Yes}. {三日 Three days} and {五分 five minutes}.
-&= oops | 海[うみ] の 駅[えき] | The Stop by the Sea | 降ります is getting off, and 乗ります is getting on. Haru saw the sea, so nobody's complaining.
-^ 電車[でんしゃ] から 出[で]る とき は 「 降[お]ります 」 、 入[はい]る とき は 「 乗[の]ります 」 です 。 でも 、 ハル は 海[うみ] を 見[み]ました 。 よかった です ね 。
+&= oops for=2 | 海[うみ] の 駅[えき] | The Stop by the Sea | 降ります is getting off, and 乗ります is getting on. The sea isn't the last stop, but Haru got to see it, so nobody's complaining.
+^ 電車[でんしゃ] から 出[で]る とき は 「 降[お]ります 」 、 入[はい]る とき は 「 乗[の]ります 」 です 。 海[うみ] は 、 終点[しゅうてん] じゃありません 。 でも 、 ハル は 海[うみ] を 見[み]ました 。 よかった です ね 。
 [carriage wide] The park slides past the window. Haru watches it go.
 * noise train
 maimai 85 love
@@ -226,7 +226,7 @@ mike 290 plain
 haru 205 shock cheek,cheek
 ハル> 公園[こうえん] … | The {公園 park}...
 * wait .8
-[beach wide cut=iris] A wide, empty beach. Haru, Mike and the snail stand in a row and look at the sea.
+[beach wide cut=iris] A wide, empty beach, a long way before the last stop. Haru, Mike and the snail have got off, and stand in a row to look at the sea.
 * noise waves
 maimai 75 proud
 haru 170 plain

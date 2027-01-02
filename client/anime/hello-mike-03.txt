@@ -116,7 +116,7 @@ gran 110 happy front,front hold=x0foldquilt,both
 おばあさん> どうぞ 。 | {どうぞ Here you are}.
 mike love
 ミケ> ありがとう ！ | {ありがとう Thank you}!
-&= oops | さむく ない ！ | Not Cold! | いいえ is "no", so Grandma took the quilt home again. はい is "yes". It's all right to say はい、さむい.
+&= oops for=2 | さむく ない ！ | Not Cold! | いいえ is "no", so Grandma took the quilt home again. はい is "yes". It's all right to say はい、さむい.
 ^ 「 いいえ 」 と 言[い]いました 。 だから 、 おばあさん は 帰[かえ]りました 。
 [platform wide time=night weather=snow] An hour later. There's a small snow cat on the platform, in a station cap. Grandma comes back.
 + x0snowcat 230 190 90 id=cat
@@ -134,7 +134,7 @@ mike 230 cry
 gran laugh
 おばあさん> はい 、 どうぞ 。 | {はい Yes}, {どうぞ here you are}.
 &= before
-[platform wide time=night weather=snow] The first snow. Mike says good evening to somebody behind a newspaper, and goes home.
+[platform wide time=night] The night of the first snow, just before it falls. Mike says good evening to somebody behind a newspaper, and goes home.
 + bench 92 160 100 back
 + x0news 96 84 100
 kumada 88 sleepy hold,hold pose=sit wear=overcoat hat=flat
@@ -187,9 +187,12 @@ haru laugh
 クマ> … ありがとう … | ...{ありがとう Thank you}... | off
 * wait 1.2
 &= next | おやすみ 、 また あした | Good Night, See You Tomorrow
-[platform wide time=night] Another night. Mike is yawning by the bench.
+[platform wide time=night weather=snow] Another night. The newspaper is up again, with the red scarf around it and the quilt below it. Mike is yawning by the bench.
 + bench 92 160 100 back
-+ x0quilt 92 142 108
++ x0lapquilt 92 150 100
++ x0newssnow 96 84 100
++ x0scarfon 96 100 100
+kumada 88 sleepy hold,hold pose=sit wear=overcoat hat=flat
 mike 230 yawn
 ミケ> おやすみ 。 | {おやすみ Good night}.
 ? 「 どうぞ 」 … 何[なん] と 言[い]います=言う か 。 | ありがとう ！ | さむい ！ | こんばんは ！

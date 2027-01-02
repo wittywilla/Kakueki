@@ -47,6 +47,7 @@
 @ word べき | should, the right thing to do
 @ word わざと | on purpose
 @ word まさか | surely not
+@ word お宅[たく] | your home (polite)
 [station wide time=night weather=rain] Rain. A man in a suit runs in, soaked through. He's hugging a red umbrella, and it's closed.
 * clock 23:55
 * noise rain
@@ -199,7 +200,7 @@ boss shock
 [station mid time=night weather=rain] Mori stands very straight, hands behind his back. Nakamura turns to him.
 gran 92 puzzled face=1
 boss 240 sweat back,back face=-1
-中村> こんな 雨[あめ] の 日[ひ] に 、 傘[かさ] を 持[も]って=持つ いく=行く なんて 、 ひどい 人[ひと] ねえ 。 | {持って+いく Taking} an {傘 umbrella} on a {雨 rainy} {日 day} {こんな like this}! What an {ひどい awful} {人 person}.
+中村> こんな 雨[あめ] の 日[ひ] に 、 最後[さいご] の 一本[いっぽん] を 持[も]って=持つ いく=行く なんて 、 ひどい 人[ひと] ねえ 。 | {持って+いく Taking} the {最後 last} {一本 one} on a {雨 rainy} {日 day} {こんな like this}! What an {ひどい awful} {人 person}.
 boss cry
 森> … 本当[ほんとう] に 、 ひどい 人[ひと] です 。 | ...(That) {です is} {本当+に truly} an {ひどい awful} {人 person}.
 * wait .8
@@ -258,7 +259,7 @@ gran laugh
 中村> わたし の じゃない わ よ 。 わたし も 、 借[か]り=借りる に 来[き]た=来る の 。 | (It) {じゃない isn't} {わたし+の mine}. {わたし#2 I} {来た came} to {借り borrow} (it), {も too}.
 boss shock pose=none
 森> … 借[か]り=借りる に ？ | ...To {借り borrow} (it)?
-&= oops | 中山[なかやま] さん | Mr. Nakayama | 盗むつもりはなかった, "I didn't mean to steal it", would have been enough. Mori told a small lie instead, and had to live in it for two minutes.
+&= oops for=2 | 中山[なかやま] さん | Mr. Nakayama | 盗むつもりはなかった, "I didn't mean to steal it", would have been enough. Mori told a small lie instead, and had to live in it for two minutes.
 ^ 「 盗[ぬす]む つもり は なかった ん です 」 と 言[い]えば 、 すぐ 終[お]わる 話[はなし] でした 。 小[ちい]さな うそ の せい で 、 森[もり] さん は 二分間[にふんかん] だけ 中山[なかやま] さん に なりました 。
 [station mid time=night weather=rain] Nakamura reads the tag on the red umbrella, and looks up at Mori.
 * clock 23:58
@@ -320,7 +321,7 @@ gran laugh
 + lasttrainopen 170 158 100 back
 gran 110 happy down,hold face=1 hold=n3redumbrella,r,80
 boss 232 plain face=-1
-中村> あなた の 家[いえ] は 、 駅[えき] から 遠[とお]い の ？ | Is {あなた your} {家 home} {遠い far} {から from} the {駅 station}?
+中村> お宅[たく] は 、 駅[えき] から 遠[とお]い の ？ | Is {お宅 your home} {遠い far} {から from} the {駅 station}?
 森> 歩[ある]いて=歩く 二十分[にじゅっぷん] です 。 | (It) {です is} {二十分 twenty minutes} {歩いて on foot}.
 中村> わたし は 五分[ごふん] 。 これ は 、 あなた が 使[つか]い なさい 。 | For {わたし me}, {五分 five minutes}. {あなた You} {使い+なさい use} {これ this}.
 boss cry

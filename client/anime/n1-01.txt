@@ -419,8 +419,8 @@ mei 170 shock hold=oldticket,r gloves=l
 mei sad
 * wait 1.4
 月島> その 名前[なまえ] を 、 私[わたし] は 知[し]って=知る いる 。 | {私 I} {知って+いる know} {その that} {名前 name}. | think
-&= good | 一点[いってん] 、 未確認[みかくにん] | One Item, Unverified | 一点を除き is "apart from one item", and what follows is about all the rest. 取れております: the rest is done. 取れておりません: the rest isn't. You left the red line open, and asked to be taught how to read it.
-^ 「 一点[いってん] を 除[のぞ]き 」 の 後[あと] に は 、 残[のこ]り すべて の 状態[じょうたい] が 来[き]ます 。 「 取[と]れて おります 」 なら 残[のこ]り は 確認[かくにん] 済[ず]み 、 「 取[と]れて おりません 」 なら 残[のこ]り は 未確認[みかくにん] です 。 結論[けつろん] を 急[いそ]がず 、 スジ の 読[よ]み方[かた] の 教[おし]え を 請[こ]いました 。
+&= good | 一点[いってん] 、 未確認[みかくにん] | One Item, Unverified | 一点を除き is "apart from one item", and what follows is about all the rest. 取れております: the rest is done. 取れておりません: the rest isn't. You left the red line open.
+^ 「 一点[いってん] を 除[のぞ]き 」 の 後[あと] に は 、 残[のこ]り すべて の 状態[じょうたい] が 来[き]ます 。 「 取[と]れて おります 」 なら 残[のこ]り は 確認[かくにん] 済[ず]み 、 「 取[と]れて おりません 」 なら 残[のこ]り は 未確認[みかくにん] です 。 結論[けつろん] を 急[いそ]がず 、 赤[あか]い 線[せん] を 未確認[みかくにん] の まま 残[のこ]しました 。
 [library wide time=dawn cut=fade] Early morning. The form is on the desk. Tsukishima hasn't slept.
 * clock 7:58
 * noise birds
@@ -434,7 +434,7 @@ mei 96 tired
 * wait 1
 月島> 判[はん] を 押[お]さなかった=押す の は 、 初[はじ]めて だ 。 | (It) {だ is} the {初めて first time} (I) {押さなかった didn't press} the {判 seal}. | think
 * wait 1
-&= oops | 八時[はちじ] 二分前[にふんまえ] | Two Minutes to Eight | 一点を除き is "apart from one item", and what follows is about all the rest, so 取れております and 取れておりません are worlds apart. Words can be taken back, and so, it turns out, can a seal.
+&= oops for=1 | 八時[はちじ] 二分前[にふんまえ] | Two Minutes to Eight | 一点を除き is "apart from one item", and what follows is about all the rest, so 取れております and 取れておりません are worlds apart. Words can be taken back, and so, it turns out, can a seal.
 ^ 「 一点[いってん] を 除[のぞ]き 」 の 後[あと] に は 、 残[のこ]り すべて の 状態[じょうたい] が 来[き]ます 。 です から 、 「 取[と]れて おります 」 と 「 取[と]れて おりません 」 で は 大違[おおちが]い です 。 言葉[ことば] は 撤回[てっかい] できます 。 どうやら 、 判[はん] も 同様[どうよう] だった よう です 。
 [library wide time=dawn cut=fade] Early morning. The signed form is on the desk, and the cat is lying on it.
 * clock 7:58
@@ -507,8 +507,8 @@ mei sad
 = red | He's a スジ屋: for forty years he drew the lines, each one a train. | What was Gen's job?
 ^ 四十年[よんじゅうねん] に わたり 、 列車[れっしゃ] 一本[いっぽん] 一本[いっぽん] の 線[せん] を 引[ひ]き 続[つづ]けて きた 「 スジ 屋[や] 」 です 。
 ? 源[げん] さん は 、 昔[むかし] の こと と 最近[さいきん] の こと を 、 どう 覚[おぼ]えて=覚える います=いる か 。 | 昔[むかし] の こと は 鮮明[せんめい] だ が 、 最近[さいきん] の こと は 曖昧[あいまい] だ 。 | 昔[むかし] の こと も 最近[さいきん] の こと も 、 全[まった]く 覚[おぼ]えて=覚える いない=いる 。 | 最近[さいきん] の こと だけ を 、 よく 覚[おぼ]えて=覚える いる 。
-= | He can name every child in a fifty-year-old photo, but not what he had for breakfast. | How does Gen remember the past, and the present?
-^ 五十年前[ごじゅうねんまえ] の 写真[しゃしん] に 写[うつ]る 子[こ] ども の 名前[なまえ] は 残[のこ]らず 言[い]える の に 、 今朝[けさ] 何[なに] を 食[た]べた か は 思[おも]い出[だ]せません 。
+= | He can name child after child in a fifty-year-old photo, but not what he had for breakfast. | How does Gen remember the past, and the present?
+^ 五十年前[ごじゅうねんまえ] の 写真[しゃしん] に 写[うつ]る 子[こ] ども の 名前[なまえ] は 次々[つぎつぎ] に 言[い]える の に 、 今朝[けさ] 何[なに] を 食[た]べた か は 思[おも]い出[だ]せません 。
 ? 赤[あか]い 線[せん] の 列車[れっしゃ] は 、 どこ が おかしい です か 。 | 駅[えき] の ない 所[ところ] で 、 四分間[よんぷんかん] 止[と]まって=止まる いる 。 | 他[ほか] の 列車[れっしゃ] より 、 四分[よんぷん] 遅[おく]れて=遅れる いる 。 | 同[おな]じ 時刻[じこく] に 、 二[ふた]つ の 駅[えき] に 止[と]まる 。
 = stop | On a diagram, a flat line is a train standing still. This one stands for four minutes where there's no station. | What's odd about the red train?
 ^ ダイヤ の 水平[すいへい] な 線[せん] は 、 列車[れっしゃ] が 停車[ていしゃ] して いる こと を 示[しめ]します 。 駅[えき] の ない はず の 場所[ばしょ] で 、 四分間[よんぷんかん] も 止[と]まって いる の です 。

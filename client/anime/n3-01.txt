@@ -247,7 +247,7 @@ ken 202 laugh by=run wait=no
 haru 138 laugh by=run
 * sound doors
 * wait .8
-&= oops | 左[ひだり] の ポケット | Left Pocket | 行ってほしくない means you don't want somebody else to go. Haru couldn't say it in time. They said it in the end, out loud, to an empty platform.
+&= oops for=2 | 左[ひだり] の ポケット | Left Pocket | 行ってほしくない means you don't want somebody else to go. Haru couldn't say it in time. They said it in the end, out loud, to an empty platform.
 ^ 「 行[い]って ほしく ない 」 は 、 ほか の 人[ひと] に 対[たい]する 気持[きも]ち です 。 ハル は 間[ま]に 合[あ]いません でした が 、 最後[さいご] は 、 だれ も いない ホーム で 声[こえ] に 出[だ]して 言[い]いました 。
 [station wide time=night] The doors close between them. Ken is on the other side of the glass.
 * sound doors

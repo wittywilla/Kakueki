@@ -287,7 +287,7 @@
 * あの=:um 、 その 電話[でんわ] を 無[な]くした=無くす ん=:(explaining) です … 。|Um, that's the phone I've lost…|end|good|あの is a gentle way in when you need to point something out.
 * はい 、 分[わ]かりました=分かる 。|Yes, of course.|end|okay|Very polite. But which phone is going to ring?
 :end
-警官> … あ 。 そう です ね 。|…Oh. Good point.
+警官> … あ 。 そう です ね 。|…Oh. Right, of course.
 > 女[おんな] の 人[ひと] が 入[はい]って=入る 来[き]ました=来る 。 手[て] に 、 猫[ねこ] の シール=:sticker の 電話[でんわ] を 持[も]って=持つ います=いる 。|A woman came in. In her hand was a phone with a cat sticker on it.
 女の人> すみません 、 これ 、 拾[ひろ]った=拾う ん=:(explaining) です けど=:but 。|Excuse me, I've just found this.
 ? It's yours!
@@ -316,8 +316,8 @@
 店員> 交換[こうかん] と 返金[へんきん]=:refund 、 どちら が よろしい です か 。|Would you prefer an exchange or a refund?
 ? You want your money back.
 * 返金[へんきん]=:refund で お願[ねが]いします 。|A refund, please.|card|good|返 is "give back", as in 返す, and 金 is money.
-* 交換[こうかん] で お願[ねが]いします 。|An exchange, please.|card|oops|交換 is an exchange, so you're going home with another kettle.
-* どちらでも=:either one いい です 。|Either one is fine.|card|okay|Easygoing, but they'll probably go for the exchange.
+* 交換[こうかん] で お願[ねが]いします 。|An exchange, please.|card|oops|交換 is an exchange, and that would send you home with another kettle. To get your money back, it's 返金.
+* どちらでも=:either one いい です 。|Either one is fine.|card|okay|Easygoing, but they may well go for the exchange. If you want your money back, say 返金.
 :card
 店員> カード に お金[かね] が 戻[もど]る まで 、 一週間[いっしゅうかん] ぐらい=:about かかります=:to take (time) 。 よろしい です か 。|It'll take about a week for the money to go back onto your card. Is that all right?
 ? That's fine with you.

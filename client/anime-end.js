@@ -7,7 +7,7 @@ import { playLink, startSoon } from './anime-library.js';
 const WAIT = 15, auto = on => { try { if (on === undefined) return localStorage.getItem('kk-anime-auto') === '1'; on ? localStorage.setItem('kk-anime-auto', '1') : localStorage.removeItem('kk-anime-auto'); } catch { return false; } };
 export const nextAfter = a => episodesOf(a.series).find(x => x.n > a.n && x === nextIn(a)) || episodesOf(a.series).find(x => x.n > a.n) || null;
 // a: the episode. good: which ending it was. note: what the ending teaches. lead: the line above it. seenOther: whether they've had the other ending too. fresh: words that aren't in their reviews yet.
-// replay(): back to the first question. again(): from the beginning. answers(): a list of [question, answer, why], made only when it's opened.
+// replay(): back to the question that decides the ending. again(): from the beginning. answers(): a list of [question, answer, why], made only when it's opened.
 export function endScreen({ a, good, ending, lead, note, seenOther, fresh, replay, again, answers }) {
   const next = nextAfter(a), series = !next && seriesAfter(seriesOf(a.series)), then = next || series?.eps.find(x => x.level === series.level) || null, home = '#/library/anime/' + a.series;
   const main = then ? playLink('a.btn.main.awgo2', then, {}, h('b', B(next ? 'nextep' : 'nextseries')), h('span.awto', h('span.tv-en', next ? `${then.n}. ${then.en}` : then.show), h('span.tv-ja', B(next ? 'ep' : 'play', then.n)[1].cloneNode(true)))) : null;

@@ -96,7 +96,7 @@ add('n1schoolphoto', b(-84, -56, 168, 112, '#FFF9EC', 1, 2.6) + flat(-77, -49, 1
 add('n1photoback', b(-84, -56, 168, 112, '#F4E9CF', 1, 2.6) + say(0, -4, 20, 'フミ、', '#7B7480') + say(0, 24, 20, 'わらって。', '#7B7480') + L('M-70-44q60 5 140-2M-66 46q70-5 134 1', 1, '#DCCBA4'), [86, 58], [-76, 24, 30, 0]);
 add('n1photocorner', b(-84, -56, 168, 112, '#FFF9EC', 1, 2.6) + `<svg x="-77" y="-49" width="154" height="98" viewBox="-77 -49 154 98">` + flat(-77, -49, 154, 98, '#E6D3AE') + b(-120, -60, 130, 84, '#CDB48A', 0, 2.4) + b(-50, -44, 34, 40, '#F2E6CC', 0, 1.8) + flat(-77, 34, 154, 20, '#CDB995') + pupil(-44, 2, 3.2, 4) + pupil(26, 4, 3.4, 3, 3.2) + '</svg>', [86, 58]);
 // A bag of flour, and a rail that's been dusted with it: smooth, and then with one set of paw prints that goes out and comes back.
-add('n1flour', p('M-20-24q20-6 40 0l3 50h-46z', W, 2.4) + b(-16, -10, 32, 20, '#7FA9C4', 1, 1.6) + say(0, 4, 10, '小麦粉', W) + L('M-18-20q18-5 36 0', 1.4), [24, 30], [0, 22, 62, 0]);
+add('n1flour', p('M-20-24q20-6 40 0l3 50h-46z', W, 2.4) + b(-16, -10, 32, 20, '#7FA9C4', 1, 1.6) + say(0, 3.200, 8.600, '小麦粉', W) + L('M-18-20q18-5 36 0', 1.4), [24, 30], [0, 22, 62, 0]);
 const rail = flat(-85, -56, 170, 112, '#6E7A5A') + many(5, i => b(-84 + i * 38, -50, 20, 100, '#6B4F3A', 1, 1.6)) + b(-88, -18, 176, 36, '#A9776A', 0, 2.4) + b(-88, -10, 176, 20, '#FBF7EE', 0, 1.6);
 const trot = (x, y, t) => `<g transform="translate(${x} ${y}) rotate(${t}) scale(.27)" fill="#8D7B6A"><path d="M0-2q8 0 11 8q2 8-5 8q-3 0-6-2q-3 2-6 2q-7 0-5-8q3-8 11-8z"/><ellipse cx="-12" cy="-5" rx="3.800" ry="5.200"/><ellipse cx="-4.500" cy="-11.500" rx="3.800" ry="5.200"/><ellipse cx="4.500" cy="-11.500" rx="3.800" ry="5.200"/><ellipse cx="12" cy="-5" rx="3.800" ry="5.200"/></g>`;
 add('n1railflour', `<svg x="-84" y="-54" width="168" height="108" viewBox="-84 -54 168 108">${rail}</svg>`, [86, 56]);
@@ -112,7 +112,7 @@ add('n1ledgerfixed', spread + b(0, -50, 81, 100, OLD, 0, 1.8) + `<g transform="t
 // The stain with a lamp behind it: one character shows through.
 add('n1stain', b(-84, -52, 168, 104, '#FBE9BE', 0, 2.6) + `<g fill="#B98E5C"><ellipse cx="-22" cy="0" rx="50" ry="26" opacity=".5"/><ellipse cx="-8" cy="4" rx="34" ry="30" opacity=".35"/></g>` + `<g opacity=".5">${say(-40, 12, 34, '原', '#6B4420')}</g>` + say(50, 12, 20, '外一名', INK) + L('M-80-38H80M-80 40H80', 1, FADED), [86, 54]);
 // A message on a phone. It isn't about what it's about.
-add('n1message', b(-40, -62, 80, 124, '#3A3F4C', 12, 2.8) + b(-34, -52, 68, 102, '#F3F6FA', 4, 1.4) + say(0, -38, 9, '母', INK) + L('M-28-31h56', 1, '#C9D0DA') + b(-29, -24, 52, 28, W, 6, 1.6) + say(-3, -12, 8, '明日は、', INK) + say(-3, -1, 8, '栗ご飯。', INK) + b(-29, 10, 58, 28, W, 6, 1.6) + say(0, 22, 8, '二合で足りる？', INK) + say(0, 33, 8, '三合？', INK), [42, 64]);
+add('n1message', b(-40, -62, 80, 124, '#3A3F4C', 12, 2.8) + b(-34, -52, 68, 102, '#F3F6FA', 4, 1.4) + say(0, -38, 9, '母', INK) + L('M-28-31h56', 1, '#C9D0DA') + b(-29, -24, 52, 28, W, 6, 1.6) + say(-3, -12, 8, '明日は、', INK) + say(-3, -1, 8, '栗ご飯。', INK) + b(-29, 10, 58, 28, W, 6, 1.6) + say(0, 22, 7.200, '二合で足りる？', INK) + say(0, 33, 7.200, '三合？', INK), [42, 64]);
 // A bowl of rice with chestnuts.
 add('n1kuri', p('M-26-4h52q-2 24-16 26h-20q-14-2-16-26z', '#7FA6C4', 2.4) + p('M-26-4q4-16 26-17t26 17z', '#FFF6E2', 2.2) + many(3, i => p(`M${-15 + i * 12} ${-9 - (i % 2) * 5}q5-8 10 0-2 5-5 5t-5-5z`, '#F2C04C', 1.6)), [30, 24]);
 // The card at the back of an old school reader: one borrower, over and over.
@@ -138,7 +138,7 @@ add('n1moonbook', b(-74, -50, 148, 100, '#FFF6E2', 2, 2.6) + L('M0-50v100', 1.8)
 // A cassette recorder on its back, with its microphone.
 add('n1recorder', b(-34, -14, 68, 30, '#4B5563', 3, 2.4) + b(-20, -9, 32, 16, '#C3CDD6', 1, 1.8) + o(-12, -1, 4, 4, W, 1.4) + o(4, -1, 4, 4, W, 1.4) + many(4, i => b(-28 + i * 10, 10, 8, 5, i ? '#E9E4D8' : RED, 1, 1.2)) + many(3, i => L(`M18 ${-7 + i * 5}h11`, 1.6, '#9DABB6')), [36, 18]);
 // A family grave, with the name cut into the stone and flowers on both sides.
-add('n1grave', b(-30, -10, 60, 10, '#B9BEC2', 0, 2.2) + b(-22, -24, 44, 14, '#C9CED2', 0, 2.2) + b(-14, -76, 28, 52, '#D6DADD', 1, 2.4) + down(0, -66, 9, '佐々木家', INK) + [-25, 25].map(x => b(x - 3, -24, 6, 14, '#A8AEB3', 1, 1.6) + L(`M${x}-24v-12M${x}-26l-5-9M${x}-26l5-9`, 1.6, '#5E9E5C') + o(x, -38, 3, 3, '#F4D35E', 1.2) + o(x - 5, -35, 3, 3, W, 1.2) + o(x + 5, -35, 3, 3, W, 1.2)).join(''), [34, 78]);
+add('n1grave', b(-30, -10, 60, 10, '#B9BEC2', 0, 2.2) + b(-22, -24, 44, 14, '#C9CED2', 0, 2.2) + b(-14, -76, 28, 52, '#D6DADD', 1, 2.4) + down(0, -62.500, 9, '佐々木家', INK) + [-25, 25].map(x => b(x - 3, -24, 6, 14, '#A8AEB3', 1, 1.6) + L(`M${x}-24v-12M${x}-26l-5-9M${x}-26l5-9`, 1.6, '#5E9E5C') + o(x, -38, 3, 3, '#F4D35E', 1.2) + o(x - 5, -35, 3, 3, W, 1.2) + o(x + 5, -35, 3, 3, W, 1.2)).join(''), [34, 78]);
 
 // ---------- Places ----------
 // The records room's big window by day and at dusk. The old one in anime-sets.js always has a moon in it.

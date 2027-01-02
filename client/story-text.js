@@ -3,7 +3,7 @@
 // Works in the browser and in Node, and needs no page. Problems come back as a list of { line, message } instead of stopping at the first.
 import { CAST, suits } from './cast.js'; import { parseTokens } from './text.js';
 import { PEOPLE, ANIMALS, lookOf, made, topOf } from './anime-people.js';
-import { LEVELS, FIGURES, MOODS, POSES, ARMS, WEAR, HATS, VIEWS, BACKGROUNDS, TIMES, WEATHER, CUTS, SOUNDS, NOISES, CAMERA, WAYS, PATHS, HOW, REACTIONS, STAMP_SHAPES, STAMP_BORDERS, WHO, PROPS, HELD, MAX } from './story-names.js';
+import { LEVELS, FIGURES, MOODS, POSES, ARMS, WEAR, HATS, VIEWS, BACKGROUNDS, TIMES, WEATHER, CUTS, SOUNDS, NOISES, CAMERA, WAYS, PATHS, HOW, REACTIONS, STAMP_SHAPES, STAMP_BORDERS, WHO, PROPS, HELD, CLOCK, MAX } from './story-names.js';
 const ID = /^(?!constructor$)[a-z0-9][a-z0-9-]{0,47}$/, NUM = /^-?(\d+\.?\d*|\.\d+)$/, KANJI = /[\u3400-\u9FFF々〆]/, KANA = /^[ぁ-ゖァ-ヺーゝゞヽヾ・ー]+$/, SHORT = /^[\p{L}\p{N}！？!?…★♥♪ー〜]{1,4}$/u;
 const PLACE = { R: 248, L: 92, C: 170, 'C!': 176 }, OFF = { offL: 'left', offR: 'right' }, SFX_AT = [[6, 9, -9, 1.9], [60, 10, 8, 1.9], [8, 12, -6, 2], [58, 8, 10, 2]];
 const sets = Object.fromEntries(Object.entries({ LEVELS, FIGURES, MOODS, POSES, ARMS, WEAR, HATS, VIEWS, BACKGROUNDS, TIMES, WEATHER, CUTS, SOUNDS, NOISES, CAMERA, WAYS, PATHS, HOW, REACTIONS, STAMP_SHAPES, STAMP_BORDERS, PROPS, HELD }).map(([k, v]) => [k, new Set(v)]));
@@ -14,7 +14,7 @@ function near(word, list) {
 }
 class Oops extends Error {}
 const no = m => { throw new Oops(m); };
-const from = (set, what, v) => (sets[set].has(v) ? v : no(`"${v.slice(0, 40)}" isn't a ${what} we know.${near(v, sets[set])}`));
+const from = (set, what, v) => (sets[set].has(v) || (set === 'PROPS' && CLOCK.test(v)) ? v : set === 'PROPS' && v.startsWith('clock@') ? no(`"${v.slice(0, 40)}" should have a time after the @, such as clock@6:30.`) : no(`"${v.slice(0, 40)}" isn't a ${what} we know.${near(v, sets[set])}`));
 // People a script builds for itself, for the story being read. Each name stands for a whole look, which is what the drawings understand.
 let built = {};
 const who_ = v => (Object.hasOwn(built, v) ? built[v] : from('FIGURES', 'character', v)), called = f => Object.keys(built).find(k => built[k] === f) || f;
@@ -99,11 +99,15 @@ function action(src) {
 }
 const swapSide = s => ({ l: 'r', r: 'l' })[s] || s;
 const mirror = ([name, x, mood, q]) => [name, 340 - x, mood, { ...q, ...(q.face && { face: -q.face }), ...(q.a && { a: name === 'mike' ? q.a.replace(/-(l|r)/g, (_, s) => '-' + swapSide(s)) : q.a.split(' ').reverse().join(' ') }), ...(q.hold && { hold: Array.isArray(q.hold[0]) ? q.hold.map(h => [h[0], swapSide(h[1]), ...h.slice(2)]) : [q.hold[0], swapSide(q.hold[1]), ...q.hold.slice(2)] }) }];
+// Which ending somebody gets, from { question: true or false }. If the oops ending names its question (for=2), only that one counts. Otherwise any answer left wrong does.
+export const endingOf = (m, answers) => { if (!m.endings) return 'done'; const n = m.endings.find(e => e.end === 'oops')?.for; return (n ? answers[n] === false : Object.values(answers).includes(false)) ? 'oops' : 'good'; };
+// The question to go back to for the other ending: the one it names, or else the first one left wrong, or else the first one that can be.
+export const deciderOf = (m, answers) => { const talks = (m.scenes || []).flatMap(x => x.steps.filter(t => t.t === 'talk')); return m.endings?.find(e => e.end === 'oops')?.for || (talks.find(t => answers[t.n] === false) || talks.find(t => t.options.some(o => o.kind === 'wrong')) || talks[0])?.n; };
 export function parseStories(src) {
-  const stories = [], series = [], problems = [], ids = new Set(); let m = null, p = null, at = 0, chapter = null, prop_ = false, ask = null, branch = null, aside = null, talk = null, return_ = 0; const talks = [];
+  const stories = [], series = [], problems = [], warnings = [], ids = new Set(); let m = null, p = null, at = 0, chapter = null, prop_ = false, ask = null, branch = null, aside = null, talk = null, return_ = 0; const talks = [];
   const say = (line, message) => { if (problems.length < MAX.problems) problems.push({ line, message }); };
-  if (typeof src !== 'string') return { stories, series, problems: [{ line: 0, message: 'This isn\'t a text file.' }] };
-  if (src.length > MAX.file) return { stories, series, problems: [{ line: 0, message: `This file is too big: ${src.length} characters, and the most is ${MAX.file}. Try splitting it into two.` }] };
+  if (typeof src !== 'string') return { stories, series, problems: [{ line: 0, message: 'This isn\'t a text file.' }], warnings };
+  if (src.length > MAX.file) return { stories, series, problems: [{ line: 0, message: `This file is too big: ${src.length} characters, and the most is ${MAX.file}. Try splitting it into two.` }], warnings };
   const who = n => m.cast?.[n]?.figure ?? (Object.hasOwn(WHO, n) ? WHO[n] : undefined), anime = () => m.kind === 'anime' || m.kind === 'series';
   // A finished manga panel. Manga reads from right to left, so whoever speaks first has to stand on the right. Scenes drawn the other way round are flipped.
   const close = () => {
@@ -120,6 +124,7 @@ export function parseStories(src) {
     const scenes = s.scenes || s.panels; if (!scenes.length) say(line, `${s.id} has no scenes yet. A scene starts with a line such as [room wide].`);
     if (s.pick && s.pick.options.length < 2) say(line, `${s.id} has a choice with only one answer. Add another line that starts with &.`);
     if (chapter) { say(line, 'The last chapter has no scene after it.'); chapter = null; } for (const k of ['before', 'always', 'next']) if (s[k] && !s[k].scenes.length) say(line, `"&= ${k}" in ${s.id} has no scenes.`);
+    const oops = s.endings?.find(e => e.end === 'oops'), risky = talks.filter(([, t]) => t.options.some(o => o.kind === 'wrong')); if (oops && risky.length > 1 && !oops.for && !oops.scenes.some(x => x.missed || x.got)) warnings.push({ line: oops.line, message: `${risky.length} questions can go wrong here, and the oops ending doesn't say which one it's about. Name it, such as "&= oops for=${risky.at(-1)[1].n}", or give each question its own scenes with missed=.` }); for (const e of s.endings || []) delete e.line;
     for (const [n, t] of talks.splice(0)) { if (t.options.filter(o => o.kind === 'right').length !== 1) say(n, 'This question needs exactly one answer marked right.'); else if (t.options.length < 2) say(n, 'This question needs at least one more answer, marked near or wrong.'); if (t.options.some(o => o.kind === 'wrong') && !s.endings) say(n, 'A wrong answer can change how the story ends, so the story needs endings: lines that start with &= good and &= oops.'); }
     if (s.endings && s.endings.length !== 2) say(line, `${s.id} needs both endings, good and oops.`); for (const e of s.endings || []) if (!e.scenes.length) say(line, `The ${e.end} ending of ${s.id} has no scenes.`);
     const marks = new Set([...(s.scenes || []), ...(s.always?.scenes || [])].flatMap(x => x.steps.filter(t => t.t === 'mark').map(t => t.id))); for (const a of s.scenes ? s.asks : []) { if (a.mark && !marks.has(a.mark)) say(a.line, `There's no "* mark ${a.mark}" in this story, so there's nothing to play again.`); delete a.line; }
@@ -174,10 +179,11 @@ export function parseStories(src) {
         talk.options.push({ kind, jp: japanese(jp, 'The answer'), ...paired(en, jp, MAX.english), ...(back && { back: { jp: japanese(back, 'The reply'), ...paired(backEn, back, MAX.english) } }) }); return_ = 1;
       }
       else if (line.startsWith('&=')) {
-        need('An ending'); close(); if (!anime()) no('Endings that start with &= are for anime. In a manga, use &? and &.'); const [end, jp, en, note] = fields(line.slice(2));
+        need('An ending'); close(); if (!anime()) no('Endings that start with &= are for anime. In a manga, use &? and &.'); const [what, jp, en, note] = fields(line.slice(2)), [end, ...more] = what.split(/\s+/); let about;
+        for (const [k, v = ''] of pairs(more)) { if (k !== 'for' || end !== 'oops') no(`"${k.slice(0, 20)}" can't go here. Only the oops ending can have something after it: for=, with the number of the question that leads to it.`); about = number(v, 'for', 1, talks.length); if (v % 1) no('for is the number of a question, counting from 1.'); if (!talks[about - 1][1].options.some(o => o.kind === 'wrong')) no(`Question ${about} has no answer marked wrong, so nobody could reach this ending.`); }
         if (['before', 'always', 'next'].includes(end)) { if (m[end]) no(`This story already has "&= ${end}".`); m[end] = branch = { ...(end === 'next' && { jp: japanese(jp, 'The title of the next episode', MAX.title), en: text(en, 'The English title', MAX.title) }), scenes: [] }; continue; }
         if (end !== 'good' && end !== 'oops') no('After &= comes good or oops for an ending, always for what follows both, before for a recap, or next for a preview.'); if (m.endings?.some(e => e.end === end)) no(`This story already has its ${end} ending.`);
-        (m.endings ||= []).push(branch = { end, jp: japanese(jp, 'The name of the ending', MAX.title), en: text(en, 'The English name', MAX.title), note: text(note, 'The note', MAX.note), scenes: [] }); aside = branch;
+        (m.endings ||= []).push(branch = { end, line: at, ...(about && { for: about }), jp: japanese(jp, 'The name of the ending', MAX.title), en: text(en, 'The English name', MAX.title), note: text(note, 'The note', MAX.note), scenes: [] }); aside = branch;
       }
       else if (line.startsWith('&?')) { need('A choice'); close(); if (m.pick) no('A story can have one choice.'); m.pick = { q: either(line.slice(2), 'The question', MAX.english), options: [] }; }
       else if (line[0] === '&') { need('A choice'); close(); if (!m.pick) no('Before the first & comes the question, in a line that starts with &?.'); if (m.pick.options.length >= MAX.choices) no(`A choice can have up to ${MAX.choices} answers.`); const [jp, en, end, note] = fields(body); if (!ID.test(end || '') || m.pick.options.some(o => o.end === end)) no('A choice has four parts: Japanese, English, a short name for this ending, and a note. Each ending needs its own name.'); m.pick.options.push(branch = { end, jp: japanese(jp, 'The choice'), en: text(en, 'The English', MAX.english), note: text(note, 'The note', MAX.note), [anime() ? 'scenes' : 'panels']: [] }); }
@@ -207,7 +213,7 @@ export function parseStories(src) {
       if (prop_ && (line[0] === '!' || /^[^|;]+?> /.test(line))) prop_ = false;
     } catch (e) { if (!(e instanceof Oops)) throw e; say(at, e.message); }
   }
-  at = lines.length; wrap(); return { stories, series, problems };
+  at = lines.length; wrap(); return { stories, series, problems, warnings };
 }
 // Our own stories are checked by the tests, so here a problem is a mistake in the app.
 export const parseManga = src => { const r = parseStories(src); if (r.problems.length) throw new Error('Line ' + r.problems[0].line + ': ' + r.problems[0].message); return r.stories; };

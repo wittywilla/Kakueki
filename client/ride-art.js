@@ -1,6 +1,6 @@
 // Buses, trams, the airport and everything else people travel in. Drawn for Kakueki in the same flat style as art.js, and looking like no real company.
 // In Japan vehicles keep left, so from the pavement you see a bus's left side: its front is on the left, and it comes in from the right.
-import { FRAMES, SAFE, animal, draw, icon } from './art.js';
+import { FRAMES, SAFE, animal, bent, draw, icon } from './art.js';
 const { r, c, e, p, ln, t, sky, town, back, strip, cap } = draw;
 const many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join(''), plate = (x, y, w, s, bg, size = 11, fg = '#fff') => r(x - w / 2, y, w, size + 7, bg, 3) + t(x, y + size + 1.5, s, fg, size);
 const road = r(0, 168, 400, 72, '#8D969C') + r(0, 160, 400, 12, '#D9DDDF') + r(0, 170, 400, 3, '#6F7A81');
@@ -144,7 +144,7 @@ const THING = {
   medicine: r(18, 20, 64, 42, '#FFFFFF', 4, 'stroke="#9AA8AF" stroke-width="2"') + t(50, 36, 'くすり', '#1F5FA8', 12) + [0, 1, 2, 3].map(i => e(30 + i * 13.3, 50, 4.6, 4.6, '#E8863C')).join(''),
   wallet: r(14, 18, 72, 46, '#8A5A34', 7) + r(14, 18, 72, 10, '#74492A', 5) + r(62, 34, 24, 16, '#A9713F', 5) + c(70, 42, 3.4, '#F2C14E'),
   fireworks: ln('M30 72L62 20', '#C98A3B', 5) + ln('M62 20V4M62 20l12-10M62 20h16M62 20l12 10M62 20L48 12M62 20L50 30', '#F2A33A', 3) + [[62, 3], [76, 8], [80, 20], [75, 31], [46, 11]].map(([x, y]) => c(x, y, 2.6, '#E0527A')).join('') + ln('M44 74L66 42', '#7FA6BC', 4),
-  gas: r(30, 30, 40, 40, '#D9483B', 7) + r(30, 42, 40, 14, '#FFF3E0') + t(50, 53, 'GAS', '#D9483B', 11) + e(50, 30, 20, 7, '#B53526') + r(44, 16, 12, 12, '#AEB9BF', 2) + ln('M38 16h24', '#5A6670', 4),
+  gas: r(30, 30, 40, 40, '#D9483B', 7) + p('M30 41q20 8 40 0v14q-20 8-40 0z', '#FFF3E0') + bent(50, 56, 11, 'GAS', { drop: -3, half: 18, gap: 1.2, fill: '#D9483B' }) + e(50, 30, 20, 7, '#B53526') + r(44, 16, 12, 12, '#AEB9BF', 2) + ln('M38 16h24', '#5A6670', 4),
   shampoo: r(30, 28, 40, 44, '#7FC4B4', 8) + r(44, 18, 12, 11, '#FFFFFF', 1, 'stroke="#9AA8AF" stroke-width="1.5"') + p('M36 8h26v8H48v3h-5v-3h-7z', '#FFFFFF', 'stroke="#9AA8AF" stroke-width="1.5"') + r(36, 40, 28, 22, '#FFFFFF', 3) + t(50, 50, 'シャン', '#2E7A6A', 7.5) + t(50, 59, 'プー', '#2E7A6A', 7.5),
   bat: ln('M24 64L40 48', '#6B4A32', 6) + p('M37 48L66 15q9-8 15-1t-2 15L44 55z', '#DDB27A') + c(22, 66, 5, '#6B4A32'),
   umbrella: p('M8 42a42 36 0 0 1 84 0q-7-7-14 0-7-7-14 0-7-7-14 0-7-7-14 0-7-7-14 0-7-7-14 0z', '#3E6FA8') + ln('M50 6V64q0 8-7 8t-7-7', '#6B4A32', 3.4),

@@ -376,7 +376,7 @@
 言い返す|いいかえす|v5|to answer back
 聞き返す|ききかえす|v5|to ask again
 裏返す|うらがえす|v5|to turn inside out, flip over
-食い違う|くいちがう|v5|to contradict each other, not match up
+食い違う|くいちがう|v5|to not match up, be at odds
 奪い合う|うばいあう|v5|to fight over
 言い換える|いいかえる|v1|to put another way
 入れ替える|いれかえる|v1|to switch round, replace

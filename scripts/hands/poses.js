@@ -10,13 +10,13 @@ const across = (pose, f, x = 0, t = .45, y = 0) => solve({ ...pose, thumb: [25, 
 // Thumb and a fingertip meeting, pad to pad.
 const meet = (pose, f = 'index', gap = 0) => solve(pose, ['thumb', f], h => { const a = h.joints.thumb[3], b = h.joints[f][3], d = Math.sqrt(far(a, b)); return (d - 1.72 - gap) ** 2 * 4 + (1 + dot(h.frames.thumb[2].pad, h.frames[f][2].pad)) * 1.2 + (h.joints[f][1][0] - h.joints.thumb[1][0] + 3) ** 2 * .02; });
 const tucked = pose => solve({ ...pose, thumb: [6, 34, 30, 40, 35] }, ['thumb'], h => far(h.joints.thumb[3], [-.9, 6.9, 2.55]) + (1 + h.frames.thumb[2].pad[2]) * .8);
-// The OK ring. Thumb and index finger meet pad to pad, and every joint on the way round is about as far from the middle as the others, so it reads as a circle. The other three fan out behind it.
+// The OK ring. Thumb and index finger meet pad to pad, and every joint on the way round is about as far from the middle as the others, so it reads as a circle. The other three fan out, so each has a tip of its own.
 const loop = h => [h.joints.index[0], h.joints.index[1], h.joints.index[2], mid(h.joints.index[3], h.joints.thumb[3]), h.joints.thumb[2], h.joints.thumb[1]];
 const facing = l => { const n = l.reduce((t, p, i) => add(t, cross(p, l[(i + 1) % l.length])), [0, 0, 0]), u = unit(n); return u[0] < 0 ? u.map(v => -v) : u; };
-const ring = () => solve({ index: [44, 56, 30, 3], middle: [24, 16, 8, 1], ring: [7, 12, 6, -3], pinky: [-9, 9, 5, -8], thumb: [46, 50, 50, 22, 26] }, ['thumb', 'index'], h => { const f = h.frames.index[2], l = loop(h), n = facing(l), c = l.reduce((t, p) => add(t, p, 1 / l.length), [0, 0, 0]), q = l.map(p => Math.sqrt(far(p, c))), m = q.reduce((a, b) => a + b) / q.length;
+const ring = () => solve({ index: [44, 56, 30, 3], middle: [32, 20, 10, 3], ring: [6, 12, 6, -4], pinky: [-20, 10, 5, -12], thumb: [46, 50, 50, 22, 26] }, ['thumb', 'index'], h => { const f = h.frames.index[2], l = loop(h), n = facing(l), c = l.reduce((t, p) => add(t, p, 1 / l.length), [0, 0, 0]), q = l.map(p => Math.sqrt(far(p, c))), m = q.reduce((a, b) => a + b) / q.length;
   return (Math.sqrt(far(h.joints.thumb[3], h.joints.index[3])) - 1.76) ** 2 * 12 + (1 + dot(h.frames.thumb[2].pad, f.pad)) * .8 + q.reduce((t, v) => t + (v - m) ** 2, 0) * 2 + l.reduce((t, p) => t + dot(sub(p, c), n) ** 2, 0) * .5; });
-// How far to walk round the hand to look straight through the ring.
-const through = () => { const n = facing(loop(bend(W('ring')))); return Math.atan2(-n[0], n[2]) * 180 / Math.PI; };
+// How far to walk round the hand to see the ring open and the palm with all three other fingers. Straight through the ring, the fingers hide one another.
+const OPEN = 55;
 const open1 = { index: [3, 4, 2, 7], middle: [2, 4, 2, 1], ring: [3, 5, 2, -7], pinky: [5, 7, 3, -16] };
 
 
@@ -45,7 +45,7 @@ const box = (c, half, moves, round = .06) => ({ c: spin(c, moves), axes: [[1, 0,
 
 // A drawing is one scene, or several: one for each step of a movement.
 export const SHOTS = {
-  'ring front': () => [one('ring', [['y', through()]])], 'ring own': () => [one('ring', [['y', through() + 180]])], 'money front': () => [one('ring', [['y', through()], ['z', -96]])],
+  'ring front': () => [one('ring', [['y', OPEN]])], 'ring own': () => [one('ring', [['y', OPEN + 180]])], 'money front': () => [one('ring', [['x', 30]], { turn: UP })],
   'flat front': () => [one('flat')], 'flat back': () => [one('flat', [BACK])], 'spread front': () => [one('spread')], 'spread back': () => [one('spread', [BACK])],
   'fist front': () => [one('fist')], 'fist back': () => [one('fist', HIGH)], 'peace front': () => [one('peace')], 'peace back': () => [one('peace', HIGH)], 'pinky front': () => [one('pinky')], 'pinky back': () => [one('pinky', HIGH)],
   'show1 front': () => [one('point')], 'show2 front': () => [one('two')], 'show3 front': () => [one('three')], 'show4 front': () => [one('four')], 'show1 back': () => [one('point', HIGH)],
@@ -60,7 +60,7 @@ export const SHOTS = {
   'no front': () => [-20, 0, 20].map(a => one('flat', [['y', -18]], { turn: [...BLADE, ['z', a]] })), 'no own': () => [-20, 0, 20].map(a => one('flat', [['y', 162]], { turn: [...BLADE, ['z', a]] })),
   'cut side': () => [14, -12].map(a => one(W('flat', 0, 0, { thumb: [16, 10, -10, 4, 4] }), [['y', -14], ['x', 10]], { turn: [['z', 90 - a]] })),
   'pray front': () => [{ hands: pray(1.15), cam: [] }], 'pray turned': () => [{ hands: pray(1.15), cam: [['y', -42]] }], 'pray own': () => [{ hands: pray(1.15), cam: [BACK, ['x', 12]] }], 'sorry front': () => [one('flat', [['y', -18]], { turn: BLADE })],
-  'quiet side': () => [one('point', [['y', -14]])],
+  'quiet side': () => [one('point', [['y', 135]])],
   'drink side': () => [0, 34].map(a => one('cup', [['y', -75]], { turn: [['x', -a]] })),
   'cross front': () => [{ hands: [hand('point', { turn: [BACK, ['z', -42]], at: [-6.9, 0, 0] }), hand('point', { side: 'L', turn: [BACK, ['z', 42]], at: [6.9, 0, 1.95] })], cam: [] }],
   'promise front': () => [{ hands: promise(), cam: [['x', 30]] }],

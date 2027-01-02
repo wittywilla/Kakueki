@@ -21,10 +21,12 @@ mike R happy from=right by=walk
 &= good | 帽子[ぼうし] | The Hat | You said what you'd lost.
 [park wide] Mike finds the hat.
 mike C love
++ hat 215 170 60
 ミケ> ここ です ！ | Here it is!
 &= oops | 猫[ねこ] | The Cat | 帽子 is a hat and 猫 is a cat.
 [park wide] Mike sits on Haru's shoes.
 mike C proud
++ shoes 170 186 60
 ミケ> わたし が 猫[ねこ] です 。 | I'm the cat.
 ? 何[なに] が ありません=ある か 。 | 帽子[ぼうし] です 。 | 靴[くつ] です 。 | 猫[ねこ] です 。
 = hat | Haru says 帽子がありません, "My hat's gone". | What's missing?
@@ -59,13 +61,13 @@ Blank lines are skipped, and so are lines that start with `//`. Parts of a line 
 | `@` | A setting, under the title. See below. |
 | `[place view]` | Starts a scene, followed by a description for people who can't see it. |
 | `name place mood` | Puts somebody in the scene, or changes them. |
-| `+` | Adds a thing: `+ umbrella 250 150 60`. That's across (0 to 340), down (0 to 200) and its size in percent. |
+| `+` | Adds a thing: `+ umbrella 250 150 60`. That's across (0 to 340), down (0 to 200) and its size in percent. A clock can be told the time: `+ clock@6:30 170 50 45 back`. Give it the time the scene says or implies. A plain `clock` says 10:10. |
 | `Name>` | Somebody speaks: `ハル> 雨[あめ] です 。 \| It's raining. \| how`. How is talk, think, shout, whisper, off, phone or write. A `write` line is shown as a note on the screen, with no voice. |
 | `box>` | A caption or an announcement. |
 | `!` | A sound word, drawn big: `! ザー`. In a manga, `! ザー \| left` or `right` keeps it clear of a speech bubble. |
 | `*` | Something happens (anime). See below. |
 | `?>` and `-` | Somebody asks, and the learner answers for a character (anime). |
-| `&=` | An ending, good or oops. Its scenes come after it (anime). `&= always` plays after both endings, `&= before` is a recap of the last episode, and `&= next \| Japanese title \| English title` is a preview. |
+| `&=` | An ending, good or oops. Its scenes come after it (anime). `&= oops for=2` says which question leads to it. `&= always` plays after both endings, `&= before` is a recap of the last episode, and `&= next \| Japanese title \| English title` is a preview. |
 | `%` | A chapter, starting with the next scene: `% 帽子[ぼうし] \| The Hat` (anime) |
 | `??` | A question for a quick break in the middle. Otherwise like `?` (anime). |
 | `&?` and `&` | A choice, and each of its answers. The scenes for an answer come after it. |
@@ -115,6 +117,10 @@ After the view: `time=` day, dawn, evening or night · `weather=` none, rain, sn
 - `* move lost 200 150 in=1 by=arc` moves a thing that was given `id=lost`, and `* hide lost` removes it.
 - `* mark hat` names a moment, so that a question can play it again.
 
+### The same troupe
+
+The same troupe plays in every manga, as in the anime, so Haru in one strip isn't Haru in another. Mei can be a housemate in one and a coworker in the next, and the old woman is somebody's grandmother only where the strip says so. Inside one strip, one serial or one story with several parts, everything has to agree: who people are, what they're wearing, how many there are, the time, the prices and the sums.
+
 ### What the description says
 
 Everything a scene's description names has to be in its picture. `test/anime-scenes.test.js` checks this for our own episodes. Somebody who talks while they're out of the picture needs `| off` after the line.
@@ -127,7 +133,21 @@ The library lists series in the order of `ANIME-SERIES.md`. After you add a seri
 
 Add `| write` after who answers if they write it instead of saying it.
 
-A `?>` question has exactly one `right` answer. After a `near` answer, the other person checks what was meant, and the learner tries again. After a `wrong` one, the learner can take it back or go with it. If any answer is left wrong, the story ends with `oops`. Keep that ending kind and funny, never a punishment. Anything that later episodes rely on goes in `&= always`.
+A `?>` question has exactly one `right` answer. After a `near` answer, the other person checks what was meant, and the learner tries again. After a `wrong` one, the learner can take it back or go with it. Keep the `oops` ending kind and funny, never a punishment. Anything that later episodes rely on goes in `&= always`.
+
+**One question decides the ending, and the script says which.** Write its number after `oops`, counting the `?>` questions from 1:
+
+```
+&= good | 次[つぎ] の 駅[えき] | The Next Stop | You said 降ります, so Haru got off.
+&= oops for=2 | 海[うみ] の 駅[えき] | The Stop by the Sea | 乗ります is getting on, so Haru rode all the way to the sea.
+```
+
+Here only a wrong answer to the second question leads to the sea. A wrong answer to the first is still a wrong answer, with its own reply, but the story goes on and can end well. So:
+
+- The scenes and the note of each ending may only mention the question that decides it. Somebody can arrive there with any answer to the others.
+- The line right after a question has to fit every answer that can be left standing. If it doesn't, change the line, or give each answer its own scene with `missed=1` and `got=1`.
+- The buttons that show the other ending go back to the question that decides it.
+- Without `for=`, any answer left wrong leads to `oops`. That's right when only one question has a `wrong` answer, or when the ending has its own scenes for each, with `missed=1` and `missed=2`. If two or more questions can go wrong and the ending does neither, the checker gives a warning.
 
 ## Sounds
 
@@ -153,7 +173,7 @@ Characters, moods, poses, arms, places, things, sounds and limits are all listed
 
 ## For anyone building an editor or another reader
 
-- `parseStories(text)` in [client/story-text.js](../client/story-text.js) returns `{ stories, series, problems }`. Each problem is `{ line, message }`. It uses nothing from the browser or Node.
+- `parseStories(text)` in [client/story-text.js](../client/story-text.js) returns `{ stories, series, problems, warnings }`. Each problem and each warning is `{ line, message }`. A story with a problem can't be used. A warning is something that plays, but probably isn't what you meant. It uses nothing from the browser or Node.
 - A file that comes from somebody else must be read again on the server, and turned away if `problems` isn't empty.
 - An editor needs to keep comments and the order of lines, show problems beside the line, and offer the lists above as pictures. It also needs the figure drawings in `manga-art.js` and `anime-art.js` for a live preview.
 - Another reader, such as one in Rust, is right when it gives the same result as this one for every file in `client/anime/` and every manga, and the same problems for the examples in `test/story-text.test.js`.

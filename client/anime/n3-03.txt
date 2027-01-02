@@ -43,7 +43,20 @@ jii 258 sleepy pose=sit face=-1
 + n3notes 146 54 80 id=notes
 * wait 4.5
 * hide notes
-mimi 78 plain
+[station wide time=night] Kumada, the bear, is busy with the kettle at his drink stand. It whistles louder than the guitar.
++ stall 150 194 100
++ kettle 92 124 56
++ n3notes 292 46 62 id=far
+kumada 180 plain wear=apron face=-1 k=1.02
+* sound kettle
+* wait 1.8
+* hide far
+[station wide time=night] Mimi has finished the song. The old man on the bench is still fast asleep.
++ bench 262 162 120 back
++ n3mikanbag 312 142 62
++ n3case 158 184 74
+mimi 78 plain hold=guitar,both
+jii 258 sleepy pose=sit face=-1
 ミミ> ありがとう ございました 。 | {ありがとう+ございました Thank you very much}.
 * wait 1.2
 岡田> … ぐう … 。 | ...{ぐう Zzz}...
@@ -132,7 +145,7 @@ mimi plain
 attendant shock
 * sound record-scratch
 * wait 1
-?? 田所[たどころ] さん は 、 どうして 耳[みみ] を 押[お]さえて=押さえる います=いる か 。 | 歌[うた] が 聞[き]こえない=聞こえる こと に したい=する から です 。 | 耳[みみ] が 本当[ほんとう] に 痛[いた]い から です 。 | ミミ の 歌[うた] が 嫌[きら]い だ から です 。
+?? 田所[たどころ] さん は 、 どうして 耳[みみ] を 押[お]さえて=押さえる います=いる か 。 | ミミ の 歌[うた] を 止[と]めたくない=止める から です 。 | 耳[みみ] が 本当[ほんとう] に 痛[いた]い から です 。 | ミミ の 歌[うた] が 嫌[きら]い だ から です 。
 = ears | Singing isn't allowed, so Tadokoro pretends not to hear it, and has done for three years. | Why does Tadokoro have both hands over both ears?
 ^ 駅[えき] で 歌[うた]う の は 禁止[きんし] です 。 でも 、 田所[たどころ] さん は 止[と]めたく ない の で 、 三年間[さんねんかん] 、 聞[き]こえない ふり を して います 。
 % あと 三分[さんぷん] | Three Minutes Left
@@ -185,7 +198,7 @@ jii 240 happy
 mimi cry
 ミミ> … 駅[えき] に 、 寝[ね]に=寝る ？ | ...To the {駅 station}, to {寝に sleep}?
 jii laugh
-岡田> みかん は 、 切符代[きっぷだい] です 。 | The {みかん mandarins} {です are} (my) {切符代 ticket money}.
+岡田> みかん は 、 歌[うた] の 切符代[きっぷだい] です 。 | The {みかん mandarins} {です are} (my) {切符代 ticket money} for the {歌 songs}.
 * wait .8
 mimi laugh
 * react mimi laugh
@@ -199,7 +212,7 @@ jii 212 sweat cheek,down face=-1
 * sound train-brake
 mimi shock
 * wait .6
-?> 岡田 | 最後[さいご] に もう 一度[いちど] 、 歌[うた]って=歌う もらえません=もらえる か 。 | {もらえません Could} (you) {歌って sing} (it) {もう+一度 once more}, {最後+に one last time}? | ミミ
+?> 岡田 | もう 一度[いちど] 、 最後[さいご] まで 歌[うた]って=歌う もらえません=もらえる か 。 | {もらえません Could} (you) {歌って sing} (it) {もう+一度 once more}, {まで to} the {最後 end}? | ミミ
 - right | はい 。 最後[さいご] まで 、 起[お]きて=起きる いて=いる ください ね 。 | {はい Yes}. {起きて+いて+ください Please stay awake} {まで until} the {最後 end}.
 - near | はい 。 最後[さいご] まで 、 起[お]きて=起きる いて=いる あげます=あげる ね 。 | {はい Yes}. (I) {起きて+いて will stay awake} {まで until} the {最後 end} {あげます for you}. | 起[お]きて=起きる いる の は 、 わたし の ほう です よ 。 | {の The one} who {起きて+いる stays awake} {です is} {わたし me}.
 - wrong | すみません 。 もう 歌[うた] は やめました=やめる 。 | {すみません Sorry}. (I) have {もう already} {やめました given up} {歌 singing}. | そう です か … 。 じゃあ 、 わたし が 歌[うた]いましょう=歌う 。 | {そう+か I see}... {じゃあ Then} {わたし I} {歌いましょう will sing}.
@@ -228,7 +241,7 @@ jii happy
 岡田> いつも は 、 牛乳[ぎゅうにゅう] しか くれない=くれる のに 。 | {のに But} {いつも usually} (you) {しか+くれない only give} (me) {牛乳 milk}!
 mimi laugh
 * wait .8
-&= oops | 岡田[おかだ] さん が 歌[うた]う | Okada Sings | やめました, "I've given it up", was very clear. So clear that somebody else had to sing. Nobody could listen to that for long.
+&= oops for=2 | 岡田[おかだ] さん が 歌[うた]う | Okada Sings | やめました, "I've given it up", was very clear. So clear that somebody else had to sing. Nobody could listen to that for long.
 ^ 「 歌[うた] は やめました 」 と 、 はっきり 断[ことわ]った の で 、 岡田[おかだ] さん が 歌[うた]う こと に なりました 。 長[なが]く 聞[き]いて いられる 人[ひと] は 、 だれ も いません でした 。
 [station wide time=night] Okada throws his arms wide and sings at the top of his voice. Mimi's ears go flat, and Kumada covers both ears.
 * clock 23:58
@@ -258,7 +271,7 @@ jii 272 shock pose=sit face=-1
 + n3notes 150 50 80 id=notes
 * wait 4.5
 * hide notes
-[station wide time=night] Kumada stops pouring. The tea runs over the top of the paper cup.
+[station wide time=night] There's no kettle whistling now, and for the first time Kumada really hears the song. He stops pouring, and the tea runs over the top of the paper cup.
 * clock 23:59
 + stall 150 194 100
 + papercuphot 104 131 64

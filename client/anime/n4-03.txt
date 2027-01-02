@@ -144,9 +144,9 @@ mei sad
 [station wide time=dawn] Mimi has seen it, too.
 mimi 130 sad
 * wait .8
-[platform wide time=dawn] Mei quickly holds up a sign.
+[platform wide time=dawn] Mei quickly holds up a sign, as if she had never seen the notice.
 + n4marks 206 180 120 back
-mei 110 shock hold,hold hold=memo,both wear=overcoat
+mei 110 sweat hold,hold hold=memo,both wear=overcoat
 ?> メイ | ベンチ が ない ！ ミミ 、 何[なに]か 知[し]って=知る いる ？ | The {ベンチ bench} {ない is gone}! {ミミ Mimi}, {知って+いる do} (you) {知って+いる know} {何か anything}? | ミミ | write
 - right | 金曜日[きんようび] に なくなる=なくなる と 、 書[か]いて=書く あった=ある よ 。 | (It) {書いて+あった was written} {と that} (it) {なくなる would be gone} on {金曜日 Friday}.
 - near | 金曜日[きんようび] に なくなる=なくなる と 、 書[か]いて=書く おいた=おく よ 。 | (I) {書いて wrote down} {おいた in advance} {と that} (it) {なくなる would be gone} on {金曜日 Friday}. | え ？ あの お知[し]らせ 、 ミミ が 書[か]いた=書く の ？ | {え Huh}? {ミミ You} {書いた wrote} {あの that} {お知らせ notice}?
@@ -224,9 +224,9 @@ mei happy
 mimi C love
 ミミ> 練習[れんしゅう] じゃない 「 ただいま 」 だ 。 | (It) {だ is} an "{ただいま I'm home}" that {じゃない isn't} {練習 practice}. | think
 * wait 1
-&= oops | しましま | Stripes | 書いてある is "it's written there", and would have been all Mimi needed to say. The paint was still wet, and blue looks good on Mei.
+&= oops for=2 | しましま | Stripes | 書いてある is "it's written there", and would have been all Mimi needed to say. The paint was still wet, and blue looks good on Mei.
 ^ 「 金曜日[きんようび] に なくなる と 、 書[か]いて あった 」 だけ で 、 大丈夫[だいじょうぶ] でした 。 ペンキ は 、 まだ ぬりたて でした 。 でも 、 メイ は 青[あお] が とても 似合[にあ]います 。
-[platform wide time=evening missed=2] Evening. Mei is holding up a sign, and looks worried.
+[platform wide time=evening] Evening. Mei is holding up a sign, and looks worried.
 * clock 18:05
 * noise evening
 mei 110 sweat hold,hold hold=memo,both
@@ -282,9 +282,10 @@ ken 90 plain pose=kneel hold=brush,r,70 wear=uniform hat=rail
 ken happy
 ケン> … よし 。 七番[ななばん] さん 、 きれい に なりました=なる よ 。 | ...{よし All right}. {七番 Number seven}, (you) {なりました turned out} {きれい beautiful}. | whisper
 * wait 1
-[station wide time=night cut=fade] Friday night. Ken stands next to Mimi, looking across the tracks.
+[station wide time=evening cut=fade] Friday evening, a little later. Ken stands next to Mimi, looking across the tracks.
+* clock 18:30
 * noise none
-mimi 110 plain
+mimi 110 plain hold=bag,l
 ken 230 plain wear=uniform hat=rail face=-1
 ケン> 「 なくなります=なくなる 。 そして 、 きれい に なって=なる 、 戻[もど]って=戻る きます=くる 」 。 無線[むせん] で 、 そう 言[い]いました=言う よ 。 | "(It) {なくなります will be gone}, {そして and then} {戻って+きます come back} {きれい+なって beautiful}." (I) {言いました said} {そう that} on the {無線 radio}.
 mimi sweat
@@ -303,17 +304,18 @@ ken plain
 mimi plain
 ミミ> 聞[き]こえる こと と 、 わかる こと は 、 違[ちが]う 。 | {聞こえる Hearing} and {わかる understanding} are {違う different}. | think
 * wait .8
-[gate wide time=night] Mimi walks home past the ticket gate. Suddenly their ears shoot up.
+[nightroom mid time=night cut=fade] Late that night, at home. Mimi is nearly asleep. Suddenly their ears shoot up.
+* clock 0:20
 * noise crickets
-mimi 220 plain hold=bag,l face=-1
-mimi 130 plain by=walk in=1.6
-* wait .4
+mimi 170 sleepy ears=down wear=pajamas
+* wait 1
 mimi shock ears=up
 ケン> えー 、 みなさん 、 こんばんは ！ | {えー Uh}, {みなさん everybody}, {こんばんは good evening}! | off
 * wait .8
 ミミ> … みなさん ？ 終電[しゅうでん] は 、 もう 行[い]った=行く 。 駅[えき] に は 、 だれ も いない=いる 。 | ...{みなさん Everybody}? The {終電 last train} {行った is} {もう already} {行った gone}. {いない There isn't} {だれ+も anybody} in the {駅 station}. | think
 &= next | ケン の 冗談[じょうだん] | Ken's Joke
 [platform wide time=night] Ken stands on the empty platform, holding a microphone.
+* clock none
 ken 170 proud hip,front hold=n4mic,r wear=uniform hat=rail
 * sound drum-roll
 ケン> まもなく 、 電車[でんしゃ] が まいります=まいる 。 わたし も 、 まいりました=まいる ！ | The {電車 train} {まいります will be coming up} {まもなく shortly}. {わたし I} {まいりました give up}, {も too}!

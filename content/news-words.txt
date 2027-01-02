@@ -61,7 +61,7 @@
 家業|family business
 技|skill, craft
 守れる|can protect (守る)
-問わない|doesn't matter (問う)
+問わない|doesn't matter, regardless of (問う)
 受け継げる|can inherit (受け継ぐ)
 継ぎたい|want to take over (継ぐ)
 重視|attaching importance to
@@ -154,7 +154,7 @@
 手放せなく|unable to do without (手放す)
 ずれて|slipping out of step (ずれる)
 多すぎた|was too much (多い)
-ずれる|slip out of step
+ずれる|to slip out of step, to be slightly off
 大掃除|big clean at the end of the year
 瀬|with 年の, the end of the year
 我が家|our home
@@ -236,7 +236,7 @@
 助長|encouraging, of something bad
 共有|sharing
 右肩|right shoulder; 右肩上がり, rising steadily
-無難|safe, playing it safe
+無難|safe, playing it safe, unlikely to offend
 真顔|straight face
 率先|taking the lead
 怖がらせて|frightening someone (怖がらせる)
@@ -263,7 +263,7 @@
 代金|payment, price
 出世払い|pay when you've made it
 常連|regular customer
-高架下|under the railway arches
+高架下|under the elevated tracks
 内面|inner self
 書き方|way of writing
 にじむ|show through, seep
@@ -377,7 +377,7 @@ AI|artificial intelligence
 仕掛け|device, trick
 生きる|live
 教え子|former pupil
-一瞬|a moment
+一瞬|a moment, for a moment
 添えます|add (添える)
 お口|mouth (polite)
 最終的|final, in the end
@@ -429,7 +429,7 @@ AI|artificial intelligence
 被告側|the defendant's side
 出尽くした|had all come out (出尽くす)
 問うた|asked (問う, literary)
-お二人|the two of you (polite)
+お二人|the two of you, the couple (polite)
 法廷|court
 もめごと|dispute, trouble
 交えて|including, bringing in (交える)
@@ -531,7 +531,7 @@ AI|artificial intelligence
 箇所|place, passage
 凝った|elaborate (凝る)
 未発表|unpublished
-実際|actually
+実際|actually, in practice
 何回|how many times
 湿っぽい|damp; gloomy
 九十一年|ninety-one years
@@ -859,7 +859,7 @@ AI|artificial intelligence
 百二十年|120 years
 豆腐店|tofu shop
 貼り出した|put up (a notice)
-不問|no questions asked
+不問|not required, doesn't matter
 四代目|fourth generation
 欠けて|lacking (欠ける)
 継ぐ|to take over, to inherit
@@ -966,20 +966,15 @@ AI|artificial intelligence
 当てた|guessed right (当てる)
 アカリ|Akari (a name; also "light")
 アカリさん|Akari
-運転士|train driver
 虹色|rainbow colours
 開かれた|was held (開く)
 人たち|people
 三百人|three hundred people
 旗|flag
 プライドパレード|Pride parade
-ずれる|to be slightly off, out of place
 配偶者|spouse, husband or wife
-無難|safe, unlikely to offend
 二語|two words
 である|is (formal writing)
-一瞬|for a moment
-お二人|the two of you, the couple (polite)
 恋人同士|a couple, two people in love
 お連れ合い|husband, wife or partner (polite)
 心がけて|makes a point of (心がける)
@@ -991,13 +986,10 @@ AI|artificial intelligence
 常|always (常に)
 合わせる|to match, go along with
 良かった|was good
-言語|language
-問わない|regardless of (問う)
 親しい|close, familiar
 結婚相手|the person someone is married to
 メッセージ|message
 令和元年度|the 2019 financial year, the first of Reiwa
-実際|in practice (実際に)
 接して|treat, deal with (接する)
 美容院|hair salon
 二十種類|twenty kinds

@@ -67,7 +67,7 @@ Each topic has three parts, and a test checks that all of them are there.
 Lines that start with `//` are comments. Japanese is written as in the grammar file: spaces between words, and `漢字[かんじ]` furigana on every kanji. Any file called `talks-something.txt` is loaded.
 
 ```
-@ n5-cafe | N5/At the café | カフェで | At a café | order and pay at a café | diner-room
+@ n5-tea | N5/At the café | カフェで | At a café | order and pay at a café | diner-room
 & 店員 | Waiter
 店員> お決[き]まり です か 。|Are you ready to order?
 ミケ> 紅茶[こうちゃ] を お願[ねが]いします 。|A tea, please.
@@ -85,7 +85,7 @@ Lines that start with `//` are comments. Japanese is written as in the grammar f
 | `-` | A wrong choice for the learner's line above, its English, and why it doesn't fit. N5 lines need two. |
 | `+` | Another answer to accept when the learner types the line above. |
 | `!` | `expression\|tip`. In free answers (N2 and N1), using any one of these counts. |
-| `?` | A listening question, the right answer, then two wrong ones. |
+| `?` | A listening question, the right answer, then two wrong ones. At N1, write all of it in Japanese, and ask for something nobody says outright: a reason, a feeling or what happens next. |
 | `~` | A note shown at the end. |
 | `=` | Who you're talking to, the same thing said to them, and its English. |
 

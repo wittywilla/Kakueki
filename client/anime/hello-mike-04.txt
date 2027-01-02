@@ -12,10 +12,11 @@
 @ word あした | tomorrow
 @ word ぐう | a snoring sound
 % おやすみ | Good Night
-[platform wide time=night weather=snow] A snowy night. The newspaper is wide open on the bench, with a red scarf around it. Mike is yawning.
+[platform wide time=night weather=snow] A snowy night. The newspaper is wide open on the bench, with a red scarf around it and a quilt below it. Mike is yawning.
 * clock 21:00
 * noise wind
 + bench 92 160 100 back
++ x0lapquilt 92 150 100
 + x0newssnow 96 84 100
 + x0scarfon 96 100 100
 kumada 88 sleepy hold,hold pose=sit wear=overcoat hat=flat
@@ -28,6 +29,7 @@ mike offR by=walk in=1.4
 [platform wide time=night weather=rain cut=wipe] A rainy night, weeks later. The same bench and the same newspaper. Mike has an umbrella.
 * noise rain
 + bench 92 160 100 back
++ x0lapquilt 92 150 100
 + x0news 96 84 100
 + x0scarfon 96 100 100
 kumada 88 sleepy hold,hold pose=sit wear=overcoat hat=flat
@@ -37,6 +39,7 @@ mike 220 sleepy hold=umbrella,r,100,-10
 [platform wide time=night weather=petals cut=wipe] A warm night. Pink petals are blowing past. The same bench, and the same newspaper.
 * noise crickets
 + bench 92 160 100 back
++ x0lapquilt 92 150 100
 + x0news 96 84 100
 + x0scarfon 96 100 100
 kumada 88 sleepy hold,hold pose=sit wear=overcoat hat=flat
@@ -128,7 +131,7 @@ mike 220 love
 * camera shake
 クマ> こんにちは ！ ！ | {こんにちは HELLO}!! | shout
 * sound sparkle
-&= oops | おやすみ ！ | Good Night! | おやすみ is "good night", so the bear went straight back to sleep. こんにちは is "hello".
+&= oops for=2 | おやすみ ！ | Good Night! | おやすみ is "good night", so the bear went straight back to sleep. こんにちは is "hello".
 ^ 「 おやすみ 」 は 、 寝[ね]る とき の 言葉[ことば] です 。 クマ は 、 また 寝[ね]ました 。
 [platform wide weather=petals] The bear is back on the bench, fast asleep. Mike and Haru stare.
 + bench 92 160 100 back

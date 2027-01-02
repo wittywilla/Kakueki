@@ -9,8 +9,8 @@ haru 236 proud hip,down; mike 96 puzzled; + door 296 73 100 back; sock 226 180 5
 + socksfeet 170 116 86
 ! ガーン
 ハル> 右[みぎ] は 白[しろ] 、 左[ひだり] は 黒[くろ] です 。|The right one's white, and the left one's black.
-[room mid] Haru holds up one more sock from the laundry basket and sighs. Mike thinks hard.
-haru R sad hold,down hold=sock,l; mike L plain; + basket 170 172 136
+[room mid] Haru looks into the laundry basket, finds nothing, and sighs. Mike thinks hard.
+haru R sad down,down; mike L plain; + basket 170 172 136
 ハル> 同[おな]じ 靴下[くつした] は 、 ありません か 。|Isn't there one that matches?
 ミケ> あります=ある よ 。 ちょっと 待[ま]って=待つ ください 。|There is. Just a second.
 [flash mid] Mike wears the other white sock and the other black sock on their front paws, very pleased. Haru holds their head.
@@ -37,7 +37,7 @@ haru 262 happy down,reach face=-1; mike 120 plain
 haru C! shock cheek,down
 ! ギクッ
 ハル> あれ ？ 私[わたし] は 何階[なんかい] です か 。|Huh? Which floor am I?
-[liftopen wide] Ten minutes later. The doors open on the first floor. Haru is still inside. Mike, waiting outside, looks in at them.
+[liftopen wide] Ten minutes later. The doors open on the first floor. Haru is still inside. Mike, already back down from the second floor, looks in at them.
 haru 272 sweat down,head face=-1; mike 128 puzzled g=166 k=.95
 box> 十分[じゅっぷん] 後[ご]|Ten minutes later
 ミケ> まだ 乗[の]って=乗る います=いる か 。 ここ は 一階[いっかい] です よ 。|Are you still in there? This is the first floor.
@@ -162,7 +162,7 @@ mike 236 happy up-l; haru 96 sweat head,down face=1; + bag 270 167 80
 ~ この〜は…へ行きますか is the question to ask before you get on anything. You say this to the driver, so start with すみません.
 
 # m-n5-robotto | N5 | 新[あたら]しい 友達[ともだち] | A new friend
-[room wide] Mei crouches and puts a round robot cleaner on the floor. Mike stares at it.
+[room wide] Mei, on the way out, crouches and puts a round robot cleaner on the floor. Mike stares at it.
 mei 262 happy pose=crouch face=-1; mike 80 shock; + roomba 196 181 100
 メイ> これ は ロボット です 。 掃除[そうじ] を します=する 。|This is a robot. It does the cleaning.
 [room mid] The robot moves toward Mike. Mike's fur stands on end.
@@ -217,7 +217,7 @@ haru 268 happy pose=seiza face=-1; mike 84 love pose=loaf; + kotatsu 175 160 100
 ! ポカポカ
 ハル> 暖[あたた]かい です ね 。|It's so warm.
 ミケ> 暖[あたた]かい です 。|It is.
-[focus wide] The mandarin bowl on the table is empty.
+[focus wide] Before long, the mandarin bowl on the table is empty.
 + kotatsu 170 150 170; bowl 170 104 110
 ミケ> みかん が もう ありません=ある 。|We're out of mandarins.
 ハル> 台所[だいどころ] に あります=ある よ 。|There are some in the kitchen.
@@ -233,7 +233,7 @@ mike 232 happy up; haru 90 sweat down,out g=226; + door 304 73 100 back; kotatsu
 mei 292 puzzled front,down hold=mikan,l; mike 222 happy up; haru 90 happy up,up g=226; + door 296 73 100 back; kotatsu 126 172 108
 メイ> 二人[ふたり] は 、 いつ から ここ に います=いる か 。|How long have you two been here?
 ハル> 昨日[きのう] から です 。|Since yesterday.
-? みかん は どこ に あります=ある か 。 | 台所[だいどころ] です 。 | テーブル の 上[うえ] です 。 | 庭[にわ] です 。
+? みかん は どこ に あります=ある か 。 | 台所[だいどころ] です 。 | お風呂[ふろ] です 。 | 庭[にわ] です 。
 ? ハル は どうして 行[い]きません=行く か 。 | 出[で]たく=出る ない から です 。 | みかん が 嫌[きら]い だ から です 。 | 忙[いそが]しい から です 。
 ~ 〜たい says what you want to do, and 〜たくない what you don't: 出たい, 出たくない. Use it about yourself.
 
@@ -242,13 +242,13 @@ mei 292 puzzled front,down hold=mikan,l; mike 222 happy up; haru 90 happy up,up 
 mike 250 proud up-l hold=phone,l; + bathdoor 84 158 92 back
 ! プルルル
 ミケ> もしもし 。 ミケ です 。|Hello. Mike speaking.
-[tone mid] An old woman is on the other end.
+[tone mid] Haru's grandmother is on the other end.
 gran R happy down,ear hold=phone,r
 おばあさん> ハル は います=いる か 。|Is Haru there?
 [focus close] Mike thinks carefully about how to say it.
 mike C! plain up-l hold=phone,l
 ミケ> います=いる 。 でも 、 今[いま] 、 服[ふく] が ありません 。|Yes. But they have no clothes right now.
-[shock close] The old woman is horrified.
+[shock close] Haru's grandmother is horrified.
 gran C! shock cheek,ear hold=phone,r
 ! ガーン
 おばあさん> 服[ふく] が ない ？|No clothes?

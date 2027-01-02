@@ -400,7 +400,7 @@ jii plain
 * noise wind
 mei 170 sad wear=overcoat hold=phone,r
 月島> 母[はは] は 、 四分間[よんぷんかん] 、 黙[だま]って=黙る いた=いる 。 それ が 、 答[こた]え=答える だった=です 。 | (My) {母 mother} {黙って+いた was silent} for {四分間 four minutes}. {それ That} {だった was} the {答え answer}. | think
-[lake mid time=evening] Gen stands beside her, with a stub of red pencil in his open hand.
+[lake mid time=evening] Gen stands beside her, with another stub of red pencil in his open hand.
 jii 84 plain down,out hat=flat hold=redpencil,r,95
 mei 262 sad wear=overcoat
 源> 線[せん] の 引[ひ]き方[かた] 、 教[おし]えて=教える やろう=やる か 。 | {教えて+やろう Shall} (I) {教えて+やろう teach} (you) {引き方 how to draw} {線 lines}?
@@ -435,7 +435,7 @@ boss 176 plain back=1 by=walk in=2.4
 * wait 1
 源> その 人[ひと] は 、 黙[だま]って=黙る 、 自分[じぶん] の 定規[じょうぎ] を 出[だ]した=出す 。 そして 、 端[はし] を 押[お]さえて くれた=くれる 。 | {その That} {人 man} {黙って silently} {出した took out} {自分 his own} {定規 ruler}. {そして And} (he) {押さえて+くれた held down} the {端 end} (for me). | off
 * wait 2
-&= oops | 忘[わす]れ物[もの] | Something Left Behind | 見当が付く is to have an idea, and 調べは付いています is what a detective says. 差し支えなければ would have left him room to say no. Luckily, paper can't walk out.
+&= oops for=2 | 忘[わす]れ物[もの] | Something Left Behind | 見当が付く is to have an idea, and 調べは付いています is what a detective says. 差し支えなければ would have left him room to say no. Luckily, paper can't walk out.
 ^ 「 調[しら]べ は 付[つ]いて いる 」 は 、 相手[あいて] を 問[と]い詰[つ]める とき の 言[い]い方[かた] です 。 「 差[さ]し支[つか]え なければ 」 と 添[そ]えて いれば 、 断[ことわ]る 余地[よち] も 、 話[はな]す 余地[よち] も 残[のこ]せました 。
 [room wide time=evening] Gen has gotten up and turned his back. Tsukishima bows low.
 * clock none
@@ -521,7 +521,7 @@ mei 76 plain down,out hold=ruler,r,48
 = frame | He's the one who laid it down, so he has to be the one to stand it up. She left it alone. | What did Tsukishima do about the photo frame that was lying face down?
 ^ 「 起[お]こす の も 、 源[げん] さん で なければ ならない 」 と 考[かんが]え 、 手[て] を 引[ひ]っ込[こ]めました 。
 ? 赤[あか]い 線[せん] の 後半[こうはん] が まっすぐ な の は 、 なぜ か 。 | 途中[とちゅう] から 、 定規[じょうぎ] を 貸[か]して=貸す くれた=くれる 人[ひと] が いた=いる から 。 | 途中[とちゅう] から 、 別[べつ] の 人[ひと] が 引[ひ]いた=引く から 。 | 途中[とちゅう] で 、 源[げん] さん が 引[ひ]き直[なお]した=引き直す から 。
-= giveback | The rulers were locked up, so he began freehand. Then a man came in, and lent him one. | Why is the second half of the red line straight?
+= giveback | Somebody lent him a ruler, Gen says. From there on, the line is drawn along it. | Why is the second half of the red line straight?
 ^ 定規[じょうぎ] を 貸[か]した 人[ひと] が いた と 、 源[げん] さん が 認[みと]めて います 。 そこ から 先[さき] は 、 定規[じょうぎ] を 当[あ]てて 引[ひ]いた の です 。
 ? 源[げん] さん は 、 なぜ 定規[じょうぎ] の 持[も]ち主[ぬし] の 名前[なまえ] を 言[い]わなかった=言う か 。 | 明[あ]かさない=明かす と 約束[やくそく] した=する から 。 | 名前[なまえ] を 忘[わす]れて=忘れる しまった=しまう から 。 | もともと 知[し]らない=知る 人[ひと] だった=です から 。
 = giveback | 名前は出さないと、約束した. He kept his word for fifty years. The ruler hadn't promised anything. | Why didn't Gen say whose ruler it was?

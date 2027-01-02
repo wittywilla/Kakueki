@@ -19,7 +19,6 @@
 @ word ニャー | meow
 @ word はーい | okaaay, a long はい
 @ word ポンコツ | Ponkotsu, for short
-@ word たい焼[や]き | a fish-shaped cake with sweet beans inside
 @ word 五十冊[ごじゅっさつ] | fifty books
 @ word 一階[いっかい] | the first floor, at street level
 @ word もうすぐ | soon, almost
@@ -364,13 +363,13 @@ gran sad
 haru 110 sad hold=n5coins,r
 mike 240 love
 ハル> 三百円[さんびゃくえん] … 。 | {三百円 Three hundred yen}...
-ミケ> コロッケ ！ たい焼[や]き ！ | {コロッケ Croquettes}! {たい焼き Taiyaki}!
+ミケ> 魚[さかな] ！ | {魚 Fish}!
 ? 静[しず]か な 部屋[へや] は 、 どこ です か 。 | 二階[にかい] です 。 | 一階[いっかい] です 。 | ない です 。
 = upstairs | The plant was hiding the rest of the sign. It says 静かな部屋は、二階です, "The quiet room is upstairs". | Where's the quiet room?
 ^ 大[おお]きい 植物[しょくぶつ] の 後[うし]ろ に 、 「 静[しず]か な 部屋[へや] は 、 二階[にかい] です 」 と ありました 。
 ? ミミ は 、 どうして 話[はな]しません=話す でした=です か 。 | みんな が 話[はな]しません=話す でした=です から 。 | お腹[なか] が 痛[いた]かった=痛い です から 。 | 猫[ねこ] が 怖[こわ]かった=怖い です から 。
 = why | Mimi says 皆さんが話しませんでしたから, "Because none of you talked". | Why didn't Mimi say anything?
-^ ミミ は 「 皆[みな]さん が 、 話[はな]しません でした から 」 と 言[い]いました 。 みんな 静[しず]か でした から 、 ミミ も 静[しず]か でした 。
+^ ミミ は 「 皆[みな]さん が 、 話[はな]しません でした から 」 と 言[い]いました 。 ハル が 話[はな]しません でした から 、 ミミ も 話[はな]しません でした 。
 ? 古[ふる]い 字[じ] は 、 誰[だれ] の 字[じ] です か 。 | おばあちゃん と 、 もう一人[もうひとり] の 人[ひと] の 字[じ] です 。 | おばあちゃん だけ の 字[じ] です 。 | ハル と ミケ の 字[じ] です 。
 = hands | One is Grandma's. The other is big and crooked, and Haru doesn't know it. So somebody was with her. | Whose old handwriting is in the book?
 ^ 一[ひと]つ は おばあちゃん の 字[じ] です 。 もう 一[ひと]つ は 、 違[ちが]う 人[ひと] の 字[じ] です 。 おばあちゃん は 、 二人[ふたり] で 図書館[としょかん] へ 行[い]きました 。

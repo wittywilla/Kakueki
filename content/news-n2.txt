@@ -16,8 +16,8 @@
 
 そう した 中[なか] 、 ある 店[みせ] の せんべい が 注目[ちゅうもく] を 集[あつ]めて いる 。|Against this background, one shop's rice crackers are attracting attention.
 袋[ふくろ] に 大[おお]きく 「 二枚[にまい] 減[へ]りました 。 ごめんなさい 」 と 書[か]いた の だ 。|They printed on the bag, in large letters, "Two fewer inside. Sorry."
-売[う]り上[あ]げ は 、 減[へ]る どころか 二割[にわり] 伸[の]びた と いう 。|Sales, far from falling, are said to have risen by twenty per cent.
-正直[しょうじき]さ も 、 立派[りっぱ] な 味[あじ] の うち な の だろう 。|Honesty, it seems, is a fine flavour in its own right.
+売[う]り上[あ]げ は 、 減[へ]る どころか 二割[にわり] 伸[の]びた と いう 。|Sales, far from falling, are said to have risen by twenty percent.
+正直[しょうじき]さ も 、 立派[りっぱ] な 味[あじ] の うち な の だろう 。|Honesty, it seems, is a fine flavor in its own right.
 ?2 メーカー は なぜ 量[りょう] を 減[へ]らして います か 。 | 値段[ねだん] を 変[か]えない ため | 健康[けんこう] の ため | 味[あじ] を よく する ため
 ?5 消費者[しょうひしゃ] の 中[なか] に は 、 どんな 意見[いけん] が あります か 。 | 正直[しょうじき] に 値上[ねあ]げ して ほしい | もっと 軽[かる]く して ほしい | 種類[しゅるい] を 増[ふ]やして ほしい
 ?8 せんべい の 売[う]り上[あ]げ は どう なりました か 。 | 増[ふ]えた | 減[へ]った | 変[か]わらなかった
@@ -62,7 +62,7 @@
 ?6 なぜ 果物[くだもの] が できにくく なって います か 。 | 花[はな] と 蜂[はち] の 時期[じき] が 合[あ]わない から | 人[ひと] が 取[と]って しまう から | 水[みず] が 足[た]りない から
 ?8 書[か]いた 人[ひと] の 考[かんが]え に 近[ちか]い の は どれ です か 。 | 変化[へんか] と どう つきあう か を 考[かんが]えよう | 昔[むかし] に 戻[もど]すべき だ | 何[なに] も する 必要[ひつよう] は ない
 * 子供[こども] の ころ と 比[くら]べて 、 季節[きせつ] は 変[か]わった と 思[おも]います か 。|Do you think the seasons have changed since you were a child?
-+ 夏[なつ] が ずっと 暑[あつ]く なった 気[き] が します 。|I feel the summers have got much hotter.
++ 夏[なつ] が ずっと 暑[あつ]く なった 気[き] が します 。|I feel the summers have gotten much hotter.
 + 雪[ゆき] の 日[ひ] が 減[へ]って 、 少[すこ]し 寂[さび]しい です 。|There are fewer snowy days, and I miss them a little.
 + 正直[しょうじき] 、 あまり 意識[いしき] した こと が ありません 。|To be honest, I've never really noticed.
 
@@ -74,14 +74,14 @@
 手術[しゅじゅつ] を 受[う]けさせて 数[かず] が 増[ふ]えない ように し 、 餌[えさ] の 時間[じかん] と 場所[ばしょ] を 決[き]め 、 掃除[そうじ] も 当番[とうばん] で 行[おこな]う 。|The cats are neutered so that their numbers don't grow, feeding has a set time and place, and people take turns to clean up.
 
 反対派[はんたいは] だった 男性[だんせい] は 、 今[いま] や 最[もっと]も 熱心[ねっしん] な 当番[とうばん] だ 。|A man who used to be against it is now the keenest of the helpers.
-「 猫[ねこ] の ため と いう より 、 近所[きんじょ] の 人[ひと] と 話[はな]す きっかけ に なる から ね 」 と 照[て]れながら 話[はな]して くれた 。|"It isn't so much for the cats. It gives me a reason to talk to the neighbours," he told us, a little embarrassed.
+「 猫[ねこ] の ため と いう より 、 近所[きんじょ] の 人[ひと] と 話[はな]す きっかけ に なる から ね 」 と 照[て]れながら 話[はな]して くれた 。|"It isn't so much for the cats. It gives me a reason to talk to the neighbors," he told us, a little embarrassed.
 
 苦情[くじょう] は 、 始[はじ]める 前[まえ] の 五分[ごぶん] の 一[いち] に まで 減[へ]った 。|Complaints are down to a fifth of what they were.
 問題[もんだい] を 追[お]い出[だ]す の で は なく 、 抱[かか]え込[こ]む 。 その 選択[せんたく] が 、 結果[けっか] と して 町[まち] を 一[ひと]つ に した 。|They didn't drive the problem out. They took it in, and that choice ended up bringing the neighborhood together.
 ?4 「 地域[ちいき] 猫[ねこ] 」 の 活動[かつどう] で 、 して いない こと は どれ です か 。 | 猫[ねこ] を 遠[とお]く へ 運[はこ]ぶ | 餌[えさ] の 時間[じかん] を 決[き]める | 当番[とうばん] で 掃除[そうじ] する
 ?6 男性[だんせい] は なぜ 当番[とうばん] を して います か 。 | 近所[きんじょ] の 人[ひと] と 話[はな]せる から | お金[かね] が もらえる から | 昔[むかし] から 猫[ねこ] が 好[す]き だ から
 ?7 苦情[くじょう] は どう なりました か 。 | 大[おお]きく 減[へ]った | 五倍[ごばい] に なった | 前[まえ] と 同[おな]じ だ
-* 近所[きんじょ] で 意見[いけん] が 分[わ]かれたら 、 どう する の が いい と 思[おも]います か 。|If neighbours disagree, what do you think is the best thing to do?
+* 近所[きんじょ] で 意見[いけん] が 分[わ]かれたら 、 どう する の が いい と 思[おも]います か 。|If neighbors disagree, what do you think is the best thing to do?
 + まず 、 相手[あいて] の 話[はなし] を 最後[さいご] まで 聞[き]く べき だ と 思[おも]います 。|I think you should begin by hearing the other side out.
 + 第三者[だいさんしゃ] に 入[はい]って もらう の が いい の で は ない でしょう か 。|It might be good to bring in someone neutral.
 + 小[ちい]さい こと から 、 試[ため]して みれば いい と 思[おも]います 。|I think you could start by trying something small.
@@ -112,7 +112,7 @@
 便利[べんり] に なった こと は 確[たし]か だ 。 とりわけ 、 外国語[がいこくご] で 文書[ぶんしょ] を 書[か]かなければ ならない 人[ひと] に とって は 、 大[おお]きな 助[たす]け と なって いる 。|It's certainly convenient. For people who have to write in a foreign language, above all, it's a great help.
 
 しかし 、 受[う]け取[と]る 側[がわ] の 気持[きも]ち は 複雑[ふくざつ] だ 。|But the people on the receiving end have mixed feelings.
-本紙[ほんし] の 調査[ちょうさ] で は 、 「 機械[きかい] が 書[か]いた と 知[し]ったら 、 うれしさ が 減[へ]る 」 と 答[こた]えた 人[ひと] が 六割[ろくわり] を 超[こ]えた 。|In our survey, over sixty per cent said they'd be less pleased if they knew a machine had written it.
+本紙[ほんし] の 調査[ちょうさ] で は 、 「 機械[きかい] が 書[か]いた と 知[し]ったら 、 うれしさ が 減[へ]る 」 と 答[こた]えた 人[ひと] が 六割[ろくわり] を 超[こ]えた 。|In our survey, over sixty percent said they'd be less pleased if they knew a machine had written it.
 
 %% 機械[きかい] が 書[か]いた お礼状[れいじょう] を もらったら|If you got a machine-written thank-you letter | %
 % うれしさ が 減[へ]る | Less pleased | 63

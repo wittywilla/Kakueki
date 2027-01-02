@@ -273,7 +273,7 @@
 ハル> 大丈夫[だいじょうぶ] です 。 町[まち] の 人[ひと] を 必[かなら]ず 呼[よ]びます=呼ぶ 。|Don't worry. We'll get people here. I promise.
 ? What is Chiyo worried about?
 * 誰[だれ] も 来[こ]ない=来る こと=:thing, fact|That nobody will come|town|good|来なかったら is "if they don't come". 〜たら is the "if".
-* 歌[うた] が 下手[へた] な こと=:thing, fact|That the singing will be bad|town|oops|That's Mei's joke about herself. What Chiyo says is 誰も来なかったら: if nobody comes.
+* 歌[うた] が 下手[へた] な こと=:thing, fact|That the singing will be bad|town|oops|Chiyo says nothing about the singing. What she says is 誰も来なかったら: if nobody comes.
 :town
 > 二人[ふたり] は ポスター=:poster を 作[つく]って=作る 、 町[まち] の 店[みせ] へ 持[も]って=持つ 行[い]きました=行く 。|They made posters and took them around to all the local shops.
 > 八百屋[やおや]さん=:produce seller は すぐ 窓[まど] に 貼[は]って=貼る くれました=くれる 。 お寺[てら] の 人[ひと] は 椅子[いす] を 貸[か]して=貸す くれました=くれる 。|The produce seller put one straight up in the window. The temple lent them some chairs.
@@ -420,7 +420,7 @@
 ? What do you write?
 * 「 いつも いい 匂[にお]い です ね 。 」|"It always smells so good!"|reply|good|It's friendly, and it doesn't ask for anything. The ね invites them to agree.
 * 「 匂[にお]い が 気[き]になります=:to be on one's mind 。 」|"I've been noticing the smell."|reply|okay|気になる means something is on your mind. When it's your neighbor's cooking, that sounds like a complaint.
-* 「 カレー を ください=:please 。 」|"Give me some curry, please."|reply|oops|The grammar's fine, but you're asking a favor of someone you've never even met.
+* 「 カレー を ください=:please 。 」|"Give me some curry, please."|reply|oops|The grammar's fine, but you're asking a favor of someone you've never even met. So you tear it up and write 匂いが気になります instead.
 :reply
 > 次[つぎ] の 朝[あさ] 、 私[わたし] の ドア に 返事[へんじ] が ありました=ある 。|The next morning, there was an answer on my door.
 > 「 すみません 。 匂[にお]い が 強[つよ]かった=強い です か 。 これから=:from now on 窓[まど] を 閉[し]めます=閉める 。 」|"I'm sorry. Is the smell too strong? I'll keep the window closed from now on."
@@ -492,8 +492,9 @@
 > 最初[さいしょ] の 音[おと] は 間違[まちが]えた=間違える 。 でも 、 お風呂[ふろ] の 中[なか] で 、 ギター の 音[おと] は とても 優[やさ]しく=優しい 聞[き]こえた=聞こえる 。|The first note was wrong. But the bath made the guitar sound so gentle.
 -> song
 :song
-> メイ=:Mei (a name) も 歌[うた]った=歌う 。 本当[ほんとう] に 下手[へた] だった 。 みんな が 笑[わら]って=笑う 、 泣[な]いて=泣く いた=いる 子供[こども] も 笑[わら]った=笑う 。|Mei sang, too. She really was terrible. Everyone laughed, even the child who'd been crying.
+> メイ=:Mei (a name) も 歌[うた]った=歌う 。 本当[ほんとう] に 下手[へた] だった 。 みんな が 笑[わら]って=笑う 、 泣[な]いて=泣く いた=いる 子供[こども] も 笑[わら]った=笑う 。|Mei sang, too. She was truly terrible. Everyone laughed, even the child who'd been crying.
 > 千代[ちよ]=:Chiyo (a name) さん=:Mr or Ms は 目[め] を 閉[と]じて=:to close 、 静[しず]か に 聞[き]いて=聞く いた=いる 。|Chiyo closed her eyes and just listened.
+> 歌[うた] の 後[あと] 、 ハル=:Haru (a name) は みんな に 古[ふる]い 機械[きかい] の 話[はなし]=:story, talk を した=する 。|After the songs, Haru told everyone about the old boiler.
 > 朝[あさ] に なって=なる 、 台風[たいふう] は 行[い]って=行く しまった=:to end up (doing) 。 空[そら] は 高[たか]くて=高い 、 青[あお]かった=青い 。|By morning, the typhoon had gone. The sky was high and blue.
 八百屋> 千代[ちよ]=:Chiyo (a name) さん=:Mr or Ms 。 やっぱり この 町[まち] に は 、 みんな が 集[あつ]まれる=集まる 場所[ばしょ] が 必要[ひつよう] だ よ 。|You know, Chiyo, this town needs a place where we can all get together.
 隣の人> 機械[きかい] を 直[なお]す お金[かね] 、 みんな で 集[あつ]めません=集める か 。 私[わたし] も 手伝[てつだ]います=手伝う 。|Why don't we all chip in to get the boiler fixed? I'll help, too.
@@ -640,7 +641,7 @@
 :ask
 私> お忙[いそが]しい=忙しい ところ=:(at a) time すみません 。 この 数字[すうじ]=:figures が 合[あ]わない=:to match, add up ん=:(explaining) です が=:but 、 見[み]て=見る いただけません=いただく か 。|Sorry to bother you, I know you're busy. I can't get these figures to add up. Could you take a look?
 先輩> どれ ？ ああ=:ah 、 この 資料[しりょう] が 間違[まちが]って=:to be mistaken いる ん=:(explaining) だ 。 早[はや]く 聞[き]いて=聞く くれて=くれる 、 よかった=いい よ 。|Let's see. Oh, it's the document that's wrong. Good thing you asked early.
-> たった=:just, only 一分[いっぷん] だった 。 昨日[きのう] の 五時間[ごじかん]=:five hours は 、 何[なん]=何 だった の だろう=:I suppose 。|It took one minute. So what were those five hours last night for?
+> たった=:just, only 一分[いっぷん] だった 。 昨日[きのう] の 夜[よる] は 、 何[なん]=何 だった の だろう=:I suppose 。|It took one minute. So what was the whole of last night for?
 > 後[うし]ろ を 部長[ぶちょう] が 通[とお]った=通る 。 手[て] に 、 甘[あま]い コーヒー を 持[も]って=持つ いる 。|My boss walked past behind us, holding a sweet coffee.
 部長> … 何[なに] を 見[み]て=見る いる ん=:(explaining) だ 。|…What are you staring at?
 私> いえ=:no 、 何[なん]でも=:anything ありません=ある 。|Oh, nothing!

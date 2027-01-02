@@ -67,7 +67,7 @@
 ? What help does Mike ask for? | Checking the work | Finding a new job | Calling a client
 = To a friend | 抱[かか]えすぎ だ よ 。 半分[はんぶん] ちょうだい 。 | You've got way too much on. Give me half.
 
-@ n2-rumour | N2/In the news | うわさの しんそう | The truth about a rumour | question whether something is true | diner-room
+@ n2-rumour | N2/In the news | うわさの しんそう | The truth about a rumor | question whether something is true | diner-room
 鈴木> 聞[き]きました ？ 駅前[えきまえ] の 食堂[しょくどう] 、 閉店[へいてん] する らしい です よ 。|Have you heard? Apparently the diner by the station's closing down.
 ミケ> あんな に 混[こ]んで いる のに ？ ちょっと 信[しん]じがたい です ね 。|When it's that busy? I find that a little hard to believe.
 ! 信[しん]じがたい|〜がたい is a formal "hard to".
@@ -124,7 +124,7 @@
 先生> 具体的[ぐたいてき] に は 、 どんな こと でしょう 。|What would that be, in concrete terms?
 ミケ> 例[たと]えば 、 難民[なんみん] を 地域[ちいき] で 支援[しえん] する 活動[かつどう] が あります 。|For example, there are local projects that support refugees.
 ! 例[たと]えば|例えば gives your example.
-! 支援[しえん]|支援 is support, usually organised.
+! 支援[しえん]|支援 is support, usually organized.
 先生> いい 例[れい] です ね 。 ただ 、 援助[えんじょ] だけ で は 解決[かいけつ] しない と いう 意見[いけん] も あります 。|A good example. Still, some say aid alone won't solve the problem.
 ミケ> そう です ね 。 お互[たが]い を 知[し]る こと が 、 外交[がいこう] の 土台[どだい] に なる の で は ない でしょう か 。|That's true. Perhaps knowing each other is the foundation that diplomacy is built on.
 ! で は ない でしょう か|〜ではないでしょうか offers an opinion without insisting.
@@ -199,7 +199,7 @@
 & 隣の人 | Customer
 隣の人> ちょっと 。 さっき 買[か]った お弁当[べんとう] に 、 箸[はし] が 入[はい]って いない ん です けど 。|Excuse me. There weren't any chopsticks with the lunch I just bought.
 ミケ> 大変[たいへん] 申[もう]し訳[わけ] ございません 。 すぐ に お持[も]ち いたします 。|I'm terribly sorry. I'll bring you some right away.
-! 申[もう]し訳[わけ] ございません|To a customer, apologise with 申し訳ございません.
+! 申[もう]し訳[わけ] ございません|To a customer, apologize with 申し訳ございません.
 ! お持[も]ち|お持ちいたします is the humble "I'll bring it".
 隣の人> それ に 、 レジ で も 随分[ずいぶん] 待[ま]たされた ん です よ 。|And I was kept waiting for ages at the register, too.
 ミケ> お急[いそ]ぎ の ところ 、 お待[ま]たせ して 申[もう]し訳[わけ] ございません 。 今後[こんご] 、 気[き] を つけて まいります 。|I'm very sorry to have kept you waiting when you're in a hurry. We'll be more careful from now on.
@@ -210,7 +210,7 @@
 ! お待[ま]ち|お待ちしております is the classic goodbye to customers.
 ! お越[こ]し|お越し is a respectful word for coming.
 ? What was the customer's second complaint? | A long wait at the register | Cold food | The wrong change
-~ Staff don't explain or argue first. They apologise, act, and only then explain.
+~ Staff don't explain or argue first. They apologize, act, and only then explain.
 = To a friend | ごめん ごめん 、 すぐ 持[も]って くる ！ | Sorry, sorry, I'll get you some right now!
 
 @ n2-village | N2/People and places | むらに ひとを よぶ | Bringing people to the village | talk about why young people leave | park-room
@@ -271,7 +271,7 @@
 ! に わたって|〜にわたって is "over a period of".
 ! 割合[わりあい]|割合 is a proportion.
 後輩> それ で 、 今[いま] の ところ の 分析[ぶんせき] は ？|And what does your analysis say so far?
-ミケ> 百[ひゃく]パーセント 。 ただし 、 調[しら]べた の は 私[わたし] だけ だ けど ね 。|A hundred per cent. Mind you, I'm the only cat I've tested.
+ミケ> 百[ひゃく]パーセント 。 ただし 、 調[しら]べた の は 私[わたし] だけ だ けど ね 。|A hundred percent. Mind you, I'm the only cat I've tested.
 ! ただし|ただし adds a condition or a catch.
 ! 百[ひゃく]パーセント|Give the figure plainly.
 ? What's the weakness in Mike's study? | Only one cat was tested | The boxes were too small | It took too long
@@ -374,7 +374,7 @@
 = To a friend | パスワード 変[か]えたら 、 入[はい]れなく なっちゃった 。 | I changed my password, and now I can't get in.
 
 @ n2-stew | N2/Compound verbs: 込む | にこめば おいしい | Let it simmer | share cooking tips and wait patiently | home-room
-メイ> この カレー 、 まだ 味[あじ] が 薄[うす]い ね 。|This curry doesn't taste of much yet.
+メイ> この カレー 、 まだ 味[あじ] が 薄[うす]い ね 。|This curry doesn't have much flavor yet.
 ミケ> もっと 煮込[にこ]めば 、 味[あじ] が 染[し]み込[こ]む よ 。|If you let it simmer longer, the flavor will soak in.
 ! 煮込[にこ]めば|煮込む is to simmer something for a long time.
 ! 染[し]み込[こ]む|染み込む is to soak in.
@@ -470,8 +470,8 @@
 ? Why isn't the date settled? | The price is being reconsidered | The factory has closed | A part is missing
 = To a friend | まだ 全然[ぜんぜん] 決[き]まって ない 。 | Nothing's decided at all yet.
 
-@ n2-semifinal | N2/Prefixes: size and rank | じゅんけっしょう | The semi-final | talk about how a team's doing | street-room
-ハル> 聞[き]いた ？ 地元[じもと] の チーム が 、 全国[ぜんこく] 大会[たいかい] の 準決勝[じゅんけっしょう] に 出[で]る んだ って ！|Have you heard? Our local team's in the semi-final of the national championship!
+@ n2-semifinal | N2/Prefixes: size and rank | じゅんけっしょう | The semifinal | talk about how a team's doing | street-room
+ハル> 聞[き]いた ？ 地元[じもと] の チーム が 、 全国[ぜんこく] 大会[たいかい] の 準決勝[じゅんけっしょう] に 出[で]る んだ って ！|Have you heard? Our local team's in the semifinal of the national championship!
 ミケ> すごい ！ 現時点[げんじてん] で は 、 過去[かこ] 最高[さいこう] の 成績[せいせき] だ よ ね 。|Amazing! As things stand, that's their best result ever, isn't it?
 ! 最高[さいこう]|最高 is the best or highest.
 ! 現時点[げんじてん]|現時点では is "as things stand".
@@ -535,7 +535,7 @@
 ~ After a weakness, always say what you're doing about it.
 = To a friend | 私[わたし] の いい ところ って 、 どこ だ と 思[おも]う ？ | What do you think I'm good at?
 
-@ n2-giveway | N2/Near-synonyms: verbs | ゆずりあい | Giving way | settle a small dispute between neighbours | home-room
+@ n2-giveway | N2/Near-synonyms: verbs | ゆずりあい | Giving way | settle a small dispute between neighbors | home-room
 & 大家さん | Landlord
 大家さん> 駐輪場[ちゅうりんじょう] の こと で 、 住民[じゅうみん] の 意見[いけん] が 分[わ]かれて いまして ね 。|The residents are divided over the bike parking.
 ミケ> 喧嘩[けんか] を して まで 、 場所[ばしょ] を 奪[うば]い合[あ]う 必要[ひつよう] は ありません よ ね 。|There's no need to go as far as fighting over spaces.
@@ -593,7 +593,7 @@
 ミケ> 平気[へいき] です よ 。 礼儀正[れいぎただ]しく 話[はな]しかければ 、 笑[わら]って くれます 。|Don't worry. If you're polite when you speak, you'll get a smile.
 ! 礼儀正[れいぎただ]しく|礼儀正しい is well mannered.
 ! 平気[へいき]|平気 is "fine" or "not bothered".
-鈴木> 私[わたし] 、 そそっかしい から 、 叱[しか]られない か 心配[しんぱい] です 。|I'm so scatterbrained, I'm worried I'll be told off.
+鈴木> 私[わたし] 、 そそっかしい から 、 叱[しか]られない か 心配[しんぱい] です 。|I'm so scatterbrained, I'm worried I'll get in trouble.
 ミケ> 大丈夫[だいじょうぶ] 。 真剣[しんけん] に 働[はたら]く 人[ひと] に 対[たい]して は 、 とても 優[やさ]しい です から 。|You'll be fine. People who take their work seriously are treated very kindly.
 ! 真剣[しんけん]|真剣 is serious, giving it your all.
 ! に 対[たい]して|〜に対して is "toward" a person. Adding は sets these people apart from others.
@@ -612,7 +612,7 @@
 ! やむを得[え]ない|やむを得ない is "it can't be helped", in formal words.
 ! 修理[しゅうり]|修理 is a repair.
 大家さん> 申[もう]し訳[わけ] ない です ね 。 お詫[わ]び に 、 いただき物[もの] の 貴重[きちょう] な お茶[ちゃ] を お持[も]ち します よ 。|I'm sorry about that. To make up for it, I'll bring you some rather special tea I was given.
-? What does the landlord think of the crack? | Not serious, but worth checking | Very dangerous | The neighbour's fault
+? What does the landlord think of the crack? | Not serious, but worth checking | Very dangerous | The neighbor's fault
 = To a friend | これ 、 やばく ない ？ | Isn't this really bad?
 
 @ n2-farewell | N2/Mind and heart | そうべつかい | A farewell party | give a short speech of thanks | diner-room
@@ -647,9 +647,9 @@
 ? What does Satō see in the sculpture? | Joy | Loneliness | Anger
 = To a friend | 正直[しょうじき] 、 よく 分[わ]かんない けど 好[す]き 。 | To be honest, I don't really get it, but I like it.
 
-@ n2-lostluggage | N2/Traffic and transport | つぎの びんに かえたい | Changing a flight | sort out a cancelled journey | station-gate
+@ n2-lostluggage | N2/Traffic and transport | つぎの びんに かえたい | Changing a flight | sort out a canceled journey | station-gate
 & 受付 | Airline desk
-受付> 大雪[おおゆき] の ため 、 札幌[さっぽろ] 行[ゆ]き は 全便[ぜんびん] 欠航[けっこう] と なって おります 。|All flights to Sapporo are cancelled because of heavy snow.
+受付> 大雪[おおゆき] の ため 、 札幌[さっぽろ] 行[ゆ]き は 全便[ぜんびん] 欠航[けっこう] と なって おります 。|All flights to Sapporo are canceled because of heavy snow.
 ミケ> 明日[あした] の 朝[あさ] まで に 着[つ]かなければ ならない の です が 、 他[ほか] に 方法[ほうほう] は ない でしょう か 。|I have to be there by tomorrow morning. Is there no other way?
 ! 方法[ほうほう]|Ask with 他に方法はないでしょうか.
 ! なければ ならない|〜なければならない says you have no choice.
@@ -719,7 +719,7 @@
 ! 期間[きかん]|期間 is a length of time.
 受付> 一年間[いちねんかん] です 。 故障[こしょう] した 場合[ばあい] は 、 全額[ぜんがく] 補償[ほしょう] いたします 。|One year. If it breaks down, we'll compensate you in full.
 ミケ> 途中[とちゅう] で 解約[かいやく] する と 、 お金[かね] が かかります か 。|Is there a charge if I cancel partway through?
-! 解約[かいやく]|解約 is cancelling a contract.
+! 解約[かいやく]|解約 is canceling a contract.
 ! 途中[とちゅう] で|途中で is "partway through".
 受付> いいえ 、 今[いま] は かかりません 。 規則[きそく] が 変[か]わった ばかり な ん です 。|Not anymore. The rules have only just changed.
 ミケ> それ なら 安心[あんしん] です 。 もう 一年[いちねん] 、 お願[ねが]いします 。|That puts my mind at rest. Another year, please.

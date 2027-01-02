@@ -39,7 +39,7 @@ haru 100 smug cross,cross; mike 245 sweat; + box 245 202 90 back
 [stage wide] Mike walks off the stage. The microphone is left on the box.
 mike 288 plain pose=walk; + box 190 165 80 back; mic 190 133 48
 ミケ> 記憶[きおく] に ございません 。|I have no recollection of that.
-[flash wide] Mike is curled up asleep on the box. Haru shrugs.
+[flash wide] Later, Mike is back on the box, curled up asleep. The microphone is gone. Haru shrugs.
 mike 240 sleepy pose=curl g=142; haru 90 tired shrug,shrug; + box 240 165 80 back; zzz 262 96 60
 ハル> 公約[こうやく] だけ は 、 果[は]たして いる 。|Well, that's one promise kept.
 ? ミケ の 「 前向[まえむ]き に 検討[けんとう] し 」 と いう 答弁[とうべん] は 、 実際[じっさい] に は 何[なに] を 意味[いみ] します=する か 。 | まだ 何[なに] も 決[き]まって=決まる いない=いる 。 | 実行[じっこう] する 方向[ほうこう] で 、 準備[じゅんび] を 進[すす]めて=進める いる 。 | 財源[ざいげん] が 見[み]つかれば=見つかる 、 すぐ に 実行[じっこう] する 。
@@ -214,7 +214,7 @@ jii L angry hip,point; haru R shock wear=summer
 [tone mid] Haru answers quietly, a hand on their chin.
 haru C sad down,chin wear=summer
 ハル> でも 、 季節[きせつ] の ほう が 重[かさ]なって=重なる いる ん です 。|But it's the seasons themselves that are overlapping.
-[shock close] The teacher closes her eyes, with a small smile.
+[shock close] The teacher closes their eyes, with a small smile.
 gran C! smug
 ! シーン
 先生> … 歳時記[さいじき] の ほう を 、 書[か]き直[なお]さねば なりません=なる ね 。|…It's the almanac, then, that will have to be rewritten.
@@ -322,14 +322,14 @@ jii R happy wave,down wear=overcoat; haru L cry down,cheek wear=scarf; + spark 1
 
 # m-n1-tantei | N1 | 名探偵[めいたんてい] の 誤算[ごさん] | The great detective's mistake
 [room wide] Haru, in a coat and long scarf, points dramatically. Mei and Mike stand by.
-haru 280 proud point,hip wear=scarf; mei 150 puzzled; mike 50 plain
+haru 280 proud point,hip wear=scarf stain=1; mei 150 puzzled; mike 50 plain
 ハル> 犯人[はんにん] は 、 この 中[なか] に いる 。|The culprit is in this very room.
 メイ> プリン 一[ひと]つ で 、 大[おお]げさ な 。|All this fuss over one custard pudding.
 [focus close] Haru explains with half-closed eyes.
 haru C! smug wear=scarf
 ハル> 犯行[はんこう] 時刻[じこく] は 午前[ごぜん] 二時[にじ] 。 外部[がいぶ] から の 侵入[しんにゅう] は あり得[え]ない 。|The crime took place at two in the morning. Nobody could have gotten in from outside.
 [room wide] Haru points at Mike, who sits calmly on the sofa.
-haru 265 angry point,down wear=scarf; mike 95 plain g=166; + sofa 100 158 100 back
+haru 265 angry point,down wear=scarf stain=1; mike 95 plain g=166; + sofa 100 158 100 back
 ミケ> わたくし に は 、 不在[ふざい]証明[しょうめい] が ございます 。 隣家[りんか] の 屋根[やね] に おりました=おる 。|I have an alibi. I was on the neighbor's roof.
 [shock mid] Mei points at a dark stain on Haru's sleeve with a knowing smile. Haru is puzzled.
 mei L smug down,point; haru R puzzled hold,down wear=scarf stain=1
@@ -359,7 +359,7 @@ haru C! sad wear=work
 [nightroom mid] At home, late at night, a plate of dinner under plastic wrap waits on the table. Haru smiles at the note that was left with it.
 haru R happy hold,down hold=bill,l,80 wear=work; + table 90 184 90; mn1dinner 90 161 100
 ハル> 「 先[さき] に 寝[ね]ます=寝る 。 温[あたた]めて=温める 食[た]べて=食べる ね 。 」|"I've gone to bed. Warm it up before you eat it."
-[library mid] The next day, the chief editor reads Haru's card, her eyes shining. Haru looks pleased.
+[library mid] The next day, the chief editor reads Haru's card, their eyes shining. Haru looks pleased.
 gran L love down,hold hold=bill,r,75; haru R proud wear=work; + desk 170 182 100
 編集長> 「 愛[あい] 。 温[あたた]めて=温める 食[た]べて=食べる ね 、 と 書[か]く こと 。 また 、 その 字[じ] 。 」|"Love. To write 'warm it up before you eat it'. Also, the handwriting itself."
 [flash mid] She smiles, holding the card in one hand and a stamp in the other. Haru sweats.
@@ -391,7 +391,7 @@ haru 250 cry hold,down hold=paper,l,45; mike 100 love; + cushion 102 188 95 back
 ミケ> 鰻[うなぎ] に 宛[あ]てた 恋文[こいぶみ] と お見受[みう]け しました=する 。 お気持[きも]ち 、 よく わかります 。|I take it to be a love letter to the eel. I understand the feeling completely.
 ? 手紙[てがみ] は 、 だれ が だれ に 書[か]いた=書く もの です か 。 | 曽祖父[そうそふ] が 鰻屋[うなぎや] の 娘[むすめ] に 。 | 曽祖父[そうそふ] が 曽祖母[そうそぼ] に 。 | 鰻屋[うなぎや] の 娘[むすめ] が 曽祖父[そうそふ] に 。
 ? ミケ は 手紙[てがみ] を どう 解釈[かいしゃく] しました=する か 。 | 鰻[うなぎ] へ の 愛[あい] を 書[か]いた=書く もの だ 。 | 鰻屋[うなぎや] の 娘[むすめ] へ の 恋心[こいごころ] を 書[か]いた=書く もの だ 。 | 鰻[うなぎ] の お礼[れい] を 述[の]べた=述べる だけ の もの だ 。
-~ Letters once used 候文, where 候 does the work of です and ます. 一筆啓上 still opens very formal letters. 忘れ難い is literary for 忘れられない. 曽祖母 is the written word; somebody else's is politely ひいおばあさま.
+~ Letters once used 候文, where 候 does the work of です and ます. 一筆啓上 still opens very formal letters. 忘れ難い is literary for 忘れられない. 曽祖母 is the written word; somebody else's is politely ひいおばあさま. The letter was in the writer's own storehouse, so it's a draft, or one he never sent.
 
 # m-n1-hakubutsukan | N1 | 用途[ようと] 不明[ふめい] | Purpose unknown
 [museum wide] In a museum of the future, a guide points at a glass case with a remote control in it. A portrait of a cat in a crown hangs above it. A child looks on.

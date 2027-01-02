@@ -328,7 +328,7 @@ boss R shock hold,down hold=stopwatch,l; mike L cream; + bento 100 172 60
 
 # m-n3-chikoku | N3 | 遅刻[ちこく] の 言[い]い訳[わけ] | Excuses, excuses
 [office wide] Haru arrives late and bows deeply to the boss, who sits at a desk with folded arms.
-haru 255 sweat pose=bow face=-1 wear=work; boss 75 angry cross,cross pose=sit face=1; + chair 71 167 42 back; table 140 150 55; clock 158 30 32 back
+haru 255 sweat pose=bow face=-1 wear=work; boss 75 angry cross,cross pose=sit face=1; + chair 71 167 42 back; table 140 150 55; clock@9:40 158 30 32 back
 ハル> すみません 、 電車[でんしゃ] が 遅[おく]れて=遅れる … 。|I'm sorry, the train was late…
 部長> 昨日[きのう] も 同[おな]じ こと を 言[い]って いた=いる ね 。|You said the same thing yesterday.
 [office mid] The next day, Haru scratches their head and tries something new.
@@ -336,7 +336,7 @@ haru R sweat down,head wear=work; boss L angry cross,cross
 ハル> おばあさん を 助[たす]けて=助ける いた=いる もの です から 。|You see, I was helping an old lady.
 部長> それ は 先週[せんしゅう] 聞[き]いた=聞く 。|I heard that one last week.
 [street wide] On the third day, Haru really does carry an old lady's bags for her.
-gran 105 happy; haru 225 tired down,down hold=bag,l;suitcase,r face=-1
+gran 105 happy; haru 225 tired down,down hold=bag,l;suitcase,r face=-1 wear=work
 おばあさん> 助[たす]かった よ 。 急[いそ]いで=急ぐ いた=いる ん じゃ ない の ？|You've been a great help. Weren't you in a hurry?
 [office mid] Haru staggers in, an hour late. The boss waits with hands on hips.
 boss R angry hip,hip; haru L dizzy belly,down wear=work
@@ -347,7 +347,7 @@ gran 275 happy wave,down face=-1; haru 170 shock wear=work; boss 65 shock pose=j
 ! ビクッ
 おばあさん> あら 、 うちの 子[こ] が お世話[せわ] に なって います=いる 。|Oh, thank you for looking after my child.
 部長> か 、 母[かあ]さん ！|M-Mom!
-? ハル は 二日目[ふつかめ] に 、 どんな 言[い]い訳[わけ] を しました=する か 。 | おばあさん を 助[たす]けて=助ける いた=いる 。 | 電車[でんしゃ] が 遅[おく]れた=遅れる 。 | 寝坊[ねぼう] した=する 。
+? ハル の 二[ふた]つ目[め]=:second の 言[い]い訳[わけ] は 何[なん] でした か 。 | おばあさん を 助[たす]けて=助ける いた=いる 。 | 電車[でんしゃ] が 遅[おく]れた=遅れる 。 | 寝坊[ねぼう] した=する 。
 ? 助[たす]けた=助ける おばあさん は だれ でした か 。 | 部長[ぶちょう] の お母[かあ]さん 。 | ハル の おばあさん 。 | 近所[きんじょ] の 人[ひと] 。
 ~ 〜ものですから gives a reason apologetically. Haru's boss calls their mother 母さん at home, but would say 母 to a client.
 

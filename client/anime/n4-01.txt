@@ -86,13 +86,14 @@ mei 205 puzzled wear=overcoat
 - right | 帽子[ぼうし] が 落[お]ちました=落ちる よ 。 | (Your) {帽子 hat} {落ちました fell off}.
 - near | 帽子[ぼうし] を 落[お]とします=落とす よ 。 | (I) {落とします am going to drop} (your) {帽子 hat}. | え 、 やめて=やめる ください ！ | {え What}? {やめて+ください Please don't}!
 - wrong | その 帽子[ぼうし] 、 変[へん] です ね 。 | {その That} {帽子 hat} {です is} {変 strange}, {ね isn't it}? | … え 、 変[へん] です か ？ 気[き]に入[い]って=気に入る いる の に 。 | ...{え Huh}, {変 strange}? {の+に But} (I) {気に入って+いる like} (it).
-mei shock cheek,cheek
+mei shock head,head
 メイ> あっ ！ 帽子[ぼうし] ！ | {あっ Oh}! (My) {帽子 hat}!
 mei 84 shock by=run
 * hide hat
 mei happy down,up hat=sun
 * sound pop
-[platform wide] Mei's train has come in on her side. Its doors open, and close again.
+[platform wide] A train for the city has come in on Mei's side. Its doors open, and close again.
+* clock 8:04
 mei 205 happy wear=overcoat hat=sun
 + trainshut 740 200 116 id=train
 * sound arrive
@@ -123,6 +124,7 @@ mimi happy down,wave
 ミミ> 電車[でんしゃ] 、 行[い]って=行く しまいました=しまう よ … | (Your) {電車 train} {行って+しまいました is gone}, {よ you know}... | whisper
 % 四分[よんぷん] の 友達[ともだち] | Four-Minute Friends
 [platform wide time=dawn cut=wipe] The next morning. The woman holds up a piece of paper.
+* clock none
 mei 205 happy hold,hold hold=memo,both wear=overcoat
 * sound paper
 メイ> きのう は 、 ありがとう ！ | {ありがとう Thanks} for {きのう yesterday}! | write
@@ -202,7 +204,7 @@ mei 205 happy hold,hold hold=memo,both
 メイ> また 明日[あした] ！ | {また+明日 See you tomorrow}! | write
 * react mei relieved
 * wait .8
-&= oops | 会社[かいしゃ] の 人[ひと] | Somebody from Work | 何でもない is "it's nothing", and it would have been easier to say. Mimi asked, and now they both know there's something to ask about.
+&= oops for=2 | 会社[かいしゃ] の 人[ひと] | Somebody from Work | 何でもない is "it's nothing", and it would have been easier to say. Mimi asked, and now they both know there's something to ask about.
 ^ 「 何[なん] でも ない 」 と 言[い]えば 、 簡単[かんたん] でした 。 でも 、 ミミ は 聞[き]いて しまいました 。 二人[ふたり] とも 、 話[はな]す こと が ある と わかりました 。
 [platform wide] Mei has picked up her bag. She doesn't look across any more.
 mei 205 plain down,down hold=bag,l
@@ -212,6 +214,19 @@ mei 205 plain down,down hold=bag,l
 mimi 170 sad ears=down
 ミミ> … 聞[き]かなければ よかった=いい 。 | ...(I) {聞かなければ+よかった shouldn't have asked}. | think
 &= always
+[station wide] Mimi's own train stands behind them with its doors open. Mimi doesn't even turn around. The doors shut, and the train leaves without them.
+* clock 8:12
+* noise platform
++ trainopen 250 160 100 back id=open
+mimi 130 sad ears=down
+* wait 1
+* sound doors
+* hide open
++ trainshut 250 160 100 back id=train
+* wait .4
+* sound leave
+* move train -460 160 in=2
+* wait .4
 % 八時[はちじ] 十六分[じゅうろっぷん] | 8:16
 [platform wide] The train to the city comes in on the other side. Its doors open and close.
 * clock 8:16
@@ -231,7 +246,7 @@ mimi 170 sad ears=down
 * sound leave
 * move train -420 200 in=1.8
 * wait .8
-[station mid] Mimi's ears are down. Then they shoot up.
+[station mid] Mimi is still on platform one. Their ears are down. Then they shoot up.
 * noise none
 mimi 170 plain ears=down
 * wait 1

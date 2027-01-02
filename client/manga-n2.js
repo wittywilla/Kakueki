@@ -81,8 +81,8 @@ haru 150 sweat pose=bow face=1 wear=work
 jii 262 happy down,reach face=1; haru 140 shock pose=bow face=1 wear=work k=1.1 g=215
 ! ビクッ
 おじいさん> あ 、 「 開[ひら]く 」 を 押[お]して=押す いました=いる 。|Ah. I was pressing "open".
-[office wide] Haru bows again. The client waves through the closing doors.
-jii 252 laugh wave,down k=0.88 g=153; haru 120 tired pose=bow face=1 wear=work; + liftin 252 67 100 back; liftgap 252 67 100
+[office wide] Haru and the boss bow again. The client waves through the closing doors.
+jii 252 laugh wave,down k=0.88 g=153; haru 120 tired pose=bow face=1 wear=work; boss 50 tired pose=bow face=1; + liftin 252 67 100 back; liftgap 252 67 100
 おじいさん> あまり に 丁寧[ていねい] な ので 、 見[み]とれて しまって 。|It was such a fine bow, I couldn't look away.
 ? ハル は なぜ ずっと 頭[あたま] を 下[さ]げて=下げる いました=いる か 。 | ドア が 閉[し]まる の を 待[ま]って=待つ いた=いる から 。 | 謝[あやま]って=謝る いた=いる から 。 | 腰[こし] が 痛[いた]かった=痛い から 。
 ? ドア は なぜ 閉[し]まらなかった=閉まる の です か 。 | 客[きゃく] が ボタン を 押[お]して=押す いた=いる から 。 | 故障[こしょう] して いた=いる から 。 | 人[ひと] が 多[おお]すぎた から 。
@@ -236,7 +236,7 @@ mei 290 puzzled hold,down hold=phone,l; haru 180 happy; + onestar 50 100 105
 メイ> この 店[みせ] 、 星[ほし] が 一[ひと]つ しか ない 。 「 二度[にど] と 行[い]かない=行く 」 だって 。|This place has only one star. "Never again," it says.
 [cafe mid] Haru and Mei step inside. An old man in an apron greets them flatly from behind the counter.
 jii 70 plain wear=apron face=1; haru 180 sweat face=-1; mei 285 plain face=-1; + counter 72 178 86
-おじいさん> … いらっしゃい=いらっしゃる 。|…Evening.
+おじいさん> … いらっしゃい=いらっしゃる 。|…Welcome.
 [shock mid] Haru takes one spoonful from the bowl on the counter and freezes.
 haru C shock down,hold hold=spoon,r; + table 170 186 110; ramen 140 147 60
 ! パアア
@@ -312,7 +312,7 @@ attendant 250 happy out,down hold=jug,l,100 wear=waiter hat=bare; ken 95 happy p
 ken 110 puzzled down,hold hold=coffee,r; attendant 285 happy pose=walk face=1 k=1 g=205 wear=waiter hat=bare
 ! シーン
 ケン> … あれ 。 行[い]って しまった 。|…Huh. They've gone.
-[cafe mid] Haru explains, pointing as they talk. Ken listens, puzzled.
+[cafe mid] Haru, who has just come in, explains, pointing as they talk. Ken listens, puzzled.
 haru R happy point,down; ken L puzzled
 ハル> 「 結構[けっこう] です 」 は 、 断[ことわ]る 時[とき] に も 使[つか]う ん だ よ 。|You also use kekkō desu to say no.
 [cafe mid] Ken, notebook in hand, answers the waiter with confidence. The waiter is already walking off again, with the pudding.
@@ -343,7 +343,7 @@ haru R dizzy head,head; + receipt 90 100 150
 ! グルグル
 ハル> 枝豆[えだまめ] は 、 一粒[ひとつぶ] いくら で 計算[けいさん] する ？|How much do we count for each edamame bean?
 [cafe mid] The owner folds both arms, worn out. A clock hangs on the wall behind. Haru sweats.
-jii R tired cross,cross wear=apron; haru L sweat; + clock 318 36 36 back
+jii R tired cross,cross wear=apron; haru L sweat; + clock@1:00 318 36 36 back
 おじいさん> お客[きゃく] さん 、 もう 閉店[へいてん] です よ 。 二時間[にじかん] 前[まえ] から 。|We're closed, you know. We have been for two hours.
 [cafe wide] The owner holds out a new bill. Haru cries, Mei gasps and Ken clutches their head.
 jii 285 smug hold,down hold=bill,l wear=apron; haru 195 cry; mei 120 shock cheek,cheek; ken 45 dizzy head,head

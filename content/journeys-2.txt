@@ -32,7 +32,7 @@
 @ s2-tori | story | とりと ぼうし | とりと ぼうし | The bird on the hat | 1 | Yamanote Line, near Ueno |
 :start
 > 朝[あさ] です 。 電車[でんしゃ] の 中[なか] は 人[ひと] が 多[おお]い です 。|It's morning, and the train is packed.
-> おじいさん が います=いる 。 おじいさん の 帽子[ぼうし] は 黒[くろ]い です 。|There's an old man wearing a black hat.
+> おじいさん が います=いる 。 おじいさん の 帽子[ぼうし] は 黒[くろ]い です 。|There's an old man with a black hat on his knee.
 > 駅[えき] で 、 小[ちい]さい 鳥[とり] が 電車[でんしゃ] に 乗[の]りました=乗る 。|At one of the stations, a little bird got on.
 > 鳥[とり] は おじいさん の 帽子[ぼうし] の 上[うえ] に 止[と]まりました=止まる 。|It landed right on top of the old man's hat.
 ? A girl sees the bird. What does she do?

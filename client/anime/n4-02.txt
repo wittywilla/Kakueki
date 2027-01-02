@@ -202,7 +202,7 @@ ken 225 happy hold,hold hold=map,both,130 from=right by=run wear=uniform hat=rai
 mimi sweat
 * react mimi shy
 ミミ> … ありがとう ございます 。 | ...{ありがとう+ございます Thank you very much}. | whisper
-[station wide] The sparrow has flown across the tracks, and lands by Mimi's feet.
+[station wide missed=2] The sparrow has flown across the tracks, and lands by Mimi's feet.
 mimi 200 plain
 + bird 400 40 42 id=boss
 * move boss 130 178 in=1.5 by=arc
