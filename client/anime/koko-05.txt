@@ -1,0 +1,265 @@
+# a-koko-5 | N5 | いいえ ！ | No!
+@ kind anime
+@ series koko 5
+@ subtitles on
+@ about Koko learns a tiny word that makes people stop and go away. It's wonderful, and Koko uses it for everything. Then somebody says "box", and Koko says it very quietly.
+@ stamp hexagon double #33658A #C4581E | いいえ！ | NO | robot 46 50 110; box 76 34 44 ink=2
+@ cast ココ mame F Koko
+@ cast だいち daichi K Daichi
+@ cast おばあちゃん yone Q Gran
+@ cast ひな hina M Hina
+@ word えっ | what?!
+@ word じゃあ | well then
+@ word じゃありません | isn't
+@ word お茶[ちゃ] | tea
+@ word だめ | no good
+@ word 昼[ひる] | daytime
+@ word 修理[しゅうり] | a repair
+@ word お店[みせ] | a shop
+@ word 外[そと] | outside
+@ word ごめんなさい | I'm sorry
+@ word 言葉[ことば] | a word
+@ word どうして | why
+@ word から | because
+[xn5livingam wide] Morning. Gran sits at the table and reads a book. Koko watches her. Daichi comes in with a red teacup.
+* noise home
++ lowtable 120 176 90
+yone 44 plain pose=seiza hold,hold hold=book,both,50
+mame 176 plain face=-1
+daichi 270 happy feet=slippers hold,down hold=xn5redcup,l from=right by=walk in=1.2
+だいち> おばあちゃん 、 お茶[ちゃ] ？ | {おばあちゃん Gran}, {お茶 tea}?
+おばあちゃん> いいえ 。 | {いいえ No}.
+daichi sweat
+daichi offR by=walk in=.8
+[xn5livingam wide cut=wipe] Daichi is back with a bag. Gran reads her book.
++ lowtable 120 176 90
+yone 44 plain pose=seiza hold,hold hold=book,both,50
+mame 176 puzzled face=-1
+daichi 270 happy feet=slippers hold,down hold=bag,l from=right by=walk in=1
+だいち> じゃあ 、 かばん ？ | {じゃあ Then} a {かばん bag}?
+おばあちゃん> いいえ 。 | {いいえ No}.
+daichi sweat
+daichi offR by=walk in=.8
+[xn5livingam wide cut=wipe] Now Daichi has an umbrella, in the living room. Gran looks up from her book.
++ lowtable 120 176 90
+yone 44 puzzled pose=seiza hold,hold hold=book,both,50
+mame 176 shock face=1
+daichi 270 happy feet=slippers hold,down hold=xn5umbshut,l,80 from=right by=walk in=1
+だいち> じゃあ … 傘[かさ] ？ | {じゃあ Then}... an {傘 umbrella}?
+yone smug
+おばあちゃん> いいえ 、 いいえ 。 | {いいえ No}, {いいえ#2 no}.
+daichi sad
+daichi offR by=walk in=.8
+* wait .5
+[xn5livingam mid] Koko is alone in front of the clock. It tries the new word very quietly.
+mame 170 puzzled
+ココ> … いいえ 。 | ...{いいえ No}.
+* wait .6
+mame proud
+ココ> いいえ ！ | {いいえ No}!
+* sound sparkle
+* titles
+% いいえ | No
+[xn5livingam wide] The old telephone rings. Koko is standing right next to it, on the cupboard.
+* sound phone-ring
+mame 288 happy g=78
+* sound pick-up
+ココ> いいえ ！ | {いいえ No}!
+* sound put-down
+* wait .5
+daichi 60 shock feet=slippers from=left by=run in=.8
+だいち> えっ ！ … だれ ？ | {えっ What}?! ...{だれ Who} (is it)?
+mame proud
+ココ> 電話[でんわ] さん です 。 | (It) {です is} Mr. {電話 Telephone}.
+% 大[おお]きい 「 いいえ 」 | A Big No
+[xn5livingam wide] Koko stands on the table with its arms crossed. Gran and Daichi look up at it. Daichi has a book.
++ lowtable 170 186 100 back
+mame 170 angry cross,cross g=158
+yone 50 puzzled feet=slippers
+daichi 294 plain feet=slippers out,down hold=book,l,50
+だいち> ココ 、 これ は 、 本[ほん] です よ 。 | {ココ Koko}, {これ this} {です is} a {本 book}.
+ココ> いいえ ！ | {いいえ No}!
+だいち> ココ 、 それ は 、 テーブル です よ 。 | {ココ Koko}, {それ that} {です is} a {テーブル table}.
+ココ> いいえ ！ | {いいえ No}!
+* wait .4
+daichi smug out,down
+[xn5livingam mid] Daichi holds the book out to Koko. He has an idea.
+daichi 96 smug down,hold hold=book,r,70
+mame 236 angry cross,cross
+?> だいち | じゃあ 、 これ は 、 椅子[いす] です か 。 | {じゃあ Then} {です is} {これ this} a {椅子 chair}? | ココ
+- right | いいえ 。 椅子[いす] じゃありません 。 | {いいえ No}. (It) {じゃありません isn't} a {椅子 chair}.
+- near | いいえ 。 椅子[いす] です 。 | {いいえ No}. (It) {です is} a {椅子 chair}. | いいえ ？ … 椅子[いす] です か 。 椅子[いす] じゃありません か 。 | {いいえ No}? ...{です Is} (it) a {椅子 chair}? {じゃありません Isn't} (it) a {椅子#2 chair}?
+- wrong | はい 。 椅子[いす] です 。 | {はい Yes}. (It) {です is} a {椅子 chair}. | えっ 、 はい ？ … じゃあ 、 どうぞ 。 | {えっ What}, {はい yes}? ...{じゃあ Then} {どうぞ have a seat}.
+* wait .4
+[xn5livingam mid] Gran laughs. Now she wants to play, too.
+yone 96 smug
+mame 236 proud cross,cross
+おばあちゃん> あなた は 、 ロボット です か 。 | {です Are} {あなた you} a {ロボット robot}?
+ココ> いいえ ！ | {いいえ No}!
+おばあちゃん> あなた は 、 ココ です か 。 | {です Are} {あなた you} {ココ Koko}?
+ココ> いいえ ！ | {いいえ No}!
+yone happy
+おばあちゃん> じゃあ 、 だれ です か 。 | {じゃあ Then} {だれ who} {です are} (you)?
+mame puzzled down,down
+* wait .8
+ココ> … いいえ … です 。 | ...(I) {です am}... {いいえ No}.
+yone laugh
+おばあちゃん> いいえ さん ！ | Mr. {いいえ No}!
+[xn5livingam wide] The bell rings. Hina comes in and waves. Koko crosses its arms.
+* sound doorbell
+mame 110 proud cross,cross face=1
+yone 48 happy feet=slippers
+hina 226 happy feet=slippers wave,down from=right by=walk in=1.2
+ひな> ココ ！ こんにちは ！ | {ココ Koko}! {こんにちは Hello}!
+ココ> いいえ ！ | {いいえ No}!
+hina puzzled down,down
+* wait .5
+[xn5livingam wide] Hina bends down and looks closely at the small robot.
+mame 130 smug face=1
+yone 48 smug feet=slippers
+hina 196 puzzled feet=slippers pose=crouch
+?> ひな | … あなた は 、 だれ です か 。 | ...{だれ Who} {です are} {あなた you}? | ココ
+- right | ココ です 。 | (I) {です am} {ココ Koko}.
+- near | ココ じゃありません 。 | (I) {じゃありません am not} {ココ Koko}. | えっ ？ じゃあ 、 わたし です か ？ | {えっ Huh}? {じゃあ Then} {です is} (it) {わたし me}?
+- wrong | いいえ です 。 | (I) {です am} {いいえ No}. | いいえ さん ？ … はい 、 いいえ さん ！ | Mr. {いいえ No}? ...{はい Okay}, Mr. {いいえ#2 No}!
+* wait .4
+&= before
+[xn5living wide] The voice from Koko's heart was Gen's. He said "thank you" to Gran. There are two more lights, and they're still dark.
+* clock none
++ lowtable 120 176 90
++ xn5redcup 92 158 80
++ xn5bluecup 148 158 80
+yone 40 happy feet=slippers
+mame 222 happy
+おばあちゃん> 「 あれ 」 は 、 「 ありがとう 」 です 。 | "{あれ That}" {です is} "{ありがとう thank you}."
+&= good | はい ！ | Yes! | You said who you are: ココです. だれ asks for a name, so the answer isn't はい or いいえ.
+^ 「 あなた は 、 だれ です か 」 の 答[こた]え は 、 「 ココ です 」 です 。 「 はい 」 も 「 いいえ 」 も いりません 。
+[xn5livingam mid] Hina stands up again. Koko has its arms crossed, and its mouth is open already.
+mame 100 proud cross,cross
+hina 240 happy
+ひな> ココ は 、 友達[ともだち] です か 。 | {です Is} {ココ Koko} (my) {友達 friend}?
+mame shock down,down
+* wait 1
+ココ> … はい 。 | ...{はい Yes}.
+hina laugh
+mame love
+ココ> はい ！ ！ | {はい Yes}!!
+&= oops for=2 | いいえ さん | Mr. No | いいえです gives "No" as a name. Everybody was very polite about it.
+^ 「 いいえ 」 は 、 名前[なまえ] じゃありません 。 名前[なまえ] は 、 「 ココ 」 です 。
+[xn5livingam wide] Everybody is very polite to Koko. There's a paper name on its chest now, and it says "No".
++ lowtable 120 176 90
+yone 48 smug feet=slippers down,hold hold=xn5redcup,r
+mame 190 puzzled
++ xn5lno 190 158 56
+hina 244 happy feet=slippers
+daichi 308 smug feet=slippers
+おばあちゃん> いいえ さん 、 お茶[ちゃ] です 。 | Mr. {いいえ No}, (here) {です is} {お茶 tea}.
+ひな> いいえ さん 、 こんにちは ！ | {こんにちは Hello}, Mr. {いいえ No}!
+mame shock
+ココ> いいえ ！ いいえ さん じゃありません ！ ココ です ！ | {いいえ No}! (I) {じゃありません am not} Mr. {いいえ#2 No}! (I) {です am} {ココ Koko}!
+&= always
+% 小[ちい]さい 「 いいえ 」 | A Small No
+[xn5livingpre wide cut=fade] Afternoon. Daichi has the repair shop's piece of paper in his hand. Maybe the shop has the other two keys. The big box is on the floor again.
+* noise home
++ xn5openbox 236 190 90
+yone 36 plain feet=slippers
+hina 108 happy feet=slippers
+mame 164 happy face=1
+daichi 300 happy feet=slippers hold,down hold=xn5slip,l,110
+だいち> ココ ！ 修理[しゅうり] の お店[みせ] です ！ | {ココ Koko}! (It) {です is} the {修理 repair} {お店 shop}!
+mame puzzled
+だいち> はい 、 箱[はこ] ！ どうぞ ！ | {はい Here}, the {箱 box}! {どうぞ Go ahead}!
+* noise none
+mame shock
+* wait 1.2
+[xn5livingpre mid] Koko looks at the open box. It doesn't cross its arms.
++ xn5openbox 262 196 120
+mame 120 sad face=1
+* wait 1
+ココ> … いいえ 。 | ...{いいえ No}.
+* mark no
+* wait .8
+[xn5livingpre wide] Daichi laughs. Koko has gone behind Gran.
++ xn5openbox 236 190 90
+mame 24 sad face=1
+yone 60 plain feet=slippers
+hina 134 puzzled feet=slippers
+daichi 300 laugh feet=slippers
+だいち> はい 、 はい 。 いいえ さん 。 | {はい Yes}, {はい#2 yes}. Mr. {いいえ No}.
+yone solemn
+おばあちゃん> だいち 。 | {だいち Daichi}.
+daichi puzzled
+* wait .8
+おばあちゃん> それ は 、 「 いいえ 」 です 。 | {それ That} {です is} a "{いいえ no}."
+* wait 1
+daichi sad
+[xn5livingpre wide] Daichi kneels down on the floor in front of Koko. He isn't laughing now.
+daichi 120 plain pose=seiza
+mame 196 sad face=-1
+だいち> ココ 。 … 箱[はこ] は 、 だめ です か 。 | {ココ Koko}. ...{です Is} the {箱 box} {だめ no good}?
+ココ> … はい 。 | ...{はい Yes}.
+だいち> … どうして ？ | ...{どうして Why}?
+* wait .8
+ココ> 箱[はこ] の 中[なか] は … 夜[よる] です 。 | (In) {中 inside} the {箱 box}... (it) {です is} {夜 night}.
+[xn5zdark close] Inside the shut box. It's black, with one thin line of light at the top.
+* wait 1
+ココ> いつも 、 夜[よる] です 。 | (It) {です is} {いつも always} {夜 night}. | off
+* mark night
+* wait 1.5
+[xn5livingpre mid] Daichi looks down at the floor. He's sorry.
+daichi 100 sad pose=seiza
+mame 244 sad face=-1
+だいち> ココ 。 ごめんなさい 。 | {ココ Koko}. (I'm) {ごめんなさい sorry}.
+* wait .8
+[xn5livingpre mid] Gran puts an arm around Koko.
+yone 130 gentle down,pat
+mame 190 plain
+おばあちゃん> ココ 。 「 いいえ 」 、 ありがとう 。 | {ココ Koko}. {ありがとう Thank you} (for your) "{いいえ no}."
+mame puzzled
+ココ> … 「 いいえ 」 も 、 いい 言葉[ことば] です か 。 | ...{です Is} "{いいえ no}" a {いい good} {言葉 word}, {も too}?
+おばあちゃん> はい 。 いい 言葉[ことば] です 。 | {はい Yes}. (It) {です is} a {いい good} {言葉 word}.
+* wait .8
+[xn5livingpre wide cut=wipe] Daichi has scissors in his hand. The box has a window in its side now, and it has no lid.
++ xn5zwinbox 190 190 110
+daichi 284 happy feet=slippers hold,down hold=scissors,l,50
+mame 110 puzzled face=1
+yone 44 happy feet=slippers
+* sound snap
+だいち> ココ 。 これ は 、 窓[まど] です 。 | {ココ Koko}. {これ This} {です is} a {窓 window}.
+ココ> 箱[はこ] の … 窓[まど] ？ | The {箱 box's}... {窓 window}?
+[xn5livingpre mid] Koko is in the box, and looks out of its window. Light falls on its face.
+mame 170 puzzled g=234 under=1
++ xn5zwinbox 170 201 170
+* wait 1
+mame happy
+ココ> … 夜[よる] じゃありません ！ | ...(It) {じゃありません isn't} {夜 night}!
+mame love
+ココ> 昼[ひる] です ！ | (It) {です is} {昼 day}!
+* sound sparkle
+[xn5livingpre mid] Daichi smiles at Koko. Koko looks out of the window in the box.
+mame 240 happy g=234 under=1
++ xn5zwinbox 240 201 170
+daichi 90 gentle
+だいち> ココ 。 箱[はこ] は 、 だめ です か 。 | {ココ Koko}. {です Is} the {箱 box} {だめ no good}?
+ココ> いいえ ！ | {いいえ No}!
+* mark day
+daichi laugh
+* react daichi laugh
+* wait .8
+&= next | ここ は 、 どこ ？ | Where's Here?
+[xn5zlane wide] Outside, on the street. Daichi carries the box, and Koko looks out of its window with its mouth open.
+* noise birds
+daichi 170 happy hold,hold hold=xn5zcarry,both
+hina 260 happy
+ココ> ここ は … どこ です か ！ | {どこ Where} {です is} {ここ this place}?! | off
+? 箱[はこ] は 、 どうして だめ です か 。 | 箱[はこ] の 中[なか] は 、 いつも 夜[よる] です から 。 | 箱[はこ] は 、 小[ちい]さい 椅子[いす] です から 。 | 箱[はこ] は 、 ひな の 箱[はこ] です から 。
+= night | Koko says 箱の中は、夜です, "inside the box, it's night". It was in there for a long time. | Why doesn't Koko like the box?
+^ 箱[はこ] の 中[なか] は 、 とても 暗[くら]い です 。 ココ は 、 長[なが]い 間[あいだ] 、 箱[はこ] の 中[なか] でした 。
+? 「 箱[はこ] は 、 だめ です か 」 。 「 いいえ ！ 」 。 今[いま] 、 箱[はこ] は 、 だめ です か 。 | いいえ 。 だめ じゃありません 。 | いいえ 。 だめ です 。 | はい 。 だめ です 。
+= day | This いいえ answers "Is the box no good?", so it means the box is fine. It has a window now. | At the end, Koko says いいえ. Is the box no good now?
+^ 「 だめ です か 」 、 「 いいえ 」 。 だめ じゃありません 。 窓[まど] が あります から 、 明[あか]るい です 。
+? 今[いま] 、 箱[はこ] の 中[なか] は 、 夜[よる] です か 。 | いいえ 。 昼[ひる] です 。 | いいえ 。 夜[よる] です 。 | はい 。 夜[よる] です 。
+= day | Daichi cut a window in the box, and light comes in. Koko says 昼です, "It's day". | Is it night in the box now?
+^ だいち さん が 、 ココ の ため に 窓[まど] を 作[つく]りました 。
+~ いいえ is "no", and はい is "yes". After いいえ comes じゃありません: いいえ、椅子じゃありません. To turn down an offer, people usually say something softer than いいえ. Gran and Daichi are family.
+^ 「 いいえ 」 の 後[あと] は 、 「 じゃありません 」 です 。 家族[かぞく] じゃない 人[ひと] に は 、 「 いいえ 、 大丈夫[だいじょうぶ] です 」 と 言[い]います 。

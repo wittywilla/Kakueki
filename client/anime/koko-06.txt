@@ -1,0 +1,237 @@
+# a-koko-6 | N5 | ここ は 、 どこ ？ | Where's Here?
+@ kind anime
+@ series koko 6
+@ subtitles on
+@ about Koko goes outside for the first time, and wants to know where everything is. Then Koko is gone. Daichi asks everybody, "Where's Koko?" In Japanese, that sounds a lot like "Where am I?"
+@ stamp ticket double #2F6F8A #B23A2E | ここはどこ | WHERE'S HERE | robot 46 50 110; map 76 34 44 ink=2
+@ person omawari hair=bob,black skin=3 looks=feminine age=adult top=shirt,sky legs=pants,navy shoes=black
+@ cast ココ mame F Koko
+@ cast だいち daichi K Daichi
+@ cast ひな hina M Hina
+@ cast おまわりさん omawari O Officer
+@ person tetsu hair=short,white skin=3 looks=masculine age=older top=overalls,navy,white shoes=brown glasses=half beard=moustache
+@ cast てつ tetsu C Tetsu
+@ word えっ | what?!
+@ word じゃあ | well then
+@ word じゃありません | isn't
+@ word 外[そと] | outside
+@ word 道[みち] | a street, a road
+@ word 公園[こうえん] | a park
+@ word あそこ | over there
+@ word ここ | here, this place
+@ word すみません | excuse me
+@ word 修理[しゅうり] | a repair
+@ word お店[みせ] | a shop
+@ word ポスト | a mailbox
+@ word げん | Gen, a man's name
+@ word おじいちゃん | Grandpa
+@ word おまわりさん | a police officer
+[xn5zlane wide] Morning, outside. Daichi carries the box down the street. Koko looks out of its window. Hina walks next to them.
+* noise birds
+daichi 150 happy hold,hold hold=xn5zcarry,both from=left by=walk in=1.6
+hina 250 happy from=left by=walk in=1.8
+ココ> 外[そと] ！ 外[そと] です ！ | {外 Outside}! (It) {です is} {外#2 outside}! | off
+ココ> ここ は 、 どこ です か 。 | {どこ Where} {です is} {ここ this place}? | off
+ひな> ここ は 、 道[みち] です 。 | {ここ This place} {です is} a {道 street}.
+ココ> 道[みち] ！ | {道 Street}! | off
+[xn5zhina wide] Across the street there's a house with a red roof and flowers by the door.
+ココ> あそこ は 、 どこ です か 。 | {どこ Where} {です is} {あそこ that place over there}? | off
+ひな> あそこ は 、 わたし の 家[いえ] です 。 | {あそこ That place} {です is} {わたし+の my} {家 house}. | off
+ココ> じゃあ … あそこ は ？ | {じゃあ Then}... {あそこ that place}? | off
+[xn5zhome wide] They all look back at a small old house with a green roof and a round window.
+* wait .6
+だいち> あそこ は 、 ココ の 家[いえ] です 。 | {あそこ That place} {です is} {ココ+の Koko's} {家 house}. | off
+* mark home
+* wait .8
+ココ> … わたし の 家[いえ] ！ | ...{わたし+の My} {家 house}! | off
+* sound sparkle
+* titles
+% ここ は 、 どこ です か | Where's Here?
+[xn5zview close cut=wipe] The street, from Koko's window in the box. There are trees, a bench and a slide.
+ココ> ここ は 、 どこ です か 。 | {どこ Where} {です is} {ここ this place}? | off
+ひな> 公園[こうえん] です 。 | (It) {です is} a {公園 park}. | off
+* wait .5
+ココ> ここ は ？ | And {ここ this place}? | off
+だいち> … 公園[こうえん] です 。 | ...(It) {です is} a {公園 park}. | off
+* wait .5
+ココ> ここ は ？ | And {ここ this place}? | off
+だいち> 公園[こうえん] … 大[おお]きい 公園[こうえん] です 。 | A {公園 park}... (It) {です is} a {大きい big} {公園#2 park}. | off
+[xn5zeki wide cut=wipe] In front of the station. Daichi has put the box down, and rubs his back. Koko stands in the box and looks around.
+* noise crowd
+daichi 292 tired back,down
+mame 130 happy g=188 under=1
++ xn5zwinbox 130 190 110
+hina 214 happy
+?> ココ | ここ は 、 どこ です か 。 | {どこ Where} {です is} {ここ this place}? | ひな
+- right | ここ は 、 駅[えき] です 。 | {ここ This place} {です is} the {駅 station}.
+- near | あそこ は 、 駅[えき] です 。 | {あそこ That place over there} {です is} the {駅 station}. | あそこ ？ … じゃあ 、 ここ は 、 どこ です か 。 | {あそこ Over there}? ...{じゃあ Then} {どこ where} {です is} {ここ this place}?
+- wrong | ここ は 、 家[いえ] です 。 | {ここ This place} {です is} a {家 house}. | 家[いえ] ！ … 大[おお]きい 家[いえ] です ね 。 | A {家 house}! ...(It) {です is} a {大きい big} {家#2 house}, isn't it?
+* wait .4
+mame love
+ココ> あ ！ 時計[とけい] さん ！ | {あ Oh}! Mr. {時計 Clock}!
+[xn5zeki mid] Daichi and Hina look at the piece of paper with the address on it. They don't know where to go.
+daichi 120 puzzled hold,down hold=xn5slip,l,110
+hina 220 puzzled
+だいち> 修理[しゅうり] の お店[みせ] は … どこ です か ？ | {どこ Where} {です is} the {修理 repair} {お店 shop}...?
+ひな> … あそこ ？ | ...{あそこ Over there}?
+だいち> あそこ は … お花[はな] の お店[みせ] です 。 | {あそこ That place} {です is}... a {お花 flower} {お店 shop}.
+* wait .5
+[xn5zeki wide] There's a quiet tick-tock from somewhere. Koko is out of the box, and walks away after it. Nobody sees.
++ xn5zwinbox 130 190 110
+hina 250 puzzled back=1
+daichi 308 puzzled back=1
+mame 60 puzzled
+* sound clock-tick
+ココ> … 時計[とけい] さん ？ | ...Mr. {時計 Clock}?
+* sound clock-tick
+mame offL by=walk in=1.6
+* wait .5
+[xn5zeki wide] The box is empty. Hina points at it.
++ xn5zwinbox 130 190 110
+hina 206 shock out,down face=-1
+daichi 300 puzzled
+* noise none
+ひな> だいち さん ！ ココ は ？ | {だいち Daichi}! (Where is) {ココ Koko}?
+だいち> ここ は 、 駅[えき] です よ 。 | {ここ This place} {です is} the {駅 station}.
+hina angry
+ひな> いいえ ！ 「 ココ 」 ！ | {いいえ No}! "{ココ Koko}!"
+daichi shock
+* react daichi surprised
+* wait .6
+% ココ は 、 どこ です か | Where's Koko?
+[xn5zalley wide] A narrow street with high walls. Koko is there all alone. There's a red mailbox.
+* noise wind
+mame 130 plain
+ココ> 時計[とけい] さん ？ | Mr. {時計 Clock}?
+* wait 1
+mame puzzled
+ココ> ここ は 、 どこ です か 。 | {どこ Where} {です is} {ここ this place}?
+* wait 1
+mame 190 puzzled by=walk
+ココ> … ポスト さん 。 ここ は 、 どこ です か 。 | ...Mr. {ポスト Mailbox}. {どこ Where} {です is} {ここ this place}?
+* wait 1.2
+mame sad
+ココ> だいち さん は 、 どこ です か 。 | {どこ Where} {です is} {だいち Daichi}?
+* wait .8
+[xn5zeki wide] Hina has run ahead to look. Daichi runs to a police officer in front of the station, out of breath.
+* noise crowd
+omawari 250 plain wear=police hat=police
+daichi 130 shock from=left by=run in=.8
+だいち> すみません ！ ココ は 、 どこ です か ！ | {すみません Excuse me}! {どこ Where} {です is} {ココ Koko}?!
+omawari happy
+おまわりさん> ここ は 、 駅[えき] です 。 | {ここ This place} {です is} the {駅 station}.
+だいち> いいえ ！ ココ です ！ | {いいえ No}! (It) {です is} {ココ Koko}!
+おまわりさん> はい 、 ここ です 。 | {はい Yes}, (it) {です is} {ここ here}.
+daichi sweat
+だいち> ココ は 、 ロボット です ！ | {ココ Koko} {です is} a {ロボット robot}!
+omawari puzzled
+おまわりさん> 駅[えき] は 、 ロボット じゃありません よ 。 | The {駅 station} {じゃありません isn't} a {ロボット robot}.
+[xn5zeki mid] The police officer takes out her notebook.
+omawari 236 puzzled wear=police hat=police hold,hold hold=xn5notepad,l,90;pen,r
+daichi 100 sweat
+?> おまわりさん | 「 ココ 」 は 、 何[なん] です か 。 | {何 What} {です is} "{ココ koko}"? | だいち
+- right | ロボット の 名前[なまえ] です 。 | (It) {です is} a {ロボット+の robot's} {名前 name}.
+- near | 名前[なまえ] の ロボット です 。 | (It) {です is} a {名前+の name's} {ロボット robot}. | 名前[なまえ] の ロボット ？ … ロボット の 名前[なまえ] です か 。 | A {名前+の name's} {ロボット robot}? ...{です Is} (it) a {ロボット+の#2 robot's} {名前 name}?
+- wrong | ここ です 。 | (It) {です is} {ここ here}. | はい 。 ここ は 、 ここ です ね 。 | {はい Yes}. {ここ Here} {です is} {ここ#2 here}, isn't it?
+* wait .4
+&= before
+[xn5livingpre mid] Inside the box, it was always night. Daichi listened, and cut a window in it.
+mame 240 happy g=234 under=1
++ xn5zwinbox 240 201 170
+daichi 90 gentle
+ココ> 昼[ひる] です ！ | (It) {です is} {昼 day}!
+&= good | 「 ココ さん ！ 」 | "Koko!" | ロボットの名前です: you said what ココ is. ここ is "here", and ココ is a name. They sound almost the same.
+^ 「 ここ 」 は 、 わたし の いる 所[ところ] です 。 「 ココ 」 は 、 ロボット の 名前[なまえ] です 。 音[おと] は 、 ほとんど 同[おな]じ です 。
+[xn5zeki wide] The police officer understands. She and Daichi call out, with their hands around their mouths.
+omawari 230 happy wear=police hat=police mouth,mouth
+daichi 110 shock mouth,mouth
+おまわりさん> ココ さん ！ ココ さん ！ | {ココ Koko}! {ココ#2 Koko}! | shout
+だいち> ココ ！ どこ です か ！ | {ココ Koko}! {どこ Where} {です are} (you)?! | shout
+&= oops for=2 | ここ 、 ここ 、 ここ | Here, Here, Here | ここです only says "it's here". The officer was very kind, and explained where here is.
+^ 「 ここ です 」 は 、 名前[なまえ] じゃありません 。 「 ロボット の 名前[なまえ] です 」 と 言[い]います 。
+[xn5zeki wide] The police officer has a map as big as a door. There's one big red dot on it. Daichi holds his head.
++ xn5zbigmap 200 186 100
+omawari 288 proud wear=police hat=police out,down
+daichi 80 sweat head,head
+おまわりさん> ここ は 、 ここ です 。 あそこ は 、 あそこ です 。 | {ここ Here} {です is} {ここ#2 here}. {あそこ Over there} {です#2 is} {あそこ#2 over there}.
+だいち> … いいえ … ココ は 、 名前[なまえ] です … ！ | ...{いいえ No}... {ココ Koko} {です is} a {名前 name}...!
+omawari shock
+&= always
+% 時計[とけい] さん 、 時計[とけい] さん | Mr. Clock, Mr. Clock
+[xn5zshopout wide cut=fade] The end of the narrow street. Koko stands in front of an old shop. Its window is full of clocks.
+* noise none
+mame 120 sad from=left by=walk in=1.6
+* sound clock-tick
+* wait .6
+mame shock
+ココ> 時計[とけい] さん 。 … 時計[とけい] さん 。 … 時計[とけい] さん ！ | Mr. {時計 Clock}. ...Mr. {時計#2 Clock}. ...Mr. {時計#3 Clock}!
+* wait .8
+mame puzzled
+ココ> ここ は … どこ です か 。 | {どこ Where} {です is}... {ここ this place}?
+* sound clock-tick
+* wait 1
+mame plain
+ココ> … ここ 。 ここ です 。 | ...{ここ Here}. (It) {です is} {ここ#2 here}.
+* mark here
+* wait .8
+[xn5zshopopen wide] The door of the shop is open. An old man with a white moustache looks out, and then down.
+mame 120 plain face=1
+* sound door-slide
+tetsu 236 plain
+* wait .8
+tetsu shock
+* wait 1
+てつ> … げん さん の ロボット 。 | ...{げん+の Gen's} {ロボット robot}.
+* mark tetsu
+mame shock
+ココ> … げん さん ？ | ...{げん Gen}?
+* wait .8
+[xn5zshopopen wide] Hina runs down the street, and throws her arms up.
+mame 160 puzzled
+tetsu 262 shock
+hina 60 shock from=left by=run in=.8
+ひな> ココ ！ ！ | {ココ Koko}!!
+mame love face=-1
+ココ> ひな さん ！ | {ひな Hina}!
+hina 108 cry by=run
+ひな> ココ は … ここ ！ | {ココ Koko} (is)... {ここ here}!
+mame happy
+ココ> はい ！ ココ は 、 ここ です ！ | {はい Yes}! {ココ Koko} {です is} {ここ here}!
+* sound sparkle
+* wait .8
+[xn5zshopopen wide] Daichi has come too, with the empty box. He looks up at the sign over the door. It says "Repairs".
+mame 160 happy
+hina 108 happy
+tetsu 262 plain
+daichi 44 tired hold,hold hold=xn5zempty,both from=left by=run in=1
+* wait .8
+daichi shock
+だいち> 修理[しゅうり] の … お店[みせ] です ！ | (It) {です is}... the {修理 repair} {お店 shop}!
+* wait .6
+[xn5zshopopen mid] Koko looks up at the old man.
+mame 110 puzzled face=1
+tetsu 236 plain
+ココ> あなた は 、 だれ です か 。 | {だれ Who} {です are} {あなた you}?
+* wait 1
+tetsu gentle
+てつ> … げん さん の 友達[ともだち] です 。 | ...(I) {です am} {げん+の Gen's} {友達 friend}.
+* mark friend
+* wait 1
+&= next | げん さん の 友達[ともだち] | Gen's Friend
+[xn5zshop wide] Inside the shop. There are clocks and radios everywhere, and two chairs. Nobody sits on them.
+* noise none
++ chair 92 186 90
++ chair 236 186 90
+* sound clock-tick
+てつ> げん さん は 、 いつも 、 ここ 。 | {げん Gen} (was) {いつも always} {ここ here}. | off
+? ココ は 、 どこ です か 。 | 修理[しゅうり] の お店[みせ] の 前[まえ] です 。 | 駅[えき] の 時計[とけい] の 中[なか] です 。 | ひな の 家[いえ] です 。
+= here | Koko saw all the clocks in the window and said ここです, "It's here". It was the repair shop from the paper. | Where's Koko now?
+^ ココ は 、 修理[しゅうり] の お店[みせ] の 前[まえ] です 。 だいち さん の 紙[かみ] の お店[みせ] です 。
+? 「 ここ は 、 駅[えき] です 」 。 おまわりさん の 「 ここ 」 は 、 何[なん] です か 。 | 駅[えき] の 前[まえ] です 。 | ロボット の 名前[なまえ] です 。 | 時計[とけい] の 名前[なまえ] です 。
+= here | Daichi asked for Koko, and the officer heard ここ, "here". So she told him where they were. | The officer says ここは、駅です. What does she mean by ここ?
+^ 「 ココ は どこ 」 と 「 ここ は どこ 」 は 、 ほとんど 同[おな]じ 音[おと] です 。
+? お店[みせ] の 人[ひと] は 、 だれ です か 。 | げん さん の 友達[ともだち] です 。 | だいち の おじいちゃん です 。 | 駅[えき] の おまわりさん です 。
+= friend | He says げんさんの友達です, "I'm Gen's friend". He knew the robot at once. | Who's the man in the shop?
+^ お店[みせ] の 人[ひと] は 、 てつ さん です 。 げん さん の 友達[ともだち] です 。
+~ ここ is here, where I am. あそこ is over there, far from us both. どこ asks where. If you're lost, say すみません、ここはどこですか.
+^ 「 ここ 」 、 「 そこ 」 、 「 あそこ 」 、 「 どこ 」 は 、 場所[ばしょ] の 言葉[ことば] です 。 「 これ 」 、 「 それ 」 、 「 あれ 」 、 「 どれ 」 は 、 物[もの] の 言葉[ことば] です 。

@@ -14,6 +14,7 @@ import './anime-sets-n3.js';
 import './anime-sets-n2.js';
 import './anime-sets-n5.js';
 import './anime-sets-n4.js';
+import './anime-sets-new-n5.js';
 const K = '#1B1B1F', W = '#FFFEFA', G = '#C9C8CC', M = '#8C8B92', DOTS = 'url(#dots)', DENSE = 'url(#dense)';
 // Anime draws these same people in colour, in parts that can move on their own. For manga `paint` is null, and every drawing is plain ink.
 let paint = null;

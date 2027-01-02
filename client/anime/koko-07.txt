@@ -1,0 +1,303 @@
+# a-koko-7 | N5 | げん さん の 友達[ともだち] | Gen's Friend
+@ kind anime
+@ series koko 7
+@ subtitles on
+@ about The old man in the repair shop has a chair that nobody sits on. He's been waiting for Gen. And he has something that belongs to Koko.
+@ stamp soft double #7A4A2A #2F6F8A | 友達の椅子 | GEN'S FRIEND | heart 50 52 130; key 50 52 50 ink=2
+@ person tetsu hair=short,white skin=3 looks=masculine age=older top=overalls,navy,white shoes=brown glasses=half beard=moustache
+@ cast ココ mame F Koko
+@ cast だいち daichi K Daichi
+@ cast おばあちゃん yone Q Gran
+@ cast ひな hina M Hina
+@ cast てつ tetsu C Tetsu
+@ cast げん - J Gen
+@ cast ラジオ - L Radio
+@ word えっ | what?!
+@ word じゃあ | well then
+@ word じゃありません | isn't
+@ word おじいちゃん | Grandpa
+@ word げん | Gen, a man's name
+@ word よね | Yone, a woman's name
+@ word 修理[しゅうり] | a repair
+@ word お店[みせ] | a shop
+@ word お茶[ちゃ] | tea
+@ word ここ | here, this place
+@ word すみません | I'm sorry; excuse me
+@ word だめ | no good
+@ word へ | to, for
+@ word ニュース | the news
+@ word 音楽[おんがく] | music
+@ word ラジオ | a radio
+@ word 隣[となり] | next to, the next seat
+@ word 大丈夫[だいじょうぶ] | all right
+@ word 練習[れんしゅう] | practice
+[xn5zshop wide] Inside the repair shop. There are clocks and radios on every shelf. Tetsu opens his arms. Koko, Hina and Daichi look around.
+* noise none
+* sound clock-tick
+tetsu 292 happy out,out
+mame 120 love
+hina 66 happy
+daichi 190 shock
+てつ> どうぞ 、 どうぞ 。 | {どうぞ Come in}, {どうぞ#2 come in}.
+ココ> 時計[とけい] さん ！ 時計[とけい] さん ！ 時計[とけい] さん ！ | Mr. {時計 Clock}! Mr. {時計#2 Clock}! Mr. {時計#3 Clock}!
+tetsu laugh
+てつ> はい 。 修理[しゅうり] の お店[みせ] です 。 | {はい Yes}. (It) {です is} a {修理 repair} {お店 shop}.
+[xn5zshop mid] Tetsu looks at Daichi through his glasses.
+tetsu 240 puzzled
+daichi 100 plain
+?> てつ | あなた は 、 だれ です か 。 | {だれ Who} {です are} {あなた you}? | だいち
+- right | げん さん は 、 わたし の おじいちゃん です 。 | {げん Gen} {です is} {わたし+の my} {おじいちゃん grandpa}.
+- near | わたし は 、 げん さん の おじいちゃん です 。 | {わたし I} {です am} {げん+の Gen's} {おじいちゃん grandpa}. | えっ ？ げん さん の … おじいちゃん ？ ！ | {えっ Huh}? {げん+の Gen's}... {おじいちゃん grandpa}?!
+- wrong | わたし は 、 げん さん です 。 | {わたし I} {です am} {げん Gen}. | … いいえ 。 げん さん は 、 わたし の 友達[ともだち] です 。 | ...{いいえ No}. {げん Gen} {です is} {わたし+の my} {友達 friend}.
+* wait .4
+[xn5zshop mid] Tetsu looks again, and then he claps his hands.
+tetsu 240 puzzled
+daichi 100 plain
+* wait .6
+* sound snap
+tetsu laugh
+てつ> あ ！ あなた が 、 「 あれ 」 ！ | {あ Oh}! {あなた+が You} (are) "{あれ that}"!
+daichi puzzled
+だいち> … 「 あれ 」 ？ | ..."{あれ That}"?
+てつ> はい 。 げん さん の 「 あれ 」 です ！ | {はい Yes}. (You) {です are} {げん+の Gen's} "{あれ that}"!
+daichi sweat
+だいち> わたし も 、 「 あれ 」 … 。 | {わたし I} (was) "{あれ that}," {も too}...
+[xn5zshop wide] Two old chairs stand side by side. Hina walks up to one of them. Tetsu holds up a hand.
++ chair 110 186 90
++ chair 220 186 90
+hina 60 tired
+tetsu 292 plain
+mame 166 plain
+hina 84 happy by=walk
+tetsu shock stop,down
+てつ> あ 、 それ は … げん さん の 椅子[いす] です 。 | {あ Oh}, {それ that} {です is}... {げん+の Gen's} {椅子 chair}.
+hina shock
+hina 50 shock by=walk
+* wait .6
+[xn5zshop mid] Tetsu looks at the empty chair next to him.
++ chair 110 196 130
+tetsu 226 gentle face=-1
+てつ> げん さん は 、 いつも 、 ここ 。 | {げん Gen} (was) {いつも always} {ここ here}.
+* wait 1
+tetsu plain
+てつ> … げん さん は 、 どこ です か 。 | ...{どこ Where} {です is} {げん Gen}?
+* mark where
+* wait 1.5
+[xn5zshop wide] Nobody says anything. Daichi and Hina look at the floor. Koko looks up at Tetsu.
++ chair 142 186 90
++ chair 234 186 90
+daichi 30 sad
+hina 94 sad
+mame 192 plain face=1
+tetsu 284 plain
+* sound clock-tick
+* wait 1.5
+ココ> げん さん は … 写真[しゃしん] です 。 | {げん Gen} {です is}... a {写真 photo}.
+* mark photo
+* wait 1.8
+tetsu sad
+てつ> … 写真[しゃしん] 。 | ...A {写真 photo}.
+* wait 1.2
+てつ> … そう です か 。 | ...{そう I see}.
+* wait 1
+* titles
+% ラジオ | The Radio
+[xn5zshop mid cut=fade] Koko has found a big old radio. It walks around it once, and knocks on it. Tetsu wipes his glasses.
+* sound wood-tap
++ xn5zradio 96 184 130
+mame 170 puzzled face=-1
+tetsu 262 plain
+?> ココ | これ も 、 ロボット です か 。 | {です Is} {これ this} a {ロボット robot}, {も too}? | てつ
+- right | いいえ 。 ラジオ です 。 | {いいえ No}. (It) {です is} a {ラジオ radio}.
+- near | いいえ 。 それ も 、 ロボット です 。 | {いいえ No}. {それ That} {です is} a {ロボット robot}, {も too}. | いいえ ？ … ロボット じゃありません か 。 | {いいえ No}? ...{じゃありません Isn't} (it) a {ロボット robot}?
+- wrong | はい 。 ロボット です 。 | {はい Yes}. (It) {です is} a {ロボット robot}. | わあ ！ 友達[ともだち] です ！ | {わあ Wow}! (It) {です is} a {友達 friend}!
+* wait .4
+&= before
+[xn5zshopopen wide] Koko got lost, and stopped in front of an old shop. The man there knew Gen's robot at once.
+mame 120 puzzled face=1
+tetsu 236 gentle
+てつ> げん さん の 友達[ともだち] です 。 | (I) {です am} {げん+の Gen's} {友達 friend}.
+&= good | げん さん の 音楽[おんがく] | Gen's Music | You said what it is, and the radio could be a radio. も is "too": これも, "this one, too".
+^ 「 も 」 は 、 「 同[おな]じ です 」 の 意味[いみ] です 。 「 これ も 、 ラジオ です か 」 。
+[xn5zshop wide] Music comes out of the radio. Tetsu and Hina dance. Daichi claps.
+* noise none
+* sound music-box
++ xn5zradio 170 186 110
+tetsu 270 happy up,out
+hina 210 laugh up,up
+mame 110 love up,up
+daichi 50 happy front,front
+てつ> げん さん の 音楽[おんがく] です 。 | (It) {です is} {げん+の Gen's} {音楽 music}.
+* react hina hop
+* react mame hop
+* wait 1
+&= oops for=2 | ニュース さん | Mr. News | A ラジオ isn't a ロボット, but it does talk. Koko was very happy for about a minute.
+^ 「 ラジオ 」 は 、 ロボット じゃありません 。 でも 、 声[こえ] が あります 。
+[xn5zshop mid] Koko bows to the radio.
++ xn5zradio 96 184 130
+mame 190 happy face=-1
+ココ> こんにちは ！ ココ です ！ あなた は ？ | {こんにちは Hello}! (I) {です am} {ココ Koko}! And {あなた you}?
+* sound switch-on
+* wait .6
+ラジオ> … こんにちは 。 ニュース です 。 | ...{こんにちは Hello}. (This) {です is} the {ニュース news}. | off
+mame love
+ココ> ニュース さん ！ | Mr. {ニュース News}!
+ラジオ> 今日[きょう] は 、 雨[あめ] です 。 | {今日 Today} (it) {です is} {雨 rain}. | off
+mame puzzled
+ココ> … 雨[あめ] さん です か ？ | ...{です Are} (you) Mr. {雨 Rain}?
+&= always
+% すみません | I'm Sorry
+[xn5zshop wide cut=fade] Later. Tetsu takes something small out of a drawer. It's a key, and its paper tag has a number on it.
+* noise none
+* sound door-slide
+tetsu 250 plain hold,down hold=xn5zkey2,l,60
+mame 146 puzzled face=1
+daichi 90 puzzled
+hina 30 happy
+てつ> げん さん の 鍵[かぎ] です 。 | (It) {です is} {げん+の Gen's} {鍵 key}.
+[tabletop close] The key, close up. The number on its tag is two.
++ xn5zkey2 180 90 220
+* sound keys
+ココ> … 二[に] ！ | ...{二 Two}! | off
+* wait .8
+[xn5zshop mid] Daichi asks Tetsu something. Tetsu nods.
+tetsu 240 plain
+daichi 100 puzzled
+だいち> 箱[はこ] は 、 お店[みせ] の 箱[はこ] です か 。 | {です Is} the {箱 box} the {お店+の shop's} {箱#2 box}?
+tetsu gentle
+てつ> いいえ 。 げん さん の 箱[はこ] です 。 「 よね へ 」 。 | {いいえ No}. (It) {です is} {げん+の Gen's} {箱 box}. "{へ To} {よね Yone}."
+* wait .8
+[xn5zshop wide] Daichi has called Gran. She comes in, out of breath. Tetsu turns around.
+* sound door-slide
+tetsu 214 shock face=-1
+mame 140 happy
+hina 270 happy
+daichi 318 happy
+yone 60 tired from=left by=walk in=1.4
+ココ> おばあちゃん ！ | {おばあちゃん Gran}!
+* wait .8
+[xn5zshop mid] Tetsu and Gran look at each other. Tetsu bows very low.
+yone 100 plain
+tetsu 262 sad
+* wait .8
+おばあちゃん> … てつ さん 。 | ...{てつ Tetsu}.
+tetsu sad pose=bow
+てつ> よね さん 。 … すみません 。 | {よね Yone}. ...(I'm) {すみません sorry}.
+* wait 1.5
+yone gentle
+おばあちゃん> いいえ 。 | {いいえ No}.
+* mark no
+* wait .8
+[xn5zshop mid] Koko looks up at Gran, and then at Tetsu.
+yone 90 gentle
+mame 170 puzzled
+tetsu 260 sad
+ココ> … てつ さん は 、 だめ です か 。 | ...{です Is} {てつ Tetsu} {だめ no good}?
+yone happy
+おばあちゃん> いいえ 、 いいえ 。 … いい 「 いいえ 」 です 。 | {いいえ No}, {いいえ#2 no}. ...(It) {です is} a {いい good} "{いいえ#3 no}."
+* wait .6
+おばあちゃん> てつ さん 、 ありがとう 。 | {ありがとう Thank you}, {てつ Tetsu}.
+tetsu cry
+* wait 1.2
+% 「 ありがとう 」 の 練習[れんしゅう] | Practicing "Thank You"
+[xn5kokoskin close cut=fade] Koko's heart, close up. The key turns in the lock, and light comes out.
++ xn5heartlights 170 100 130 id=h
++ xn5key 170 84 130 id=k
+* wait .6
+* move k 170 84 turn=90 in=.8
+* sound snap
+* wait .5
+* hide h
+* hide k
++ xn5zheartopen2 170 100 110
+* sound music-box
+* wait 1.5
+[xn5zshop wide time=evening] Everybody stands close together around Koko. Its eyes are shut, and there's light in its heart.
+mame 170 sleepy
++ xn5heartglow 170 166 70
+yone 104 plain
+daichi 32 plain
+tetsu 244 plain
+hina 300 plain
+げん> … よね 。 あ … あ … 。 | ...{よね Yone}. Th... th... | off
+yone shock
+* wait .8
+げん> … あれ 。 | ...{あれ That}. | off
+* wait .5
+てつ> げん さん ！ 「 あれ 」 じゃありません ！ 「 ありがとう 」 ！ | {げん Gen}! (It) {じゃありません isn't} "{あれ that}"! "{ありがとう Thank you}"! | off
+* mark practice
+tetsu shock
+ココ> … てつ さん の 声[こえ] ？ ！ | ...{てつ+の Tetsu's} {声 voice}?!
+[xn5zshop mid time=evening] Gran puts her hand over her mouth. Tetsu's face is red.
+yone 100 laugh mouth,down
+tetsu 240 sweat
+げん> はい 、 はい 。 … よね 。 … お茶[ちゃ] ！ | {はい Yes}, {はい#2 yes}. ...{よね Yone}. ...{お茶 Tea}! | off
+てつ> お茶[ちゃ] じゃありません ！ | (It) {じゃありません isn't} {お茶 tea}! | off
+* wait .5
+げん> … 「 あれ 」 は 、 だめ です か 。 | ...{です Is} "{あれ that}" {だめ no good}? | off
+てつ> だめ です ！ | (It) {です is} {だめ no good}! | off
+yone laugh
+* react yone laugh
+* wait .8
+[xn5zshop mid time=evening] Gran laughs so hard that there are tears in her eyes. Tetsu laughs, too.
+yone 110 cry
+tetsu 236 laugh
+げん> … ありが=ありがとう … | ...{ありが Thank}... | off
+* wait .8
+げん> … お茶[ちゃ] 。 | ...{お茶 Tea}. | off
+* wait 1
+yone laugh
+おばあちゃん> はい 、 はい 。 げん さん 。 | {はい Yes}, {はい#2 yes}. {げん Gen}.
+* wait 1.2
+[xn5zshop wide time=evening] Two chairs, side by side. Tetsu holds his hand out to the empty one, and looks at Gran.
++ chair 114 186 90
++ chair 230 186 90
+tetsu 170 gentle out,down face=-1
+yone 50 plain
+mame 296 happy
+てつ> よね さん 。 ここ 、 どうぞ 。 | {よね Yone}. {どうぞ Please}, {ここ here}.
+* wait 1
+おばあちゃん> … げん さん の 椅子[いす] です か 。 | ...{です Is} (it) {げん+の Gen's} {椅子 chair}?
+てつ> はい 。 どうぞ 。 | {はい Yes}. {どうぞ Please}.
+* wait .6
+[xn5zshop wide time=evening cut=fade] Gran sits on one chair, and Tetsu sits on the other. They each have a cup of tea.
++ chair 90 186 90 back
++ chair 184 186 90 back
+yone 90 happy pose=sit face=1 down,hold hold=xn5redcup,r
+tetsu 184 happy pose=sit face=1 down,hold hold=xn5redcup,r
+mame 262 happy face=-1
+* sound slurp
+* wait 1
+おばあちゃん> … ここ は 、 いい です ね 。 | ...{ここ This place} {です is} {いい good}, isn't it?
+てつ> はい 。 いつも 、 ここ 。 | {はい Yes}. {いつも Always} {ここ here}.
+* wait 1
+[xn5kokoskin close] Koko's heart, close up. Two of its three lights are on.
++ xn5zlights2 170 100 130
+* sound ding
+ココ> … 三[さん] ？ | ...{三 Three}? | off
+* wait 1.2
+&= next | 三時[さんじ] です ！ | It's Three O'Clock!
+[xn5living wide time=night] Night in the living room. There are six teacups on the table. Koko comes with one more. The clock on the wall says three.
+* noise none
++ lowtable 120 176 90
++ xn5redcup 84 158 64
++ xn5redcup 98 158 64
++ xn5redcup 112 158 64
++ xn5redcup 126 158 64
++ xn5redcup 140 158 64
++ xn5bluecup 158 158 80
+yone 40 tired feet=slippers
+mame 220 happy hold,down hold=xn5redcup,l
+ココ> 三時[さんじ] です ！ | (It) {です is} {三時 three o'clock}!
+おばあちゃん> … 三時[さんじ] ？ | ...{三時 Three o'clock}?
+? てつ さん の 隣[となり] は 、 だれ の 椅子[いす] です か 。 | げん さん の 椅子[いす] です 。 | ひな の 椅子[いす] です 。 | ラジオ の 椅子[いす] です 。
+= where | Tetsu says げんさんは、いつも、ここ. Gen always sat there, and Tetsu kept his chair. | Whose chair is the one next to Tetsu's?
+^ げん さん は 、 いつも その 椅子[いす] でした 。 今日[きょう] は 、 よね さん が 座[すわ]りました 。
+? 「 すみません 」 。 「 いいえ 」 。 おばあちゃん の 「 いいえ 」 は 、 何[なん] です か 。 | 「 大丈夫[だいじょうぶ] です 」 の 「 いいえ 」 です 。 | 「 てつ さん は 、 だめ です 」 の 「 いいえ 」 です 。 | 「 お茶[ちゃ] は 、 だめ です 」 の 「 いいえ 」 です 。
+= no | After すみません, いいえ means "Not at all". Gran wasn't angry with Tetsu, and she thanked him. | Tetsu says sorry, and Gran says いいえ. What does she mean?
+^ 「 すみません 」 の 後[あと] の 「 いいえ 」 は 、 「 大丈夫[だいじょうぶ] です よ 」 の 意味[いみ] です 。
+? げん さん の 練習[れんしゅう] は 、 何[なん] の 練習[れんしゅう] です か 。 | 「 ありがとう 」 の 練習[れんしゅう] です 。 | お茶[ちゃ] の 練習[れんしゅう] です 。 | 時計[とけい] の 修理[しゅうり] の 練習[れんしゅう] です 。
+= practice | He tried again and again to say ありがとう, and Tetsu helped him. It came out as あれ, and as "tea". | What was Gen practicing in the shop?
+^ げん さん は 、 「 ありがとう 」 の 練習[れんしゅう] を しました 。 てつ さん も 、 一緒[いっしょ] でした 。
+~ も is "too": わたしも, "me, too". When somebody says すみません, いいえ is a kind answer, like "Not at all".
+^ 「 も 」 は 、 「 は 」 の 場所[ばしょ] です 。 「 わたし は 」 、 「 わたし も 」 。 「 すみません 」 に は 、 「 いいえ 」 と 言[い]います 。

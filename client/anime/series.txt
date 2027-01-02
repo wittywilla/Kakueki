@@ -73,6 +73,70 @@
 @ watch in order
 @ season 1 10 | 四番[よんばん] の 電話[でんわ] | The Fourth Phone
 @ about Three people in a basement answer the complaints for a company whose kettles sing. Every Thursday at three, somebody rings to say that hers is singing the wrong song.
+
+## half-past-three | N5 | 三時半[さんじはん] の 玄関[げんかん] | Half Past Three
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme half-past-three
+@ watch in order
+@ season 1 8 | 三[みっ]つ目[め] の ドア | The Third Door
+@ about A baker leaves for work as a night guard comes home. They share an apartment, and three minutes a day. So who's eating the bread?
+
+## koko | N5 | ココ 、 これ は なに ？ | What's This, Koko?
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme koko
+@ watch in order
+@ season 1 8 | げん さん の 「 あれ 」 | What Gen Meant
+@ about A tiny robot arrives in a box, and asks the name of everything in the house. But there's one name it knows already.
+
+## bento | N5 | 机[つくえ] の 上[うえ] の お弁当[べんとう] | The Bento on My Desk
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme bento
+@ watch in order
+@ season 1 8 | 大[おお]きい 子供[こども] | Big Children
+@ about Aoki eats alone at a new job. Then somebody starts leaving lunchboxes on the desk. They're old, they're small, and they've each got a name on them.
+
+## summer | N5 | 夏休[なつやす]み 、 あと 一日[いちにち] | One More Day of Summer
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme summer
+@ watch in order
+@ season 1 8 | 十番[じゅうばん] | Number Ten
+@ about Four friends made a list of ten things to do this summer, and did none of them. It's August 31. And one of the four has something to say before tomorrow.
+
+## mikes-lunch | N5 | ミケ の 昼[ひる]ごはん | Mike's Lunch
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme mikes-lunch
+@ watch in order
+@ season 1 8 | だれ の 昼[ひる]ごはん ？ | Whose Lunch?
+@ about Every day at noon, Mike buys one fish with one coin. And every day, Mike's stomach growls all the way home. So who's eating the fish?
+
+## check-your-pockets | N5 | ポケット を 見[み]て ください | Check Your Pockets
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme check-your-pockets
+@ watch in order
+@ season 1 8 | わたし より | From Me
+@ about At the dry cleaner's, Mei checks everybody's pockets but her own. Then she finds a note in her coat that knows what today is like. It's in her own handwriting, and she doesn't remember writing it.
+
+## the-cat-who-took-the-bus | N5 | バス に 乗[の]った 猫[ねこ] | The Cat Who Took the Bus
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-cat-who-took-the-bus
+@ watch in order
+@ season 1 8 | 右回[みぎまわ]り | Around to the Right
+@ about Every morning, a small orange cat gets on the Number 3 bus, and every day she gets off somewhere new. Chinatsu drives the bus, and she's never late. But she has started to write things down.
+
+## room-405 | N5 | 四百五号室[よんひゃくごごうしつ] の 音[おと] | The Sounds of Room 405
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme room-405
+@ watch in order
+@ season 1 8 | 馬[うま] が います | There's a Horse
+@ about A horse at midnight. Rain on a clear night. Ten people running, and one name on the door. Everybody in the building knows who lives in Room 405, and everybody's wrong.
+
+## the-quiet-drum | N5 | 静[しず]か な 太鼓[たいこ] | The Quiet Drum
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-quiet-drum
+@ watch in order
+@ season 1 8 | 聞[き]く 人[ひと] | The One Who Listens
+@ about The biggest drum in the festival goes to the quietest child in town. Hibiki is scared of everybody looking. But Hibiki can hear things that nobody else can.
+
 ## the-landlords-handbook | N2 | 大家[おおや]さん の 心得[こころえ] | The Landlord's Handbook
 @ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
 @ theme the-landlords-handbook

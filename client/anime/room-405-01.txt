@@ -1,0 +1,247 @@
+# a-room-405-1 | N5 | 夜[よる] の 馬[うま] | A Horse at Night
+@ kind anime
+@ series room-405 1
+@ subtitles on
+@ about There's a new neighbor in Room 405. Nobody has seen them. But at midnight, everybody can hear them, and it sounds a lot like a horse.
+@ stamp hexagon double #2B3A78 #8A4A1E | パカ、パカ | WHO'S THERE? | moon 48 52 120; paw 78 32 40 ink=2
+@ cast もも momo E Momo
+@ cast しげる shigeru C Shigeru
+@ cast ぼたん botan V Botan
+@ cast つばさ tsubasa B Tsubasa
+@ cast だれか takumi S Somebody
+@ word 四百五号室[よんひゃくごごうしつ] | Room 405
+@ word 馬[うま] | a horse
+@ word パカ | the clop of a hoof
+@ word にんじん | a carrot
+@ word みかん | a mandarin orange
+@ word 音[おと] | a sound
+@ word あげる | to give (to somebody)
+@ word くれる | to give (to me)
+@ word もらう | to get, to be given
+@ word 会[あ]いたくない | don't want to meet
+@ word 押[お]しましょうか | shall we press it?
+@ word 荷物[にもつ] | a parcel
+@ word 夜中[よなか] | the middle of the night
+@ word 四階[よんかい] | the fourth floor
+@ word しー | Shh!
+@ word やさしい | kind, gentle
+@ word ベル | a bell
+@ word ほんとう | really, the truth
+@ word もう一回[いっかい] | one more time
+@ word ヒヒーン | Neigh! (a horse)
+@ word 一[ひと]つ目[め] | the first
+@ word 足音[あしおと] | footsteps
+@ word 音羽[おとは] | Otowa, a family name
+@ word こわい | scary, scared
+@ word もも | Momo, a name
+@ word しげる | Shigeru, a name
+@ word ぼたん | Botan, a name
+@ word つばさ | Tsubasa, a name
+[xn5rroom wide time=night] Midnight, in Room 305. Momo sits up on her futon and looks at the ceiling.
+* noise none
++ futon 176 190 100 back
+momo 176 puzzled pose=seiza wear=pajamas
+* wait .8
+* sound clack
+* wait .25
+* sound clack
+* wait .6
+もも> … パカ ？ | ...{パカ Clop}?
+* sound clack
+* wait .2
+* sound clack
+* wait .2
+* sound clack
+* wait .2
+* sound clack
+momo shock
+* react momo surprised
+もも> パカ 、 パカ ？ ！ | {パカ Clop}, {パカ#2 clop}?!
+[xn5rroom mid time=night] Momo opens a yellow notebook and writes in it. The moon is in the window.
+momo 170 proud wear=pajamas hold,out hold=xn5rbook,l,70
+* sound write
+もも> 「 一[ひと]つ目[め] の 音[おと] 。 夜[よる] の 十二時[じゅうにじ] 。 四百五号室[よんひゃくごごうしつ] 。 パカ 、 パカ 。 」 | "{一つ目+の The first} {音 sound}. {十二時 Twelve o'clock} {夜+の at night}. {四百五号室 Room 405}. {パカ Clop}, {パカ#2 clop}."
+* mark horse
+* titles
+% 四階[よんかい] に 、 馬[うま] ？ | A Horse on the Fourth Floor?
+[xn5rentry wide cut=fade] The next morning, by the lift in the entrance. Shigeru, the caretaker, has a broom. Momo runs up to him with her notebook.
+* noise hall
+shigeru 150 happy wear=work hold,down hold=xn2broom,l,90
+momo 60 shock wear=sweats from=left by=run in=.6 down,hold hold=xn5rbook,r,70
+もも> しげる さん ！ 昨日[きのう] の 夜[よる] 、 四百五号室[よんひゃくごごうしつ] の 音[おと] を 聞[き]きました=聞く か 。 | {しげる Shigeru}! Did (you) {聞きました hear} the {音 sound} (from) {四百五号室 Room 405} {昨日+の+夜 last night}?
+shigeru puzzled ear,down hold=none
+しげる> 夜[よる] は 、 これ を 取[と]る から ね 。 何[なに] も 聞[き]こえない=聞こえる よ 。 | (I) {取る take} {これ these} {取る out} {夜 at night}, you know. (I) {聞こえない can't hear} {何+も anything}.
+* wait .4
+* sound lift-ding
+botan 238 proud from=right by=walk in=.8
+ぼたん> 私[わたし] は 、 聞[き]きました=聞く ！ | {私 I} {聞きました heard} (it)!
+[xn5rentry mid] Botan, from Room 404, comes very close. She talks behind her hand, but everybody in the building can hear her.
+botan 232 smug mouth,down
+momo 92 shock wear=sweats
+ぼたん> あれ は ね … 馬[うま] 。 | {あれ That} (is)... a {馬 horse}.
+もも> 馬[うま] ？ ！ | A {馬 horse}?!
+* sound clack
+ぼたん> パカ 、 パカ 。 馬[うま] の 足音[あしおと] 。 | {パカ Clop}, {パカ#2 clop}. A {馬+の horse's} {足音 footsteps}.
+[xn5rentry wide] Shigeru raises one hand, like somebody with a question. Above Botan's head floats an idea: a brown horse, standing in the lift.
++ xn5rhorse 262 112 76
+shigeru 112 puzzled wear=work up,down
+botan 188 proud up,down
+momo 44 puzzled wear=sweats
+しげる> … 四百五号室[よんひゃくごごうしつ] は 、 四階[よんかい] です よ 。 | ...{四百五号室 Room 405} {です is} (on) the {四階 fourth floor}.
+ぼたん> エレベーター で 来[き]ました=来る ！ | (It) {来ました came} {で by} {エレベーター lift}!
+* sound lift-ding
+* wait .6
+もも> … なるほど 。 | ...{なるほど I see}.
+[xn5rentry wide] Tsubasa, from Room 105, rolls up in a wheelchair with a cup of tea. He takes in everybody's parcels.
+tsubasa 74 happy hold,down hold=papercuphot,l,60 from=left by=slide in=.8
+momo 176 happy wear=sweats
+botan 262 smug
+つばさ> おはよう 。 四百五号室[よんひゃくごごうしつ] ？ 荷物[にもつ] が 、 たくさん 来[き]た=来る よ 。 | {おはよう Good morning}. {四百五号室 Room 405}? {たくさん Lots} (of) {荷物 parcels} {来た came}.
+もも> 箱[はこ] の 中[なか] は 、 何[なに] ？ | {何 What} (was) {中 in} the {箱 boxes}?
+つばさ> ああ 、 あれ は ね … | {ああ Oh}, {あれ they} (were)...
+ぼたん> 馬[うま] の ご飯[はん] ！ ！ | The {馬+の horse's} {ご飯 dinner}!! | shout
+* react tsubasa surprised
+tsubasa sweat
+つばさ> … いえ 、 く … | ...{いえ No}, sh...
+ぼたん> 馬[うま] です ！ | (It) {です is} a {馬 horse}!
+tsubasa plain
+* sound slurp
+* wait .8
+[xn5rboard1 close] The notice board in the entrance. A new piece of paper hangs there, with a red pin: "There's a horse in Room 405?"
+* sound write
+しげる> 「 四百五号室[よんひゃくごごうしつ] に 、 馬[うま] が います=いる ？ 」 | "{います Is there} a {馬 horse} {に in} {四百五号室 Room 405}?" | off
+しげる> … 音羽[おとは] さん の 馬[うま] … ？ | ...{音羽+の Otowa's} {馬 horse}...? | off
+* wait .8
+* mark board
+% にんじん 、 一本[いっぽん] | One Carrot
+[xn5rhall wide cut=wipe] That evening, on the fourth floor. Momo walks to the door of Room 405 on tiptoe, with a carrot. Botan looks out of Room 404.
+* noise hall
+momo 196 plain wear=sweats down,hold hold=xn5rcarrot,r,80
+botan 116 puzzled
+ぼたん> … もも ちゃん 。 それ 、 にんじん ？ | ...{もも Momo}. (Is) {それ that} a {にんじん carrot}?
+* react momo surprised
+momo sweat
+もも> … しー ！ | ...{しー Shh}!
+[xn5rhall mid] Botan closes the door behind her and whispers, too.
+botan 96 smug
+momo 232 plain wear=sweats down,hold hold=xn5rcarrot,r,80
+?> ぼたん | その にんじん 、 どう する の ？ | {どう What} (are you) {する doing} (with) {その that} {にんじん carrot}? | もも
+- right | 馬[うま] に あげます=あげる 。 | (I'll) {あげます give} (it) {に to} the {馬 horse}.
+- near | 馬[うま] が くれます=くれる 。 | The {馬 horse} {くれます gives} (it to me). | 馬[うま] が ？ ！ … いい 馬[うま] ね ！ | The {馬 horse} (does)?! ...(What a) {いい nice} {馬#2 horse}!
+- near | 馬[うま] に もらいます=もらう 。 | (I) {もらいます get} (it) {に from} the {馬 horse}. | え 、 馬[うま] に 、 もらう の ？ ！ … 馬[うま] は 、 何[なに] を くれる の ？ | {え Huh}, (you) {もらう get} (it) {に from} the {馬 horse}?! ...{何 What} (does) the {馬#2 horse} {くれる give} (you)?
+* wait .4
+botan happy
+ぼたん> やさしい ね 。 … 馬[うま] は 、 何[なん] と 言[い]う か な 。 | (You're) {やさしい kind}. ...(I) {か+な wonder} {何 what} the {馬 horse} {言う says}.
+[xn5rdoorlow close] The bottom of a door, with light under it. A carrot lies on the floor in front.
++ xn5rcarrotflat 176 168 190
+* wait .6
+* sound clack
+* wait .2
+* sound clack
+* wait .2
+* sound clack
+* wait .2
+* sound clack
+* wait .7
+もも> … いる ！ | ...(It's) {いる there}! | off
+* mark door
+[xn5rhall mid] Momo and Botan hold their breath. In front of them is the doorbell.
+botan 90 shock
+momo 226 shock wear=sweats
+もも> … でも 、 ちょっと 、 こわい です 。 | ...{でも But} (I) {です am} {ちょっと a little} {こわい scared}.
+botan puzzled
+?> ぼたん | … ベル を 押[お]しましょう=押す か 。 | ...{押しましょう+か Shall we press} the {ベル bell}? | もも
+- right | いいえ 。 まだ 、 会[あ]いたくない=会う です 。 | {いいえ No}. (I) {会いたくない don't want to meet} (it) {まだ yet}.
+- near | いいえ 。 まだ 、 会[あ]いません=会う でした=です か 。 | {いいえ No}. Didn't (we) {会いません+でした meet} {まだ yet}? | え ？ … まだ 、 会[あ]って=会う いない=いる よ 。 | {え Huh}? ...(We) {会って+いない haven't met} {まだ yet}.
+- wrong | はい 。 押[お]しましょう=押す 。 | {はい Yes}. {押しましょう Let's press} (it). | … ほんとう に ？ 馬[うま] が 出[で]る よ ？ | ...{ほんとう+に Really}? The {馬 horse} (will) {出る come out}, you know?
+&= good | まだ 、 会[あ]いたくない=会う | Not Ready to Meet It | たい is "want to", and たくない is "don't want to". ましょうか offers to do something, and ましょう says "let's".
+^ 「 会[あ]いたい 」 は 、 「 はい 」 。 「 会[あ]いたくない 」 は 、 「 いいえ 」 です 。
+[xn5rhall wide] Momo and Botan crouch down at the door of Room 405 and listen. Behind it, a man speaks.
+botan 176 puzzled pose=crouch face=1
+momo 304 puzzled wear=sweats pose=crouch face=-1
+* wait .5
+だれか> … もう一回[いっかい] 。 | ...{もう一回 One more time}. | off
+* wait .5
+botan shock
+momo shock
+ぼたん> … 馬[うま] が 、 話[はな]した=話す ！ ！ | ...The {馬 horse} {話した talked}!!
+* sound char-surprised
+* wait .6
+&= oops | ベル を 押[お]しました=押す | They Pressed It | ましょう is "let's", so they really did. When you don't want to do something yet, say まだ and たくない.
+^ 「 押[お]しましょう 」 は 、 「 一緒[いっしょ] に 押[お]す 」 です 。 まだ 会[あ]いたくない とき は 、 「 いいえ 」 です 。
+[xn5rhall wide] Botan presses the bell with one long finger. Momo stands behind her.
+botan 236 sweat down,point face=1
+momo 150 sweat wear=sweats face=1
+* sound doorbell
+* wait 1
+だれか> ヒヒーン ！ ！ | {ヒヒーン Neigh}!! | off
+botan shock
+momo shock
+* react botan surprised
+* react momo surprised
+[xn5rhall wide] The corridor is empty. One brown shoe is left on the floor, and a door slams.
++ xn5rbotanshoe 196 184 100
+* sound running
+* wait .5
+* sound door-close
+* wait .8
+* sound door-open
+だれか> … はい ？ | ...{はい Yes}? | off
+* wait .5
+&= always
+% 朝[あさ] の プレゼント | A Present in the Morning
+[xn5rhall wide cut=fade] The next morning, in front of Room 405. The carrot's gone, and an orange fruit is in its place. Momo picks it up with both hands.
+* noise hall
+momo 212 puzzled wear=sweats
++ xn5rmikan 254 164 60 id=m
+* wait .5
+もも> にんじん が 、 ない ！ | The {にんじん carrot} {ない isn't here}!
+* wait .4
+* hide m
+momo love hold,hold hold=xn5rmikan,both,90
+* sound pick-up
+もも> … みかん ？ 馬[うま] が 、 みかん を くれた=くれる ！ ！ | ...A {みかん mandarin orange}? The {馬 horse} {くれた gave} (me) a {みかん#2 mandarin orange}!! | shout
+[xn5rentry wide] The whole entrance looks at the small orange fruit in Momo's hands.
+momo 172 proud wear=sweats hold,hold hold=xn5rmikan,both,90
+shigeru 110 shock wear=work
+botan 244 smug
+tsubasa 44 puzzled
+しげる> … 馬[うま] に 、 もらった=もらう の ？ | ...(You) {もらった got} (it) {に from} the {馬 horse}?
+もも> はい ！ にんじん を あげました=あげる 。 だから 、 みかん を くれました=くれる ！ | {はい Yes}! (I) {あげました gave} (it) a {にんじん carrot}. {だから So} (it) {くれました gave} (me) a {みかん mandarin orange}!
+ぼたん> 私[わたし] は 、 知[し]って=知る いました=いる 。 | {私 I} {知って+いました knew} (it).
+つばさ> … 馬[うま] は 、 みかん を 買[か]う ？ | ...(Do) {馬 horses} {買う buy} {みかん mandarin oranges}?
+* wait .7
+しげる> … 分[わ]かりました=分かる 。 | ...{分かりました I understand}.
+* mark orange
+[xn5rboard2 close] The notice board. The question mark at the end is crossed out in red. Now it says, "There's a horse in Room 405."
+* sound write
+* wait 1.4
+[xn5rtable close] Somewhere dark, under one lamp: a table, with two wooden bowls upside down, and the green end of a carrot.
+* noise none
+* wait 1
+だれか> … はい 、 もう一回[いっかい] 。 | ...{はい Right}, {もう一回 one more time}. | off
+* sound clack
+* wait .2
+* sound clack
+* wait .2
+* sound clack
+* wait .2
+* sound clack
+* wait 1
+&= next | 四階[よんかい] の 雨[あめ] | Rain on the Fourth Floor
+[xn5rhall wide] Shigeru stands at the door of Room 405 under an open umbrella. It's raining somewhere, but not on him.
+* noise hall
+* sound water-drops
+shigeru 200 puzzled wear=work hold,down hold=umbrella,l,90
+しげる> … 雨[あめ] ？ 中[なか] で ？ | ...{雨 Rain}? {中+で Inside}?
+? ぼたん さん は 、 どうして 「 馬[うま] 」 と 言[い]いました=言う か 。 | パカ 、 パカ と 、 音[おと] が した=する から です 。 | 四階[よんかい] で 、 馬[うま] を 見[み]た=見る から です 。 | つばさ さん が 、 「 馬[うま] 」 と 言[い]った=言う から です 。
+= horse | All that anybody has is a sound in the night. Botan did the rest. | Why did Botan say "a horse"?
+^ ぼたん さん は 、 音[おと] だけ 聞[き]きました 。 馬[うま] は 、 見[み]て いません 。
+? もも は 、 馬[うま] に 何[なに] を あげました=あげる か 。 | にんじん を あげました=あげる 。 | みかん を あげました=あげる 。 | 何[なに] も あげませんでした=あげる 。
+= orange | Momo gave a carrot, and got a mandarin orange. あげる goes away from you, and くれる comes to you. | What did Momo give the horse?
+^ もも は 、 にんじん を あげました 。 それから 、 みかん を もらいました 。
+? しげる さん は 、 どうして 夜[よる] の 音[おと] を 聞[き]きませんでした=聞く か 。 | 夜[よる] は 、 何[なに] も 聞[き]こえない=聞こえる から です 。 | 夜[よる] は 、 この 家[いえ] に いない=いる から です 。 | 夜[よる] は 、 とても 静[しず]か だ から です 。
+= horse | He takes out his hearing aids at night. So he has only heard about the horse. | Why didn't Shigeru hear the sound at night?
+^ しげる さん は 、 夜[よる] 、 耳[みみ] の 「 これ 」 を 取[と]ります 。
+~ あげる is "give" away from you, くれる is "give" to me, and もらう is "get". たくない is "don't want to", and ましょうか is "shall we?"
+^ 「 馬[うま] に あげる 」 、 「 馬[うま] が くれる 」 、 「 馬[うま] に もらう 」 、 「 会[あ]いたくない 」 、 「 押[お]しましょう か 」 。

@@ -40,11 +40,11 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 
 | Step | Series | Japanese | What it's about |
 | --- | --- | --- | --- |
-| 1 | What's This? | これは なに？ | A very small robot arrives in a box and asks the name of everything in the house. |
+| 1 | What's This, Koko? | ココ、これは なに？ | A very small robot arrives in a box and asks the name of everything in the house. (Was *What's This?*, a title real works already use.) |
 | 2 | Mike's Lunch | ミケの ひるごはん | Mike wants one fish. Each day, something stands between them and lunch. |
 | 3 | Ten Little Umbrellas | かさが 十本 | Ten lost umbrellas at a station, each with an owner to find. |
 | 4 | Left, Right, Left | みぎ、ひだり、みぎ | Two children deliver one letter on a street where every house looks the same. |
-| 5 | Good Morning, Goodnight | おはよう、おやすみ | A baker who gets up at three and a night guard share a flat, and only ever meet at the door. |
+| 5 | Half Past Three | 三時半の 玄関 | A baker who gets up at three and a night guard share a flat, and only ever meet at the door. (Was *Good Morning, Goodnight*, a title real works already use.) |
 | 6 | The Color Shop | いろの みせ | A shop sells colors. A gray cat comes in to buy one. |
 | 7 | My Family Is Big | 大きい かぞく | Nine rabbits, one bathroom. |
 | 8 | Sunday Is Closed | 日よう日は 休みです | Maimai arrives everywhere on the day it's closed. |
@@ -54,12 +54,12 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 | 12 | Can You Swim? | およげますか | A penguin who can't swim joins a beginners' class and tells nobody. |
 | 13 | Where's My Right? | わたしの 右は どこ？ | A left shoe looks for its right one across a whole town. *Was The Lost Left Shoe: The Lost Shoe is a picture book.* |
 | 14 | One Photo Left | あと 一枚 | Each photo in an old camera leads Mei to a place in town, and to somebody there. *Was Grandpa's Camera: a short film has that name, and there's a picture book called おじいちゃんの カメラ.* |
-| 15 | Two Bento | おべんとうが 二つ | Somebody leaves a second bento on Haru's desk each day. |
+| 15 | The Bento on My Desk | 机の 上の おべんとう | Somebody leaves an old lunchbox on a new worker's desk each day, with somebody's name on it. (Was *Two Bento*, which is a real picture book's title.) |
 | 16 | The Quiet Drum | しずかな たいこ | A shy child is given the biggest drum in the festival. |
-| 17 | Room 203 | 二〇三ごうしつ | A new neighbor is never seen, only heard. The whole building has a theory. |
+| 17 | The Sounds of Room 405 | 四百五ごうしつの おと | A new neighbor is never seen, only heard. The whole building has a theory. |
 | 18 | The Cat Who Took the Bus | バスに のった ねこ | A driver notices that the same cat gets off somewhere new each day. |
-| 19 | Yesterday's Me | きのうの わたし | Mei finds notes from herself that she doesn't remember writing. |
-| 20 | The Last Day of Summer | 夏の さいごの日 | Four friends have one day to finish everything on their list. |
+| 19 | Check Your Pockets | ポケットを 見てください | Mei finds notes from herself that she doesn't remember writing, and each one knows what today is like. |
+| 20 | One More Day of Summer | 夏休み、あと一日 | Four friends have one day to finish everything on their list, and one of them has something to say. (Was *The Last Day of Summer*, a title real films already use.) |
 
 ## N4
 
