@@ -42,7 +42,7 @@ progress{width:100%;height:10px;accent-color:var(--go)}
 .thumb{position:fixed;inset:auto 0 0;z-index:20;display:flex;gap:1px;padding-bottom:env(safe-area-inset-bottom);background:var(--bar)}.thumb button{display:flex;align-items:center;gap:12px;min-height:54px;padding:0 20px;border:0;background:none;color:#fff;font-family:inherit;font-weight:600;font-size:1rem;line-height:1.2;cursor:pointer}.thumb button:first-child{flex:1}.thumb button+button{border-left:1px solid var(--bar-box)}
 @media(min-width:900px){.thumb{display:none}}
 @media(max-width:899.98px){.top{flex-wrap:wrap;gap:0 14px}.chip{min-height:44px}.top .find,.where{display:none}.leave{margin-left:auto}.room{padding:18px 14px 90px}.btn,.link{min-height:44px}.switch,.radio label{min-height:44px}}
-@media(max-width:559.98px){.top{gap:8px;padding-inline:12px}.chip,.brand .wide{display:none}.leave{font-size:.95rem}}
+@media(max-width:559.98px){.leave .rest{display:none}.top{gap:8px;padding-inline:12px}.chip,.brand .wide{display:none}.leave{font-size:.95rem}}
 @media(max-width:359.98px){.leave .icon{display:none}.brand{gap:8px}}
 @media(pointer:coarse){.btn,.link,.find{min-height:44px}}
 
