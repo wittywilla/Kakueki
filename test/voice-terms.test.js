@@ -20,7 +20,7 @@ test('the recordings are never called CC BY-SA', () => {
 });
 test('Get the voice says whose the recordings are, shows the credits, and links to a page inside the app', () => {
   for (const box of [voiceBox(), voiceTermsNote()]) { const s = text(box); assert.ok(s.includes(LINE[0]), s); for (const c of CREDITS.split(', ')) assert.ok(s.includes(c), c); assert.ok(all(box).some(x => href(x) === '#/credits/voices')); }
-  assert.match(read('client/app.js'), /b === 'voices' \? voiceCredits/); assert.match(read('client/app.js'), /voiceTermsNote\(/); assert.match(read('client/server.js'), /voiceBox\(\)/); assert.match(read('client/getvoice.js'), /return h\('div\.getvoice', box, voiceTermsNote\(\)\)/);
+  assert.match(read('client/app.js'), /b === 'voices' \? voiceCredits/); assert.match(read('client/app.js'), /voiceTermsNote\(/); assert.match(read('client/server-voice.js'), /voiceBox\(\)/); assert.match(read('client/getvoice.js'), /return h\('div\.getvoice', box, voiceTermsNote\(\)\)/);
   for (const f of ['voice-terms.js', 'voice-credits.js']) assert.ok(read('client/sw.js').includes(`'/${f}'`), f + ' has to work offline');
 });
 test('the page has every voice, its summary in both languages, its links and its date', () => {

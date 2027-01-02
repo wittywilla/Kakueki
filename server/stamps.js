@@ -81,7 +81,9 @@ export function createStamps({ sql, tx, Fail, content, name = () => '', marks = 
       return tx(() => ({ made: p.stamps.map(s => { if (!s || typeof s !== 'object' || typeof s.earn?.id !== 'string') throw new Fail(400, 'The stamps with this lesson are damaged.'); s = structuredClone(s); s.earn.id = s.earn.id.replace(/^own([:-])[a-z0-9]{6}/, `own$1${to}`); const pic = s.design?.picture; if (pic) { const got = redraw(p.pictures?.[pic.id]); keepPicture(got); pic.id = got.id; } return save(s).id; }) }));
     },
   };
-  return { settle, show, picture, carry, take, open, locked };
+  // For the desktop app, which fetches pictures from the server it's connected to.
+  const addPicture = (id, png) => { if (!pictureId(id || '')) throw new Fail(400, 'That isn’t a picture.'); keepPicture({ id, png: redraw(png).png }); }, hasPicture = id => !!sql('SELECT 1 FROM stamp_pictures WHERE id=?').get(id);
+  return { settle, show, picture, addPicture, hasPicture, carry, take, open, locked };
 }
 export const carryStamps = (db, moves) => { // ids that were renamed in the course, for stories and everything that’s played
   for (const [a, b] of moves) if (b !== '-' && /^[js]:/.test(a)) for (const { id } of db.prepare("SELECT DISTINCT id FROM stamps WHERE id=?1 OR substr(id,1,length(?1)+1)=?1||':'").all(a)) { const to = b + id.slice(a.length); db.prepare('UPDATE OR IGNORE stamps SET id=? WHERE id=?').run(to, id); db.prepare('DELETE FROM stamps WHERE id=?').run(id); }

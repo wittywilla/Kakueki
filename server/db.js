@@ -7,7 +7,7 @@ export function openDb(dir) {
   if (dir !== ':memory:') mkdirSync(dir, { recursive: true });
   const db = new DatabaseSync(dir === ':memory:' ? ':memory:' : join(dir, 'kakueki.db'));
   db.exec(`
-    PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 3000;
+    PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 3000; PRAGMA secure_delete = ON;
     CREATE TABLE IF NOT EXISTS users(id INTEGER PRIMARY KEY, name TEXT UNIQUE COLLATE NOCASE NOT NULL, pass TEXT NOT NULL, settings TEXT NOT NULL DEFAULT '{}', created INTEGER NOT NULL);
     CREATE TABLE IF NOT EXISTS sessions(token TEXT PRIMARY KEY, user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, expires INTEGER NOT NULL);
     CREATE TABLE IF NOT EXISTS cards(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, item TEXT NOT NULL, skill TEXT NOT NULL, s REAL, d REAL, last INTEGER, due INTEGER, reps INTEGER, lapses INTEGER, rating INTEGER, PRIMARY KEY(user, item, skill)) WITHOUT ROWID;
@@ -26,7 +26,7 @@ export function openDb(dir) {
     CREATE TABLE IF NOT EXISTS reports(id INTEGER PRIMARY KEY, user INTEGER REFERENCES users ON DELETE CASCADE, ts INTEGER NOT NULL, kind TEXT NOT NULL, text TEXT NOT NULL, logs TEXT, status TEXT NOT NULL);
   `);
   // Added after the first test builds. Copies of older databases gain them here.
-  const has = new Set(db.prepare('PRAGMA table_info(users)').all().map(c => c.name)); for (const c of ['salt TEXT', 'recovery TEXT', 'reset TEXT', 'reset_until INTEGER']) if (!has.has(c.split(' ')[0])) db.exec(`ALTER TABLE users ADD COLUMN ${c}`);
+  const has = new Set(db.prepare('PRAGMA table_info(users)').all().map(c => c.name)); for (const c of ['salt TEXT', 'recovery TEXT', 'reset TEXT', 'reset_until INTEGER', 'era TEXT', 'era_at INTEGER', 'era_why TEXT']) if (!has.has(c.split(' ')[0])) db.exec(`ALTER TABLE users ADD COLUMN ${c}`);
   db.exec('CREATE TABLE IF NOT EXISTS secrets(name TEXT PRIMARY KEY, value TEXT NOT NULL)');
   db.exec(STAMPS);
   return db;

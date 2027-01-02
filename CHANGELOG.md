@@ -4,6 +4,9 @@
 
 - **A stamp for every anime episode**, whichever way it ends. It lands on the end screen, and episodes you finished before are already in your book. Finish a whole season for a gold stamp, and a whole series for a big one in rainbow foil. They wait until the last planned episode is out, and the book shows how far along you are.
 - **The stamp book looks and feels like a real one**, with stitched paper pages that turn, colored tabs, washi tape, and ink that's pressed a little unevenly. Every empty place says how to fill it, and the whole book can be read in Japanese only.
+- **Report a problem from any screen** with the speech bubble at the top. It knows where you are, so one tap and **Send** is enough. You always see who will read it, and whether it will be public. [How it works](docs/GUIDE.md#report-a-problem).
+- **Server owners** see the same problem as one entry with a count, can reply, and can send it to GitHub.
+- **Parental controls,** in every app, with or without a server. A PIN protects progress, accounts, servers, saved copies and links that leave the app, and learning stays open. [For parents](docs/PARENTS.md).
 - **A stamp book.** Every stop, line, story, conversation, manga and article now has its own stamp, more than 900 in all, in a book with tabs, pages that turn and a cover you can choose. Stamps for everything you've already done are inside.
 - **Special stamps** in silver, gold and shimmering ink, for whole lines, long runs of study days, and a few surprises. They come from what you do, never from luck.
 - **Server owners can make their own stamps**, with pictures, shapes, inks and words, or a picture of their own. [How to make one](docs/SERVER.md#your-own-stamps).
@@ -46,6 +49,7 @@
 - The guides say plainly that Kakueki is completely free, and that the only thing you could ever pay for is optional support for the developers.
 - **If you have the old Android test app, it has become Kakueki Lite.** Install Lite over it, and it keeps your server and settings. Your progress is on your server, as before. For everything inside, install Kakueki as well.
 - The connect screen says that progress on your device and on a server are separate, and **Study on this device** takes you back. In the desktop app, **Use another Kakueki server…** is now **Connect to a Kakueki server…**, and **Go back to this computer** is **Study on this computer**.
+- **Reset my progress** and **Delete my account** are in Settings. You see what's erased first, and can save a copy. A server's owner can let people do it themselves, ask first, or turn it off. Without a server, you can erase everything on the device. If your app syncs with a server, a reset counts for both, and you can delete your account there and erase the device separately.
 - The guides start with whether you need a server. Most people don't.
 - **Gentle new sounds for games and lessons**, all public domain, Creative Commons or made for Kakueki. **Calmer sounds** in Settings plays fewer of them. **Who made the sounds** lists everyone.
 - **Two new places to practice:** a karaoke place and a drugstore, each with its own games at every level. Work the song tablet, share the microphone, shop by the signs, read a label and hand in a prescription. The app never listens to you sing.

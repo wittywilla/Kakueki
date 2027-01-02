@@ -2,7 +2,8 @@
 import { addProgress, KEEP, noteOf, readProgress, undoProgress } from './progress-file.js';
 
 const HOUR = 3600000, TRIES = 60, COLUMNS = { cards: 'item,skill,s,d,last,due,reps,lapses,rating', writing: 'item,stage,clean,tries,ts', journeys: 'id,best,total,times,last', scenes: 'id,ending,times,last' }, KEYS = { cards: ['item', 'skill'], writing: ['item'], journeys: ['id'], scenes: ['id', 'ending'] };
-export function createLoading({ sql, tx, Fail, moves, courseFor }) {
+// need: refuses when a parent has locked this. changed: the desktop app's copy no longer matches the server it's connected to.
+export function createLoading({ sql, tx, Fail, moves, courseFor, need = () => {}, changed = () => {} }) {
   // brought: what came from a file and hasn't been done here yet, so it gives no points and no stamps. loads: what's needed to undo. Both tables are in db.js.
   const tries = new Map(), fail = m => new Fail(400, m), settingsOf = u => JSON.parse(sql('SELECT settings FROM users WHERE id=?').get(u).settings);
   const rowsOf = u => ({ ...Object.fromEntries(Object.entries(COLUMNS).map(([n, c]) => [n, sql(`SELECT ${c} FROM ${n} WHERE user=?`).all(u)])), settings: settingsOf(u) });
@@ -16,20 +17,21 @@ export function createLoading({ sql, tx, Fail, moves, courseFor }) {
     routes: {
       'GET /api/load': ({ user }) => ({ last: last(user.id) }),
       // check: only say what would happen.
-      'POST /api/load': ({ user, body }) => {
+      'POST /api/load': ({ user, body, token }) => {
+        if (!body.check) need(user, token);
         const { id } = body; if (!body.check && !/^[\w-]{8,64}$/.test(id || '')) throw fail('Something was missing from that. Nothing has changed.');
         if (!body.check && sql('SELECT 1 FROM loads WHERE user=? AND id=?').get(user.id, id)) return { ok: true, again: true, last: last(user.id) }; // sent twice, because the first answer got lost
         busy(user.id); const file = readProgress(body.file, fail), course = courseFor(user), plan = () => addProgress(rowsOf(user.id), file, course, { moves: moves() }); if (body.check) return plan().summary;
         return tx(() => {
           const add = plan(); if (!add.summary.changes) return { ok: true, summary: add.summary, last: last(user.id) }; const now = Date.now();
           save(user.id, { put: add.put, settings: { ...settingsOf(user.id), ...add.settings } }); sql('INSERT INTO loads VALUES(?,?,?,?)').run(user.id, id, now, JSON.stringify(noteOf(id, now, add, marks(user.id)))); for (const m of add.marks) sql('INSERT OR IGNORE INTO brought VALUES(?,?)').run(user.id, m);
-          sql('DELETE FROM loads WHERE user=?1 AND id NOT IN (SELECT id FROM loads WHERE user=?1 ORDER BY ts DESC, id DESC LIMIT ?2)').run(user.id, KEEP); return { ok: true, summary: add.summary, last: last(user.id) };
+          sql('DELETE FROM loads WHERE user=?1 AND id NOT IN (SELECT id FROM loads WHERE user=?1 ORDER BY ts DESC, id DESC LIMIT ?2)').run(user.id, KEEP); changed(user.id); return { ok: true, summary: add.summary, last: last(user.id) };
         });
       },
-      'POST /api/load/undo': ({ user, body }) => tx(() => {
-        const r = newest(user.id), note = r && JSON.parse(r.note); if (!note || note.id !== body.id) throw new Fail(404, 'There\'s nothing to undo here any more.');
+      'POST /api/load/undo': ({ user, body, token }) => tx(() => {
+        need(user, token); const r = newest(user.id), note = r && JSON.parse(r.note); if (!note || note.id !== body.id) throw new Fail(404, 'There\'s nothing to undo here any more.');
         const back = undoProgress(rowsOf(user.id), note); for (const [n, rows] of Object.entries(back.drop)) for (const x of rows) sql(`DELETE FROM ${n} WHERE user=? AND ${KEYS[n].map(k => k + '=?').join(' AND ')}`).run(user.id, ...KEYS[n].map(k => x[k]));
-        save(user.id, back); for (const m of back.marks) sql('DELETE FROM brought WHERE user=? AND mark=?').run(user.id, m); sql('DELETE FROM loads WHERE user=? AND id=?').run(user.id, note.id); return { ok: true, stayed: back.stay, last: last(user.id) };
+        save(user.id, back); for (const m of back.marks) sql('DELETE FROM brought WHERE user=? AND mark=?').run(user.id, m); sql('DELETE FROM loads WHERE user=? AND id=?').run(user.id, note.id); changed(user.id); return { ok: true, stayed: back.stay, last: last(user.id) };
       }),
     },
   };
