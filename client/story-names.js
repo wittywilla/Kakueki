@@ -47,7 +47,7 @@ export const PROPS = w(`
   n3seatickets n3slipper n3micstand n3party n3ricecooker
   n3cookersmall n3cookeropen
   n3notebook n3pencilcase n3pencilnote n3log n3complaint
-  n3cake n3cakeplate n3cakeslice n3present n3torch n3torchoff n3cakebox
+  n3cake n3cakeplate n3cakeslice n3present n3torch n3torchoff n3cakebox n3console n3consoleend n3clock
   n3textbook n3logbook n3dark n3eyes n3beam n3pawcup
   n3redtag n3gloves n3boxlid n3pawpresent
   n5page2 n5thinkl n5thinkr n5pad n5fishbook n5books n5lunch n5quiet n5bigplant
