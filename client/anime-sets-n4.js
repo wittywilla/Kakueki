@@ -75,8 +75,8 @@ add('n4board2', cork(`<g transform="translate(-4 -12)">${page(creases)}</g>` + p
 add('n4board3', cork(`<g transform="translate(-4 -12)">${page(creases)}</g>` + pin(-4, -35) + `<g transform="translate(6 24) rotate(3)">${b(-30, -10, 60, 21, '#FFE27A', 0, 1.6) + L('M-24-4h46M-24 1h42M-24 6h26', 1.5, '#7A6A2E')}</g>` + pin(6, 15) + `<g transform="translate(-30 24) rotate(-4)">${b(-14, -12, 27, 24, '#FFFFFF', 0, 1.6) + L('M-10-4H9M-10 1H9M-10 6H3', 1.5, '#0B6291')}</g>` + pin(-30, 14)), [68, 100]);
 
 // ---------- Episodes 10 and 11: a cake in its box, and an emergency lamp ----------
-// The cake is 名前 and all: one small round cake with a strawberry on top, and a white box with a handle and a name tag.
-add('n4cake', o(0, 24, 40, 8, W, LW) + p('M-26 22V-2q26-12 52 0V22q-26 10-52 0z', '#FFF4DF') + p('M-26 8q26 10 52 0', 'none', 5, '#F7A9B8') + o(0, -3, 26, 7, '#FFFDF6', 1.8) + [-17, 17].map(x => o(x, -5, 5, 3.6, W, 1.4)).join('') + p('M-6-8q-2-12 6-12t6 12q-6 7-12 0z', '#E4434B', 1.8) + p('M-5-19l5 3l5-3l-2-4h-6z', '#5DAA55', 1.4), [42, 32], [0, 20, 76, 0]);
+// One small round cake with a strawberry on top, and a white box with a handle and a name tag.
+add('n4cake', o(0, 24, 40, 8, W, 2.4) + p('M-26 22V-2q26-12 52 0V22q-26 10-52 0z', '#FFF4DF') + p('M-26 8q26 10 52 0', 'none', 5, '#F7A9B8') + o(0, -3, 26, 7, '#FFFDF6', 1.8) + [-17, 17].map(x => o(x, -5, 5, 3.6, W, 1.4)).join('') + p('M-6-8q-2-12 6-12t6 12q-6 7-12 0z', '#E4434B', 1.8) + p('M-5-19l5 3l5-3l-2-4h-6z', '#5DAA55', 1.4), [42, 32], [0, 20, 76, 0]);
 add('n4cakebox', p('M-34-8L-26-22H26L34-8z', '#FFFDF6') + p('M-10-22v-9q10-7 20 0v9', 'none', 3) + b(-34, -8, 68, 38, W, 2, 2.4) + p('M-34 9H34', 'none', 4, '#F7A9B8') + b(-15, -3, 30, 17, '#FFF4DF', 1, 1.6) + say(0, 10, 11, 'メイ', INK), [36, 34]);
 add('n4lamp', p('M-9-20q9-16 18 0', 'none', 2.6) + b(-11, -22, 22, 9, '#3E4A57', 3, 2) + b(-9, -13, 18, 26, '#FFF3A6', 2, 2) + p('M-3-13v26M3-13v26', 'none', 1.2) + b(-12, 13, 24, 10, '#3E4A57', 3, 2), [14, 32], [0, -30, 46, 0]);
 
@@ -108,3 +108,6 @@ SET_PLACES.n4stairs1 = wide => wide ? steps('２', '#D9DEE2') + floor('#CFC9BE')
 // The top of the footbridge: one long window over the tracks, with a handrail under it.
 const bridge = () => all('#D9DEE2') + b(-60, -60, 460, 82, '#4F7FA0', 0, 2.4) + b(-50, 30, 440, 82, '#DDF0F7', 0, 3) + p('M-50 112V92q60-26 130-12t140-4t170 8v28z', '#9CCB8B', 1.6) + L('M-50 104H390M-50 110H390', 1.6, '#8C8B92') + [60, 170, 280].map(x => b(x - 4, 30, 8, 82, '#F4F1EA', 0, 2)).join('') + L('M-60 126H400', 6) + L('M-60 126H400', 2.6, '#F4C24D');
 SET_PLACES.n4bridge = wide => wide ? bridge() + floor('#CFC9BE') : near(bridge());
+// A school hallway: a wide window on the schoolyard, and the door to Mimi's old classroom.
+const hall = () => all('#F3EAD7') + b(20, 26, 168, 62, '#CFEAF5', 1, 2.4) + p('M20 70q50-16 90-6t78-4V88H20z', '#9CCB8B', 1.6) + L('M62 26V88M104 26V88M146 26V88M20 57H188', 2.4, '#F8F4EA') + L('M20 26H188V88H20z', 2.4) + b(-60, 104, 460, 46, '#D9C7A3', 0, 2) + b(226, 34, 66, 116, '#C98B52', 1, 2.6) + b(234, 44, 50, 42, '#E6F3F7', 1, 2) + L('M259 44V86', 2) + b(232, 98, 5, 14, '#5B4630', 1, 1.4) + b(236, 12, 46, 17, W, 1, 2) + say(259, 25, 11, '3年1組', INK);
+SET_PLACES.n4hall = wide => wide ? hall() + floor('#B98F63') : near(hall());

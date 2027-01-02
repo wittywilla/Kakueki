@@ -1,0 +1,245 @@
+# a-n4-9 | N4 | だれ も 書[か]いて いない 看板[かんばん] | A Sign Nobody Wrote
+@ kind anime
+@ series the-next-platform-over 9
+@ subtitles on
+@ about "I can hear," says the page on the notice board, and nobody knows who wrote it. Mei decides to answer. The writer's standing right across the tracks, trying to look like a vending machine.
+@ stamp ticket single #0B6291 #A33A6B | だれの紙？ | I CAN HEAR | paper 46 54 120; bubble 76 36 50 ink=2
+@ cast ミミ mimi G Mimi
+@ cast メイ mei T Mei
+@ cast ケン ken B Ken
+@ cast ソラ kid P Sora
+@ word 看板[かんばん] | a sign
+@ word 紙[かみ] | paper
+@ word 書[か]いて | writing, written
+@ word 聞[き]こえます | can hear, can be heard
+@ word 聞[き]こえません | can't hear
+@ word 忘[わす]れ物[もの] | lost property
+@ word そのまま | just as it is
+@ word 捨[す]てましょう | let's throw away
+@ word 捨[す]てて | throwing away
+@ word みなさん | everybody
+@ word だれか | somebody
+@ word おばけ | a ghost
+@ word うそ | a lie
+@ word つきました | told (a lie)
+@ word 会社[かいしゃ] | a company
+@ word 返事[へんじ] | a reply
+@ word いつでも | any time
+@ word 届[とど]ける | to deliver
+@ word 知[し]らない | not knowing, unknown
+@ word ない | there isn't, don't have
+@ word いない | isn't there (people and animals)
+@ word いた | was, were (people and animals)
+@ word ちゃんと | properly
+@ word うさぎ | a rabbit
+@ word さびしい | lonely
+@ word なくした | lost (something)
+@ word ねこ | a cat
+@ word 出[だ]した | put out, let out
+% だれ の 紙[かみ] ？ | Whose Page Is This?
+[platform close time=dawn] A notice board on platform two. A creased page is pinned in the middle. It says, "I can hear."
+* clock 8:05
+* noise platform
++ n4board 170 92 170
+* wait 2
+[platform wide time=dawn] An old man and a big bear stand reading the notice board. So does a cat.
++ n4board 170 100 92 back
+jii 70 puzzled chin,down
+kumada 262 puzzled cheek,down
+mike 318 puzzled face=-1
+* wait 1
+* sound cat-meow
+* wait 1
+[platform wide time=dawn] Ken stands proudly beside the notice board.
++ n4board 110 100 92 back
+ken 230 proud out,hip wear=uniform hat=rail
+ケン> 忘[わす]れ物[もの] です 。 言[い]う の を 、 忘[わす]れた=忘れる 言葉[ことば] です 。 | It's lost property. Somebody forgot to say it.
+* wait .6
+ken happy
+ケン> 「 ケン の 冗談[じょうだん] が 、 聞[き]こえます=聞こえる 」 と いう 意味[いみ] か な 。 | Maybe it means, "I can hear Ken's jokes."
+* wait 1
+! シーン
+* wait .5
+[station wide time=dawn] On platform one, a drinks machine has long ears. They're shaking.
++ vending 170 132 124
+mimi 170 plain
++ vending 170 132 124
+* wait .8
+ミミ> どうして 、 あそこ に ある の ！ | What's it doing over there?! | think
+* titles
+[platform wide time=dawn] Mei walks up to the notice board.
++ n4board 110 100 92 back
+mei 240 puzzled chin,down from=right by=walk wear=overcoat hat=sun
+メイ> 「 聞[き]こえます=聞こえる 」 … 。 何[なに] が ？ だれ が ？ | "I can hear"... Hear what? Who can?
+* wait .6
+mei plain down,down
+* wait .6
+メイ> … 何[なん] だ か 、 さびしい 字[じ] だ な 。 | ...It looks like lonely handwriting, somehow. | whisper
+[station close time=dawn] Mimi peeks out.
+mimi C shock ears=up wear=scarf
+* wait .6
+mimi sad
+ミミ> … さびしい 、 字[じ] 。 | ...Lonely handwriting. | think
+* wait .8
+[station wide time=dawn] Ken is back on platform one, with a broom. Mimi comes out from behind the drinks machine.
++ vending 60 132 124
+mimi 150 sweat wear=scarf
+ken 260 plain down,hold hold=mop,r,70 from=right by=walk wear=uniform hat=rail
+?> ケン | あの 紙[かみ] 、 もう 、 捨[す]てましょう=捨てる か 。 | Should I throw that page away now? | ミミ
+- right | いいえ 、 そのまま に して=する ください 。 | No, please leave it just as it is.
+- near | いいえ 、 そのまま 捨[す]てて=捨てる ください 。 | No, please throw it away just as it is. | え ？ 「 いいえ 」 です か ？ 「 はい 」 です か ？ | Huh? Is that a no or a yes?
+- wrong | はい 、 すぐ 捨[す]てて=捨てる ください 。 | Yes, throw it away right now. | でも … みなさん 、 好[す]き みたい です よ ？ | But... everybody seems to like it.
+* wait .5
+% 知[し]らない 人[ひと] へ | To Somebody I Don't Know
+[platform wide time=day cut=fade] The platform is empty now. Mei stands at the notice board with a pen.
+* clock 10:20
+* noise birds
++ n4board 110 100 92 back
+mei 220 plain hold,down hold=pen,l,70 wear=overcoat hat=sun
+* wait .8
+メイ> … だれ も 、 いない=いる よ ね 。 | ...There's nobody here, right? | whisper
+* sound cloth
+* wait .6
+メイ> 「 聞[き]こえる 人[ひと] へ 。 わたし の 話[はなし] も 、 聞[き]いて=聞く くれます=くれる か 」 。 | "To the person who can hear: would you listen to me, too?" | whisper
+* wait 1
+[platform close time=day] A yellow note is pinned under the page now.
++ n4board2 170 92 170
+* wait 1.6
+[station wide time=evening cut=wipe] Evening. Mimi gets home from work, and stops on platform one. Sora is sitting on the bench.
+* clock 18:05
+* noise platform
++ bench 90 156 120 back
+kid 90 plain pose=sit face=1
+mimi 250 tired hold=bag,l from=right by=walk wear=scarf
+* wait .6
+ソラ> うさぎ さん 。 返事[へんじ] が 、 来[き]た=来る よ 。 | You've got an answer.
+mimi shock
+ミミ> えっ 。 … どうして 、 わたし だ と … 。 | What? ...How did you know it was me...?
+* wait .5
+[station close time=evening] Sora points at their own ear, and grins.
+kid C smug down,ear k=3.1 g=391
+ソラ> わかる よ 。 | I just knew.
+* wait .8
+[station mid time=evening] Mimi looks across the tracks with their ears up.
+mimi 170 puzzled ears=up wear=scarf
+ミミ> 何[なん] て 、 書[か]いて=書く あった=ある ？ | What does it say?
+ソラ> 「 わたし の 話[はなし] も 、 聞[き]いて=聞く くれます=くれる か 」 。 | "Would you listen to me, too?" | off
+* wait .8
+mimi cry
+* wait .8
+ミミ> … うん 。 | ...Yes. | whisper
+[station wide time=evening] Mimi has written something in their sketchbook. Sora leans over to see.
+mimi 200 plain hold,hold hold=sketchbook,both,80 wear=scarf
+kid 120 puzzled chin,down
+?> ソラ | 何[なん] て 、 返事[へんじ] する の ？ | What are you going to answer? | ミミ
+- right | 聞[き]こえます=聞こえる 。 いつでも 、 話[はな]して=話す ください 。 | I can hear you. Please talk to me any time.
+- near | 聞[き]こえます=聞こえる 。 いつでも 、 話[はな]して=話す います=いる 。 | I can hear you. I'm always talking. | え ？ うさぎ さん 、 声[こえ] 、 小[ちい]さい のに ？ | Huh? But you've got such a quiet voice.
+- wrong | 聞[き]こえません=聞こえる 。 話[はな]さないで=話す ください 。 | I can't hear. Please don't talk to me. | … うそ だ 。 | ...That's a lie.
+* wait .5
+mimi plain
+ミミ> … これ 、 お願[ねが]い して=する も いい ？ | ...Would you take this over for me? | whisper
+kid proud
+ソラ> 届[とど]ける の は 、 得意[とくい] だ よ 。 | Delivering things is my specialty.
+&= before
+[platform wide time=evening] Ken picks up a creased page. It says, "I can hear."
+* noise crickets
+ken 200 puzzled hold,hold hold=n4creased,both,80 wear=uniform hat=rail
+ケン> … ごみ 、 じゃない 。 | ...This isn't trash.
+&= good | いちばん 小[ちい]さい 声[こえ] | The Smallest Voice | 話してください is "please talk", and 話しています is "I'm talking". One little ending decides who's listening. Mimi chose to be the one who listens.
+^ 「 話[はな]して ください 」 は 、 相手[あいて] に お願[ねが]い する 言葉[ことば] です 。 「 話[はな]して います 」 は 、 自分[じぶん] が 今[いま] して いる こと です 。 ミミ は 、 「 聞[き]く 人[ひと] 」 に なりました 。
+[platform wide time=evening] Sora stands on tiptoe at the notice board and pins up the answer. Mike the cat watches.
+* noise crickets
++ n4board3 160 100 92 back
+kid 80 proud down,up
+mike 260 plain face=-1
+* sound stamp-thud
+* wait 1
+ソラ> … よし 。 | ...There.
+* sound cat-meow
+* wait 1
+&= oops | ねこ の 意見[いけん] | The Cat's Opinion | 話してください is "please talk", and 話しています is "I'm talking". The answer wandered a little on its way to the board, but Sora made sure it got there.
+^ 「 話[はな]して ください 」 と 「 話[はな]して います 」 は 、 短[みじか]い 言葉[ことば] です が 、 意味[いみ] は 違[ちが]います 。 返事[へんじ] は 少[すこ]し 遠回[とおまわ]り しました が 、 ソラ が ちゃんと 届[とど]けました 。
+[platform wide time=evening missed=1] Ken holds his hands out in front of the notice board. He's guarding it from himself.
+* noise crickets
++ n4board 170 100 92 back
+ken 270 sweat out,out wear=uniform hat=rail
+ケン> 捨[す]てない=捨てる 。 … 捨[す]てる 。 … 捨[す]てない=捨てる ！ | Don't throw it away. ...Throw it away. ...Don't!
+* wait .8
+[station wide time=evening missed=2] Sora is counting Mimi's words on their fingers.
+mimi 220 puzzled wear=scarf
+kid 120 puzzled hold,hold
+ソラ> うさぎ さん 、 今日[きょう] 、 話[はな]した=話す の 、 三回[さんかい] だけ だ よ 。 | You've only talked three times today, you know.
+* wait .8
+[platform wide time=evening] A cat is asleep right under the notice board. Sora can't reach the pins.
+* noise crickets
++ n4board 170 100 92 back
+mike 170 sleepy pose=curl
+kid 70 sad down,out
+* wait .8
+ソラ> … すみません 。 そこ 、 いい です か 。 | ...Excuse me. Could I get through?
+* wait .5
+* sound cat-meow
+mike happy
+* wait .8
+&= always
+% 声[こえ] に 出[だ]した こと | The Thing She Said Out Loud
+[platform wide time=evening cut=fade] The next evening. Mei is at the notice board, all by herself.
+* clock 18:04
+* noise crickets
++ n4board3 110 100 92 back
+mei 230 shock hold,hold hold=memo,both,84 wear=overcoat hat=sun
+メイ> 「 いつでも 、 話[はな]して=話す ください 」 … 。 | "Please talk to me any time"...
+* wait .8
+mei sad hold=none down,down
+* wait .8
+[platform mid time=evening] Mei is sure that she's alone. She takes a breath.
+* noise none
+mei 170 sad wear=overcoat hat=sun
+* wait 1
+* mark lie
+メイ> … わたし 、 うそ を 、 つきました=つく 。 | ...I told a lie. | whisper
+* wait 1
+* camera in to=mei zoom=1.4 in=2
+メイ> 会社[かいしゃ] は 、 もう 、 ない ん です 。 | I don't have a job any more. | whisper
+* wait .8
+メイ> だれ に も 、 言[い]えなくて=言う 。 | And I haven't been able to tell anybody. | whisper
+mei cry
+* wait 1.2
+[station wide time=evening] Across the tracks, Mimi has just gotten home. They stand very still, with their ears up.
+* clock 18:05
+mimi 190 shock ears=up hold=bag,l wear=scarf
+* wait 1.2
+mimi sad
+ミミ> … 教[おし]えて=教える くれた=くれる 。 | ...She told me. | think
+* wait .8
+ミミ> でも 、 メイ さん は 、 わたし だ と 、 知[し]らない=知る 。 | But she doesn't know that it's me. | think
+* wait 1
+[platform wide time=evening] Mei bows to the notice board. She's smiling a little.
++ n4board3 110 100 92 back
+mei 240 happy pose=bow wear=overcoat hat=sun
+メイ> … 聞[き]いて=聞く くれて=くれる 、 ありがとう 。 | ...Thank you for listening. | whisper
+* wait 1
+[station close time=evening] Tears run down Mimi's cheeks.
+mimi C cry ears=down wear=scarf
+* wait 1.6
+&= next | メイ の 誕生日[たんじょうび] ケーキ | Mei's Birthday Cake for One
+[platform wide time=dawn] There's a cake box on bench seven. Nobody's there.
+* noise platform
++ bench 196 156 120 back
++ n4seven 246 128 90 back
++ n4cakebox 176 138 70
+* wait 1
+[station close time=dawn] Mimi has seen somebody.
+mimi C shock ears=up wear=scarf
+ミミ> … あの 人[ひと] 、 声[こえ] が 、 メイ さん に 似[に]て=似る いる 。 | ...That person's voice sounds just like Mei's. | think
+? ソラ は 、 どうして 返事[へんじ] の こと を ミミ に 教[おし]えました=教える か 。 | 紙[かみ] を 書[か]いた=書く の は ミミ だ と わかった=わかる から です 。 | ミミ の 名前[なまえ] が 紙[かみ] に あった=ある から です 。 | ケン が ソラ に 頼[たの]んだ=頼む から です 。
+= | Sora is the one person who knows about Mimi's ears. 聞こえます was all the clue they needed. | Why did Sora tell Mimi about the answer?
+^ ソラ は 、 ミミ が 何[なん]でも 聞[き]こえる こと を 、 知[し]って います 。 だから 、 「 聞[き]こえます 」 と いう 字[じ] を 見[み]て 、 すぐ に わかりました 。
+? メイ は 、 看板[かんばん] の 前[まえ] で 、 何[なに] を 話[はな]しました=話す か 。 | 会社[かいしゃ] が もう ない こと です 。 | 新[あたら]しい 会社[かいしゃ] が 決[き]まった=決まる こと です 。 | 帽子[ぼうし] を なくした=なくす こと です 。
+= lie | 会社は、もう、ないんです。It's the first time she's said it aloud. | What did Mei tell the notice board?
+^ メイ は 、 「 うそ を つきました 。 会社[かいしゃ] は 、 もう ない ん です 」 と 言[い]いました 。 声[こえ] に 出[だ]した の は 、 初[はじ]めて です 。
+? ミミ は 、 どうして 泣[な]いた=泣く の です か 。 | メイ が 、 ミミ に 話[はな]した=話す と 知[し]らない=知る から です 。 | ソラ が 返事[へんじ] を なくした=なくす から です 。 | 電車[でんしゃ] が 遅[おく]れた=遅れる から です 。
+= | Mimi got what they'd hoped for: Mei told them her secret. But she was talking to a stranger. | Why did Mimi cry?
+^ メイ は 、 知[し]らない 人[ひと] に 話[はな]した と 思[おも]って います 。 聞[き]いて いた の が ミミ だ と 、 知[し]りません 。 だから 、 ミミ は つらく なりました 。
+~ そのままにする is "leave it as it is", and そのまま捨てる is "throw it away as it is". そのまま only says that nothing changes, so the verb after it decides everything.
+^ 「 そのまま 」 は 、 「 今[いま] と 同[おな]じ で 、 変[か]えない 」 と いう 意味[いみ] です 。 「 そのまま に する 」 と 「 そのまま 捨[す]てる 」 は 、 全然[ぜんぜん] 違[ちが]います 。

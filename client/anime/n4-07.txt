@@ -1,0 +1,288 @@
+# a-n4-7 | N4 | ソラ の 遠回[とおまわ]り | Sora's Long Way Round
+@ kind anime
+@ series the-next-platform-over 7
+@ subtitles on
+@ about Sora's school is a five-minute walk away, so why are they always at the station? Everybody wants to know, and everybody asks. That turns out to be the problem.
+@ stamp wavy dotted #0B6291 #A33A6B | ソラの遠回り | 4 MINUTES | clock 50 54 110; note 76 30 40 ink=2
+@ cast ミミ mimi G Mimi
+@ cast メイ mei T Mei
+@ cast ケン ken B Ken
+@ cast ソラ kid P Sora
+@ word 遠回[とおまわ]り | the long way around
+@ word 歩[ある]いて | on foot, walking
+@ word 五分[ごふん] | five minutes
+@ word 四分[よんぷん] | four minutes
+@ word 四分間[よんぷんかん] | for four minutes
+@ word お腹[なか] | stomach
+@ word 宿題[しゅくだい] | homework
+@ word 聞[き]かない | not asking
+@ word 聞[き]かないで | don't ask
+@ word 話[はな]したく | wanting to talk
+@ word 静[しず]か | quiet
+@ word にぎやか | lively, noisy
+@ word うるさい | noisy, too loud
+@ word うるさく | noisy
+@ word しーっ | shh
+@ word ふう | phew
+@ word いっぱい | full of, lots of
+@ word だけ | only
+@ word 貸[か]して | lending
+@ word 普通[ふつう] | usually, normal
+@ word 放送[ほうそう] | an announcement
+@ word 三年生[さんねんせい] | third grade, a third grader
+@ word いた | was, were (people and animals)
+@ word うさぎ | a rabbit
+@ word いい | good, okay
+@ word 片方[かたほう] | one (of a pair)
+@ word あげる | to do for somebody, to give
+@ word まもなく | soon, shortly
+@ word まいります | is coming (humble)
+@ word あはは | haha
+@ word えー | aww
+@ word っ | (a gasp)
+@ word なんでも | (なんでもない) nothing
+@ word はくしょん | achoo
+@ word みます | try (doing)
+@ word アルミ缶[かん] | an aluminum can
+@ word ー | (a long vowel)
+@ word 朝[あさ]ごはん | breakfast
+@ word 来[き]ます | comes
+@ word 聞[き]いた | heard
+% 質問[しつもん] 、 質問[しつもん] 、 質問[しつもん] | Questions, Questions, Questions
+[station wide time=dawn] Sora sits on a bench with their hands over their ears.
+* clock 8:07
+* noise platform
++ bench 200 156 120 back
+kid 200 sad ear,ear pose=sit
+* wait 1
+[station wide time=dawn] Ken comes running. Sora is still sitting on the bench.
++ bench 200 156 120 back
+kid 200 sad ear,ear pose=sit
+ken 90 shock out,down from=left by=run wear=uniform hat=rail
+* sound running
+ケン> ソラ さん ！ お腹[なか] が 痛[いた]い です か ？ 頭[あたま] です か ？ | Sora! Does your stomach hurt? Is it your head?
+* wait .5
+ken puzzled chin,down
+ケン> 宿題[しゅくだい] です か ！ | Is it homework?!
+* sound pop
+kid angry
+ソラ> … なんでも ない 。 | ...It's nothing.
+* wait .6
+[platform wide time=dawn] Across the tracks, Mei holds up a sign.
+mei 180 puzzled hold,hold hold=memo,both wear=overcoat hat=sun
+メイ> ソラ さん 、 どう した=する の ？ 学校[がっこう] は ？ 朝[あさ]ごはん は ？ | Sora, what's wrong? What about school? Did you have breakfast? | write
+* wait .6
+[station close time=dawn] Sora frowns.
+kid C angry k=3.1 g=391
+ソラ> … なんでも ない って 、 言[い]った=言う のに 。 | ...I said it was nothing.
+* titles
+[station wide time=dawn] Mimi watches from the other end of the platform. Ken is scratching his head.
+mimi 110 puzzled hold=bag,l wear=scarf
+ken 240 puzzled head,down wear=uniform hat=rail
+ケン> ソラ さん の 学校[がっこう] は 、 歩[ある]いて=歩く 五分[ごふん] です よ 。 | Sora's school is a five-minute walk from home, you know.
+* wait .4
+ケン> 駅[えき] に 来[く]る と 、 二十分[にじゅっぷん] かかります=かかる 。 どうして でしょう 。 | Coming by the station takes twenty. I wonder why they do it.
+* wait .6
+ミミ> … 聞[き]いて=聞く みよう=みる 。 | ...I'll try asking. | think
+mimi proud
+ミミ> わたし 、 この 前[まえ] 、 初[はじ]めて=初めて 質問[しつもん] が できた=できる から 。 | I did manage to ask somebody a question the other day. | think
+% 四分間[よんぷんかん] | Four Minutes
+[station wide time=dawn cut=wipe] Mimi walks up to the bench where Sora is sitting.
+* clock 8:08
++ bench 220 156 120 back
+kid 220 sad ear,ear pose=sit
+mimi 110 happy hold=bag,l from=left by=walk wear=scarf
+* sound footsteps
+ミミ> あの … 。 | Um... | whisper
+* wait .4
+kid angry
+* wait .8
+[station close time=dawn] Mimi's ears turn. They hear something.
+* noise none
+mimi C plain ears=up wear=scarf
+* sound heartbeat
+* wait .6
+ミミ> … 息[いき] が 、 とても 速[はや]い 。 | ...They're breathing really fast. | think
+ミミ> 質問[しつもん] は 、 今[いま] 、 音[おと] と 同[おな]じ だ 。 | Right now, a question's just more noise. | think
+* wait .8
+[station wide time=dawn] Mimi sits down on the bench next to Sora, and says nothing at all.
++ bench 190 156 140 back
+kid 222 puzzled ear,ear pose=sit
+mimi 152 plain pose=sit wear=scarf
+* wait 1.6
+kid plain down,down
+* wait 1
+ソラ> … 聞[き]かない=聞く の ？ | ...Aren't you going to ask?
+?> ソラ | みんな 、 聞[き]く よ 。 「 どう した=する の ？ 」 って 。 | Everybody asks. "What's wrong?" | ミミ
+- right | 話[はな]したく=話す なったら=なる 、 話[はな]して=話す 。 | Tell me if you ever feel like it.
+- near | 話[はな]したく=話す なくて も 、 話[はな]して=話す 。 | Tell me even if you don't feel like it. | えー … 。 話[はな]したくない=話す のに ？ | Aww... Even if I don't want to?
+- wrong | いい よ 。 ケン さん に 聞[き]く から 。 | That's okay. I'll ask Ken. | だめ ！ ケン さん 、 声[こえ] が 大[おお]きい もん 。 | No! Ken's so loud.
+* wait .5
+[station mid time=dawn] Ken marches in with a microphone.
+* noise platform
+ken 170 proud down,hold hold=mic,r,70 from=right by=walk wear=uniform hat=rail
+* sound footsteps
+ケン> 元気[げんき] が ない とき は 、 冗談[じょうだん] です ！ 大[おお]きい 声[こえ] で … | When you're feeling down, you need a joke! A nice loud one...
+[station wide time=dawn] Mimi jumps up with their hands out to stop Ken.
+mimi 130 shock out,out wear=scarf
+ken 260 shock down,hold hold=mic,r,70 wear=uniform hat=rail
+* sound record-scratch
+?> ケン | お客様[きゃくさま] ？ ソラ さん の ため に 、 何[なに] を したら=する いい です か 。 | Is something wrong? What should I do for Sora? | ミミ
+- right | 静[しず]か に して=する あげて=あげる ください 。 | Please be quiet, for Sora's sake.
+- near | 静[しず]か に させて=する ください 。 | Please make Sora be quiet. | え ？ ソラ さん は 、 もう 静[しず]か です よ ？ | Huh? But Sora's already quiet.
+- wrong | もっと 、 にぎやか に して=する ください 。 | Please make it livelier. | はい ！ … え 、 本当[ほんとう] に いい ん です か ？ | Yes! ...Wait, are you sure?
+* wait .4
+ken plain
+ケン> … わかりました=わかる 。 やって=やる みます=みる 。 | ...I see. I'll try. | whisper
+% しーっ | Shh
+[platform wide time=dawn] Ken holds up a sign for Mei. He has one hand over his mouth.
+* clock 8:09
+* noise none
+mei 250 puzzled wear=overcoat hat=sun
+ken 110 smug hold,mouth hold=memo,l wear=uniform hat=rail
+ケン> しーっ 。 四分間[よんぷんかん] 、 お願[ねが]い します=する 。 | Shh. Four minutes, please. | whisper
+* wait .5
+mei smug pat,mouth
+メイ> … はい 。 | ...Okay. | whisper
+* wait .6
+[station wide time=dawn] Mimi holds out a red hat to Sora on the bench. It has a flap for one ear.
++ bench 220 156 120 back
+kid 220 puzzled pose=sit
+mimi 120 happy down,hold hold=n4flaps,r,84 wear=scarf
+* sound cloth
+ミミ> わたし が 、 作[つく]って=作る いる 帽子[ぼうし] 。 まだ 、 片方[かたほう] だけ 。 | I'm making this. It's only got one flap so far. | whisper
+* wait .5
+ソラ> … 片方[かたほう] で 、 いい 。 | ...One's enough.
+* wait .6
+[station mid time=dawn] Sora puts on the hat. Their shoulders slowly come down.
+kid 170 plain hat=ears k=2.2 g=290
+* wait 1
+kid sleepy
+ソラ> … ふう 。 | ...Phew.
+* wait 1.2
+[station wide time=dawn] Sora and Mimi sit side by side on the bench. Nobody speaks.
+* clock 8:10
++ bench 190 156 140 back
+kid 222 sleepy pose=sit hat=ears
+mimi 152 plain pose=sit wear=scarf
+* mark quiet
+* wait 2.4
+[platform wide time=dawn] Mei stands perfectly still, with both hands over her mouth.
+mei 180 smug mouth,mouth wear=overcoat hat=sun
+* wait 1.6
+[station wide time=dawn] Ken has the microphone in his hand. He's sweating from the effort of saying nothing.
+* clock 8:11
+ken 180 sweat mouth,hold hold=mic,r,70 wear=uniform hat=rail
+* wait 1.4
+! ぷるぷる
+* wait 1
+ケン> … まもなく 、 電車[でんしゃ] が 、 まいります=まいる … 。 | ...The train will be arriving soon... | whisper
+* wait .8
+&= before
+[station wide] Sora stares at a big bin of lost umbrellas. Ken is very pleased with himself.
+* noise rain
+kid 90 shock
+ken 280 happy hip,out wear=uniform hat=rail
++ n4umbrellas 190 148 100
+ソラ> 早[はや]く 、 言[い]って=言う よ ー ！ | You could've said so sooner!
+&= good | 静[しず]か な 放送[ほうそう] | The Quietest Announcement | してあげる is "do it for somebody", and させる is "make somebody do it". Mimi asked Ken to do something for Sora, and didn't ask Sora for anything at all.
+^ 「 静[しず]か に して あげる 」 は 、 ソラ の ため に 自分[じぶん] が 静[しず]か に する こと です 。 「 静[しず]か に させる 」 は 、 ほか の 人[ひと] を 静[しず]か に する こと です 。 ミミ は 、 何[なに] も 聞[き]かないで 、 隣[となり] に いました 。
+[station wide time=dawn] Sora holds up a small sign for Ken to see.
+kid 110 happy hold,hold hold=memo,both hat=ears
+ken 240 plain wear=uniform hat=rail
+ソラ> ケン さん 、 かっこいい 。 | You're cool, Ken. | write
+* wait .5
+ken cry
+ケン> … っ ！ | ...!
+* react ken surprised
+* wait .8
+&= oops | くしゃみ の 力[ちから] | The Power of a Sneeze | してあげる is "do it for somebody", and させる is "make somebody do it". A few words went astray, but four people still did their best to be quiet.
+^ 「 して あげる 」 は 人[ひと] の ため に する こと で 、 「 させる 」 は ほか の 人[ひと] に させる こと です 。 少[すこ]し 間違[まちが]えました が 、 みんな 、 ソラ の ため に 静[しず]か に しました 。
+[station wide time=dawn missed=1] Sora edges away from Mimi along the bench.
++ bench 190 156 140 back
+kid 236 puzzled pose=sit hat=ears
+mimi 138 sweat pose=sit wear=scarf
+ソラ> … まだ 、 聞[き]かないで=聞く ね 。 | ...Don't ask me yet, okay?
+* wait .8
+[station wide time=dawn missed=2] Ken whispers into the microphone, as softly as he can.
+ken 170 smug down,hold hold=mic,r,70 wear=uniform hat=rail
+ケン> … アルミ缶[かん] の 上[うえ] に … | ...A mandarin on a... | whisper
+ソラ> しーっ ！ | Shh! | off
+ken shock
+* wait .6
+[platform wide time=dawn] Mei's nose twitches. She holds it shut with both hands.
+mei 180 sweat mouth,mouth wear=overcoat hat=sun
+* wait 1
+メイ> は … は … はくしょん ！ | Ah... ah... achoo!
+* sound boing
+* wait .5
+[station close time=dawn] Sora laughs.
+kid C laugh hat=ears k=3.1 g=391
+ソラ> あはは ！ | Haha!
+* react kid laugh
+* wait .6
+&= always
+% うるさい ね | That Sounds Noisy
+[station wide time=dawn] Sora swings their legs on the bench beside Mimi.
+* noise birds
++ bench 190 156 140 back
+kid 222 plain pose=sit hat=ears
+mimi 152 plain pose=sit wear=scarf
+* wait .6
+ソラ> 家[いえ] は 、 音[おと] が いっぱい 。 学校[がっこう] も 、 音[おと] が いっぱい 。 | Home's full of noise. School's full of noise, too.
+* wait .4
+ソラ> ここ だけ 、 電車[でんしゃ] が 来[く]る 前[まえ] 、 四分[よんぷん] 、 静[しず]か な の 。 | But here, before the train comes, it's quiet for four minutes.
+* wait .8
+[station close time=dawn] Mimi listens.
+mimi C happy wear=scarf
+ミミ> … うん 。 | ...Mm-hm. | whisper
+* wait .6
+[station close time=dawn] Sora looks up.
+kid C puzzled hat=ears k=3.1 g=391
+ソラ> うさぎ さん は 、 耳[みみ] が 大[おお]きい ね 。 … 全部[ぜんぶ] 、 聞[き]こえる の ？ | You've got big ears. ...Do you hear everything?
+[station close time=dawn] Mimi goes stiff.
+* noise none
+mimi C shock ears=up wear=scarf
+* sound heartbeat
+* wait 1.2
+mimi sad ears=down
+ミミ> … うん 。 全部[ぜんぶ] 。 | ...Yes. Everything. | whisper
+* wait 1
+[station close time=dawn] Sora thinks about it.
+kid C plain hat=ears k=3.1 g=391
+* wait .8
+* mark noisy
+ソラ> … それ は 、 うるさい ね 。 | ...That sounds noisy.
+* wait 1
+[station wide time=dawn] Sora takes off the hat and holds it out to Mimi.
++ bench 190 156 140 back
+kid 222 happy hold,down hold=n4flaps,l,84 pose=sit
+mimi 152 shock pose=sit wear=scarf
+ソラ> はい 。 貸[か]して=貸す あげる 。 | Here. You can borrow it.
+* wait .8
+mimi cry
+* wait 1
+[station close time=dawn] Mimi wears the red hat. Their long ears stick straight out of the top.
+* noise birds
+mimi C cry wear=scarf hat=ears
+ミミ> 三年生[さんねんせい] の とき 、 だれ も 、 そう 言[い]って=言う くれなかった=くれる 。 | In third grade, nobody ever said that to me. | think
+* wait 1.2
+&= next | 三年生[さんねんせい] の とき 、 聞[き]いた こと | What Mimi Heard in Third Grade
+[class wide time=evening] A classroom in the evening. A small Mimi stands there alone.
+mimi 170 sad ears=down k=.8 g=190
+* sound clock-tick
+* wait .8
+[station close] Mimi, today.
+mimi C sad wear=scarf
+ミミ> わたし は 、 聞[き]いて=聞く しまった=しまう 。 | I heard something I shouldn't have. | think
+? ソラ は 、 どうして 駅[えき] に 来[き]ます=くる か 。 | 四分間[よんぷんかん] 、 静[しず]か だ から です 。 | 学校[がっこう] が 駅[えき] の 中[なか] に ある から です 。 | ケン の 冗談[じょうだん] が 好[す]き だ から です 。
+= quiet | 電車が来る前、四分、静かなの。Home and school are both full of noise. | Why does Sora come to the station?
+^ ソラ の 家[いえ] も 学校[がっこう] も 、 音[おと] が いっぱい です 。 でも 、 駅[えき] は 、 電車[でんしゃ] が 来[く]る 前[まえ] の 四分間[よんぷんかん] 、 静[しず]か です 。
+? ミミ が した=する こと の 中[なか] で 、 何[なに] が ソラ を 一番[いちばん] 助[たす]けました=助ける か 。 | 何[なに] も 聞[き]かないで=聞く 、 隣[となり] に いた こと です 。 | 大[おお]きい 声[こえ] で 話[はな]した=話す こと です 。 | 学校[がっこう] に 電話[でんわ] した=する こと です 。
+= | Everybody else asked what was wrong. Mimi sat down and said nothing, and that's when Sora began to talk. | What did Mimi do that helped Sora the most?
+^ みんな は 、 ソラ に たくさん 質問[しつもん] しました 。 ミミ は 、 何[なに] も 聞[き]かないで 、 隣[となり] に 座[すわ]りました 。 だから 、 ソラ は 自分[じぶん] から 話[はなし] を 始[はじ]めました 。
+? ミミ は 、 どうして 最後[さいご] に 泣[な]いた=泣く の です か 。 | ソラ が 、 ミミ の 気持[きも]ち を わかって=わかる くれた=くれる から です 。 | ソラ に 帽子[ぼうし] を 取[と]られた=取る から です 。 | 電車[でんしゃ] に 乗[の]れなかった=乗る から です 。
+= noisy | When people found out what Mimi can hear, they left. Sora only thought about what it must be like: それは、うるさいね。 | Why did Mimi cry at the end?
+^ 今[いま] まで 、 ミミ の 耳[みみ] の こと を 知[し]った 人[ひと] は 、 離[はな]れて いきました 。 でも 、 ソラ は 「 それ は 、 うるさい ね 」 と 言[い]って 、 ミミ の 気持[きも]ち を 考[かんが]えて くれました 。
+~ 静かにする is "be quiet". Add あげる and it's a kindness: 静かにしてあげる, "be quiet for somebody". Add させる and it's an order: 静かにさせる, "make somebody be quiet".
+^ 「 静[しず]か に する 」 に 「 あげる 」 を つける と 、 人[ひと] の ため に する と いう 意味[いみ] に なります 。 「 させる 」 を つける と 、 ほか の 人[ひと] に それ を して もらう 、 強[つよ]い 言葉[ことば] に なります 。
