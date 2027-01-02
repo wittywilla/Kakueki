@@ -1,0 +1,345 @@
+# a-heart-2 | N2 | 紙[かみ]づまり | Paper Jam
+@ kind anime
+@ series one-stop-at-a-time 2
+@ subtitles first
+@ about After three months' leave, Nishimura is back at the office, and everybody is so careful that nobody will let them do a thing. Not even fix the copier.
+@ stamp ticket double #3F6EA8 #D2485A | 紙づまり | DO NOT PULL | receipt 50 52 120; clock 78 34 60 ink=2
+@ cast 西村 shiori L Nishimura
+@ cast 三浦 daichi K Miura
+@ cast 相川 jun A Aikawa
+@ cast 田辺 emi O Tanabe
+@ word 紙[かみ]づまり | a paper jam
+@ word つかわれ | being shown (too much concern)
+@ word もらえない | can't get, not be allowed to
+@ word 多[おお]すぎて | being too much
+@ word 休[やす]めない | can't rest
+@ word コピー機[き] | a copier
+@ word いました | was (people and animals)
+@ word いた | was (people and animals)
+@ word いて | being, staying (people and animals)
+@ word いない | not be there (people and animals)
+@ word 強[つよ]く | hard, strongly
+@ word たたく | to hit, to tap
+@ word むり | by force, unreasonable
+@ word お体[からだ] | your health (polite)
+@ word 慣[な]らして | getting (oneself) used to
+@ word 慣[な]らされて | being tamed, being made used to
+@ word いく | go on doing
+@ word よかった | I'm glad, was good
+@ word お気[き] | care, concern (polite)
+@ word づかい | showing (concern)
+@ word ガガガ | crunch, grind
+@ word 左下[ひだりした] | bottom left
+@ word 軽[かる]く | lightly
+@ word 病[や]み上[あ]がり | only just recovered from an illness
+@ word 振[ふ]る舞[ま]う | to behave, to act
+@ word 至[いた]る | to reach, right down to (with まで)
+@ word いきません | can't (after わけには)
+@ word いろいろ | various things
+@ word 説明書[せつめいしょ] | a manual, instructions
+@ word 遠慮[えんりょ]なく | without holding back, freely
+@ word 正午[しょうご] | noon
+@ word 当番制[とうばんせい] | a system of taking turns
+@ word 悪気[わるぎ] | ill will, meaning harm
+@ word 接[せっ]すれば | if (I) behave toward
+@ word わからなくて | not knowing
+@ word うれしい | happy
+@ word 放[ほう]って | leaving alone
+@ word 木曜[もくよう] | Thursday
+@ word すまない | I'm sorry (plain)
+@ word 助[たす]かる | to be a help
+@ word あれば | if there is
+@ word 直[なお]せなかった | couldn't fix
+@ word つまった | got jammed
+@ word お疲[つか]れさま | good work today
+@ word しれません | might (after かも)
+@ word トン | a light tap
+@ word おくれて | a little late, behind
+% 九時[くじ] 五分[ごふん] 前[まえ] | Five to Nine
+[liftopen wide time=dawn] Nishimura stands alone in an open elevator, holding a bag. They don't get out.
+* clock 8:55
+* noise none
++ h2floor 170 55 100 back
+shiori 170 sweat hold=bag,l wear=work
+* wait 1.4
+西村> 三[さん]か月[げつ] ぶり の 会社[かいしゃ] 。 たった 十歩[じゅっぽ] が 、 遠[とお]い 。 | The office, after three months. Ten steps, and it feels so far. | think
+* sound lift-ding
+* wait .8
+西村> … 今日[きょう] は 、 二時[にじ] まで 。 二時[にじ] まで で いい 。 | ...Only until two today. I just have to do until two. | think
+shiori plain
+* wait .6
+shiori offR by=walk in=1.8
+* wait .6
+[office wide] The office. Aikawa, Tanabe and Miura jump to their feet at once. Nishimura stops short.
+* noise office
+shiori 44 puzzled hold=bag,l wear=work
+jun 150 shock wear=work
+emi 226 shock wear=work
+daichi 300 sweat wear=suit
+* react jun hop
+相川> お 、 おはよう ございます ！ | G-good morning! | shout
+emi sweat
+田辺> しっ 。 声[こえ] が 大[おお]きい 。 | Shh. Not so loud. | whisper
+相川> おはよう ございます … 。 | Good morning... | whisper
+三浦> 自然[しぜん] に 、 だ 。 自然[しぜん] に 振[ふ]る舞[ま]う ん だ 。 | Naturally, now. Just act natural. | whisper
+相川> 自然[しぜん] に 、 と 言[い]われて=言う も … 。 | "Natural"? That's easy to say... | whisper
+* camera in to=shiori zoom=1.9 in=0
+* wait 1
+西村> … 図書館[としょかん] みたい 。 | ...It's like a library. | think
+* titles
+% お気[き] づかい なく | Please Don't Trouble Yourself
+[office mid] Nishimura sits at their desk. There's nothing on it at all.
+* clock 9:10
+* noise office
++ desk 210 192 116
+shiori 92 puzzled pose=sit wear=work
+emi 292 happy wear=work face=-1
+田辺> 仕事[しごと] は 、 全部[ぜんぶ] こっち で やって=やる おいた=おく から 。 ゆっくり 座[すわ]って=座る いて ね 。 | We've done all your work for you. You just sit and take it easy.
+* wait 1
+西村> … 全部[ぜんぶ] 、 です か 。 | ...All of it?
+田辺> メール の 返信[へんしん] から 、 会議[かいぎ] の 資料[しりょう] に 至[いた]る まで ね 。 | Everything from answering your email right down to the meeting papers.
+西村> … わたし の ペン まで ない ん です けど 。 | ...Even my pen is gone.
+?> 田辺 | それ より 、 お体[からだ] は もう すっかり いい の ？ | Never mind that. Are you completely better now? | 西村
+- right | まだ 途中[とちゅう] です が 、 少[すこ]し ずつ 体[からだ] を 慣[な]らして=慣らす いく つもり です 。 | I'm still on the way, but I'm planning to ease back in bit by bit.
+- near | まだ 途中[とちゅう] です が 、 少[すこ]し ずつ 体[からだ] を 慣[な]らされて=慣らす いく つもり です 。 | I'm still on the way, but I'm planning to be tamed bit by bit. | え 、 だれ に ？ | Huh? Tamed by whom?
+- wrong | はい ！ もう 完全[かんぜん] に 元通[もとどお]り です ！ | Yes! I'm completely back to how I was! | よかった ！ じゃあ 、 この 山[やま] も 、 お願[ねが]い しちゃおう=する か な 。 | Great! Then maybe I can hand you this whole pile, too.
+emi happy
+田辺> 途中[とちゅう] 、 か 。 … うん 、 わかった=わかる 。 | On the way. ...Right. Got it.
+[office wide] A loud crunch. An old copier blinks red. Aikawa and Miura stand in front of it with their heads in their hands.
+* noise office
++ h2copierjam 226 190 130
+* sound machine-button
+* sound crash
+! ガガガ
+jun 136 shock head,head wear=work
+daichi 308 sweat head,head wear=suit
+三浦> … また か 。 今週[こんしゅう] 、 五回目[ごかいめ] だ ぞ 。 | ...Again? That's five times this week.
+shiori 44 happy from=left by=walk wear=work
+西村> 見[み]ましょう=見る か 。 この 子[こ] は 、 左下[ひだりした] を 軽[かる]く … | Shall I take a look? With this one, you gently tap the bottom left...
+jun 136 shock stop,stop
+相川> だめ です ！ 無理[むり] しないで=する ください ！ | No! Please don't push yourself!
+相川> 病[や]み上[あ]がり の 方[かた] に 、 そんな こと を させる=する わけ に は いきません=いく ！ | You've only just recovered! We can't possibly let you do that!
+* wait .8
+daichi plain down,down
+三浦> そう だ 。 西村[にしむら] さん は … その 、 座[すわ]って=座る いて くれ=くれる 。 | That's right. Nishimura, you... well, just stay in your seat.
+* camera in to=shiori zoom=1.9 in=0
+shiori plain
+* wait 1.2
+西村> 紙[かみ]づまり に 、 無理[むり] も 何[なに] も ない と 思[おも]う けど 。 | I don't see how a paper jam could be pushing myself. | think
+% 正午[しょうご] | Noon
+[cafe mid cut=wipe] Lunch. Nishimura sets down a glass of water and a sheet of tablets. Aikawa, across the table, stops moving.
+* clock 12:20
+* noise cafe
++ table 170 190 110
++ glass 132 174 90
++ pudding 208 166 66
+shiori 72 plain down,hold hold=h2meds,r wear=work
+jun 268 sweat wear=work
+* sound label-peel
+* wait 1
+相川> あ 、 それ … 。 | Oh, is that...
+西村> うん 、 昼[ひる] の 分[ぶん] 。 当分[とうぶん] は 続[つづ]ける こと に なって=なる いる の 。 | Yes, the midday one. I'll be taking it for a good while yet.
+* wait 1.4
+jun plain
+* wait .8
+相川> … この プリン 、 半分[はんぶん] いかが です か 。 | ...Would you like half of this pudding?
+shiori puzzled
+西村> 朝[あさ] から 楽[たの]しみ に して=する いた ん じゃない の ？ | Haven't you been looking forward to it since this morning?
+相川> 楽[たの]しみ に して=する いた から こそ 、 半分[はんぶん] な ん です 。 | I have. That's exactly why it's only half.
+shiori happy
+西村> … うん 。 半分[はんぶん] で いい 。 | ...Okay. Half will do.
+jun happy
+[corridor mid] Miura sees Nishimura coming down the corridor, and turns round at once.
+* noise none
+daichi 232 plain wear=suit
+shiori 60 plain from=left by=walk wear=work
+* wait .5
+西村> あ 、 三浦[みうら] さん … 。 | Oh, Miura...
+daichi shock
+三浦> あっ 、 会議[かいぎ] が … 。 失礼[しつれい] ！ | Oh! I've got a meeting... Excuse me!
+daichi offR by=run
+* wait 1
+shiori sad
+西村> 会議[かいぎ]室[しつ] は 、 逆[ぎゃく] です けど 。 | The meeting room's the other way. | whisper
+* wait .8
+?? 西村[にしむら] さん が 今[いま] 、 一番[いちばん] 困[こま]って=困る いる の は 、 何[なん] です か 。 | 気[き] を つかわれ=つかう すぎて 、 何[なに] も させて=する もらえない=もらえる こと です 。 | 仕事[しごと] が 多[おお]すぎて 、 昼[ひる] も 休[やす]めない=休める こと です 。 | 相川[あいかわ] さん に プリン を 取[と]られた=取る こと です 。
+= | Everybody means well, but they won't let Nishimura do anything. 〜させてもらえない is "not be allowed to". | What's troubling Nishimura most right now?
+^ みんな 親切[しんせつ] です が 、 西村[にしむら] さん に は 何[なに] も させて くれません 。 「 〜させて もらえない 」 は 、 したい の に 許[ゆる]して もらえない と いう 意味[いみ] です 。
+% 当番[とうばん] | Taking Turns
+[office wide] The office is empty. The copier is still blinking red. Nishimura looks left, looks right, and creeps up to it.
+* clock 13:10
+* noise none
++ h2copierjam 226 186 130 back
+shiori 60 smug from=left by=walk in=1.6 wear=work
+西村> … 久[ひさ]しぶり 。 元気[げんき] だった=元気 ？ | ...Long time no see. How have you been? | whisper
+* sound printer
+* wait .8
+西村> そう 。 わたし も 、 まあまあ 。 | I see. Me too, so-so. | whisper
+shiori 158 happy down,reach pose=crouch
+* sound wood-tap
+* wait .8
+* sound paper
+shiori 130 puzzled hold,hold hold=h2rota,both pose=stand
+[tone close] A crumpled sheet of paper. It's a schedule, with a name for each day: whose turn it is to talk to Nishimura.
+* noise none
++ h2rota 170 104 170
+* mark rota
+* wait 1.6
+西村> 「 西村[にしむら] さん に 話[はな]しかける 係[かかり] 」 … ？ | "Nishimura conversation duty"...? | off
+* wait 1.2
+西村> … わたし 、 当番制[とうばんせい] な ん です か 。 | ...So people take turns with me? | off
+[office mid] Aikawa stands in the doorway with a cup of coffee, and has seen everything. Nishimura holds up the crumpled sheet.
+* noise office
++ doorway 272 190 120 back
+jun 272 shock down,hold hold=coffee,r wear=work
+shiori 84 plain hold,hold hold=h2rota,both wear=work
+* wait 1
+?> 相川 | わ 、 悪気[わるぎ] は なかった=ない ん です ！ どう 接[せっ]すれば=接する いい か 、 わからなくて=わかる … 。 | W-we didn't mean any harm! We just didn't know how to be around you... | 西村
+- right | 気持[きも]ち は うれしい 。 でも 、 次[つぎ] から は 直接[ちょくせつ] 聞[き]いて=聞く くれる=くれる ？ | I appreciate the thought. But next time, would you ask me directly?
+- near | 気持[きも]ち は うれしい 。 でも 、 次[つぎ] から は 直接[ちょくせつ] 聞[き]いて=聞く あげる ？ | I appreciate the thought. But next time, shall we ask somebody directly, as a favor to them? | え 、 聞[き]いて=聞く あげる って 、 … だれ に です か ？ | Huh? A favor to... whom?
+- wrong | もう いい です 。 放[ほう]って=放る おいて=おく ください=下さる 。 | That's enough. Please just leave me alone. | … すみません でした=です 。 | ...I'm so sorry.
+&= good | 直接[ちょくせつ] 聞[き]く | Just Ask | 聞いてくれる？ is "would you ask me?": くれる brings the favor toward the speaker, and あげる sends it to somebody else. Nishimura accepted the thought and turned down the method, in two sentences.
+^ 「 聞[き]いて くれる 」 は 相手[あいて] が 自分[じぶん] の ため に する こと 、 「 聞[き]いて あげる 」 は 自分[じぶん] が 相手[あいて] の ため に する こと です 。 西村[にしむら] さん は 、 気持[きも]ち に 感謝[かんしゃ] し 、 やり方[かた] だけ を 断[ことわ]りました 。
+[office mid] Aikawa puts the coffee down on the desk and bows to Nishimura.
+* noise office
++ desk 176 192 110
++ coffee 176 168 54
+jun 276 sweat wear=work
+shiori 76 happy wear=work
+相川> じゃあ 、 直接[ちょくせつ] … 。 何[なに] か 、 手伝[てつだ]える=手伝う こと は あります=ある か 。 | Then, directly... Is there anything I can help with?
+西村> ううん 。 わたし に 、 手伝[てつだ]わせて=手伝う 。 | No. Let me help you.
+* react jun happy
+* wait .6
+&= oops | 放[ほう]って おいて | Leave Me Alone | 放っておいて shuts the door, and it isn't quite what Nishimura meant. Anybody can have a day when the words come out too strong.
+^ 「 放[ほう]って おいて 」 は 、 相手[あいて] を 遠[とお]ざける 強[つよ]い 言葉[ことば] です 。 西村[にしむら] さん の 本当[ほんとう] の 気持[きも]ち と は 、 少[すこ]し 違[ちが]いました 。 言葉[ことば] が 強[つよ]く なる 日[ひ] は 、 だれ に でも あります 。
+[office mid] Aikawa stands by the desk, very small, with the coffee going cold. Nishimura lets out a long breath.
+* noise office
++ desk 176 192 110
++ coffee 176 168 54
+jun 276 sad wear=work
+shiori 76 tired wear=work
+* wait 1.2
+西村> … ごめん 。 一人[ひとり] に なりたい=なる わけ じゃない の 。 普通[ふつう] に して=する ほしい だけ 。 | ...Sorry. It's not that I want to be alone. I only want you to be normal with me.
+jun plain
+相川> … はい 。 普通[ふつう] に 、 します=する 。 | ...Okay. Normal. I can do that.
+&= always
+% 何[なに] が あれば | What Would Help
+[office wide] Miura comes in, sees the crumpled sheet in Nishimura's hands, and stops dead.
+* clock 13:30
+* noise office
+shiori 84 plain hold,hold hold=h2rota,both wear=work
+daichi 280 shock from=right by=walk wear=suit
+* wait .8
+西村> 木曜[もくよう] は 、 三浦[みうら] さん な ん です ね 。 | Thursday's you, I see.
+daichi sweat
+* wait 1
+三浦> … すまない 。 木曜[もくよう] が 来[く]る の が 、 怖[こわ]かった=怖い 。 | ...I'm sorry. I was dreading Thursday.
+shiori plain down,down hold=none
+三浦> 「 君[きみ] なら できる 」 と 言[い]って=言う 、 仕事[しごと] を 積[つ]み上[あ]げた=積み上げる の は 、 私[わたし] だ 。 合[あ]わせる 顔[かお] が なかった=ない 。 | It was me who kept saying "You can do it" and piling on the work. I couldn't face you.
+* wait 1.4
+西村> … 仕事[しごと] だけ が 原因[げんいん] で は ありません=ある 。 いろいろ 重[かさ]なった=重なる ん です 。 | ...Work wasn't the only cause. A lot of things piled up at once.
+西村> でも 、 あれ は 、 きつかった=きつい です 。 | But that part was hard.
+* noise none
+* wait 1.4
+daichi sad
+三浦> 謝[あやま]って=謝る 済[す]む こと で は ない 。 だから 、 聞[き]かせて=聞く ほしい 。 … 何[なに] が あれば=ある 、 助[たす]かる ？ | An apology doesn't settle it. So I'd like you to tell me. ...What would help?
+* camera in to=shiori zoom=1.8 in=1
+* wait 1
+* mark help
+西村> 仕事[しごと] を 、 半分[はんぶん] 返[かえ]して=返す ください=下さる 。 | Please give me back half of my work.
+* camera home in=0
+daichi puzzled
+三浦> 半分[はんぶん] 。 | Half.
+西村> 全部[ぜんぶ] は 、 まだ 無理[むり] です 。 長[なが]い メール も 、 途中[とちゅう] で 頭[あたま] に 入[はい]らなく=入る なる ん です 。 でも 、 ゼロ だ と 、 いない の と 同[おな]じ です 。 | I can't manage all of it yet. Halfway through a long email, it stops going in. But with none at all, I might as well not be here.
+* wait .8
+daichi plain
+三浦> … わかった=わかる 。 半分[はんぶん] だ 。 多[おお]ければ=多い 、 その 場[ば] で 言[い]って=言う くれ=くれる 。 | ...Understood. Half. If it's too much, tell me on the spot.
+shiori smug
+西村> それ から 、 あの 子[こ] も 。 | And that one, too.
+[office wide] Nishimura gives the copier one gentle tap on its bottom left corner. Aikawa, Tanabe and Miura hold their breath.
+* noise none
++ h2copier 112 186 122 back
+shiori 44 plain down,reach pose=crouch wear=work
+jun 200 plain wear=work
+emi 256 plain wear=work
+daichi 312 plain wear=suit
+* sound wood-tap
+* wait 1.2
+* sound printer
+* noise office
+jun happy
+emi happy
+daichi happy
+* react jun clap
+田辺> 動[うご]いた=動く ！ | It's working!
+三浦> 三[さん]か月[げつ] 、 だれ も 直[なお]せなかった=直せる の に 。 説明書[せつめいしょ] どおり に やって=やる も 、 だめ だった=だ 。 | For three months, nobody could fix it. Not even by following the manual.
+shiori happy down,down pose=stand
+西村> 無理[むり] に 引[ひ]く から です 。 つまった=つまる とき は 、 待[ま]つ の が 先[さき] 。 | That's because you pull. When it's jammed, first you wait.
+% 二時[にじ] | Two O'Clock
+[office wide] Two in the afternoon. Everybody is at work. Nishimura stands there with their bag, and can't bring themself to speak.
+* clock 14:00
+* noise office
+shiori 52 sweat hold=bag,l wear=work
+jun 196 plain hold=papers,both wear=work
+emi 284 plain hold=papercup,r down,hold wear=work
+* wait 1
+西村> 「 お先[さき] に 失礼[しつれい] します=する 」 。 この 一言[ひとこと] が 、 一番[いちばん] 難[むずか]しい 。 | "Excuse me for leaving first." Those are the hardest words of all. | think
+* wait 1
+西村> … お先[さき] に 、 失礼[しつれい] します=する 。 | ...I'm heading off now. Goodbye.
+emi happy
+田辺> お疲[つか]れさま ！ 残[のこ]り は 、 遠慮[えんりょ]なく 置[お]いて=置く いって=いく ね 。 また 明日[あした] 。 | Good work today! Leave the rest with us, and don't think twice. See you tomorrow.
+shiori plain
+西村> 明日[あした] は … 来[こ]られない=来る かも しれません=しれる 。 まだ 、 波[なみ] が あって=ある 。 | Tomorrow... I may not make it in. It still comes and goes.
+* wait .8
+jun happy
+相川> じゃあ 、 「 また 」 で 。 | Then just "See you".
+* react shiori relieved
+shiori happy
+西村> … うん 。 また 。 | ...Yeah. See you.
+[liftopen wide] Nishimura stands in the open elevator again, holding a bag. Their shoulders come down.
+* noise none
++ h2floor 170 55 100 back
+shiori 170 tired hold=bag,l wear=work
+* wait 1.2
+西村> 疲[つか]れた=疲れる 。 … でも 、 思[おも]った=思う ほど で は なかった=ない 。 | I'm tired. ...But not as tired as I expected. | think
+* sound lift-ding
+* wait 1
+[office wide time=evening cut=fade] Evening. The copier crunches. Aikawa, Tanabe and Miura freeze, and look at it.
+* clock 17:20
+* noise office
++ h2copiernote 226 190 130
+* sound machine-button
+! ガガガ
+jun 60 shock wear=work
+emi 136 shock wear=work
+daichi 310 shock reach,down wear=suit
+* wait .8
+田辺> 待[ま]って=待つ ！ 何[なに] か 貼[は]って=貼る ある 。 | Wait! There's something stuck on it.
+[tone close time=evening] A yellow note on the copier. When the paper jams: one, don't pull. Two, wait a little. Three, tap gently at the bottom left.
+* noise none
++ h2note 170 104 170
+* mark note
+* wait 1.8
+相川> 「 むり に 引[ひ]かない=引く 。 少[すこ]し 待[ま]つ 。 軽[かる]く トン 」 … 。 | "Don't pull. Wait a little. A gentle tap"... | off
+* wait 1
+三浦> … コピー機[き] の 話[はなし] 、 だ よ な ？ | ...This is about the copier, right? | off
+* wait 1.6
+&= next | 少[すこ]し おくれて | Half a Beat Late
+[park wide time=dawn] A quiet park in the early morning, before anybody has come.
+* noise birds
+* wait 1.6
+相川> まだ の 人[ひと] は 、 公園[こうえん] の 話[はなし] も どうぞ 。 | If you haven't seen it yet, try the story in the park, too. | off
+? 西村[にしむら] さん は 、 三浦[みうら] さん に 何[なに] を 頼[たの]みました=頼む か 。 | 仕事[しごと] を 半分[はんぶん] 返[かえ]して=返す もらう こと です 。 | 仕事[しごと] を 全部[ぜんぶ] なくして=なくす もらう こと です 。 | 新[あたら]しい コピー機[き] を 買[か]って=買う もらう こと です 。
+= help | All of it was too much and none was worse: 半分返してください. | What did Nishimura ask Miura for?
+^ 全部[ぜんぶ] は まだ 無理[むり] で 、 ゼロ だ と いない の と 同[おな]じ だ から 、 「 半分[はんぶん] 返[かえ]して ください 」 と 頼[たの]みました 。
+? 三浦[みうら] さん は 、 どうして 西村[にしむら] さん を 避[さ]けて=避ける いました か 。 | 仕事[しごと] を 増[ふ]やした=増やす 責任[せきにん] を 感[かん]じて=感じる いた から です 。 | 会議[かいぎ] が たくさん あった=ある から です 。 | 西村[にしむら] さん に 腹[はら] を 立[た]てて=立てる いた から です 。
+= | Miura had piled the work on, and couldn't face Nishimura. 合わせる顔がない is "to be too ashamed to face somebody". | Why was Miura avoiding Nishimura?
+^ 「 君[きみ] なら できる 」 と 言[い]って 仕事[しごと] を 増[ふ]やした の は 、 三浦[みうら] さん でした 。 「 合[あ]わせる 顔[かお] が ない 」 は 、 申[もう]し訳[わけ]なくて 会[あ]えない と いう 意味[いみ] です 。
+? 「 波[なみ] が ある 」 は 、 ここ で は どんな 意味[いみ] です か 。 | 調子[ちょうし] の いい 日[ひ] も 、 悪[わる]い 日[ひ] も ある 。 | 明日[あした] は 海[うみ] へ 行[い]く 予定[よてい] だ 。 | 仕事[しごと] が とても 忙[いそが]しい 。
+= | Waves go up and down. It's an honest way to say recovery isn't a straight line. | What does 波がある mean here?
+^ 波[なみ] の よう に 、 調子[ちょうし] が 上[あ]がったり 下[さ]がったり する こと です 。 回復[かいふく] が まっすぐ 進[すす]む と は 限[かぎ]りません 。
+? コピー機[き] の メモ に 、 書[か]いて=書く ない の は どれ です か 。 | 強[つよ]く たたく 。 | 少[すこ]し 待[ま]つ 。 | むり に 引[ひ]かない=引く 。
+= note | The note says to tap lightly: 軽くトン. Good advice for more than copiers. | Which of these isn't on the copier's note?
+^ メモ に は 「 軽[かる]く トン 」 と あります 。 強[つよ]く は たたきません 。
+~ 〜させて asks to be allowed: 手伝わせて is "let me help". 〜ほどではない is "not as much as": 思ったほどではなかった. お先に失礼します excuses you for leaving while others are still at work. And 当分 is "for some time to come", so the medicine is simply part of the day.
+^ 「 手伝[てつだ]わせて 」 は 、 自分[じぶん] が 手伝[てつだ]う こと を 許[ゆる]して ほしい と 頼[たの]む 言[い]い方[かた] です 。 「 思[おも]った ほど で は ない 」 は 、 予想[よそう] より 程度[ていど] が 低[ひく]い こと です 。 「 当分[とうぶん] 」 は 、 これから しばらく の 間[あいだ] と いう 意味[いみ] です 。

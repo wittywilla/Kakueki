@@ -1,5 +1,6 @@
 import { LONG } from './manga-long.js';
 import { parseManga } from './manga-text.js';
+import { HEART_MANGA } from './manga-heart.js';
 import { N5 } from './manga-n5.js';
 import { N4 } from './manga-n4.js';
 import { N3 } from './manga-n3.js';
@@ -288,5 +289,5 @@ export const MANGA = [
   ] } },
 ];
 // Shorter and longer manga, after the four-panel strips.
-MANGA.push(...parseManga(LONG), ...[N5, N4, N3, N2, N1].flatMap(parseManga));
+MANGA.push(...parseManga(LONG), ...[N5, N4, N3, N2, N1].flatMap(parseManga), ...parseManga(HEART_MANGA));
 Object.assign(SFX, { グラグラ: 'gura gura: wobbling, unsteady', グググ: 'gugugu: straining with effort', ゴゴゴ: 'gogogo: a menacing rumble' });

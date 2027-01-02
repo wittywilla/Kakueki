@@ -1,0 +1,262 @@
+# a-heart-1 | N4 | 少[すこ]し おくれて | Half a Beat Late
+@ kind anime
+@ series one-stop-at-a-time 1
+@ subtitles on
+@ about Every morning, the whole park exercises together, and Hana is always half a beat late. Then one autumn her oldest friend stops coming, and a young neighbor wants to help.
+@ stamp soft double #2E7D6B #B5651D | 少しおくれて | LEFT, THEN RIGHT | tree 24 56 90; apple 50 62 110 ink=2; apple 74 64 90 ink=2
+@ cast ユイ akari V Yui
+@ cast 松野 umeko G Matsuno
+@ cast ハナ fumi D Hana
+@ cast 青木 yone Q Aoki
+@ word おくれて | a little late, behind
+@ word おくれました | was late, was behind
+@ word いました | was (people and animals)
+@ word いた | was, were (people and animals)
+@ word きらい | disliked
+@ word 左手[ひだりて] | left hand
+@ word 右手[みぎて] | right hand
+@ word おそい | slow, late
+@ word おそかった | was slow, was late
+@ word 三週間[さんしゅうかん] | three weeks
+@ word なれなくて | not being able to feel
+@ word いれます | to make (tea)
+@ word たてば | when (time) passes
+@ word やさしい | kind
+@ word しれません | might (after かも)
+@ word 紙[かみ]づまり | a paper jam
+@ word ちがう | different
+@ word 一[いち] | one
+@ word 二[に] | two
+@ word 三[さん] | three
+@ word 四[し] | four
+% 左[ひだり] と 右[みぎ] | Left and Right
+[park wide time=dawn] A park on a summer morning. Aoki leads the exercises in front of Hana, Matsuno and Yui.
+* noise birds
+yone 44 happy down,down wear=summer
+fumi 138 happy down,down wear=summer
+umeko 216 proud down,down wear=summer
+akari 292 yawn down,down wear=summer
+* wait .6
+青木> 右手[みぎて] です よ ！ 一[いち] 、 二[に] 、 三[さん] 、 四[し] ！ | Right hands, everybody! One, two, three, four!
+yone up,down
+akari happy up,down
+umeko down,up
+fumi plain down,down face=1
+* wait .9
+fumi happy down,up
+* sound pop
+* wait .8
+[park mid time=dawn] Hana's left hand is up, half a beat late, just like Matsuno's. Yui tries not to laugh.
+fumi 74 happy down,up wear=summer
+umeko 202 proud down,up wear=summer
+akari 288 smug down,down wear=summer
+ユイ> ハナ さん 、 また 少[すこ]し おくれました=おくれる ね 。 | You were a little late again, Hana. | whisper
+fumi smug
+ハナ> いい の 。 ちゃんと 見[み]てから=見る 、 動[うご]く の 。 | That's all right. I look first, and then I move.
+umeko puzzled
+松野> ハナ は 、 昔[むかし] から おそい ん です よ 。 | Hana's always been slow.
+* react fumi happy
+* wait .8
+* titles
+% 三週間[さんしゅうかん] | Three Weeks
+[h4autumn wide time=dawn weather=wind cut=fade] The same park in autumn. Aoki and Yui stand there, with an empty space between them.
+* noise wind
+yone 60 plain wear=sweats
+akari 268 plain wear=sweats
+* wait 1.4
+ユイ> 松野[まつの] さん も ハナ さん も 、 最近[さいきん] 来[き]ません=来る ね 。 | Matsuno and Hana haven't been coming lately.
+青木> … ハナ さん が 、 三週間[さんしゅうかん] 前[まえ] に 亡[な]くなった=亡くなる ん です 。 | ...Hana died three weeks ago.
+青木> 五十年[ごじゅうねん] も 、 友達[ともだち] だった ん です よ 。 | They'd been friends for fifty years.
+akari shock
+* noise none
+* wait 1.6
+akari sad
+ユイ> … 知[し]りませんでした=知る 。 | ...I didn't know.
+[tone wide] Yui stands outside Matsuno's front door with a bag of apples, and breathes in.
++ h4front 170 192 100 back
+akari 104 sweat hold=bag,l wear=parka
+* wait .8
+ユイ> 元気[げんき] に なって=なる ほしい 。 でも 、 何[なん] と 言[い]えば=言う いい ん だろう 。 | I want her to feel better. But what do I say? | think
+* sound doorbell
+* wait 1
+[room mid] Matsuno opens the front door to Yui. She's wearing an old sweater, and she looks tired.
++ doorway 84 192 128 back
+umeko 244 tired wear=knit
+akari 84 plain hold=bag,l wear=parka
+?> 松野 | ああ 、 ユイ さん 。 … どう した=する ん です か 。 | Oh, Yui. ...What is it? | ユイ
+- right | ハナ さん の こと 、 聞[き]きました=聞く 。 … 本当[ほんとう] に 残念[ざんねん] です 。 | I heard about Hana. ...I'm so sorry.
+- near | ハナ さん の こと 、 聞[き]きます=聞く 。 … 本当[ほんとう] に 残念[ざんねん] です 。 | I'll ask about Hana. ...I'm so sorry. | え ？ … 何[なに] を 聞[き]きたい=聞く ん です か 。 | Sorry? ...What would you like to ask?
+- wrong | 元気[げんき] を 出[だ]して=出す ください ！ 明日[あした] 、 体操[たいそう] に 来[き]ません=来る か 。 | Cheer up! Why don't you come and exercise tomorrow? | … すみません 。 まだ 、 そんな 気持[きも]ち に なれなくて=なれる 。 | ...I'm sorry. I'm not ready for that yet.
+umeko plain
+* wait .6
+松野> … どうぞ 。 お茶[ちゃ] を いれます=いれる 。 | ...Come in. I'll make some tea.
+% 三[みっ]つ の お茶[ちゃ] | Three Cups of Tea
+[room wide time=evening] A low table with a cup of tea in front of Matsuno, one in front of Yui, and a pink cup that nobody has touched.
+* noise home
++ lowtable 178 184 120
++ tea 132 150 50
++ tea 226 150 50
++ h4oldcup 180 156 90
+umeko 72 plain pose=seiza wear=knit
+akari 290 plain pose=seiza face=-1 wear=parka
+* wait 1.2
+松野> … また 三[みっ]つ 、 出[だ]して=出す しまいました=しまう 。 | ...I've put out three again.
+akari sweat
+* camera in to=180 zoom=1.5 in=1.4
+* wait 1.6
+* camera home in=0
+akari happy
+ユイ> だ 、 大丈夫[だいじょうぶ] です ！ 時間[じかん] が たてば=たつ 、 元気[げんき] に なります=なる よ ！ | I-it's all right! You'll feel better, given time!
+umeko plain
+* sound clock-tick
+* wait 1.6
+松野> … そう です ね 。 今日[きょう] は 、 少[すこ]し 疲[つか]れました=疲れる 。 | ...I suppose so. I'm a little tired today.
+* react akari worried
+[h4autumn mid time=evening cut=fade] Yui sits on a bench next to Aoki, looking at the ground. The bag of apples is between them.
+* noise crickets
++ bench 170 184 190 back
++ bag 170 166 62
+akari 104 sad pose=sit wear=parka
+yone 236 plain pose=sit face=-1
+ユイ> 元気[げんき] に なって=なる ほしかった=ほしい だけ な ん です 。 | I only wanted her to feel better.
+青木> わかります=わかる よ 。 … 姉[あね] が 亡[な]くなった=亡くなる とき 、 わたし も 言[い]われました=言う 。 「 早[はや]く 元気[げんき] に なって=なる 」 って 。 | I know. ...When my sister died, people said it to me, too. "Get better soon."
+ユイ> … いや でした か 。 | ...Did it bother you?
+青木> やさしい 言葉[ことば] です 。 でも 、 元気[げんき] じゃない 時間[じかん] も 、 必要[ひつよう] だった ん です 。 | They were kind words. But I needed time to not be all right, too.
+* wait 1
+akari plain
+ユイ> じゃあ 、 何[なに] を すれば=する いい ん です か 。 | Then what should I do?
+yone happy
+青木> さあ 。 … りんご は 、 一人[ひとり] で 食[た]べる と 多[おお]い です よ ね 。 | Who knows? ...That's a lot of apples for one person, though, isn't it?
+% りんご | Apples
+[room mid cut=wipe] A few days later. Yui is at the front door again with the bag. Matsuno looks away.
+* noise home
++ doorway 84 192 128 back
+umeko 244 tired face=1 wear=knit
+akari 84 plain hold=bag,l wear=parka
+?> 松野 | すみません 。 今日[きょう] は 、 あまり 話[はな]したくない=話す ん です 。 | I'm sorry. I don't feel much like talking today. | ユイ
+- right | じゃあ 、 話[はな]さないで=話す 、 一緒[いっしょ] に りんご を 食[た]べて=食べる も いい です か 。 | Then may I eat an apple with you, without talking?
+- near | じゃあ 、 一緒[いっしょ] に りんご を 食[た]べなくて=食べる も いい です か 。 | Then is it all right if I don't eat an apple with you? | … はい 。 でも 、 どうして 持[も]って=持つ 来[き]た=来る ん です か 。 | ...Yes. But then why did you bring them?
+- wrong | 話[はな]した=話す 方[ほう] が 、 元気[げんき] に なります=なる よ ！ | You'll feel better if you talk! | … そう かも しれません=しれる 。 でも 、 今日[きょう] は … 。 | ...Maybe so. But today...
+&= good | 話[はな]さない=話す 時間[じかん] | Not Talking | Yui didn't ask Matsuno to talk. 〜ないで is "without doing": 話さないで, 食べる. Sitting together quietly is a way to listen.
+^ ユイ は 、 「 話[はな]して ください 」 と 言[い]いませんでした 。 「 話[はな]さないで 食[た]べる 」 は 、 話[はなし] を しない で 食[た]べる こと です 。 静[しず]か に 一緒[いっしょ] に いる こと も 、 聞[き]く こと の 一[ひと]つ です 。
+[room wide time=evening] Matsuno and Yui sit at the low table. They eat slices of apple from one plate, and nobody says a word.
+* noise home
++ lowtable 178 184 120
++ h4platelast 178 158 84
++ h4plate 178 158 84 id=full
+umeko 72 plain pose=seiza wear=knit
+akari 290 plain pose=seiza face=-1 wear=parka
+* wait 1
+* hide full
+umeko plain bite,down hold=h4slice,l,80
+akari plain down,bite hold=h4slice,r,80
+* sound munch
+* wait 2.4
+&= oops | しゃっくり | Hiccups | 話した方がいい is advice, and Matsuno had just said no. Yui went quiet in the end. 〜ないで is "without doing": 話さないで, 食べる.
+^ 「 話[はな]した 方[ほう] が いい 」 は アドバイス です 。 松野[まつの] さん は 、 話[はな]したくない と 言[い]った ばかり でした 。 「 話[はな]さないで 食[た]べる 」 と 言[い]えば 、 よかった です ね 。
+[room wide time=evening] Yui has eaten nearly all the apple, far too fast. They hold their mouth at the low table. Matsuno slides the tea across.
+* noise home
++ lowtable 178 184 120
++ h4platelast 158 158 84
++ tea 222 150 50
+umeko 72 puzzled pose=seiza wear=knit
+akari 290 shock down,mouth pose=seiza face=-1 wear=parka
+ユイ> すみません … ひっく 。 もう 、 話[はな]しません=話す … ひっく 。 | I'm sorry... hic. I'll stop talking... hic.
+umeko plain
+* react umeko tilt
+松野> … 水[みず] も 、 あります=ある よ 。 | ...There's water, too.
+* wait 1
+&= always
+% 五十年[ごじゅうねん] | Fifty Years
+[room mid time=evening] The apples are gone. Matsuno is looking at the pink cup on the low table.
+* noise home
++ lowtable 170 190 120
++ h4oldcup 170 160 90
+umeko 72 plain pose=seiza wear=knit
+akari 278 plain pose=seiza face=-1 wear=parka
+* wait 1.6
+松野> … ハナ は 、 いつも 少[すこ]し おくれました=おくれる 。 体操[たいそう] も 、 歩[ある]く の も 。 | ...Hana was always a little late. Exercising, walking, all of it.
+松野> 五十年[ごじゅうねん] 、 ずっと 「 早[はや]く 」 と 言[い]って=言う いました=いる 。 … もっと 、 待[ま]てば=待つ よかった=いい 。 | For fifty years I told her, "Hurry up." ...I wish I'd waited.
+松野> … 家族[かぞく] でも ない のに 、 こんな に つらい の は 、 おかしい です ね 。 | ...I'm not even family. It's silly to hurt this much, isn't it?
+ユイ> おかしくない=おかしい です 。 友達[ともだち] です から 。 | It isn't silly. You were her friend.
+* wait 1.6
+ユイ> … おそかった=おそい ん じゃない です よ 。 | ...She wasn't slow.
+umeko puzzled
+ユイ> ハナ さん に 聞[き]いた=聞く こと が あります=ある 。 「 あの 人[ひと] は 、 いつも 右[みぎ] と 左[ひだり] を 間違[まちが]える から 、 先[さき] に 見[み]る の 」 って 。 | I asked her once. She said, "She always mixes up left and right, so I check her first."
+* noise none
+umeko shock
+* wait 1.6
+松野> … わたし が 、 間違[まちが]えて=間違える いた ん です か 。 | ...I was the one getting it wrong?
+akari happy
+ユイ> はい 。 毎朝[まいあさ] 。 | Yes. Every morning.
+[park mid time=dawn cut=fade] A summer morning, long ago now. Matsuno lifts her left hand. Hana looks at her, smiles, and lifts her left hand too.
+* noise birds
+fumi 96 plain down,down face=1 wear=summer
+umeko 250 proud down,up wear=summer
+* wait 1.4
+fumi happy down,up
+* react fumi happy
+* wait 1.8
+[room mid time=evening cut=fade] Matsuno laughs until there are tears in her eyes. Yui doesn't try to stop either.
+* noise home
++ lowtable 170 190 120
++ h4oldcup 170 160 90
+umeko 72 laugh pose=seiza wear=knit
+akari 278 plain pose=seiza face=-1 wear=parka
+松野> 五十年[ごじゅうねん] も … 。 どうして 、 言[い]わなかった=言う の 。 | Fifty years... Why did you never tell me?
+* wait .6
+umeko cry
+* wait 2.2
+松野> … ありがとう 。 ハナ の 話[はなし] が できて=できる 、 よかった=いい 。 | ...Thank you. I'm glad I could talk about Hana.
+% 来[こ]られる=来る 日[ひ] に | On the Days You Can
+[h4autumn wide time=dawn weather=wind cut=fade] The next morning. Aoki and Yui exercise. Matsuno's place is still empty.
+* noise wind
+yone 60 happy up,down wear=sweats
+akari 268 plain up,down wear=sweats
+* wait 1
+ユイ> 次[つぎ] の 日[ひ] も 、 その 次[つぎ] の 日[ひ] も 、 松野[まつの] さん は 来[き]ませんでした=来る 。 | She didn't come the next day, or the day after that. | think
+akari happy
+ユイ> それ で いい ん だ と 思[おも]います=思う 。 | I think that's all right. | think
+[h4autumn wide time=dawn cut=fade] A cold, bright morning. Matsuno walks slowly into the park and stands beside Yui.
+* noise birds
+yone 44 happy wear=sweats
+akari 172 happy wear=sweats
+umeko 292 plain from=right by=walk in=2 wear=overcoat
+松野> … おはよう ございます 。 明日[あした] は 、 来[こ]ない=来る かも しれません=しれる 。 | ...Good morning. I may not come tomorrow.
+ユイ> はい 。 来[こ]られる=来る 日[ひ] に 、 来[き]て=来る ください=下さる 。 | That's fine. Come on the days you can.
+青木> 右手[みぎて] です よ ！ 一[いち] 、 二[に] 、 三[さん] 、 四[し] ！ | Right hands, everybody! One, two, three, four!
+yone up,down
+umeko down,up
+* wait 1
+akari down,up
+* sound pop
+* react akari happy
+* wait .6
+[h4autumn mid time=dawn] Matsuno's left hand is up. Half a beat late, Yui's left hand is up as well.
+akari 104 smug down,up wear=sweats
+umeko 232 puzzled down,up wear=overcoat
+* wait .8
+松野> … ユイ さん 。 おそい です よ 。 | ...You're late, Yui.
+ユイ> いい ん です 。 ちゃんと 見[み]てから=見る 、 動[うご]く ん です 。 | That's all right. I look first, and then I move.
+umeko happy
+* react umeko laugh
+* wait 1.8
+&= next | 紙[かみ]づまり | Paper Jam
+[office mid time=dawn] An office in another town. An old copier blinks red, all by itself.
+* noise office
++ h2copierjam 170 192 130
+* sound printer
+* sound machine-button
+* wait 1.6
+青木> 次[つぎ] は 、 ちがう 町[まち] の 、 ちがう 話[はなし] です 。 少[すこ]し 難[むずか]しい です よ 。 | Next time, a different story in a different town. It's a little harder. | off
+? ハナ は 、 どうして いつも 少[すこ]し おくれました=おくれる か 。 | 先[さき] に 松野[まつの] さん を 見[み]て=見る いた から です 。 | 体操[たいそう] が きらい だった から です 。 | 朝[あさ] 、 とても 眠[ねむ]かった=眠い から です 。
+= | She looked at Matsuno first, so that she could make the same mistake with her: 先に見るの. | Why was Hana always a little late?
+^ 松野[まつの] さん は 、 いつも 右[みぎ] と 左[ひだり] を 間違[まちが]えました 。 ハナ は 先[さき] に 見[み]て 、 同[おな]じ 手[て] を 上[あ]げました 。
+? 青木[あおき] さん は 、 何[なに] が 必要[ひつよう] だった と 言[い]いました=言う か 。 | 元気[げんき] じゃない 時間[じかん] です 。 | たくさん の りんご です 。 | 新[あたら]しい 友達[ともだち] です 。
+= | People told her to get better soon. She also needed time to not be all right: 元気じゃない時間. | What did Aoki say she needed?
+^ みんな 、 「 早[はや]く 元気[げんき] に なって 」 と 言[い]いました 。 でも 青木[あおき] さん に は 、 元気[げんき] じゃない 時間[じかん] も 必要[ひつよう] でした 。
+? 最後[さいご] に 、 ユイ は どうして 左手[ひだりて] を 上[あ]げました=上げる か 。 | 松野[まつの] さん と 同[おな]じ に したかった=する から です 。 | 右手[みぎて] が 痛[いた]かった=痛い から です 。 | 青木[あおき] さん が 「 左[ひだり] 」 と 言[い]った=言う から です 。
+= | Aoki called for right hands. Yui looked at Matsuno first, and did what Hana used to do. | Why did Yui raise their left hand at the end?
+^ 青木[あおき] さん は 「 右手[みぎて] 」 と 言[い]いました 。 ユイ は 松野[まつの] さん を 見[み]て 、 ハナ と 同[おな]じ こと を しました 。
+~ 亡くなる is the gentle word for "to die". Say 残念です or nothing at all; you don't need the right words. 〜てほしい is what you hope somebody else will do, and 〜てしまう can show that it happened without meaning to: 三つ出してしまいました. 来られる is "able to come".
+^ 「 亡[な]くなる 」 は 、 「 死[し]ぬ 」 の やさしい 言[い]い方[かた] です 。 「 残念[ざんねん] です 」 だけ でも 、 気持[きも]ち は 伝[つた]わります 。 「 〜て ほしい 」 は 、 ほか の 人[ひと] に して もらいたい こと です 。 「 来[こ]られる 日[ひ] 」 は 、 来[く]る こと が できる 日[ひ] です 。

@@ -243,4 +243,6 @@ export const ANIME = [
   { id: 'a-right-4', level: 'N5', series: 'wheres-my-right', showJa: 'わたし の 右[みぎ] は どこ ？', show: 'Where\'s My Right?', n: 4, title: '左[ひだり] だけ の 家[いえ]', en: 'A House of Only Lefts', mins: 5, file: 'wheres-my-right-04.txt', star: ['shoe', 'asa'], bg: 'xn5clefts' },
   { id: 'a-right-5', level: 'N5', series: 'wheres-my-right', showJa: 'わたし の 右[みぎ] は どこ ？', show: 'Where\'s My Right?', n: 5, title: 'ミギ の 話[はなし]', en: 'Right\'s Story', mins: 5, file: 'wheres-my-right-05.txt', star: ['shoe', 'asa'], bg: 'xn5cgenkan' },
   { id: 'a-right-6', level: 'N5', series: 'wheres-my-right', showJa: 'わたし の 右[みぎ] は どこ ？', show: 'Where\'s My Right?', n: 6, title: '二[ふた]つ で 一[ひと]つ', en: 'Two Make One', mins: 5, file: 'wheres-my-right-06.txt', star: ['nao', 'asa'], bg: 'xn5clakeside' },
+  { id: 'a-heart-1', level: 'N4', series: 'one-stop-at-a-time', showJa: '一駅[ひとえき] ずつ', show: 'One Stop at a Time', n: 1, title: '少[すこ]し おくれて', en: 'Half a Beat Late', mins: 6, file: 'heart-01.txt', star: ['shigeru', 'akari'], bg: 'park' },
+  { id: 'a-heart-2', level: 'N2', series: 'one-stop-at-a-time', showJa: '一駅[ひとえき] ずつ', show: 'One Stop at a Time', n: 2, title: '紙[かみ]づまり', en: 'Paper Jam', mins: 8, file: 'heart-02.txt', star: ['shiori', 'jun'], bg: 'office' },
 ];

@@ -9,6 +9,7 @@ import { foodArt, foodShapes } from './food-stamps.js';
 import { gesturesArt, gesturesShapes } from './gestures-stamps.js';
 import { rideStamps, rideShapes } from './ride-stamps.js';
 import { outingArt, outingShapes } from './outing-stamps.js';
+import { heartArt, heartShapes } from './heart-stamps.js';
 import { vendingArt, vendingShapes } from './vending-stamps.js';
 const P = 'var(--stamp-paper,#FFFBF0)', I = 'currentColor';
 const mode = m => (m === 'ink' ? `fill="${I}"` : m === 'wash' ? `fill="${P}" stroke="${I}" stroke-width="1.8" stroke-linejoin="round"` : m === 'cut' ? `fill="${P}"` : `fill="${P}" stroke="${I}" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"`);
@@ -157,6 +158,7 @@ for (const s of SETS) if (s.stamps) { Object.assign(ART, s.stamps.art({ D, C, E,
 Object.assign(ART, rideStamps({ D, C, E, R, L, T, P, at, tilt, who, heart, star, tick, cross, rain, zzz, ask, coin, burst, card, clock, phone, paper, sign, bus, hill, box, waves, brolly })); Object.assign(SHAPE, rideShapes({ wavy, soft, poly }));
 Object.assign(SHAPE, lifeShapes({ poly, wavy, soft }));
 Object.assign(SHAPE, outingShapes({ poly, wavy, soft }));
+Object.assign(ART, heartArt({ D, C, E, R, L, T, P, at, tilt, who, pair, heart, star, note, door, clock, cup, brolly, rain, sun, say, paper, steam, tick })); Object.assign(SHAPE, heartShapes({ poly, wavy, soft }));
 Object.assign(ART, vendingArt({ D, C, E, R, L, T, at, tilt, who, heart, tick, cross, phone, paper, train, cup, brolly, bowl, clock, star, steam, coin, burst, ask, rain }));
 Object.assign(SHAPE, vendingShapes({ poly, wavy, soft }));
 Object.assign(ART, abroadArt({ P, D, C, E, R, L, T, at, tilt, who, heart, star, tick, cross, zzz, ask, coin, say, burst, bag, cup, bowl, fish, apple, rice, box, paper, phone, brolly, letter, gift, train, car, bus, house, door, tree, hill, waves, sun, moon, book, clock, sign, pin, tower, bike, bin, rain, steam, note }));

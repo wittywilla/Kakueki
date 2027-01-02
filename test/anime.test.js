@@ -5,12 +5,14 @@ const file = f => readFileSync(new URL('../client/anime/' + f, import.meta.url),
 const scenes = m => [...m.scenes, ...(m.endings || []).flatMap(e => e.scenes), ...['before', 'always', 'next'].flatMap(k => m[k]?.scenes || [])], lines = m => scenes(m).flatMap(x => x.steps.filter(t => t.t === 'say' || t.t === 'talk'));
 const japanese = m => [m.title, ...lines(m).flatMap(t => [t.jp, ...(t.options || []).flatMap(o => [o.jp, ...(o.back ? [o.back.jp] : [])])]), ...m.asks.flatMap(a => [a.q, ...a.o]), ...(m.endings || []).map(e => e.jp), ...scenes(m).filter(x => x.chapter).map(x => x.chapter.jp), ...(m.next ? [m.next.jp] : [])];
 
+// Two separate stories at two levels, kept together because they're about the same thing.
+const MIXED = 'one-stop-at-a-time';
 test('the series file covers every level, and each series has a studio and a song', () => {
-  assert.deepEqual(problems, []); assert.deepEqual([...new Set(series.map(s => s.level))].sort(), ['N1', 'N2', 'N3', 'N4', 'N5', 'NEW']); assert.equal(new Set(series.map(s => s.id)).size, series.length); for (const s of series) assert.ok(s.studio && s.theme && s.about, s.id);
+  assert.deepEqual(problems, []); assert.deepEqual([...new Set(series.filter(s => s.id !== MIXED).map(s => s.level))].sort(), ['N1', 'N2', 'N3', 'N4', 'N5', 'NEW']); assert.equal(new Set(series.map(s => s.id)).size, series.length); for (const s of series) assert.ok(s.studio && s.theme && s.about, s.id);
 });
 test('the list and the episode files agree', () => {
   assert.deepEqual(ANIME.map(a => a.file).sort(), readdirSync(new URL('../client/anime/', import.meta.url)).filter(f => f.endsWith('.txt') && f !== 'series.txt').sort()); assert.equal(new Set(ANIME.map(a => a.id)).size, ANIME.length);
-  for (const a of ANIME) { const r = load(a); assert.deepEqual(r.problems, [], a.file); const [m] = r.stories; assert.deepEqual([m.id, m.level, m.series, m.number, m.title, m.en, m.kind], [a.id, a.level, a.series, a.n, a.title, a.en, 'anime']); assert.ok(series.some(s => s.id === m.series && (s.level === m.level || m.id === 'a-new-1' && s.level === 'N5')), a.id); assert.ok(a.star.length <= 2); }
+  for (const a of ANIME) { const r = load(a); assert.deepEqual(r.problems, [], a.file); const [m] = r.stories; assert.deepEqual([m.id, m.level, m.series, m.number, m.title, m.en, m.kind], [a.id, a.level, a.series, a.n, a.title, a.en, 'anime']); assert.ok(series.some(s => s.id === m.series && (s.id === MIXED || s.level === m.level || m.id === 'a-new-1' && s.level === 'N5'))), a.id); assert.ok(a.star.length <= 2); }
 });
 test('every episode has questions to answer, two endings, and a quiz with explanations', () => {
   for (const a of ANIME) { const [m] = load(a).stories, talks = lines(m).filter(t => t.t === 'talk'); assert.ok(talks.length >= 2, a.id); assert.ok(talks.every(t => t.as && m.cast[t.who]), a.id); assert.ok(talks.some(t => t.options.some(o => o.kind === 'wrong')) && talks.some(t => t.options.some(o => o.kind === 'near')), a.id); assert.deepEqual(m.endings.map(e => e.end), ['good', 'oops']); assert.ok(m.asks.length >= 3 && m.asks.every(q => q.why && q.en && q.o.length === 3), a.id); }
@@ -40,7 +42,7 @@ test('the newcomer episodes stay short, and their answers are in English too', (
 });
 test('every episode is part of a serial: chapters, a cliffhanger after both endings, a preview and a stamp', async () => {
   const { ANIME_STAMPS } = await import('../client/stamp-anime.js'), { stampsFrom } = await import('../scripts/anime-stamps.js'); assert.deepEqual(ANIME_STAMPS, stampsFrom(), 'run: node scripts/anime-stamps.js');
-  for (const a of ANIME) { const [m] = load(a).stories; assert.ok(scenes(m).filter(x => x.chapter).length >= 3, a.id); assert.ok(m.always && m.next && m.stamp, a.id); if (a.n > 1) assert.ok(m.before, `${a.id} needs a recap`); }
+  for (const a of ANIME) { const [m] = load(a).stories; assert.ok(scenes(m).filter(x => x.chapter).length >= 3, a.id); assert.ok(m.always && m.next && m.stamp, a.id); if (a.n > 1 && a.series !== MIXED) assert.ok(m.before, `${a.id} needs a recap`); }
 });
 test('staff in the manga look the way they sound', async () => {
   const { MANGA } = await import('../client/manga-data.js'), { WHO } = await import('../client/story-names.js'); let n = 0;
@@ -68,3 +70,7 @@ test('English can be marked to light up with the Japanese, and a mistake is expl
   for (const a of ANIME.filter(a => ['NEW', 'N5'].includes(a.level) && !WAITING.some(w => a.id.startsWith(`a-${w}-`)))) { const all = lines(load(a).stories[0]), marked = all.filter(t => t.at); assert.ok(marked.length > all.length * .6, `${a.id}: ${marked.length} of ${all.length} lines are marked`); for (const t of marked) assert.equal(t.at.map(x => x[0]).join(''), t.en, a.id); }
 });
 test('rain and snow still show when motion is off', () => { const css = readFileSync(new URL('../client/anime.css', import.meta.url), 'utf8'), js = readFileSync(new URL('../client/anime.js', import.meta.url), 'utf8'); assert.match(css, /prefers-reduced-motion:reduce\)\{[^@]*\.tvsky i\{top:var\(--y\)\}/); assert.match(js, /--y:\$\{/); });
+
+test('the Japanese-only class on the page restyles nothing but the words', () => {
+  const dir = new URL('../client/', import.meta.url);
+  for (const f of readdirSync(dir).filter(x => x.endsWith('.css') && x !== 'anime.css')) assert.ok(!/(^|[\s,{}])\.onlyja\b/.test(readFileSync(new URL(f, dir), 'utf8')), `${f} styles .onlyja, which the anime player puts on the whole page`);

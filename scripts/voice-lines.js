@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { letter, parseTokens, plain } from '../client/text.js'; import { QUESTS, FARES, GOODS } from '../client/quests.js'; import { MANGA } from '../client/manga-data.js'; import { formsFor } from '../client/conj.js'; import { CALLS, LINES_ON_BOARD, MINUTES, nextStopText } from '../client/announce.js';
 import { hereLine, officeLine } from '../client/geo-lines.js';
-import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/cast.js'; import { spoken } from '../client/colour-data.js'; import { questLines } from './quest-lines.js'; import { litterLines } from './litter-lines.js'; import { outingLines } from './outing-lines.js';
+import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/cast.js'; import { spoken } from '../client/colour-data.js'; import { questLines } from './quest-lines.js'; import { litterLines } from './litter-lines.js'; import { outingLines } from './outing-lines.js'; import { heartLines } from './heart-lines.js';
 import { spokenRounds } from '../client/ride-rounds.js';
 import { vendingLines } from './vending-lines.js';
 import { voiceKey } from '../server/recordings.js'; import { ANIME } from '../client/anime-list.js'; import { parseStories } from '../client/story-text.js';
@@ -48,6 +48,7 @@ export async function voiceLines(c) {
   // The getting-around games: stops, gates and how each bus works.
   for (const [t, who] of spokenRounds()) marked(t, ROLE[who]);
   outingLines((t, w) => marked(t, ROLE[w]));
+  heartLines((t, w) => marked(t, ROLE[w]));
   // Switch the track has its own sentences, written with the particle in braces.
   const track = /^const P = (\[.*\]);$/m.exec(readFileSync(new URL('../client/games.js', import.meta.url), 'utf8')); if (!track) throw new Error('No sentences found for Switch the track'); for (const [t] of new Function('return ' + track[1])()) { const x = t.replace(/[{}]/g, ''); put(x, { read: x.replace(/ /g, '') }); }
   for (let p = 1; p <= 14; p++) { put(`${p}番線`); put(`${p}番線で待ちます。`); }

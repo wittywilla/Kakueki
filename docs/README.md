@@ -64,4 +64,5 @@ For running a server, writing lessons, and working on Kakueki itself.
 - **[Server API](API.md)**: every address the app asks, and what comes back
 - **[Build the apps](BUILD.md)**: the desktop, iPhone, iPad and Android apps, and getting them into stores
 - **[Release channels](RELEASE-CHANNELS.md)**: how a change travels from testing to a release
+| <img src="images/stop-7.svg" width="40" alt=""> | **[How are you, really?](MENTAL-HEALTH.md)**: lessons and stories about mental health, the one list of support lines, and the rules for writers | Lesson writers |
 - **[Donations and app stores](DONATIONS.md)**: where the donate buttons appear, and why

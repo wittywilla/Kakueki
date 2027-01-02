@@ -329,3 +329,8 @@
 @ watch in order
 @ season 1 6 | 二[ふた]つ で 、 一[ひと]つ | Two Make One
 @ about A red sneaker wakes up at the bus station's lost and found. It's the left one. It hops off to look for its right, and to find out why its sole is so clean.
+## one-stop-at-a-time | N4 | 一駅[ひとえき] ずつ | One Stop at a Time
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme one-stop-at-a-time
+@ season 1 2 | ふつう の 日[ひ] | Ordinary Days
+@ about Two separate stories about people on a hard stretch of the line, and the people sitting next to them.
