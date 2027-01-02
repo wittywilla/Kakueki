@@ -96,7 +96,7 @@ dialog{color:inherit}.sheet{width:min(30rem,calc(100% - 24px));max-width:none;ma
 body.making :is(.top,.thumb,.side,.head,.outside){display:none}body.making #app{display:block}
 
 /* Large text: one column sooner */
-@media(min-width:900px) and (max-width:58em){#app{grid-template-columns:minmax(0,13rem) minmax(0,1fr)}.cols,.cols.even{grid-template-columns:minmax(0,1fr)}.where,.find kbd{display:none}.find{min-width:0}.map small{display:none}}
+@media(min-width:900px) and (max-width:58em){#app{grid-template-columns:minmax(0,13rem) minmax(0,1fr)}.cols,.cols.even{grid-template-columns:minmax(0,1fr)}.where,.find kbd,.leave .rest{display:none}.find{min-width:0}.map small{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 @media(forced-colors:active){.sig{forced-color-adjust:none}.switch input{border:1px solid}}
 /* Requests to reset or delete. */
