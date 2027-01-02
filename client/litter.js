@@ -1,30 +1,28 @@
-// Plays the trash stories. You decide, something happens, and then it's explained. After that you can put it right, or go back and choose again.
+// Plays the stories in psa-sets.js. You decide, something happens, and then it's explained. After that you can put it right, or go back and choose again.
 // Endings are only ever added. Nothing here takes away points, streaks, stamps or progress, and nobody is told off.
 import { h, fill, S, api, jp, speak, sayBtn, shuffle, unsaved, dayId } from './core.js';
 import { arena } from './games.js';
 import { plain } from './text.js';
 import { mike } from './mascot.js';
-import { ROLE } from './cast.js';
 import { sfx } from './sound.js';
 import { stampPic } from './scenes.js';
 import { howEarned } from './stamps.js';
-import { LITTER } from './litter-bag.js';
-import { WHO } from './psa-list.js';
-import { scene } from './litter-art.js';
-import { onlyJa, tongue, picker, factCard, advice, art, easyAt } from './psa-kit.js';
+import { STORIES, WHO } from './psa-sets.js';
+import { scene } from './psa-pictures.js';
+import { shown } from './psa-topics.js';
+import { onlyJa, tongue, picker, factCard, advice, art, easyAt, voiceOf } from './psa-kit.js';
 
-const HEARD = { fire: 'crash', crows: 'rattle', sticker: 'sad-sting', net: 'sparkle' };
-export function playLitter(id) {
-  const q = LITTER.find(x => x.id === id); if (!q) return void (location.hash = '#/psa');
+export function playStory(id) {
+  const q = STORIES.find(x => x.id === id); if (!q || !shown(q)) return void (location.hash = '#/psa');
   let k = tongue(), g;
   const open = () => { g?.quit(); k = tongue(); g = arena(k.ja ? plain(q.title) : q.en, '#/psa'); g.stage.classList.add('sceneplay'); fill(g.stage, root); g.stage.parentNode.querySelector('.score').replaceWith(h('div.row.tools', k.flip(() => panel))); };
   const pic = h('div.ltpic'), panel = h('div.panel.talkbox.ltsay'), root = h('div.scene.lt', pic, panel);
   // Steps simply never finish once someone has left.
-  const live = v => (g.live ? v : new Promise(() => {})), draw = key => { if (pic.dataset.at !== key) { pic.dataset.at = key; fill(pic, art('ltart', scene(key))); } };
+  const live = v => (g.live ? v : new Promise(() => {})), draw = key => { if (pic.dataset.at !== key) { pic.dataset.at = key; fill(pic, art('ltart', scene(q, key))); } };
   const show = (...kids) => { root.classList.remove('why'); fill(panel, ...kids); panel.scrollTop = 0; scrollTo(0, 0); panel.querySelector('h2')?.focus({ preventScroll: true }); };
   const press = (...list) => new Promise(ok => fill(g.foot, h('div.ltfoot', list.map(([v, key, main]) => h('button.btn.wide' + (main ? '.main' : ''), { onclick: () => ok(v) }, k.t(key)))))).then(live);
-  const say = ([who, src, en]) => h('div.pnline', h('div', h('p.who', k.t(WHO[who], { tap: false })), h('p.sentence', k.J(src)), k.tr(en)), sayBtn(plain(src), k.ja ? '聞く' : 'Play audio', () => ({ role: ROLE[who] })));
-  async function talk(lines) { for (const [i, l] of lines.entries()) { show(h('h2.vh', { tabindex: -1 }, k.t(WHO[l[0]], { tap: false })), l[0] === 'ミケ' ? h('div.lthead', h('div.ltmike', mike(i ? 'think' : 'happy', 64)), say(l)) : say(l)); speak(plain(l[1]), { role: ROLE[l[0]] }); await press([1, 'next', true]); } }
+  const say = ([who, src, en]) => h('div.pnline', h('div', h('p.who', k.t(WHO[who], { tap: false })), h('p.sentence', k.J(src)), k.tr(en)), sayBtn(plain(src), k.ja ? '聞く' : 'Play audio', () => ({ role: voiceOf(who) })));
+  async function talk(lines) { for (const [i, l] of lines.entries()) { show(h('h2.vh', { tabindex: -1 }, k.t(WHO[l[0]], { tap: false })), l[0] === 'ミケ' ? h('div.lthead', h('div.ltmike', mike(i ? 'think' : 'happy', 64)), say(l)) : say(l)); speak(plain(l[1]), { role: voiceOf(l[0]) }); await press([1, 'next', true]); } }
   const pickOf = o => (easyAt(k.lv) ? o.say : o.full || o.say);
 
   async function ask(n) {
@@ -49,7 +47,7 @@ export function playLitter(id) {
   async function run(from) {
     const path = [], fresh = new Set(); let at = from, n;
     for (;;) {
-      n = q.story.nodes[at]; draw(n.art); if (n.end) sfx(HEARD[n.end]); await talk(n.lines[k.lv]);
+      n = q.story.nodes[at]; draw(n.art); if (n.sound) sfx(n.sound); await talk(n.lines[k.lv]);
       if (!n.end) { path.push(at); at = await ask(n); continue; }
       // It counts as found as soon as it has been seen, whatever is chosen afterwards.
       if (await save(n.end)) fresh.add(n.end); await live(); const next = await explain(n);
@@ -59,7 +57,7 @@ export function playLitter(id) {
   }
   function finish(end, first) {
     const [, en, face, text] = q.endings[end], got = S.data.scenes[q.id]; g.quit(); sfx('win');
-    fill(document.getElementById('app'), h('main.page.finish.ending.ltend', h('div.stamped', mike(face, 130), h('div.slam', stampPic(q.id, end))), h('p.kicker', k.t(first ? 'got' : 'had')), h('h1', { tabindex: -1 }, jp(q.names[end])), !k.ja && h('p.lead', en), !k.ja && h('p', text), h('div.stack', h('button.btn.main.wide', { onclick: () => playLitter(id) }, k.t('once')), h('a.btn.wide', { href: '#/psa' }, k.t('back'))),
+    fill(document.getElementById('app'), h('main.page.finish.ending.ltend', h('div.stamped', mike(face, 130), h('div.slam', stampPic(q.id, end))), h('p.kicker', k.t(first ? 'got' : 'had')), h('h1', { tabindex: -1 }, jp(q.names[end])), !k.ja && h('p.lead', en), !k.ja && h('p', text), h('div.stack', h('button.btn.main.wide', { onclick: () => playStory(id) }, k.t('once')), h('a.btn.wide', { href: '#/psa' }, k.t('back'))),
       h('section', h('h2', k.t('rest')), h('ul.endings', Object.entries(q.endings).map(([e, v]) => h('li', { class: got[e] ? 'got' : '' }, stampPic(q.id, e, !!got[e]), got[e] ? [h('strong', jp(q.names[e])), !k.ja && h('small', howEarned(q.id, e))] : [h('strong', '？？？'), h('small', k.t('unknown'))])))))); scrollTo(0, 0); document.querySelector('.ltend h1').focus({ preventScroll: true });
   }
   const front = () => { open(); draw(q.cover); const box = picker(front); show(h('div.lthead', h('div.ltmike', mike('wave', 64)), h('div', h('h2.qtitle', { tabindex: -1 }, k.J(q.title, { tap: false })), !k.ja && h('p', q.en))), h('p', k.t(q.about)), h('p.pnsoft', k.t('storiesAbout')), box); press([1, 'start', true]).then(() => run(q.story.start)); };

@@ -34,7 +34,7 @@ export const BAG = {
       options: [{ say: ['今[いま] 、 出[だ]します=出す 。', 'I take it out now.'], full: ['今[いま] の うち に 出[だ]して=出す 、 ゆっくり 寝[ね]ます=寝る 。', 'I take it out now, and sleep in.'], to: 'crows' }, { say: ['朝[あさ] 、 出[だ]します=出す 。', 'I take it out in the morning.'], full: ['朝[あさ] 出[だ]して=出す 、 網[あみ]=:net を かけます=かける 。', 'I take it out in the morning, and put the net over it.'], to: 'net' }] },
 
     // ---- how it can end ----
-    fire: { end: 'fire', art: 'fire', mood: 'surprised', tone: 'serious', lines: lv(
+    fire: { end: 'fire', sound: 'crash', art: 'fire', mood: 'surprised', tone: 'serious', lines: lv(
       [[W, '火事[かじ] です ！', 'Fire!'], [W, '危[あぶ]ない です ！', "It's dangerous!"]],
       [[W, 'ごみ の 車[くるま] が 火事[かじ] です ！', 'The garbage truck is on fire!'], [W, '危[あぶ]ない です から 、 来[こ]ないで=来る ください ！', "It's dangerous, so please stay back!"]],
       [[W, '車[くるま] から 煙[けむり]=:smoke が 出[で]て=出る います ！ 離[はな]れて=離れる ください ！', "There's smoke coming from the truck! Please keep away!"], [W, '電池[でんち] が 入[はい]って=入る いた よう です 。', 'It looks as if there was a battery inside.']],
@@ -52,7 +52,7 @@ export const BAG = {
           [[W, '正直[しょうじき] に 話[はな]して=話す くれて=くれる 、 助[たす]かりました=助かる 。', "It really helps that you were honest."], [W, '電池[でんち] は 、 次[つぎ] から 分[わ]けて=分ける ください ね 。', 'Please keep batteries separate from now on.']], [[W, '原因[げんいん] が 分[わ]かって=分かる 、 助[たす]かりました=助かる 。 言[い]いにくかった=:hard to say でしょう 。', "Knowing the cause really helps. That can't have been easy to say."], [W, 'ご近所[きんじょ] の 方[かた] に も 、 ぜひ 教[おし]えて=教える あげて=あげる ください 。', 'Please tell your neighbors about it, too.']],
           [[W, '名乗[なの]り出[で]て=:coming forward くださって=くださる 、 ありがとう ございます 。 原因[げんいん] が 分[わ]かる と 、 対策[たいさく] も 立[た]てられます=立てる 。', 'Thank you for coming forward. Once we know the cause, we can do something about it.'], [W, 'これ を きっかけ に 、 家[いえ] の 中[なか] も 見直[みなお]して=見直す みて=みる ください 。', "Maybe it's a good moment to check what else is at home."]],
           [[W, 'よくぞ 打[う]ち明[あ]けて=打ち明ける くださいました=くださる 。 原因[げんいん] 不明[ふめい] の まま に なる の が 、 何[なに]より 困[こま]る ん です 。', "I'm glad you told us. Never finding out the cause is what troubles us most."], [W, '過[あやま]ち を 改[あらた]める に 遅[おそ]すぎる=:too late こと は ありません 。', "It's never too late to put a mistake right."]]) } },
-    sticker: { end: 'sticker', art: 'sticker', mood: 'oops', tone: 'light', lines: lv(
+    sticker: { end: 'sticker', sound: 'sad-sting', art: 'sticker', mood: 'oops', tone: 'light', lines: lv(
       [[T, '赤[あか]い シール が あります=ある よ 。', "There's a red sticker on it."], [T, '今日[きょう] は 缶[かん]=:cans の 日[ひ] じゃない=:isn\'t です 。', "Today isn't can day."]],
       [[T, 'あれ ？ この 袋[ふくろ] だけ 、 まだ あります=ある ね 。', 'Oh? Only this bag is still here.'], [T, '赤[あか]い シール が 貼[は]って=貼る あります=ある 。', "There's a red sticker on it."]],
       [[T, 'この 袋[ふくろ] だけ 、 持[も]って=持つ 行[い]って=行く もらえなかった=もらう みたい です ね 。', "It looks as if they didn't take this one."], [T, '赤[あか]い シール に 、 「 収集[しゅうしゅう]=:collection できません=できる 」 と 書[か]いて=書く あります=ある よ 。', 'The red sticker says "Can\'t be collected".']],
@@ -70,7 +70,7 @@ export const BAG = {
           [[T, 'お互[たが]い様[さま]=:it happens to us all です よ 。 最初[さいしょ] は 、 だれ でも 迷[まよ]います=迷う から 。', "It happens to us all. Everyone gets confused at first."], [T, '分[わ]からない=分かる 時[とき] は 、 いつ でも 聞[き]いて=聞く ください ね 。', "Ask me any time you're not sure."]],
           [[T, 'お互[たが]い様[さま]=:it happens to us all です から 、 気[き] に しないで=する ください 。', 'It happens to all of us, so please don\'t worry.'], [T, '冷蔵庫[れいぞうこ] に 予定表[よていひょう] を 貼[は]って=貼る おく と 、 うっかり 防止[ぼうし] に なります=なる よ 。', 'If you put the schedule on your fridge, it stops you slipping up.']],
           [[T, 'それしき の こと 、 お気[き] に なさらず 。', "It's nothing. Please don't give it another thought."], [T, '何年[なんねん] 住[す]んで=住む も 、 祝日[しゅくじつ] の 振[ふ]り替[か]え=:moved day に は 翻弄[ほんろう] されます=する から ね 。', "However many years you live here, the changes around public holidays will still catch you out."]]) } },
-    crows: { end: 'crows', art: 'crows', mood: 'surprised', tone: 'light', lines: lv(
+    crows: { end: 'crows', sound: 'rattle', art: 'crows', mood: 'surprised', tone: 'light', lines: lv(
       [[T, 'わあ 、 カラス です ！', 'Oh no, crows!'], [T, 'ごみ が たくさん あります=ある 。', "There's trash everywhere."]],
       [[T, 'わあ 、 カラス が ごみ を 食[た]べて=食べる います ！', "Oh no, crows are eating the trash!"], [T, '今[いま] 、 掃除[そうじ] を して=する います 。', "I'm cleaning it up now."]],
       [[T, 'カラス に 袋[ふくろ] を 破[やぶ]られて=破る しまいました=しまう 。', 'The crows have torn the bag open.'], [T, '道[みち] が 汚[よご]れた=汚れる ので 、 掃除[そうじ] して=する いる ところ です 。', "It's made a mess of the street, so I'm just cleaning up."]],
@@ -88,7 +88,7 @@ export const BAG = {
           [[T, '助[たす]かりました=助かる 。 きれい に なる と 、 気持[きも]ち が いい です ね 。', "That was a big help. It feels good now that it's clean."], [T, 'あの カラス たち 、 がっかり して=する います よ 。', 'Look how disappointed those crows are.']],
           [[T, 'おかげ で 、 すっかり 片付[かたづ]きました=片付く 。 こうやって 話[はな]せた=話せる の も 、 カラス の おかげ かも しれません ね 。', "Thanks to you, it's all cleared up. And maybe we have the crows to thank for this chat."]],
           [[T, '雨[あめ] 降[ふ]って=降る 地[じ] 固[かた]まる=:becomes firm 、 いや 、 カラス 来[き]て=来る 隣人[りんじん]=:neighbor と 親[した]しむ 、 です か な 。', 'They say the ground hardens after rain. Or should that be: crows come, and neighbors become friends?'], [T, '今度[こんど] 、 お茶[ちゃ] でも いかが です か 。', 'Would you like to come over for tea sometime?']]) } },
-    net: { end: 'net', good: true, art: 'net', mood: 'cheer', lines: lv(
+    net: { end: 'net', sound: 'sparkle', good: true, art: 'net', mood: 'cheer', lines: lv(
       [[T, 'おはよう ございます 。', 'Good morning.'], [T, 'きれい です ね 。 ありがとう 。', 'How tidy! Thank you.']],
       [[T, 'おはよう ございます 。 早[はや]い です ね 。', "Good morning. You're up early."], [T, '網[あみ]=:net も かけて=かける くれて=くれる 、 ありがとう ございます 。', 'Thank you for putting the net on, too.']],
       [[T, 'おはよう ございます 。 網[あみ]=:net を かけて=かける くれた=くれる ん です ね 。 助[たす]かります=助かる 。', "Good morning. You put the net on. That's a great help."], [T, 'カラス が 、 あそこ で 困[こま]った=困る 顔[かお] を して=する います よ 。', 'The crows over there look quite put out.']],
@@ -99,7 +99,7 @@ export const BAG = {
   },
 };
 // The stories are quests with a page of their own, so endings are saved and stamped like all the others.
-const Q = (id, nodes, x) => ({ id, page: '#/psa/story/' + id, scene: 'street', ...x, story: nodes });
+const Q = (id, nodes, x) => ({ id, topic: 'litter', page: '#/psa/story/' + id, scene: 'street', ...x, story: nodes });
 export const LITTER = [
   Q('g-bag', BAG, { icon: '袋', title: 'ごみの 日[ひ]の 前[まえ]の 夜[よる]', en: 'The night before trash day', place: 'At home, and on your street', cover: 'kitchen',
     about: { en: 'The trash goes out tomorrow. It\'s late, and there\'s a broken power bank on the counter. What could go wrong?', ja: '明日[あした]は ごみの 日[ひ]です 。 もう 夜[よる]です 。 壊[こわ]れた 電池[でんち]も あります 。 どう しますか 。' },

@@ -47,14 +47,12 @@ const POSTER = {
     + r(0, 84, 300, 86, '#FFF7E6') + r(0, 84, 300, 5, '#C4402F') + r(0, 165, 300, 5, '#C4402F') + words(150, 115, 'ごみは', 22, '#7A2A1E') + words(150, 155, '持[も]ち 帰[かえ]りましょう'.replace(' ', ''), 30, '#7A2A1E')
     + r(0, 384, 300, 36, '#3C2F4A') + words(150, 413, '家[いえ]が、どんなに 遠[とお]くても。'.replace(' ', ''), 16, '#FFF3D6')),
 };
-export const poster = id => POSTER[id]();
 
 // ---- inside the train, for announcements: 400 x 240 ----
 const view = s => svg(400, 240, s);
 const BOARD = {
   bottle: () => view(FRAMES['train-in']({ weather: 'sun', place: {} }) + `<g>${person('bear', 92, 136, .82, { sit: true, coat: '#6A8F5B' })}${person('rabbit', 318, 136, .82, { sit: true, coat: '#B0563F' })}</g>` + e(206, 212, 32, 4, '#00000022') + at(206, 148, 1.12, crew('penda')) + `<g class="pn-roll"><ellipse cx="0" cy="226" rx="25" ry="3.500" fill="#00000030"/><g transform="translate(0 220)"><g class="pn-spin">${bottle()}</g></g></g>`),
 };
-export const board = id => BOARD[id]();
 
 // ---- the fifteen-second ad: five pictures of three seconds ----
 const dim = (q, s) => r(0, 0, 400, 240, q) + s;
@@ -67,7 +65,4 @@ const AD = {
     () => view(dim('#DDF0E3', r(0, 186, 400, 54, '#B9D3BF') + r(0, 182, 400, 6, '#96B89E') + e(208, 220, 92, 8, '#00000022') + e(208, 133, 82, 15, '#5A4A1C', line('#A08423', 2.5)) + `<g class="pn-hop">${at(208, 104, 1.3, bank('ok', true))}</g>` + p('M126 133q6 15 82 15t82-15v75q0 8-8 8H134q-8 0-8-8z', '#F2C14E', line('#A08423', 2.5)) + r(146, 168, 124, 34, '#FFFFFF', 4) + words(208, 194, '電池[でんち] 回収[かいしゅう]'.replace(' ', ''), 17, '#5A4512') + ln('M104 92l-10-8M112 76l-5-12M312 92l10-8M304 76l5-12', '#3A9560', 5))),
   ],
 };
-export const adFrames = id => AD[id].length;
-export const adFrame = (id, n) => AD[id][n]();
-// The small picture of each notice, for the list and for the wall in a scene.
-export const thumb = (form, id) => (form === 'poster' ? poster(id) : form === 'ad' ? adFrame(id, 0) : board(id));
+export const PSA_ART = { poster: POSTER, board: BOARD, ad: AD };

@@ -3,7 +3,9 @@
 import { h, fill, S, setting, jp, sheet, sayBtn, known } from './core.js';
 import { plain } from './text.js';
 import { wordHelp } from './quest-words.js';
-import { FACTS, KINDS, ADVICE } from './psa-facts.js';
+import { KINDS, ADVICE } from './psa-facts.js';
+import { FACTS, VOICES } from './psa-sets.js';
+import { ROLE } from './cast.js';
 export const LEVELS = ['NEW', 'N5', 'N4', 'N3', 'N2', 'N1'];
 export const NAMES = { NEW: ['はじめて', 'New to Japanese'], N5: ['N5', 'Beginner'], N4: ['N4', 'Upper beginner'], N3: ['N3', 'Intermediate'], N2: ['N2', 'Upper intermediate'], N1: ['N1', 'Advanced'] };
 export const keep = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch { return null; } };
@@ -21,7 +23,7 @@ export const SAY = {
   play: ['Play', '再生[さいせい]'], pause: ['Pause', '止[と]める'], replay: ['Play it again', 'もう 一度[いちど] 見[み]る'], hear: ['Listen', '聞[き]く'],
   near: ['Not quite. Have another go.', 'おしい ！ もう 一度[いちど] 、 どうぞ 。'], yes: ['That\'s right.', 'そうです ！'],
   page: ['Town notices', '町[まち]の お知[し]らせ'], about: ['Posters, announcements and short ads from around town. They turn up by themselves while you study, and the ones you\'ve seen are kept here.', '町[まち]の ポスターや 放送[ほうそう]です 。 勉強[べんきょう]の 途中[とちゅう]で 出[で]て きます 。 見[み]た ものは 、 ここに 残[のこ]ります 。'],
-  notyet: ['Not seen yet', 'まだ 見[み]て いません'], see: ['Look at one now', '今[いま] 、 一[ひと]つ 見[み]る'], stories: ['Trash stories', 'ごみの 物語[ものがたり]'], storiesAbout: ['You decide what happens. Nothing here ever costs you points, streaks or stamps, so look around as much as you like.', 'どう するか 、 自分[じぶん]で 決[き]めます 。 ポイントや スタンプは 減[へ]りません 。 何回[なんかい]でも どうぞ 。'],
+  notyet: ['Not seen yet', 'まだ 見[み]て いません'], see: ['Look at one now', '今[いま] 、 一[ひと]つ 見[み]る'], extra: ['Only if you\'d like', '見[み]たい 人[ひと]だけ'], extraAbout: ['These don\'t count towards anything.', '見[み]なくても 大丈夫[だいじょうぶ]です 。'], storiesAbout: ['You decide what happens. Nothing here ever costs you points, streaks or stamps, so look around as much as you like.', 'どう するか 、 自分[じぶん]で 決[き]めます 。 ポイントや スタンプは 減[へ]りません 。 何回[なんかい]でも どうぞ 。'],
   found: ['endings found', '見[み]つけた 結末[けつまつ]'], unknown: ['Not found yet', 'まだ です'], back: ['Back to the notices', 'お知[し]らせに 戻[もど]る'], home: ['Side quests', 'クエスト'],
   happened: ['What happened', '何[なに]が あったか'], why: ['Why it matters', 'どうして だめか'], rule: ['The rule', 'ルール'], instead: ['What to do instead', 'どう すれば いいか'], say: ['What to say', '何[なん]と 言[い]うか'],
   mend: ['Put it right', '直[なお]しに 行[い]く'], again: ['Go back and choose again', '戻[もど]って 、 もう 一度[いちど] 選[えら]ぶ'], sorry: ['What will you say?', '何[なん]と 言[い]いますか 。'], what: ['What will you do?', 'どう しますか 。'],
@@ -45,6 +47,8 @@ export function picker(redraw) {
   return fill(box, h('div.pnlvls', { role: 'group', 'aria-label': ja ? 'レベル' : 'Level' }, LEVELS.map(x => h('button.btn', { type: 'button', 'aria-pressed': String(x === lv), 'aria-label': ja ? NAMES[x][0] : NAMES[x].join(', '), onclick: () => set('kk-litter-level', x) }, h('b', { lang: 'ja' }, NAMES[x][0]), !ja && h('small', NAMES[x][1])))),
     h('button.pnonly', { type: 'button', role: 'switch', 'aria-checked': String(ja), onclick: () => set('kk-only-ja', ja ? '0' : '1') }, h('i', { 'aria-hidden': 'true' }), h('span', h('b', { lang: 'ja' }, jp(SAY.only[1])), !ja && h('small', 'Japanese only'))));
 }
+// Who reads a line out. Nobody means the usual narrator.
+export const voiceOf = who => VOICES[who] || ROLE[who];
 // A rule or a fact: what kind it is, the place it's about, and the official page it came from.
 export function factCard(id, k) {
   const x = FACTS[id], kind = KINDS[x.kind];

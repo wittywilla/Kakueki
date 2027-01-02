@@ -13,7 +13,7 @@ const torn = at(178, 200, 1.25, p('M-20 0q-9-5-4-17q4-12 14-14l6 3l7-4l6 5q10 3 
 const broom = (x, y) => `<g class="pn-sweep" style="transform-origin:${x}px ${y - 60}px">${ln(`M${x} ${y - 62}L${x - 14} ${y - 8}`, '#A9794A', 4) + p(`M${x - 20} ${y - 13}l14 4l-5 14q-10-1-20-5z`, '#E2B45A', line('#A08423'))}</g>`;
 const notice = (x, y, k = 1) => at(x, y, k, `<g transform="rotate(-4)">${r(-34, -13, 68, 25, '#D2303B', 2, line('#8E1420', 1.2)) + words(0, 7, '収集[しゅうしゅう]できません', 8.6, '#FFFFFF', { tiny: 4 })}</g>`);
 const sheep = (x, y, o) => person('sheep', x, y, 1, o), bubble = (x, y, s) => at(x, y, 1, c(0, 0, 15, '#FFFFFF', line(INK, 2)) + p('M-7 12l-6 9l13-7z', '#FFFFFF', line(INK, 2)) + r(-7, 11, 10, 3, '#FFFFFF') + s), heart = p('M0 8C-6 4-9 0-9-4C-9-9-2-9 0-5C2-9 9-9 9-4C9 0 6 4 0 8z', '#E9575A');
-const SCENE = {
+export const SCENE = {
   kitchen: () => room({ night: true }) + at(292, 222, 1.35, sack()) + at(198, 88, .78, bank('sleepy')),
   aside: () => room({ night: true }) + at(292, 222, 1.35, sack()) + r(180, 92, 38, 20, '#F2C14E', 3, line('#A08423')) + at(199, 76, .72, bank('ok', true)) + r(181, 95, 36, 17, '#F2C14E', 3) + cans(224, 224, 1.3),
   dusk: () => street({ night: true }) + e(276, 197, 26, 4, '#00000030'),
@@ -26,5 +26,3 @@ const SCENE = {
   fire: () => street() + smoke(208, 128, 1.45) + at(190, 222, 1.02, truck({ load: 1 })) + flame(209, 186, 1.05) + flame(197, 180, .7) + worried(worker(120, 160, .95)) + r(136, 184, 14, 28, '#D9483B', 4, line('#8A2A1F')) + r(139, 178, 8, 7, '#3B4A54', 1),
   after: () => street() + e(64, 213, 46, 8, '#2E3A4333') + p('M20 212q20-22 44-16t44 16z', '#4A4F54') + p('M34 207q16-10 30-7t24 9z', '#33383C') + at(190, 222, 1.02, truck()) + smoke(208, 140, .6, '#A9B0B4') + worker(138, 160, .95),
 };
-export const SCENE_KEYS = Object.keys(SCENE);
-export const scene = k => `<svg viewBox="0 20 400 220" aria-hidden="true">${SCENE[k]()}</svg>`;

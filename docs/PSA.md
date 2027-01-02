@@ -1,6 +1,6 @@
 # Town notices
 
-Posters, announcements and short ads about trash, for any page in the app. They never open or make a sound by themselves, and nobody has to answer them.
+Posters, announcements and short ads about everyday life, for any page in the app, and stories where your choices have consequences. They never open or make a sound by themselves, and nobody has to answer them.
 
 ## Showing one
 
@@ -19,10 +19,62 @@ If your scene is one big SVG, use `psaFor(form, place)` instead. It gives `{ id,
 
 Call either one once each time your page is drawn, because what it gives back counts as shown. Notices that nobody has seen come first, and the same one doesn't come back within a day.
 
-## Adding one
+## Adding your own
 
-Add it to `client/psa-list.js` with all six levels, draw it in `client/psa-art.js`, and put what it says about the real world in `client/psa-facts.js` with the official page, the place and the day you read it. `test/litter.test.js` checks the rest. Don't copy a real campaign, slogan or mascot.
+Everything comes in sets. Bring your own files, then add your set in two places:
 
-## Trash stories
+1. **`client/psa-sets.js`**: import your data and add one line to `SETS`.
 
-They're in `client/litter-bag.js` and play at `#/psa/story/<id>`. Each choice leads to another scene or an ending, and every ending says what happened, why it matters and what the rule is. Endings are only ever added. Nothing takes away points, streaks, stamps or progress.
+   ```js
+   { id: 'mine', notices: MY_NOTICES, stories: MY_STORIES, heading: { en: 'My stories', ja: 'わたしの 物語[ものがたり]' }, facts: MY_FACTS, who: MY_NAMES, voices: { 部長: 'G' }, words: MY_WORDS, stamps: { art: myArt, shapes: myShapes } },
+   ```
+
+2. **`client/psa-pictures.js`**: import your drawings and add `mine: { poster, board, ad, scene }` to `PICTURES`. Leave out the kinds you don't have.
+
+Also put your files in `SHELL` in `client/sw.js` and raise its number. The lists, the look-back page, side quests, stamps, word help, the recording list and the tests in `test/litter.test.js` follow from that.
+
+`stories`, `heading`, `voices` and `stamps` are only needed if you have stories. Start your ids with letters of your own, such as `my-`. Names and facts are shared, so the same key can't mean two things. Words are shared too, and a later set's meaning is the one that's shown.
+
+### A notice
+
+```js
+{ id: 'my-one', topic: 'litter', form: 'poster', art: 'my-one', where: ['station'], facts: ['my-rule'],
+  title: { en, ja }, alt: { en, ja },           // alt describes the picture
+  levels: { NEW: { lines: [[who, ja, en]], ask: { q: { en, ja }, o: [[ja, en], …], why: { en, ja } } }, N5: …, N4: …, N3: …, N2: …, N1: … } }
+```
+
+- The first answer in `o` is the right one. They're mixed up when they're shown.
+- `who` is `''` when nobody in particular is speaking.
+- An `ad` has one line for each picture.
+- With no facts behind it, use `facts: []`. The sources then don't show.
+
+### A fact
+
+`my-rule: { kind, place: [en, ja], en, ja, full, src: [title, url], on, phrase }`. `kind` is `law`, `rule`, `advice` or `number`. `ja` is for N4 and below, and `full` for N3 and above. `on` is the day you read the page, and `phrase` is the words on it that say so. Only use official pages.
+
+### A story
+
+`{ id, topic, page: '#/psa/story/' + id, scene, icon, title, en, place, cover, about, names, endings, story: { start, nodes } }`. `client/litter-bag.js` is a complete example. A node is one of these:
+
+- **A choice**: `{ art, lines, ask, options: [{ say, full, to }] }`. `lines` has all six levels. `say` is for N4 and below, and `full` for N3 and above, each `[ja, en]`. `to` is the next node.
+- **A bad ending**: `{ end, sound, art, tone, lines, happened, why, facts, instead, mend }`. `tone` is `light`, `funny` or `serious`. It's explained under these headings: What happened, Why it matters, The rule, What to do instead.
+- **A good ending**: `{ end, sound, good: true, art, lines, happened, facts }`.
+
+`mend` is how to put it right: `{ art, prompt, options: [{ ok: true, say, full }, { say, full, note }, …], reply }`. One option is right, and `note` says kindly what's wrong with each of the others. `reply` has all six levels. `done` is a picture for after the right answer, and `then: { art, line }` adds one last scene. Both are optional. Going back to choose again works by itself.
+
+## Topics, and hiding them
+
+Every notice and story has a `topic`. `OPEN` in `client/psa-sets.js` lists the topics everyone sees, and `CARE` the ones a child's account can hide, with the name parental controls use for each.
+
+- A hidden topic shows nowhere: not in the notices, the look-back page, side quests, suggestions, stamps or totals, and its links lead back to the list.
+- It follows the parental controls by itself. Until they've said whether they're on, a topic in `CARE` stays hidden.
+- To show one while you build without them, run `(await import('/core.js')).S.data.controls = { on: false }` in the browser's console and open the page again.
+- New code that lists or opens quests should use `shown(x)` from `client/psa-topics.js`, or `counted(list)` for suggestions and totals.
+
+`optional: true` means it never counts: no "Not seen yet" space, no suggestion and no part in a total. Optional notices are listed under "Only if you'd like". They can still turn up through `psa()`.
+
+## Rules for all of them
+
+- Nothing takes away points, streaks, stamps or progress. Endings are only ever added.
+- Nobody is scolded, and foreigners are never shown as the ones who get it wrong.
+- Write it yourself. Don't copy a real campaign, slogan or mascot.
