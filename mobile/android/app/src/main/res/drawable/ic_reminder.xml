@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The cat train from client/favicon.svg in one colour, which is all Android shows at the top of the screen. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="456" android:viewportHeight="456">
+    <group android:translateX="-28" android:translateY="-4">
+        <path android:fillColor="#FFF" android:pathData="M76 214L82 62Q86 24 120 44L230 116H282L392 44Q426 24 430 62L436 214Z" />
+        <path android:fillColor="#FFF" android:fillType="evenOdd" android:pathData="M64 214Q64 104 174 104H338Q448 104 448 214V376Q448 442 382 442H130Q64 442 64 376ZM64 334V360H448V334ZM143 246A35 42 0 1 0 213 246A35 42 0 1 0 143 246ZM299 246A35 42 0 1 0 369 246A35 42 0 1 0 299 246Z" />
+    </group>
+</vector>

@@ -10,7 +10,7 @@
 天気図|weather map
 担当者|person in charge
 矢印|arrow
-センチ|centimetre
+センチ|centimeter
 ずらした|shifted, moved (ずらす)
 地味|plain, unshowy
 改良|improvement
@@ -102,7 +102,7 @@
 脱線|derailment; going off the subject
 自嘲|self-mockery
 当日|the day itself
-百メートル|a hundred metres
+百メートル|a hundred meters
 二十秒|twenty seconds
 終え|finish (終える)
 ありがたみ|value, blessing
@@ -176,14 +176,14 @@
 収集|collection
 置き場|place to put things
 荒らす|wreck, raid
-攻防|attack and defence
+攻防|attack and defense
 三年目|the third year
 めくり|lift, turn over (めくる)
 夜間|night-time
 狙われ始めた|began to be targeted (狙う)
 追い払う|drive away
 いたちごっこ|endless back and forth
-習性|habits, behaviour
+習性|habits, behavior
 助言|advice
 手帳|notebook
 一羽|one bird
@@ -279,7 +279,7 @@ AI|artificial intelligence
 空虚|hollow, empty
 憤る|be indignant
 擁護|defending, standing up for
-白紙に戻された|was cancelled, back to square one (白紙に戻す)
+白紙に戻された|was canceled, back to square one (白紙に戻す)
 興味深い|interesting
 後日談|what happened afterwards
 背景|background
@@ -340,7 +340,7 @@ AI|artificial intelligence
 越える|go over, cross
 日頃|usually, day to day
 知らぬ|not know (知る, literary)
-隣人|neighbour
+隣人|neighbor
 知人|acquaintance
 交わす|exchange, of greetings
 管理人|building manager
@@ -521,7 +521,7 @@ AI|artificial intelligence
 余白|margin of a page
 気取るな|don't be pretentious (気取る)
 躍る|leap about, dance
-思い知らされる|be made to realise (思い知る)
+思い知らされる|be made to realize (思い知る)
 百十二枚目|the 112th sheet
 七文字|seven characters
 暮れて|with 日が, get dark (暮れる)
@@ -966,7 +966,7 @@ AI|artificial intelligence
 当てた|guessed right (当てる)
 アカリ|Akari (a name; also "light")
 アカリさん|Akari
-虹色|rainbow colours
+虹色|rainbow colors
 開かれた|was held (開く)
 人たち|people
 三百人|three hundred people

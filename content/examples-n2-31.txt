@@ -1,6 +1,6 @@
 # When plans change
 @ 欠航|けっこう
-- 台風[たいふう] の ため 、 全便[ぜんびん] が {欠航[けっこう]} と なりました 。|All flights were cancelled because of the typhoon.
+- 台風[たいふう] の ため 、 全便[ぜんびん] が {欠航[けっこう]} と なりました 。|All flights were canceled because of the typhoon.
 ! Planes and ships are 欠航. Trains and buses are 運休.
 @ 払い戻し|はらいもどし
 - 手数料[てすうりょう] なし で {払[はら]い戻[もど]し} に 応[おう]じて くれた 。|They agreed to a refund without charging a fee.
@@ -8,7 +8,7 @@
 - 電車[でんしゃ] が 止[と]まり 、 {振替[ふりかえ]} 輸送[ゆそう] が 行[おこな]われて いる 。|The trains have stopped, and passengers are being sent by other routes.
 ! 振替輸送 lets you use another line when yours stops. A paper ticket or a commuter pass gets you on. Paying as you go with IC card balance doesn't.
 @ 取り消し|とりけし
-- 前日[ぜんじつ] まで なら 、 {取[と]り消[け]し} は 無料[むりょう] です 。|Cancelling is free up to the day before.
+- 前日[ぜんじつ] まで なら 、 {取[と]り消[け]し} は 無料[むりょう] です 。|Canceling is free up to the day before.
 @ 悪天候|あくてんこう
 - {悪天候[あくてんこう]} に も かかわらず 、 船[ふね] は 出[で]た 。|The boat left in spite of the bad weather.
 @ 大雪|おおゆき
@@ -40,5 +40,5 @@
 @ 宿泊費|しゅくはくひ
 - {宿泊費[しゅくはくひ]} は 会社[かいしゃ] が 負担[ふたん] して くれる 。|The company covers the cost of the hotel.
 @ 以降|いこう
-- 十八時[じゅうはちじ] {以降[いこう]} の 便[びん] は 、 すべて 運休[うんきゅう] です 。|All services from 18:00 onwards are cancelled.
+- 十八時[じゅうはちじ] {以降[いこう]} の 便[びん] は 、 すべて 運休[うんきゅう] です 。|All services from 18:00 onwards are canceled.
 ! It includes the time itself, so the 18:00 bus is off, too.
