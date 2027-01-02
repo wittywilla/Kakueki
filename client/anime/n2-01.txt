@@ -7,7 +7,7 @@
 @ cast ペン田 penda C Penda
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
-@ cast マイマイ maimai G Maimai
+@ cast マイマイ maimai T Maimai
 @ cast 大神 boss U Ōgami
 @ word 落[お]とし主[ぬし] | the person who lost something
 @ word 係長[かかりちょう] | a section chief
@@ -110,6 +110,7 @@ penda 190 love hold=bag,l
 ken 70 plain
 + clockfive 292 38 62 back
 + mailslot 292 96 100 back
+* sound sparkle
 * wait .8
 * sound door-slide
 * sound paper
@@ -160,6 +161,7 @@ penda angry
 * clock 17:31
 * noise office
 + mailslot 292 84 120 back
+* sound paper
 penda 236 plain
 ken 92 puzzled hold=resignation,r
 青木> 車内[しゃない] の 網棚[あみだな] に 置[お]いて=置く あった=ある そう です 。 表[おもて] に 、 何[なに] か 書[か]いて=書く … | It was on the luggage rack, apparently. There's something written on the...
@@ -211,7 +213,6 @@ penda 282 shock
 % 急行便[きゅうこうびん] | Express Delivery
 [corridor wide time=evening cut=wipe] The corridor outside. Maimai the snail is moving, very slowly, with a mailbag hanging from their shell.
 * clock 17:40
-* noise none
 maimai 236 proud
 + envelopebag 290 128 74
 penda 48 sweat from=left by=run
@@ -221,6 +222,7 @@ ken 118 sweat from=left by=run
 * camera in to=maimai zoom=1.7 in=0
 maimai proud
 * wait 1.2
+* sound train-toy
 マイマイ> 急行便[きゅうこうびん] は 、 止[と]まりません=止まる 。 | The express doesn't stop.
 * camera home in=0
 ken plain
@@ -236,6 +238,7 @@ maimai angry
 [corridor mid time=evening] Penda straightens their tie and bows to the snail.
 maimai 236 smug
 + envelopebag 296 150 92 id=mail
+* sound cloth
 penda 92 sweat
 ペン田> 一度[いちど] 預[あず]けた=預ける 便[びん] は 、 理由[りゆう] が ない と 返[かえ]して=返す もらえない=もらう 。 青木[あおき] くん 、 頼[たの]む 。 丁寧[ていねい] に な 。 | They won't return anything without a reason. Aoki, it's up to you. Be polite.
 ken 92 sweat from=left by=walk
@@ -266,9 +269,10 @@ ponkotsu 48 plain
 ken 132 tired
 penda 262 tired
 ken hold=resignation,r
+* sound char-aww
 * wait .6
 [tabletop close time=evening] The front of the envelope, close up: "Letter of resignation". In one corner, very small, there's a date.
-* noise none
+* sound paper
 + resignation 170 100 200
 * mark date
 * wait 1.6
@@ -291,6 +295,7 @@ penda shock
 [lostoffice mid time=evening] Ōgami, the head of the department, stands in the doorway. Penda holds the envelope behind their back.
 + doorway 244 250 150 back
 + resignation 44 150 52 turn=-14 back
+* sound door-open
 boss 240 plain specs=up
 penda 92 sweat back,down
 * noise none
@@ -354,8 +359,10 @@ penda 240 plain
 + desk 170 174 112
 + namelist 122 182 66
 + trainplan 224 188 76
+* sound write
 青木> … はい 、 お忙[いそが]しい ところ 、 失礼[しつれい] しました=する 。 | ...I see. Sorry to have bothered you.
 ken sweat
+* sound put-down
 青木> 駅[えき] に 届[とど]け を 出[だ]した=出す 人[ひと] は 、 これ で 全員[ぜんいん] です 。 だれ も 、 封筒[ふうとう] は 落[お]として=落とす いない=いる 、 と 。 | That's everyone who reported something missing today. Nobody's lost an envelope.
 penda sweat
 ペン田> もう いい 、 青木[あおき] くん 。 | That's enough, Aoki.
@@ -375,7 +382,7 @@ penda 250 happy hold=none
 * wait 1
 [lostoffice wide time=night cut=fade] Much later. Aoki puts on a coat. Penda is still at the desk, with a bowl of tea.
 * clock 21:47
-* noise none
+* noise home
 ken 92 yawn wear=overcoat
 + desk 262 172 76
 + lamp 292 154 62
@@ -390,6 +397,7 @@ ken offL by=walk
 * wait 1.5
 * camera in to=penda zoom=1.9 in=2
 penda plain
+* sound put-down
 ペン田> … 冷[さ]めてる=冷める 。 | ...It's gone cold.
 * wait 1.6
 [lostoffice close time=night] Penda, alone under one lamp, turns the envelope over.
@@ -398,6 +406,7 @@ penda C plain hold=resignation,both
 * wait 1.2
 [tabletop close time=night] The back of the envelope. There's one name on it, and it isn't smudged at all.
 + resignback 170 100 200
+* sound paper
 * wait 1
 * mark owner
 ペン田> 「 ペン田[だ] 」 。 | "Penda." | think
@@ -434,6 +443,7 @@ penda 190 tired
 + papers 176 166 120
 + papers 250 140 190
 + papers 214 170 110
+* sound paper
 ポンコツ3号> ピッ 。 その 申請書[しんせいしょ] の 申請[しんせい] に は 、 申請書[しんせいしょ] が 必要[ひつよう] です 。 | Beep. To request that form, you need a form. | off
 ペン田> 今日[きょう] こそ 、 定時[ていじ] で … | Today's the day I leave on...
 * sound clock-tick

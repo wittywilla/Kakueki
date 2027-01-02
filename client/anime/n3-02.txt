@@ -4,12 +4,12 @@
 @ subtitles first
 @ about A man runs in from the rain, soaked to the skin, hugging an umbrella he hasn't opened. He says he stole it.
 @ stamp drop single #B3352B #0B6291 | 傘どろぼう | 23:55 | umbrella 50 50 150
-@ cast くまだ kumada U Kumada
-@ cast 森 boss C Mori
-@ cast 中村 gran G Nakamura
+@ cast くまだ kumada C Kumada
+@ cast 森 boss U Mori
+@ cast 中村 gran Q Nakamura
 @ cast 田所 clerk P Tadokoro
 @ cast 運転士 mei T The driver
-@ cast ミミ mimi n Mimi
+@ cast ミミ mimi G Mimi
 @ word どろぼう | a thief
 @ word アンコール | an encore, one more song
 @ word 中山[なかやま] | Nakayama, a family name

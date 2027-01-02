@@ -4,12 +4,12 @@
 @ subtitles first
 @ about For three years, Mimi has sung on the platform to one listener, who is always asleep. Tonight Mimi is giving up.
 @ stamp round stars #7A4FA3 #D9791F | アンコール | 23:55 | guitar 48 54 130; zzz 73 32 56 ink=2
-@ cast くまだ kumada U Kumada
-@ cast ミミ mimi n Mimi
-@ cast 岡田 jii C Okada
+@ cast くまだ kumada C Kumada
+@ cast ミミ mimi G Mimi
+@ cast 岡田 jii J Okada
 @ cast 田所 clerk P Tadokoro
 @ cast 運転士 mei T The driver
-@ cast ペン田 penda B Penda
+@ cast 原田 goro R Harada
 @ word アンコール | an encore, one more song
 @ word ぐう | the sound of snoring
 @ word 三年間[さんねんかん] | for three years
@@ -344,15 +344,13 @@ mei cry
 運転士> … どうして 、 知[し]って=知る いる の ？ お父[とう]さん の 歌[うた] な のに 。 | ...How does anybody know it? It's Dad's song.
 * wait 2
 &= next | 間違[まちが]い電話[でんわ] | Wrong Number, Right Person
-[station wide time=night] Penda, a penguin in a tie, sits on the bench. The phone lying on the bench beside them is ringing.
+[station wide time=night] Harada, a man in an orange shirt, sits on the bench with a phone to his ear.
 * clock 23:55
 * noise evening
 + bench 190 162 140 back
-penda 160 sweat g=176
-+ phone 236 142 44
-* sound phone-ring
+goro 190 sweat cheek,down hold=phone,l,48 pose=sit
 * wait .6
-ペン田> … いいえ 。 わたし は 、 ゆうこ さん で は ありません=ある 。 | ...No. I'm not Yuko.
+原田> … いいえ 。 わたし は 、 ゆうこ さん で は ありません=ある 。 | ...No. I'm not Yuko.
 ? 岡田[おかだ] さん は 、 どうして 毎晩[まいばん] 駅[えき] で 寝[ね]て=寝る いました=いる か 。 | 歌[うた] を 聞[き]く と 、 眠[ねむ]れる=眠る から です 。 | 歌[うた] が つまらない から です 。 | 仕事[しごと] で 疲[つか]れて=疲れる いる から です 。
 = sleep | Home is too quiet to sleep. Listening to Mimi, he could sleep again: 眠れるようになりました. | Why did Okada sleep at the station every night?
 ^ 奥[おく]さん が 亡[な]くなって から 、 家[いえ] で は 眠[ねむ]れません でした 。 ミミ の 歌[うた] を 聞[き]いて 、 また 眠[ねむ]れる よう に なりました 。

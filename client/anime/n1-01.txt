@@ -9,9 +9,8 @@
 @ cast 佐々木 boss U Sasaki
 @ cast 車掌 clerk B The conductor
 @ cast ミケ mike n Mike
-@ cast 先生 gran - The teacher
+@ cast 先生 gran G The teacher
 @ cast 子供 kid P A child
-@ cast 乗客 ken G A passenger
 @ word 欠番[けつばん] | a missing number in a series
 @ word 五十年前[ごじゅうねんまえ] | fifty years ago
 @ word 資料室[しりょうしつ] | a records room
@@ -80,7 +79,7 @@
 @ word 全[まった]く | (not) at all
 [library wide time=night] A dark records room. Moonlight falls across shelves of old paper. On the desk, a cat in a stationmaster's cap sits up and listens.
 * clock 0:12
-* noise none
+* noise home
 + desk 176 158 90 back
 mike 140 plain g=160 k=.95
 + teabowl 224 143 40
@@ -95,6 +94,7 @@ mike shock
 * wait 1.2
 * clock 0:13
 * sound thunder
+* sound rattle
 * move cup 173 124 in=.1
 * move cup 167 124 in=.1
 * move cup 172 124 in=.1
@@ -114,7 +114,6 @@ mike 250 plain g=151 k=.8
 % 資料室[しりょうしつ] | The Records Room
 [library wide cut=fade] Daytime, twelve hours earlier. Tsukishima, in white gloves, ticks boxes on a list among piles of cardboard boxes.
 * clock none
-* noise office
 mei 214 plain hold=slip,l gloves=1
 + box 60 176 110
 + box 102 178 90
@@ -130,6 +129,7 @@ mei smug
 jii 92 eat down,mouth hold=taiyaki,r,60 hat=flat
 mei 246 puzzled gloves=1
 + taiyakibag 30 158 120
+* sound paper
 * wait 1
 月島> 源[げん] さん 。 ここ は 、 飲食[いんしょく] 禁止[きんし] です 。 | Gen. There's no eating in here.
 jii happy
@@ -138,6 +138,7 @@ jii happy
 * wait .8
 * camera in to=jii zoom=1.4 in=0
 jii plain
+* sound munch
 * wait 1.4
 源> … そう だった=です か 。 | ...Do I?
 [library wide] Tsukishima unrolls a huge sheet of paper on the desk. It's covered in hundreds of fine slanting lines.
@@ -152,7 +153,6 @@ jii happy down,point
 源> これ は 、 六時[ろくじ] 二分[にふん] 。 魚屋[さかなや] の 奥[おく]さん が 、 いつ も 走[はし]って=走る 乗[の]って=乗る きた=くる 。 | This is the 6:02. The fishmonger's wife always came running for it.
 源> その 線[せん] を 引[ひ]く の が 、 スジ 屋[や] だ 。 四十年[よんじゅうねん] 、 引[ひ]いた=引く 。 | The man who draws them is called a suji-ya. Forty years, I did it.
 [tabletop close] The sheet up close. Among the neat black lines runs one in red, a little shaky, drawn by hand.
-* noise none
 + diagram 170 100 180
 * wait 1.6
 [library mid] Tsukishima leans in and frowns.
@@ -171,7 +171,6 @@ jii sad
 源> そいつ は な 、 走[はし]らなかった=走る こと に なって=なる いる 列車[れっしゃ] だ 。 | That one, you see, is a train that officially never ran.
 * wait 1.2
 [library wide cut=fade] Tsukishima has pulled out a dozen thick ledgers. Gen watches her from the armchair.
-* noise office
 + armchair 66 190 100 back
 jii 72 plain pose=sit hat=flat
 mei 200 plain hold=book,both gloves=1
@@ -188,7 +187,6 @@ mei 190 plain hold=classphoto,both
 * wait .8
 月島> 代[か]わり に 、 こんな もの が 挟[はさ]まって=挟まる いました=いる 。 学校[がっこう] の 集合[しゅうごう] 写真[しゃしん] です 。 | And this was tucked in its place. A school photograph.
 [tabletop close] A faded photograph of eleven children and a teacher outside a wooden schoolhouse, squinting into the sun.
-* noise none
 + classphoto 170 100 165
 * wait 1.6
 源> 左[ひだり] から 、 ヨシオ 、 キヨ 、 双子[ふたご] の 竹[たけ] と 梅[うめ] 。 ヨシオ は 、 ラジオ を 直[なお]す の が うまかった=うまい 。 | From the left: Yoshio, Kiyo, then the twins, Take and Ume. Yoshio was good at fixing radios. | off
@@ -213,6 +211,7 @@ boss 246 plain
 mei 92 plain down,hold hold=hanko,r
 + desk 170 184 84
 + formblankflat 178 180 90
+* sound put-down
 佐々木> 廃棄[はいき] 業者[ぎょうしゃ] は 、 明朝[みょうちょう] 八時[はちじ] に 来[く]る 。 判[はん] さえ もらえれば=もらう 、 私[わたし] も 安心[あんしん] して=する 眠[ねむ]れる 。 | The disposal people come at eight tomorrow. Once I have your seal, I can sleep easy.
 mei plain
 月島> はい 。 ほぼ 、 終[お]わって=終わる おります=おる 。 | Yes. It's all but finished.
@@ -261,6 +260,7 @@ mei 226 plain gloves=1
 + desk 226 170 104
 + diagram 226 152 74
 + ruler 226 150 84 turn=18
+* sound cloth
 源> まだ やる の か い 。 | Still at it?
 月島> 判[はん] を 押[お]す 前[まえ] に 、 納得[なっとく] して=する おきたい ん です 。 | I want to be sure, before I use my seal.
 * camera in to=jii zoom=1.5 in=0
@@ -278,6 +278,7 @@ jii plain
 jii 110 plain down,hold hold=redpencil,r wear=overcoat hat=flat
 mei 244 plain gloves=1
 * wait .8
+* sound pick-up
 源> 定規[じょうぎ] で 測[はか]れば=測る いい 。 紙[かみ] は 、 嘘[うそ] を つかん 。 | Measure it with a ruler. Paper doesn't lie.
 jii hold=none
 mei hold=redpencil,l
@@ -303,12 +304,13 @@ mei plain down,down hold=none
 * wait 1.4
 [library wide time=night cut=fade] Night. One lamp. Tsukishima measures the red line with a ruler. The cat has settled on the corner of the desk.
 * clock 23:40
-* noise none
+* noise home
 mei 190 plain gloves=1
 mike 286 sleepy pose=loaf g=164 k=.95
 + desk 222 166 112
 + diagram 206 150 60
 + ruler 206 148 70 turn=18
+* sound write
 + lamp 138 140 76
 * wait 1
 月島> この 窓[まど] の 下[した] を 通[とお]る の が 、 零時[れいじ] 十三分[じゅうさんぷん] 。 | It passes under this window at 0:13. | think
@@ -347,6 +349,7 @@ mei shock
 [oldlineopen wide time=night] She throws open the window. The rusted rails outside are shining as if they'd been used this morning.
 * clock 0:13
 * noise wind
+* sound door-slide
 mei 84 shock gloves=1
 * wait 1.6
 * sound train-pass
@@ -366,7 +369,7 @@ gran happy
 先生> 弾[ひ]きます=弾く とも 。 村中[むらじゅう] に 聞[き]こえる くらい 。 | I certainly will. Loud enough for the whole village.
 * mark organ
 ken sweat
-乗客> … それ は 、 ちょっと 。 | ...Must you?
+* react ken worried
 * react haru laugh
 * wait 1.2
 clerk 176 plain from=right by=walk in=3 wear=uniform
@@ -403,7 +406,6 @@ mei puzzled pose=crouch
 * wait .5
 mei shock pose=none hold=oldticket,r gloves=l
 [tone close time=night] She has pulled off one glove to hold it: a small, thick, old-fashioned ticket. There's a fresh hole punched in one corner.
-* noise none
 + oldticket 170 96 210
 * wait 1.4
 月島> 昔[むかし] の 切符[きっぷ] だ 。 … まだ 、 温[あたた]かい 。 | An old ticket. ...It's still warm. | think
@@ -426,6 +428,7 @@ mei 96 tired
 * wait 1.2
 [tabletop close time=dawn] The form, close up. In the last box it says "one item, unverified", and there's no seal.
 + form 170 100 200
+* sound paper
 * wait 1
 月島> 判[はん] を 押[お]さなかった=押す の は 、 初[はじ]めて だ 。 | I've never not used my seal before. | think
 * wait 1
@@ -468,7 +471,7 @@ mei shock
 * wait .8
 [library mid time=dawn] It isn't the disposal people. Gen stands in the doorway in an old railway uniform, perfectly buttoned. He looks twenty years younger.
 * clock none
-* noise none
+* noise birds
 + doorway 92 250 150 back
 jii 92 plain wear=uniform hat=rail
 mei 246 shock hold=form,r
