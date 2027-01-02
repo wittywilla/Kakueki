@@ -50,7 +50,7 @@ The train recording, the sounds, the map of Japan, the KanjiVG stroke data, the 
 
 ### The recorded voice
 
-The recorded clips aren't under this project's own licenses, and never CC BY-SA. Each one stays under the terms of its voice, and VOICEVOX's.
+The recorded clips aren't under this project's own licenses, and never CC BY-SA. Each one stays under the terms of its voice, and VOICEVOX's. [LICENSE-VOICES.md](LICENSE-VOICES.md) says what to do if you share or reuse them.
 
 <!-- terms: made by scripts/people-docs.js -->
 The recordings belong to the makers of each voice. Anybody who gets the file has to follow their terms.

@@ -31,6 +31,20 @@ jobs:
           package-manager-cache: false
       - run: npm test
       - run: npm run course -- check
+  names:
+    # Finds a name that's used but doesn't exist, which the tests only notice if they happen to run that line.
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: npm install --prefix "$RUNNER_TEMP/lint" --ignore-scripts --no-audit --no-fund eslint@10.17.0 globals@17.15.1
+      - run: node "$RUNNER_TEMP/lint/node_modules/eslint/bin/eslint.js" -c test/eslint.config.mjs client server scripts
   docker:
     runs-on: ubuntu-latest
     timeout-minutes: 15

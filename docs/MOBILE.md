@@ -50,7 +50,7 @@ You need Android 8 or later.
 
 ### iPhone and iPad
 
-**Most people should [use the browser](IPHONE.md) instead.** This part is for people with a Mac who want to try the apps early. [AltStore](ALTSTORE.md) will be simpler, but it isn't ready yet.
+**Most people should [use the browser](IPHONE.md) instead.** This part is for people with a Mac who want to try the apps early.
 
 The apps are built for iOS and iPadOS 15 and later. They haven't been tested on a real older device yet, so [tell us](https://github.com/wittywilla/Kakueki/issues) if something goes wrong on yours. Before 16.4, **Say this** uses a simpler check and can't show you which sound to fix.
 

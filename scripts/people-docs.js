@@ -1,8 +1,8 @@
-// Writes the tables of people, parts, voices and the voices' terms into docs/PEOPLE.md, docs/VOICES.md, docs/RELEASE-NOTES.md and CREDITS.md, between their marks.
+// Writes the tables of people, parts, voices and the voices' terms into docs/PEOPLE.md, docs/VOICES.md, docs/RELEASE-NOTES.md, CREDITS.md and LICENSE-VOICES.md, between their marks.
 // Run it after changing client/anime-people.js, client/cast.js or client/voice-terms.js.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { CAST, VOICES } from '../client/cast.js';
+import { CAST, CREDITS, VOICES } from '../client/cast.js';
 import * as P from '../client/anime-people.js';
 import { ENGINE, LINE, TERMS, namesOf } from '../client/voice-terms.js';
 import { plain } from '../client/text.js';
@@ -16,6 +16,7 @@ export const parts = () => [row('Part', 'What it can be'), row('---', '---'), ro
 export const voices = () => [row('Letter', 'Voice', 'Suits', 'Ages', 'Pitch'), row('---', '---', '---', '---', '---'), ...Object.entries(VOICES).sort((a, b) => a[1].pitch - b[1].pitch).map(([k, v]) => row('`' + k + '`', `VOICEVOX:${CAST[k][1]}`, v.suits, v.ages.join(', '), v.pitch + ' Hz'))].join('\n');
 const DAY = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' }), links = ps => ps.map((p, i) => `[Terms${ps.length > 1 ? ' ' + (i + 1) : ''}](${p})`).join(', ');
 export const terms = () => [LINE[0], '', `<span lang="ja">${plain(LINE[1])}</span>`, '', row('Letter', 'Voice', 'Page', 'Read on', 'What it says'), row('---', '---', '---', '---', '---'), ...TERMS.map(t => row(code([...t.of]), namesOf(t).map(n => 'VOICEVOX:' + n).join(', '), links(t.pages), DAY(t.read), t.says[0])), row('All', 'VOICEVOX', links([ENGINE.page]), DAY(ENGINE.read), ENGINE.says[0])].join('\n');
+export const credit = () => '```text\n' + CREDITS + '\n```';
 export const fill = (text, tables) => { for (const [k, make] of Object.entries(tables)) { const a = `<!-- ${k}: made by scripts/people-docs.js -->`, b = `<!-- end ${k} -->`, i = text.indexOf(a), j = text.indexOf(b); if (i < 0 || j < i) throw new Error(`no marks for ${k}`); text = text.slice(0, i + a.length) + '\n' + make() + '\n' + text.slice(j); } return text; };
-export const DOCS = { 'docs/PEOPLE.md': { people, animals, parts }, 'docs/VOICES.md': { voices, terms }, 'docs/RELEASE-NOTES.md': { terms }, 'CREDITS.md': { terms } };
+export const DOCS = { 'docs/PEOPLE.md': { people, animals, parts }, 'docs/VOICES.md': { voices, terms }, 'docs/RELEASE-NOTES.md': { terms }, 'CREDITS.md': { terms }, 'LICENSE-VOICES.md': { credit, terms } };
 if (process.argv[1] === fileURLToPath(import.meta.url)) for (const [f, t] of Object.entries(DOCS)) { const at = new URL('../' + f, import.meta.url); writeFileSync(at, fill(readFileSync(at, 'utf8'), t)); }

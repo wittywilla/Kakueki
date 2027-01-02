@@ -12,10 +12,10 @@ test('the check notices a voice with no terms, no link, no date or no Japanese',
 test('every kanji in the Japanese has a reading', () => { for (const [, ja] of [LINE, ENGINE.says, ...TERMS.map(t => t.says)]) assert.doesNotMatch(ja.replace(/[\u4e00-\u9fff々]+\[[ぁ-ゖー]+\]/g, ''), /[\u4e00-\u9fff]/, ja); });
 test('the docs, the credits and the release notes have the same terms, with a page and a date for every voice', () => {
   for (const [f, tables] of Object.entries(DOCS)) assert.equal(read(f), fill(read(f), tables), `${f} is out of date. Run: node scripts/people-docs.js`);
-  for (const f of ['CREDITS.md', 'docs/VOICES.md', 'docs/RELEASE-NOTES.md']) { const s = read(f); assert.ok(s.includes(LINE[0]) && s.includes(plain(LINE[1])), f); for (const t of TERMS) { for (const n of namesOf(t)) assert.ok(s.includes('VOICEVOX:' + n), `${f} ${n}`); for (const p of t.pages) assert.ok(s.includes(`](${p})`), `${f} ${p}`); } }
+  for (const f of ['CREDITS.md', 'docs/VOICES.md', 'docs/RELEASE-NOTES.md', 'LICENSE-VOICES.md']) { const s = read(f); assert.ok(s.includes(LINE[0]) && s.includes(plain(LINE[1])), f); for (const t of TERMS) { for (const n of namesOf(t)) assert.ok(s.includes('VOICEVOX:' + n), `${f} ${n}`); for (const p of t.pages) assert.ok(s.includes(`](${p})`), `${f} ${p}`); } }
 });
 test('the recordings are never called CC BY-SA', () => {
-  const files = ['README.md', 'CREDITS.md', ...readdirSync(new URL('../docs/', import.meta.url)).filter(f => f.endsWith('.md')).map(f => 'docs/' + f), 'client/voice-terms.js', 'client/voice-credits.js', 'client/getvoice.js'];
+  const files = ['README.md', 'CREDITS.md', 'LICENSE-VOICES.md', ...readdirSync(new URL('../docs/', import.meta.url)).filter(f => f.endsWith('.md')).map(f => 'docs/' + f), 'client/voice-terms.js', 'client/voice-credits.js', 'client/getvoice.js'];
   for (const f of files) for (const s of read(f).split(/\n|(?<=[.!?]\*{0,2}) /)) if (/CC BY-SA/.test(s) && /recorded (clip|voice)|recordings? of the voice|VOICEVOX|voice file/i.test(s)) assert.match(s, /\b(aren't|isn't|not|never)\b/, `${f}: ${s.slice(0, 160)}`);
 });
 test('Get the voice says whose the recordings are, shows the credits, and links to a page inside the app', () => {

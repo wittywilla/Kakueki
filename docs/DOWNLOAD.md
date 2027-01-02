@@ -33,7 +33,9 @@ Don't see both? The newest release came before the two apps were ready. [What to
 
 ## iPhone and iPad
 
-There's nothing to download. **We plan to release Kakueki officially on iPhone and iPad later. There's no date yet. For now, the best way is your own Kakueki server, opened in your web browser.** [Here's how](IPHONE.md)
+**We plan to release Kakueki officially on iPhone and iPad later. There's no date yet. For now, the best way is your own Kakueki server, opened in your web browser.** [Here's how](IPHONE.md)
+
+You can also install an unofficial copy of Kakueki or Kakueki Lite [with AltStore](ALTSTORE.md). Nobody has tried those on a real device yet.
 
 ## A server
 

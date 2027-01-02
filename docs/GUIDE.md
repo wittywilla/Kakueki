@@ -52,7 +52,7 @@ There's a longer tour in **Settings > Help > Show me the tutorial**, whenever yo
 
 ### 4. Do your first lesson
 
-<img src="images/lesson.webp" width="260" align="right" alt="A lesson introduces the word いま, now, with an example sentence">
+<img src="images/lesson.webp" width="260" align="right" alt="The start of a lesson about time, with Mike pointing at three things you can do after it">
 
 On the map, choose **Start lesson**. First you see what you'll be able to do by the end. Choose **Let's go**. New words come with their sound, their meaning and an example.
 
@@ -266,7 +266,7 @@ On a server, you can choose **Join the leaderboard**. Others who've joined then 
 
 ## Progress
 
-<img src="images/progress.webp" width="260" align="right" alt="Progress: 380 things learned, split into kana, words, kanji and grammar points, with the N5 line under way">
+<img src="images/progress.webp" width="260" align="right" alt="Progress: 43 things learned, split into kana, words, kanji and grammar points, with the kana line under way">
 
 The top shows everything you've learned so far, and where you are on each line. Below that:
 
@@ -280,7 +280,7 @@ Percentages are out of an estimate of the whole level, not only what's in Kakuek
 
 ## IC card and streak
 
-<img src="images/card.webp" width="260" align="right" alt="A blue NyaPass card with Mike on it, waiting to be dragged to the reader">
+<img src="images/card.webp" width="260" align="right" alt="A blue NyaPass card with Mike on it, tapped in for today">
 
 Your **NyaPass** collects points for every answer, right or wrong. Tap in once a day for a few more: choose **Tap in for today** on the map, then drag your card to the reader. If dragging is tricky, tap the card or use the button below it. Spend them on card designs and hats for Mike.
 

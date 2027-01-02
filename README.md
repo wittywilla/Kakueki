@@ -23,28 +23,52 @@ A <ruby>各駅停車<rt>かくえきていしゃ</rt></ruby> (*kakueki teisha*) 
 
 <table>
   <tr>
-    <td><img src="docs/images/home.webp" width="195" alt="The map: Mike and the cat train on the platform, with today's trip planned below"></td>
-    <td><img src="docs/images/manga.webp" width="195" alt="A manga in a lift: one person asks which floor, the other asks for the fifth"></td>
-    <td><img src="docs/images/quest.webp" width="195" alt="An animated quest: Mike outside a convenience store in the mountains, in the rain"></td>
-    <td><img src="docs/images/write.webp" width="195" alt="Writing practice, with the first of three strokes of the hiragana あ shown"></td>
+    <td><img src="docs/images/home.webp" width="195" alt="The map: Mike waves beside the cat train in the morning sun, with today's trip planned below"></td>
+    <td><img src="docs/images/anime.webp" width="195" alt="An anime playing on an old orange TV: the title of My First Local Train, with four characters on the platform"></td>
+    <td><img src="docs/images/manga.webp" width="195" alt="A manga about a hot day: two people talk, and one wishes for cold water"></td>
+    <td><img src="docs/images/quest.webp" width="195" alt="A side quest in a small diner: the bear who owns it asks how many people there are"></td>
   </tr>
   <tr>
     <td align="center">Your map</td>
+    <td align="center">Anime</td>
     <td align="center">Manga</td>
     <td align="center">Side quests</td>
-    <td align="center">Writing</td>
   </tr>
   <tr>
-    <td><img src="docs/images/card.webp" width="195" alt="The NyaPass card, ready to drag up to the reader"></td>
-    <td><img src="docs/images/talk.webp" width="195" alt="A conversation about meeting someone new, in a park with cherry trees"></td>
-    <td><img src="docs/images/radio.webp" width="195" alt="Ekimae Radio: a rabbit and a bear at their microphones in a tiny studio"></td>
+    <td><img src="docs/images/stamps.webp" width="195" alt="An open stamp book, with four stamps on the front page and colored tabs along the top"></td>
+    <td><img src="docs/images/room.webp" width="195" alt="My Room: a tatami room with a low table, and a green train passing the window"></td>
+    <td><img src="docs/images/station-life.webp" width="195" alt="My Station: Mike, a rabbit and a robot wait outside a small station"></td>
+    <td><img src="docs/images/vending.webp" width="195" alt="A vending machine game: buy a cola for 140 yen with a wallet full of coins"></td>
+  </tr>
+  <tr>
+    <td align="center">Stamp book</td>
+    <td align="center">My Room</td>
+    <td align="center">My Station</td>
+    <td align="center">Everyday life</td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/talk.webp" width="195" alt="A conversation at the post office, about asking for a price"></td>
+    <td><img src="docs/images/radio.webp" width="195" alt="Ekimae Radio: a rabbit and a tanuki at their microphones in a small studio"></td>
     <td><img src="docs/images/news.webp" width="195" alt="Ekimae Shimbun: an article about a bakery that opens early"></td>
+    <td><img src="docs/images/graded.webp" width="195" alt="The overall test, with choices for its length, how it starts, and a clock"></td>
   </tr>
   <tr>
-    <td align="center">Your card</td>
     <td align="center">Conversations</td>
     <td align="center">Radio</td>
     <td align="center">Newspaper</td>
+    <td align="center">Graded tests</td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/write.webp" width="195" alt="Writing practice, with the first of three strokes of the hiragana あ shown"></td>
+    <td><img src="docs/images/gestures.webp" width="195" alt="A lesson on what a circle, a cross and a triangle mean in Japan"></td>
+    <td><img src="docs/images/card.webp" width="195" alt="The NyaPass card, tapped in for today"></td>
+    <td><img src="docs/images/progress.webp" width="195" alt="Progress: 43 things learned, split into kana, words, kanji and grammar points"></td>
+  </tr>
+  <tr>
+    <td align="center">Writing</td>
+    <td align="center">Signs and gestures</td>
+    <td align="center">Your card</td>
+    <td align="center">Progress</td>
   </tr>
 </table>
 
@@ -52,35 +76,40 @@ A <ruby>各駅停車<rt>かくえきていしゃ</rt></ruby> (*kakueki teisha*) 
 
 | Stop off for | What you'll find |
 |---|---|
-| **Lessons** | 4,037 words, 1,120 kanji and 585 grammar points across N5 to N1, plus all the kana. |
-| **Real life** | A line for shops, stations and buses, and one for how people speak in Tokyo. 41 topics for visiting or living in Japan, from hotels to leases. |
-| **Reading** | 34 stories, 153 manga, 145 side quests, a town newspaper with 77 articles, and news in brief. Tap any word to look it up. |
-| **Listening and speaking** | 208 conversations to take part in, 37 radio programs, and **Say this**, which tells you how clear you were. |
-| **Games and writing** | Color trains, particles, verb forms, pitch accent, and stroke-by-stroke writing. |
-| **Tests** | Kana and kanji tests, and 576 original questions laid out like the JLPT. Graded tests for N5 to N1, a new mix each time, with an estimated grade from A to E. One test across N5 to N1 that finds your level, and an optional clock with its own stamps. |
+| **Lessons** | 953 lessons, with 4,167 words, 1,120 kanji and 585 grammar points across N5 to N1, plus all the kana. |
+| **Anime** | 245 short episodes in 54 series, from complete beginner to N1. They have voices, sound effects, subtitles that suit your level, a quiz, and endings that depend on what you choose. |
+| **Real life** | Shops, stations, buses, vending machines, signs and gestures, food and diets, karaoke, the pharmacy, manners, and what's against the law. 41 topics for visiting or living in Japan, from hotels to leases. |
+| **Reading** | 156 manga, 153 side quests, 65 stories, a town newspaper with 77 articles, and news in brief. Tap any word to look it up. |
+| **Listening and speaking** | 215 conversations to take part in, 37 radio programs, and **Say this**, which tells you how clear you were. |
+| **Games and writing** | Color trains, particles, verb forms, pitch accent, a map of Japan, and stroke-by-stroke writing. |
+| **Tests** | Kana and kanji tests, and 1,915 original questions laid out like the JLPT. Graded tests for N5 to N1 are a new mix each time, with an estimated grade from A to E. One test finds your level. The clock is optional. |
+| **A stamp book** | A stamp for every stop, episode, story and quest, in a book with pages that turn. There are more than 2,000. |
+| **My Room and My Station** | A small Japanese house to decorate and learn from, and a station where the characters live their day. |
+| **Points for studying** | Spend them on your card, your room, and things for Mike to wear. Points can't be bought. |
 | **Express challenges** | Optional races against your own best time, through lessons you've finished. Nobody loses anything by taking their time. |
 | **Reviews that adapt** | Each word comes back just before you'd forget it. Progress shows what you've learned *and* what you still remember. |
 | **No guilt** | Take a week off and your streak waits for you. Nothing is lost. |
+| **For families** | [Parental controls](docs/PARENTS.md) with a PIN, in every app, with or without a server. |
 | **For everyone** | Light and dark, keyboard control, screen reader labels, untimed games, and a built-in Japanese keyboard. |
 
 ## <img src="docs/images/stop-2.svg" width="34" align="top" alt=""> <ruby>出発進行<rt>しゅっぱつしんこう</rt></ruby> · Get on board
 
 **Most people don't need a server.** Every app called **Kakueki** has everything inside. [Download the one for your device](docs/DOWNLOAD.md), open it and start. **New to this?** [Start here](docs/START.md) has a few short steps for each way of using Kakueki.
 
-**On an iPhone or iPad?** We plan to release Kakueki officially on iPhone and iPad later. There's no date yet. For now, the best way is your own Kakueki server, opened in your web browser. [Here's how, step by step](docs/IPHONE.md)
+**On an iPhone or iPad?** We plan to release Kakueki officially on iPhone and iPad later. There's no date yet. For now, the best way is your own Kakueki server, opened in your web browser. [Here's how, step by step](docs/IPHONE.md). You can also install an unofficial copy of our apps [with AltStore](docs/ALTSTORE.md).
 
 **Every Kakueki app can connect to a server. Only Kakueki Lite and the browser need one.**
 
 | | Needs a server? | Can connect to one? | Works offline? | Good for |
 |---|---|---|---|---|
 | **[Kakueki for computers](docs/DESKTOP.md)** | No | Yes | Yes | Mac, Windows and Linux |
-| **[Kakueki for phones and tablets](docs/MOBILE.md)** | No | Yes | Yes | Android. On iPhone and iPad, it's an early test you build yourself |
-| **[Kakueki Lite](docs/MOBILE.md)** | **Yes** | Yes | After connecting once | A small app for any device, if you have a server |
+| **[Kakueki for phones and tablets](docs/MOBILE.md)** | No | Yes | Yes | Android, and iPhone or iPad [with AltStore](docs/ALTSTORE.md) |
+| **Kakueki Lite**, for [computers](docs/DESKTOP.md) or [phones](docs/MOBILE.md) | **Yes** | Yes | After connecting once | A small app, if you have a server |
 | **[Your browser](docs/INSTALL.md#4-install-the-app-on-each-device)** | **Yes** | Yes | After connecting once | Any device, with nothing to download |
 
 To study offline with a server, its address needs https. The iPhone and iPad apps don't need that.
 
-The phone and tablet apps are early tests. Android has a download.
+The phone and tablet apps are early tests. Nobody has tried the iPhone and iPad copies on a real device yet.
 
 ### When a server helps
 
@@ -122,7 +151,16 @@ This part is for people who run a server. Whoever makes the first account owns i
 
 ## <img src="docs/images/stop-5.svg" width="34" align="top" alt=""> <ruby>案内放送<rt>あんないほうそう</rt></ruby> · A natural voice
 
-Every lesson, story and announcement is read aloud by the same natural voice, on every device. It's already inside the full phone and tablet app. The desktop app and servers download it once, when you press **Get the voice**. On a computer, you can also add more voices and a second check of your speaking. Those run on that computer, so recordings of you never go anywhere else. [How to add them](docs/INSTALL.md#9-add-natural-voices-and-speech-recognition)
+Lessons, stories and announcements are read aloud by the same natural voices on every device. Each character has a voice of their own, and keeps it everywhere.
+
+**Every voice is made with [VOICEVOX](https://voicevox.hiroshiba.jp/)**, a free Japanese speech program. Thank you to the makers of all of them:
+
+`VOICEVOX:四国めたん` `VOICEVOX:玄野武宏` `VOICEVOX:春日部つむぎ` `VOICEVOX:雀松朱司` `VOICEVOX:麒ヶ島宗麟` `VOICEVOX:東北イタコ` `VOICEVOX:九州そら` `VOICEVOX:離途` `VOICEVOX:剣崎雌雄` `VOICEVOX:黒沢冴白` `VOICEVOX:白上虎太郎` `VOICEVOX:ちび式じい` `VOICEVOX:満別花丸` `VOICEVOX:中部つるぎ` `VOICEVOX:櫻歌ミコ` `VOICEVOX:中国うさぎ` `VOICEVOX:東北きりたん` `VOICEVOX:冥鳴ひまり` `VOICEVOX:波音リツ` `VOICEVOX:WhiteCUL` `VOICEVOX:小夜/SAYO` `VOICEVOX:ブイブイ・コバコ` `VOICEVOX:東北ずん子` `VOICEVOX:雨晴はう`
+
+> [!IMPORTANT]
+> **The recordings aren't under Kakueki's own licenses.** Each one stays under the terms of its voice, and VOICEVOX's. If you share or reuse one, give its credit, follow its terms, and pass them on. [LICENSE-VOICES.md](LICENSE-VOICES.md) links to the terms of every voice.
+
+The voices are already inside the full phone and tablet app. The desktop app and servers download them once, when you press **Get the voice**. On a computer, you can also add more voices and a second check of your speaking. Those run on that computer, so recordings of you never go anywhere else. [How to add them](docs/INSTALL.md#9-add-natural-voices-and-speech-recognition)
 
 ## <img src="docs/images/stop-6.svg" width="34" align="top" alt=""> <ruby>乗務員募集<rt>じょうむいんぼしゅう</rt></ruby> · Join the crew
 
@@ -147,6 +185,13 @@ Everything in Kakueki is free, and it stays that way whether you give or not. If
 
 ## License
 
-The code is under [MPL 2.0](LICENSE). The lessons, stories and artwork are under [CC BY-SA 4.0](LICENSE-CONTENT). [CREDITS.md](CREDITS.md) lists what falls under each, the rules for the name and logo, and the other people's work that Kakueki uses.
+| What | License |
+|---|---|
+| Code | [MPL 2.0](LICENSE) |
+| Lessons, stories and artwork | [CC BY-SA 4.0](LICENSE-CONTENT) |
+| **Voice recordings** | **Neither of those.** They're made with VOICEVOX, and stay under the terms of each voice: [LICENSE-VOICES.md](LICENSE-VOICES.md) |
+| Other people's work | Each under its own license: [CREDITS.md](CREDITS.md) |
+
+[CREDITS.md](CREDITS.md) also has the rules for the name and logo.
 
 Kakueki isn't connected to the organizations that run the JLPT. Its practice questions are its own.

@@ -15,7 +15,7 @@
 - **Parental controls,** in every app, with or without a server. A PIN protects progress, accounts, servers, saved copies and links that leave the app, and learning stays open. [For parents](docs/PARENTS.md).
 - **My Room:** a small Japanese house to look round and decorate, with an entrance, a tatami room, a bedroom, a kitchen, a bathroom, a toilet and a balcony. Tap anything to hear its name and find out how it's used. Guided walks go through coming home, having a bath and more. Try the buttons on a bath panel, rice cooker, air conditioner, washing machine and toilet, and see how three kinds of home differ. Turn on **Japanese only** to leave English out at any level.
 - **Much more for your points:** 149 objects, new looks for the room, over 50 more things for Mike to wear, and designs, cases, charms, sounds and gate effects for your card. Some are earned by studying. Nothing is random, nothing runs out, and points still can't be bought.
-- **A stamp book.** Every stop, line, story, conversation, manga and article now has its own stamp, more than 900 in all, in a book with tabs, pages that turn and a cover you can choose. Stamps for everything you've already done are inside.
+- **A stamp book.** Every stop, line, story, conversation, manga and article now has its own stamp, more than 2,000 in all, in a book with tabs, pages that turn and a cover you can choose. Stamps for everything you've already done are inside.
 - **Special stamps** in silver, gold and shimmering ink, for whole lines, long runs of study days, and a few surprises. They come from what you do, never from luck.
 - **Server owners can make their own stamps**, with pictures, shapes, inks and words, or a picture of their own. [How to make one](docs/SERVER.md#your-own-stamps).
 - A side quest, manga or conversation you finish without a connection is now saved, and sent when you're back online.
@@ -23,11 +23,14 @@
 - **Connect to a server whenever you like.** On phones and tablets, Kakueki offers to copy your progress to the server, and keeps what was there before so you can undo it. In the computer apps, choose **Export my data**, then **Load progress** on the server. Points, stamps and test results stay where you earned them.
 - **Kakueki Lite for Mac, Windows and Linux.** A tiny app that opens your own Kakueki server in a window of its own.
 - **Kakueki and Kakueki Lite for iPhone and iPad, with AltStore.** They're unofficial copies for now, and [the guide](docs/ALTSTORE.md) has every step.
-- **Anime.** 245 episodes in 56 short animated series, from complete beginner to N1, with voices, sound effects, subtitles that suit your level, a quiz, and endings that depend on what you choose. They're made with the same characters as the manga.
+- **Anime.** 245 episodes in 54 short animated series, from complete beginner to N1, with voices, sound effects, subtitles that suit your level, a quiz, and endings that depend on what you choose. They're made with the same characters as the manga.
 - **A careful second look at everything.** An AI playing a very strict Japanese tutor read the lessons, practice tests, manga, anime and most of the games. Hundreds of lines are now more natural, answers that could be argued with are gone, and stories no longer contradict themselves. It isn't a check by a native speaker, and those are still very welcome.
 - **Life in Japan:** your first IC card, road signs, bicycles, a day at school, clubs, university, shrines and temples, holidays, gifts, a neighborhood disaster drill, the public bath and more. Visiting or moving? Pick a path, or wander.
 - **Words on signs, books and labels follow their shape** in the drawings, and nobody's hand floats beside what they're holding.
 - Fixed: a story could stop if the browser never said that a voice clip had finished.
+- Fixed: the **Next** button at the end of a side quest did nothing, so you couldn't leave after getting your stamp.
+- Fixed: a hand in the rock-paper-scissors scene of *My First Local Train* had badly drawn fingers.
+- **Every VOICEVOX voice is credited by name**, with its terms, in [LICENSE-VOICES.md](LICENSE-VOICES.md).
 - Fixed: the listen buttons on stamps were silent. Every stamp's name and words are recorded now.
 - The cat train on the map leaves by itself now and then, and comes back a little later. It stays put if you've asked for less motion.
 - **New logos for Studio Norikoshi**, the made-up studio behind Kakueki's anime, and **end credits** that list the characters as if they were the real cast. They play after the story, and you can skip them.

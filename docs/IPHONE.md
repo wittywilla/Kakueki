@@ -114,7 +114,7 @@ There's more in [Fix a problem](TROUBLESHOOTING.md#connecting-to-a-server).
 
 ## If you'd rather have an app now
 
-**[AltStore](ALTSTORE.md)** will be the way to install Kakueki as an app before the official release. It isn't ready yet, but you can see what it takes. You'd need a computer, and with a free Apple Account the app has to be refreshed every 7 days.
+**[AltStore](ALTSTORE.md)** installs an unofficial copy of Kakueki as an app, before the official release. You need a computer, and with a free Apple Account the app has to be refreshed every 7 days. Nobody has tried it on a real device yet.
 
 If you have a Mac with Xcode, you can [build the app yourself](MOBILE.md#iphone-and-ipad) today.
 
