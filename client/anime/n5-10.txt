@@ -19,10 +19,10 @@
 @ word 昨日[きのう] | yesterday
 @ word マフラー | a scarf
 @ word 一番[いちばん] | number one, the most
-[platform wide weather=wind] A platform in a strong wind. Haru, in a long warm scarf, leans forward. Mike holds their cap with one paw.
+[platform wide weather=wind] A platform in a strong wind. Haru, in a long warm scarf, leans forward. Mike sits very still, with wide eyes.
 * noise wind
 haru 110 shock wear=scarf lean=10
-mike 210 shock hold,down
+mike 210 shock
 ハル> 風[かぜ] が 、 とても 強[つよ]い です ！ | {風 The wind} {です is} {とても very} {強い strong}!
 ミケ> 暖[あたた]かい マフラー です ね 。 | A {暖かい warm} {マフラー scarf}, {ね right}?
 haru happy

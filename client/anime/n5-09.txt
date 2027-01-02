@@ -130,9 +130,9 @@ kid 268 happy
 haru proud
 ハル> おばあちゃん に 、 あげたい=あげる です 。 | (I) {あげたい want to give} (it) to {おばあちゃん Grandma}.
 * wait .8
-[beach mid] Mike sits up very straight, and touches their cap.
+[beach mid] Mike sits up very straight, eyes closed, and smiles proudly.
 haru 92 happy down,hold hold=n5shell,r
-mike 236 proud hold,down
+mike 236 proud
 * mark cats
 ミケ> ハル 。 駅[えき] の 猫[ねこ] は 、 小[ちい]さい 物[もの] を 持[も]って=持つ 行[い]きます=行く 。 | {ハル Haru}. {駅 Station} {猫 cats} {持って carry} {小さい small} {物 things}.
 ハル> 小[ちい]さい 物[もの] … ？ | {小さい Small} {物 things}...?
@@ -219,10 +219,10 @@ haru happy
 box> 終点[しゅうてん] です 。 | {終点 The last stop}. | write
 * wait 1.4
 &= next | 早[はや]い マイマイ | Early Maimai
-[platform wide] A platform in a strong wind. Haru leans against the wind, and Mike holds their cap with one paw.
+[platform wide] A platform in a strong wind. Haru throws both arms up, and Mike sits with wide eyes.
 * noise wind
 haru 110 shock up,up wear=scarf
-mike 232 shock hold,down
+mike 232 shock
 車掌> 風[かぜ] が 強[つよ]い です から 、 電車[でんしゃ] は 止[と]まります=止まる 。 | {風 The wind} {です is} {強い strong}, {から so} the {電車 train} will {止まります stop}. | off
 ハル> … マイマイ さん は ？ | ...{マイマイ Maimai}?
 ? おばあちゃん は 、 一人[ひとり] で 、 どこ まで 行[い]きました=行く か 。 | 海[うみ] まで です 。 | 橋[はし] まで です 。 | 終点[しゅうてん] まで です 。
