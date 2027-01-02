@@ -8,7 +8,7 @@ import { spoken as extra } from './talks.js';
 import { placed, headOf } from './manga-art.js';
 import { cel, thing, place, wallOf, PATTERNS } from './anime-art.js';
 import { pace as own } from './art.js';
-import { sfx, ambience, prepare, stopSounds } from './sound.js'; import { noiseAt, footstep, rolls, reaction, rustle, covered } from './anime-sound.js';
+import { sfx, ambience, prepare, stopSounds } from './sound.js'; import { noiseAt, footstep, rolls, reaction, rustle, covered, LEVELS } from './anime-sound.js'; import { firstQuestion } from './anime-steps.js';
 import { onlyJa, setOnlyJa, pair, romaji } from './anime-ja.js';
 // The player's own words in both languages: the one that isn't wanted is hidden, so the switch works in the middle of anything.
 const both = (en, ja) => [h('span.tv-en', en), ja && h('span.tv-ja', jp(ja))], T = (key, ...x) => both(...pair(key, ...x)), say1 = (key, ...x) => { const [en, ja] = pair(key, ...x); return onlyJa() ? plain(ja) : en; }, one = (key, ...x) => { const [en, ja] = pair(key, ...x); return onlyJa() ? jp(ja) : en; };
@@ -136,13 +136,13 @@ export async function watchAnime(id) {
     if (t.t === 'hide') { things.get(t.id)?.el.remove(); things.delete(t.id); return; }
     if (now) { if (t.t === 'noise') noise = t.name; return; }
     if (t.t === 'wait') return wait(t.s * 1000); if (t.t === 'sound') { sfx(t.name); return wait(250); } if (t.t === 'noise') return bed(t.name);
-    if (t.t === 'react') { const s = reaction(t.name, t.who); if (s.name && !beside(t)) sfx(s.name, { soft: m.level === 'N1' ? .3 : s.soft }); return moves(figs.get(t.who), t.name); }
+    if (t.t === 'react') { const s = reaction(t.name, t.who); if (s.name && !beside(t)) sfx(s.name, { ...s, soft: m.level === 'N1' ? .3 : s.soft }); return moves(figs.get(t.who), t.name); }
     if (t.t === 'sfx') { const e = h('div.tvsfx', { lang: 'ja' }, t.text); screen.append(e); setTimeout(() => e.remove(), 1300); return; }
     if (t.t === 'say') return talk(t, me); if (t.t === 'talk') return question(t, me);
   }
   let noise = 'none', heard = null, clock = '', opening = false;
   // The background changes only when it's really another one, so that it doesn't start over at every cut.
-  const bed = n => { noise = n; if (n !== heard) { heard = n; ambience(n === 'none' ? null : n); } }, hushAll = () => { heard = null; ambience(null); stopSounds(); };
+  const bed = n => { noise = n; if (n !== heard) { heard = n; ambience(n === 'none' ? null : n, LEVELS.backgrounds); } }, hushAll = () => { heard = null; ambience(null); stopSounds(); };
   const beside = t => { const list = live()?.steps || [], i = list.indexOf(t); return i < 0 || covered(list, i); };
   // A spoken line: the recording sets the time, and without one the line lasts about as long as it would take to say.
   async function talk(t, me) {
@@ -183,7 +183,7 @@ export async function watchAnime(id) {
       if (shown !== at.s) { const cut = reel[at.s].cut; caption(null); if (cut && cut !== 'cut' && !still()) { screen.dataset.cut = cut; await wait(380); if (me !== token) return; setScene(at.s); await wait(60); delete screen.dataset.cut; await wait(380); } else { await fuzz(150); if (me !== token) return; setScene(at.s); } if (me !== token) return; bed(noiseAt(reel, at.s, lead(at.s, 0))); await setUp(me); await wait(still() ? 100 : 350); }
       if (at.i === 0) await setUp(me);
       if (x.ahead && !reel[at.s - 1]?.ahead) { onScreen(T('ahead')); await act({ t: 'say', who: '', jp: '次回[じかい] 、 「 ' + m.next.jp + ' 」 。', en: `Next time: ${m.next.en}.` }, me); if (me !== token) return; }
-      while (at.i < reel[at.s].steps.length) { if (me !== token) return; const t = reel[at.s].steps[at.i]; if (!replay) keep(); if (t.t === 'ask') { const { s, i } = at; token++; playing = false; showPlay(); hushAll(); return void quiz(0, [m.asks[t.n]], () => { done = false; fill(sub); line = null; if (i + 1 < reel[s].steps.length) jump(s, i + 1); else { at = { s: s + 1, i: 0 }; } play(); }); }
+      while (at.i < reel[at.s].steps.length) { if (me !== token) return; const t = reel[at.s].steps[at.i]; if (!replay) keep(); if (t.t === 'ask') { const { s, i } = at; token++; playing = false; showPlay(); hushAll(); return void quiz(0, [m.asks[t.n]], () => { asked.add(t.n); done = false; fill(sub); line = null; if (i + 1 < reel[s].steps.length) jump(s, i + 1); else { at = { s: s + 1, i: 0 }; } play(); }); }
         await act(reel[at.s].steps[at.i], me); if (me !== token) return; at.i++; if (replay && at.s === replay.s && at.i >= replay.i) { const r = replay.back; replay = null; pause(); return r(); } }
       at = { s: at.s + 1, i: 0 };
     }
@@ -191,15 +191,18 @@ export async function watchAnime(id) {
   }
   const keep = () => { if (at.s >= reel.length || reel[at.s].recap) return; far = Math.max(far, at.s); putPlace(a.id, { s: at.s, i: at.i, answers, far, name: chapters.filter(c => c[0] <= at.s).at(-1)?.[1].en }); }; let far = places()[a.id]?.far || 0;
   function pause() { screen.querySelector('.tvnote')?.remove(); token++; playing = false; hush(); hushAll(); showPlay(); rest(); screen.classList.remove('asking'); figs.forEach((g, n) => { g.pose.classList.remove('talking'); if (g.moving) { g.moving = false; look(n); } }); }
+  const asked = new Set(); // questions in the middle that have been answered this time
   const spoken = t => t.t === 'say' || t.t === 'talk';
   // Puts the stage where it would be just before a step, then plays on from there.
   function jump(s, i) { pause(); at = { s, i }; if (s < base.length) reel = [...base]; setScene(s); noise = noiseAt(reel, s, i); clock = ''; reel.slice(0, s).forEach(x => x.steps.forEach(t => { if (t.t === 'clock') clock = t.time === 'none' ? '' : t.time; })); onScreen(reel[s].ahead ? T('ahead') : reel[s].recap ? T('recap') : clock); for (const t of reel[s].steps.slice(0, i)) act(t, token, true); }
   function step(d) {
-    if (!on || done) return; const all = reel.flatMap((x, s) => x.steps.map((t, i) => [s, i, t])).filter(x => spoken(x[2])), n = all.findIndex(([s, i]) => s > at.s || s === at.s && i >= at.i), now = n < 0 ? all.length : n, ahead = d > 0 && all[now]?.[2].t === 'talk' && answers[all[now][2].n] === undefined, to = all[clamp(ahead ? now : now + d, 0, all.length - 1)];
-    // Nobody can skip past a question: the story needs an answer.
-    if (d > 0 && reel[at.s]?.steps[at.i]?.t === 'talk' && answers[reel[at.s].steps[at.i].n] === undefined) return; if (d > 0 && !ahead && now + d >= all.length) { pause(); at = { s: reel.length, i: 0 }; return play(); } jump(to[0], to[1]); play();
+    if (!on || done) return; const all = reel.flatMap((x, s) => x.steps.map((t, i) => [s, i, t])).filter(x => spoken(x[2])), n = all.findIndex(([s, i]) => s > at.s || s === at.s && i >= at.i), now = n < 0 ? all.length : n, end = d > 0 && now + d >= all.length, to = all[clamp(now + d, 0, all.length - 1)];
+    if (d > 0 && halted(end ? { s: reel.length, i: 0 } : { s: to[0], i: to[1] })) return; if (end) { pause(); at = { s: reel.length, i: 0 }; return play(); } jump(to[0], to[1]); play();
   }
-  function hop(d) { if (!on || done) return; const stop = d > 0 && reel[at.s]?.steps.slice(at.i).findIndex(t => t.t === 'talk'); if (d > 0 && stop >= 0) { jump(at.s, at.i + stop); return play(); } const s = at.s + d; if (s < 0) { jump(0, 0); return play(); } if (s >= reel.length) { pause(); at = { s: reel.length, i: 0 }; return play(); } fuzz(); jump(s, 0); play(); }
+  // Nobody can skip past a question, whichever kind it is: the story needs an answer. Skipping takes you to it instead.
+  const waiting = t => t.t === 'talk' ? answers[t.n] === undefined : t.t === 'ask' && !asked.has(t.n);
+  function halted(to) { const q = firstQuestion(reel, at, to, waiting, fits); if (!q) return false; if (q.s !== at.s || q.i !== at.i) { jump(q.s, q.i); play(); } return true; }
+  function hop(d) { if (!on || done) return; const s = at.s + d; if (d > 0 && halted({ s, i: 0 })) return; if (s < 0) { jump(0, 0); return play(); } if (s >= reel.length) { pause(); at = { s: reel.length, i: 0 }; return play(); } fuzz(); jump(s, 0); play(); }
   // ---------- Switching on, the studio and the title ----------
   async function titles(me, studio) {
     const skip = h('button.tvskip', { type: 'button', onclick: () => { skipped = true; } }, T('skip')); let skipped = false, over = false; const until = async ms => { for (let t = 0; t < ms && !skipped && !over && me === token; t += 80) await wait(80); }, show = (...x) => fill(cardBox, ...x, skip);
