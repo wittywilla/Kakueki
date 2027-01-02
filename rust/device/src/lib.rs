@@ -44,7 +44,8 @@ pub trait Host: Send + Sync + 'static {
     /// Shows the window, when a reminder is pressed.
     fn show(&self);
     fn microphone(&self) -> State { system::microphone() }
-    fn ask_microphone(&self) -> State { system::ask_microphone() }
+    /// Asks if anyone can still be asked, even after a no, and gives the state as it is now.
+    fn ask_microphone(&self) -> State { match system::microphone() { State::Ask => system::ask_microphone(), now => now } }
     fn local_network(&self) -> State { State::Unneeded }
     fn ask_local_network(&self) -> State { self.local_network() }
     /// For a permission that the app keeps itself. Nothing means the system's own settings are the place.
@@ -88,7 +89,11 @@ impl Desk {
     }
     fn ask(&self, more: &Value) -> Result<Value, &'static str> {
         let p = named(more)?; let now = self.state(p); let Ok(_one) = self.asking.try_lock() else { return Ok(now.name().into()) };
-        Ok(match p { Permission::Notifications if now == State::Ask => system::ask_notifications(), Permission::Microphone if now == State::Ask => self.host.ask_microphone(), Permission::LocalNetwork if now == State::Unknown || now == State::Ask => self.host.ask_local_network(), _ => now }.name().into())
+        // A "denied" can be out of date, so the system is always tried. It answers straight away if it won't ask again.
+        Ok(match p {
+            Permission::Notifications if !matches!(now, State::Granted | State::Unavailable) => { system::ask_notifications(); self.state(p) }
+            Permission::Microphone if now != State::Unavailable => self.host.ask_microphone(), Permission::LocalNetwork if now != State::Unneeded => self.host.ask_local_network(), _ => now,
+        }.name().into())
     }
     /// Three times a minute at most, so a page can't bury the person in windows.
     fn may_open(&self) -> bool { let mut o = self.opened.lock().unwrap(); o.retain(|t| t.elapsed() < Duration::from_secs(60)); let ok = o.len() < 3; if ok { o.push(Instant::now()); } ok }

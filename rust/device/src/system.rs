@@ -4,7 +4,8 @@ use crate::{Permission, State};
 pub use on::{ask_microphone, ask_notifications, local_minute, microphone, notifications, notify};
 
 /// Opens the system's settings at the right page. False means there's no such page here.
-pub fn open_settings(p: Permission, id: &str) -> bool { on::settings(p, id).is_some_and(|page| open::that_detached(page).is_ok()) }
+#[cfg(target_os = "linux")] pub fn open_settings(p: Permission, _: &str) -> bool { on::open(p) }
+#[cfg(not(target_os = "linux"))] pub fn open_settings(p: Permission, id: &str) -> bool { on::settings(p, id).is_some_and(|page| open::that_detached(page).is_ok()) }
 #[cfg(unix)]
 mod unix {
     pub fn local_minute() -> i64 { unsafe { let t = libc::time(std::ptr::null_mut()); let mut l: libc::tm = std::mem::zeroed(); libc::localtime_r(&t, &mut l); crate::remind::minutes(i64::from(l.tm_year) + 1900, i64::from(l.tm_mon) + 1, l.tm_mday.into(), l.tm_hour.into(), l.tm_min.into()) } }
@@ -83,7 +84,7 @@ mod on {
 #[cfg(target_os = "linux")]
 mod on {
     use super::*;
-    use std::{collections::HashMap, sync::atomic::{AtomicU32, Ordering::SeqCst}, thread};
+    use std::{collections::HashMap, process::Command, sync::atomic::{AtomicU32, Ordering::SeqCst}, thread};
     use zbus::{blocking::{Connection, Proxy}, zvariant::Value};
     pub use super::unix::local_minute;
 
@@ -104,5 +105,12 @@ mod on {
     /// Linux has no switch for ordinary programs. The app asks for itself.
     pub fn microphone() -> State { State::Granted }
     pub fn ask_microphone() -> State { State::Granted }
-    pub fn settings(_: Permission, _: &str) -> Option<String> { None }
+    /// Each desktop has its own settings program, and some have none. A Flatpak or Snap can't start them.
+    pub fn open(p: Permission) -> bool {
+        if p != Permission::Notifications { return false; } let desktop = std::env::var("XDG_CURRENT_DESKTOP").unwrap_or_default().to_uppercase();
+        let (program, page) = if desktop.contains("KDE") { ("systemsettings", "kcm_notifications") } else if desktop.contains("GNOME") { ("gnome-control-center", "notifications") } else { return false }; let mut c = Command::new(program); c.arg(page);
+        // An AppImage points programs at the libraries inside it, and this one needs the system's own.
+        if let Some(inside) = std::env::var("APPDIR").ok().filter(|d| !d.is_empty()) { for (k, v) in std::env::vars_os() { let v = v.to_string_lossy(); if v.contains(&inside) { let left: Vec<_> = v.split(':').filter(|p| !p.is_empty() && !p.starts_with(&inside)).collect(); if left.is_empty() { c.env_remove(&k); } else { c.env(&k, left.join(":")); } } } }
+        c.spawn().map(|mut kid| { thread::spawn(move || kid.wait()); }).is_ok()
+    }
 }

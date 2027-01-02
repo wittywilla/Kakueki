@@ -14,7 +14,7 @@ use desk::{Area, Home, Kind, ask, browse, sorry};
 use kakueki_device::{Device, Permission};
 use serde_json::{Value, json};
 use server::Server;
-use std::{collections::HashMap, fs, path::{Path, PathBuf}, sync::{Mutex, atomic::{AtomicBool, AtomicU64, Ordering::SeqCst}, mpsc}, thread, time::{Duration, Instant}};
+use std::{collections::HashMap, fs, path::{Path, PathBuf}, sync::{Mutex, atomic::{AtomicBool, AtomicU32, AtomicU64, Ordering::SeqCst}, mpsc}, thread, time::{Duration, Instant}};
 use tauri::{AppHandle, Manager, PhysicalPosition, Url, WebviewUrl, WebviewWindow, WebviewWindowBuilder, WindowEvent, http::{Request, Response}, webview::{Color, DownloadEvent, NewWindowResponse, PageLoadEvent, PermissionKind, PermissionResponse}};
 
 type AnyError = Box<dyn std::error::Error>;
@@ -29,7 +29,7 @@ const WHO: &str = concat!("KakuekiApp/", env!("CARGO_PKG_VERSION"), " (github) K
 
 /// What's in the window: the connect screen, with the reason if a server couldn't be reached, or a server.
 enum Now { Connect(Option<&'static str>), Open(Server) }
-struct App { home: PathBuf, notes: Mutex<Value>, now: Mutex<Now>, /** Proves that a question comes from the connect screen. */ key: String, loads: AtomicU64, moves: AtomicU64, /** The person said no to the microphone, this time. */ no_mic: AtomicBool, /** If the server that's open has answered. */ reached: AtomicBool, links: Mutex<Budget>, files: Mutex<Budget>, saving: Mutex<HashMap<String, PathBuf>> }
+struct App { home: PathBuf, notes: Mutex<Value>, now: Mutex<Now>, /** Proves that a question comes from the connect screen. */ key: String, loads: AtomicU64, moves: AtomicU64, /** The person said no to the microphone, this time. */ no_mic: AtomicBool, /** If the server that's open has answered. */ reached: AtomicBool, /** Times a server has asked about the microphone after a no. */ again: AtomicU32, links: Mutex<Budget>, files: Mutex<Budget>, saving: Mutex<HashMap<String, PathBuf>> }
 impl App {
     fn note(&self, k: &str) -> Value { self.notes.lock().unwrap()[k].clone() }
     fn remember(&self, k: &str, v: Value) { let mut n = self.notes.lock().unwrap(); if v.is_null() { n.as_object_mut().unwrap().remove(k); } else { n[k] = v; } let (f, new) = (self.home.join("lite.json"), self.home.join("lite.json.new")); if fs::write(&new, format!("{n:#}")).is_ok() { let _ = fs::rename(new, f); } }
@@ -73,7 +73,7 @@ fn start(app: &AppHandle, home: PathBuf) -> Result<(), AnyError> {
     if tauri::webview_version().is_err() {
         if ask(Kind::Error, "Kakueki Lite needs one more part", "This computer doesn't have the web engine that Kakueki shows its pages with. On Windows it's Microsoft's WebView2, which is free. Install it, then open Kakueki Lite again.", if cfg!(windows) { &["Get WebView2", "Quit"] } else { &["Quit"] }) == 0 && cfg!(windows) { browse("https://developer.microsoft.com/microsoft-edge/webview2/"); } app.exit(0); return Ok(());
     }
-    app.manage(App { home, notes: Mutex::new(notes), now: Mutex::new(Now::Connect(None)), key: format!("{:032x}", random()), loads: AtomicU64::new(0), moves: AtomicU64::new(0), no_mic: AtomicBool::new(false), reached: AtomicBool::new(false), links: Budget::new(), files: Budget::new(), saving: Mutex::default() }); app.manage(Device::new(may::Lite(app.clone())));
+    app.manage(App { home, notes: Mutex::new(notes), now: Mutex::new(Now::Connect(None)), key: format!("{:032x}", random()), loads: AtomicU64::new(0), moves: AtomicU64::new(0), no_mic: AtomicBool::new(false), reached: AtomicBool::new(false), again: AtomicU32::new(0), links: Budget::new(), files: Budget::new(), saving: Mutex::default() }); app.manage(Device::new(may::Lite(app.clone())));
     app.set_menu(menu::build(app, false)?)?; window(app)
 }
 
@@ -207,6 +207,8 @@ fn window(app: &AppHandle) -> Result<(), AnyError> {
     #[cfg(target_os = "macos")] let w = w.user_agent(&format!("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) {WHO}"));
     #[cfg(feature = "drive")] let w = drive::prepare(w);
     let w = w.build()?; engine(&w)?;
+    // On Linux the window's own colour would show behind the menu bar, where a light theme's dark words can't be read. The page keeps its colour.
+    #[cfg(target_os = "linux")] w.as_ref().window().set_background_color(None)?;
     if let Some((i, x, y)) = p.at { let s = screens[i].scale_factor(); let _ = w.set_position(PhysicalPosition::new((x * s).round() as i32, (y * s).round() as i32)); }
     if saved["full"] == true { let _ = w.maximize(); }
     #[cfg(feature = "drive")] drive::start(&w);

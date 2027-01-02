@@ -12,7 +12,6 @@ rust-version.workspace = true
 pretend = []
 
 [dependencies]
-open = "5.4.5"
 serde_json = "1.0.158"
 tauri = { version = "2.13.1", default-features = false, features = ["wry"] }
 
@@ -21,6 +20,9 @@ libc = "0.2"
 
 [target.'cfg(target_os = "linux")'.dependencies]
 zbus = "5.9"
+
+[target.'cfg(not(target_os = "linux"))'.dependencies]
+open = "5.4.5"
 
 [target.'cfg(windows)'.dependencies]
 windows = { version = "0.62.2", features = ["Data_Xml_Dom", "Foundation", "UI_Notifications", "Win32_Foundation", "Win32_System_Registry", "Win32_System_SystemInformation"] }

@@ -10,7 +10,8 @@ pub fn set(s: &str) {
     match (k, to) { ("notifications", Some(t)) => STATES.lock().unwrap()[0] = t, ("microphone", Some(t)) => STATES.lock().unwrap()[1] = t, ("answer", _) => *YES.lock().unwrap() = v == "yes", ("front", _) => FRONT.store(v == "yes", SeqCst), ("clock", _) => CLOCK.store(v.parse().unwrap(), SeqCst), _ => panic!("{s}") }
 }
 pub fn list() -> String { DONE.lock().unwrap().join("\n") }
-fn ask(i: usize, name: &str) -> State { done(format!("asked {name}")); let to = if *YES.lock().unwrap() { State::Granted } else { State::Denied }; STATES.lock().unwrap()[i] = to; to }
+/// Like a Mac, it shows nothing once somebody has said no.
+fn ask(i: usize, name: &str) -> State { if STATES.lock().unwrap()[i] == State::Denied { return State::Denied; } done(format!("asked {name}")); let to = if *YES.lock().unwrap() { State::Granted } else { State::Denied }; STATES.lock().unwrap()[i] = to; to }
 pub fn notifications(_: &str) -> State { STATES.lock().unwrap()[0] }
 pub fn ask_notifications() -> State { ask(0, "notifications") }
 pub fn microphone() -> State { STATES.lock().unwrap()[1] }
