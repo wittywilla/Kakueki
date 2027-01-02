@@ -169,7 +169,7 @@ mike 142 happy from=left by=run in=1.2
 * sound sparkle
 * wait .8
 &= before
-[tabletop close] The last page. A question in pink, and an answer in crooked black letters.
+[tabletop close] The back of the book. A question in pink, and an answer in crooked black letters.
 + n5last7b 170 100 155
 box> いいえ 。 みんな の 猫[ねこ] です 。 | {いいえ No}. {です It's} {みんな everyone's} {猫 cat}. | write
 * wait .6
@@ -223,7 +223,7 @@ mike 156 tired
 + openbook 262 190 70
 haru 290 happy pose=seiza front,hold hold=pen,r
 * wait 1.2
-[tabletop close] The last page, with a question in pink.
+[tabletop close] The back of the book, with a question in pink.
 + n5last8 170 100 155
 ハル> 「 りんご は 、 おいしい です か 。 」 | "{です Are} the {りんご apples} {おいしい good}?" | write
 * wait 1

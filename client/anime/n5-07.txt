@@ -177,7 +177,7 @@ ponkotsu 250 plain lcd=？
 ハル> … いません=いる 。 | ...It's {いません gone}.
 ポンコツ3号> 一人[ひとり] と 、 二匹[にひき] と 、 一台[いちだい] です 。 | {一人 One person}, {二匹 two animals}, and {一台 one machine}.
 &= before
-[tabletop close] The last page, one morning. An answer in crooked black letters.
+[tabletop close] The back of the book, one morning. An answer in crooked black letters.
 + n5last6 170 100 155
 box> はい 。 おやすみなさい=おやすみ 。 | {はい Yes}. {おやすみなさい Good night}. | write
 [station wide time=evening] Ponkotsu stands at the station beside something tall under a white cloth.
@@ -236,7 +236,7 @@ mike 262 plain
 + openbook 284 186 70
 haru 130 sleepy pose=bed
 * wait 1.8
-[tabletop close] The last page. Haru has written a question in pink.
+[tabletop close] The back of the book. Haru has written a question in pink.
 + n5last7 170 100 155
 ハル> 「 けんぞう さん の 猫[ねこ] です か 。 」 | "{です Is it} your {猫 cat}, {けんぞう Kenzō}?" | write
 * wait 1

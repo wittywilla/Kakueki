@@ -189,7 +189,7 @@ mike sleepy
 [tabletop close] The page for the school station. In neat letters: Kenzō, you're late! Under it, crooked: sorry!
 + n5page5 170 100 155
 ハル> けんぞう … 。 名前[なまえ] です ！ | {けんぞう Kenzō}... {です That's} a {名前 name}! | off
-[tabletop close] The last page. Haru's question is there in pink.
+[tabletop close] The back of the book. Haru's question is there in pink.
 + n5last5b 170 100 155
 ハル> 「 けんぞう さん です か 。 」 | "{です Are you} {けんぞう Kenzō}?" | write
 * wait .8
@@ -255,7 +255,7 @@ haru tired
 * wait 1
 haru sleepy
 * wait 1.2
-[tabletop close time=dawn cut=fade] Morning. The last page, with a new answer in crooked black letters.
+[tabletop close time=dawn cut=fade] Morning. The back of the book, with a new answer in crooked black letters.
 * noise birds
 + n5last6 170 100 155
 * wait .8

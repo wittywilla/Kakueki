@@ -222,7 +222,7 @@ jii happy
 jii 92 plain pose=seiza
 haru 248 sweat pose=seiza
 * wait 2
-けんぞう> … お茶[ちゃ] 、 飲[の]みますか=飲む 。 | ...Would you like {お茶 some tea}?
+けんぞう> … お茶[ちゃ] 、 飲[の]む ？ | ...{飲む Would you like} {お茶 some tea}?
 haru shock
 ハル> … おばあちゃん と 、 同[おな]じ です … 。 | ...{同じ Just like} {おばあちゃん Grandma}...
 ? みお は 、 どこ に 行[い]きたかった=行く です か 。 | 海[うみ] の 駅[えき] です 。 | 雪[ゆき] の 駅[えき] です 。 | 終点[しゅうてん] です 。

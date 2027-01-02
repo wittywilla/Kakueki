@@ -149,7 +149,7 @@ mike happy
 * noise waves
 gran 170 happy ear,down hold=n5shell,l
 * wait 1.6
-[tabletop close time=dawn] The last page. A question in pink, and an answer in crooked black letters.
+[tabletop close time=dawn] The back of the book. A question in pink, and an answer in crooked black letters.
 + n5last9b 170 100 155
 box> 終点[しゅうてん] です 。 | At {終点 the last stop}. | write
 * wait .8
@@ -203,7 +203,7 @@ maimai happy
 + openbook 284 186 70
 haru 130 sleepy pose=bed
 * wait 1.6
-[tabletop close time=dawn cut=fade] Morning. Nobody asked anything. But on the last page there are new words, in crooked black letters.
+[tabletop close time=dawn cut=fade] Morning. Nobody asked anything. But at the back of the book there are new words, in crooked black letters.
 * noise birds
 + n5last10 170 100 155
 * wait .8
@@ -215,7 +215,7 @@ box> あと 二[ふた]つ です 。 | {二つ Two} {あと more}. | write
 ハル> 「 待[ま]って=待つ いて=いる ください 。 」 | "{ください Please} {待って wait} for me." | write
 * wait 1
 &= next | 雪[ゆき] と 、 おばあちゃん の 名前[なまえ] | Snow, and Grandma's Name
-[tabletop close time=night] The last page again. New words in crooked black letters.
+[tabletop close time=night] The back of the book again. New words in crooked black letters.
 * noise wind
 + n5last11 170 100 155
 ハル> 「 ちよ さん は 、 元気[げんき] です か 。 」 | "{です Is} {ちよ Chiyo} {元気 well}?" | off

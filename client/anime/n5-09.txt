@@ -9,6 +9,7 @@
 @ cast おばあちゃん gran G Grandma
 @ cast りく kid P Riku
 @ cast 車掌 boss U Conductor
+@ word 行[い]かなかった | didn't go, a plain way to say 行きませんでした
 @ word スタンプ | a stamp, the kind you collect
 @ word 車掌[しゃしょう] | the conductor of a train
 @ word マイマイ | Maimai, a snail
@@ -30,12 +31,12 @@ haru 248 plain pose=seiza
 gran shock
 * wait 2
 gran plain
-おばあちゃん> … 甘[あま]い です か 。 | ...{です Is it} {甘い sweet}?
+おばあちゃん> … 甘[あま]い ？ | ...Is it {甘い sweet}?
 haru happy
 ハル> はい 。 とても 。 | {はい Yes}. {とても Very}.
 * wait 1
 gran happy
-おばあちゃん> … そう です か 。 | ...{そう I see}.
+おばあちゃん> … そう 。 | ...{そう I see}.
 * wait .8
 [beach wide] The beach, with nobody else about. Haru and Mike look out at the sea.
 * noise waves
@@ -56,7 +57,7 @@ haru happy down,hold hold=phone,r
 gran 170 sleepy ear,down hold=phone,l
 * wait 2
 gran plain
-おばあちゃん> … 同[おな]じ 音[おと] です ね 。 | ...{です It's} the {同じ same} {音 sound}.
+おばあちゃん> … 同[おな]じ 音[おと] ね 。 | ...It's the {同じ same} {音 sound}.
 * titles
 % ここ まで | As Far As Here
 [beach mid] Haru, holding the phone, tilts their head. Mike looks up.
@@ -64,7 +65,7 @@ gran plain
 haru 120 puzzled down,hold hold=phone,r
 mike 246 plain
 ハル> おばあちゃん も 、 ここ に 来[き]ました=来る か 。 | Did you {来ました come} {ここ here} {も too}, {おばあちゃん Grandma}?
-おばあちゃん> はい 。 一人[ひとり] で 、 何度[なんど] も 来[き]ました=来る 。 | {はい Yes}. {何度 Many times}, {一人 by myself}. | phone
+おばあちゃん> ええ 。 一人[ひとり] で 、 何度[なんど] も 来[き]た=来る よ 。 | {ええ Yes}. {何度+も Many times}, {一人 by myself}. | phone
 haru happy
 ハル> じゃあ 、 次[つぎ] の 駅[えき] は ？ | {じゃあ And} {次 the next} {駅 station}?
 * wait 1.4
@@ -72,14 +73,14 @@ haru happy
 gran 170 sad ear,down hold=phone,l
 * wait .8
 * mark here
-おばあちゃん> … 行[い]きません=行く でした=です 。 わたし は 、 いつも 、 ここ まで でした=です 。 | ...{わたし I} didn't go. I {いつも always} came only {まで as far as} {ここ here}.
+おばあちゃん> … 行[い]かなかった=行く 。 わたし は 、 いつも 、 ここ まで 。 | ...I {行かなかった didn't go}. {わたし I} {いつも always} came only {まで as far as} {ここ here}.
 * wait 1.2
 [beach mid] Haru isn't smiling now.
 haru 120 sad down,hold hold=phone,r
 mike 246 plain
 ハル> … どうして です か 。 | ...{どうして Why}?
 * wait 1
-おばあちゃん> … お茶[ちゃ] を 、 飲[の]みます=飲む 。 | ...I'm going to {飲みます have} {お茶 some tea}. | phone
+おばあちゃん> … お茶[ちゃ] を 、 飲[の]む ね 。 | ...I'm going to {飲む have} {お茶 some tea}. | phone
 * sound phone-buzz
 * wait .6
 haru tired
@@ -199,13 +200,13 @@ gran 170 sleepy ear,down hold=n5shell,l
 gran happy
 * wait 1
 * mark coat
-おばあちゃん> … ハル 。 橋[はし] は 、 風[かぜ] が 強[つよ]い です よ 。 | ...{ハル Haru}. {です It's} {風 windy} at {橋 the bridge}.
+おばあちゃん> … ハル 。 橋[はし] は 、 風[かぜ] が 強[つよ]い よ 。 | ...{ハル Haru}. It's {風 windy} at {橋 the bridge}.
 [room mid time=evening] Haru, who has just come home, stands very still.
 haru 170 shock
 * wait 1
 haru happy
 ハル> … はい ！ | ...{はい Okay}!
-[tabletop close time=night cut=fade] Night. The last page, with a question in pink.
+[tabletop close time=night cut=fade] Night. The back of the book, with a question in pink.
 * noise crickets
 + n5last9 170 100 155
 ハル> 「 けんぞう さん は 、 どこ です か 。 」 | "{どこ Where are} you, {けんぞう Kenzō}?" | write
@@ -225,8 +226,8 @@ mike 232 shock hold,down
 車掌> 風[かぜ] が 強[つよ]い です から 、 電車[でんしゃ] は 止[と]まります=止まる 。 | The {電車 train} {止まります will stop} here, because of the {強い strong} {風 wind}. | off
 ハル> … マイマイ さん は ？ | ...Where's {マイマイ Maimai}?
 ? おばあちゃん は 、 どこ まで 行[い]きました=行く か 。 | 海[うみ] まで です 。 | 橋[はし] まで です 。 | 終点[しゅうてん] まで です 。
-= here | いつも、ここまででした: she came to the sea many times, but never went any farther. | How far did Grandma go?
-^ おばあちゃん は 、 「 いつも 、 ここ まで でした=です 」 と 言[い]いました=言う 。 ここ は 、 海[うみ] です 。
+= here | いつも、ここまで: she came to the sea many times, but never went any farther. | How far did Grandma go?
+^ おばあちゃん は 、 「 いつも 、 ここ まで 」 と 言[い]いました=言う 。 ここ は 、 海[うみ] です 。
 ? 駅[えき] の 猫[ねこ] の 仕事[しごと] は 、 何[なん] です か 。 | 小[ちい]さい 物[もの] を 持[も]って=持つ 行[い]きます=行く 。 | スタンプ を 作[つく]ります=作る 。 | 電車[でんしゃ] を 止[と]めます=止める 。
 = cats | Letters, apples, shells. So that's how the book goes up and down the line. | What do station cats do?
 ^ 駅[えき] の 猫[ねこ] は 、 手紙[てがみ] や りんご や 貝[かい] を 持[も]って=持つ 行[い]きます=行く 。

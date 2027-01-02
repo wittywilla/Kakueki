@@ -41,9 +41,12 @@ page('3done', '市場', 'fish', THIRD);
 add('n5page3oil', SET_PROPS.n5page3done + `<g fill="#D9A441" opacity=".42"><path d="M48 14q6-12 20-8q14 6 9 20q-4 12-18 10q-16-2-11-22z"/><circle cx="40" cy="30" r="4"/><circle cx="73" cy="-10" r="3"/></g>`, [90, 60]);
 // The last page, as it fills up. Somebody far away writes big and crooked; Haru writes small and round.
 const fresh = (x, y, s, size = 9) => [...s].map((c, i) => say(0, 0, size, c, '#101014', `transform="translate(${(x + (i - (s.length - 1) / 2) * size).toFixed(1)} ${y + [0, 1.2, -.9, .8, -.5][i % 5]}) rotate(${[-5, 4, -2, 6, -4][i % 5]})"`)).join(''), haru = (x, y, s, size = 8.5) => say(x, y, size, s, '#C4506A');
-const last = (n, left) => add('n5last' + n, spread(left, say(42, -36, 8.5, '終点', BROWN) + `<circle cx="42" cy="2" r="27" fill="none" stroke="#C9AE82" stroke-width="1.600" stroke-dasharray="4 4"/>` + fresh(42, 6, '待っています', 8.5)), [90, 60]);
+// From episode 4 on, Haru and Kenzō write on the blank pages for notes at the back: the last stop's own page has a stamp on its left, and no room left.
+const last = (n, left) => add('n5last' + n, spread(left, say(43, -36, 7.5, 'メモ', BROWN) + L([-22, -8, 6, 20, 34].map(y => `M14 ${y}H72`).join(''), .8, '#D8C49C')), [90, 60]);
 last(3, fresh(-43, -10, 'コロッケは、', 11) + fresh(-43, 8, 'おいしかった', 11) + fresh(-43, 26, 'ですか。', 11));
-last(4, fresh(-43, -32, 'コロッケは、', 8) + fresh(-43, -21, 'おいしかったですか。', 7) + haru(-43, 2, 'はい。', 11) + haru(-43, 20, 'だれですか。', 11));
+// The same page when the second line first appears: the harbor's stamp is still on the left, as it is in lastpage.
+add('n5lastasked', SET_PROPS.lastpage + fresh(42, 19.5, 'コロッケは、', 8.6) + fresh(42, 29.5, 'おいしかった', 8.6) + fresh(42, 39, 'ですか。', 8.6), [90, 60]);
+last(4, haru(-43, -8, 'はい。', 13) + haru(-43, 13, 'だれですか。', 12));
 
 // ---------- Small things ----------
 // A thought: put it beside a head, and the thing being thought of on top.

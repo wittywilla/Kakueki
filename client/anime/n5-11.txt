@@ -8,6 +8,7 @@
 @ cast ミケ mike n Mike
 @ cast おばあちゃん gran G Grandma
 @ cast 車掌 boss U Conductor
+@ word なあに | what is it? A soft way to say 何
 @ word スタンプ | a stamp, the kind you collect
 @ word 車掌[しゃしょう] | the conductor of a train
 @ word けんぞう | Kenzō, a man's first name
@@ -108,7 +109,7 @@ haru puzzled
 gran 92 happy pose=seiza
 haru 248 plain pose=seiza
 ハル> おばあちゃん 。 | {おばあちゃん Grandma}.
-おばあちゃん> はい 。 お茶[ちゃ] 、 飲[の]みますか=飲む 。 | {はい Yes}? Would you like {お茶 some tea}?
+おばあちゃん> なあに ？ お茶[ちゃ] 、 飲[の]む ？ | {なあに What is it}? {飲む Would you like} {お茶 some tea}?
 ハル> ちよ さん は 、 誰[だれ] です か 。 | {誰 Who's} {ちよ Chiyo}?
 * noise none
 * camera in to=gran zoom=2.1 in=0
@@ -117,7 +118,7 @@ gran shock
 gran plain
 * wait 1.4
 * mark name
-おばあちゃん> … 千代[ちよ] は 、 わたし の 名前[なまえ] です 。 | ...{千代 Chiyo} {です is} {わたし my} {名前 name}.
+おばあちゃん> … 千代[ちよ] は 、 わたし の 名前[なまえ] 。 | ...{千代 Chiyo} is {わたし my} {名前 name}.
 * wait 1.6
 * camera home in=0
 haru shock
@@ -127,7 +128,7 @@ gran 170 sad
 ハル> どうして 、 けんか を しました=する か 。 | {どうして Why} did you {けんか+しました argue}? | off
 * wait .8
 * mark small
-おばあちゃん> 小[ちい]さい こと でした=です 。 … とても 、 小[ちい]さい こと でした=です 。 | It {でした was} a {小さい small} {こと thing}. ...It {でした#2 was} {とても such} a {小さい#2 small} {こと#2 thing}.
+おばあちゃん> 小[ちい]さい こと だった=だ 。 … とても 、 小[ちい]さい こと だった=だ 。 | It {だった was} a {小さい small} {こと thing}. ...It {だった#2 was} {とても such} a {小さい#2 small} {こと#2 thing}.
 * wait 1.2
 ハル> おばあちゃん 。 ここ に 、 「 ごめん 」 が あります=ある 。 | {おばあちゃん Grandma}. {あります There's} a "{ごめん sorry}" {ここ right here}. | off
 gran shock
@@ -141,10 +142,10 @@ gran cry
 + openbook 170 168 62
 gran 92 sad pose=seiza
 haru 248 plain pose=seiza
-?> おばあちゃん | ハル 。 … もう 、 遅[おそ]い です か 。 | {ハル Haru}. ...{です Is it} too {遅い late} {もう now}? | ハル
+?> おばあちゃん | ハル 。 … もう 、 遅[おそ]い ？ | {ハル Haru}. ...Is it too {遅い late} {もう now}? | ハル
 - right | いいえ 、 遅[おそ]くない=遅い です 。 | No, it isn't too late.
-- near | いいえ 、 遅[おそ]い じゃない=だ です 。 | No, it not too late. | 遅[おそ]い … じゃない=だ … ？ 「 遅[おそ]くない=遅い 」 、 です か 。 | "It not"...? You mean "{遅くない it isn't}"?
-- wrong | はい 、 遅[おそ]い です 。 | Yes, it's late. | … そう です ね 。 夜[よる] です から 。 | ...{そう You're right}. {です It's} {夜 night}, after all.
+- near | いいえ 、 遅[おそ]い じゃない=だ です 。 | No, it not too late. | 遅[おそ]い … じゃない=だ … ？ 「 遅[おそ]くない=遅い 」 、 ね ？ | "It not"...? You mean "{遅くない it isn't}", {ね right}?
+- wrong | はい 、 遅[おそ]い です 。 | Yes, it's late. | … そう ね 。 夜[よる] だ から 。 | ...{そう You're right}. It's {夜 night}, after all.
 [room mid time=evening] Grandma lifts her head. Then, slowly, she smiles.
 gran 170 plain
 * wait 1
@@ -152,11 +153,11 @@ gran happy
 * wait .8
 おばあちゃん> … お茶[ちゃ] を 、 飲[の]みましょう=飲む 。 二人[ふたり] で 。 | ...{飲みましょう Let's have} {お茶 some tea}. The {二人 two of us}.
 &= before
-[tabletop close time=dawn] The last page. Two more, it says in crooked black letters. And under that, in pink: please wait for me.
+[tabletop close time=dawn] The back of the book. Two more, it says in crooked black letters. And under that, in pink: please wait for me.
 + n5last10b 170 100 155
 ハル> 「 待[ま]って=待つ いて=いる ください 。 」 | "{ください Please} {待って wait} for me." | write
 * wait .8
-[tabletop close time=night cut=fade] The last page, the next night. New words in crooked black letters.
+[tabletop close time=night cut=fade] The back of the book, the next night. New words in crooked black letters.
 * noise crickets
 + n5last11 170 100 155
 ハル> 「 ちよ さん は 、 元気[げんき] です か 。 」 | "{です Is} {ちよ Chiyo} {元気 well}?" | off
@@ -173,7 +174,7 @@ gran happy
 + tea 200 168 40
 gran 92 happy pose=seiza
 haru 248 happy pose=seiza
-おばあちゃん> けんぞう は 、 字[じ] が 、 下手[へた] です ね 。 | {けんぞう Kenzō's} {字 writing} {です is} {下手 terrible}, {ね isn't it}?
+おばあちゃん> けんぞう は 、 字[じ] が 、 下手[へた] ね 。 | {けんぞう Kenzō's} {字 writing} is {下手 terrible}, {ね isn't it}?
 haru laugh
 ハル> はい 、 とても ！ | {はい Yes}, {とても really} terrible!
 * wait .8
@@ -237,8 +238,8 @@ haru shock
 = under | The conductor said この下です. Under here, or under there. | Where was the stamp?
 ^ 車掌[しゃしょう] さん は 、 「 この 下[した] です 」 と 言[い]いました=言う 。 雪[ゆき] の 下[した] に ありました=ある 。
 ? 千代[ちよ] は 、 誰[だれ] です か 。 | ハル の おばあちゃん です 。 | けんぞう の 猫[ねこ] です 。 | 車掌[しゃしょう] さん です 。
-= name | 千代は、わたしの名前です, said Grandma. So Kenzō was asking about her. | Who is Chiyo?
-^ おばあちゃん は 、 「 千代[ちよ] は 、 わたし の 名前[なまえ] です 」 と 言[い]いました=言う 。
+= name | 千代は、わたしの名前, said Grandma. So Kenzō was asking about her. | Who is Chiyo?
+^ おばあちゃん は 、 「 千代[ちよ] は 、 わたし の 名前[なまえ] 」 と 言[い]いました=言う 。
 ? ページ の 下[した] に 、 小[ちい]さい 字[じ] で 、 何[なに] が ありました=ある か 。 | 「 ごめん 」 です 。 | 「 帰[かえ]ります=帰る 」 です 。 | 「 元気[げんき] です 」 です 。
 = sorry | Somebody wrote "sorry" and rubbed it out. Nobody saw it for fifty years. | What was at the bottom of the page, in small writing?
 ^ 小[ちい]さい 字[じ] で 、 「 ごめん 」 が ありました=ある 。 でも 、 誰[だれ] か が 消[け]しました=消す 。

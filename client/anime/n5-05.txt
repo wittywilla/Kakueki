@@ -23,7 +23,7 @@
 @ word 一時間[いちじかん] | one hour
 @ word ごめん | sorry, to a friend
 @ word す | s..., the start of "sorry" when you're nervous
-[tabletop close time=dawn] Morning. The last page again, and there's an answer in black ink and crooked letters.
+[tabletop close time=dawn] Morning. The blank pages at the back of the book, and there's an answer in black ink and crooked letters.
 * noise birds
 + n5last5 170 100 155
 * sound page-turn
@@ -180,7 +180,7 @@ mei happy
 mei 170 happy wear=overcoat feet=slippers g=176
 もり> おはよう ございます 。 もり です ！ | {おはよう Good morning}. {です I'm} {もり Ms. Mori}!
 &= before
-[tabletop close] The last page of the old book. In pink, Haru has written back to somebody.
+[tabletop close] The blank pages at the back of the old book. In pink, Haru has written back to somebody.
 + n5last4 170 100 155
 ハル> 誰[だれ] です か 。 | {誰 Who} {です are you}? | off
 [nightroom wide time=night] The middle of the night. Haru is asleep on a futon. In the dark window there are two shining eyes.
@@ -244,11 +244,11 @@ gran shock
 * wait 1.4
 gran sad
 * wait .8
-おばあちゃん> … お茶[ちゃ] が 、 ありません=ある 。 | ...{ありません There's no} {お茶 tea}.
+おばあちゃん> … お茶[ちゃ] が 、 ない=ある ね 。 | ...{ない There's no} {お茶 tea}.
 * camera home in=0
 haru shock
 * wait .8
-[tabletop close cut=fade] The last page. Under the black answer there are two new lines in pink.
+[tabletop close cut=fade] The back of the book. Under the black answer there are two new lines in pink.
 * noise crickets
 * sound paper
 + n5last5b 170 100 155
