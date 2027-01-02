@@ -6,7 +6,7 @@
 @ stamp round stars #7A4FA3 #D9791F | アンコール | 23:55 | guitar 48 54 130; zzz 73 32 56 ink=2
 @ cast くまだ kumada C Kumada
 @ cast ミミ mimi G Mimi
-@ cast 岡田 jii U Okada
+@ cast 岡田 jii J Okada
 @ cast 田所 attendant P Tadokoro
 @ cast 運転士 mei T The driver
 @ cast ハル haru B Haru

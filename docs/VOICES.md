@@ -61,7 +61,7 @@ We read each page on January 1, 2027. This is our summary, not legal advice, so 
 | `J` | ちび式じい | [ちび式じい](https://docs.google.com/presentation/d/1AcD8zXkfzKFf2ertHwWRwJuQXjNnijMxhz7AJzEkaI4) | Commercial and other use, with a credit. |
 | `A` `Q` `E` `Z` `n` `G` `P` | 中部つるぎ, 中国うさぎ, 東北きりたん, 東北ずん子, 四国めたん, 東北イタコ, 九州そら | [ずん子 and friends](https://zunko.jp/con_ongen_kiyaku.html) | Commercial and other use, with a credit. An app can put it on a screen about the app. Sharing clips isn't mentioned. |
 | `R` | 離途 | [litmus9](https://litmus9.com/voicebank/) | The sound is free for everybody, and can voice other characters. No training AI on it. The page also bans sharing "this site's content". We read that as the site's own files, but it isn't spelled out. |
-| `T` | 春日部つむぎ | [春日部つむぎ](https://tsumugi-official.studio.site/rule) | With a credit. **The page lists sharing copies as not allowed, and doesn't say whether clips inside an app count.** We used this voice before we noticed. Don't give it to anybody new until that's settled. |
+| `T` | 春日部つむぎ | [Terms](https://tsumugi-official.studio.site/rule), [questions and answers](https://tsumugi-official.studio.site/rule2) | Any use, with a credit that people can find. Their answers say that original characters, games and your own apps are fine (read on 1 January 2027). The terms also ban 二次配布, passing copies on, and don't say how that applies to our separate voice file, which anybody can download. Don't give this voice to anybody new until that's settled. |
 
 We left out voices whose pages ban sharing the sound, ask companies or apps to get permission first, or wouldn't open.
 

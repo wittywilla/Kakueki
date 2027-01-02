@@ -6,7 +6,7 @@
 @ stamp square thick #0B6291 #A33A6B | 七番のベンチ | WET PAINT | bench 50 56 150; heart 50 26 40 ink=2
 @ cast ミミ mimi G Mimi
 @ cast メイ mei T Mei
-@ cast ケン ken B Ken
+@ cast ケン ken U Ken
 @ word 七番[ななばん] | number seven
 @ word なくなります | will be gone
 @ word なくなる | to be gone, to disappear
