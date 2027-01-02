@@ -28,17 +28,17 @@ ota 244 happy wear=apron
 + xn5cloaf 318 120 80
 mei 92 sweat
 * wait .7
-メイ> … あの 、 ここ は 、 初[はじ]めて です 。 | ...Um, this is my first time here.
+メイ> … あの 、 ここ は 、 初[はじ]めて です 。 | ...{あの Um}, this is my {初めて first time} {ここ here}.
 ota shock
 * wait .9
 ota sad
-太田さん> … ああ 。 すみません 。 お客[きゃく]さん を 一人[ひとり] 、 待[ま]っています=待つ 。 | ...Ah. I'm sorry. I'm waiting for a customer.
+太田さん> … ああ 。 すみません 。 お客[きゃく]さん を 一人[ひとり] 、 待[ま]っています=待つ 。 | ...{ああ Ah}. {すみません I'm sorry}. I'm {待っています waiting} for a {お客さん customer}.
 mei plain
-メイ> いつ から です か 。 | Since when?
+メイ> いつ から です か 。 | {から Since} {いつ when}?
 * camera in to=ota zoom=1.5 in=0
 * wait .9
 ota plain
-太田さん> 二十二年[にじゅうにねん] 前[まえ] から です 。 | Since twenty-two years ago.
+太田さん> 二十二年[にじゅうにねん] 前[まえ] から です 。 | {から Since} {二十二年 twenty-two years} {前 ago}.
 * camera home in=0
 mei shock
 * sound record-scratch
@@ -51,7 +51,7 @@ ota 238 happy wear=apron hold,down hold=xn5cloaf,l,76
 mei 104 shock belly,belly
 * sound boing
 * wait .8
-太田さん> 食[た]べて=食べる ください=くださる 。 新[あたら]しい パン です 。 | Please, eat. It's a new kind.
+太田さん> 食[た]べて=食べる ください=くださる 。 新[あたら]しい パン です 。 | {ください Please}, {食べて eat}. It's a {新しい new} kind.
 mei happy hold=xn5cloaf,both,70
 ota plain hold=none down,down
 * wait .5
@@ -61,59 +61,59 @@ mei eat
 mei dizzy
 * mark salt
 * wait .8
-メイ> … 塩[しお] が 、 多[おお]い です 。 とても 、 多[おお]い です 。 | ...It's salty. It's SO salty. | think
+メイ> … 塩[しお] が 、 多[おお]い です 。 とても 、 多[おお]い です 。 | ...It's salty. It's {とても SO} salty. | think
 * camera home in=0
 ota love
-太田さん> どう です か ？ | How is it?
+太田さん> どう です か ？ | {どう How} is it?
 mei sweat
 * wait .8
-メイ> … お 、 おいしい です 。 | ...I-It's good.
+メイ> … お 、 おいしい です 。 | ...I-It's {おいしい good}.
 * wait .6
 ota sad
-太田さん> … みんな 、 そう 言[い]います=言う 。 | ...That's what everybody says.
+太田さん> … みんな 、 そう 言[い]います=言う 。 | ...That's what {みんな everybody} {言います says}.
 * wait .8
 [xn5cbakery mid] Mr. Ōta leans closer to Mei. His mustache trembles.
 * noise cafe
 ota 226 plain wear=apron
 mei 104 sweat
 * wait .6
-太田さん> お願[ねが]いします=お願いする 。 正直[しょうじき]に 、 言[い]って=言う ください=くださる 。 | Please. Tell me honestly.
-?> 太田さん | この パン は 、 どう です か 。 | What do you think of this bread? | メイ
-- right | 塩[しお] が 、 少[すこ]し 多[おお]い です 。 | It's a little too salty.
-- near | … おいしい です よ 。 | ...It's good. | お客[きゃく]さん の 顔[かお] は 、 そう 言[い]っていません=言う よ 。 | That's not what your face says.
-- wrong | とても 甘[あま]い です 。 | It's very sweet. | 甘[あま]い ？ 砂糖[さとう] は 、 ぜんぜん ありません=ある よ ！ | Sweet? There's no sugar in it at all!
+太田さん> お願[ねが]いします=お願いする 。 正直[しょうじき]に 、 言[い]って=言う ください=くださる 。 | {お願いします Please}. {言って Tell} me {正直に honestly}.
+?> 太田さん | この パン は 、 どう です か 。 | What do you think of {この this} {パン bread}? | メイ
+- right | 塩[しお] が 、 少[すこ]し 多[おお]い です 。 | It's {少し a little} too salty.
+- near | … おいしい です よ 。 | ...It's {おいしい good}. | お客[きゃく]さん の 顔[かお] は 、 そう 言[い]っていません=言う よ 。 | That's not what your {顔 face} says.
+- wrong | とても 甘[あま]い です 。 | It's {とても very} {甘い sweet}. | 甘[あま]い ？ 砂糖[さとう] は 、 ぜんぜん ありません=ある よ ！ | {甘い Sweet}? {ありません There's no} {砂糖 sugar} in it {ぜんぜん at all}!
 ota shock
 * wait 1.2
 * sound sparkle
 ota love
-太田さん> … ありがとうございます ！ | ...Thank you!
+太田さん> … ありがとうございます ！ | ...{ありがとうございます Thank you}!
 mei shock
-太田さん> 二十二年[にじゅうにねん] 、 誰[だれ]も 言[い]いません=言う でした 。 誰[だれ]も ！ | For twenty-two years, nobody's said it. Nobody!
+太田さん> 二十二年[にじゅうにねん] 、 誰[だれ]も 言[い]いません=言う でした 。 誰[だれ]も ！ | For {二十二年 twenty-two years}, {誰も nobody's} said it. {誰も#2 Nobody}!
 * wait .7
 [xn5cbakery wide] Mr. Ōta holds out a second kind of bread, round and brown. Mei takes a small bite, and then a big one.
 * noise cafe
 ota 238 sweat wear=apron hold,down hold=xn5csweetbun,l,76
 mei 104 happy
 * wait .5
-太田さん> これ は 、 どう です か ？ これ も 、 新[あたら]しい です 。 | What about this one? It's new, too.
+太田さん> これ は 、 どう です か ？ これ も 、 新[あたら]しい です 。 | What about {これ this} one? It's {新しい new}, {も too}.
 ota sweat hold=none down,down
 mei eat hold=xn5csweetbun,both,64
 * wait 1.2
 mei puzzled
 * wait .8
-太田さん> … だめ です か 。 | ...No good?
+太田さん> … だめ です か 。 | ...{だめ No good}?
 * camera in to=mei zoom=1.7 in=0
 mei love
 * wait .8
-メイ> … おいしい です 。 本当[ほんとう]に 、 おいしい です ！ | ...It's good. It's really, really good!
+メイ> … おいしい です 。 本当[ほんとう]に 、 おいしい です ！ | ...It's {おいしい good}. It's {本当に really}, really {おいしい#2 good}!
 * camera home in=0
 ota cry
 * wait 1
 mei sweat
-太田さん> 本当[ほんとう]に 、 です か 。 | You really mean it?
-メイ> はい 。 … わたし は 、 いつも 、 「 大丈夫[だいじょうぶ] です 」 と 言[い]います=言う 。 | Yes. ...I usually say, "It's fine."
+太田さん> 本当[ほんとう]に 、 です か 。 | You {本当に really} mean it?
+メイ> はい 。 … わたし は 、 いつも 、 「 大丈夫[だいじょうぶ] です 」 と 言[い]います=言う 。 | {はい Yes}. ...{わたし I} {いつも usually} {言います say}, "It's {大丈夫 fine}."
 mei happy
-メイ> でも 、 これ は 、 本当[ほんとう] です 。 | But this time it's true.
+メイ> でも 、 これ は 、 本当[ほんとう] です 。 | {でも But} this time it's {本当 true}.
 * wait .7
 % 正直[しょうじき] な お客[きゃく]さん | An Honest Customer
 [tabletop close] Another of the strange photos: a hand in a white sleeve holds out a hot loaf of bread. At the very bottom there's a dog's nose.
@@ -121,28 +121,28 @@ mei happy
 + xn5cphbread 170 98 185
 * sound paper
 * wait 1
-太田さん> これ は 、 わたし の 手[て] です 。 | That's my hand. | off
-メイ> 誰[だれ] が 撮[と]りました=撮る か 。 | Who took it? | off
+太田さん> これ は 、 わたし の 手[て] です 。 | That's {わたし my} {手 hand}. | off
+メイ> 誰[だれ] が 撮[と]りました=撮る か 。 | {誰 Who} {撮りました took} it? | off
 * wait .6
 [xn5cbakery wide] Mr. Ōta holds one hand out flat, low in the air, about as high as his own counter. Mei watches it.
 * noise cafe
 ota 238 happy wear=apron down,down
 mei 104 puzzled
 * wait .4
-太田さん> 小[ちい]さい お客[きゃく]さん です 。 毎日[まいにち] 、 カメラ と 来[き]ました=来る 。 | A small customer. Came in with a camera every day.
+太田さん> 小[ちい]さい お客[きゃく]さん です 。 毎日[まいにち] 、 カメラ と 来[き]ました=来る 。 | A {小さい small} {お客さん customer}. {来ました Came} in {と with} a {カメラ camera} {毎日 every day}.
 ota plain front,down
 * mark tall
-太田さん> 背[せ] は 、 この くらい です 。 | About this tall.
+太田さん> 背[せ] は 、 この くらい です 。 | About {この this} {背 tall}.
 * wait 1
-メイ> … 背[せ] が 低[ひく]い 人[ひと] です ね 。 | ...Not a tall person, then.
+メイ> … 背[せ] が 低[ひく]い 人[ひと] です ね 。 | ...Not a {背 tall} {人 person}, then.
 ota puzzled
 * wait 1
 ota happy down,down
-太田さん> いつも 、 茶色[ちゃいろ] の 犬[いぬ] と 一緒[いっしょ] でした=だ 。 | There was always a brown dog, too.
-太田さん> そして 、 いつも 正直[しょうじき] でした=だ 。 「 これ は いい 。 これ は だめ 。 」 | And always honest. "This one's good. This one's bad."
+太田さん> いつも 、 茶色[ちゃいろ] の 犬[いぬ] と 一緒[いっしょ] でした=だ 。 | There {でした was} {いつも always} a {茶色 brown} {犬 dog}, too.
+太田さん> そして 、 いつも 正直[しょうじき] でした=だ 。 「 これ は いい 。 これ は だめ 。 」 | {そして And} {いつも always} {正直 honest}. "{これ This} one's {いい good}. {これ#2 This} one's bad."
 * wait .5
 ota sad
-太田さん> ある 日[ひ] 、 来[き]ません=来る でした 。 次[つぎ] の 日[ひ] も 。 | One day, they didn't come. Or the next day.
+太田さん> ある 日[ひ] 、 来[き]ません=来る でした 。 次[つぎ] の 日[ひ] も 。 | One {日 day}, they {来ません didn't come}. Or the next {日#2 day}.
 * camera in to=mei zoom=1.7 in=0
 mei sad
 * wait 1.2
@@ -153,38 +153,38 @@ mei sad
 mei 84 happy
 yu 248 love
 * wait .6
-ユウ> パン ！ … 太田[おおた] さん は 、 何[なん] と 言[い]いました=言う か 。 | Bread! ...So what did Mr. Ōta say?
+ユウ> パン ！ … 太田[おおた] さん は 、 何[なん] と 言[い]いました=言う か 。 | {パン Bread}! ...So {何 what} did {さん Mr.} {太田 Ōta} say?
 mei puzzled
-メイ> お客[きゃく]さん が 、 写真[しゃしん] を 撮[と]りました=撮る 。 | A customer took the photo.
-メイ> 二十二年[にじゅうにねん] 前[まえ] の 写真[しゃしん] です 。 | It's from twenty-two years ago.
+メイ> お客[きゃく]さん が 、 写真[しゃしん] を 撮[と]りました=撮る 。 | A {お客さん customer} {撮りました took} the {写真 photo}.
+メイ> 二十二年[にじゅうにねん] 前[まえ] の 写真[しゃしん] です 。 | It's from {二十二年 twenty-two years} {前 ago}.
 yu shock
-ユウ> 二十二年[にじゅうにねん] ！ わたし は 、 まだ 二歳[にさい] でした=だ 。 | Twenty-two years! I was only two.
+ユウ> 二十二年[にじゅうにねん] ！ わたし は 、 まだ 二歳[にさい] でした=だ 。 | {二十二年 Twenty-two years}! {わたし I} {でした was} only {二歳 two}.
 * wait .6
-ユウ> メイ さん は ？ | What about you, Mei?
+ユウ> メイ さん は ？ | What about you, {メイ Mei}?
 mei plain
 * mark age
 * wait 1
 mei puzzled
-メイ> … パン を 、 食[た]べますか=食べる 。 | ...Want some bread?
+メイ> … パン を 、 食[た]べますか=食べる 。 | ...{食べますか Want} some {パン bread}?
 yu love
 * wait .6
 yu puzzled
-?> ユウ | どんな お客[きゃく]さん です か 。 | What kind of customer? | メイ
-- right | 小[ちい]さくて=小さい 、 正直[しょうじき] な 人[ひと] です 。 | Somebody small and honest.
-- near | 毎日[まいにち] 来[き]た=来る 人[ひと] です 。 | Somebody who came every day. | 毎日[まいにち] … 。 大[おお]きい 人[ひと] です か 、 小[ちい]さい 人[ひと] です か 。 | Every day... Somebody big, or somebody small?
-- wrong | 太田[おおた] さん の 子供[こども] です 。 | Mr. Ōta's child. | えっ 。 太田[おおた] さん は 、 一人[ひとり] です よ ？ 電話[でんわ] を しましょう=する ！ | Huh? But he lives alone! Let's call him!
+?> ユウ | どんな お客[きゃく]さん です か 。 | {どんな What kind of} {お客さん customer}? | メイ
+- right | 小[ちい]さくて=小さい 、 正直[しょうじき] な 人[ひと] です 。 | Somebody {小さくて small} and {正直 honest}.
+- near | 毎日[まいにち] 来[き]た=来る 人[ひと] です 。 | Somebody who {来た came} {毎日 every day}. | 毎日[まいにち] … 。 大[おお]きい 人[ひと] です か 、 小[ちい]さい 人[ひと] です か 。 | {毎日 Every day}... Somebody {大きい big}, or somebody {小さい small}?
+- wrong | 太田[おおた] さん の 子供[こども] です 。 | {さん Mr.} Ōta's {子供 child}. | えっ 。 太田[おおた] さん は 、 一人[ひとり] です よ ？ 電話[でんわ] を しましょう=する ！ | {えっ Huh}? But he lives {一人 alone}! {しましょう Let's} {電話 call} him!
 &= before
 [xn5cmeiroom wide] Grandpa holds out an old camera to Mei.
 * noise none
 jii 234 plain hold,down hold=xn5cfilmcam,l feet=slippers
 mei 116 puzzled feet=slippers
-おじいさん> あと 一枚[いちまい] です 。 | There's one photo left.
+おじいさん> あと 一枚[いちまい] です 。 | There's {一枚 one photo} {あと left}.
 * wait .4
 [xn5cbakery mid] A round man with a gray mustache smiles at Mei over his counter.
 * noise cafe
 mei 92 shock
 ota 244 happy wear=apron
-太田さん> 遅[おそ]かった=遅い です ね 。 | You're late.
+太田さん> 遅[おそ]かった=遅い です ね 。 | You're {遅かった late}.
 * wait .4
 &= good | 小[ちい]さくて 正直[しょうじき] | Small and Honest | 小さくて joins two descriptions: small, and honest. Hold on to both. There are still twenty-one photos to go.
 ^ 「 小[ちい]さくて 、 正直[しょうじき] 」 の 「 て 」 は 、 二[ふた]つ の こと を 言[い]います 。 どんな 人[ひと] でしょう か 。
@@ -209,7 +209,7 @@ mei 56 shock
 yu 288 shock
 * sound thump
 * wait 1
-ユウ> … 「 電話[でんわ] 、 うれしい です 」 と 言[い]いました=言う 。 | ...He said he was happy we called.
+ユウ> … 「 電話[でんわ] 、 うれしい です 」 と 言[い]いました=言う 。 | ...He {言いました said} he was {うれしい happy} we {電話 called}.
 * wait .8
 &= always
 % 今日[きょう] の 声[こえ] | Today's Voice
@@ -218,15 +218,15 @@ yu 288 shock
 mei 104 happy down,hold hold=xn5cbreadbag,r,58
 jii 250 sweat hold=book,both
 * wait .7
-メイ> … おじいさん 。 | ...Grandpa.
+メイ> … おじいさん 。 | ...{おじいさん Grandpa}.
 jii shock hold=none
 * sound paper
 * wait .6
-メイ> はい 、 どうぞ 。 パン です 。 | Here, have some. It's bread.
+メイ> はい 、 どうぞ 。 パン です 。 | {はい Here}, have some. It's {パン bread}.
 jii eat
 * wait 1.2
 jii love
-おじいさん> ああ 、 この 塩[しお] ！ 昔[むかし] と 同[おな]じ です ！ | Ah, all that salt! Just like the old days!
+おじいさん> ああ 、 この 塩[しお] ！ 昔[むかし] と 同[おな]じ です ！ | {ああ Ah}, all that {塩 salt}! {同じ Just like} the old days!
 * camera in to=mei zoom=1.7 in=0
 mei puzzled
 * mark old
@@ -235,7 +235,7 @@ mei puzzled
 * camera in to=jii zoom=1.7 in=0
 jii shock
 * wait 1
-おじいさん> … 知[し]りません=知る 。 | ...No idea.
+おじいさん> … 知[し]りません=知る 。 | ...{知りません No idea}.
 * camera home in=0
 jii offR by=run
 mei shock
@@ -245,17 +245,17 @@ mei shock
 + chair 132 190 90 back
 mei 132 happy pose=sit face=-1 feet=slippers
 * wait .9
-メイ> 今日[きょう] は 、 四人[よにん] と 話[はな]しました=話す 。 | I talked to four people today. | think
+メイ> 今日[きょう] は 、 四人[よにん] と 話[はな]しました=話す 。 | I {話しました talked} to {四人 four} people {今日 today}. | think
 * wait .8
 mei puzzled
-メイ> … 犬[いぬ] も 、 入[い]れて=入れる 。 | ...Counting the dog. | think
+メイ> … 犬[いぬ] も 、 入[い]れて=入れる 。 | ...Counting the {犬 dog}. | think
 * wait 1
 &= next | 赤[あか]い 自転車[じてんしゃ] | The Red Bicycle
 [tabletop close] The next photo: the bottom half of a small red bicycle, and the tip of a dog's tail.
 * noise none
 + xn5cphbicycle 170 98 185
 * wait .8
-メイ> … この 自転車[じてんしゃ] 、 とても 小[ちい]さい です ね 。 | ...This bicycle is really small. | off
+メイ> … この 自転車[じてんしゃ] 、 とても 小[ちい]さい です ね 。 | ...{この This} {自転車 bicycle} is {とても really} {小さい small}. | off
 * wait .6
 ? みんな は 、 どうして 「 おいしい 」 と 言[い]いました=言う か 。 | 太田[おおた] さん に 、 正直[しょうじき]に 言[い]いません=言う でした 。 | 塩[しお] が 好[す]き でした=だ 。 | パン を 食[た]べません=食べる でした 。
 = salt | Mei did the same at first. People are polite, and the bread stays salty for twenty-two years. | Why did everybody say the bread was good?
