@@ -1,9 +1,9 @@
 #!/bin/bash
 # What the linux-packages workflow does, on one Linux computer with rootless Podman. It installs nothing on the computer, and everything it keeps is in one folder.
 # local.sh <folder> build                               both programs and their test builds, on Ubuntu 22.04. Each build gets a new folder of its own in out/
-# local.sh <folder> pack <deb|appimage|rpm|arch|flatpak>   packs the newest build
+# local.sh <folder> pack <deb|appimage|rpm|arch|flatpak|snap>   packs the newest build
 # local.sh <folder> try <deb|appimage|rpm|arch|flatpak> <image> [kakueki|kakueki-lite]
-# For a Flatpak, the image has to be Ubuntu or Debian. A Snap needs a real machine, so it's only in the workflow.
+# For a Flatpak, the image has to be Ubuntu or Debian. A Snap can be packed here, but trying one needs a real machine, so that's only in the workflow.
 # It needs Node's own download for Linux in NODE_DIR, because a system's Node may not run in the containers.
 set -euo pipefail
 keep=$(mkdir -p "$1" && cd "$1" && pwd) what=$2; shift 2
@@ -52,6 +52,17 @@ case $what in
       arch) ready kakueki-arch docker.io/archlinux/archlinux:base-devel 'useradd -m builder'
         in_box localhost/kakueki-arch -- bash -c "$each"' mkdir -p -m 777 /tmp/$build; setpriv --reuid builder --regid builder --init-groups env HOME=/home/builder "PATH=$PATH" node rust/packaging/linux/pack.mjs --kind arch --app $app --arch $ARCH --tree $tree --out /tmp/$build; done; mkdir -p $to; cp /tmp/$build/* $to/; done' ;;
       flatpak) in_box ghcr.io/flathub-infra/flatpak-github-actions:gnome-51 -- bash -c "$each"' node rust/packaging/linux/pack.mjs --kind flatpak --app $app --arch $ARCH --tree $tree --out $to; done; done' ;;
+      snap)
+        # Snapcraft is a Snap itself, so this needs a container that starts up like a computer, with snapd inside it.
+        # In a container it expects GNOME's parts to be there already.
+        ready kakueki-snap docker.io/library/ubuntu:26.04 'apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y systemd systemd-sysv dbus snapd squashfuse fuse3 sudo ca-certificates curl'
+        box=$(pod run -d --rm --systemd=always --privileged --security-opt label=disable --device /dev/fuse --pids-limit=-1 -v "$repo:/kakueki" -v "$node:/node:ro" -v "$out:/out" -e "ARCH=$arch" -e "SOURCE_DATE_EPOCH=${SOURCE_DATE_EPOCH:-$(date +%s)}" -e APPS='kakueki kakueki-lite' localhost/kakueki-snap /sbin/init); worked=0
+        pod exec "$box" bash -c 'for _ in $(seq 60); do systemctl is-active -q snapd.socket && break; sleep 1; done; snap wait system seed.loaded && snap install snapcraft --classic && snap install gnome-core26-sdk && snap install gtk-common-themes && snap install gnome-core26 && snap install mesa-2604 && snap list' && pod exec "$box" bash -c "PATH=\$PATH:/snap/bin; $each"' node rust/packaging/linux/pack.mjs --kind snap --app $app --arch $ARCH --tree $tree --out $to; done; done
+          # Trying it needs a real machine, but the shared snap can be asked now if it has every library.
+          shared=$(find /snap/core26/current/ /snap/gnome-core26/current/ /snap/mesa-2604/current/ -type d -path "*/*-linux-gnu*" | tr "\n" :)
+          for app in $APPS; do mkdir -p /tmp/look; unsquashfs -q -d /tmp/look/$app $(ls /out/packages/release/*.snap | if [ $app = kakueki ]; then grep -v Lite; else grep Lite; fi) >/dev/null; for f in /tmp/look/$app/usr/bin/$app $(find /tmp/look/$app -name "*.so*" -type f); do if LD_LIBRARY_PATH=$shared ldd $f | grep "not found"; then echo "FAILED: $f lacks a library"; exit 1; fi; done; echo "ok  every library $app needs is in the snap or in the shared ones"; done' || worked=$?
+        [ "$worked" = 0 ] || pod exec "$box" bash -c 'systemctl --failed --no-pager; journalctl -u snapd --no-pager | tail -25' || true
+        pod stop -t 5 "$box" >/dev/null; exit "$worked" ;;
       *) echo "$1 can't be packed here."; exit 2 ;;
     esac ;;
   try)

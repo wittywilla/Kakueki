@@ -2,7 +2,7 @@
 
 Everything that turns the built programs into packages, for Kakueki and Kakueki Lite, on ordinary (x64) and ARM computers.
 
-**Nothing here has been built or run on Linux yet.** The recipes, names and scripts were checked on a Mac, and the systems' own package lists were asked if everything is there. The first real run is the `linux-packages` workflow on GitHub.
+**The x64 packages were built and tried on real systems on 1 January 2027**, in fresh containers on one Linux computer. The list is under "What was tried". The Snap has been built but never started, no ARM package has been built, and the `linux-packages` workflow hasn't run on GitHub yet.
 
 ## What you get
 
@@ -103,7 +103,11 @@ Tauri's own was 130 MB, because it takes in every sound plugin the building comp
 
 ## Recording for "Say this"
 
-WebKitGTK can only record with a plugin called `transcode`, from GStreamer's "bad" set. On a clean Ubuntu 22.04 without it, the app said that recording isn't supported. The `.deb`, `.rpm` and Arch packages ask for that set, and GNOME's parts for Flatpak include it. GNOME's parts for Snap don't, so the snap carries the two plugins it needs, and so does the AppImage. The tests record from a pretend microphone in every kind.
+WebKitGTK's own recorder needs a GStreamer plugin called `transcode`, and ones that make AAC and MP4. Most systems keep `transcode` in the "bad" set, but openSUSE has it in a package of its own, so the `.rpm` asks for each part by what it does. GNOME's parts for Snap don't have it, so the snap carries the two plugins it needs, and so does the AppImage.
+
+The AppImage records as MP4 but can't open that again, because the only AAC decoder we found in Ubuntu 22.04's plugin sets is GPL. "Say this" uses the plain sound there, so playing it back and comparing still work. Only the "It heard" line is missing, on computers where a listening model is set up, because that needs the recording itself.
+
+GNOME's parts for Flatpak can't make MP4, and the recorder fails there unless it's asked for WebM. `client/speak.js` does that when the normal way fails. If neither works, "Say this" keeps the plain sound, so it can still be played back and compared.
 
 ## Japanese letters
 
@@ -131,11 +135,30 @@ node rust/packaging/linux/pack.mjs --app kakueki --arch x64 --kind deb --tree tr
 | `aur.mjs` | writes the AUR recipe from a release |
 | `test/system.sh`, `test/sandbox.sh` | install, try and remove a package on a clean system |
 | `test/released.mjs`, `test/lesson.mjs`, `test/close.mjs`, `test/chooser.mjs`, `test/carried.mjs` | work the window |
+| `test/recorder.mjs` | says what the web engine can record, and presses "Say this" with the pretend microphone |
+| `test/local.sh` | does all of this on one Linux computer with rootless Podman, and keeps everything in one folder |
 | `test/names.mjs` | asks every system if it has what the packages need |
 
 ## What the tests cover
 
 For each package the workflow installs the real one, sees its window open, makes an account and saves an answer through the app's own server, restarts it, and removes it. Then it does the same with a test build, which also goes through a whole lesson, plays an MP3, records from a pretend microphone and saves a file. Both apps are installed together while this happens, except for AppImage, Flatpak and Snap.
+
+### What was tried
+
+On 1 January 2027, both apps, x64 only. "All" means that the real package installed, opened its first page, kept its data through a restart and was removed cleanly, and that a test build then passed every window test.
+
+| Package | All | Only installing, libraries and removal |
+|---|---|---|
+| `.deb` | Ubuntu 22.04, 24.04, 26.04, 26.10, Debian 12, 13, Mint 22 | |
+| `.rpm` | Fedora 44, 45, openSUSE Leap 16.0, 16.1, Tumbleweed | AlmaLinux 10, which has no virtual screen |
+| `.pkg.tar.zst` | Arch | |
+| AppImage | Ubuntu 22.04, 26.10, Debian 12, Fedora 45, openSUSE Tumbleweed, Arch | |
+| `.flatpak` | Ubuntu 26.04 | |
+| `.snap` | none | It was built, and every library it needs is in it or in the shared snaps |
+
+- Mint was its `mint22-amd64` container, which calls itself Ubuntu 24.04.
+- On a very busy computer a test sometimes fails once and then passes. Twice, in an AppImage, a short sound never said it had ended.
+- On openSUSE one check of Lite's first screen is a pixel too strict, because of how the sizes round there. Nothing sticks out.
 
 **These aren't covered, even when the workflow passes:**
 

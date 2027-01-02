@@ -22,7 +22,7 @@ const PRESS = `(()=>{const live=b=>b&&!b.disabled&&b.offsetParent,all=s=>[...doc
 try {
   a = await launch(o.app, home); await signUp(a);
   const stop = await a.js(`(async()=>{const {S}=await import('/core.js'),{startLesson}=await import('/learn.js'),s=S.content.stations.find(s=>s.line==='N5');startLesson(s.id,0,{limit:4});return s.id})()`); const did = []; let still = 0;
-  await until('the lesson to start', () => a.js(`!!document.querySelector('.player')`));
+  await until('the lesson to start', () => a.js(`!!document.querySelector('.player')`)).catch(async e => { throw new Error(`${e.message}. The page has been open for ${await a.js('Math.round(performance.now()/1000)')} seconds, at ${await a.js('location.hash')}, and says: ${await a.js('document.body.innerText.slice(0,400)')}`); });
   for (let i = 0; i < 400 && did.at(-1) !== 'finished'; i++) { const x = await a.js(PRESS); still = x === 'nothing' || x === 'waiting' ? still + 1 : 0; if (still > 40) throw new Error(`The lesson is stuck after: ${did.slice(-8).join(', ')}\n${await a.js('document.body.innerText.slice(0,600)')}`); if (!still) did.push(x); await wait(120); }
   assert.equal(did.at(-1), 'finished', 'The lesson never ended.');
   const cards = (await a.js(`fetch('/api/state').then(r=>r.json())`)).cards.length; assert.ok(cards >= 4, `only ${cards} answers were kept`);

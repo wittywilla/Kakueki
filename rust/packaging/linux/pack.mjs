@@ -185,5 +185,5 @@ parts:
       - usr/share/doc/gstreamer1.0-plugins-bad/copyright
       - usr/share/doc/libgstreamer-plugins-bad1.0-0/copyright
 `);
-  run('snapcraft', ['pack', '--destructive-mode', '--output', file]);
+  run('snapcraft', ['pack', '--destructive-mode', '--output', 'package.snap']); copyFileSync(join(work, 'package.snap'), file); // it only writes inside its own folder
 }
