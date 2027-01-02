@@ -4,7 +4,7 @@
 @ subtitles on
 @ about It's April. The snow is long gone, and somebody very small is living behind the ice cream. Then, one warm evening, all the lights go out.
 @ stamp round beads #2C6E9B #C2557A | 雪だるまの新しい家 | KEEP COLD | fridge 48 56 120; snowman 78 34 52 ink=2
-@ cast ソラ kid T Sora
+@ cast ソラ kid Y Sora
 @ cast 北さん jii C Mr. Kita
 @ cast 林さん gran G Ms. Hayashi
 @ cast ゆきだるま - - The snowman

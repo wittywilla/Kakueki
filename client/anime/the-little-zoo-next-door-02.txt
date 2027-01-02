@@ -9,7 +9,7 @@
 @ cast ミミ mimi G Mimi
 @ cast マイマイ maimai T Maimai
 @ cast 園長 boss U The director
-@ cast 子供 kid n A child
+@ cast 子供 kid F A child
 @ word どうぶつえん | a zoo
 @ word 隣[となり] | next door, next to
 @ word 怖[こわ]い | scary

@@ -9,7 +9,7 @@ Penda is a penguin, and can't swim. At work they've said so many times that they
 | Who | Figure, voice | Wants | Hides | Is afraid of | Changes |
 | --- | --- | --- | --- | --- | --- |
 | **Penda**, an office worker | penda, C | To be an ordinary penguin | They can't swim | Water above the knee, and the sentence "But you're a penguin" | Says it aloud, to everybody |
-| **Noa** (ノア), 11, "she" | kid, T | To splash about | She's the fastest swimmer in the prefecture for her age, and has run away from racing | The starting whistle | Swims slowly, on purpose, next to a friend |
+| **Noa** (ノア), 11, "she" | noa, F | To splash about | She's the fastest swimmer in the prefecture for her age, and has run away from racing | The starting whistle | Swims slowly, on purpose, next to a friend |
 | **Shizu** (シズさん), 72, "she" | gran, G | To swim to the little island she sees from her window | Who she means to meet there: nobody. She just wants to have done it | Running out of time | Doesn't wait for permission |
 | **Kai** (カイ先生), the teacher, "he" | ken, U | One pupil who stays to the end | All his classes have been closed, and this is the last | Quiet | Learns to stop shouting |
 

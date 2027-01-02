@@ -39,6 +39,7 @@ ken offL by=run in=1.5
 [station close] Mimi ties a scarf tightly round their head, just under the ears.
 mimi C plain wear=overcoat hat=ears
 * noise none
+* sound cloth
 ミミ> わたし の 耳[みみ] は 、 何[なん]でも 聞[き]こえて=聞こえる しまう 。 | My ears hear everything, like it or not. | think
 mimi sad
 ミミ> だから 、 だれ に も 言[い]わない=言う 。 | So I don't tell anybody. | think
@@ -123,28 +124,35 @@ mimi happy down,wave
 % 四分[よんぷん] の 友達[ともだち] | Four-Minute Friends
 [platform wide time=dawn cut=wipe] The next morning. The woman holds up a piece of paper.
 mei 205 happy hold,hold hold=memo,both wear=overcoat
+* sound paper
 メイ> きのう は 、 ありがとう ！ | Thanks for yesterday! | write
 [station wide] Mimi writes quickly and holds up the sketchbook.
 mimi 125 happy hold,hold hold=sketchbook,both wear=scarf
+* sound write
 ミミ> ミミ です 。 | I'm Mimi. | write
 [platform wide] The woman again. She's holding her answer up already.
 mei 205 laugh hold,hold hold=memo,both wear=overcoat
+* sound write
 メイ> メイ です 。 仕事[しごと] 、 頑張[がんば]ろう=頑張る ね ！ | I'm Mei. Let's both have a good day at work! | write
 * sound train-pass
 [station wide weather=rain cut=wipe] A rainy morning. Mimi holds up an umbrella and points at Mei's side.
 * noise rain
 mimi 125 puzzled umb,point hold=umbrella,l wear=scarf
+* sound umbrella-open
 ミミ> 傘[かさ] は ？ | Umbrella? | write
 [platform wide weather=rain] Mei laughs, soaking wet, with a newspaper over her head.
 mei 205 laugh up,up wear=overcoat hat=news
+* sound paper
 メイ> 忘[わす]れた=忘れる ！ | Forgot it! | write
 * react mei laugh
 [platform wide weather=petals cut=wipe] A spring morning with petals in the air. Both platforms have the same idea.
 * noise birds
 mei 205 love hold,hold hold=memo,both
+* sound write
 メイ> 今日[きょう] の お昼[ひる] は 、 カレー ！ | Curry for lunch today! | write
 [station wide weather=petals] Mimi was already holding the sign up.
 mimi 125 shock hold,hold hold=sketchbook,both
+* sound paper
 ミミ> 今日[きょう] の お昼[ひる] は 、 カレー 。 | Curry for lunch today. | write
 mimi laugh
 * react mimi laugh
@@ -180,6 +188,7 @@ mei 205 laugh down,ear hold=phone,r
 ミミ> 向[む]こう に 、 だれ も いない=いる 。 | There's nobody at the other end. | think
 [platform wide] Mei looks across, worried. She's holding up a sign.
 mei 205 puzzled hold,hold hold=memo,both
+* sound paper
 * wait .8
 ?> メイ | どう した=する の ？ 顔[かお] が 怖[こわ]い よ 。 | What's wrong? Why the serious face? | ミミ | write
 - right | 何[なん]でもない よ 。 また 明日[あした] ね 。 | It's nothing. See you tomorrow.
@@ -189,6 +198,7 @@ mei 205 puzzled hold,hold hold=memo,both
 ^ 「 何[なん] でも ない 」 は 、 問題[もんだい] は ない と いう 意味[いみ] です 。 「 何[なん] でも いい 」 は 、 どれ でも いい と いう 意味[いみ] です 。 ミミ は 、 今[いま] は 言[い]わない こと に しました 。
 [platform wide] Mei looks relieved. She holds the sign up high.
 mei 205 happy hold,hold hold=memo,both
+* sound paper
 メイ> また 明日[あした] ！ | See you tomorrow! | write
 * react mei relieved
 * wait .8
@@ -196,6 +206,7 @@ mei 205 happy hold,hold hold=memo,both
 ^ 「 何[なん] でも ない 」 と 言[い]えば 、 簡単[かんたん] でした 。 でも 、 ミミ は 聞[き]いて しまいました 。 二人[ふたり] とも 、 話[はな]す こと が ある と わかりました 。
 [platform wide] Mei has picked up her bag. She doesn't look across any more.
 mei 205 plain down,down hold=bag,l
+* sound plastic-bag
 * wait 1.4
 [station mid] Mimi's ears droop.
 mimi 170 sad ears=down
@@ -233,6 +244,7 @@ mimi shock ears=up
 * clock 8:20
 + bench 188 156 120 back
 + vending 76 132 124
+* noise wind
 mei 186 plain pose=sit hold=bag,l face=-1
 * wait 2.4
 ミミ> 電車[でんしゃ] は 、 行[い]った=行く 。 | The train left. | think
@@ -250,6 +262,7 @@ mei eat
 [station wide] Mimi stands on the platform while their own train pulls away behind them.
 mimi 125 shock
 + trainshut 200 160 100 back id=train
+* noise platform
 * sound leave
 * move train -420 160 in=2.4 wait=no
 ミミ> わたし の 電車[でんしゃ] も 、 行[い]って=行く しまった=しまう 。 | Now my train's gone, too. | think

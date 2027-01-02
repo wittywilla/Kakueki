@@ -4,7 +4,7 @@
 @ subtitles on
 @ about It won't stop raining. Somebody has put up an umbrella in the garden, and nobody in the building will admit to owning it.
 @ stamp plum thick #3D5A80 #D1477A | 傘 | WHOSE IS IT? | umbrella 50 50 130; flower 50 72 44 ink=2
-@ cast ソラ kid T Sora
+@ cast ソラ kid Y Sora
 @ cast 北さん jii C Mr. Kita
 @ cast 林さん gran G Ms. Hayashi
 @ cast ゆきだるま - - The snowman

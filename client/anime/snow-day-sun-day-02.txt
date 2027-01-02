@@ -4,7 +4,7 @@
 @ subtitles on
 @ about Somebody in the building writes very good letters for a flower. Sora makes a poster, drinks some tea, and finds a clue that nobody upstairs was looking at.
 @ stamp wavy double #8A4B2A #2C6E9B | ひまわりはどこ？ | WHO IS IT? | flower 50 54 130; shoes 76 32 44 ink=2
-@ cast ソラ kid T Sora
+@ cast ソラ kid Y Sora
 @ cast 北さん jii C Mr. Kita
 @ cast 林さん gran G Ms. Hayashi
 @ cast ゆきだるま - - The snowman

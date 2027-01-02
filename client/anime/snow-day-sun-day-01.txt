@@ -4,7 +4,7 @@
 @ subtitles on
 @ about Sora has never seen snow. They make a friend out of it, learn what sunshine does to a snowman, and write a letter that nobody could possibly answer.
 @ stamp soft dotted #2C6E9B #D98A1F | 初めての雪 | FIRST SNOW | snowman 50 52 130; flower 76 30 46 ink=2
-@ cast ソラ kid T Sora
+@ cast ソラ kid Y Sora
 @ cast 北さん jii C Mr. Kita
 @ cast ゆきだるま - - The snowman
 @ cast ひまわり - - Sunflower

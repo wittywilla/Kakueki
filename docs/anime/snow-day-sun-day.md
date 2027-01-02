@@ -8,7 +8,7 @@ Sora is ten, and has just moved north from Okinawa. They've never seen snow. The
 
 | Who | Figure, voice | Wants | Hides | Is afraid of | Changes |
 | --- | --- | --- | --- | --- | --- |
-| **Sora** (ソラ), 10, "they" | kid, T | Somebody who stays | That the snowman's letters are theirs | Moving again, and being forgotten | Learns that people can miss each other all year and still be friends |
+| **Sora** (ソラ), 10, "they" | kid, Y | Somebody who stays | That the snowman's letters are theirs | Moving again, and being forgotten | Learns that people can miss each other all year and still be friends |
 | **Mr. Kita** (北さん), from apartment 1, "he" | jii, C | To be left alone with his snow | That he's the sunflower | That he'll forget how Hana talked | Plants again |
 | **Ms. Hayashi** (林さん), from apartment 3, "she" | gran, G | A quiet garden and a good story | That she saw everything from her window | Winter, and her knees | Comes downstairs |
 | **Hana** (ハナ), Mr. Kita's late wife, "she" | never seen, except in a photo | | | | We come to know her through what others say |
