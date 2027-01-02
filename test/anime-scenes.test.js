@@ -23,7 +23,7 @@ for (const [word, more] of Object.entries({ 'umbrellas?': 'n3redumbrella n3redhe
 const N5 = {
   'piece of paper|sign': 'n5quiet n5lunch n5over n5farover', 'book(?!s|case)': 'n5page2 n5fishbook', 'Mike|cat': 'n5rock', 'Haru(?!\'s feet)': 'n5paper', 'photo(graph)?': 'n5longago', 'page': 'n5page2 n5page3 n5page3oil n5page4 n5last3 n5last4',
   'desk': 'n5over n5farover', 'tray': 'n5stall n5oilystamp', 'stall': 'n5stall', 'bench': 'n5kids', 'coins': 'n5coins', 'river': 'n5river n5midriver', 'boat': 'n5boat n5farboat',
-  'croquettes?': 'n5croquette n5half n5halves n5stall n5oilystamp n5page3', 'taiyaki': 'taiyaki', 'plant': 'n5bigplant', 'mountain of books': 'n5books', 'notepad': 'n5pad',
+  'croquettes?': 'n5croquette n5half n5halves n5stall n5oilystamp n5page3', 'taiyaki': 'taiyaki', 'plant': 'n5bigplant n2bush', 'mountain of books': 'n5books', 'notepad': 'n5pad',
 };
 for (const [word, by] of Object.entries(N5)) SHOWN[word] = [SHOWN[word], by].filter(Boolean).join(' ');
 // Drawn for the N4 series (anime-sets-n4.js).

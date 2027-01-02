@@ -6,7 +6,7 @@
 @ stamp round dotted #0B6291 #A33A6B | 乗らなかった朝 | BENCH 7 | bench 50 58 130; bird 62 34 60 ink=2
 @ cast ミミ mimi G Mimi
 @ cast メイ mei T Mei
-@ cast ケン ken B Ken
+@ cast ケン ken U Ken
 @ word わざと | on purpose
 @ word 乗[の]らなかった | didn't get on
 @ word 乗[の]りませんでした | didn't get on
