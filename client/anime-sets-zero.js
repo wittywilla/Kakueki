@@ -156,6 +156,9 @@ for (const [name, c] of Object.entries(COLORS)) {
   add('x0hide' + name, chamBody(c, edge[name] || 'rgba(42,36,51,.22)', 1.6), [60, 56]); // nearly the same as what's behind it
   add('x0cham' + name, chamBody(c, K, 2.4) + chamEye() + L('M36-29q6 3 11-2', 1.8), [60, 56]);
 }
+// A piece of bare wall, so that a big picture or a window isn't hanging on top of a small portrait.
+add('x0bare', b(-38, -113.5, 76, 113.5, '#F6EFE4', 0, 0), [38, 113]);
+add('x0barehigh', b(-38, -96, 76, 96, '#F6EFE4', 0, 0), [38, 96]);
 add('x0chameyes', chamEye(), [46, 52]);
 add('x0wallredeyes', `<g transform="translate(0 -62)">${chamBody(COLORS.red, 'rgba(42,36,51,.22)', 1.6) + chamEye()}</g>`, [60, 118]);
 COLORS.gray = '#AEB2BA';

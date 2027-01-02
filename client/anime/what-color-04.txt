@@ -67,6 +67,7 @@ clerk shock
 * mark book
 * wait .4
 [museum wide cut=fade] Sakai remembers. Iro turned red from a fright, in front of a yellow picture.
++ x0bare 299 133 100 back
 + x0wallyellow 216 192 100 back
 + x0chamred 216 140 90
 clerk 76 shock wear=suit
@@ -88,6 +89,7 @@ clerk 90 happy wear=suit
 サカイ> イロ の いろ … ！ | {イロ Iro's} {いろ color}...! | off
 % イロ の え | Iro's Picture
 [museum wide cut=wipe] The next morning. Sakai is hanging an empty white picture on the wall. Iro is still gray, and watches.
++ x0bare 299 133 100 back
 + x0wallwhite 216 192 100 back
 + x0chamgray 250 192 80
 clerk 70 happy up,down wear=suit
@@ -98,6 +100,7 @@ clerk 70 happy up,down wear=suit
 * sound sparkle
 * wait .4
 [museum wide] Iro climbs into the white picture. Then all the colors come at once. Sakai moves away, and folds both arms, pretending not to know.
++ x0bare 299 133 100 back
 + x0wallwhite 216 192 100 back
 + x0chamgray 216 140 90 id=g
 clerk 70 smug cross,cross wear=suit
@@ -121,6 +124,7 @@ clerk 90 happy cheek,cheek hat=rail wear=suit
 &= good | イロ の いろ ！ | Iro's Color! | の joins two words, like 's in English. イロ の いろ is "Iro's color", and イロ の え is "Iro's picture".
 ^ 「 イロ の いろ 」 。 イロ だけ の 、 いろ です 。
 [museum wide] Iro is every color at once. Sakai throws both hands into the air.
++ x0bare 299 133 100 back
 + x0wallwhite 216 192 100 back
 + x0chamrainbow 216 140 90
 clerk 76 laugh up,up wear=suit
@@ -130,6 +134,7 @@ clerk 76 laugh up,up wear=suit
 &= oops | いない よ … | Not Here... | Iro was shy at first, and said いない, "not here". But nobody goes white that loudly.
 ^ 「 いない よ 。 」 … イロ … いる よ 。
 [museum wide] Iro has gone white, apart from one eye. Sakai waits. Then a little color comes, from the tail on.
++ x0bare 299 133 100 back
 + x0wallwhite 216 192 100 back
 + x0hidewhite 216 140 90 id=c1 back
 + x0chameyes 216 140 90 id=c2
@@ -144,6 +149,7 @@ clerk 76 happy wear=suit
 &= always
 % なにいろ ？ | What Color?
 [museum wide cut=iris] The museum is full again. Haru and Maimai stand in front of Iro's picture. Neither of them can decide.
++ x0bare 299 133 100 back
 + x0wallwhite 226 192 100 back
 + x0chamrainbow 226 140 90
 haru 134 puzzled chin,down
@@ -157,6 +163,7 @@ haru happy
 * mark guess
 * wait .6
 [museum wide] Evening. Sakai says good night to the picture. Then a second chameleon looks out of it. It's rather shy.
++ x0bare 299 133 100 back
 + x0wallwhite 216 192 100 back
 + x0chamrainbow 196 140 74
 clerk 70 happy wave,down wear=suit

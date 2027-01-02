@@ -27,6 +27,7 @@
 @ word よる | night
 % しろ | White
 [museum wide] The next night. Only the pictures are lit. Sakai shines a flashlight on a white one. A white chameleon is holding its breath.
++ x0bare 299 133 100 back
 + x0nightpane 318 124 92 back
 + x0dima 170 192 100 back
 + x0wallwhite 216 192 100 back
@@ -89,6 +90,7 @@ clerk plain
 - wrong | いない よ 。 | {いない Not here}. | … いる よ 。 | ...(You) {いる are} (here).
 &= before
 [museum wide] The night before. The chameleon sneezes in front of a yellow picture, and turns bright red.
++ x0bare 299 133 100 back
 + x0nightpane 318 124 92 back
 + x0wallyellow 216 192 100 back
 + x0chamred 216 140 90

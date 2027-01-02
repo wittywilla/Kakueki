@@ -25,6 +25,7 @@
 @ word レモン | a lemon
 % あか | Red
 [museum wide] A museum, after everybody has gone home. Sakai, the guard, looks at a big red picture.
++ x0bare 299 133 100 back
 + x0nightpane 318 124 92 back
 + x0wallred 216 192 100 back
 + x0hidered 216 140 90 back
@@ -36,6 +37,7 @@ clerk happy
 clerk offL by=walk in=1.6
 * wait .4
 [museum wide] The same red picture. In the middle of it, one round eye opens.
++ x0bare 299 133 100 back
 + x0nightpane 318 124 92 back
 + x0wallred 170 192 100 back
 + x0hidered 170 140 90 back
@@ -46,6 +48,7 @@ clerk offL by=walk in=1.6
 * wait 1
 % あお ！ ？ | Blue?!
 [museum wide cut=wipe] The next picture is blue. A red chameleon is sitting right in front of it, perfectly still. Sakai comes in.
++ x0bare 299 133 100 back
 + x0nightpane 318 124 92 back
 + x0wallblue 216 192 100 back
 + x0chamred 216 140 90 id=cham
@@ -70,6 +73,7 @@ clerk sweat
 clerk offL by=walk in=1.4
 % きいろ … | Yellow...
 [museum wide cut=wipe] A yellow picture. The chameleon runs up to it, still blue. It tries red. Then it tries yellow.
++ x0bare 299 133 100 back
 + x0nightpane 318 124 92 back
 + x0wallyellow 200 192 100 back
 + x0chamblue -40 140 90 id=c1
@@ -89,6 +93,7 @@ clerk offL by=walk in=1.4
 * mark yellow
 * wait .5
 [museum wide] Sakai comes very close to the yellow picture. There's nothing to see at all. Then something sneezes.
++ x0bare 299 133 100 back
 + x0nightpane 318 124 92 back
 + x0wallyellow 216 192 100 back
 + x0hideyellow 216 140 90 id=hid back
@@ -113,6 +118,7 @@ clerk sweat
 &= good | こんばんは ！ | Good Evening! | あか is red, あお is blue and きいろ is yellow. And こんばんは is always polite, even from a picture.
 ^ あか 、 あお 、 きいろ 。 つぎ は なにいろ です か 。
 [museum wide] The chameleon sits in front of the yellow picture, as red as can be. Sakai bows to it.
++ x0bare 299 133 100 back
 + x0nightpane 318 124 92 back
 + x0wallyellow 216 192 100 back
 + x0chamred 216 140 90
@@ -124,6 +130,7 @@ clerk laugh pose=none
 &= oops for=2 | いない ？ | Not Here? | If nobody was there, who said "not here"? Sakai thought about that all night.
 ^ 「 いない よ 。 」 … だれ ！ ？
 [museum wide] Sakai stares at the yellow picture and sweats. The chameleon is hiding again, apart from one eye.
++ x0bare 299 133 100 back
 + x0nightpane 318 124 92 back
 + x0wallyellow 216 192 100 back
 + x0hideyellow 216 140 90 back
@@ -135,6 +142,8 @@ clerk offL by=run in=.8
 &= always
 % … いない … | ...Not Here...
 [museum wide cut=iris] Later that night. Sakai goes around the pictures again, and finds nobody.
++ x0bare 299 133 100 back
++ x0barehigh 44 115.5 100 back
 + x0nightpane 318 124 92 back
 + x0wallred 86 192 84 back
 + x0wallblue 254 192 84 back
