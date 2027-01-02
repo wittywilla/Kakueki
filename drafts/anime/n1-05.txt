@@ -105,7 +105,7 @@
 * clock 9:20
 * noise birds
 + n1boxes 226 196 120
-mei 84 plain gloves=1 down,hold hold=paper,r
+mei 84 plain gloves=1 hold=paper,both
 mike 216 proud g=108 k=.62
 * wait 1.4
 月島> 目録[もくろく] を 、 作[つく]ります=作る 。 品名[ひんめい] 、 数量[すうりょう] 、 状態[じょうたい] 。 感想[かんそう] は 、 書[か]きません=書く 。 | I'm going to make a list. Name, number, condition. No remarks.
@@ -162,7 +162,7 @@ mei plain
 * wait 1
 [library mid] Tsukishima holds a note close to her eyes. Then she very carefully takes her hand away from the lid of the jar.
 * noise birds
-mei 130 shock gloves=1 down,hold hold=paper,r
+mei 130 shock gloves=1 hold=paper,both
 + desk 244 206 90
 + n1jar 244 181 66
 月島> 「 うち=家 の 朝[あさ] の 空気[くうき] 。 ぜったい に あけない で ください=下さる 。 」 | "The morning air at our house. Please never, ever open." | think
@@ -184,7 +184,7 @@ mei plain
 [library mid] Sasaki clears his throat, and looks at the ceiling. Tsukishima waits with her papers in her hand.
 * noise birds
 boss 92 plain
-mei 250 puzzled gloves=1 down,hold hold=paper,r
+mei 250 puzzled gloves=1 hold=paper,both
 * wait .8
 * mark grounds
 ?> 佐々木 | この 箱[はこ] は 、 いったい 何[なん] な の か 。 君[きみ] の 見解[けんかい] を 聞[き]かせて=聞く もらいたい 。 | What exactly are these boxes? I'd like to hear your view. | 月島
@@ -199,7 +199,7 @@ boss plain
 [library mid] Tsukishima lifts a thin notebook out of the seventh box.
 * clock 14:30
 * noise birds
-mei 130 puzzled gloves=1 down,hold hold=book,r
+mei 130 puzzled gloves=1 hold=book,both
 + n1crateopen 246 206 100
 * sound page-turn
 * wait 1
@@ -234,7 +234,7 @@ gran happy
 * wait 1.6
 [library mid] Tsukishima looks up from the notebook.
 * noise birds
-mei 150 plain gloves=1 down,hold hold=book,r
+mei 150 plain gloves=1 hold=book,both
 * wait 1
 月島> 残[のこ]す もの を 選[えら]ぶ 。 捨[す]てる もの を 選[えら]ぶ の と 、 同[おな]じ 作業[さぎょう] の はず な の に 。 | Choosing what to keep. It ought to be the same job as choosing what to throw away. | think
 * wait .8
@@ -292,7 +292,7 @@ mei sad
 [office mid cut=fade] Director Sasaki reads a sheet of paper at his desk, holding it very close. Tsukishima waits.
 * clock 16:30
 * noise office
-boss 92 puzzled down,hold hold=paper,r
+boss 92 puzzled hold=paper,both
 mei 256 plain
 + desk 110 200 90
 * wait 1
@@ -332,7 +332,7 @@ mei puzzled
 * wait 1
 [library mid time=evening] Tsukishima holds the photograph under the lamp, and counts again.
 * noise crickets
-mei 112 puzzled gloves=1 down,out hold=n1schoolphoto,r,28
+mei 112 puzzled gloves=1 down,out hold=n1schoolphoto,r,30
 + desk 240 206 120
 + lamp 308 180 66
 * wait 1
@@ -347,7 +347,7 @@ mei shock
 [n1linedusk mid time=evening] Gen has come to the open window. Tsukishima holds the photograph out to him.
 * noise crickets
 jii 268 plain hat=flat
-mei 70 puzzled gloves=1 down,out hold=n1schoolphoto,r,24
+mei 70 puzzled gloves=1 down,out hold=n1schoolphoto,r,30
 * wait 1
 * mark missing
 源> ヨシオ 、 キヨ 、 竹[たけ] に 梅[うめ] … 。 十人[じゅうにん] まで は 、 すぐ に 言[い]える ん だ が な 。 | Yoshio, Kiyo, Take and Ume... I can give you ten of them, just like that.
@@ -372,7 +372,7 @@ mei 62 plain wear=overcoat
 ^ 「 腑[ふ] に 落[お]ちない 」 は 納得[なっとく] できない こと 、 「 腑抜[ふぬ]け 」 は 意気地[いくじ] の ない こと です 。 写真[しゃしん] に 写[うつ]らない 撮影者[さつえいしゃ] に 目[め] を 向[む]けた の が 、 見事[みごと] でした 。
 [n1linedusk mid time=evening] Gen looks at the photograph for a long time.
 * noise crickets
-jii 190 sad hat=flat down,out hold=n1schoolphoto,r,28
+jii 190 sad hat=flat down,out hold=n1schoolphoto,r,30
 mei 70 plain gloves=1
 * wait 1.6
 源> … 写真機[しゃしんき] なんて もの は 、 村[むら] に 一台[いちだい] しか なかった=ない 。 | ...There was only one camera in the whole village.
@@ -425,7 +425,7 @@ mei happy
 * wait 1.2
 [library mid time=night] Tsukishima turns the photograph over. There's something written on the back in faded pencil.
 * noise none
-mei 112 puzzled gloves=1 down,out hold=n1photoback,r,28
+mei 112 puzzled gloves=1 down,out hold=n1photoback,r,30
 + desk 240 206 120
 + lamp 308 180 66
 * sound paper
