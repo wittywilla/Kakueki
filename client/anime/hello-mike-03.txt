@@ -14,14 +14,14 @@
 @ word さむく | cold, before ない
 @ word あした | tomorrow
 @ word はくしょん | achoo
-% さむい ！ | It's Cold!
+% さむい ！ | Cold!
 [platform wide weather=snow] Snow is falling on the platform. Mike is shivering. Haru comes in, shivering as well.
 * noise wind
 mike 240 sweat
 * react mike worried
-ミケ> さむい ！ | It's {さむい cold}!
-haru 92 sweat cross,cross wear=overcoat from=left by=walk in=1.5
-ハル> さむい ！ | It's {さむい cold}!
+ミケ> さむい ！ | {さむい Cold}!
+haru 92 sweat cross,cross wear=parka from=left by=walk in=1.5
+ハル> さむい ！ | {さむい Cold}!
 * wait .4
 haru laugh
 mike laugh
@@ -34,7 +34,7 @@ kumada 88 sleepy hold,hold pose=sit wear=overcoat hat=flat
 mike 220 puzzled from=right by=walk in=1.2
 ミケ> こんにちは … | {こんにちは Hello}...
 * wait 1
-ミケ> … さむい ？ | ...Are you {さむい cold}?
+ミケ> … さむい ？ | ...{さむい Cold}?
 * wait 1.2
 mike sad
 % どうぞ ！ | Here You Are!
@@ -67,11 +67,11 @@ mike proud
 mike happy
 [platform wide weather=snow] Haru comes back with a cup of hot tea for Mike.
 mike 230 sweat
-haru 100 happy down,front hold=tea,r wear=overcoat from=left by=walk in=1.3
+haru 100 happy down,front hold=tea,r wear=parka from=left by=walk in=1.3
 ?> ハル | ミケ 、 どうぞ ！ | {どうぞ Here you are}, {ミケ Mike}! | ミケ
 - right | ありがとう ！ | {ありがとう Thank you}!
 - near | どうぞ ！ | {どうぞ Here you are}! | えっ ？ どうぞ ？ | {えっ Huh}? "{どうぞ Here you are}"?
-- near | さむい ！ | It's {さむい cold}! | はい 、 さむい ！ … どうぞ ！ | {はい Yes}, it's {さむい cold}! ...{どうぞ Here you are}!
+- near | さむい ！ | {さむい Cold}! | はい 、 さむい ！ … どうぞ ！ | {はい Yes}, {さむい cold}! ...{どうぞ Here you are}!
 haru happy down,down hold=none
 mike love
 + tea 196 166 70
@@ -97,18 +97,18 @@ mike happy
 ミケ> どうぞ ！ | {どうぞ Here you are}!
 kid laugh
 * wait .8
-% さむい ？ | Are You Cold?
+% さむい ？ | Cold?
 [platform wide time=night weather=snow] Night. Mike has given everything away, and is shivering alone in the snow. Grandma comes back with a quilt.
 * noise wind
 mike 240 sweat
 * react mike worried
-ミケ> さむい … | It's {さむい cold}...
+ミケ> さむい … | {さむい Cold}...
 gran 100 sad front,front hold=x0foldquilt,both from=left by=walk in=1.6
-?> おばあさん | ミケ さん 、 さむい ？ | {ミケ Mike}, are you {さむい cold}? | ミケ
-- right | はい 、 さむい … | {はい Yes}, I'm {さむい cold}...
-- near | こんばんは 。 | {こんばんは Good evening}. | こんばんは 。 … さむい ？ | {こんばんは Good evening}. ...Are you {さむい cold}?
-- wrong | いいえ ！ | {いいえ No}! | いいえ ？ … はい 、 おやすみ 。 | {いいえ No}? ...All right, {おやすみ good night}.
-&= good | はい 、 さむい | Yes, I'm Cold | さむい is "cold". Mike said so, and got a quilt. When somebody says どうぞ, you say ありがとう.
+?> おばあさん | ミケ さん 、 さむい ？ | {ミケ Mike}, {さむい cold}? | ミケ
+- right | はい 、 さむい … | {はい Yes}, {さむい cold}...
+- near | こんばんは 。 | {こんばんは Good evening}. | こんばんは 。 … さむい ？ | {こんばんは Good evening}. ...{さむい Cold}?
+- wrong | いいえ ！ | {いいえ No}! | いいえ ？ … はい 、 おやすみ 。 | {いいえ No}? ...{はい All right}, {おやすみ good night}.
+&= good | はい 、 さむい | Yes, Cold | さむい is "cold". Mike said so, and got a quilt. When somebody says どうぞ, you say ありがとう.
 ^ 「 さむい 」 と 言[い]いました 。 だから 、 おばあさん は 「 どうぞ 」 と 言[い]いました 。
 [platform wide time=night weather=snow] Grandma holds out the quilt. Mike's eyes turn into hearts.
 mike 220 cry
@@ -130,9 +130,9 @@ gran 100 puzzled front,front hold=x0foldquilt,both from=left by=walk in=1.4
 mike 230 cry
 ミケ> はくしょん ！ | {はくしょん Achoo}!
 * wait .3
-ミケ> さむい ！ | It's {さむい cold}!
+ミケ> さむい ！ | {さむい Cold}!
 gran laugh
-おばあさん> はい 、 どうぞ 。 | {どうぞ Here you are}.
+おばあさん> はい 、 どうぞ 。 | {はい Yes}, {どうぞ here you are}.
 &= before
 [platform wide time=night weather=snow] The first snow. Mike says good evening to somebody behind a newspaper, and goes home.
 + bench 92 160 100 back
@@ -151,7 +151,7 @@ mike sad
 + x0quiltsnow 100 142 108 id=quilt
 + tea 190 143 70
 + x0mikan 214 166 90
-haru 290 happy wear=overcoat from=right by=walk in=1.4
+haru 290 happy wear=parka from=right by=walk in=1.4
 ハル> おはよう ！ | {おはよう Good morning}!
 * wait .7
 ミケ> おはよう ！ | {おはよう Good morning}! | off
@@ -193,10 +193,10 @@ haru laugh
 mike 230 yawn
 ミケ> おやすみ 。 | {おやすみ Good night}.
 ? 「 どうぞ 」 … 何[なん] と 言[い]います=言う か 。 | ありがとう ！ | さむい ！ | こんばんは ！
-= scarf | Grandma held out the scarf and said どうぞ, "here you are". Mike said ありがとう, "thank you". | Somebody says どうぞ. What do you say next? | Thank you! | It's cold! | Good evening!
+= scarf | Grandma held out the scarf and said どうぞ, "here you are". Mike said ありがとう, "thank you". | Somebody says どうぞ. What do you say next? | Thank you! | Cold! | Good evening!
 ^ おばあさん は 「 どうぞ 」 、 ミケ は 「 ありがとう 」 と 言[い]いました 。
-? 雪[ゆき] です 。 ミケ は 、 何[なん] と 言[い]いました=言う か 。 | さむい ！ | どうぞ ！ | おやすみ ！
-= | さむい is "cold". Haru was shivering, too, and said the same. | It's snowing. What did Mike say? | It's cold! | Here you are! | Good night!
+? 雪[ゆき] です 。 ミケ も ハル も 、 何[なん] と 言[い]いました=言う か 。 | さむい ！ | ありがとう ！ | おやすみ ！
+= | さむい is "cold". Mike and Haru were both shivering, and both said it. | It's snowing. What did Mike and Haru both say? | Cold! | Thank you! | Good night!
 ^ ミケ も ハル も 、 「 さむい ！ 」 と 言[い]いました 。
 ? だれ が 、 みかん を 食[た]べました=食べる か 。 | クマ | ミケ | ハル
 = orange | Mike and Haru had gone. Under the quilt, somebody said ありがとう, and only the peel was left. | Who ate the orange? | The bear | Mike | Haru

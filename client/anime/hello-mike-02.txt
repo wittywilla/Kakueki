@@ -103,7 +103,7 @@ mike proud
 ?> ヤマダ | こんばんは 。 | {こんばんは Good evening}. | ミケ
 - right | こんばんは ！ | {こんばんは Good evening}!
 - near | こんにちは ！ | {こんにちは Hello}! | こんにちは ？ … こんばんは 。 | {こんにちは Hello}? ...{こんばんは Good evening}.
-- wrong | おはよう ！ | {おはよう Good morning}! | おはよう ？ … えっ ！ おはよう ！ ？ | {おはよう Good morning}? ...{えっ What}?! It's {おはよう#2 MORNING}?!
+- wrong | おはよう ！ | {おはよう Good morning}! | おはよう ？ … えっ ！ おはよう ！ ？ | {おはよう Good morning}? ...{えっ What}?! {おはよう#2 GOOD MORNING}?!
 &= before
 [platform wide time=evening] Evening at the station. Mike says hello to somebody behind a newspaper, and nobody answers.
 + bench 92 160 100 back
@@ -184,7 +184,7 @@ kumada sleepy down,down
 kumada 88 sleepy hold,hold pose=sit wear=overcoat hat=flat
 mike 220 sweat
 * react mike worried
-ミケ> さむい ！ | It's {さむい cold}!
+ミケ> さむい ！ | {さむい Cold}!
 ? 朝[あさ] です 。 何[なん] と 言[い]います=言う か 。 | おはよう ！ | こんにちは ！ | こんばんは ！
 = dawn | At seven in the morning, Mike said こんにちは. Grandma said おはよう, "good morning". | It's morning. What do you say? | Good morning! | Hello! | Good evening!
 ^ 朝[あさ] の 七時[しちじ] です 。 おばあさん は 「 おはよう 」 と 言[い]いました 。
@@ -194,5 +194,5 @@ mike 220 sweat
 ? クマ は 、 何[なん] と 言[い]いました=言う か 。 | はい | おはよう | こんばんは
 = yes | After Mike had gone, the bear said はい, "yes", without waking up. So somebody is listening! | What did the bear say? | Yes | Good morning | Good evening
 ^ ミケ が 帰[かえ]った あと 、 クマ は 「 はい 」 と 言[い]いました 。
-~ おはよう in the morning, こんにちは in the day, こんばんは at night.
-^ 朝[あさ] は 「 おはよう 」 、 昼[ひる] は 「 こんにちは 」 、 夜[よる] は 「 こんばんは 」 。
+~ おはよう in the morning, こんにちは in the day, こんばんは at night. To people you don't know well, say おはようございます.
+^ 朝[あさ] は 「 おはよう 」 、 昼[ひる] は 「 こんにちは 」 、 夜[よる] は 「 こんばんは 」 。 ていねい に 言[い]う とき は 、 「 おはよう ございます 」 です 。

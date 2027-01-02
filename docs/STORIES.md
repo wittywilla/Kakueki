@@ -37,13 +37,15 @@ If something's wrong, you get the line number and what to change, such as `Line 
 In an anime you can mark which part of the English goes with which Japanese word. While the line is spoken, both light up together, so it's easy to see how the sentence is built.
 
 ```
-ミケ> 駅[えき] の 猫[ねこ] です から 。 | {です I'm} the {駅 station} {猫 cat}.
+ミケ> 駅[えき] の 猫[ねこ] です から 。 | {から Because} (I) {です am} the {駅 station} {猫 cat}.
 ```
 
 - Inside the curly brackets comes the Japanese word, a space, then the English. Write the word as it is in the line, without its reading or what's after `=`.
 - Join words with `+` when they share one meaning: `{話しません+でした didn't say}`.
 - If a word is in the line twice, `{二百円#2 two hundred yen}` is the second one.
 - Mark only what really matches. Leave out words such as は and を, and anything the English says in its own way. Nothing lights up for them, and that's better than a wrong match.
+- です, だ, でした and じゃない light only the verb they stand for: `(I) {です am} {ミケ Mike}.`, never `{です I'm}`. Write the verb out, so `is` and not `'s`. If the English has no verb, leave です unmarked: `{雨 Rain}.`
+- Put a word that English needs but the Japanese doesn't say in parentheses, outside the curly brackets: `(I) {食べました ate} (it).` If the line works without it, leave it out.
 - It works in spoken lines, questions (`?>`), answers and replies. It's optional.
 
 ## Every kind of line
@@ -92,7 +94,7 @@ Each voice is a letter, listed in [Voices](VOICES.md), or `-` for nobody. Two pe
 
 Place is L, C, R or a number. `C!` is a close-up. After the mood come the arms, left then right, and then any of these: `pose=` `wear=` `hold=thing,hand,size,turn` `face=1` (right) or `-1` (left) `lean=` `tilt=` `sign=` `lcd=`.
 
-For the people with arms and legs there's also `hat=` (sun, flat, rail, news, ears, chef, beanie, cap, hardhat, headband or swim), `gloves=1` (or `l` or `r` for one hand), `feet=slippers`, `specs=up` and `back=1`, which shows them from behind. Mimi's ears move with `ears=up` or `down`. `g=` is where the feet are, from 0 to 200, and `k=` is the size. `under=1` puts somebody behind the things marked `back`, such as inside a train.
+For the people with arms and legs there's also `hat=` (sun, flat, rail, news, ears, chef, beanie, cap, kidcap, hardhat, headband, swim, police, driver, kerchief, wabou, bare or bedhair), `gloves=1` (or `l` or `r` for one hand), `feet=slippers`, `specs=up` (glasses pushed up on the head) or `off`, and `back=1`, which shows them from behind. Mimi's ears move with `ears=up` or `down`. `g=` is where the feet are, from 0 to 200, and `k=` is the size. `under=1` puts somebody behind the things marked `back`, such as inside a train.
 
 In an anime, people stay until the scene ends, so you only write what changes: `haru happy`. To bring somebody in, add `from=left` or `from=right`. To send them off, write `offL` or `offR` in place of the place. `by=` is walk, run, hop or slide, `in=2` takes two seconds, and `wait=no` lets the next line start at once. `hold=none`, `pose=none` and `wear=none` take something away.
 

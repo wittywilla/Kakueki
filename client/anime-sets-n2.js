@@ -24,7 +24,7 @@ add('n2recordbig', p('M-84-60h168v118l-12-7l-12 7l-12-7l-12 7l-12-7l-12 7l-12-7l
 const button = (x, y, k, thread = '') => `<g transform="translate(${x} ${y}) scale(${k})">` + o(0, 0, 13, 13, BLUE, 2.2) + o(0, 0, 9, 9, '#5FA9DA', 1.2) + [[-3, -3], [3, -3], [-3, 3], [3, 3]].map(([a, c]) => o(a, c, 1.5, 1.5, INK, 0)).join('') + thread + '</g>';
 add('n2button', L('M-9-8Q-34-34-52-20', 1.6, '#8C7358') + `<g transform="rotate(-8 -64 -14)">${b(-88, -28, 48, 30, CREAM, 2, 1.8) + o(-46, -20, 2, 2, INK, 0) + say(-67, -15, 6.5, '青。穴は四つ。') + say(-67, -5, 5.6, '上から二番目')}</g>` + button(0, 0, 1.25, L('M-3-3l6 6M3-3l-6 6M3 3q10 4 8 13', 1.1, '#F4F1EA')), [52, 30]);
 const jacket = gap => p('M-15-34l-12 8l-6 44h12l3-24v38h36v-38l3 24h12l-6-44l-12-8l-15 12z', NAVY, 2.4) + p('M-15-34l15 30l15-30l-6-2h-18z', W, 1.8) + p('M-15-34l15 30l-7 1l-12-20zM15-34L0-4l7 1l12-20z', '#42588F', 1.6) + L('M0-4V32', 1.6) + [3, 12, 21].map((y, i) => (i === 1 && gap ? L(`M4 ${y}l3-3M4 ${y - 3}l4 4`, 1.1, '#DCE3F2') : button(5, y, .26))).join('') + L('M-14 16h9M12 24h5', 1.4);
-add('n2jacket', jacket(1), [34, 36], [0, -26, 82, 0]); add('n2jacketok', jacket(0), [34, 36], [0, -26, 82, 0]);
+add('n2jacket', jacket(1), [34, 36], [0, -31, 74, 0]); add('n2jacketok', jacket(0), [34, 36], [0, -31, 74, 0]);
 // A drawer with a small box for each small thing.
 add('n2drawer', p('M-44-8l10-18h68l10 18z', '#F3E3C2', 2.2) + L('M-22-8l4-18M0-8v-18M22-8l-4-18M-39-17h78', 1.4) + button(-26, -13, .3) + button(10, -21, .24) + o(-9, -13, 4, 2, '#F4C24D', 1) + o(13, -12, 3, 2, RED, 1) + o(30, -13, 4, 2, '#3FA37A', 1) + b(-46, -8, 92, 22, WOOD, 2, 2.4) + b(-14, -2, 28, 9, CREAM, 1, 1.4) + say(0, 5, 6, '小物') + o(0, 11, 3, 1.6, INK, 0), [48, 28]);
 // Light behind the glass of a door in the corridor.
@@ -41,8 +41,9 @@ add('n2label', b(-22, -13, 44, 26, CREAM, 3, 2) + o(-16, 0, 2.2, 2.2, INK, 0) + 
 // Feet from the front: an everyday sneaker, and a tall shoe made to fit one particular foot. We face them, so their right foot is on our left.
 const leg = (x, c) => p(`M${x - 17}-92h34v74h-34z`, c, 2.6), sneaker = (x, c) => p(`M${x - 24} 8q-4-36 24-37t24 37z`, c, 2.6) + p(`M${x - 11}-27q11-8 22 0l-4 22q-7 5-14 0z`, '#FFFFFF', 1.8) + L(`M${x - 9}-20h18M${x - 8}-13h16M${x - 6}-6h12`, 2) + b(x - 26, 4, 52, 10, '#FFFFFF', 4, 2.4);
 const made = x => p(`M${x - 21}-64h42l3 40q6 14 4 32h-56q-2-18 4-32z`, '#3B3F4A', 2.8) + [-54, -38, -22].map((y, i) => b(x - 22 - i, y, 44 + i * 2, 10, '#5B6170', 3, 2) + flat(x + 9, y + 2, 9, 6, '#8A90A0')).join('') + b(x - 30, 2, 60, 16, '#22252C', 4, 2.4);
-add('n2feetmei', leg(-38, '#FFDDC6') + leg(38, '#FFDDC6') + made(-38) + sneaker(38, '#8FC9E8'), [70, 92]);
-add('n2feetjii', leg(-38, '#A98462') + leg(38, '#A98462') + made(38) + sneaker(-38, '#E8604C'), [70, 92]);
+const side = (x, s) => `<g transform="translate(${x + (x < 0 ? -1 : 1) * 42} 4)">${b(-11, -11, 22, 22, CREAM, 2, 1.8) + say(0, 5.5, 15, s)}</g>`;
+add('n2feetmei', leg(-38, '#FFDDC6') + leg(38, '#FFDDC6') + made(-38) + sneaker(38, '#8FC9E8') + side(-38, '右') + side(38, '左'), [70, 92]);
+add('n2feetjii', leg(-38, '#A98462') + leg(38, '#A98462') + made(38) + sneaker(-38, '#E8604C') + side(-38, '右') + side(38, '左'), [70, 92]);
 // A paper bag with the tops of some shoes in it.
 add('n2shoebag', [[-16, '#8FC9E8'], [2, '#F4C24D'], [17, '#4FA596']].map(([x, c], i) => p(`M${x - 11}-24q-2-20 6-22t12 10l2 14z`, c, 2) + L(`M${x - 5}-38l8 5`, 1.6, '#FFFFFF')).join('') + p('M-30-26h60l-3 54h-54z', '#E9CFA4', 2.4) + L('M-10-26q0-16 10-16t10 16', 2.6, '#A9825A') + L('M-28-12h56', 1, '#B99A6A'), [32, 46], [0, -40, 84, 0]);
 add('n2mixed', `<g transform="translate(-52 0) scale(1.15)">${shoe('#E8604C') + b(-58, -16, 19, 19, CREAM, 2, 1.6) + say(-48.5, -1, 13, '左')}</g><g transform="translate(58 0) scale(1.15)">${shoe('#8FC9E8') + b(-58, -16, 19, 19, CREAM, 2, 1.6) + say(-48.5, -1, 13, '右')}</g>`, [110, 30]);
@@ -76,6 +77,10 @@ add('n2redpen', `<g transform="rotate(58)">${b(-34, -5, 56, 10, RED, 4, 2.2) + p
 add('n2covered', p('M-34 62l4-88q2-26 30-26t30 26l4 88q-8-6-14 0q-7-6-14 0q-6-6-12 0q-7-6-14 0q-6-6-14 0z', '#F6F4EE', 2.8) + L('M-18-34q-6 40-4 84M16-36q8 40 4 84M0-10q-2 30 0 56', 1.6, '#CFC9BC') + L('M0-52l2-14', 2.4) + o(2, -70, 4, 4, RED, 2), [38, 76]);
 add('n2window', b(-40, -34, 80, 68, '#BFE3F5', 2, 3) + p('M-40 14q20-16 40-6t40-4v30h-80z', '#8CC97F', 1.6) + o(20, -14, 9, 9, '#FFD35C', 1.8) + L('M0-34V34M-40 0H40', 3) + b(-44, 32, 88, 6, W, 1, 2.2), [46, 40]);
 add('n2ball', p('M-16 2q-4-10 5-13q6-7 14-3q11 0 11 9q5 9-4 13q-7 7-15 3q-10 1-11-9z', '#FFFDF4', 2.2) + L('M-8-4l7 4l-3 8M-1 0l9-7M4 3l7 2', 1.3, '#A79F92'), [18, 15]);
+// A whole evening of them: a heap on a desk, and the ones that rolled off.
+const balls = (...l) => l.map(([x, y, k, a]) => `<g transform="translate(${x} ${y}) rotate(${a}) scale(${k})">${SET_PROPS.n2ball}</g>`).join('');
+add('n2ballheap', balls([-34, -12, 1, 0], [-8, -14, 1.05, 50], [20, -12, 1, 110], [-20, -32, 1, 160], [6, -34, 1, 20], [-6, -51, .9, 80], [44, -10, .85, 30]), [64, 66]);
+add('n2ballsfew', balls([-20, -11, 1, 40], [8, -12, 1.05, 130], [-6, -30, .95, 0]), [40, 44]);
 
 // ---------- The latest system ----------
 add('n2sheet', p('M-46 6q-4-12 12-12q8-9 20-3q12-8 22 0q18-2 20 8q18 2 14 9q-44 7-88-2z', '#F6F4EE', 2.4) + L('M-20-6q-4 6 2 10M8-8q-4 8 4 12M26-2q-6 4-4 8', 1.4, '#CFC9BC'), [50, 14]);
@@ -85,6 +90,8 @@ const tag = (w, h, art) => L(`M0 ${-h - 2}q-10-14-22-12`, 1.8, '#8C7358') + p(`M
 add('n2tagself', tag(78, 56, say(0, -26, 12, '忘れ物') + [['品名', '機械'], ['落とし主', '不明'], ['見つけた場所', 'ここ']].map(([a, c], i) => say(-36, 0 + i * 22, 10, a, '#6B6478') + say(40, 1 + i * 22, 14, c) + L(`M-70 ${7 + i * 22}H70`, 1.2, M)).join('')), [82, 66]);
 add('n2tag', tag(26, 16, say(0, 11, 12, '忘れ物')), [30, 24]);
 add('n2boxes', b(-34, -14, 68, 46, '#D9A968', 2, 2.6) + L('M-34-2H34', 1.6) + b(-8, -14, 16, 16, '#F0D9A8', 0, 1.4) + b(-26, -48, 50, 34, '#C9925A', 2, 2.6) + b(-12, -40, 22, 12, CREAM, 1, 1.4), [38, 50]);
+// The front of the letter with its whole date: eleven years before episode 1, to the day.
+add('n2letterfront', b(-26, -46, 52, 92, '#FFFEFA', 2, 2.4) + L('M-26-36h52', 1.2, M) + [...'退職届'].map((c, i) => say(3, -12 + i * 19, 16, c)).join('') + [...'平成二十八年二月九日'].map((c, i) => say(-18, -26 + i * 7, 6, c)).join(''), [28, 48]);
 // One number on top of another, all the way down.
 const label = (x, y, turn, s, fill, more = '') => `<g transform="translate(${x} ${y}) rotate(${turn})">${b(-44, -24, 88, 48, fill, 5, 2.4)}${say(0, 10, 27, s)}${more}</g>`;
 add('n2stickers', b(-90, -62, 180, 124, '#F2A63B', 6, 2.8) + many(4, i => o(i % 2 ? 80 : -80, i > 1 ? 52 : -52, 4, 4, '#C9822A', 1.8)) + label(36, 36, 4, '1号', '#DDE3EA') + label(0, 2, -3, '2号', '#BFE3D0') + `<g transform="translate(-26 -22) rotate(-7)">${p('M-44-19q0-5 5-5h78q5 0 5 5v24l-22 19h-61q-5 0-5-5z', '#FFF6C9', 2.4) + p('M44 5q-16-2-22 19q-6-14 2-21q8-5 20 2z', '#F4E6A0', 2) + say(-4, 10, 27, '3号')}</g>`, [94, 66]);
@@ -99,15 +106,15 @@ const UMB = '#3F6FB0', canopy = (c, more = '') => L('M0-6v92q0 9 7 9t7-7', 3.6, 
 const patch = (x, y, turn, c) => `<g transform="translate(${x} ${y}) rotate(${turn})">${b(-7, -6, 14, 12, c, 1, 1.4)}${L('M-9-3h4M-9 3h4M5-3h4M5 3h4', 1.1)}</g>`;
 add('n2newopen', canopy(UMB), [52, 94], [0, 82, 100, -4]);
 add('n2oldopen', many(8, i => L(`M${-35 + i * 10} -3v${[9, 12, 8, 13, 10, 12, 8, 11][i]}`, 1, '#8C7358') + b(-38 + i * 10, [6, 9, 5, 10, 7, 9, 5, 8][i], 6, 17, i === 3 ? '#E9D3A4' : W, 0, 1.3)) + canopy('#5B82B8', patch(-28, -14, -24, '#E8A33C') + patch(9, -26, 10, '#7FB069') + patch(31, -10, 30, '#D9727E')), [52, 94], [0, 82, 100, -4]);
-add('n2oldshut', p('M-9-34q9-10 18 0l-5 62h-8z', '#5B82B8', 2.6) + L('M0-36v-9M-3-30l2 56M4-30l-2 56', 1.5) + p('M-9-6h18l-1 8h-16z', '#33477A', 1.6) + patch(-1, -20, -8, '#E8A33C') + patch(1, 13, 8, '#7FB069') + L('M0 28v14q0 9 7 9t7-7', 3.6, '#8C5A34'), [18, 52], [0, -8, 96, 10]);
+add('n2oldshut', p('M-9-34q9-10 18 0l-5 62h-8z', '#5B82B8', 2.6) + L('M0-36v-9M-3-30l2 56M4-30l-2 56', 1.5) + p('M-9-6h18l-1 8h-16z', '#33477A', 1.6) + patch(-1, -20, -8, '#E8A33C') + patch(1, 13, 8, '#7FB069') + L('M0 28v14q0 9 7 9t7-7', 3.6, '#8C5A34') + b(-3.2, 31, 6.4, 10, '#E8D9B4', 1, 1.2), [18, 52], [0, 2, 80, 10]);
 const hand = (x, y, size, s, fill = '#2A2433', more = '') => `<text x="${x}" y="${y}" font-size="${size}" font-weight="500" text-anchor="middle" fill="${fill}" font-family="Klee One,Hiragino Mincho ProN,Noto Serif JP,serif" ${more}>${s}</text>`;
-const slipOf = (x, y, turn, lines, paper = '#FFFDF4', ink = '#2A2433', size = 10) => `<g transform="translate(${x} ${y}) rotate(${turn})">${b(-29, -52, 58, 104, paper, 1, 2.2)}${o(0, -45, 2.4, 2.4, INK, 0)}${L('M0-45q-4-8 2-14', 1.4, '#8C7358')}${lines.map((t, i) => hand(0, -28 + i * 17, size, t, ink)).join('')}</g>`;
-add('n2strips', slipOf(-63, 0, -4, ['面接に、', 'ぬれずに', '行けました', '落ちました', '次の人へ'], '#FFFDF4', '#2A2433', 9.2) + slipOf(0, 2, 2, ['犬と', '入りました', '犬だけ、', 'ぬれません', '次の人へ'], '#F3F7EC', '#3E6B4F', 9.2) + slipOf(63, -1, 5, ['また会い', 'ましたね', '今度は、', '受かりました', '次の人へ'], '#FFFDF4', '#2A2433', 8), [86, 62]);
+const slipOf = (x, y, turn, lines, paper = '#FFFDF4', ink = '#2A2433', size = 10) => `<g transform="translate(${x} ${y}) rotate(${turn})">${b(-29, -52, 58, 104, paper, 1, 2.2)}${o(0, -45, 2.4, 2.4, INK, 0)}${L('M0-45q-4-8 2-14', 1.4, '#8C7358')}${lines.map((t, i) => hand(0, -28 + i * (lines.length > 5 ? 14.5 : 17), size, t, ink)).join('')}</g>`;
+add('n2strips', slipOf(-63, 0, -4, ['面接に、', 'ぬれずに', '行けました。', '落ちました', 'けど。', '次の人へ。'], '#FFFDF4', '#2A2433', 9) + slipOf(0, 2, 2, ['犬と', '入りました。', '犬だけ、', 'ぬれません', 'でした。', '次の人へ。'], '#F3F7EC', '#3E6B4F', 9) + slipOf(63, -1, 5, ['また会い', 'ましたね。', '今度は、', '受かり', 'ました。', '次の人へ。'], '#FFFDF4', '#2A2433', 9), [86, 62]);
 add('n2stripold', `<g transform="rotate(-2)">${p('M-78-46l78 2l80-3l-2 46l3 47l-80 2l-79-3l2-44z', '#EBD6A9', 2.4) + o(-52, 30, 12, 7, '#DDBF85', 0) + o(50, -28, 16, 9, '#DDBF85', 0)}${[['ペンギンの駅員さんへ', -24], ['ぬれずに、帰れました。', -4], ['箱が見つかったら、', 16], ['教えてください。', 36]].map(([t, y], i) => hand(0, y, 12, t, i === 3 ? '#8A7F92' : '#4A4260')).join('')}</g>`, [84, 52]);
-add('n2stripnew', `<g transform="rotate(1)">${b(-78, -46, 156, 92, '#FFFDF4', 1, 2.4)}${hand(0, -20, 14, '返却は、不要。')}${hand(0, 4, 11, 'また、持ってくること。', '#8A8392') + L('M-60 0H60', 1.8)}${hand(0, 30, 10.6, 'たまには、顔を見せること。')}</g>`, [82, 50]);
-add('n2handle', L('M-92-34H20q48 0 48 34t-34 34q-22 0-24-20', 30, INK) + L('M-92-34H20q48 0 48 34t-34 34q-22 0-24-20', 24, '#B9804E') + L('M-90-40H18q40 0 46 24', 3, '#D9A877') + p('M-110-52h32v36h-32z', '#5B82B8', 2.4) + hand(-28, -28, 17, 'ペン', '#5A3A22') + hand(3, -28, 17, '田', '#AE7746'), [96, 54]);
+add('n2stripnew', `<g transform="rotate(1)">${b(-78, -46, 156, 92, '#FFFDF4', 1, 2.4)}${hand(0, -24, 14, '返却は、不要。')}${hand(0, -4, 11, 'また、持ってくること。', '#8A8392') + L('M-60-8H60', 1.8)}${hand(0, 17, 12, 'ただし、たまには、')}${hand(0, 35, 12, '顔を見せること。')}</g>`, [82, 50]);
+add('n2handle', L('M-92-34H20q48 0 48 34t-34 34q-22 0-24-20', 30, INK) + L('M-92-34H20q48 0 48 34t-34 34q-22 0-24-20', 24, '#B9804E') + L('M-90-40H18q40 0 46 24', 3, '#D9A877') + p('M-110-52h32v36h-32z', '#5B82B8', 2.4) + hand(-28, -28, 17, 'ペン', '#5A3A22') + hand(3, -28, 17, '田', '#AE7746') + p('M-74-50h18v32h-18z', '#E8D9B4', 1.8) + p('M-56-50q16-16 32-9q-5 5-3 12q-15-3-29 29z', '#F4E9CC', 1.8) + L('M-70-50v32M-63-50v32', 1, '#C9B88E'), [96, 54]);
 add('n2board41', board(41, 300), [64, 64]);
-add('n2stripstwo', slipOf(-35, 0, -3, ['この傘で', 'プロポーズ', 'しました', '返事はまだ', '次の人へ'], '#FFF1F1', '#7A3B4E', 8.6) + slipOf(35, 2, 4, ['返事を、', 'もらいました', '二人で', '一本です', '次の人へ'], '#FFF1F1', '#7A3B4E', 8) + L('M-28-46Q0-66 30-46', 1.6, '#D8323C'), [62, 62]);
+add('n2stripstwo', slipOf(-35, 0, -3, ['この傘の中で、', 'プロポーズ', 'しました。', '返事は、', 'まだです。', '次の人へ。'], '#FFF1F1', '#7A3B4E', 8) + slipOf(35, 2, 4, ['返事を、', 'もらいました。', 'これからは、', '二人で', '一本です。', '次の人へ。'], '#FFF1F1', '#7A3B4E', 8) + L('M-28-46Q0-66 30-46', 1.6, '#D8323C'), [62, 62]);
 
 // ---------- A video call, and what's behind it ----------
 // The edge of the screen, with the name of whoever is on it. It goes over the whole picture.

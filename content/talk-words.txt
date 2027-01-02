@@ -927,6 +927,19 @@
 本来|originally, properly
 ご提案|proposal (polite)
 感銘|deep impression
+社交辞令|something said just to be polite
+候補者|candidate (the person)
+財源|where the money comes from
+応えた|(に応えた) in answer to
+海水温|sea temperature
+排出量|amount given off, emissions
+誤送信|sending something to the wrong person
+対して|(に対して) toward, to
+いただき物|something you were given (polite)
+新函館北斗|Shin-Hakodate-Hokuto (a bullet train station)
+払い戻して|refunding, paying back
+とげ|splinter, thorn
+通した|(目を通す) looked over
 言い方|way of saying something
 あたりません|(にはあたらない) there's no need to
 二週間|two weeks
@@ -1142,6 +1155,7 @@
 名誉|honour, honorary
 駅長|stationmaster
 タマキチ|Tamakichi (a cat's name)
+コテツ|Kotetsu (a cat's name)
 氏|Mr, Ms (formal, in the news)
 浮上|surfacing
 乗客数|number of passengers
@@ -1199,7 +1213,7 @@
 ご存じない|don't know (respectful)
 ずれる|to be slightly off, out of place
 大人気|hugely popular
-パートナーシップ|partnership (registered with the council)
+パートナーシップ|partnership (registered with the city)
 藍|indigo (the plant)
 十回|ten times
 五号車|car five
@@ -1213,3 +1227,11 @@
 私ども|we (humble, for a company)
 お話し|talking (polite)
 ご対応|response, handling (polite)
+ぬいぐるみ|stuffed toy
+フロント|front desk (at a hotel)
+持っていきましょう|shall I take (持っていく)
+みどり商事|Midori Trading (a made-up company)
+わりと|rather, pretty (わりに)
+朝晩|mornings and evenings
+いやあ|oh, well (friendly)
+田中部長|Tanaka, the head of the department

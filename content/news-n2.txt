@@ -2,9 +2,9 @@
 
 @ w-n2-food | N2 | Food | Economy | 小[ちい]さく なる お菓子[かし]|The shrinking snack | supa-in | アオイ
 値段[ねだん] は 同[おな]じ な のに 、 袋[ふくろ] を 開[あ]ける と 中身[なかみ] が 減[へ]って いる 。 そんな 経験[けいけん] を した 人[ひと] は 少[すく]なくない だろう 。|The price is the same, but when you open the bag there's less inside. Many of us will have had that experience.
-原料[げんりょう] の 値上[ねあ]がり に 伴[ともな]い 、 量[りょう] を 減[へ]らす こと で 価格[かかく] を 維持[いじ] する 商品[しょうひん] が 増[ふ]えて いる 。|As raw materials get dearer, more and more products hold their price by cutting the quantity.
+原料[げんりょう] の 値上[ねあ]がり に 伴[ともな]い 、 量[りょう] を 減[へ]らす こと で 価格[かかく] を 維持[いじ] する 商品[しょうひん] が 増[ふ]えて いる 。|As raw materials get more expensive, more and more products hold their price by cutting the quantity.
 
-本紙[ほんし] が 市内[しない] の 店[みせ] で 五十[ごじゅう] 種類[しゅるい] の 菓子[かし] を 調[しら]べた ところ 、 十年前[じゅうねんまえ] に 比[くら]べ 、 平均[へいきん] で 一割[いちわり] 五分[ごぶ] 軽[かる]く なって いた 。|When this paper checked fifty kinds of snack in local shops, they were on average fifteen per cent lighter than ten years ago.
+本紙[ほんし] が 市内[しない] の 店[みせ] で 五十[ごじゅう] 種類[しゅるい] の 菓子[かし] を 調[しら]べた ところ 、 十年前[じゅうねんまえ] に 比[くら]べ 、 平均[へいきん] で 十五[じゅうご]パーセント 軽[かる]く なって いた 。|When this paper checked fifty kinds of snack in local shops, they were on average fifteen percent lighter than ten years ago.
 メーカー 側[がわ] に も 言[い]い分[ぶん] は ある 。 「 値上[ねあ]げ を すれば 、 買[か]って もらえなく なる 恐[おそ]れ が ある 」 と いう の だ 。|The makers have their side of the story. "If we put the price up, people may stop buying," they say.
 
 一方[いっぽう] で 、 消費者[しょうひしゃ] から は 「 黙[だま]って 減[へ]らされる くらい なら 、 正直[しょうじき] に 値上[ねあ]げ して ほしい 」 と いう 声[こえ] も 上[あ]がる 。|Consumers, meanwhile, say, "If it's going to shrink on the quiet, we'd sooner you were honest and raised the price."
@@ -27,10 +27,10 @@
 + 説明[せつめい] さえ あれば 、 どちら でも 構[かま]わない と 思[おも]います 。|As long as it's explained, I think either's fine.
 
 @ w-n2-trains | N2 | Trains | Society | 遅延[ちえん] 証明書[しょうめいしょ] は 必要[ひつよう] か|Do we need late-train slips? | station-gate | ゲンさん
-電車[でんしゃ] が 遅[おく]れる と 、 改札[かいさつ] の 前[まえ] に 長[なが]い 列[れつ] が できる 。 「 遅延[ちえん] 証明書[しょうめいしょ] 」 を 受[う]け取[と]る ため だ 。|When a train is late, a long queue forms at the ticket gate. People are waiting for a slip that proves it.
-わずか 五分[ごふん] の 遅[おく]れ でも 、 会社[かいしゃ] や 学校[がっこう] に 提出[ていしゅつ] を 求[もと]められる こと が 多[おお]い 。|Even when it's only five minutes, companies and schools often ask to see one.
+電車[でんしゃ] が 遅[おく]れる と 、 改札[かいさつ] の 前[まえ] に 長[なが]い 列[れつ] が できる 。 「 遅延[ちえん] 証明書[しょうめいしょ] 」 を 受[う]け取[と]る ため だ 。|When a train is late, a long line forms at the ticket gate. People are waiting for a slip that proves it.
+わずか 五分[ごふん] の 遅[おく]れ でも 、 会社[かいしゃ] や 学校[がっこう] に 提出[ていしゅつ] を 求[もと]められる こと が 多[おお]い 。 最近[さいきん] は ネット で も 受[う]け取[と]れる が 、 紙[かみ] を 求[もと]める 所[ところ] も まだ ある 。|Even when it's only five minutes, companies and schools often ask to see one. These days you can get it online, too, but some places still want paper.
 
-ところが 、 証明書[しょうめいしょ] を もらう 列[れつ] に 並[なら]んだ せい で 、 かえって 遅[おそ]く なる と いう 、 笑[わら]う に 笑[わら]えない 事態[じたい] も 起[お]きて いる 。|And yet queueing for the slip can make you even later, which would be funny if it weren't true.
+ところが 、 証明書[しょうめいしょ] を もらう 列[れつ] に 並[なら]んだ せい で 、 かえって 遅[おそ]く なる と いう 、 笑[わら]う に 笑[わら]えない 事態[じたい] も 起[お]きて いる 。|And yet waiting in line for the slip can make you even later, which would be funny if it weren't true.
 
 駅前[えきまえ] の ある 会社[かいしゃ] は 、 昨年[さくねん] 、 提出[ていしゅつ] を 廃止[はいし] した 。|Last year, one company near the station did away with them.
 「 社員[しゃいん] を 信[しん]じる こと に しました 」 と 担当者[たんとうしゃ] は 言[い]う 。|"We decided to trust our staff," says the person in charge.
@@ -56,7 +56,7 @@
 困[こま]って いる の は 、 人間[にんげん] だけ で は ない 。|People aren't the only ones in difficulty.
 花[はな] が 早[はや]く 咲[さ]く 一方[いっぽう] で 、 蜂[はち] は まだ 目[め] を 覚[さ]まして いない 。 その 結果[けっか] 、 実[み] の つき が 悪[わる]く なる 果物[くだもの] も ある 。|The flowers open early while the bees are still asleep, so some trees bear less fruit.
 
-とは いえ 、 悪[わる]い 話[はなし] ばかり で も ない 。 市民[しみん] 農園[のうえん] で は 、 これ まで 育[そだ]たなかった 南[みなみ] の 野菜[やさい] に 挑戦[ちょうせん] する 人[ひと] が 増[ふ]えて いる 。|Still, it isn't all bad. At the community allotments, more people are trying southern vegetables that never used to grow here.
+とは いえ 、 悪[わる]い 話[はなし] ばかり で も ない 。 市民[しみん] 農園[のうえん] で は 、 これ まで 育[そだ]たなかった 南[みなみ] の 野菜[やさい] に 挑戦[ちょうせん] する 人[ひと] が 増[ふ]えて いる 。|Still, it isn't all bad. At the community gardens, more people are trying southern vegetables that never used to grow here.
 変化[へんか] を 嘆[なげ]く だけ で なく 、 つきあい方[かた] を 探[さが]す 時期[じき] に 来[き]て いる の かもしれない 。|Perhaps the time has come not just to lament the change but to find a way of living with it.
 ?3 この 三十年[さんじゅうねん] で 、 何[なに] が 変[か]わりました か 。 | 春[はる] が 短[みじか]く なった | 冬[ふゆ] が 長[なが]く なった | 雨[あめ] が 減[へ]った
 ?6 なぜ 果物[くだもの] が できにくく なって います か 。 | 花[はな] と 蜂[はち] の 時期[じき] が 合[あ]わない から | 人[ひと] が 取[と]って しまう から | 水[みず] が 足[た]りない から
@@ -68,16 +68,16 @@
 
 @ w-n2-animals | N2 | Animals | Community | 「 地域[ちいき] 猫[ねこ] 」 と いう 選択[せんたく]|Cats that belong to everyone | street-room | アオイ
 飼[か]い主[ぬし] の いない 猫[ねこ] を めぐって 、 住民[じゅうみん] の 意見[いけん] が 対立[たいりつ] する こと は 珍[めずら]しくない 。|It isn't unusual for residents to fall out over cats without owners.
-「 かわいそう だ から 餌[えさ] を やりたい 」 と いう 人[ひと] が いる 一方[いっぽう] で 、 「 庭[にわ] を 汚[よご]されて 困[こま]る 」 と いう 人[ひと] も いる 。|Some feel sorry for them and want to feed them, while others are fed up with the mess in their gardens.
+「 かわいそう だ から 餌[えさ] を やりたい 」 と いう 人[ひと] が いる 一方[いっぽう] で 、 「 庭[にわ] を 汚[よご]されて 困[こま]る 」 と いう 人[ひと] も いる 。|Some feel sorry for them and want to feed them, while others are fed up with the mess in their yards.
 
-北町[きたまち] で は 、 三年[さんねん] に わたる 話[はな]し合[あ]い の 末[すえ] 、 猫[ねこ] を 「 地域[ちいき] で 飼[か]う 」 こと に した 。|In Kitamachi, after three years of talks, people decided that the whole neighbourhood would keep them.
+北町[きたまち] で は 、 三年[さんねん] に わたる 話[はな]し合[あ]い の 末[すえ] 、 猫[ねこ] を 「 地域[ちいき] で 飼[か]う 」 こと に した 。|In Kitamachi, after three years of talks, people decided that the whole neighborhood would keep them.
 手術[しゅじゅつ] を 受[う]けさせて 数[かず] が 増[ふ]えない ように し 、 餌[えさ] の 時間[じかん] と 場所[ばしょ] を 決[き]め 、 掃除[そうじ] も 当番[とうばん] で 行[おこな]う 。|The cats are neutered so that their numbers don't grow, feeding has a set time and place, and people take turns to clean up.
 
 反対派[はんたいは] だった 男性[だんせい] は 、 今[いま] や 最[もっと]も 熱心[ねっしん] な 当番[とうばん] だ 。|A man who used to be against it is now the keenest of the helpers.
 「 猫[ねこ] の ため と いう より 、 近所[きんじょ] の 人[ひと] と 話[はな]す きっかけ に なる から ね 」 と 照[て]れながら 話[はな]して くれた 。|"It isn't so much for the cats. It gives me a reason to talk to the neighbours," he told us, a little embarrassed.
 
 苦情[くじょう] は 、 始[はじ]める 前[まえ] の 五分[ごぶん] の 一[いち] に まで 減[へ]った 。|Complaints are down to a fifth of what they were.
-問題[もんだい] を 追[お]い出[だ]す の で は なく 、 抱[かか]え込[こ]む 。 その 選択[せんたく] が 、 結果[けっか] と して 町[まち] を 一[ひと]つ に した 。|They didn't drive the problem out. They took it in, and that choice ended up bringing the neighbourhood together.
+問題[もんだい] を 追[お]い出[だ]す の で は なく 、 抱[かか]え込[こ]む 。 その 選択[せんたく] が 、 結果[けっか] と して 町[まち] を 一[ひと]つ に した 。|They didn't drive the problem out. They took it in, and that choice ended up bringing the neighborhood together.
 ?4 「 地域[ちいき] 猫[ねこ] 」 の 活動[かつどう] で 、 して いない こと は どれ です か 。 | 猫[ねこ] を 遠[とお]く へ 運[はこ]ぶ | 餌[えさ] の 時間[じかん] を 決[き]める | 当番[とうばん] で 掃除[そうじ] する
 ?6 男性[だんせい] は なぜ 当番[とうばん] を して います か 。 | 近所[きんじょ] の 人[ひと] と 話[はな]せる から | お金[かね] が もらえる から | 昔[むかし] から 猫[ねこ] が 好[す]き だ から
 ?7 苦情[くじょう] は どう なりました か 。 | 大[おお]きく 減[へ]った | 五倍[ごばい] に なった | 前[まえ] と 同[おな]じ だ
@@ -139,7 +139,7 @@
 井戸水[いどみず] を 使[つか]う 松[まつ]の湯[ゆ] は 休[やす]まず に 営業[えいぎょう] し 、 三日間[みっかかん] で 千人[せんにん] 以上[いじょう] を 無料[むりょう] で 受[う]け入[い]れた 。|Matsunoyu has its own well. It stayed open throughout, and took in over a thousand people in three days, free of charge.
 それ を 機[き] に 、 若[わか]い 世代[せだい] が 通[かよ]い始[はじ]めた 。|That was when younger people started coming.
 
-現在[げんざい] は 、 入口[いりぐち] の 横[よこ] に 本棚[ほんだな] が 置[お]かれ 、 週末[しゅうまつ] に は 落語[らくご] の 会[かい] も 開[ひら]かれる 。|There's now a bookcase by the entrance, and comic storytelling at weekends.
+現在[げんざい] は 、 入口[いりぐち] の 横[よこ] に 本棚[ほんだな] が 置[お]かれ 、 週末[しゅうまつ] に は 落語[らくご] の 会[かい] も 開[ひら]かれる 。|There's now a bookcase by the entrance, and comic storytelling on weekends.
 「 風呂[ふろ] は 家[いえ] に も ある でしょう 。 でも 、 家[いえ] に は 他人[たにん] が いない 」 。 八十二歳[はちじゅうにさい] の 店主[てんしゅ] は 、 湯加減[ゆかげん] を 見[み]ながら そう 語[かた]った 。|"You've all got baths at home. But there aren't any strangers there," says the owner, eighty-two, checking the temperature of the water.
 裸[はだか] で 、 肩書[かたが]き も なく 、 ただ 「 いい お湯[ゆ] です ね 」 と 言[い]い合[あ]える 場所[ばしょ] は 、 今[いま] や 貴重[きちょう] だ 。|A place where people can sit with no clothes and no job titles and just say "Lovely water, isn't it?" is a precious thing these days.
 ?2 銭湯[せんとう] が 減[へ]った 理由[りゆう] に 入[はい]らない もの は どれ です か 。 | 水[みず] が 足[た]りない こと | 燃料[ねんりょう] が 高[たか]い こと | 店主[てんしゅ] が 年[とし] を 取[と]った こと

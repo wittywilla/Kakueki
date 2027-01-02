@@ -1,7 +1,7 @@
 # N4
 同|ドウ|おな|same|6
 発|ハツ,ホツ||set off, send out|9
-業|ギョウ,ゴウ|わざ|business, trade|13
+業|ギョウ,ゴウ||business, trade|13
 方|ホウ|かた|direction, way|4
 代|ダイ,タイ|か,よ|generation, substitute|5
 明|メイ,ミョウ|あか,あ|bright, clear|8
@@ -13,7 +13,7 @@
 意|イ||mind, meaning|13
 不|フ,ブ||not, un-|4
 用|ヨウ|もち|use, errand|5
-度|ド,タク|たび|degree, occasion|9
+度|ド|たび|degree, occasion|9
 公|コウ|おおやけ|public|4
 野|ヤ|の|field, plain|11
 以|イ||from (that point on)|5
@@ -21,7 +21,7 @@
 正|セイ,ショウ|ただ,まさ|correct|5
 心|シン|こころ|heart, mind|4
 界|カイ||world, bounds|9
-文|ブン,モン|ふみ|writing, sentence|4
+文|ブン,モン||writing, sentence|4
 元|ゲン,ガン|もと|origin, former|4
 重|ジュウ,チョウ|おも,かさ|heavy, pile up|9
 近|キン|ちか|near|7
@@ -49,11 +49,11 @@
 親|シン|おや,した|parent, close to|16
 去|キョ,コ|さ|leave, past|5
 味|ミ|あじ|taste|8
-字|ジ|あざ|character, letter|6
+字|ジ||character, letter|6
 注|チュウ|そそ|pour, pay attention|8
 帰|キ|かえ|return home|10
 悪|アク|わる|bad|11
-室|シツ|むろ|room|9
+室|シツ||room|9
 歩|ホ,ブ|ある,あゆ|walk|8
 風|フウ,フ|かぜ|wind, style|9
 紙|シ|かみ|paper|10
@@ -87,7 +87,7 @@
 遠|エン,オン|とお|far|13
 番|バン||turn, number in order|12
 号|ゴウ||number (of a room, an issue)|5
-便|ベン,ビン|たよ|convenience, post|9
+便|ベン,ビン||convenience, post|9
 利|リ|き|advantage, profit|7
 回|カイ|まわ|turn, times|6
 部|ブ||section, part|11

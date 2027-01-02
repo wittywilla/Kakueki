@@ -52,6 +52,9 @@ const FACE = {
   sleepy: () => [p('M-13-1q4 4 8 0M5-1q4 4 8 0'), o(0, 10, 3, 2.4, W, LW * .8)],
   puzzled: () => [p('M-14-10l8 1M6-12l8-1') + eyes(-1), p('M-3 10h7')],
   plain: () => [eyes(-1), p('M-4 9h8')],
+  // A small smile under raised brows, for pity or quiet pride; and eyes closed for a moment, awake but far away.
+  gentle: () => [p('M-15-8q3-4 8-4.500M15-8q-3-4-8-4.500', 'none', LW * .9) + eyes(-1), p('M-5 8q5 4.500 10 0')],
+  solemn: () => [p('M-15-8l8-2M15-8l-8-2', 'none', LW * .9) + p('M-13-1.500q4 3 8 0M5-1.500q4 3 8 0'), p('M-4 10h8')],
   cry: () => [p('M-15-8l8-3M15-8l-8-3') + p('M-14-3q4 4 8 0M6-3q4 4 8 0') + p('M-12.500 0q-3 9-1.500 14q1.500 3 4 0q1.500-6-.5-14zM12.500 0q3 9 1.500 14q-1.500 3-4 0q-1.500-6 .5-14z', W, LW * .6), p('M-5 14q5-9 10 0z', M, LW * .8)],
   laugh: () => [p('M-15-6l8 4l-8 4M15-6l-8 4l8 4'), p('M-9 4h18q0 11-9 11t-9-11z', M, LW * .8) + p('M-7.500 4h15v2.500h-15z', W, LW * .5), blush()],
   love: () => [[-9.5, 9.5].map(x => `<path transform="translate(${x} -1)" d="${HEART}" fill="${K}"/>`).join(''), p('M-6 7q6 8 12 0z', M, LW * .8), blush()],
@@ -316,8 +319,8 @@ function person(name, mood, q, mirror) {
   const lower = dye('fall', (fit.fall ? cloth([fit.fall[0], fit.fall[1] * broad, fit.fall[2] * broad, fit.fall[3]], fit.seam) : '') + (fit.over ? cloth(fit.over) : ''));
   // A turned face moves across the head, but not so far that Mei's side hair covers an eye.
   const look = q.face ? (side ? 1.6 : 1) : 0, ear = x => o(x, 2, 4, 6);
-  const specs = name === 'boss' ? `<g ${q.specs ? 'transform="translate(0 -19)" ' : ''}fill="${W}" fill-opacity=".6" stroke="${K}" stroke-width="${r1(LW * .8)}"><circle cx="-10" cy="-3" r="7.6"/><circle cx="10" cy="-3" r="7.6"/><path d="M-2.400-3h4.800" fill="none"/></g>` : '';
-  const lenses = mk && KIT.lens(mk), lens = !lenses ? '' : `<g ${q.specs ? 'transform="translate(0 -19)"' : mk.animal ? 'transform="translate(0 -4.500) scale(1.120)"' : ''}>${lenses}</g>`, dark = mk?.glasses?.[0] === 'dark' && !q.specs;
+  const specs = name === 'boss' && q.specs !== 'off' ? `<g ${q.specs ? 'transform="translate(0 -19)" ' : ''}fill="${W}" fill-opacity=".6" stroke="${K}" stroke-width="${r1(LW * .8)}"><circle cx="-10" cy="-3" r="7.6"/><circle cx="10" cy="-3" r="7.6"/><path d="M-2.400-3h4.800" fill="none"/></g>` : '';
+  const lenses = mk && KIT.lens(mk), lens = !lenses || q.specs === 'off' ? '' : `<g ${q.specs ? 'transform="translate(0 -19)"' : mk.animal ? 'transform="translate(0 -4.500) scale(1.120)"' : ''}>${lenses}</g>`, dark = mk?.glasses?.[0] === 'dark' && !q.specs;
   const face = P.face || (name === 'boss' || /^(round|square)$/.test(mk?.glasses?.[0])) && !q.specs && SPECS[mood] || FACE[mood] || FACE[{ yawn: 'sleepy', cream: 'eat' }[mood]] || FACE.happy;
   const own = mk?.animal ? dx => KIT.animalHead(mk, dx, q.back) : HEAD[name], [look1, say1, marks1 = ''] = P.face ? P.face() : face(), look0 = own ? SNOUT.eyes(look1) : look1, say0 = own ? SNOUT.mouth(say1) : say1, marks = own ? SNOUT.marks(marks1 === blush() ? cheeks() : marks1, mood) : marks1, features = dye(mood === 'tired' ? 'weary' : 'face', part('f-eyes', look0) + part('f-mouth', say0) + marks), lids = paint && !P.face ? `<g class="f-lids" display="none">${own ? SNOUT.eyes(p('M-13-1q4 2.500 8 0M5-1q4 2.500 8 0')) : p('M-13-1q4 2.500 8 0M5-1q4 2.500 8 0')}</g>` + part('f-talk', speech(own ? 1 : 0)) : '';
   const madeHead = () => { const [back, front, top] = KIT.hair(mk, !!HAT[q.hat]), scarf = mk.hair[0] === 'scarf'; return (capped ? '' : dye('hair', back)) + (scarf ? '' : part('f-ears', dye('skin', fur(ear(-25) + (side ? '' : ear(25)))))) + dye('skin', fur(o(0, 0, 25, 25))) + dye('hair', KIT.beard(mk, skin, look * 4.5) + (capped && !scarf ? '' : top + front)) + KIT.aid(mk, side); };
@@ -351,8 +354,8 @@ const CAT = {
   love: () => [[73, 127].map(x => `<path transform="translate(${x} 104) scale(2.1)" d="${HEART}" fill="${K}"/>`).join(''), p(cmouth, 'none', 3.8), p('M52 121l-3 7M59 122l-3 7M141 122l3 7M148 121l3 7', 'none', 2.6, M)],
   cream: () => [p('M63 111Q73 96 83 111M117 111Q127 96 137 111', 'none', 5), p(cmouth, 'none', 3.8) + `<path d="M96 124v5a5 5.5 0 0 0 10 0v-5z" fill="${M}" stroke="${K}" stroke-width="2.6"/>`, o(80, 127, 8, 5, W, 3) + o(121, 129, 6.5, 4.5, W, 3) + o(112, 138, 4, 3, W, 2.6)],
 };
-const C_ARM = { 'up-r': ['M126 164Q160 160 173 132', 173, 132], 'up-l': ['M74 164Q40 160 27 132', 27, 132], 'hold-l': ['M74 164Q82 168 91 160'], 'hold-r': ['M126 164Q118 168 109 160'], 'glass-l': ['M74 166Q60 158 57 142'], 'glass-r': ['M126 166Q140 158 143 142'], point: ['M126 166L170 150', 170, 150] };
-const C_SET = { up: ['up-l', 'up-r'], hold: ['hold-l', 'hold-r'], glass: ['glass-l', 'glass-r'] };
+const C_ARM = { 'up-r': ['M126 164Q160 160 173 132', 173, 132], 'up-l': ['M74 164Q40 160 27 132', 27, 132], 'hold-l': ['M74 164Q82 168 91 160'], 'hold-r': ['M126 164Q118 168 109 160'], 'glass-l': ['M74 166Q60 158 57 142'], 'glass-r': ['M126 166Q140 158 143 142'], 'cross-l': ['M76 168Q118 180 166 158'], point: ['M126 166L170 150', 170, 150] };
+const C_SET = { up: ['up-l', 'up-r'], hold: ['hold-l', 'hold-r'], glass: ['glass-l', 'glass-r'], pull: ['cross-l', 'up-r'] };
 // Mike's head with ears, patches, face and cap, which every pose shares. It is never mirrored, so the black patch stays on the same side.
 const fleece = s => tint({ k: 'fleece', name: 'mike' }, s), features = ([e, m, x = '']) => tint({ k: 'face', name: 'mike' }, part('f-eyes', e) + part('f-mouth', m) + x) + (paint ? `<g class="f-lids" display="none">${p('M63 110Q73 116 83 110M117 110Q127 116 137 110', 'none', 4.5)}</g>` + part('f-talk', `<g transform="translate(100 112.500) scale(1.45)">${speech(1)}</g>`) : '');
 const chead = mood => part('f-ears', fleece(p('M43 88C38 62 38 40 46 34S76 43 90 60z', K) + `<path d="M50 68C48 56 48 48 51 45S64 50 71 58z" fill="${W}"/>` + inked('M157 88C162 62 162 40 154 34S124 43 110 60z', DOTS)))
@@ -488,9 +491,25 @@ Object.assign(PROP, PROPS, SET_PROPS); Object.assign(GRIP, GRIPS, SET_GRIPS); Ob
   // Wall clocks at two times stories need: just before half past five, and eight sharp.
   const face = (h, m) => o(0, 0, 40, 40, W, 3.4) + Array.from({ length: 12 }, (_, i) => `<g transform="rotate(${i * 30})">${p(i % 3 ? 'M0-35v4' : 'M0-35v7', 'none', i % 3 ? 1.6 : 2.6)}</g>`).join('') + `<g transform="rotate(${h * 30 + m / 2})">${p('M0 4v-22', 'none', 4)}</g><g transform="rotate(${m * 6})">${p('M0 6v-34', 'none', 2.8)}</g>` + o(0, 0, 2.6, 2.6, K, 0);
   PROP.clockfive = face(5, 29); PROP.clockeight = face(8, 0);
+  // The times the N5 and N4 strips say out loud, and a calendar with one day circled.
+  PROP.clocknine = face(9, 0); PROP.clockten = face(10, 0); PROP.clocktwelve = face(12, 1); PROP.clockninefifty = face(9, 50); for (const n of ['clocknine', 'clockten', 'clocktwelve', 'clockninefifty']) DIM[n] = [40, 40];
+  PROP.clockone = face(1, 0); DIM.clockone = [40, 40];
+  PROP.calcircle = PROP.calendar + o(7.5, 13.5, 13, 12, 'none', 4.4); DIM.calcircle = DIM.calendar;
+  // The same train at a platform with its doors open.
+  PROP.trainstopped = PROP.train + b(6, -30, 52, 76, '#33323A', 0, 2.6) + b(6, -30, 9, 76, W, 0, 2.2) + b(49, -30, 9, 76, W, 0, 2.2) + p('M4 47h56', 'none', 4); DIM.trainstopped = DIM.train;
   // A thick card ticket from long ago, with a punched hole and the name of a station that isn't there any more.
   PROP.oldticket = b(-46, -28, 92, 56, W, 2, 2.6) + `<rect x="-46" y="-28" width="92" height="56" rx="2" fill="${DOTS}" opacity=".35"/>` + b(-41, -23, 82, 46, 'none', 1, 1) + word(0, 2, 19, '月見沢') + word(0, 15, 7, 'ゆき') + o(37, -19, 4, 4, K, 0);
   Object.assign(DIM, { clockfive: [40, 40], clockeight: [40, 40], oldticket: [46, 28], diagram: [84, 52], classphoto: [75, 55], resignation: [26, 46], track: [180, 16] }); Object.assign(GRIP, { oldticket: [-36, 20, 30, 0], classphoto: [-60, 50, 40, 0], resignation: [0, 40, 44, 0] });
+  // The third photo: Haru flat out in the air, and the other two turning round to laugh.
+  PROP.photojump = b(-75, -55, 150, 110, W, 2, 3.4) + '<clipPath id="photojump"><rect x="-66" y="-46" width="132" height="86"/></clipPath>' + `<rect x="-66" y="-46" width="132" height="86" fill="${W}"/>` + '<g clip-path="url(#photojump)">' + p('M-66 24h132', 'none', 1.4, M) + p('M50-34h20M44-24h26M52 8h18M46 18h22', 'none', 2)
+    + `<g transform="translate(-46 37) scale(.44)">${cat('proud', {}, 1)}</g><g transform="translate(-22 39) scale(.5)">${person('mei', 'laugh', { a: 'mouth down' }, 1)}</g><g transform="translate(36 28) scale(-.52 .52)">${person('haru', 'shock', { pose: 'fly' }, -1)}</g></g>` + b(-66, -46, 132, 86, 'none', 0, 1.6);
+  DIM.photojump = [75, 55]; GRIP.photojump = [-60, 50, 40, 0];
+  // Three photos for the N3 and N2 strips: a young stationmaster long ago, somebody waving from a window of a train that carries nobody, and the boss's cat.
+  const snap = (id, back, inside, mount = b(-46, -36, 92, 76, W, 2, 4)) => mount + `<clipPath id="${id}"><rect x="-36" y="-27" width="72" height="56"/></clipPath><g clip-path="url(#${id})">` + back + inside + '</g>' + b(-36, -27, 72, 56, 'none', 0, 2.2), wall = f => `<rect x="-36" y="-27" width="72" height="56" fill="${W}"/><rect x="-36" y="-27" width="72" height="56" fill="${f}" opacity=".7"/>`;
+  PROP.photostation = snap('photostation', wall(DOTS) + b(-33, -22, 26, 12, W, 1, 1.4) + p('M-29-16h18M-33 8H36M-33 12H36', 'none', 1.4), `<g transform="translate(6 70) scale(.62)">${person('haru', 'happy', { wear: 'uniform', hat: 'rail' }, 1)}</g>` + p('M6 1.500q-4-2.500-8 1.500q4 2 8 .5q4 1.500 8-.5q-4-4-8-1.500z', K, .8));
+  PROP.photoghost = snap('photoghost', `<rect x="-36" y="-27" width="72" height="56" fill="#33323A"/>` + b(-44, -18, 90, 60, DENSE, 3, 2) + b(-50, -11, 24, 28, K, 2, 1.8) + b(26, -11, 26, 28, K, 2, 1.8) + b(-21, -16, 42, 36, W, 2, 2.4), `<clipPath id="ghostpane"><rect x="-20" y="-15" width="40" height="34"/></clipPath><g clip-path="url(#ghostpane)"><rect x="-21" y="-16" width="42" height="36" fill="${DOTS}"/><g transform="translate(-4 61) scale(.5)">${person('clerk', 'gentle', { wear: 'uniform', hat: 'rail', a: 'down wave' }, 1)}</g></g>` + p('M-44 23H46', 'none', 1.4));
+  PROP.photocat = snap('photocat', wall(DOTS) + b(-40, 16, 80, 16, W, 4, 1.8), p('M-22 30Q-27 6-20-4L-20-22L-8-13Q0-16 8-13L20-22L20-4Q27 6 22 30z', W, 2.6) + p('M-20-22L-8-13Q-15-11-20-4zM20-22L8-13Q15-11 20-4z', K, 1.6) + p('M-5-15v7M0-16v9M5-15v7M-22 6l8 1M22 6l-8 1M-22 13l7-1M22 13l-7-1', 'none', 2.2) + p('M-12 0q4-5 8 0M4 0q4-5 8 0', 'none', 2.4) + p('M-2 5h4l-2 2.600z', K, 1) + p('M0 8q-1 4-5 3M0 8q1 4 5 3M-30 2l-9-2M-30 7h-9M30 2l9-2M30 7h9', 'none', 1.3) + p('M-16 20q16 7 32 0', 'none', 3) + o(0, 24, 3.4, 3.4, W, 1.6));
+  for (const n of ['photostation', 'photoghost', 'photocat']) { DIM[n] = DIM.photo; GRIP[n] = GRIP.photo; }
   // A grand portrait in a heavy frame: a cat very like Mike, crowned, on a cushion.
   PROP.kingcat = b(-50, -62, 100, 124, G, 2, 3.4) + b(-44, -56, 88, 112, W, 0, 1.4) + b(-39, -51, 78, 102, W, 0, 2.4) + `<rect x="-39" y="-51" width="78" height="102" fill="${DOTS}" opacity=".5"/>`
     + [[-47, -59], [47, -59], [-47, 59], [47, 59]].map(([x, y]) => o(x, y, 4, 4, W, 1.6)).join('') + p('M-39-20q10-8 0-31M39-20q-10-8 0-31', 'none', 1.4, M)

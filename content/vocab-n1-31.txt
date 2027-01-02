@@ -1,6 +1,6 @@
 # A polite complaint|くじょうと おわび|kujou to owabi
 不手際|ふてぎわ|n|clumsy handling, mismanagement
-不備|ふび|n|a shortcoming, something missing
+不備|ふび|n|something missing or not in order
 行き違い|いきちがい|n|crossing paths, a misunderstanding
 誠意|せいい|n|good faith, sincerity
 遺憾|いかん|adj-na|regrettable (official)

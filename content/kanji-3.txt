@@ -20,7 +20,7 @@
 当|トウ|あ|hit, appropriate|6
 首|シュ|くび|neck, chief|9
 法|ホウ||law, method|8
-要|ヨウ|かなめ,い|need, essential|9
+要|ヨウ|い,かなめ|need, essential|9
 務|ム|つと|duty, serve|11
 期|キ||period, term|12
 和|ワ|やわ,なご|harmony, Japanese style|8
@@ -43,7 +43,7 @@
 交|コウ|まじ,か|mix, exchange|6
 資|シ||resources, funds|13
 予|ヨ||in advance|4
-向|コウ|む|face towards|6
+向|コウ|む|face toward|6
 際|サイ|きわ|occasion, edge|14
 勝|ショウ|か,まさ|win|12
 反|ハン|そ|against, anti-|4
@@ -111,7 +111,7 @@
 訪|ホウ|たず,おとず|visit|11
 想|ソウ||idea, imagine|13
 念|ネン||wish, thought|8
-労|ロウ||labour|7
+労|ロウ||labor|7
 例|レイ|たと|example|8
 然|ゼン,ネン||like that, as it is|12
 限|ゲン|かぎ|limit|9
@@ -136,14 +136,14 @@
 望|ボウ,モウ|のぞ|hope, desire|11
 非|ヒ||un-, wrong|8
 観|カン||observe, outlook|18
-察|サツ||guess, sense|14
+察|サツ||perceive, watch closely|14
 段|ダン||step, grade|9
-横|オウ|よこ|sideways|15
+横|オウ|よこ|beside, sideways|15
 深|シン|ふか|deep|11
 申|シン|もう|say (humble)|5
 様|ヨウ|さま|manner, Mr or Ms|14
 財|ザイ,サイ||wealth|10
-港|コウ|みなと|harbour|12
+港|コウ|みなと|harbor|12
 識|シキ||know, discern|19
 呼|コ|よ|call, breathe out|8
 達|タツ||reach, attain|12
@@ -200,7 +200,7 @@
 熱|ネツ|あつ|heat, fever|15
 宿|シュク|やど|inn, lodge|11
 険|ケン|けわ|steep, perilous|11
-覚|カク|おぼ,さ|memorise, wake|12
+覚|カク|おぼ,さ|memorize, wake|12
 船|セン|ふね,ふな|ship|11
 途|ト||way, route|10
 許|キョ|ゆる|permit|11

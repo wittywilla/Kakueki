@@ -220,7 +220,7 @@ export function peopleKit({ p, o, b, inked, lw, color, part, rest }) {
   // ---- Clothes anybody can put on with wear=. Fixed colors, so a uniform is the same on everybody. ----
   const C = (...k) => k.map(x => cloth(x)), HOSP = ['#8CCBC4', DOTS], SAFE = ['#F2913D', DOTS], worn = (f, extra = {}) => ({ short: 0, bare: 0, neck: undefined, seam: undefined, ...f, ...extra });
   const WEAR = {
-    pajamas: () => { const [c, a] = C('sky', 'white'); return worn(TOP.shirt(TORSO, c, a), { sleeve: c, main: c, leg: c, legw: 12, fall: 0, top: () => TOP.shirt(TORSO, c, a).top() + both(s => o(s * 10, -60, 1.500, 1.500, COLORS.yellow[0], 0) + o(s * 10, -84, 1.500, 1.500, COLORS.yellow[0], 0)) }); },
+    pajamas: () => { const [c, a] = C('sky', 'white'); return worn(TOP.shirt(TORSO, c, a), { sleeve: c, main: c, leg: c, legw: 12, fall: 0, top: () => TOP.shirt(TORSO, c, a).top() + both(s => o(s * 10, -60, 1.500, 1.500, cloth('yellow'), 0) + o(s * 10, -84, 1.500, 1.500, cloth('yellow'), 0)) }); },
     sweats: () => { const [c, a] = C('gray', 'white'); return worn(TOP.hoodie(TORSO, c, a), { sleeve: c, main: c, leg: c, legw: 12.500, fall: 0 }); },
     school: () => { const [c, a, l] = C('navy', 'red', 'gray'); return worn(TOP.suit(TORSO, c, a), { sleeve: c, main: c, leg: l, fall: 0 }); },
     gakuran: () => { const [c] = C('black'); return worn({ sleeve: c, main: c, leg: c, fall: 0, top: () => fill(TORSO, c, 1) + p('M-8-99h16v7h-16z', c, lw() * .8) + L('M0-92v43', .7) + [-85, -76, -67, -58].map(y => o(0, y, 1.900, 1.900, color() ? '#F2C14E' : W, lw() * .5)).join('') }); },
@@ -237,6 +237,10 @@ export function peopleKit({ p, o, b, inked, lw, color, part, rest }) {
     summer: () => { const [c, a] = C('yellow', 'blue'); return worn(TOP.tee(TORSO, c), { sleeve: c, main: c, leg: 'skin', legw: 8.500, short: a, fall: 0 }); },
     // For the pool: a short-sleeved rash guard, shorts to the knee and bare feet. With a headscarf, arms and legs are covered too.
     swim: () => { const [c, a] = C('navy', 'navy'), s = color() ? '#7FD0DE' : W; return worn({ sleeve: c, main: c, bare: 1, leg: 'skin', legw: 9.500, short: a, fall: 0, barefoot: 1, top: () => fill(TORSO, c, 1) + pair(p('M-16.500-84q4 16 1 35', 'none', lw() * 1.400, s)) + L('M-7-96q7 5 14 0', 1.200, s) + L('M0-95v11', .7, s) }); },
+    // Uniforms for jobs: a police officer, a waiter in a cafe, and the work kimono of an old restaurant.
+    police: () => { const [c, l] = C('blue', 'navy'); return worn(TOP.shirt(TORSO, c, c), { sleeve: c, main: c, leg: l, fall: 0, top: () => TOP.shirt(TORSO, c, c).top() + p('M-2.500-90h5l1.500 15l-4 5l-4-5z', K, lw() * .4) + p('M7-82h8v4.500q-1 4-4 5q-3-1-4-5z', color() ? '#F2C14E' : W, lw() * .7) + b(-14, -81, 8, 6, W, 1, lw() * .6) + b(-18, -57, 36, 6, K, 1, lw() * .5) + b(-3, -57.500, 6, 7, W, 1, lw() * .6) + b(9, -59, 7, 10, K, 1, lw() * .5) }); },
+    waiter: () => { const [c, a] = C('white', 'black'); return worn(TOP.shirt(TORSO, c, c), { sleeve: c, main: c, leg: a, fall: 0, top: () => fill(TORSO, c, 1) + p('M-8-97L0-89L8-97', 'none', lw() * .8) + p('M-11-87Q0-79 11-87L16-50Q0-45-16-50z', a, lw() * .8) + p('M-11-87l-2-8M11-87l2-8', 'none', lw() * 1.600) + p('M0-90l-8-4v8zM0-90l8-4v8z', K, lw() * .4) + p('M-7-66h14', 'none', lw() * .7, W), over: [.5, 15, 18, a] }); },
+    samue: (_, m) => { const [c, a] = C('navy', 'white'), d = color() ? c : DENSE; return worn({ sleeve: d, main: d, sleevew: 12, leg: d, legw: 12.500, fall: [.14, 18, 19, d], top: () => fill(TORSO, d, 1) + `<g transform="scale(${m || 1} 1)">${p('M9-96L-8-64L-13-64L3-96z', a, lw() * .7) + p('M-8-96L2-79', 'none', lw() * 2.600) + p('M-8-96L2-79', 'none', lw(), W) + p('M-10-60l-7-4v7zM-10-60l6-4v7zM-10-59l-4 9M-10-59l3 9', d, lw() * .8)}</g>` }); },
     knit: () => { const [c] = C('orange'); return worn(TOP.sweater(TORSO, c), { sleeve: c, main: c, top: () => TOP.sweater(TORSO, c).top() + L('M-15-76l5 4l5-4l5 4l5-4l5 4l5-4', 1.300, color() ? '#FFF3DC' : K) }); },
     parka: () => { const [c] = C('teal'), f = ink(['#F4E8D6', W]); return worn({ sleeve: c, main: c, sleevew: 13, fall: [.16, 19, 20, c], top: () => fill('M-19-86q0-11 11-11h16q11 0 11 11l2 39q-21 5-42 0z', c, 1) + L('M0-88v41M-20-74q20 5 40 0M-20-60q20 5 40 0', .7), neck: () => fill('M-17-99q4-4 8 0q4-4 9 0q5-4 9 0q4-4 8 0q5 6 0 11q-4 4-8 1q-4 4-9 1q-5 3-9-1q-4 3-8-1q-5-5 0-11z', f, .8) }); },
     raincoat: () => { const [c] = C('yellow'); return worn({ sleeve: c, main: c, sleevew: 12, fall: [.52, 19, 23, c], seam: 1, top: () => fill('M-18-86q0-10 10-10h16q10 0 10 10l1 38q-19 5-38 0z', c, 1) + L('M0-92v44M-15-63h8v8M7-63h8v8', .7) + [-82, -70, -58].map(y => o(4, y, 1.500, 1.500, W, lw() * .5)).join(''), neck: () => fill('M-15-98q15 12 30 0q4 5 0 9q-15 10-30 0q-4-4 0-9z', c, .8) }); },
@@ -248,7 +252,16 @@ export function peopleKit({ p, o, b, inked, lw, color, part, rest }) {
     chef: () => p('M-20-16V-27Q-31-30-28-40Q-22-48-13-43Q0-53 13-43Q22-48 28-40Q31-30 20-27V-16q-20-5-40 0z', W) + L('M-20-25q20-5 40 0M-8-32v-7M8-32v-7', .6),
     beanie: () => fill('M-26-10C-28-30-14-36 0-36S28-30 26-10z', color() ? '#D5503F' : DOTS, 1) + p('M-28-15q28-8 56 0v8q-28-8-56 0z', color() ? '#F2C7A0' : W, lw() * .8) + o(0, -38, 6, 5.500, color() ? '#FFF3DC' : W, lw() * .8),
     cap: () => fill('M-26-9C-28-28-14-33 0-33S28-28 26-9Q0-17-26-9z', color() ? '#5B86C4' : DENSE, 1) + p('M-10-13Q16-20 42-8Q42-4 36-4Q12-12-10-9z', color() ? '#3F5484' : K, lw() * .7) + o(0, -33, 2.400, 1.800, color() ? '#3F5484' : K, 0),
+    // Aoki's orange cap, in a child's size.
+    kidcap: () => fill('M-26-9C-28-28-14-33 0-33S28-28 26-9Q0-17-26-9z', color() ? '#F2674A' : W, 1) + L('M0-33V-13M-14-30q-4 9-3 18M14-30q4 9 3 18', .6) + p('M-10-13Q16-20 42-8Q42-4 36-4Q12-12-10-9z', color() ? '#3B2A2A' : K, lw() * .7) + o(0, -33, 2.400, 1.800, color() ? '#3B2A2A' : K, 0),
     hardhat: () => fill('M-27-10C-28-30-14-36 0-36S28-30 27-10z', color() ? '#F7CF4C' : W, 1) + p('M-32-10q32-9 64 0v4q-32-8-64 0z', color() ? '#F7CF4C' : W, lw() * .8) + L('M-6-35v20M6-35v20', .7),
+    // Hats for jobs: a police cap, a driver's, a kitchen kerchief tied at the back and an old restaurant's round cap. Then nothing at all, for staff whose own cap isn't wanted, and hair that has just got up.
+    police: back => fill('M-25-14Q-34-20-31-28Q0-43 31-28Q34-20 25-14z', color() ? '#33415F' : DENSE, 1) + p('M-25.500-16q25.500-7 51 0v7q-25.500-7-51 0z', color() ? '#33415F' : K, lw() * .7) + (back ? '' : p('M-24-9q24-8 48 0q-8 8-24 7t-24-7z', K, lw() * .6) + p('M0-31l2.200 4.500l5 .7l-3.600 3.500l.9 5l-4.500-2.400l-4.500 2.400l.9-5l-3.600-3.500l5-.7z', color() ? '#F2C14E' : W, lw() * .7)),
+    driver: back => fill('M-25-14Q-32-19-29-26Q0-39 29-26Q32-19 25-14z', color() ? '#4A5068' : G, 1) + p('M-25.500-16q25.500-7 51 0v7q-25.500-7-51 0z', W, lw() * .7) + (back ? '' : p('M-24-9q24-8 48 0q-8 8-24 7t-24-7z', K, lw() * .6) + o(0, -20, 3, 3, color() ? '#F2C14E' : W, lw() * .7)),
+    kerchief: () => p('M22-12L37-16L33-8L38-1L22-6z', W, lw() * .8) + fill('M-27-7Q-29-33 0-33T27-7Q0-21-27-7z', W, 1) + L('M-24-15Q0-27 24-15', .7),
+    wabou: () => p('M-24-12L-22-34Q0-41 22-34L24-12Q0-20-24-12z', W) + p('M-25-17q25-8 50 0v7q-25-8-50 0z', color() ? '#33415F' : DENSE, lw() * .8) + L('M-20-34Q0-29 20-34', .7),
+    bare: () => '',
+    bedhair: back => p('M-14-23Q-19-32-31-30Q-26-26-25-16zM4-28Q1-38-9-39Q-5-34-6-27zM15-23Q24-32 32-28Q26-24 26-12zM-25-9Q-30-14-35-11Q-30-7-26-1z', K, lw() * .6),
     headband: () => p('M-26.500-14q26.500-8 53 0v7q-26.500-8-53 0z', color() ? '#FFFDF6' : W, lw() * .8) + p('M24-13l12-5l-3 7l6 4l-14 1z', W, lw() * .7) + o(0, -14, 2.400, 2.400, color() ? '#E0483E' : K, 0),
   };
   return {
@@ -257,6 +270,6 @@ export function peopleKit({ p, o, b, inked, lw, color, part, rest }) {
     lens, beard, overMouth, marks, aid, animalHead, tail, chair, stick, WEAR, HAT,
   };
 }
-export const NEW_WEAR = w('pajamas sweats school gakuran sailor gym suit station hivis scrubs gown chef happi kimono summer knit parka raincoat trench swim'), NEW_HATS = w('chef beanie cap hardhat headband swim');
+export const NEW_WEAR = w('pajamas sweats school gakuran sailor gym suit station hivis scrubs gown chef happi kimono summer knit parka raincoat trench swim police waiter samue'), NEW_HATS = w('chef beanie cap kidcap hardhat headband swim police driver kerchief wabou bare bedhair');
 // New clothes that go over somebody's own trousers or skirt, so those keep their own paint.
 export const OVER_OWN = { knit: ['leg', 'fall'], parka: ['leg'], raincoat: ['leg'], trench: ['leg'] };

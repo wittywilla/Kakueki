@@ -1,6 +1,6 @@
 # Making a case|りっしょう|risshou
 立証|りっしょう|vs|proving a case
-論拠|ろんきょ|n|basis of an argument
+論拠|ろんきょ|n|the reasoning an argument rests on
 反論|はんろん|vs|rebuttal, counterargument
 異議|いぎ|n|formal objection
 異論|いろん|n|differing opinion
@@ -17,8 +17,8 @@
 検証|けんしょう|vs|verification
 反証|はんしょう|vs|evidence against, disproof
 論破|ろんぱ|vs|tearing an argument apart
-釈明|しゃくめい|vs|explaining yourself to critics
-弁明|べんめい|vs|defending what you did
+釈明|しゃくめい|vs|explaining to clear up criticism
+弁明|べんめい|vs|justifying yourself
 言及|げんきゅう|vs|bringing up, touching on
 # Thinking it over|しこう|shikou
 考察|こうさつ|vs|careful study of a question
@@ -44,8 +44,8 @@
 認識|にんしき|vs|awareness, recognition
 # Courts and crime|さいばん|saiban
 訴訟|そしょう|vs|lawsuit
-起訴|きそ|vs|charging in court, prosecution
-告訴|こくそ|vs|pressing charges
+起訴|きそ|vs|indictment by a prosecutor
+告訴|こくそ|vs|victim's criminal complaint to the authorities
 被告|ひこく|n|defendant
 原告|げんこく|n|plaintiff
 判決|はんけつ|n|court ruling
@@ -54,7 +54,7 @@
 容疑|ようぎ|n|suspicion (of a crime)
 拘束|こうそく|vs|restraint, being held
 釈放|しゃくほう|vs|release (of a prisoner)
-懲役|ちょうえき|n|imprisonment with labour (until 2025)
+懲役|ちょうえき|n|imprisonment with labor (until 2025)
 執行猶予|しっこうゆうよ|n|suspended sentence
 冤罪|えんざい|n|being falsely accused or convicted
 窃盗|せっとう|n|theft
@@ -80,7 +80,7 @@
 賠償|ばいしょう|vs|compensation for damage
 慰謝料|いしゃりょう|n|damages for emotional distress
 免除|めんじょ|vs|exemption
-但し書き|ただしがき|n|small-print condition, proviso
+但し書き|ただしがき|n|fine-print condition, proviso
 罰則|ばっそく|n|penal provisions
 合法|ごうほう|adj-na|lawful
 # Government|せいけん|seiken
@@ -89,7 +89,7 @@
 閣僚|かくりょう|n|member of the cabinet
 官僚|かんりょう|n|bureaucrat
 派閥|はばつ|n|faction
-罷免|ひめん|vs|being removed from public office
+罷免|ひめん|vs|dismissal from public office
 公約|こうやく|vs|election promise
 答弁|とうべん|vs|official reply in parliament
 審議|しんぎ|vs|debating a bill
@@ -100,8 +100,8 @@
 自治|じち|n|self-government
 独裁|どくさい|vs|dictatorship
 統治|とうち|vs|ruling, governance
-中枢|ちゅうすう|n|nerve centre
-更迭|こうてつ|vs|sacking and replacing an official
+中枢|ちゅうすう|n|nerve center
+更迭|こうてつ|vs|firing and replacing an official
 # Diplomacy and conflict|がいこう|gaikou
 協定|きょうてい|n|pact, agreement
 批准|ひじゅん|vs|ratification
@@ -135,7 +135,7 @@
 歳出|さいしゅつ|n|annual government spending
 歳入|さいにゅう|n|annual government income
 補助金|ほじょきん|n|subsidy
-関税|かんぜい|n|customs duty
+関税|かんぜい|n|tariff, customs duty
 国債|こくさい|n|government bond
 緊縮|きんしゅく|vs|austerity, tightening belts
 寡占|かせん|n|oligopoly
@@ -147,8 +147,8 @@
 下請け|したうけ|n|subcontractor
 株主|かぶぬし|n|shareholder
 役員|やくいん|n|board member, company officer
-左遷|させん|vs|being shunted to a lesser post
-業績|ぎょうせき|n|how well a business is doing
+左遷|させん|vs|demotion to a lesser post
+業績|ぎょうせき|n|business results; achievements
 収益|しゅうえき|n|earnings
 採算|さいさん|n|making enough to be worthwhile
 経費|けいひ|n|expenses
@@ -157,7 +157,7 @@
 発注|はっちゅう|vs|placing an order
 老舗|しにせ|n|long-established shop
 創業|そうぎょう|vs|founding a business
-不祥事|ふしょうじ|n|corporate scandal
+不祥事|ふしょうじ|n|scandal, misconduct in an organization
 人脈|じんみゃく|n|personal connections, network
 # Projects|しんちょく|shinchoku
 進捗|しんちょく|vs|progress (of work)
@@ -180,15 +180,15 @@
 こなす|こなす|v5|to handle, get through easily
 成し遂げる|なしとげる|v1|to pull off, accomplish
 # Rise and fall|すいい|suii
-変遷|へんせん|vs|changes over the years
-推移|すいい|vs|how something changes over time
+変遷|へんせん|vs|evolution of customs or culture over the years
+推移|すいい|vs|movement of figures or events over time
 変革|へんかく|vs|transformation, sweeping reform
 転換|てんかん|vs|switch, conversion
 契機|けいき|n|what set a change in motion
 発端|ほったん|n|how it all started
-兆し|きざし|n|first sign
-兆候|ちょうこう|n|telltale sign, indication
-衰退|すいたい|vs|decline
+兆し|きざし|n|early sign (often hopeful)
+兆候|ちょうこう|n|warning sign, telltale indication
+衰退|すいたい|vs|decline (of a town, an industry)
 繁栄|はんえい|vs|prosperity
 隆盛|りゅうせい|n|being at the height of success
 滅亡|めつぼう|vs|downfall, ruin
@@ -198,8 +198,8 @@
 加速|かそく|vs|acceleration
 拡散|かくさん|vs|spreading, diffusion
 蔓延|まんえん|vs|spreading out of control
-浸透|しんとう|vs|sinking in, catching on
-波及|はきゅう|vs|knock-on effect
+浸透|しんとう|vs|sinking in, spreading through society
+波及|はきゅう|vs|ripple effect
 激減|げきげん|vs|sharp decrease
 逆転|ぎゃくてん|vs|reversal
 # Literature|ぶんげい|bungei
@@ -224,7 +224,7 @@
 傑作|けっさく|n|masterpiece
 駄作|ださく|n|dud, poor piece of work
 風刺|ふうし|vs|satire
-情緒|じょうちょ|n|mood, atmosphere (of a place)
+情緒|じょうちょ|n|evocative atmosphere; emotions
 余韻|よいん|n|feeling that lingers afterwards
 行間|ぎょうかん|n|between the lines
 # Arts and mastery|げいどう|geidou
@@ -236,7 +236,7 @@
 師匠|ししょう|n|master, teacher of a traditional art
 流派|りゅうは|n|school (of an art)
 稽古|けいこ|vs|training (traditional arts)
-披露|ひろう|vs|showing off to an audience
+披露|ひろう|vs|presenting or performing for an audience
 趣|おもむき|n|quiet charm
 風情|ふぜい|n|charm of a place or season
 粋|いき|adj-na|chic, stylish
@@ -249,15 +249,15 @@
 優雅|ゆうが|adj-na|elegant, graceful
 荘厳|そうごん|adj-na|majestic, sublime
 繊細|せんさい|adj-na|delicate, sensitive
-色彩|しきさい|n|colouring, hues
+色彩|しきさい|n|coloring, hues
 輪郭|りんかく|n|contour
 # Good qualities|ひとがら|hitogara
 人柄|ひとがら|n|what someone's like, good nature
 寛大|かんだい|adj-na|generous, forgiving
 温厚|おんこう|adj-na|mild-mannered
 律儀|りちぎ|adj-na|dutiful, conscientious
-勤勉|きんべん|adj-na|hard-working
-朗らか|ほがらか|adj-na|cheerful, sunny
+勤勉|きんべん|adj-na|diligent, industrious
+朗らか|ほがらか|adj-na|sunny, always smiling
 しとやか|しとやか|adj-na|graceful and quiet (of a woman)
 気さく|きさく|adj-na|easy to talk to, friendly
 無邪気|むじゃき|adj-na|innocent, guileless
@@ -267,7 +267,7 @@
 果敢|かかん|adj-na|bold, daring
 忍耐|にんたい|vs|perseverance
 度胸|どきょう|n|guts, nerve
-器量|きりょう|n|calibre; good looks
+器量|きりょう|n|caliber; good looks
 品格|ひんかく|n|dignity, class
 包容力|ほうようりょく|n|being big-hearted
 義理堅い|ぎりがたい|adj-i|careful to repay kindness
@@ -278,7 +278,7 @@
 横柄|おうへい|adj-na|haughty, bossy
 強情|ごうじょう|adj-na|pig-headed
 気まぐれ|きまぐれ|adj-na|capricious
-卑怯|ひきょう|adj-na|unfair, underhand
+卑怯|ひきょう|adj-na|underhanded and cowardly, playing dirty
 卑劣|ひれつ|adj-na|despicable
 冷酷|れいこく|adj-na|cold-blooded, heartless
 冷淡|れいたん|adj-na|cold, uninterested
@@ -300,7 +300,7 @@
 劣等感|れっとうかん|n|inferiority complex
 優越感|ゆうえつかん|n|sense of superiority
 罪悪感|ざいあくかん|n|sense of guilt
-戸惑い|とまどい|n|not knowing how to react
+戸惑い|とまどい|n|confusion at something unexpected
 未練|みれん|n|not being over someone or something
 哀愁|あいしゅう|n|gentle sadness
 郷愁|きょうしゅう|n|homesickness, nostalgia
@@ -313,7 +313,7 @@
 虚しい|むなしい|adj-i|empty, futile
 切ない|せつない|adj-i|achingly sad, bittersweet
 心細い|こころぼそい|adj-i|uneasy on your own
-もどかしい|もどかしい|adj-i|frustratingly slow
+もどかしい|もどかしい|adj-i|frustrating (when you can't do or say it as you want)
 気まずい|きまずい|adj-i|awkward (atmosphere)
 名残惜しい|なごりおしい|adj-i|sad to say goodbye
 # Movements of the heart|こころ|kokoro
@@ -325,7 +325,7 @@
 懐く|なつく|v5|to become attached to
 嘆く|なげく|v5|to lament, grieve
 哀れむ|あわれむ|v5|to take pity on
-戸惑う|とまどう|v5|to be at a loss
+戸惑う|とまどう|v5|to be thrown, unsure how to react
 ためらう|ためらう|v5|to hesitate, hang back
 怯える|おびえる|v1|to cower, be scared
 ひるむ|ひるむ|v5|to flinch
@@ -365,7 +365,7 @@
 賄う|まかなう|v5|to cover (costs); provide meals
 営む|いとなむ|v5|to run (a business), lead (a life)
 施す|ほどこす|v5|to give (treatment, aid); apply
-築く|きずく|v5|to build up
+築く|きずく|v5|to build up (trust, a fortune) over time
 設ける|もうける|v1|to set up, provide
 定める|さだめる|v1|to lay down, stipulate
 掲げる|かかげる|v1|to hoist, hold up (a goal)
@@ -389,7 +389,7 @@
 陥る|おちいる|v5|to fall into (a bad state)
 陥れる|おとしいれる|v1|to frame, trap (someone)
 暴く|あばく|v5|to expose, disclose
-ほのめかす|ほのめかす|v5|to hint at
+ほのめかす|ほのめかす|v5|to drop hints about (on purpose)
 企てる|くわだてる|v1|to plot
 操る|あやつる|v5|to manipulate, handle
 緩める|ゆるめる|v1|to loosen
@@ -397,15 +397,15 @@
 抑える|おさえる|v1|to hold down, restrain
 強いる|しいる|v1|to force, compel
 高める|たかめる|v1|to raise, enhance
-深める|ふかめる|v1|to deepen
+深める|ふかめる|v1|to deepen (something)
 乱す|みだす|v5|to throw into disorder
 # Ways of telling|かたり|katari
 告げる|つげる|v1|to announce, let know
 説く|とく|v5|to explain persuasively, preach
 諭す|さとす|v5|to gently make someone see reason
 戒める|いましめる|v1|to caution, warn against
-とがめる|とがめる|v1|to tell off, blame
-なじる|なじる|v5|to have a go at, blame angrily
+とがめる|とがめる|v1|to take someone to task, reproach
+なじる|なじる|v5|to lay into, blame angrily
 罵る|ののしる|v5|to hurl abuse at
 けなす|けなす|v5|to run down, put down
 称える|たたえる|v1|to sing the praises of
@@ -413,15 +413,15 @@
 つぶやく|つぶやく|v5|to mutter
 わめく|わめく|v5|to yell, scream
 口ずさむ|くちずさむ|v5|to hum, sing to yourself
-口走る|くちばしる|v5|to blurt out
-漏らす|もらす|v5|to let slip, leak
+口走る|くちばしる|v5|to blurt out in the heat of the moment
+漏らす|もらす|v5|to leak (a secret); let out (a sigh)
 切り出す|きりだす|v5|to broach (a subject)
 言い張る|いいはる|v5|to insist, refuse to back down
 言い渡す|いいわたす|v5|to hand down (a sentence)
 持ちかける|もちかける|v1|to approach with (an offer)
 問いただす|といただす|v5|to press for an answer
-口ごもる|くちごもる|v5|to trip over your words, mumble
-ごまかす|ごまかす|v5|to dodge, cover up, fiddle
+口ごもる|くちごもる|v5|to falter, mumble and trail off
+ごまかす|ごまかす|v5|to dodge, cover up, fudge
 # Statements|げんせつ|gensetsu
 趣旨|しゅし|n|purpose, main idea
 要旨|ようし|n|gist
@@ -431,7 +431,7 @@
 誇張|こちょう|vs|exaggeration
 曲解|きょっかい|vs|twisting someone's meaning
 解釈|かいしゃく|vs|interpretation
-暗示|あんじ|vs|hinting, implying
+暗示|あんじ|vs|symbolic hint (in a story); self-suggestion
 暗黙|あんもく|n|unspoken, tacit
 沈黙|ちんもく|vs|silence, saying nothing
 発言|はつげん|vs|remark, speaking up
@@ -439,7 +439,7 @@
 雑談|ざつだん|vs|small talk
 皮肉|ひにく|n|irony, sarcasm
 口実|こうじつ|n|excuse to do or avoid something
-口論|こうろん|vs|row, quarrel
+口論|こうろん|vs|heated argument, war of words
 論争|ろんそう|vs|controversy
 告白|こくはく|vs|confession
 宣言|せんげん|vs|declaration
@@ -478,14 +478,14 @@
 弔問|ちょうもん|vs|visit to offer condolences
 子孫|しそん|n|descendant
 血縁|けつえん|n|blood ties
-縁談|えんだん|n|marriage proposal, match
+縁談|えんだん|n|offer of an arranged match
 婿|むこ|n|son-in-law, bridegroom
 嫁|よめ|n|bride, daughter-in-law
 扶養|ふよう|vs|supporting a family
 養子|ようし|n|adopted child
 絆|きずな|n|bond between people
 親孝行|おやこうこう|vs|being good to one's parents
-故郷|こきょう|n|one's birthplace, home town
+故郷|こきょう|n|one's birthplace, hometown
 里帰り|さとがえり|vs|going back to your parents' home
 # Problems in society|しゃかいもんだい|shakaimondai
 虐待|ぎゃくたい|vs|abuse, maltreatment
@@ -500,7 +500,7 @@
 多様性|たようせい|n|diversity
 慣習|かんしゅう|n|established custom
 弊害|へいがい|n|harmful side
-悪循環|あくじゅんかん|n|vicious circle
+悪循環|あくじゅんかん|n|vicious cycle
 抗議|こうぎ|vs|protest
 啓発|けいはつ|vs|raising awareness
 奉仕|ほうし|vs|service (to others)
@@ -515,7 +515,7 @@
 干ばつ|かんばつ|n|drought
 軌道|きどう|n|orbit, track
 媒体|ばいたい|n|medium, media
-精密|せいみつ|adj-na|precise (machinery)
+精密|せいみつ|adj-na|high-precision (machines, tests)
 類似|るいじ|vs|being alike, similarity
 普遍的|ふへんてき|adj-na|universal
 相対的|そうたいてき|adj-na|relative (not absolute)
@@ -554,8 +554,8 @@
 # Judging quality|ひょうか|hyouka
 的確|てきかく|adj-na|spot-on, accurate
 明瞭|めいりょう|adj-na|clear, distinct
-簡潔|かんけつ|adj-na|concise
-端的|たんてき|adj-na|straight to the point
+簡潔|かんけつ|adj-na|brief and uncluttered (writing)
+端的|たんてき|adj-na|in a nutshell, stating the main point
 克明|こくめい|adj-na|in vivid detail
 綿密|めんみつ|adj-na|very thorough (plan, survey)
 巧妙|こうみょう|adj-na|clever, ingenious
@@ -563,10 +563,10 @@
 稚拙|ちせつ|adj-na|childish, clumsy (work)
 杜撰|ずさん|adj-na|sloppy, slipshod
 粗末|そまつ|adj-na|poor quality, plain
-貧弱|ひんじゃく|adj-na|meagre, feeble
+貧弱|ひんじゃく|adj-na|meager, feeble
 些細|ささい|adj-na|trivial
 厄介|やっかい|adj-na|burdensome
-過酷|かこく|adj-na|gruelling, harsh
+過酷|かこく|adj-na|grueling, harsh
 悲惨|ひさん|adj-na|tragic, wretched
 切実|せつじつ|adj-na|urgent, deeply felt
 不可欠|ふかけつ|adj-na|indispensable
@@ -611,7 +611,7 @@
 あたかも|あたかも|adv|just as if (literary)
 いかにも|いかにも|adv|typically, every bit
 まして|まして|adv|let alone
-なおさら|なおさら|adv|all the more
+なおさら|なおさら|adv|even more so, for that very reason
 とりわけ|とりわけ|adv|above all, in particular
 ひとえに|ひとえに|adv|all thanks to
 無論|むろん|adv|needless to say
@@ -636,9 +636,9 @@
 堂々と|どうどうと|adv|boldly, with dignity
 毅然と|きぜんと|adv|firmly, standing your ground
 漠然と|ばくぜんと|adv|vaguely
-呆然と|ぼうぜんと|adv|in a daze
+呆然と|ぼうぜんと|adv|stunned, staring blankly
 整然と|せいぜんと|adv|in perfect order
-密かに|ひそかに|adv|secretly
+密かに|ひそかに|adv|inwardly, in secret (feelings, plans)
 故意に|こいに|adv|deliberately (in law)
 強いて|しいて|adv|if I had to say
 努めて|つとめて|adv|making a point of
@@ -654,12 +654,12 @@
 速やかに|すみやかに|adv|promptly
 追って|おって|adv|later on (we'll let you know)
 目下|もっか|adv|right now, at the moment (formal)
-当面|とうめん|adv|for now, for the near future
+当面|とうめん|adv|for the near future, for the time being
 かねて|かねて|adv|for some time now
 かつて|かつて|adv|once, formerly
 随時|ずいじ|adv|any time, as needed
 相次いで|あいついで|adv|one following another
-立て続けに|たてつづけに|adv|in quick succession, one straight after another
+立て続けに|たてつづけに|adv|in quick succession, one right after another
 取り急ぎ|とりいそぎ|adv|just a quick note (letters)
 何卒|なにとぞ|adv|kindly, please (very formal)
 未だに|いまだに|adv|even now, still (surprisingly)
@@ -672,7 +672,7 @@
 一進一退|いっしんいったい|exp|one step forward, one step back
 一朝一夕|いっちょういっせき|exp|(not) overnight
 一目瞭然|いちもくりょうぜん|exp|clear at a glance
-一心不乱|いっしんふらん|exp|completely focused
+一心不乱|いっしんふらん|exp|giving one task your full concentration
 一長一短|いっちょういったん|exp|having pros and cons
 一触即発|いっしょくそくはつ|exp|ready to blow up at any moment
 一部始終|いちぶしじゅう|exp|the whole story
@@ -684,8 +684,8 @@
 四面楚歌|しめんそか|exp|surrounded by enemies
 七転八倒|しちてんばっとう|exp|writhing in agony
 七転び八起き|ななころびやおき|exp|getting up after every fall
-十人十色|じゅうにんといろ|exp|to each their own
-千差万別|せんさばんべつ|exp|all different, no two alike
+十人十色|じゅうにんといろ|exp|everyone has their own tastes and ways
+千差万別|せんさばんべつ|exp|coming in endless varieties
 # Idioms: effort|どりょく|doryoku
 試行錯誤|しこうさくご|exp|trial and error
 切磋琢磨|せっさたくま|exp|friendly rivals pushing each other
@@ -696,8 +696,8 @@
 孤軍奮闘|こぐんふんとう|exp|battling on alone
 初志貫徹|しょしかんてつ|exp|sticking to one's original aim
 有言実行|ゆうげんじっこう|exp|doing what you said you'd do
-自画自賛|じがじさん|exp|blowing your own trumpet
-自業自得|じごうじとく|exp|getting what you deserve
+自画自賛|じがじさん|exp|tooting your own horn
+自業自得|じごうじとく|exp|having only yourself to blame
 自暴自棄|じぼうじき|exp|not caring what happens to you
 自給自足|じきゅうじそく|exp|self-sufficiency
 創意工夫|そういくふう|exp|coming up with clever ideas
@@ -708,7 +708,7 @@
 適材適所|てきざいてきしょ|exp|the right person in the right place
 臨機応変|りんきおうへん|exp|adapting as you go
 用意周到|よういしゅうとう|exp|thoroughly prepared
-無我夢中|むがむちゅう|exp|completely lost in something
+無我夢中|むがむちゅう|exp|carried away, not thinking of anything else
 日進月歩|にっしんげっぽ|exp|advancing day by day
 # Idioms: people|にんげん|ningen
 優柔不断|ゆうじゅうふだん|exp|indecisive
@@ -724,16 +724,16 @@
 喜怒哀楽|きどあいらく|exp|the full range of emotions
 我田引水|がでんいんすい|exp|twisting things to suit yourself
 呉越同舟|ごえつどうしゅう|exp|enemies in the same boat
-満場一致|まんじょういっち|exp|everyone in favour, unanimity
+満場一致|まんじょういっち|exp|everyone in favor, unanimity
 馬耳東風|ばじとうふう|exp|(advice) in one ear and out the other
-単刀直入|たんとうちょくにゅう|exp|getting straight to the point
+単刀直入|たんとうちょくにゅう|exp|asking or saying it straight out, no preamble
 朝令暮改|ちょうれいぼかい|exp|orders that keep changing
 右往左往|うおうさおう|exp|running about in confusion
 首尾一貫|しゅびいっかん|exp|consistent all the way through
 # Idioms: situations|じょうきょう|joukyou
 支離滅裂|しりめつれつ|exp|incoherent
 本末転倒|ほんまつてんとう|exp|getting one's priorities backwards
-五里霧中|ごりむちゅう|exp|having no idea what to do next
+五里霧中|ごりむちゅう|exp|totally in the dark, lost in a fog
 弱肉強食|じゃくにくきょうしょく|exp|survival of the fittest
 危機一髪|ききいっぱつ|exp|by a hair's breadth
 絶体絶命|ぜったいぜつめい|exp|cornered, with no way out
@@ -744,30 +744,30 @@
 意味深長|いみしんちょう|exp|with a hidden, deeper meaning
 起死回生|きしかいせい|exp|coming back from the brink
 起承転結|きしょうてんけつ|exp|four-part story structure
-言語道断|ごんごどうだん|exp|outrageous, unspeakable
+言語道断|ごんごどうだん|exp|unspeakable, beyond all excuse
 竜頭蛇尾|りゅうとうだび|exp|starting strong and fizzling out
 紆余曲折|うよきょくせつ|exp|twists and turns
 千載一遇|せんざいいちぐう|exp|the chance of a lifetime
-因果応報|いんがおうほう|exp|what goes around comes around
+因果応報|いんがおうほう|exp|karma: your deeds come back to you
 諸行無常|しょぎょうむじょう|exp|all things are impermanent
 # The body in phrases|かんようく|kanyouku
 目に余る|めにあまる|exp|to be too much to put up with
 目を引く|めをひく|exp|to catch the eye
 耳を疑う|みみをうたがう|exp|to not believe one's ears
-口を挟む|くちをはさむ|exp|to butt in
-口が滑る|くちがすべる|exp|to let something slip
+口を挟む|くちをはさむ|exp|to break into a conversation
+口が滑る|くちがすべる|exp|to say something you shouldn't by accident
 腹を割る|はらをわる|exp|to speak frankly
 腹をくくる|はらをくくる|exp|to be ready for whatever comes
 胸を張る|むねをはる|exp|to hold one's head high
-頭を抱える|あたまをかかえる|exp|to be at one's wits' end
+頭を抱える|あたまをかかえる|exp|to agonize over a problem
 首をかしげる|くびをかしげる|exp|to be puzzled, doubtful
 肩を持つ|かたをもつ|exp|to take someone's side
 手に負えない|てにおえない|exp|beyond one's control
 足元を見る|あしもとをみる|exp|to take advantage of someone's weak spot
 顔を立てる|かおをたてる|exp|to let someone save face
-舌を巻く|したをまく|exp|to be amazed (by someone's skill)
+舌を巻く|したをまく|exp|to be amazed by someone's skill
 骨が折れる|ほねがおれる|exp|to be hard work
-目を見張る|めをみはる|exp|to be wide-eyed with wonder
+目を見張る|めをみはる|exp|to stare wide-eyed in wonder
 耳に挟む|みみにはさむ|exp|to happen to hear
 鼻にかける|はなにかける|exp|to be puffed up about
 # Phrases adults use|いいまわし|iimawashi
@@ -776,10 +776,10 @@
 気に障る|きにさわる|exp|to get on one's nerves
 水に流す|みずにながす|exp|to let bygones be bygones
 水を差す|みずをさす|exp|to put a damper on
-拍車をかける|はくしゃをかける|exp|to spur on
+拍車をかける|はくしゃをかける|exp|to speed up (a trend, often a bad one)
 白紙に戻す|はくしにもどす|exp|to go back to the drawing board
 棚に上げる|たなにあげる|exp|to ignore your own faults
-釘を刺す|くぎをさす|exp|to give a firm reminder
+釘を刺す|くぎをさす|exp|to warn someone in advance not to
 的を射る|まとをいる|exp|to hit the nail on the head
 一線を画す|いっせんをかくす|exp|to be clearly distinct from
 後ろ髪を引かれる|うしろがみをひかれる|exp|to leave with a heavy heart
@@ -790,14 +790,14 @@
 根も葉もない|ねもはもない|exp|completely made up
 身も蓋もない|みもふたもない|exp|too blunt, killing the conversation
 火に油を注ぐ|ひにあぶらをそそぐ|exp|to add fuel to the fire
-途方に暮れる|とほうにくれる|exp|to have no idea what to do
+途方に暮れる|とほうにくれる|exp|to be at a complete loss, helpless
 # Courtesy and ceremony|れいぎ|reigi
 恐縮|きょうしゅく|vs|I'm much obliged; sorry to trouble you
 配慮|はいりょ|vs|thinking of others' needs
 厚意|こうい|n|someone's kindness to you
 ご無沙汰|ごぶさた|vs|not having been in touch
-拝啓|はいけい|exp|Dear Sir or Madam
-敬具|けいぐ|exp|Yours faithfully
+拝啓|はいけい|exp|formal letter opening
+敬具|けいぐ|exp|formal letter closing (like "Sincerely")
 弊社|へいしゃ|n|our company (humble)
 御社|おんしゃ|n|your company (in speech)
 貴社|きしゃ|n|your company (in writing)
@@ -809,12 +809,12 @@
 敬意|けいい|n|respect, homage
 謝罪|しゃざい|vs|formal apology
 激励|げきれい|vs|cheering someone on, pep talk
-表彰|ひょうしょう|vs|giving an award, honouring
+表彰|ひょうしょう|vs|giving an award, honoring
 多忙|たぼう|adj-na|extremely busy
 辞退|じたい|vs|declining politely
 # Extent and measure|はんい|hani
-比率|ひりつ|n|ratio
-過半数|かはんすう|n|more than half, majority
+比率|ひりつ|n|ratio (of one amount to another)
+過半数|かはんすう|n|majority (over 50%)
 若干|じゃっかん|adv|a few, slightly (formal)
 匹敵|ひってき|vs|being as good as, a match for
 均衡|きんこう|vs|equilibrium
@@ -824,7 +824,7 @@
 満たす|みたす|v5|to satisfy, fill
 網羅|もうら|vs|covering everything
 包括的|ほうかつてき|adj-na|comprehensive
-局地的|きょくちてき|adj-na|localised
+局地的|きょくちてき|adj-na|localized
 皆無|かいむ|adj-na|nil, none at all
 唯一|ゆいいつ|n|the only one
 余剰|よじょう|n|surplus, excess
@@ -846,7 +846,7 @@
 無知|むち|n|ignorance
 博識|はくしき|adj-na|very knowledgeable
 習得|しゅうとく|vs|picking up (a skill), mastering
-育成|いくせい|vs|training up, developing (people)
+育成|いくせい|vs|training, developing (people)
 素質|そしつ|n|natural talent, makings
 凡人|ぼんじん|n|ordinary person, nobody special
 史実|しじつ|n|historical fact

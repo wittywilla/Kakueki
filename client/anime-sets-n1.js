@@ -16,11 +16,15 @@ add('n1oldmap', b(-84, -54, 168, 108, OLD, 1, 2.6) + many(4, i => L(`M-80 ${-38 
   + say(-60, -40, 8, '測量図', FADED) + L('M-78-34h36', 1, FADED) + L('M76 46v-12M76 34l-3 5M76 34l3 5', 1.4, FADED), [86, 56], [0, 40, 60, 0]);
 // One line, drawn by a hand that wasn't holding its breath.
 add('n1wobbly', b(-84, -52, 168, 104, W, 1, 2.6) + [-34, -17, 0, 17, 34].map(y => L(`M-76 ${y}h152`, .8, '#C9C8CC')).join('') + L('M-50-42L-36-8q2 5 5 9t2 8t7 8t2 9t8 8t3 9', 3.2, RED), [86, 54]);
-// A blank train diagram: a pale line for each station, an hour for each tall one. The line of a train is drawn over it.
-const grid = [[-36, '楢沢'], [-18, ''], [0, '月見沢'], [18, ''], [36, '柊']].map(([y, n]) => L(`M-58 ${y}h136`, 1, '#A9BCC6') + (n ? say(-71, y + 2.500, 7, n, INK) : '')).join('') + many(7, i => L(`M${-52 + i * 21}-44v88`, .8, '#CBD6DC'));
+// A blank train diagram: a pale line for each station (only the ends are named, so nobody reads 月見沢 before the story means them to), an hour for each tall one. The line of a train is drawn over it.
+const grid = [[-36, '楢沢'], [-18, ''], [0, ''], [18, ''], [36, '柊']].map(([y, n]) => L(`M-58 ${y}h136`, 1, '#A9BCC6') + (n ? say(-71, y + 2.500, 7, n, INK) : '')).join('') + many(7, i => L(`M${-52 + i * 21}-44v88`, .8, '#CBD6DC'));
 add('n1sheet', b(-84, -52, 168, 104, W, 1, 2.6) + grid, [86, 54]);
 add('n1stroke', L('M-34-36L10 36', 2.8, INK), [30, 40]);
 add('n1cross', SET_PROPS.n1sheet + L('M-34-36L10 36', 2.8, INK) + L('M-36 36L22-36', 2.8, INK), [86, 54]);
+// An old, yellowed sheet with a number beside the crossing, and the crossing itself, very large. Then a black pencil, to lie beside the red one.
+add('n1cross214', SET_PROPS.n1cross.replace(W, '#F3E4C0') + `<ellipse cx="-9.800" cy="3.500" rx="7" ry="7" fill="none" stroke="${INK}" stroke-width="1.400"/>` + say(28, 9, 15, '214人', INK), [86, 54]);
+add('n1crossbig', `<svg x="-86" y="-54" width="172" height="108" viewBox="-86 -54 172 108">` + b(-84, -52, 168, 104, W, 1, 2.6) + `<svg x="-82" y="-50" width="164" height="100" viewBox="-82 -50 164 100">` + L('M-90 8H90M-90-42H90', 1.4, '#A9BCC6') + L('M-62-60v120M0-60v120M62-60v120', 1.1, '#CBD6DC') + L('M-34-55.600L34 55.600', 6, INK) + L('M-45 55.600L45-55.600', 6, INK) + '</svg></svg>', [86, 54]);
+add('n1blackpencil', SET_PROPS.redpencil.replaceAll('#D8323C', '#3B3346'), [30, 13], [-10, 0, 64, 0]);
 const print = (x, y, t) => `<g transform="translate(${x} ${y}) rotate(${t}) scale(.55)" fill="${INK}"><path d="M0-2q8 0 11 8q2 8-5 8q-3 0-6-2q-3 2-6 2q-7 0-5-8q3-8 11-8z"/><ellipse cx="-12" cy="-5" rx="3.800" ry="5.200"/><ellipse cx="-4.500" cy="-11.500" rx="3.900" ry="5.600"/><ellipse cx="4.500" cy="-11.500" rx="3.900" ry="5.600"/><ellipse cx="12" cy="-5" rx="3.800" ry="5.200"/></g>`;
 add('n1pawsheet', SET_PROPS.n1cross + many(8, i => print(-50 + i * 17, (i % 2 ? 8 : -4) + i * 1.5, 84)), [86, 54]);
 add('n1sheetflat', `<g transform="matrix(1 0 -.5 .3 0 0)">${SET_PROPS.n1sheet.replace(/<text.*?<\/text>/g, '')}</g>`, [100, 18]);
@@ -43,11 +47,16 @@ add('n1rulerchip', p('M-70-20H44L52-10l-5 6 7 9v15H-70z', '#F2D27A', 2.6) + many
 add('n1boxlabel', b(-66, -34, 132, 68, '#C08F58', 1, 2.6) + L('M-64-12q60 4 128 0M-64 14q66-5 128 1', 1, '#9C6E3E') + b(-46, -22, 92, 44, W, 1, 2) + `<g transform="rotate(-2)">${say(0, -3, 13, '月見沢分校', INK)}${say(-6, 14, 9, '一のはこ', INK)}</g>`, [68, 36]);
 
 // ---------- Things ----------
+// A ledger bound in dark green cloth: thick, with the edges of its pages showing. Shut, and open in both hands.
+add('n1ledger', p('M-22-27h40l6 5v52h-40l-6-5z', '#2F4F40', 2.4) + p('M-16 25h34v-47l5 4v48h-35z', '#F3E4C0', 1.6) + L('M-13 27.500h35M20.500-19v46', .9, '#B99A6A') + b(-22, -27, 40, 52, '#3F6B57', 1, 2.4) + flat(-21, -26, 7, 50, '#2F4F40') + L('M-14-27v52', 1.2) + b(-9, -18, 22, 15, OLD, 0, 1.4) + L('M-5-13h14M-5-8h10', 1.3, FADED) + p('M18-27l-7 0 7 7zM18 25l-7 0 7-7z', '#2F4F40', 1.2), [25, 31], [0, 24, 74, 0]);
+add('n1ledgeropen', p('M-38-25q19-6 38 1q19-7 38-1l-1 7h-74z', '#F6E7C8', 1.8) + p('M0-19q-20-6-41-2v44q21-4 41 2q20-6 41-2v-44q-21-4-41 2z', '#3F6B57', 2.6) + L('M0-19v44', 5, '#2F4F40') + b(9, -8, 22, 15, OLD, 0, 1.4) + L('M13-3h14M13 2h10', 1.3, FADED), [42, 28], [0, 20, 74, 0]);
+// A clipboard with a slip to be stamped.
+add('n1clipboard', b(-18, -25, 36, 50, '#B98050', 2, 2.4) + b(-14, -19, 28, 40, W, 0, 1.4) + L('M-9-10h18M-9-4h14M-9 2h18', 1.6, M) + b(2, 9, 9, 9, 'none', 0, 1.2) + b(-8, -29, 16, 8, '#AEB9C4', 2, 2), [20, 30], [0, 20, 70, 0]);
 add('n1flask', b(-9, -14, 18, 34, '#3F8F8A', 4, 2.2) + b(-9, -4, 18, 8, '#F6E7C8', 0, 1.4) + b(-10, -25, 20, 13, '#E9E4D8', 3, 2.2) + L('M9-6q9 2 0 14', 2.4), [14, 27], [0, 6, 82, 0]);
 add('n1frameback', b(-34, -25, 68, 50, '#C98F5A', 1, 2.6) + b(-28, -19, 56, 38, '#B98050', 0, 1.6) + [[-28, 0, 90], [28, 0, 90], [0, -19, 0], [0, 19, 0]].map(([x, y, t]) => `<g transform="translate(${x} ${y}) rotate(${t})">${b(-5, -2, 10, 4, '#C3CDD6', 2, 1.2)}</g>`).join('') + p('M-7-8h14l4 24h-22z', '#A06A40', 1.8) + L('M-5-5h10', 1.2), [36, 27]);
 // Notes to himself, in a hand as straight as a timetable, and the newest of them.
 const pin = (x, y, w, h, fill, lines, t = 0) => `<g transform="translate(${x} ${y}) rotate(${t})">` + b(-w / 2, -h / 2, w, h, fill, 1, 1.8) + lines.map((s, i) => say(0, -h / 2 + 11 + i * 10, 7.5, s, INK)).join('') + o(0, -h / 2 + 2, 2, 2, RED, 1) + '</g>';
-add('n1notes', pin(-42, -42, 46, 26, CREAM, ['ガスを', '止める'], -2) + pin(14, -46, 50, 26, W, ['薬は', '朝と夜'], 2) + pin(-40, -6, 50, 26, W, ['ごみ', '火曜日'], 3) + pin(18, -8, 42, 26, '#FFF1B8', ['鍵は', '右の棚'], -3) + pin(-36, 30, 44, 26, '#FFF1B8', ['電気を', '消す'], -2) + pin(20, 32, 54, 36, '#FFD9DC', ['月島さん', '六時半', '線'], 1), [70, 62]);
+add('n1notes', pin(-42, -42, 46, 26, CREAM, ['ガスを', '止める'], -2) + pin(14, -46, 50, 26, W, ['薬は', '朝と夜'], 2) + pin(-40, -6, 50, 26, W, ['燃えるごみ', '火・金'], 3) + pin(18, -8, 42, 26, '#FFF1B8', ['鍵は', '右の棚'], -3) + pin(-36, 30, 44, 26, '#FFF1B8', ['電気を', '消す'], -2) + pin(20, 32, 54, 36, '#FFD9DC', ['月島さん', '六時半', '線'], 1), [70, 62]);
 add('n1notenew', pin(0, 0, 54, 36, '#FFD9DC', ['月島さん', '六時半', '線'], -2), [30, 20]);
 // A photo frame on its face, so only the back and its stand can be seen.
 add('n1framedown', p('M-26 0l6-9h40l6 9z', DARKWOOD, 2.2) + p('M-9-9l3-5h12l3 5z', '#8C5C3A', 1.8) + L('M-19-4h38', 1.2, '#8C5C3A'), [28, 15]);

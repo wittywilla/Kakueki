@@ -807,6 +807,8 @@ AI|artificial intelligence
 気づきます|notice (気づく)
 気づきません|don't notice (気づく)
 店先|shop front
+十五パーセント|fifteen percent
+笑えない|can't laugh (笑うに笑えない: it sounds funny, but it isn't)
 恥ずかしながら|I'm ashamed to say
 カレンダー|calendar
 正確さ|accuracy
@@ -998,3 +1000,7 @@ AI|artificial intelligence
 実際|in practice (実際に)
 接して|treat, deal with (接する)
 美容院|hair salon
+二十種類|twenty kinds
+とて|even (literary form of でも)
+越した|better than (に越したことはない: nothing beats…)
+行われた|was held (行われる)

@@ -41,9 +41,9 @@ haru 150 happy from=here
 - near | はい ！ | {はい Yes}! | えっ ？ … こんにちは ！ | {えっ Huh}? ...{こんにちは Hello}!
 - near | いいえ ！ | {いいえ No}! | えっ ？ … こんにちは ！ | {えっ Huh}? ...{こんにちは Hello}!
 haru happy belly,down
-ハル> ハル です 。 | {です I'm} {ハル Haru}.
+ハル> ハル です 。 | (I) {です am} {ハル Haru}.
 mike proud
-ミケ> ミケ です ！ | {です I'm} {ミケ Mike}!
+ミケ> ミケ です ！ | (I) {です am} {ミケ Mike}!
 * react mike hop
 haru laugh wave,down
 haru offL by=walk in=1.4
@@ -62,7 +62,7 @@ mike 285 shock by=slide in=.3
 * wait .7
 ponkotsu happy lcd=OK
 mike sweat
-ポンコツ3号> ポンコツ です 。 | {です I'm} {ポンコツ Ponkotsu}.
+ポンコツ3号> ポンコツ です 。 | (I) {です am} {ポンコツ Ponkotsu}.
 [platform wide cut=wipe] Maimai the snail comes along, very slowly. Their shell has a tiny cap on it.
 * clock 10:00
 maimai 92 happy
@@ -105,7 +105,7 @@ mike 205 happy by=hop in=.5
 * sound clock-tick
 * wait 1.2
 mike 178 sweat by=walk
-ミケ> … ミケ です 。 | ...{です I'm} {ミケ Mike}.
+ミケ> … ミケ です 。 | ...(I) {です am} {ミケ Mike}.
 * camera in to=mike zoom=1.7 in=1
 * sound page-turn
 * wait 1
@@ -118,44 +118,44 @@ gran 92 happy from=left by=walk in=1.5
 mike plain
 ミケ> こんにちは … | {こんにちは Hello}...
 gran puzzled chin,down
-?> おばあさん | ミケ さん です か ？ | Are you {ミケ Mike}? | ミケ
-- right | はい ！ ミケ です ！ | {はい Yes}! {です I'm} {ミケ Mike}!
+?> おばあさん | ミケ さん です か ？ | {です Are} (you) {ミケ Mike}? | ミケ
+- right | はい ！ ミケ です ！ | {はい Yes}! (I) {です am} {ミケ Mike}!
 - near | こんにちは ！ | {こんにちは Hello}! | はい 、 こんにちは 。 | {はい Yes}, {こんにちは hello}.
-- wrong | いいえ 、 ハル です 。 | {いいえ No}, {です I'm} {ハル Haru}. | ハル さん ！ こんにちは ！ | {ハル Haru}! {こんにちは Hello}!
-&= good | こんにちは 、 ミケ ！ | Hello, Mike! | こんにちは is "hello", and です comes after your name: ミケです, "I'm Mike". Now the whole station knows who Mike is.
+- wrong | いいえ 、 ハル です 。 | {いいえ No}, (I) {です am} {ハル Haru}. | ハル さん ！ こんにちは ！ | {ハル Haru}! {こんにちは Hello}!
+&= good | こんにちは 、 ミケ ！ | Hello, Mike! | こんにちは is "hello", and です comes after your name: ミケです, "(I) am Mike". Now the whole station knows who Mike is.
 ^ 「 ミケ です 。 」 みんな 、 ミケ の 名前[なまえ] が わかりました 。
 [platform wide] Haru, Grandma and Ponkotsu stand in a row and greet Mike.
 haru 44 happy up,down
-gran 124 happy
-ponkotsu 206 happy
-mike 302 puzzled
+gran 116 happy
+ponkotsu 196 happy
+mike 288 puzzled
 ハル> こんにちは 、 ミケ ！ | {こんにちは Hello}, {ミケ Mike}!
-おばあさん> こんにちは 、 ミケ ！ | {こんにちは Hello}, {ミケ Mike}!
+おばあさん> こんにちは 、 ミケ さん ！ | {こんにちは Hello}, {ミケ Mike}!
 ポンコツ3号> こんにちは 、 ミケ ！ | {こんにちは Hello}, {ミケ Mike}!
 * sound sparkle
 mike love
 * react mike hop
-&= oops | ハル です … | I'm Haru... | いいえ is "no", and はい is "yes". Mike said "I'm Haru", so now there are two Harus.
+&= oops | ハル です … | (I) Am Haru... | いいえ is "no", and はい is "yes". Mike said "(I) am Haru", so now there are two Harus.
 ^ 「 いいえ 、 ハル です 。 」 駅[えき] に 、 ハル が 二人[ふたり] います 。
 [platform wide] Grandma and Ponkotsu smile at Mike. The real Haru is standing behind them.
-gran 124 happy
-ponkotsu 206 happy
-mike 302 happy
+gran 116 happy
+ponkotsu 196 happy
+mike 288 happy
 haru 44 happy
-おばあさん> こんにちは 、 ハル ！ | {こんにちは Hello}, {ハル Haru}!
+おばあさん> こんにちは 、 ハル さん ！ | {こんにちは Hello}, {ハル Haru}!
 ポンコツ3号> こんにちは 、 ハル ！ | {こんにちは Hello}, {ハル Haru}!
 * sound record-scratch
 haru shock
-ハル> えっ ？ ハル です か ？ | {えっ Huh}? That's {ハル Haru}?
+ハル> えっ ？ ハル です か ？ | {えっ Huh}? (That) {です is} {ハル Haru}?
 mike sweat
 * wait .8
-ミケ> … いいえ 。 ミケ です 。 | ...{いいえ No}. {です I'm} {ミケ Mike}.
+ミケ> … いいえ 。 ミケ です 。 | ...{いいえ No}. (I) {です am} {ミケ Mike}.
 * react haru laugh
 haru laugh
 &= always
 % … ？ | ...?
-[platform wide time=evening cut=iris] Evening. Everybody has gone home. The newspaper is still on the bench, wide open. Mike tries one more time.
-* noise crickets
+[platform wide cut=iris] Late in the afternoon. Everybody has gone home. The newspaper is still on the bench, wide open. Mike tries one more time.
+* noise wind
 + bench 92 160 100 back
 + x0news 96 84 100 id=news
 kumada 88 sleepy hold,hold pose=sit wear=overcoat hat=flat
@@ -186,10 +186,10 @@ kumada 88 sleepy hold,hold pose=sit wear=overcoat hat=flat
 mike 220 proud
 ミケ> おはよう ！ | {おはよう Good morning}!
 ? ハル が 来[き]ました=来る 。 何[なん] と 言[い]います=言う か 。 | こんにちは ！ | ミケ です 。 | いいえ 。
-= | Everybody at the station says こんにちは to Mike: Haru, Ponkotsu, Maimai and Grandma. It's "hello". | Here comes Haru. What do you say? | Hello! | I'm Mike. | No.
+= | Everybody at the station says こんにちは to Mike: Haru, Ponkotsu, Maimai and Grandma. It's "hello". | Here comes Haru. What do you say? | Hello! | (I) am Mike. | No.
 ^ みんな 、 ミケ に 「 こんにちは ！ 」 と 言[い]いました 。
-? ミケ は 、 何[なん] と 言[い]いました=言う か 。 | ミケ です 。 | ハル です 。 | ポンコツ です 。
-= | Put です after your name. ミケです is "I'm Mike". Try it with your own name! | How does Mike say "I'm Mike"? | I'm Mike. | I'm Haru. | I'm Ponkotsu.
+? ミケ の 名前[なまえ] です 。 何[なん] と 言[い]います=言う か 。 | ミケ です 。 | ハル です 。 | ポンコツ です 。
+= | Put です after your name. ミケです is "(I) am Mike". Try it with your own name! | Mike says their own name. What do they say? | (I) am Mike. | (I) am Haru. | (I) am Ponkotsu.
 ^ 名前[なまえ] の あと に 、 「 です 」 と 言[い]います 。
 ? だれ が 、 「 こんにちは 」 と 言[い]いません=言う でした か 。 | クマ | ハル | マイマイ
 = bear | The one on the bench never said こんにちは. Behind the newspaper, there's a bear, fast asleep. | Who never said hello? | The bear | Haru | Maimai

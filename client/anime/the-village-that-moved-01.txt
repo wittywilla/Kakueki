@@ -41,6 +41,8 @@
 @ word いってきます | I'm off (and I'll be back)
 @ word おじゃまします | said when you enter somebody's home
 @ word ごめんください | hello? is anyone home?
+@ word お鍋[なべ] | a pot
+@ word 通[とお]り抜[ぬ]けた | passed through
 [xn2lakebed wide time=dawn] The bottom of a drained lake, at dawn. Old stone walls, a gatepost, and stone steps leading up to the hills. Not one house.
 * noise wind
 * wait 1.2
@@ -94,7 +96,7 @@ mio 112 plain by=walk
 * wait .6
 fumi shock
 * sound record-scratch
-久田> ちょっと ！ あなた 、 今[いま] … 壁[かべ] を 通[とお]った=通る わ よ 。 | Hold on! Did you just... walk through the wall?
+久田> ちょっと ！ あなた 、 今[いま] … 壁[かべ] を 通[とお]り抜[ぬ]けた=通り抜ける わ よ 。 | Hold on! Did you just... walk through the wall?
 mio shock
 永瀬> えっ 。 | What?
 * wait .8
@@ -102,7 +104,7 @@ mio shock
 rikukun 248 smug cross
 mio 100 sweat
 リク> 玄関[げんかん] は 、 あっち 。 壁[かべ] から 入[はい]る なんて 、 失礼[しつれい] だ よ 。 | The front door's over there. It's rude to come in through the wall.
-永瀬> す=する 、 すみません 。 | S-sorry.
+永瀬> す 、 すみません 。 | S-sorry.
 * wait .6
 [xn2lakebed wide] Nagase has gone all the way round to the doorstep, and knocks on nothing at all.
 + xn2housea 140 196 104 back
@@ -177,7 +179,7 @@ mio puzzled
 杉森> 四十年[よんじゅうねん] 前[まえ] 、 ここ に は 、 三十軒[さんじゅっけん] の 家[いえ] が あった=ある 。 ダム が できる こと に なって 、 村[むら] ごと 、 山[やま] の 上[うえ] へ 引[ひ]っ越[こ]した=引っ越す 。 | Forty years ago there were thirty houses here. Then it was decided to build a dam, and we moved up the hill, the whole village at once.
 永瀬> … 反対[はんたい] した=する 人[ひと] は 、 いなかった=いる ん です か 。 | ...Wasn't anybody against it?
 sugimori sad
-杉森> いた=いる 。 … いた=いる が 、 最後[さいご] に 印鑑[いんかん] を 押[お]した=押す の は 、 村長[そんちょう] だった=です 私[わたし] だ 。 | There were people. ...There were, but in the end the one who signed was the mayor. Me.
+杉森> いた=いる 。 … いた=いる が 、 最後[さいご] に 印鑑[いんかん] を 押[お]した=押す の は 、 村長[そんちょう] だった=だ 私[わたし] だ 。 | There were people. ...There were, but in the end the one who signed was the mayor. Me.
 * wait 1
 sugimori plain
 杉森> それ より 、 ここ を 見[み]なさい=見る 。 | Never mind that. Look here.
@@ -234,10 +236,10 @@ rikukun 262 happy
 * wait .8
 &= always
 % 四時[よじ] の サイレン | The Four O'Clock Siren
-[xn2lakebed wide] Everybody's outside now. Nagase unfolds the notice, and the three of them gather in front of her.
+[xn2lakebed wide] Everybody's outside now. Nagase unfolds the notice, with the writing toward herself, and the three of them gather in front of her.
 * clock 15:55
 * noise wind
-mio 46 sweat hold=xn2dry,both
+mio 46 sweat hold=xn2dryback,both
 fumi 160 happy
 sugimori 228 plain
 rikukun 288 happy
@@ -256,14 +258,14 @@ sugimori 168 plain
 rikukun 226 sad
 * sound ferry-horn
 * wait 1.2
-久田> あら 、 もう 時間[じかん] 。 … お鍋[なべ]=鍋 の ふた 、 閉[し]めた=閉める かしら 。 | Oh, is it time already? ...Did I put the lid back on the pot?
-リク> おばあちゃん 、 お鍋[なべ]=鍋 、 ない よ 。 | There isn't a pot.
+久田> あら 、 もう 時間[じかん] 。 … お鍋[なべ] に ふた 、 した=する かしら 。 | Oh, is it time already? ...Did I put the lid back on the pot?
+リク> おばあちゃん 、 お鍋[なべ] 、 ない よ 。 | There isn't a pot.
 久田> 気持[きも]ち の 問題[もんだい] よ 。 | It's the thought that counts.
 * wait .8
 [xn2lakebed wide time=evening] At the bottom of the steps, all three turn round and bow to the empty ground.
-fumi 120 plain pose=bow face=-1
-sugimori 210 plain pose=bow face=-1
-rikukun 290 plain pose=bow face=-1
+fumi 120 sleepy pose=bow face=-1
+sugimori 210 sleepy pose=bow face=-1
+rikukun 290 sleepy pose=bow face=-1
 * noise none
 * wait .8
 久田> いってきます 。 | I'm off. Back soon.
@@ -282,7 +284,7 @@ mio C sad
 mio 120 plain down,ear hold=phone,r
 * sound phone-ring
 * wait 1
-永瀬> 所長[しょちょう] 、 出[で]ない=出る な 。 もう 、 帰[かえ]った=帰る きり か 。 | He isn't answering. I suppose he went home, and that was that.
+永瀬> 所長[しょちょう] 、 出[で]ない=出る な 。 朝[あさ] 、 電話[でんわ] を 切[き]った=切る きり だ 。 | He isn't answering. Not a word since he hung up this morning.
 * wait .8
 mio puzzled
 永瀬> … ん ？ | ...Hm?

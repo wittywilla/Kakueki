@@ -35,7 +35,7 @@ The bear is not Kumada, who has a name, a job and another voice.
 - It's always platform 2, and the bench is at the far end. The newspaper is the えき新聞, which doesn't exist.
 - Episode 1 is a fine day late in the year, and episode 2 the day after. It snows at the end of episode 2. Episode 3 is in deep winter, and episode 4 ends when the cherry blossoms fall.
 - The red scarf and the dotted quilt are Grandma's. The bear folds both when they leave.
-- Haru wears a coat in the snow. Grandma doesn't need one.
+- Haru wears a green padded coat in the snow. The person behind the newspaper is the one in blue. Grandma doesn't need one.
 - Nobody tells Mike it's a bear. At the end of season 1, Mike knows.
 
 **Japanese to check**, since no native speaker has read it
