@@ -4,7 +4,8 @@ import { LEVELS } from './talks.js';
 import { tutorNote } from './tutor.js';
 import { stationScene, timeText, DEST, lightAt } from './station-scene.js';
 import { PEOPLE } from './station-people.js';
-import { WHO, nextTrains, partOf } from './station-life.js';
+import { PLACES, WHO, nextTrains, partOf } from './station-life.js';
+import { stationDecor } from './station-goods.js';
 import { onlyJa, setOnlyJa, chooseLevel, LEVEL_NAMES, WORDS, whenJa, trainsJa, awayJa, calledJa } from './station-ja.js';
 import { talk, W, busy, faceOf, nameOf, memory, remember, levelNow, talksHere, moment } from './station-talk.js';
 import { trainSound, hello, munch, walksOff, background, backgroundAt } from './station-sound.js';
@@ -18,11 +19,10 @@ const tutorJa = l => ['N2', 'N1'].includes(l) && h('details.tutor', { open: true
 let lastCame = 0; // when somebody last came over, for as long as the app is open
 
 export function stationPage(page) {
-  const extras = []; // activities go here: see my-station-places.md
-  const ja = onlyJa(), noteFor = l => (ja ? tutorJa(l) : tutorNote(l)), put = (el, text) => { if (el.dataset.now === text) return; el.dataset.now = text; fill(el, ja ? jp(text) : text); };
+  const ja = onlyJa(), decor = stationDecor(PLACES, ja), { extras } = decor, noteFor = l => (ja ? tutorJa(l) : tutorNote(l)), put = (el, text) => { if (el.dataset.now === text) return; el.dataset.now = text; fill(el, ja ? jp(text) : text); };
   page.classList.add('stationpage'); page.classList.toggle('only-ja', ja); document.body.classList.add('at-station');
   const people = h('ul.st-list'), away = h('ul.st-away'), awayBox = h('details.st-gone', h('summary', W('out', 'Out just now')), away), trains = h('p.st-trains'), when = h('p.muted.st-when'), visitor = h('div.st-visitor', { role: 'status' }), strip = h('div.st-strip', trains, visitor), desk = h('div.st-desk'), rows = new Map(); let talking = null, alive = true, timers = [];
-  const scene = stationScene({ line: levelNow(), extras, onTap: id => start(id), onChange: () => draw(), onTrain: what => !talking && trainSound(what) });
+  const scene = stationScene({ line: levelNow(), things: decor.things, extras, onTap: id => start(id), onChange: () => draw(), onTrain: what => !talking && trainSound(what) });
   const nowFor = id => { const s = scene.now(id), d = scene.day(); return { seg: s, do: s.do, m: scene.minute(), season: d.season, key: d.key }; };
 
   // For a problem report: the season and light, and which conversation. Only the app's own names for things, never what somebody told anyone here.
@@ -62,7 +62,7 @@ export function stationPage(page) {
   // Turning English off or on draws the page again in the other language.
   const only = h('button.st-only', { type: 'button', role: 'switch', 'aria-checked': String(ja), onclick: () => { setOnlyJa(!ja); leave(); stationPage(page); page.querySelector('.st-only').focus({ preventScroll: true }); } }, h('i', { 'aria-hidden': 'true' }), h('span', h('b', { lang: 'ja' }, jp('日本語[にほんご] だけ')), !ja && h('small', 'Japanese only')));
   if (ja) { scene.el.setAttribute('aria-label', '駅の絵。矢印キーで左右に動きます。'); scene.el.lang = 'ja'; }
-  fill(page, h('header.st-head', h('div', h('h1', W('title', 'My Station')), when), h('div.st-opts', level, only)), scene.el, h('div.st-under', strip, desk, list, note)); scene.start(); draw(); spot(); const clockTick = setInterval(() => !document.hidden && draw(), 20000);
+  fill(page, h('header.st-head', h('div', h('h1', W('title', 'My Station')), when), h('div.st-opts', level, only)), scene.el, h('div.st-under', strip, desk, list, decor.button, note)); scene.start(); draw(); spot(); const clockTick = setInterval(() => !document.hidden && draw(), 20000);
   const leave = () => { alive = false; background(null); scene.stop(); timers.forEach(clearTimeout); clearInterval(clockTick); document.body.classList.remove('at-station'); removeEventListener('hashchange', leave); }; setTimeout(() => alive && addEventListener('hashchange', leave));
 }
 // The way in from the map.

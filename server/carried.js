@@ -1,7 +1,7 @@
 // Progress on its way from one Kakueki to another: reading the file, and combining two lots of it without losing or doubling anything.
 // A server uses this, and so does the app that carries everything, so both always agree. server/JOINING.md describes it exactly.
 import { LEVELS } from './content.js';
-import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../client/shop.js';
+import { SHOP, WORN, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../client/shop.js';
 import { TIERS, LINE_TIMES, RUN_POINTS, RUNS_A_DAY } from '../client/express-rules.js';
 import { rowOf, MOST_WATCHED } from '../client/watched-rules.js';
 export const FORMAT = 1;
@@ -16,12 +16,13 @@ const OK = {
   writing: w => str(w.item) && int(w.stage, 0, 3) && int(w.clean, 0, 99) && int(w.tries, 0, 1e6) && time(w.ts),
   wallet: w => str(w.key) && /^(tap|goal|streak|gift|buy|scene|express):./.test(w.key) && int(w.amount, -1e6, 1e6) && time(w.ts),
   express: x => str(x.scope, 60) && int(x.tier, -1, 3) && int(x.runs, 1) && time(x.last) && ['even', 'final', 'par', 'board'].every(k => orNull(x[k], int)) && orNull(x.splits, s => Array.isArray(s) && s.length > 0 && s.length < 50 && s.every(n => int(n))) && (x.even === null) === (x.splits === null) && (x.even === null || (x.final !== null && x.par > 0)),
+  rooms: r => str(r.place, 20) && typeof r.name === 'string' && r.name.length <= 40 && thing(r.look) && Array.isArray(r.things) && r.things.length <= 300 && time(r.ts),
   exams: e => LEVELS.includes(e.level) && time(e.ts) && int(e.seconds, -2147483648, 2147483647) && thing(e.result) && int(e.result.right) && int(e.result.count) && orNull(e.result.estimate, estimate) && Array.isArray(e.result.detail) && e.result.detail.every(d => thing(d) && str(d.id) && typeof d.ok === 'boolean'),
 };
-export const FIELDS = { cards: 'item skill s d last due reps lapses rating', reviews: 'id item skill rating ts gap source', journeys: 'id best total times last', scenes: 'id ending times last', watched: 'id what v ts', writing: 'item stage clean tries ts', wallet: 'key amount ts', express: 'scope tier even final par splits board runs last', exams: 'id level ts seconds result' };
-export const ID = { cards: r => r.item + '\n' + r.skill, reviews: r => r.id, journeys: r => r.id, scenes: r => r.id + '\n' + r.ending, watched: r => r.id + '\n' + r.what, writing: r => r.item, wallet: r => r.key, express: r => r.scope, exams: r => r.id };
+export const FIELDS = { cards: 'item skill s d last due reps lapses rating', reviews: 'id item skill rating ts gap source', journeys: 'id best total times last', scenes: 'id ending times last', watched: 'id what v ts', writing: 'item stage clean tries ts', wallet: 'key amount ts', express: 'scope tier even final par splits board runs last', rooms: 'place name look things ts', exams: 'id level ts seconds result' };
+export const ID = { cards: r => r.item + '\n' + r.skill, reviews: r => r.id, journeys: r => r.id, scenes: r => r.id + '\n' + r.ending, watched: r => r.id + '\n' + r.what, writing: r => r.item, wallet: r => r.key, express: r => r.scope, rooms: r => r.place, exams: r => r.id };
 // More than anyone could need, and little enough that a made-up file can't fill a server.
-export const MOST = { cards: 60000, reviews: 500000, journeys: 5000, scenes: 5000, watched: MOST_WATCHED, writing: 20000, wallet: 40000, express: 5000, exams: 5000 };
+export const MOST = { cards: 60000, reviews: 500000, journeys: 5000, scenes: 5000, watched: MOST_WATCHED, writing: 20000, wallet: 40000, express: 5000, rooms: 50, exams: 5000 };
 // Things that came from a progress file (progress-file.js) and haven't been done here yet. They give no points and no stamps, wherever they're taken next.
 export const markOf = { writing: w => 'w:' + w.item, journeys: j => 'j:' + j.id, scenes: s => 's:' + s.id + ':' + s.ending };
 const MARKED = Object.keys(markOf), readMarks = list => list === undefined || (Array.isArray(list) && list.length <= 30000 && list.every(m => str(m, 410) && /^[wjs]:./.test(m)));
@@ -35,10 +36,11 @@ export function readBackup(text, fail) {
   const own = f.app !== undefined; // a server's file has no wallet: its points are worked out again from what was studied
   if (!thing(f.settings) || !thing(f.scenes) || (own && !Array.isArray(f.wallet)) || !['cards', 'reviews', 'journeys', 'exams', 'writing'].every(k => Array.isArray(f[k]) && f[k].every(thing))) throw broken();
   if (!['watched', 'express'].every(k => f[k] === undefined || Array.isArray(f[k]))) throw broken(); // older files have neither
+  if (f.rooms !== undefined && !Array.isArray(f.rooms)) throw broken(); // nor do files from before My Room
   let exams; try { exams = f.exams.map((e, i) => ({ ...e, id: i + 1, result: JSON.parse(e.result) })); } catch { throw broken(); }
   if (!readMarks(f.brought)) throw broken();
   const scenes = []; for (const [id, ends] of Object.entries(f.scenes)) { if (!thing(ends)) throw broken(); for (const [ending, times] of Object.entries(ends)) scenes.push({ id, ending, times, last: 0 }); }
-  const raw = { cards: f.cards, reviews: f.reviews, journeys: f.journeys, scenes, watched: f.watched || [], writing: f.writing, express: f.express || [], exams, wallet: own ? f.wallet : [] }, rows = {};
+  const raw = { cards: f.cards, reviews: f.reviews, journeys: f.journeys, scenes, watched: f.watched || [], writing: f.writing, express: f.express || [], rooms: f.rooms || [], exams, wallet: own ? f.wallet : [] }, rows = {};
   for (const [n, list] of Object.entries(raw)) {
     if (list.length > MOST[n]) throw fail('There\'s more in this file than Kakueki can take in, so nothing has changed.', 'big');
     if (!list.every(r => thing(r) && OK[n](r)) || new Set(list.map(ID[n])).size !== list.length) throw broken();
@@ -54,6 +56,7 @@ export const allowed = body => Object.entries(body).filter(([k, v]) => Object.ha
 // Which of two rows stays: the first of these that differs decides, and the higher one wins. So the order they come in never matters.
 const RANK = {
   cards: c => [c.s, c.last, c.due, c.reps, c.lapses, c.rating, c.d], writing: w => [w.stage, w.ts, w.clean, w.tries], exams: () => [], reviews: () => [], wallet: () => [],
+  rooms: r => [r.ts, JSON.stringify([r.name, r.look, r.things])], // the newest arrangement
   journeys: j => [j.best / Math.max(j.total, 1), j.total, j.best], scenes: () => [], watched: w => [w.ts], express: x => [-(x.even ?? Infinity), x.tier],
 };
 const beats = (a, b) => { for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i] > b[i]; return false; };
@@ -77,7 +80,7 @@ export const pointsOf = rows => rows.reviews.length * EARN.answer + (rows.journe
 export function combine(mine, theirs, { moves = new Map(), now = Date.now() } = {}) {
   const to = id => { const b = moves.get(id); return b && b !== '-' ? b : id; }, out = {}, came = {}, past = ts => Math.min(ts, now);
   came.cards = theirs.rows.cards.map(c => ({ ...c, item: to(c.item), last: past(c.last) })); came.reviews = theirs.rows.reviews.map(r => ({ ...r, item: to(r.item), ts: past(r.ts) })); came.writing = theirs.rows.writing.map(w => ({ ...w, item: to(w.item), ts: past(w.ts) }));
-  came.journeys = theirs.rows.journeys.map(j => ({ ...j, id: to('j:' + j.id).slice(2), last: past(j.last) })); came.scenes = theirs.rows.scenes.map(s => ({ ...s, id: to('s:' + s.id).slice(2), last: past(s.last) })); came.watched = theirs.rows.watched.map(w => ({ ...w, ts: past(w.ts) })); came.express = theirs.rows.express.map(x => ({ ...x, board: null, last: past(x.last) })); came.exams = theirs.rows.exams.map(e => ({ ...e, ts: past(e.ts) }));
+  came.journeys = theirs.rows.journeys.map(j => ({ ...j, id: to('j:' + j.id).slice(2), last: past(j.last) })); came.scenes = theirs.rows.scenes.map(s => ({ ...s, id: to('s:' + s.id).slice(2), last: past(s.last) })); came.watched = theirs.rows.watched.map(w => ({ ...w, ts: past(w.ts) })); came.express = theirs.rows.express.map(x => ({ ...x, board: null, last: past(x.last) })); came.rooms = theirs.rows.rooms.map(r => ({ ...r, ts: past(r.ts) })); came.exams = theirs.rows.exams.map(e => ({ ...e, ts: past(e.ts) }));
   for (const [n, rows] of Object.entries(came)) { const all = new Map(mine[n].map(r => [keyOf(n, r), r])); for (const r of rows) { const k = keyOf(n, r), had = all.get(k); all.set(k, had ? join(n, had, r) : r); } out[n] = [...all.values()]; }
   if (out.exams.length > mine.exams.length) { let id = mine.exams.reduce((n, e) => Math.max(n, e.id), 0); const old = new Set(mine.exams); out.exams = out.exams.map(e => (old.has(e) ? e : { ...e, id: ++id })); }
   // Something done on either side counts as done. For writing it's the row that stays that says where it came from.
@@ -91,13 +94,13 @@ export function combine(mine, theirs, { moves = new Map(), now = Date.now() } = 
   out.wallet = [...purse.values()]; let left = pointsOf(out); for (const w of bought.sort((a, b) => a.ts - b.ts || (a.key < b.key ? -1 : 1))) if (!purse.has(w.key)) { const cost = Math.min(-worth(w.key, w.amount), Math.max(0, left)); left -= cost; put(w.key, cost ? -cost : 0, w.ts); }
   out.wallet = [...purse.values()]; return out;
 }
-export const nothing = () => ({ cards: [], reviews: [], journeys: [], scenes: [], watched: [], writing: [], wallet: [], express: [], exams: [], brought: [] });
-// Settings: what's here stays, and the other side fills the gaps. In a replacement it's the other way round. A hat or a card design needs to be owned.
+export const nothing = () => ({ cards: [], reviews: [], journeys: [], scenes: [], watched: [], writing: [], wallet: [], express: [], rooms: [], exams: [], brought: [] });
+// Settings: what's here stays, and the other side fills the gaps. In a replacement it's the other way round. Anything Mike wears, or the card has, needs to be owned.
 export function settle(mine, theirs, wallet, replace) {
   const own = new Set(wallet.filter(w => /^(buy|gift):/.test(w.key)).map(w => w.key.split(':')[1])), other = Object.fromEntries(allowed(theirs)), worn = {}; delete other.course; delete other.courseAsked; delete other.lessons;
-  for (const x of SHOP) if (theirs[x.type] === x.id && (x.price === 0 || own.has(x.id))) worn[x.type] = x.id; Object.assign(other, worn);
-  const all = replace ? { ...mine, ...other } : { ...other, ...mine }; for (const t of ['hat', 'design']) if (all[t] && !SHOP.some(x => x.type === t && x.id === all[t] && (x.price === 0 || own.has(x.id)))) delete all[t]; return all;
+  for (const x of SHOP) if (WORN.includes(x.type) && theirs[x.type] === x.id && (x.price === 0 || own.has(x.id))) worn[x.type] = x.id; Object.assign(other, worn);
+  const all = replace ? { ...mine, ...other } : { ...other, ...mine }; for (const t of WORN) if (all[t] && !SHOP.some(x => x.type === t && x.id === all[t] && (x.price === 0 || own.has(x.id)))) delete all[t]; return all;
 }
 // A few numbers to show someone before they choose.
 export const sum = rows => ({ words: rows.cards.filter(c => c.skill === 'recognise').length, answers: rows.reviews.length, days: rows.wallet.filter(w => w.key.startsWith('tap:')).length, points: pointsOf(rows), last: Math.max(0, rows.cards.reduce((n, c) => Math.max(n, c.last), 0), rows.writing.reduce((n, w) => Math.max(n, w.ts), 0), rows.exams.reduce((n, e) => Math.max(n, e.ts), 0)) || null });
-export const some = rows => ['cards', 'reviews', 'journeys', 'scenes', 'watched', 'writing', 'express', 'exams', 'wallet'].some(n => rows[n].length > 0);
+export const some = rows => ['cards', 'reviews', 'journeys', 'scenes', 'watched', 'writing', 'express', 'exams', 'rooms', 'wallet'].some(n => rows[n].length > 0);

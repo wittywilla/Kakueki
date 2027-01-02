@@ -46,6 +46,7 @@ export const setting = k => S.settings[k] ?? { furigana: 'smart', romaji: false,
 export const cardKey = (item, skill) => item + '\n' + skill;
 export const card = (item, skill = 'recognise') => S.cards.get(cardKey(item, skill));
 export const known = id => { const c = card(id); return !!c && c.rating > 1; };
+export const era = () => S.data?.era || '', ours = r => (r.era || '') === era();
 
 export async function api(path, body) {
   const r = await fetch('/api/' + path, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {});

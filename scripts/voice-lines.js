@@ -6,7 +6,7 @@ import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/
 import { spokenRounds } from '../client/ride-rounds.js';
 import { vendingLines } from './vending-lines.js';
 import { voiceKey } from '../server/recordings.js'; import { ANIME } from '../client/anime-list.js'; import { parseStories } from '../client/story-text.js';
-import { voiceKey } from '../server/recordings.js'; import { PEOPLE } from '../client/station-people.js'; import { linesOf } from '../client/station-pick.js';
+import { PEOPLE } from '../client/station-people.js'; import { linesOf } from '../client/station-pick.js';
 const ja = s => /[ぁ-ヶ一-龠]/.test(s || '');
 export const toKata = s => s.replace(/[ぁ-ゖ]/g, x => String.fromCharCode(x.charCodeAt(0) + 96));
 export async function voiceLines(c) {
