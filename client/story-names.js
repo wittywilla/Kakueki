@@ -38,6 +38,9 @@ export const PROPS = w(`
   n3notes n3mikan n3mikanbag n3case n3casemikan n3futons n3spill
   n3ringing n3number n3phonetable n3phoneoff n3handset n3watercup
   n3letternew n3letterold n3tissues
+  n3seatickets n3slipper n3micstand n3party n3ricecooker
+  n3cookersmall n3cookeropen
+  n3notebook n3pencilcase n3pencilnote n3log
 `);
 export const HELD = w(`
   box key mop phone umbrella cake camera clock photo pudding onigiri jug bill paper blank book club fork spoon bag suitcase plant lantern daruma bonsai trash bird crow roomba scales robot sign
@@ -45,7 +48,7 @@ export const HELD = w(`
   brush teabowl shogi fan wallet coin hammer chopsticks sockblack basket papers receipt phonering scissors remote stamp card calculator shards paperball mikan bowl tin wilt cakebox slip radish
   dumbbell stopwatch salt alarm alarmring coffee devil oldphoto classphoto resignation oldticket
   openbook stampbook sketchbook memo form formsealed formblank namelist trainplan resignback papercup papercuphot hanko taiyaki ruler redpencil envelope
-  n3redumbrella n3redheld n3sign n3mikan n3mikanbag n3number n3handset n3watercup n3tissues
+  n3redumbrella n3redheld n3sign n3mikan n3mikanbag n3number n3handset n3watercup n3tissues n3seatickets n3slipper n3ricecooker n3cookersmall n3pencilcase n3letternew n3letterold
 `);
 // Limits, so that one file can't slow down everyone who opens it.
 export const MAX = { file: 300000, line: 700, stories: 60, scenes: 90, steps: 400, lines: 320, figures: 8, props: 24, asks: 14, cast: 24, words: 300, options: 4, choices: 4, title: 80, text: 200, english: 320, note: 500, wait: 10, problems: 50 };
