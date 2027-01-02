@@ -1,6 +1,6 @@
-# Reaching a Kakueki server from away (a trial)
+# Reaching a Kakueki server from away
 
-This is a trial. Nothing else in Kakueki uses it, and no app or server turns it on. It shows that a device can reach a Kakueki server from anywhere, straight from device to device, with the app's pages, sign-in, saved answers and voice unchanged.
+Ordinary servers and apps don't have this yet, and never mention it. It still needs a test with real routers and phones (`ROUTER-TEST.md`). It shows that a device can reach a Kakueki server from anywhere, straight from device to device, with the app's pages, sign-in, saved answers and voice unchanged.
 
 ```
 the app's web view ── away ══ encrypted, by the shortest way there is ══ home ── the Kakueki server
@@ -8,7 +8,7 @@ the app's web view ── away ══ encrypted, by the shortest way there is �
 ```
 
 - **home** runs beside the server. It has its own key and a list of approved devices, and answers nobody else.
-- **away** runs in the app. It gives the app an address on the device itself, `http://127.0.0.1:…`, and passes the requests on.
+- **away** runs in the app. In the full app it opens nothing on the device: the app hands it each request (`src/talk.rs`). In the first trial it gave the app an address on the device itself, `http://127.0.0.1:…`, and a web view of the server's own pages, such as Kakueki Lite, would still need that.
 - **meet** is a meeting point on this computer, for the tests. A real one would be [iroh](https://github.com/n0-computer/iroh)'s own relay program, with https.
 
 **For now the plan is to have no meeting point.** The server's owner opens one port on their router, and says where that is with `--out name:port`. Devices learn it at home and connect straight to it when they're away. The meeting point stays in the trial because a public one may come later.
@@ -49,14 +49,23 @@ The tests use this computer only: every socket is at `127.0.0.1`, the only name 
 6. **The server side says which device is asking** (`x-kakueki-device`), and drops anything that arrived claiming to.
 7. **Downloads over 20 MB wait for a direct path**, such as the full voice. This goes by the size the server announces. Uploads aren't limited, because someone's whole progress can be 40 MB, so the meeting point needs a speed limit that allows for that.
 
-## What a real one still needs
+## In the server and the apps
 
-- **Sign-in limits for each device.** The server counts wrong passwords by address, and through this every device has the same one. So one device's wrong guesses slow down everyone. The server should count by rule 6's name instead.
-- **A mark on requests that came this way.** To the server they look local, so it must not take the address as proof that someone is at home.
-- **Opening the port for the owner**, if they ask for it. iroh can (`portmapper`), but it's off here because nothing here could test it.
-- **Notices when it can't work.** The server notes when each device last connected from away (`away` in the list), so an owner can be told that it never has.
-- **Keys in the Keychain and Android's Keystore**, not in a file.
-- **`https` on the meeting point**, with its UDP port 7842 on, or direct connections will often fail.
-- **The app telling the page when the server is back**, with an `online` event. The phone itself was never offline, so the page can't know.
+- **The server** starts `kakueki-remote serve` if `KAKUEKI_REMOTE` has the path of this program (`server/remote.js`). Without it there's no setting, no route and no `remote` in any answer. With it, it's still off until the owner turns it on, with their password.
+- **The router** is asked to open a port only if the owner asks for that, with UPnP (`src/router.rs`). It's always the same port, because devices that are away couldn't find a new one. It's closed again when the owner turns this off, and runs out by itself two hours after the computer stops. Routers that only know NAT-PMP or PCP aren't asked.
+- **Requests that came this way** carry a secret that only this program and the server know. They may only do what syncing needs, not open pages or manage the server. Wrong passwords are counted for each device.
+- **Phones** get it with `mobile/tools/remote.sh ios` or `mobile/tools/remote.sh android`, before building as usual. The key is in the Keychain, or locked with Android's Keystore, and never in a backup. The connection lasts only while the app is on the screen.
+- **The desktop app** uses `kakueki-remote talk` beside it (`createAway` in `server/remote.js`). Its key is in a file that only that user can read.
+- **The pages** are `client/away.js` (the choice) and `client/away-link.js` (everything after it). `server/JOINING.md` has the agreement between them.
+
+`test/server.test.mjs` tests the server with this program, a pretend router and a desktop app.
+
+## What's still missing
+
+- The test with real routers and phones.
+- **Kakueki Lite.** It shows the server's own pages, so it needs the address on the device, and a way to keep its sign-in and offline copy when the address changes.
+- **The Rust server.** It can't sync with the full app yet, so there's nothing to reach. This comes after that.
+- **32-bit Android phones** need `rustup target add armv7-linux-androideabi` before a release is built. An app with this for only some kinds of phone can't be installed on the others.
+- A public meeting point, if there ever is one, needs `https` and its UDP port 7842.
 
 The full plan, with the stores' rules, the costs and the risks, is in the notes as `remote-access.md`.

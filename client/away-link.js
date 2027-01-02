@@ -29,10 +29,12 @@ export function awayWords(away, me, found) {
 }
 // asked: a promise of what GET /api/join says, if the page has it already.
 export function awaySwitch(asked = quietly('join')) {
-  let found = null, busy = false, seen = false; const box = h('input', { type: 'checkbox', onchange: async () => { busy = true; box.disabled = true; try { await turn(box.checked); found = await quietly('join').catch(() => null); } catch (e) { toast(e.message); } finally { busy = false; box.disabled = false; draw(); } } });
+  let found = null, busy = false, seen = false, at = Date.now(), asking = false; const box = h('input', { type: 'checkbox', onchange: async () => { busy = true; box.disabled = true; try { await turn(box.checked); found = await quietly('join').catch(() => null); } catch (e) { toast(e.message); } finally { busy = false; box.disabled = false; draw(); } } });
   const line = h('small', { role: 'status' }), plain = h('p', { role: 'status' }), sw = h('label.switch', box, h('span', h('strong', 'Use this server away from home'), line)), el = h('div.form', { 'data-lock': 'server', hidden: true }, sw, plain);
   const say = (at, t) => { if (at.textContent !== t) at.textContent = t; };
-  async function draw() { const w = awayWords(linked()?.away, await device(), found); if (busy) return; el.hidden = !w; if (!w) return; sw.hidden = !w[0]; plain.hidden = w[0]; box.checked = w[1]; say(w[0] ? line : plain, w[2]); }
+  // An old answer says nothing about now, so while there's no connection the server is asked again. One that can't be reached at all gives null.
+  async function renew() { if (asking || Date.now() - at < 10000) return; asking = true; try { found = await quietly('join'); } catch (e) { if (e.lost) found = null; } finally { asking = false; at = Date.now(); } if (!busy) draw(); }
+  async function draw() { const me = await device(), w = awayWords(linked()?.away, me, found); if (me && linked()?.away === true && !['home', 'away', 'removed'].includes(me.state)) renew(); if (busy) return; el.hidden = !w; if (!w) return; sw.hidden = !w[0]; plain.hidden = w[0]; box.checked = w[1]; say(w[0] ? line : plain, w[2]); }
   const tick = setInterval(() => { if (el.isConnected) seen = true; else if (seen) return clearInterval(tick); if (seen && !document.hidden) draw(); }, 5000);
   Promise.resolve(asked).then(j => { found = j; }, () => {}).then(draw); return el;
 }

@@ -11,7 +11,7 @@ enum Remote {
 }
 
 #if REMOTE
-import KakuekiRemote
+private import KakuekiRemote
 import Security
 import UIKit
 
@@ -69,7 +69,7 @@ extension Remote {
     /// iOS stops an app's connections soon after it leaves the screen, so this says goodbye first.
     @MainActor static func close() {
         var id = UIBackgroundTaskIdentifier.invalid
-        let end = { if id != .invalid { UIApplication.shared.endBackgroundTask(id); id = .invalid } }
+        let end: @MainActor @Sendable () -> Void = { if id != .invalid { UIApplication.shared.endBackgroundTask(id); id = .invalid } }
         id = UIApplication.shared.beginBackgroundTask(expirationHandler: end)
         let closing = next { _ = await tell("close") }
         Task { await closing.value; end() }

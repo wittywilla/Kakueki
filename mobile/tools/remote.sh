@@ -13,11 +13,10 @@ ios)
   for t in aarch64-apple-ios aarch64-apple-ios-sim; do build $t staticlib; mkdir -p "$out/$t"; cp "$target/$t/release/libkakueki_remote.a" "$out/$t/"; done
   cat > "$out/ios.xcconfig" <<X
 SWIFT_ACTIVE_COMPILATION_CONDITIONS = \$(inherited) REMOTE
-SWIFT_INCLUDE_PATHS = "\$(SRCROOT)/../../remote/apple"
 LIBRARY_SEARCH_PATHS[sdk=iphoneos*] = "\$(SRCROOT)/../build/remote/aarch64-apple-ios"
 LIBRARY_SEARCH_PATHS[sdk=iphonesimulator*] = "\$(SRCROOT)/../build/remote/aarch64-apple-ios-sim"
 EXCLUDED_ARCHS[sdk=iphonesimulator*] = x86_64
-OTHER_LDFLAGS = \$(inherited) -lkakueki_remote -framework Security -framework SystemConfiguration -framework Network
+OTHER_LDFLAGS = \$(inherited) -lkakueki_remote -lresolv -framework Security -framework SystemConfiguration -framework Network
 X
   ;;
 android)
