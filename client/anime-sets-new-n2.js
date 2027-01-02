@@ -164,6 +164,8 @@ const tel = (c, ring) => p('M-26 0q-2-18 8-24h36q10 6 8 24z', c, 2.6) + b(-14, -
 add('xn2tel', tel('#7C8894'), [32, 38]); add('xn2telring', tel('#7C8894', 1), [48, 62]); add('xn2tel4', tel('#D2485A'), [32, 38]); add('xn2tel4ring', tel('#D2485A', 1), [48, 62]);
 const handset = c => p('M-6-24q-10 0-10 8q0 8 9 8q3 0 4 4v8q-1 4-4 4q-9 0-9 8q0 8 10 8q12 0 12-14v-20q0-14-12-14z', c, 2.4);
 add('xn2handset', handset('#7C8894'), [18, 26], [-2, 0, 52, 0]); add('xn2handset4', handset('#D2485A'), [18, 26], [-2, 0, 52, 0]);
+// A cardboard box from the back of the cellar, with two names on it and a year.
+add('xn2testbox', b(-52, -44, 104, 88, '#C99A66', 1, 2.8) + b(-56, -54, 112, 16, '#DDB07C', 1, 2.6) + b(-9, -54, 18, 98, '#EAD9B0', 0, 1.4) + b(-44, -22, 88, 52, CREAM, 1, 2.2) + say(0, -6, 12, '一九八四年', INK) + say(0, 9, 11, '試作品', RED) + say(0, 23, 11, '向井・早見', INK), [58, 58]);
 add('xn2duck', p('M-20 2q-2-14 12-14h6q-6-4-4-12q3-9 12-9q10 0 11 9q0 7-5 11q8 4 6 14q-3 11-18 11q-18 0-20-10z', '#F9D24A', 2.4) + p('M16-26l11 3-10 5z', '#E5834A', 2) + o(9, -25, 1.800, 1.800, INK, 0) + L('M-10 0q5 6 12 1', 1.8), [28, 34], [0, 0, 44, 0]);
 // A rice cooker that won't talk, and the kettle that sings.
 add('xn2cooker', p('M-32 0q-4-30 4-40h56q8 10 4 40z', '#FFFDF4', 2.6) + p('M-30-40q2-14 30-14t30 14z', '#E5A3A8', 2.6) + b(-14, -32, 28, 18, '#CDE9F3', 2, 2) + o(-5, -23, 1.800, 1.800, INK, 0) + o(5, -23, 1.800, 1.800, INK, 0) + L('M-4-18h8', 1.8), [36, 56]);
