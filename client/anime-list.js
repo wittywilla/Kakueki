@@ -1,6 +1,10 @@
 // Every anime episode, in a small list. The episodes themselves are text files in client/anime/, loaded only when someone watches one.
 export const ANIME = [
   { id: 'a-new-1', level: 'NEW', series: 'my-first-local-train', showJa: 'はじめて の 各駅[かくえき]', show: 'My First Local Train', n: 0, title: 'おはよう 、 ミケ', en: 'Good Morning, Mike', mins: 2, file: 'new-01.txt', star: ['haru', 'mike'], bg: 'gate' },
+  { id: 'a-hello-mike-1', level: 'NEW', series: 'hello-mike', showJa: 'こんにちは 、 ミケ', show: 'Hello, Mike', n: 1, title: 'こんにちは 、 ミケ', en: 'Hello, Mike', mins: 2, file: 'hello-mike-01.txt', star: ['mike', 'haru'], bg: 'platform' },
+  { id: 'a-hello-mike-2', level: 'NEW', series: 'hello-mike', showJa: 'こんにちは 、 ミケ', show: 'Hello, Mike', n: 2, title: 'おはよう ！ こんばんは ！', en: 'Good Morning! Good Evening!', mins: 2, file: 'hello-mike-02.txt', star: ['mike', 'gran'], bg: 'platform' },
+  { id: 'a-hello-mike-3', level: 'NEW', series: 'hello-mike', showJa: 'こんにちは 、 ミケ', show: 'Hello, Mike', n: 3, title: 'さむい ！ どうぞ ！', en: 'Cold! Here You Are!', mins: 2, file: 'hello-mike-03.txt', star: ['mike', 'kid'], bg: 'platform' },
+  { id: 'a-hello-mike-4', level: 'NEW', series: 'hello-mike', showJa: 'こんにちは 、 ミケ', show: 'Hello, Mike', n: 4, title: 'おやすみ 、 また あした', en: 'Good Night, See You Tomorrow', mins: 2, file: 'hello-mike-04.txt', star: ['kumada', 'mike'], bg: 'platform' },
   { id: 'a-n5-1', level: 'N5', series: 'my-first-local-train', showJa: 'はじめて の 各駅[かくえき]', show: 'My First Local Train', n: 1, title: 'スタンプ の 本[ほん]', en: 'The Stamp Book', mins: 5, file: 'n5-01.txt', star: ['haru', 'mike'], bg: 'station' },
   { id: 'a-n4-1', level: 'N4', series: 'the-next-platform-over', showJa: 'となり の ホーム', show: 'The Next Platform Over', n: 1, title: '電話[でんわ] の 人[ひと]', en: 'The Woman on the Phone', mins: 5, file: 'n4-01.txt', star: ['mimi', 'mei'], bg: 'station' },
   { id: 'a-n3-1', level: 'N3', series: 'five-minutes-to-the-last-train', showJa: '終電[しゅうでん] まで あと 五分[ごふん]', show: 'Five Minutes to the Last Train', n: 1, title: '二[ふた]つ目[め] の コップ', en: 'The Second Cup', mins: 5, file: 'n3-01.txt', star: ['haru', 'kumada'], bg: 'night' },
