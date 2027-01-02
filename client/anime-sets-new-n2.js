@@ -146,6 +146,14 @@ add('xn2stoppole', b(-3, -96, 6, 96, '#8F8A96', 1, 2.2) + o(0, -104, 17, 17, '#4
 // What the mayor wants to read out.
 add('xn2speech', b(-56, -40, 112, 80, W, 2, 2.6) + say(0, -18, 12, '町民のみなさんへ', INK) + L('M-44-9h88', 1.3, '#B5AEA1') + say(0, 14, 17, '命 令', RED) + L('M-36 26h72', 1.6, '#B5AEA1'), [58, 42], [0, 34, 50, 0]);
 
+// The fishing harbor: boats, a shop with fish, and the office of the next branch along, which closed three years ago.
+const harbor = () => all('#CFEAF3') + flat(-60, 92, 460, 62, SEA) + L('M-60 92H400', 2) + many(6, i => L(`M${-30 + i * 66} ${108 + i % 3 * 12}q8-5 16 0t16 0`, 1.6, '#E4F6FA')) + [[28, 128, '#E2725F'], [96, 136, '#4FA59C']].map(([x, y, c]) => p(`M${x - 26} ${y}h56l-8 16h-40z`, '#FFFDF8', 2.4) + b(x - 10, y - 16, 22, 16, c, 1, 2.2) + L(`M${x + 6} ${y - 16}v-22`, 2.2)).join('') + b(206, 36, 120, 116, '#DAD5C8', 1, 2.8) + b(200, 28, 132, 12, '#8F979B', 1, 2.6) + b(218, 46, 96, 18, '#F4F0E4', 1, 2) + say(266, 59, 11, 'みなと支店', '#8C8794') + b(218, 74, 96, 78, '#AEB6B8', 0, 2.4) + many(8, i => L(`M218 ${82 + i * 9}h96`, 1.3, '#8C9498')) + b(246, 94, 40, 24, W, 0, 1.8) + say(266, 110, 11, '閉店', '#B3352B');
+N2_PLACES.xn2harbor = wide => wide ? harbor() + floor('#C9C2B2') : near(harbor());
+// The key to the cupboard at the branch, on a wooden tag.
+add('xn2cupkey', p('M-18-10h44q6 0 6 6v14q0 6-6 6h-44l-8-13z', WOOD, 2.6) + o(-16, 3, 3.2, 3.2, '#FFF6E2', 1.6) + say(8, 8, 11, '書類', INK) + L('M-19 3q-14-16-26-6', 2) + o(-54, -2, 10, 10, '#D9B45A', 2.6) + o(-54, -2, 4, 4, '#F4E6C0', 1.8) + b(-58, 8, 7, 30, '#D9B45A', 1, 2.2) + L('M-51 24h7M-51 32h7', 3, '#D9B45A'), [66, 44], [30, 4, 46, 0]);
+// An old photo of the branch: Iwata with more hair, and another man, laughing with all his might.
+add('xn2branchphoto', b(-66, -50, 132, 100, '#FFFDF6', 1, 2.8) + b(-58, -42, 116, 74, '#CFE6EE', 0, 2) + flat(-57, 4, 114, 27, '#A9D08A') + b(-30, -34, 60, 15, CREAM, 1, 1.8) + say(0, -23, 9.5, '潮見 支店', INK) + [[-24, '#57504E', 0], [24, '#2A2433', 1]].map(([x, h, big]) => p(`M${x - 15} 32q-1-26 15-26t15 26z`, big ? '#4C5B70' : '#7BA07A', 2.2) + o(x, -3, 12, 12, '#F6CFAE', 2.2) + p(`M${x - 12}-4q0-13 12-13t12 13q-6-7-12-7t-12 7z`, h, 1.8) + L(`M${x - 6}-3q2-3 4 0M${x + 2}-3q2-3 4 0`, 1.6) + (big ? p(`M${x - 5} 2h10q-1 7-5 7t-5-7z`, '#C8485A', 1.6) : L(`M${x - 4} 3q4 3 8 0`, 1.6))).join('') + say(0, 44, 8.5, '支店長、二人', '#6B6470'), [70, 54]);
+
 // ---------- The Complaints Desk ----------
 // A basement office: pipes along the ceiling, the three rules on the wall, and a strip of window where only feet go by.
 const shoes = (x, c) => p(`M${x} 27v-14h7v14zM${x + 11} 27v-14h7v14z`, '#6B6478', 1.6) + p(`M${x - 1} 27h13v5h-13zM${x + 10} 27h13v5h-13z`, c, 1.6);
