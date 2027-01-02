@@ -5,6 +5,7 @@ const at = (q, who = 'haru') => holding(placed({ cam: 'wide', who: [[who, 170, '
 const ARMS = [undefined, 'hold', 'up', 'out', 'hip', 'wave', 'stop', 'reach', 'point', 'front', 'belly'], POSES = ['stand', 'sit', 'seiza', 'crouch', 'kneel', 'bow', 'jump', 'walk', 'run'], ATFACE = ['front', 'belly'];
 const wrong = (v, q) => {
   const say = `${v.n} ${JSON.stringify(q)}`, out = [], [l, t, r, b] = v.box;
+  if (v.mic) { if (t < -115) out.push(say + ' covers the eyes'); return out; } // somebody talks into it, so it's right at the mouth
   if (v.long) return out; // an umbrella, a mop or a guitar is held beside or across somebody on purpose
   if (v.arm === 'both' || ATFACE.includes(v.arm)) { if (t < -101) out.push(say + ' covers the chin'); return out; }
   const face = v.side ? [-20, -146, 26, -101] : [-24, -148, 24, -100], shoulders = v.side ? [[-6, -94, 9, -82]] : [[10, -94, 21, -82], [-21, -94, -10, -82]];
