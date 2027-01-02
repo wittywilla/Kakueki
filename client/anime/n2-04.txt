@@ -3,7 +3,7 @@
 @ series section-chief-penda-works-late 4
 @ subtitles off
 @ about A memo arrives with no name on it and a lot of polite words in it. Penda thinks it's wonderful news. Ponkotsu can translate office language into plain Japanese, and nobody has asked it to yet.
-@ stamp hexagon thick #2B3A67 #B3352B | ご参考まで | PLAIN WORDS, PLEASE | robot 36 46 110; papers 70 54 70 ink=2
+@ stamp hexagon thick #2B3A67 #B3352B | ご参考まで | PLAIN WORDS, PLEASE | robot 34 45 135; paper 70 43 125 ink=2 text=？
 @ cast ペン田 penda C Penda
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3

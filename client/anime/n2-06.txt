@@ -3,7 +3,7 @@
 @ series section-chief-penda-works-late 6
 @ subtitles off
 @ about One old blue umbrella has been handed in eight times in eleven years, and tonight makes nine. Somebody has tied slips of paper inside it. The oldest slip is written to a penguin.
-@ stamp drop beads #33477A #0B6291 | 九回目 | PASS IT ON | penguin 50 54 110; umbrella 50 30 80 ink=2
+@ stamp drop beads #33477A #0B6291 | 九回目 | PASS IT ON | umbrella 50 38 140 ink=2; penguin 50 60 120 mood=joy
 @ cast ペン田 penda C Penda
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3

@@ -3,7 +3,7 @@
 @ series section-chief-penda-works-late 3
 @ subtitles off
 @ about Ten left shoes, all new, all the same size, and never a right one. Ponkotsu suspects an octopus. Then somebody comes in and asks for exactly what nobody else would want.
-@ stamp soft single #0B6291 #B3352B | 左だけ | TEN LEFT SHOES | penguin 34 46 100; shoes 68 54 80 ink=2
+@ stamp soft single #0B6291 #B3352B | 左だけ | TEN LEFT SHOES | penguin 33 46 150 mood=hmm; shoe 66 50 140 ink=2
 @ cast ペン田 penda C Penda
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3

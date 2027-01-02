@@ -3,7 +3,7 @@
 @ series section-chief-penda-works-late 5
 @ subtitles off
 @ about The latest system has arrived, under a sheet. It's fast, it's polite, and it has the same bandage on its head as Ponkotsu. Ponkotsu is nowhere to be found, and somebody's on the way to switch it off.
-@ stamp octagon dashed #3B7A57 #B3352B | 更新済み | TEN MINUTES, PLEASE | robot 50 46 130; clock 78 34 40 ink=2
+@ stamp octagon dashed #3B7A57 #B3352B | 更新済み | TEN MINUTES, PLEASE | robot 46 50 155 mood=nap; clock 76 30 80 ink=2
 @ cast ペン田 penda C Penda
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3

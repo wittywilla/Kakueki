@@ -3,7 +3,7 @@
 @ series section-chief-penda-works-late 2
 @ subtitles off
 @ about Penda wants to know who handed in the letter. The record is right there, and all it takes is a form. Then a visitor needs something back by tonight, and Penda can only break the rules once.
-@ stamp square double #2B3A67 #B3352B | 申請書 | FORM 1 OF 14 | penguin 40 46 110; letter 70 52 70 ink=2
+@ stamp square double #2B3A67 #B3352B | 申請書 | FORM 1 OF 14 | penguin 33 48 150 mood=hmm; paper 67 47 140 ink=2 text=1
 @ cast ペン田 penda C Penda
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
