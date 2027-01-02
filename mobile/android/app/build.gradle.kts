@@ -15,7 +15,7 @@ android {
         minSdk = 26
         // 37 adds a permission for reaching the home network, so read docs/MOBILE.md before raising this.
         targetSdk = 36
-        versionCode = 2
+        versionCode = 3
         versionName = "0.2.0"
     }
 
