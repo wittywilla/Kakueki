@@ -193,7 +193,7 @@ ota 244 happy wear=apron
 ^ 「 小[ちい]さくて 、 正直[しょうじき] 」 の 「 て 」 は 、 二[ふた]つ の こと を 言[い]います 。 どんな 人[ひと] でしょう か 。
 [xn5cphotoshop mid] Yū bites into a roll, stops, and looks at it. Mei is trying not to laugh.
 * noise office
-yu 232 eat hold=xn5cloaf,both,60
+yu 232 eat hold,hold hold=xn5cloaf,both,60
 + xn5cshopcounter 252 188 100
 mei 108 happy
 * wait 1
