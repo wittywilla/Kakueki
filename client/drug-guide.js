@@ -13,7 +13,7 @@ export function guidePage(page, o) {
   const points = x => [h('h2', t(x.title)), h('ul', x.list.map(r => h('li', t(r))))];
   // The emergency pages keep the numbers in one place, once they're in the app.
   const urgent = h('section.ogurgent', points(GUIDE_URGENT), h('p.otsrc', h('a', { href: GUIDE_URGENT.url, target: '_blank', rel: 'noopener noreferrer', lang: 'ja' }, GUIDE_URGENT.src), ' ', h('span', `${s('source')} ${GUIDE_ON}`)), rule('call7119'), QUESTS.some(q => q.id === 'v-emergency') && h('a.btn.wide', { href: '#/abroad/emergency' }, t(['緊急[きんきゅう]の 時[とき]の ページ', 'Emergency numbers and what to say'])));
-  const top = [h('a.backlink', { href: '#/drugstore' }, t(back)), h('h1', { tabindex: -1 }, t(GUIDE_TITLE)), h('p.otcare', { role: 'note' }, h('strong', t(['大切[たいせつ] ： ', 'Important: '])), t([GUIDE_NOTE.ja, GUIDE_NOTE.en]))];
+  const top = [h('a.backlink', { href: '#/drugstore' }, t(back)), h('h1.ogtop', { tabindex: -1 }, t(GUIDE_TITLE)), h('p.otcare', { role: 'note' }, h('strong', t(['大切[たいせつ] ： ', 'Important: '])), t(opened ? GUIDE_SHORT : [GUIDE_NOTE.ja, GUIDE_NOTE.en]))];
   if (!opened) return void fill(page, top, urgent, picker, h('button.btn.main.wide', { type: 'button', 'data-open': '', onclick: () => { opened = true; guidePage(page, o); page.querySelector('h1').focus(); scrollTo(0, 0); } }, t(['分[わ]かりました 。 ガイドを 見[み]る', 'I understand. Open the guide'])));
   const both = (x, tag = 'span') => [h('b', jp(x[0])), !ja && h(tag, x[1])];
   const list = (title, rows) => rows.length > 0 && [h('h3', t(title)), h('ul', rows.map(r => h('li', both(r))))];

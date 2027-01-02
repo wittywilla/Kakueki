@@ -49,7 +49,11 @@
 /* Petals that turn as they fall reach past the edge and slide the page sideways on phones. These fall straight. */
 .otend::before{animation-name:otfall}@keyframes otfall{from{transform:translateY(-45vh);opacity:1}70%{opacity:1}to{transform:translateY(55vh);opacity:0}}
 .otcare{margin:0 0 14px}
-:is(.otgood) .otkind{display:block}.otprice rt{color:inherit}.otprice:has(rt){padding-top:6px;line-height:1.9}
+.otgood .otkind{display:block}.otprice :is(.jp,ruby,rt){color:#2B2A24}.otprice:has(rt){padding-top:6px;line-height:1.9}
 /* The mark beside Mike's head needs its own room. */
 .othead .otmike{margin-right:8px}
 .ogurgent,.ogfirst{border:2px solid var(--rim);border-left:6px solid var(--bad);border-radius:12px;background:var(--panel);padding:10px 14px;margin:14px 0}.ogfirst{border-left-color:var(--go)}.ogurgent h2,.ogfirst h2{margin:0;font-size:1.15rem}:is(.ogurgent,.ogfirst) ul{margin:6px 0;padding-left:1.3em}:is(.ogurgent,.ogfirst) li{margin:4px 0}:is(.ogurgent,.ogfirst) :is(li,p,h2):has(rt){line-height:2.1}:is(.ogurgent,.ogfirst) a:not(.btn){overflow-wrap:break-word;overflow-wrap:anywhere}
+@media(max-width:359px){.otsign{flex-direction:column;align-items:flex-start;gap:4px}}
+/* The stamp lands from above, a little wider than a phone for a moment. */
+.otend{overflow-x:clip}
+.ogtop:focus{outline:none}
