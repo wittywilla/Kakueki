@@ -33,7 +33,7 @@ export default {
   curtain: part('NEW', 'bath', 'tanuki', 'Find the right curtain', 'Your inn has a hot spring bath. In front of you are two curtains and very little English.', 'Picked the right curtain', ['bath', 'sign:ゆ', 'bunny'], ['ぽかぽか', 'Warm right through', 'sleepy', 'Even your toes are happy.'],
     either([ask('You\'re going to the women\'s bath. Which curtain?', yes('女[おんな]', 'Women'), no('男[おとこ]', 'Men', '男 is the men\'s side. Look at the bottom of the character: 力, like a strong arm.'))], [ask('You\'re going to the men\'s bath. Which curtain?', yes('男[おとこ]', 'Men'), no('女[おんな]', 'Women', '女 is the women\'s side. The men\'s side is 男.'))]),
     hear('Which locker is yours? Type the number.', '係の人', 'ななばん です。', 'ななばん is number 7.', 7),
-    ask('You\'re thirsty after your bath. There are two jugs.', yes('水[みず]', 'Cold water'), no('お湯[ゆ]', 'Hot water', 'お湯 is hot water, for baths and for tea. Cold water is 水.')),
+    ask('You\'re thirsty after your bath. There are two pitchers.', yes('水[みず]', 'Cold water'), no('お湯[ゆ]', 'Hot water', 'お湯 is hot water, for baths and for tea. Cold water is 水.')),
     say('係の人', 'どう でした か。', 'How was it?'),
     ask('You feel wonderful.', yes('最高[さいこう] です！', 'It was the best!'), yes('気持[きも]ち よかった=よい です。', 'It felt lovely.'), no('ただいま！', 'I\'m home!', 'ただいま is for when you get home. Try 最高です.'))),
   late: part('N2', 'call', 'rabbit', 'Call the inn about a late arrival', 'A landslide has closed the road, and you\'re sitting in a bus that isn\'t moving. You call the inn.', 'Told the inn about a late arrival', ['rice', 'moon', 'phone'], ['夜中のおにぎり', 'Midnight rice balls', 'yum', 'There were two of them, under a cloth, with a note that said "Welcome".'],

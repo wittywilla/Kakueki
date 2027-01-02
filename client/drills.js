@@ -151,8 +151,12 @@ export function scene(items, ctx = {}) {
   const t = from(talksFor(items).filter(x => PLACES.includes(x.where) && rankOf(x.level) >= Math.min(3, Math.max(...items.map(i => rankOf(i.level)))) - 1), 5); if (!t) return null; const quiet = silent(), line = h('div.talk2', says(t.a), says(t.b)); return { kind: 'scene', title: quiet ? 'Where are these people?' : 'Listen. Where are they?', prompt: () => quiet ? h('div', h('div.talk2', says(t.a), says(t.b))) : h('button.listen', { type: 'button', 'aria-label': 'Play again', onclick: () => both(t) }, speaker()), play: () => both(t), options: shuffle([t.where, ...shuffle(PLACES.filter(p => p !== t.where)).slice(0, 3)]).map(p => ({ node: p, ok: p === t.where })), answer: t.where, extra: [ja(plain(t.a)), ` ${t.aEn} `, ja(plain(t.b)), ` ${t.bEn}`], silent: true, why: () => ['', `One asks ${q$(t.aEn)} The other says ${q$(t.bEn)}`] };
 }
 const both = async t => { if (await speak(plain(t.a), { role: 'A' }) === true) speak(plain(t.b), { role: 'B' }); };
-// Everyday situations in Tokyo, with a reason beside every choice.
-export function situation(items) { const s = tight() ? null : pick(S.content.situations || []); return s && { kind: 'situation', title: s.ask, prompt: () => h('div', h('p.scene-text', s.scene)), options: shuffle(s.options).map(o => ({ node: ja(o[0]), ok: !!o[1], text: o[2] })), answer: s.options.find(o => o[1])[0], after: hasJapanese(s.options.find(o => o[1])[0].slice(0, 1)) ? s.options.find(o => o[1])[0] : null, extra: s.options.find(o => o[1])[2], why: g => [g?.text && !g.ok ? g.text : '', s.options.find(o => o[1])[2]] }; }
+// English with Japanese in it: 「 予定[よてい] が ある 」. The Japanese parts get their readings, and break between phrases.
+export const readable = text => h('span', String(text).split(/((?:[「『（] ?)*[ぁ-ヺー一-龠々](?:[ぁ-ヺー一-龠々、。！？…「」『』（）[\]]| (?=[ぁ-ヺー一-龠々、。！？…「」『』（）]))*)/).map((t, n) => (n % 2 ? jp(t) : t)));
+// The same as plain text, for the answer line and the voice: no readings, and no spaces except in the English.
+export const unmarked = text => String(text).replace(/\[[ぁ-ゖー]+\]/g, '').replace(/([^\x00-\x7F]) (?=[^\x00-\x7F])/g, '$1');
+// Everyday situations in Tokyo, with a reason beside every choice. They're written in real Tokyo speech, so they start with N4.
+export function situation(items) { const s = tight() || !items.some(i => /^N[1-4]$/.test(i.level)) ? null : pick(S.content.situations || []); if (!s) return null; const [say, , because] = s.options.find(o => o[1]), right = unmarked(say); return { kind: 'situation', title: s.ask, prompt: () => h('div', h('p.scene-text', readable(s.scene))), options: shuffle(s.options).map(o => ({ node: readable(o[0]), ok: !!o[1], text: o[2] })), answer: right, after: hasJapanese(right.slice(0, 1)) ? right : null, extra: because, why: g => [g?.text && !g.ok ? g.text : '', because] }; }
 
 // ---- which exercise suits this item now ----
 // 0: brand new or just missed. 1: still settling. 2: firm. 3: strong.

@@ -16,7 +16,7 @@ android {
         // 37 adds a permission for reaching the home network, so read docs/MOBILE.md before raising this.
         targetSdk = 36
         versionCode = 2
-        versionName = "0.1.1"
+        versionName = "0.2.0"
     }
 
     // Two apps (mobile/EDITIONS.md): one with the whole course inside, and a small one for people who have a server. The code is the same.
