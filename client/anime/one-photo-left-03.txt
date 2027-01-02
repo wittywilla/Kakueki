@@ -114,7 +114,7 @@ sumi sad
 * mark child
 * wait .8
 mei shock
-メイ> 子供[こども] です か ！ … カメラ を 、 使[つか]いました=使う か 。 | A {子供 child}! ...Who {使いました used} the {カメラ camera}?
+メイ> 子供[こども] です か ！ … カメラ を 、 使[つか]いました=使う か 。 | A {子供 child}! ...And they {使いました used} the {カメラ camera}?
 sumi happy
 スミさん> はい 。 毎日[まいにち] 。 とても 、 上手[じょうず] でした=だ 。 | {はい Yes}. {毎日 Every day}. {とても Very} {上手 good at} it, too.
 mei sweat
@@ -122,7 +122,7 @@ mei sweat
 * wait .7
 mei plain
 スミさん> 毎月[まいつき] 、 空気[くうき] を 入[い]れます=入れる 。 | I {入れます put} {空気 air} in the tires {毎月 every month}.
-?> スミさん | どうして 、 これ を 売[う]りません=売る か 。 | {どうして Why} don't I {売りません sell} it? | メイ
+?> スミさん | どうして 売[う]りません=売る か 。 わかります=わかる か 。 | Do you {わかります know} {どうして why} I {売りません don't sell} it? | メイ
 - right | まだ 、 あの 子[こ] の 自転車[じてんしゃ] です から 。 | {から Because} it {まだ still} belongs to {あの that} {子 child}.
 - near | 大切[たいせつ] です から 。 | {から Because} it's {大切 important}. | そう です 。 でも 、 誰[だれ] の です か 。 | It is. {でも But} {誰 whose} is it?
 - wrong | 誰[だれ]も 好[す]き じゃない です から 。 | {から Because} {誰も nobody} wants it. | えっ ！ みんな 、 大好[だいす]き です よ ！ 毎日[まいにち] 聞[き]きます=聞く よ ！ | {えっ What}! {みんな Everybody} {大好き loves} it! They {聞きます ask} me {毎日 every day}!
@@ -147,7 +147,7 @@ mei 92 puzzled chin,down
 メイ> メグ さん … ？ メアリー さん … ？ | {メグ Meg}...? {メアリー Mary}...?
 * wait .8
 sumi plain
-スミさん> … お客[きゃく]さん の 名前[なまえ] は ？ | ...And what's your {名前 name}?
+スミさん> … お客[きゃく]さん 、 お名前[なまえ] は ？ | ...{お客さん Ma'am}, your {お名前 name}?
 mei happy down,down
 メイ> メイ です 。 | {メイ Mei}.
 * wait 1.6
@@ -188,7 +188,7 @@ mei 120 puzzled hold=xn5cphbread,both,66
 [street wide time=evening] The street of small shops. Grandpa clutches his mouth, and sweats.
 * noise evening
 jii 200 sweat mouth,mouth
-おじいさん> … 知[し]りません=知る 。 | ...{知りません No idea}.
+おじいさん> … 知[し]らない=知る 。 | ...{知らない No idea}.
 * wait .4
 &= good | 怖[こわ]い です 。 でも | Scared, But | You can be scared and do it anyway. でも is a small word that changes everything after it.
 ^ 怖[こわ]い です 。 でも 、 乗[の]ります 。 「 でも 」 の あと が 、 大切[たいせつ] です 。
@@ -202,7 +202,7 @@ sumi 84 happy
 mei shock
 メイ> は 、 はい ！ | O-Okay!
 * wait .7
-&= oops | 子供[こども] の 自転車[じてんしゃ] | A Child's Bicycle | 小さい自転車 is the small bicycle. It was made for somebody about a meter tall. Mei is not.
+&= oops for=2 | 子供[こども] の 自転車[じてんしゃ] | A Child's Bicycle | 小さい自転車 is the small bicycle. It was made for somebody about a meter tall. Mei is not.
 ^ 小[ちい]さい 自転車[じてんしゃ] は 、 子供[こども] の です 。 大人[おとな] は 、 乗[の]りません 。
 [xn5cbikeshop wide] Mei sits on the small red bicycle, with her knees nearly up to her chin. Ms. Sumi covers her mouth.
 * noise crowd
@@ -262,7 +262,7 @@ jii 74 tired belly,belly
 jii shock down,down
 * wait .6
 jii sweat
-おじいさん> … 知[し]りません=知る 。 | ...{知りません No idea}.
+おじいさん> … 知[し]らない=知る 。 | ...{知らない No idea}.
 * wait .8
 mei plain
 メイ> … 誰[だれ] が 、 わたし に 、 自転車[じてんしゃ] を 教[おし]えました=教える か 。 | ...{誰 Who} {教えました taught} {わたし me} to ride a {自転車 bicycle}?
@@ -270,7 +270,7 @@ mei plain
 jii plain
 * wait 1.4
 jii happy
-おじいさん> … パン 、 食[た]べます=食べる か 。 | ...Want some {パン bread}?
+おじいさん> … パン 、 食[た]べる ？ | ...Want some {パン bread}?
 * camera home in=0
 mei shock
 * wait .9
@@ -279,7 +279,7 @@ mei shock
 + chair 132 190 90 back
 mei 132 puzzled front,front pose=sit face=-1 feet=slippers
 * wait 1
-メイ> 手[て] は 、 覚[おぼ]えています=覚える 。 | My {手 hands} {覚えています remember}. | think
+メイ> 体[からだ] は 、 覚[おぼ]えています=覚える 。 | My {体 body} {覚えています remembers}. | think
 * wait .9
 mei sad
 メイ> … わたし は 、 何[なに] を 忘[わす]れました=忘れる か 。 | ...{何 What} did {わたし I} forget? | think
@@ -291,13 +291,13 @@ mei sad
 * wait 1
 メイ> … 誰[だれ]も いません=いる 。 でも … 。 | ...There's {誰も nobody} there. {でも But}... | off
 * wait .6
-? 赤[あか]い 自転車[じてんしゃ] は 、 どうして まだ お店[みせ] に あります=ある か 。 | 子供[こども] が 、 来[き]ません=来る でした 。 | まだ 、 壊[こわ]れています=壊れる 。 | とても 高[たか]い です 。
+? 赤[あか]い 自転車[じてんしゃ] は 、 どうして まだ お店[みせ] に あります=ある か 。 | 子供[こども] が 、 来[こ]なかった=来る から です 。 | まだ 、 壊[こわ]れている=壊れる から です 。 | とても 高[たか]い から です 。
 = child | She fixed it, and its owner never came. So she puts in air every month, just in case. | Why is the red bicycle still at the shop?
 ^ スミ さん は 、 自転車[じてんしゃ] を 直[なお]しました 。 でも 、 あの 子[こ] は 、 取[と]りに 来[き]ません でした 。
-? スミ さん は 、 どうして メイ さん の 名前[なまえ] を 聞[き]きました=聞く か 。 | 自転車[じてんしゃ] の 名前[なまえ] と 、 同[おな]じ だ と 思[おも]いました=思う 。 | メグ さん だ と 思[おも]いました=思う 。 | 自転車[じてんしゃ] を 、 売[う]ります=売る 。
+? スミ さん は 、 どうして メイ さん の 名前[なまえ] を 聞[き]きました=聞く か 。 | 自転車[じてんしゃ] の 名前[なまえ] と 、 同[おな]じ だ と 思[おも]った=思う から です 。 | メグ さん だ と 思[おも]った=思う から です 。 | 自転車[じてんしゃ] を 、 売[う]りたい=売る から です 。
 = me | Nobody says it out loud. But Ms. Sumi has seen the photo, the name, and Mei's face. | Why did Ms. Sumi ask Mei's name?
 ^ 自転車[じてんしゃ] に は 、 「 メ 」 が あります 。 お客[きゃく]さん の 名前[なまえ] も 、 「 メ 」 から です 。
-? おじいさん は 、 どうして 疲[つか]れていました=疲れる か 。 | メイ さん の うしろ を 、 走[はし]りました=走る 。 | 自転車[じてんしゃ] に 、 乗[の]りました=乗る 。 | パン を 、 作[つく]りました=作る 。
+? おじいさん は 、 どうして 疲[つか]れていました=疲れる か 。 | メイ さん の うしろ を 、 走[はし]った=走る から です 。 | 自転車[じてんしゃ] に 、 乗[の]った=乗る から です 。 | パン を 、 作[つく]った=作る から です 。
 = behind | He ran with both hands out, the way you run behind a child who's learning to ride. | Why was Grandpa so tired?
 ^ おじいさん は 、 両手[りょうて] を 出[だ]して 、 メイ さん の うしろ を 走[はし]りました 。 前[まえ] に も 、 走[はし]りました か 。
 ~ 乗ったことがありません says "I've never ridden one." It's what you say about your whole life, not just today. Mei was wrong about it.

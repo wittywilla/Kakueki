@@ -160,7 +160,7 @@ shoe 60 shock from=left by=run in=1
 ヒダリ> すみません ！ 通[とお]ります=通る ！ | {すみません Excuse me}! {通ります Coming through}!
 shoe 312 laugh by=run in=1.4
 * wait .9
-&= oops | 花[はな] です か | Is It a Flower? | 寝ます is "I'll sleep". While Left was asleep, somebody decided that it was a flower pot.
+&= oops for=2 | 花[はな] です か | Is It a Flower? | 寝ます is "I'll sleep". While Left was asleep, somebody decided that it was a flower pot.
 ^ ヒダリ は 、 寝[ね]ました 。 そして 、 花[はな] に なりました 。
 [xn5cbusfloor wide] The shoe is on the floor of the bus station, by the doors. Somebody has planted a yellow flower in it.
 * noise crowd

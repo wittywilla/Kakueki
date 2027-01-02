@@ -22,10 +22,11 @@
 @ word 見[み]えました | could be seen
 @ word くしゅん | achoo
 @ word 借[か]りたい | want to borrow
-@ word 寂[さび]しい | lonely
+@ word 寂[さび]しかった | was lonely
 @ word はちがつ | August
 @ word にわ | a garden
 @ word 会[あ]いたい | want to meet
+@ word 戻[もど]ります | comes back
 [xn5cyardrainy wide weather=rain] Heavy rain in the garden. A black umbrella stands all by itself in the grass. Sora comes out under a small yellow umbrella.
 * noise heavy-rain
 + xn5cumbrella 104 190 100
@@ -49,7 +50,7 @@ kid shock
 % 誰[だれ] の 傘[かさ] ？ | Whose Umbrella?
 [xn5cyardrainy wide weather=rain] Mr. Kita comes out under a dark blue umbrella. He and Sora stand on either side of the black umbrella.
 * noise rain
-+ xn5cyoung 170 186 60
++ xn5cyoung 188 186 60
 + xn5cumbrella 170 190 100
 kid 70 happy hold,down hold=xn5cyellowup,l
 * sound umbrella-open
@@ -81,7 +82,7 @@ jii plain
 * wait .4
 [xn5cyardrainy wide weather=rain] Sora crouches by the black umbrella, puts the letter away, and looks up inside it.
 * noise rain
-+ xn5cyoung 120 186 60
++ xn5cyoung 138 186 60
 + xn5cumbrella 120 190 100
 kid 190 puzzled pose=crouch hold=xn5cbrush,r,60
 * wait .8
@@ -137,7 +138,7 @@ kid 92 happy hold,down hold=xn5cyellowup,l
 gran 236 sweat
 * wait .7
 林さん> … 牛乳[ぎゅうにゅう] を 忘[わす]れました=忘れる 。 また 、 店[みせ] へ 行[い]きます=行く 。 | ...I {忘れました forgot} the {牛乳 milk}. I have to {行きます go} back to the {店 store}.
-?> 林さん | 傘[かさ] を 借[か]りたい=借りる です 。 ありますか=ある 。 | I'd {借りたい like to borrow} an {傘 umbrella}. {ありますか Do you have} one? | ソラ
+?> 林さん | 傘[かさ] を 借[か]りたい=借りる です 。 あります=ある か 。 | I'd {借りたい like to borrow} an {傘 umbrella}. {あります Do you have} one? | ソラ
 - right | はい 。 わたし の 傘[かさ] を 、 どうぞ 。 | {はい Yes}. {どうぞ Please}, take {わたし mine}.
 - near | はい 、 借[か]りたい=借りる です 。 | {はい Yes}, I'd {借りたい like to borrow} one. | 借[か]りたい=借りる 人[ひと] は 、 わたし です よ 。 | {わたし I'm} the {人 one} who wants to {借りたい borrow} one.
 - wrong | はい 。 庭[にわ] に 、 黒[くろ]い 傘[かさ] が あります=ある 。 | {はい Yes}. {あります There's} a {黒い black} one in the {庭 garden}. | 庭[にわ] の 傘[かさ] ？ 花[はな] は 、 どう します=する か 。 | The one in the {庭 garden}? And what about the plant?
@@ -161,7 +162,7 @@ gran 236 sweat
 ^ 「 借[か]りたい 」 と 言[い]う 人[ひと] は 、 傘[かさ] が ありません 。 「 どうぞ 」 と 言[い]う 人[ひと] は 、 傘[かさ] が あります 。
 [xn5cyardrainy wide weather=rain] Ms. Hayashi walks through the garden, very straight, under a small yellow umbrella. Mr. Kita stands at his door and stares.
 * noise rain
-+ xn5cyoung 60 186 60
++ xn5cyoung 78 186 60
 + xn5cumbrella 60 190 100
 jii 284 puzzled
 gran 140 proud hold,down hold=xn5cyellowup,l,70 from=left by=walk in=2
@@ -170,14 +171,14 @@ gran 140 proud hold,down hold=xn5cyellowup,l,70 from=left by=walk in=2
 gran plain
 林さん> 見[み]ない=見る で ください=くださる ！ | {見ない Don't look}!
 * wait .7
-&= oops | 傘[かさ] の 仕事[しごと] | Umbrella Duty | Somebody had to keep the plant dry while the black umbrella went out for milk. 庭に is "in the garden", which is where Sora stood for an hour.
+&= oops for=2 | 傘[かさ] の 仕事[しごと] | Umbrella Duty | Somebody had to keep the plant dry while the black umbrella went out for milk. 庭に is "in the garden", which is where Sora stood for an hour.
 ^ 黒[くろ]い 傘[かさ] は 、 店[みせ] へ 行[い]きました 。 だから 、 ソラ が 、 一時間[いちじかん] 、 庭[にわ] に 立[た]って いました 。
 [xn5cyardrainy wide weather=rain] Ms. Hayashi walks away under the black umbrella. Sora stays, holding a small yellow umbrella over the plant.
 * noise rain
 + xn5cyoung 168 186 60
 kid 130 happy down,hold hold=xn5cyellowup,r
 gran 250 plain hold,down hold=xn5cblackup,l,74
-ソラ> すぐ 、 帰[かえ]りますか=帰る ！ | Will you be back {すぐ soon}?!
+ソラ> すぐ 、 戻[もど]ります=戻る か ！ | Will you be back {すぐ soon}?!
 gran offR by=walk in=1.4
 * wait .8
 * clock 4:00
@@ -235,7 +236,7 @@ kid 100 happy down,hold hold=xn5cyellowup,r
 gran sad
 林さん> 嫌[きら]い です 。 … 三年[さんねん] 、 窓[まど] から 全部[ぜんぶ] 見[み]えました 。 | I don't. ...For {三年 three years}, I {見えました could see} {全部 everything} {から from} my {窓 window}.
 * wait .9
-林さん> … とても 寂[さび]しい です よ 。 | ...It was {とても very} {寂しい lonely}.
+林さん> … とても 寂[さび]しかった=寂しい です よ 。 | ...It was {とても very} {寂しかった lonely}.
 * camera home in=0
 kid puzzled
 * wait 1
@@ -263,9 +264,9 @@ kid happy
 * noise cicadas
 + xn5cstem 92 190 110
 kid 190 happy hold=xn5ctinempty,both,90
-jii 284 plain hold=xn5ccan,l
+jii 284 plain hold=xn5ccan,l wear=summer
 * wait .5
-林さん> 北[きた]さん 。 花[はな] は 、 いつ 窓[まど] の 前[まえ] に 来[き]ますか=来る 。 | {北さん Mr. Kita}. {いつ When} does the {花 flower} get up to my {窓 window}? | off
+林さん> 北[きた]さん 。 花[はな] は 、 いつ 窓[まど] の 前[まえ] に 来[き]ます=来る か 。 | {北さん Mr. Kita}. {いつ When} does the {花 flower} get up to my {窓 window}? | off
 北さん> 来月[らいげつ] です 。 | {来月 Next month}.
 * wait .7
 林さん> … 遅[おそ]い です ね 。 | ...That's {遅い slow} of it. | off

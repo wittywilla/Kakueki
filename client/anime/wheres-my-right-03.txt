@@ -186,7 +186,7 @@ kuro 226 happy k=.62 g=180
 カラス> じゃあ 、 行[い]きましょう=行く 。 空[そら] は 、 速[はや]い です よ 。 | {じゃあ Then} {行きましょう let's go}. It's {速い fast} by {空 sky}.
 shoe sweat
 * wait 1
-&= oops | わたし も 光[ひか]ります | I'll Shine Too | 光ります is "to shine". Left sat in the sun and tried as hard as it could, until about lunchtime.
+&= oops for=2 | わたし も 光[ひか]ります | I'll Shine Too | 光ります is "to shine". Left sat in the sun and tried as hard as it could, until about lunchtime.
 ^ ヒダリ は 、 がんばりました 。 でも 、 靴[くつ] は 、 光[ひか]りません でした 。
 [xn5crooftop wide] The shoe is trying to shine. It's gone very red. The crow watches it politely.
 * noise birds

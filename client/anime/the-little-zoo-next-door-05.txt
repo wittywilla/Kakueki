@@ -175,7 +175,7 @@ haru 110 happy wear=work hold=tea,r
 * wait .8
 女の人> … 温[あたた]かい です 。 | ...It's so {温かい warm}.
 * wait 1
-&= oops | 話[はな]しません ！ | I Don't Talk! | 話しません is "I don't talk". It's very hard to say that to somebody and be believed.
+&= oops for=2 | 話[はな]しません ！ | I Don't Talk! | 話しません is "I don't talk". It's very hard to say that to somebody and be believed.
 ^ タク さん は 、 「 話[はな]しません=話す 」 と 言[い]いました 。 でも 、 それ は 、 話[はな]して います=いる 。
 [xn5cstaffrain mid] The woman laughs until she has to wipe her eyes. Taku has put both hands over his mouth, much too late.
 * noise rain

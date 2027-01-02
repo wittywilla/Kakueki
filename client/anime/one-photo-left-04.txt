@@ -16,7 +16,7 @@
 @ word 髪[かみ] | hair
 @ word 声[こえ] | a voice
 @ word 昔[むかし] | a long time ago
-@ word 十八番[じゅうはちばん] | number eighteen
+@ word 十八枚目[じゅうはちまいめ] | the eighteenth (photo)
 @ word 静[しず]かに | quietly
 @ word すぐに | right away
 @ word いません | is not there
@@ -44,17 +44,17 @@ mei laugh
 + xn5cphplatform 170 98 185
 * sound paper
 * wait 1
-ユウ> 十八番[じゅうはちばん] は 、 駅[えき] です 。 でも 、 誰[だれ]も いません=いる ね 。 | {十八番 Number eighteen} is the {駅 station}. {でも But} there's {誰も nobody} in it. | off
+ユウ> 十八枚目[じゅうはちまいめ] は 、 駅[えき] です 。 でも 、 誰[だれ]も いません=いる ね 。 | {十八枚目 Number eighteen} is the {駅 station}. {でも But} there's {誰も nobody} in it. | off
 * wait 1.2
 [xn5cphotoshop mid] Mei tips her head to one side, and looks at the photo again.
 * noise office
 mei 104 puzzled hold=xn5cphplatform,both,74 tilt=-6
 yu 236 plain
 * wait .7
-?> ユウ | 写真[しゃしん] に 、 誰[だれ]も いません=いる ね ？ | There's {誰も nobody} in the {写真 photo}, {ね right}? | メイ
-- right | いいえ 。 影[かげ] が 、 二[ふた]つ あります=ある 。 | {いいえ No}. {あります There are} {二つ two} {影 shadows}.
+?> ユウ | 人[ひと] は 、 いません=いる ね 。 じゃあ 、 何[なに] が あります=ある か 。 | {いません There are no} {人 people}. {じゃあ Then} {何 what} {あります is there}? | メイ
+- right | 影[かげ] が 、 二[ふた]つ あります=ある 。 | {あります There are} {二つ two} {影 shadows}.
 - near | 影[かげ] が あります=ある 。 | {あります There's} a {影 shadow}. | 影[かげ] ？ いくつ あります=ある か 。 | A {影 shadow}? {いくつ How many} {あります are} there?
-- wrong | はい 。 誰[だれ]も いません=いる 。 | {はい Right}. There's {誰も nobody}. | えっ 。 じゃあ 、 これ は 何[なん] です か 。 … 二[ふた]つ あります=ある よ 。 | Huh. {じゃあ Then} {えっ what} are these? ...{あります There are} {二つ two} of them.
+- wrong | 何[なに]も ありません=ある 。 | {ありません There's} {何も nothing}. | えっ 。 じゃあ 、 これ は 何[なん] です か 。 … 二[ふた]つ あります=ある よ 。 | {えっ Huh}? {じゃあ Then} {何 what} is {これ this}? ...{あります There are} {二つ two}.
 * wait .5
 [tabletop close] The bottom of the photo. Two gray shadows lie on the platform. One is small, with a camera held up to its face. One is tall, with something sticking up from its head.
 * noise none
@@ -144,16 +144,16 @@ mei puzzled
 * noise crowd
 + xn5credbike 200 194 105
 mei 96 shock
-メイ> 子供[こども] です か ！ カメラ を 、 使[つか]いました=使う か 。 | A {子供 child}! Who {使いました used} the {カメラ camera}?
+メイ> 子供[こども] です か ！ カメラ を 、 使[つか]いました=使う か 。 | A {子供 child}! And they {使いました used} the {カメラ camera}?
 * wait .4
 [street wide] Mei stands beside a green bicycle. Grandpa is out of breath.
 * noise crowd
 + xn5cgreenbike 250 192 105
 mei 166 puzzled
 jii 74 sweat
-おじいさん> … 知[し]りません=知る 。 | ...{知りません No idea}.
+おじいさん> … 知[し]らない=知る 。 | ...{知らない No idea}.
 * wait .4
-&= good | 日曜日[にちようび] の 五時[ごじ] | Sunday at Five | One day, one time, and に after both of them. Mr. Koga told you each half in a different place.
+&= good | 日曜日[にちようび] の 五時[ごじ] | Sunday at Five | One day and one time, joined with の, and に once at the end. Mr. Koga told you each half in a different place.
 ^ 「 日曜日[にちようび] 」 と 「 五時[ごじ] 」 。 二[ふた]つ を 、 一緒[いっしょ] に 使[つか]いました 。
 [xn5chaltfive wide time=evening] Sunday evening, and the clock says five. Mei arrives. The brown dog is already sitting on the platform.
 * noise evening
@@ -162,7 +162,7 @@ mei 110 happy from=left by=walk in=1.3
 * wait .5
 メイ> … 犬[いぬ] さん も 、 電車[でんしゃ] です か 。 | ...Are you waiting for the {電車 train}, {も too}?
 * wait 1
-&= oops | わたし の 影[かげ] は 、 パン です | My Shadow Is a Bun | At noon the sun is right overhead, so your shadow hides under your feet. 昼 is midday and 夕方 is evening.
+&= oops for=2 | わたし の 影[かげ] は 、 パン です | My Shadow Is a Bun | At noon the sun is right overhead, so your shadow hides under your feet. 昼 is midday and 夕方 is evening.
 ^ 昼[ひる] の 影[かげ] は 、 短[みじか]い です 。 丸[まる]い パン と 、 同[おな]じ です 。
 [xn5chaltnoon wide] The next day, at noon. Mei stands on the platform and looks down. Her shadow is small and round, right under her feet.
 * noise birds
@@ -179,12 +179,12 @@ mei sad
 % 二[ふた]つ の 影[かげ] | Two Shadows
 [xn5chaltlow wide] Sunday evening, seen from low down, just like before. One long shadow with a bob haircut lies across the platform, all alone.
 * noise evening
-+ xn5cshadowmei 150 200 100
++ xn5cshadowmei 186 196 130
 * wait 1.4
 メイ> … 同[おな]じ です 。 | ...It's {同じ the same}. | off
 * wait 1
-+ xn5cshadowjii 420 202 100 id=tall
-* move tall 222 202 in=2.2
++ xn5cshadowjii 520 200 130 id=tall
+* move tall 312 200 in=2.2
 * wait 1.2
 メイ> … 虫[むし] です 。 | ...It's the {虫 bug}. | off
 * wait 1.2
@@ -197,7 +197,7 @@ jii 232 shock
 mei plain
 メイ> おじいさん 。 この 影[かげ] は 、 おじいさん です ね 。 | {おじいさん Grandpa}. {この This} {影 shadow} is you, {ね isn't it}?
 jii sweat
-おじいさん> … 知[し]りません=知る 。 | ...{知りません No idea}.
+おじいさん> … 知[し]らない=知る 。 | ...{知らない No idea}.
 mei smug
 メイ> 髪[かみ] が 、 同[おな]じ です 。 | It's {同じ the same} {髪 hair}.
 jii shock head,head
@@ -205,7 +205,7 @@ jii shock head,head
 * wait 1.2
 jii sad down,down
 * wait .9
-おじいさん> … はい 。 わたし です 。 | ...{はい Yes}. It's {わたし me}.
+おじいさん> … うん 。 わたし だ 。 | ...{うん Yes}. It's {わたし me}.
 mei shock
 * mark yes
 * wait 1
@@ -214,7 +214,7 @@ mei shock
 + xn5ctrain 640 146 100 back id=train
 jii 226 plain
 mei 110 plain
-おじいさん> 毎週[まいしゅう] 、 二人[ふたり] で 、 ここ で 待[ま]ちました=待つ 。 | {毎週 Every week}, the {二人 two of us} {待ちました waited} {ここ here}.
+おじいさん> 毎週[まいしゅう] 、 二人[ふたり] で 、 ここ で 待[ま]った=待つ 。 | {毎週 Every week}, the {二人 two of us} {待った waited} {ここ here}.
 mei sad
 メイ> … 小[ちい]さい 影[かげ] は 、 誰[だれ] です か 。 | ...{誰 Who's} the {小さい small} {影 shadow}?
 * wait 1.2
@@ -233,7 +233,7 @@ mei puzzled cheek,down
 メイ> え ？ 何[なん] です か ？ | {え What}? {何 What} did you say?
 * wait .7
 jii plain
-おじいさん> … 電車[でんしゃ] が 、 来[き]ました=来る ね 。 | ...The train's {来ました here}.
+おじいさん> … 電車[でんしゃ] が 、 来[き]た=来る ね 。 | ...The {電車 train's} {来た here}.
 mei shock down,down
 * wait .9
 [xn5chaltfive wide time=evening] The doors of the train open, and a small child jumps out onto the platform. Mei stands right there.
@@ -265,7 +265,7 @@ mei happy
 メイ> … これ は 、 おじいさん の 家[いえ] です 。 | ...That's Grandpa's {家 house}. | off
 * wait .8
 ? 大[おお]きい 影[かげ] は 、 誰[だれ] でした=だ か 。 | おじいさん です 。 | 古賀[こが] さん です 。 | 大[おお]きい 虫[むし] です 。
-= yes | Two hairs gave him away. It's the first time he hasn't said 知りません. | Who was the tall shadow?
+= yes | Two hairs gave him away. It's the first time he hasn't said 知らない. | Who was the tall shadow?
 ^ 髪[かみ] が 、 同[おな]じ でした 。 おじいさん は 、 初[はじ]めて 「 はい 」 と 言[い]いました 。
 ? 小[ちい]さい 子[こ] は 、 駅[えき] で 何[なに] を しました=する か 。 | みんな に 、 大[おお]きい 声[こえ] で 話[はな]しました=話す 。 | 一人[ひとり] で 、 電車[でんしゃ] に 乗[の]りました=乗る 。 | 静[しず]かに 、 本[ほん] を 読[よ]みました=読む 。
 = voice | Mei says that child wasn't like her at all. Remember that she said so. | What did the small child do at the station?

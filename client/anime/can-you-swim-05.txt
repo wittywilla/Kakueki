@@ -217,7 +217,7 @@ noa 268 shock wear=swim hat=swim g=303
 * wait 1.5
 ノア> … 楽[たの]しい です 。 | ...This is {楽しい fun}. | off
 * wait 1.4
-&= oops | だめ です ！ | No, You Don't! | いちばんに なります is "I'll be number one". It's a fine thing to say with a different face. Two people who can't swim stopped the best swimmer in the prefecture.
+&= oops for=3 | だめ です ！ | No, You Don't! | いちばんに なります is "I'll be number one". It's a fine thing to say with a different face. Two people who can't swim stopped the best swimmer in the prefecture.
 ^ 「 いちばん に なります 」 は 、 いい 言葉[ことば] です 。 でも 、 ノア さん の 顔[かお] は 、 嬉[うれ]しく ない です 。
 [xn5cpoolin wide] Penda has both wings out, and Coach Mori has her arms crossed. Between them, Noa is laughing.
 * noise stream

@@ -195,7 +195,7 @@ shoe 128 love g=186 k=.9
 * wait .6
 モモさん> わたし も 、 左[ひだり] です ！！ | {わたし I'm} a {左 left}, {も too}!! | shout
 * wait 1
-&= oops | 紙[かみ] が ほしい です | They Want Paper | 紙 is "paper", and ほしい is "want". The shoes talked about it for an hour, and decided that paper was nice, but not very warm.
+&= oops for=2 | 紙[かみ] が ほしい です | They Want Paper | 紙 is "paper", and ほしい is "want". The shoes talked about it for an hour, and decided that paper was nice, but not very warm.
 ^ 紙[かみ] は 、 靴[くつ] じゃ ありません 。 雨[あめ] の 日[ひ] は 、 大変[たいへん] です 。
 [xn5clefts wide time=evening] Three shoes stand in a row, thinking hard about paper.
 * noise evening

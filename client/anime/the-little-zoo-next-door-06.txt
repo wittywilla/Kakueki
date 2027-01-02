@@ -198,7 +198,7 @@ kumada 272 cry
 * wait .8
 くまだ> わたし たち も … 好[す]き です ！ | {わたし+たち We} {好き like} you, {も too}!
 * wait 1
-&= oops | いす の 次[つぎ] | After the Chair | The director polished that chair every morning for a week. If Taku liked it that much, it had to be a very good chair.
+&= oops for=2 | いす の 次[つぎ] | After the Chair | The director polished that chair every morning for a week. If Taku liked it that much, it had to be a very good chair.
 ^ タク さん が いちばん 好[す]き な もの は 、 いす で は ありません=ある 。 でも 、 園長[えんちょう] は 、 毎日[まいにち] いす を 掃除[そうじ] しました 。
 [xn5cstaff wide] The director bows to Taku's chair with great respect. Kumada bows too. Taku holds his head.
 * noise birds

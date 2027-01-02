@@ -58,7 +58,7 @@ jii 286 plain wear=overcoat hold=xn5cscoop,r from=right by=walk in=1.2
 jii puzzled
 北さん> … 何[なに] を して=する います=いる か 。 | ...{何 What} {います are} you doing?
 kid puzzled pose=none
-ソラ> 雪[ゆき] は 、 におい が ありません=ある 。 | {雪 Snow} doesn't {におい smell} of anything.
+ソラ> 雪[ゆき] は 、 におい が しません=する 。 | {雪 Snow} doesn't {におい smell} of anything.
 * camera in to=jii zoom=1.7 in=0
 jii plain
 * wait 1
@@ -97,7 +97,7 @@ jii plain
 ?> 北さん | どうして 、 ひまわり に 会[あ]いたい です か 。 | {どうして Why} do you {会いたい want to meet} this {ひまわり sunflower}? | ソラ
 - right | 雪[ゆき]だるま の 友達[ともだち] です から 。 | {から Because} they're the snowman's {友達 friend}.
 - near | はい 、 会[あ]いたい です 。 | {はい Yes}, I {会いたい want to meet} them. | 「 どうして 」 です よ 。 | I asked you {どうして why}.
-- wrong | ひまわり が 嫌[きら]い です から 。 | {から Because} I {嫌い hate} {ひまわり sunflowers}. | 嫌[きら]い です か 。 じゃあ 、 会[あ]いません=会う ね 。 | You {嫌い hate} them? {じゃあ Then} they won't be coming.
+- wrong | ひまわり が 嫌[きら]い です から 。 | {から Because} I {嫌い hate} {ひまわり sunflowers}. | 嫌[きら]い です か 。 じゃあ 、 会[あ]いません=会う ね 。 | You {嫌い hate} them? {じゃあ Then} you {会いません won't be meeting} them.
 * camera home in=0
 jii plain
 * wait .8
@@ -115,7 +115,7 @@ gran proud
 林さん> 花[はな] は いい です よ 。 静[しず]か です から 。 | {花 Flowers} are {いい good} company. They're {静か quiet}.
 kid puzzled
 * wait .7
-ソラ> … 林[はやし]さん は 、 いつも 窓[まど] から 庭[にわ] を 見[み]ますか=見る 。 | ...{林さん Ms. Hayashi}, do you look at the {庭 garden} {から from} your {窓 window} a lot?
+ソラ> … 林[はやし]さん は 、 いつも 窓[まど] から 庭[にわ] を 見[み]ます=見る か 。 | ...{林さん Ms. Hayashi}, do you look at the {庭 garden} {から from} your {窓 window} a lot?
 * camera in to=gran zoom=1.8 in=0
 gran sweat
 林さん> 見[み]ません=見る 。 | Never.
@@ -150,7 +150,7 @@ kid smug
 * camera home in=0
 gran sweat
 * wait 1.2
-林さん> … お茶[ちゃ] を 飲[の]みましょう=飲む 。 | ...{飲みましょう Let's have} something to drink.
+林さん> … 何[なに]か 、 飲[の]みましょう=飲む 。 | ...{飲みましょう Let's drink} {何か something}.
 [xn5cflowers wide] Ms. Hayashi holds a small cup, and looks back over her shoulder at Sora.
 * noise none
 * sound kettle
@@ -188,7 +188,7 @@ kid puzzled
 林さん> タロウ です 。 | Taro.
 kid shock
 * wait 1
-&= oops | お茶[ちゃ] コーヒー | Tea Coffee | AとBがいいです means you want both. When you can only have one, どちら asks you to choose. Sora was given what Sora asked for.
+&= oops for=2 | お茶[ちゃ] コーヒー | Tea Coffee | AとBがいいです means you want both. When you can only have one, どちら asks you to choose. Sora was given what Sora asked for.
 ^ 「 お茶[ちゃ] と コーヒー が いい です 」 は 、 二[ふた]つ ほしい と いう こと です 。 ソラ の コップ は 一[ひと]つ でした から 、 お茶[ちゃ] コーヒー に なりました 。
 [xn5cflowers wide] Ms. Hayashi has a cup of tea. Sora has a cup of something brown and green, with steam coming off it.
 * noise none
@@ -207,7 +207,7 @@ kid sweat
 ソラ> … 温[あたた]かい です 。 | ...It's {温かい warm}.
 * camera home in=0
 gran proud
-林さん> そう です か 。 もう 一杯[いっぱい] 、 どうぞ 。 | Is it? Do have {もう another}.
+林さん> そう です か 。 もう 一杯[いっぱい] 、 どうぞ 。 | Oh? Have {もう another} cup.
 kid shock
 * wait .8
 &= always
@@ -305,7 +305,7 @@ jii 120 sad down,hold hold=xn5cbrushpen,r feet=socks
 * noise none
 + xn5cphotohana 170 104 300
 * wait 1.6
-北さん> … 春[はる] 、 です か 。 ハナ 。 | ...{春 Spring}, she says. Right, {ハナ Hana}? | off
+北さん> … 春[はる] 、 です か 。 ハナ 。 | ...{春 Spring}, is it. {ハナ Hana}. | off
 * wait 1.2
 &= next | 雪[ゆき]だるま の 新[あたら]しい 家[いえ] | The Snowman's New Home
 [xn5cfreezer wide] Inside a freezer. A very small snowman stands on a shelf, next to the ice cream.

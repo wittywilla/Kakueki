@@ -201,7 +201,7 @@ noa 226 plain mouth,down wear=swim hat=swim
 ノア> … 誰[だれ]にも 、 言[い]いません=言う 。 | ...I {言いません won't tell} {誰にも anybody}.
 penda cry
 * wait .9
-&= oops | もう 一度[いちど] | One More Time | いいえ、泳げます says "You're wrong, I can." Penda said it bravely. The water wasn't fooled.
+&= oops for=2 | もう 一度[いちど] | One More Time | いいえ、泳げます says "You're wrong, I can." Penda said it bravely. The water wasn't fooled.
 ^ ペンダ さん は 、 「 泳[およ]げます 」 と 言[い]いました 。 でも 、 水[みず] は 、 知[し]って います 。
 [xn5cpoolin wide] Nothing shows above the water but a splash and some bubbles. Noa waits with her arms at her sides.
 * noise none

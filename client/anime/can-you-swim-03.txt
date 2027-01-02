@@ -234,7 +234,7 @@ penda 96 puzzled empty=1
 penda love
 * sound sparkle
 * wait 1
-&= oops | 島[しま] まで ？ | To the Island? | あの島まで is "as far as that island". Nobody swims that before breakfast. Kai believed every word.
+&= oops for=2 | 島[しま] まで ？ | To the Island? | あの島まで is "as far as that island". Nobody swims that before breakfast. Kai believed every word.
 ^ 島[しま] は 、 遠[とお]い です 。 でも 、 先生[せんせい] は 、 ペンダ さん の 言葉[ことば] を 信[しん]じました 。
 [xn5cshore mid] Coach Kai looks out at the island. Then he looks at Penda. Then he looks at the island again.
 * noise waves

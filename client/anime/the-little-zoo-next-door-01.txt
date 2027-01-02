@@ -71,7 +71,7 @@ boss 264 happy
 * wait .5
 園長> 今日[きょう] から 、 よろしく お願[ねが]いします=お願いする 。 | Welcome to the team.
 haru proud
-タク> はい ！ わたし の 仕事[しごと] は 、 何[なん] です か 。 | Thank you! {何 What's} {わたし my} {仕事 job}?
+タク> こちら こそ 、 よろしく お願[ねが]いします=お願いする ！ わたし の 仕事[しごと] は 、 何[なん] です か 。 | {こちら+こそ You too}! {何 What's} {わたし my} {仕事 job}?
 * camera in to=boss zoom=1.7 in=0
 boss sweat
 * wait 1
@@ -230,7 +230,7 @@ maimai proud
 haru 96 sweat from=left by=walk in=1.4
 kumada 222 happy wear=overcoat hold=bag,r from=left by=walk in=1.8
 * wait .4
-くまだ> 泣[な]く 子供[こども] を 見[み]ます=見る 。 わたし も 、 泣[な]きます=泣く 。 | When {わたし I} {見ます see} a {子供 child} {泣きます cry}, I cry, {も too}.
+くまだ> 子供[こども] が 泣[な]きます=泣く 。 わたし も 、 泣[な]きます=泣く 。 | A {子供 child} {泣きます cries}. And {わたし I} {泣きます#2 cry}, {も too}.
 haru happy
 タク> … 優[やさ]しい です ね 。 | ...That's {優しい kind} of you.
 * camera in to=kumada zoom=1.7 in=0
@@ -255,7 +255,7 @@ kumada cry
 haru sweat
 タク> あ 、 泣[な]かない=泣く で ください=くださる ！ | {あ Oh}, {ください please} don't cry!
 * wait .7
-&= oops | かわいい くま | A Cute Bear | かわいい and 怖い sound a little alike. They aren't. Somebody had to be helped up off the path.
+&= oops for=2 | かわいい くま | A Cute Bear | かわいい and 怖い sound a little alike. They aren't. Somebody had to be helped up off the path.
 ^ 「 かわいい 」 と 「 怖[こわ]い 」 は 、 全然[ぜんぜん] ちがいます 。 くまだ さん は 、 怖[こわ]い くま に なりたい です 。
 [xn5czoogate wide time=evening] Kumada has sat down on the path with his bag in front of him. Taku pats him on the shoulder.
 * noise crickets
@@ -321,7 +321,7 @@ haru 290 sleepy
 くまだ> 昨日[きのう] の 夜[よる] 、 何[なに]か 聞[き]きました=聞く か ？ | Did you hear {何か anything} last {夜 night}?
 haru sweat
 * wait .6
-? ライオン は 、 本当[ほんとう]に お休[やす]み です か 。 | たぶん 、 何[なに]か 秘密[ひみつ] が あります=ある 。 | はい 、 昼[ひる]ご飯[はん] を 食[た]べています=食べる 。 | はい 、 明日[あした] 来[き]ます=来る 。
+? ライオン は 、 本当[ほんとう]に お休[やす]み です か 。 | いいえ 、 園長[えんちょう] は 何[なに]か 言[い]いません=言う 。 | はい 、 昼[ひる]ご飯[はん] を 食[た]べています=食べる 。 | はい 、 明日[あした] 来[き]ます=来る 。
 = lion | Today, tomorrow and the day after are all days off. Then the director suddenly remembers lunch. He's changing the subject. | Is the lion really just having a day off?
 ^ 園長[えんちょう] は 、 急[きゅう]に 昼[ひる]ご飯[はん] の 話[はなし] を しました 。 ライオン の 話[はなし] を したくない から です 。
 ? くまだ さん は 、 どうして 五時[ごじ] に 話[はな]しました=話す か 。 | 仕事[しごと] が 終[お]わった=終わる から です 。 | タク さん が 好[す]き だ から です 。 | 子供[こども] が 来[き]た=来る から です 。
@@ -331,4 +331,4 @@ haru sweat
 = count | Bear, rabbit, snail, lion: 四ひき. Somebody has miscounted. Or somebody hasn't told Taku something. | The robot says there are five animals. How many does Taku count?
 ^ くま 、 うさぎ 、 かたつむり 、 ライオン で 、 四[よん]ひき です 。 あと 一[いっ]ぴき は 、 誰[だれ] でしょう か 。
 ~ You say お疲れさまでした to people you work with when the day is done. くまが話しました puts が on the one who did it, because that's the surprise.
-^ 「 お疲[つか]れさまでした 」 は 、 仕事[しごと] の 後[あと] の あいさつ です 。 「 くま が 」 の 「 が 」 は 、 びっくり した 気持[きも]ち を 伝[つた]えます 。
+^ 「 お疲[つか]れさまでした 」 は 、 仕事[しごと] の 後[あと] の あいさつ です 。 「 くま が 」 の 「 が 」 は 、 「 誰[だれ] が 話[はな]しました か 」 の 答[こた]え です 。

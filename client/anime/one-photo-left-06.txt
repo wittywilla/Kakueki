@@ -119,9 +119,9 @@ mei 96 puzzled
 * wait .8
 メイ> おじいさん 。 こっち です よ 。 | {おじいさん Grandpa}. Over {こっち here}.
 jii sweat
-おじいさん> … わたし は 、 うしろ で いい です 。 | ...I'm {いい fine} {うしろ back here}.
+おじいさん> … わたし は 、 うしろ で いい よ 。 | ...I'm {いい fine} {うしろ back here}.
 mei sad
-おじいさん> いつも 、 うしろ です 。 あの 時[とき] も 、 今[いま] も 。 | I'm {いつも always} {うしろ behind} you. {あの+時 Back then}, and {今 now}, {も#2 too}.
+おじいさん> いつも 、 うしろ だ 。 あの 時[とき] も 、 今[いま] も 。 | I'm {いつも always} {うしろ behind} you. {あの+時 Back then}, and {今 now}, {も#2 too}.
 * wait 1.2
 mei happy down,reach
 メイ> 今日[きょう] は 、 隣[となり] です 。 | {今日 Today}, you're {隣 next to} me.
@@ -183,7 +183,7 @@ hina 218 shock
 メイ> ここ を 、 押[お]して=押す ください=くださる 。 | {押して Press} {ここ here}, {ください please}.
 hina love up,up
 * wait 1
-&= oops | 犬[いぬ] の 仕事[しごと] | A Job for the Dog | 犬に is "to the dog". The dog was honored. It doesn't have hands, but it was honored.
+&= oops for=2 | 犬[いぬ] の 仕事[しごと] | A Job for the Dog | 犬に is "to the dog". The dog was honored. It doesn't have hands, but it was honored.
 ^ 犬[いぬ] は 、 手[て] が ありません 。 でも 、 とても 嬉[うれ]しかった です 。
 [xn5chaltfive wide time=evening] The brown dog sits behind the camera on the platform. Meg and Mei look at it. It yawns.
 * noise evening
@@ -336,9 +336,9 @@ mei laugh
 mei 232 happy hold,down hold=xn5cfilmcam,l
 jii 116 puzzled
 * wait .7
-おじいさん> … この フィルム は 、 何枚[なんまい] です か 。 | ...{何枚 How many} photos on {この this} {フィルム film}?
+おじいさん> … この フィルム は 、 何枚[なんまい] ？ | ...{何枚 How many} photos on {この this} {フィルム film}?
 mei smug
-メイ> … 知[し]りません=知る 。 | ...{知りません No idea}.
+メイ> … 知[し]らない=知る 。 | ...{知らない No idea}.
 jii shock
 * wait .8
 jii laugh

@@ -146,7 +146,7 @@ asa 226 puzzled
 ナオさん> 大丈夫[だいじょうぶ] です 。 わたし は 、 毎日[まいにち] 、 大[おお]きく=大きい なります=なる 。 | It's {大丈夫 all right}. {わたし I} {なります get} {大きく bigger} {毎日 every day}.
 asa happy
 * wait 1
-&= oops | おいしい です | Delicious | おいしい is for food. Nao got the two words mixed up, and then laughed so hard that it took a while to fix.
+&= oops for=2 | おいしい です | Delicious | おいしい is for food. Nao got the two words mixed up, and then laughed so hard that it took a while to fix.
 ^ 大[おお]きい と おいしい は 、 違[ちが]います=違う 。 靴[くつ] は 、 食[た]べません=食べる 。
 [xn5clakeside mid] Nao and Asa are both laughing. Asa has to hold on to her side.
 * noise birds

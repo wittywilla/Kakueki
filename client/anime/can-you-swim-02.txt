@@ -232,7 +232,7 @@ penda plain
 ペンダ> … 冷[つめ]たい です 。 … でも 、 大丈夫[だいじょうぶ] です 。 | ...It's {冷たい cold}. ...{でも But} I'm {大丈夫 okay}.
 noa love
 * wait .9
-&= oops | おにぎり は 、 大丈夫[だいじょうぶ] です | The Rice Balls Are Safe | 水はありません is "there's no water". There was. Penda found out with their feet.
+&= oops for=2 | おにぎり は 、 大丈夫[だいじょうぶ] です | The Rice Balls Are Safe | 水はありません is "there's no water". There was. Penda found out with their feet.
 ^ 水[みず] は 、 ありました 。 ペンダ さん は 、 とても 速[はや]かった です 。
 [xn5cdrypit wide] Penda has jumped up onto the pink mat with both wings in the air. Shizu, Noa and Coach Kai stand in the water, and wait.
 * noise none

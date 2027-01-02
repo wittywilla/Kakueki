@@ -178,7 +178,7 @@ shoe 84 proud g=186 k=.9
 * wait .6
 ミギ> … がんばって=頑張る ！ | ...{がんばって Good luck}! | whisper
 * wait 1
-&= oops | また 、 バス に ！ | Back to the Bus! | 乗ります is "to get on". The last bus had already gone, and the door handle was very high up.
+&= oops for=2 | また 、 バス に ！ | Back to the Bus! | 乗ります is "to get on". The last bus had already gone, and the door handle was very high up.
 ^ ヒダリ は 、 ドア を 開[あ]けません でした 。 ドア は 、 高[たか]い です 。
 [xn5cgenkan wide time=night] The shoe has run back to the front door. It's looking up at the handle, far above.
 * noise crickets

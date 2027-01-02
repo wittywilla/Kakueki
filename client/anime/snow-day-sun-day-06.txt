@@ -146,7 +146,7 @@ kid 72 sad feet=socks
 * wait 1.2
 北さん> … はい 。 ハナ の 字[じ] です 。 | ...{はい Yes}. It's {ハナ Hana's} {字 handwriting}.
 * wait 1.2
-&= oops | みんな の 字[じ] | Everyone's Handwriting | わたしです is "it was me". To be quite sure, they put everybody's letters side by side.
+&= oops for=2 | みんな の 字[じ] | Everyone's Handwriting | わたしです is "it was me". To be quite sure, they put everybody's letters side by side.
 ^ ソラ の 字[じ] と 、 北[きた]さん の 字[じ] と 、 この 字[じ] 。 三[みっ]つ とも 、 違[ちが]います 。
 [tabletop close] Three letters on a table: one in pencil, one in thick brush writing, and the old yellow one.
 * noise wind

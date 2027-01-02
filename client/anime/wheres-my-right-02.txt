@@ -166,7 +166,7 @@ nao 196 happy pose=sit
 ナオさん> ここ は 、 大丈夫[だいじょうぶ] です 。 ここ で 、 待[ま]って=待つ ね 。 | You'll be {大丈夫 all right} {ここ here}. {待って Wait} {ここ#2 here}, okay?
 shoe love
 * wait 1
-&= oops | 家[いえ] へ 帰[かえ]ります ？ | Going Home? | 持って帰ります is "I'll take it home". Nao said it, and then thought about it all the way to the corner.
+&= oops for=2 | 家[いえ] へ 帰[かえ]ります ？ | Going Home? | 持って帰ります is "I'll take it home". Nao said it, and then thought about it all the way to the corner.
 ^ ナオ さん は 、 靴[くつ] を 持[も]って 帰[かえ]りました 。 でも 、 すぐ 、 また 来[き]ました 。
 [xn5cshelter mid weather=rain] Nao went as far as the corner, and came back again. Nao's hair is dripping.
 * noise rain

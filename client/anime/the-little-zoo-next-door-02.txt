@@ -23,7 +23,6 @@
 @ word 歯医者[はいしゃ] | a dentist
 @ word 静[しず]かに | quietly
 @ word 二日目[ふつかめ] | the second day
-@ word とおり | the way (いつものとおり: the way you always do)
 @ word 先生[せんせい] | a teacher
 @ word うさぎ | a rabbit
 @ word 悲[かな]しい | sad
@@ -84,9 +83,9 @@ maimai sweat
 haru 130 plain pose=sit wear=work
 boss 290 happy
 * wait .5
-タク> 園長[えんちょう] 。 わたし も 、 掃除[そうじ] を しましょうか=する 。 | Sir, shall {わたし I} do some {掃除 cleaning}, {も too}?
+タク> 園長[えんちょう] 。 わたし も 、 掃除[そうじ] を しましょう=する か 。 | Sir, shall {わたし I} do some {掃除 cleaning}, {も too}?
 boss shock
-園長> だめ です ！ … いつも の とおり で 、 いい です 。 | {だめ No}! ...Just do what you {いつも always} do.
+園長> だめ です ！ … いつも と 同[おな]じ で 、 いい です 。 | {だめ No}! ...{同じ The same} as {いつも always} is {いい fine}.
 haru puzzled
 タク> いつも ？ まだ 、 二日目[ふつかめ] です 。 | {いつも Always}? It's only my {二日目 second day}.
 * wait .9
@@ -127,10 +126,10 @@ kumada plain
 くまだ> そして 、 ミミ さん は 、 九時[くじ] に 寝[ね]ます=寝る 。 | {そして And} {ミミ Mimi} goes to bed at {九時 nine}.
 * wait .5
 kumada happy
-?> くまだ | 何時[なんじ] に 来[き]ますか=来る 。 | So {何時 what time} will you {来ますか come}? | タク
+?> くまだ | 何時[なんじ] に 来[き]ます=来る か 。 | So {何時 what time} will you {来ます come}? | タク
 - right | 八時[はちじ] に 行[い]きます=行く 。 | I'll {行きます come} at {八時 eight}.
 - near | 七時[しちじ] に 行[い]きます=行く 。 | I'll {行きます come} at {七時 seven}. | 七時[しちじ] は 、 ご飯[はん] を 作[つく]ります=作る 。 その 後[あと] は どう です か 。 | At {七時 seven}, I'll be cooking. {どう How about} {後 after} {その that}?
-- wrong | 十時[じゅうじ] に 行[い]きます=行く 。 | I'll {行きます come} at {十時 ten}. | 十時[じゅうじ] ！ … ミミ さん は 、 怖[こわ]い です よ 。 | {十時 Ten}! ...You don't want to make {ミミ Mimi} angry.
+- wrong | 八時[はちじ] に 来[き]ます=来る 。 | I'll {来ます come} at {八時 eight}. | 「 来[き]ます=来る 」 ？ タク さん は 、 「 行[い]きます=行く 」 です よ 。 | "{来ます Kimasu}"? From you, {タク Taku}, it's "{行きます ikimasu}".
 % 夜[よる] の 練習[れんしゅう] | Night Practice
 [xn5cbearroom wide time=evening] Kumada's room is small and very tidy. He sits on the floor with a big white pillow. Taku sits across from him.
 * noise crickets
@@ -261,7 +260,7 @@ kid offL by=run
 * wait .5
 kumada cry down,down
 * wait .9
-&= oops | おやすみ 、 くまさん | Good Night, Bear | 眠い means "sleepy". So the bear got a lullaby, and then the bear had to sleep. It was two in the afternoon.
+&= oops for=2 | おやすみ 、 くまさん | Good Night, Bear | 眠い means "sleepy". So the bear got a lullaby, and then the bear had to sleep. It was two in the afternoon.
 ^ 「 眠[ねむ]い 」 は 、 寝[ね]たい 時[とき] に 言[い]います 。 くまだ さん は 、 五時[ごじ] まで 寝[ね]て いました 。
 [xn5cbearyard wide] Kumada sits on the ground with his eyes shut. The child puts a finger to their lips. Taku stands very still.
 * noise birds
@@ -326,7 +325,7 @@ mimi 180 happy wear=scarf hold=bag,r
 ? この どうぶつえん で 、 一番[いちばん] 怖[こわ]い の は 誰[だれ] です か 。 | うさぎ の ミミ さん です 。 | くま の くまだ さん です 。 | 歯医者[はいしゃ] です 。
 = | She said one word, quietly. Kumada calls her 先生 for a reason, and it's how he roars the next day. | Who's the scariest one at this zoo?
 ^ ミミ さん の 声[こえ] は 、 小[ちい]さい です 。 でも 、 一番[いちばん] 怖[こわ]い です 。
-? くまだ さん は 、 どうして 絵[え] を 見[み]せたくない=見せる です か 。 | 裏[うら] の 人[ひと] が 、 誰[だれ] か 知[し]っている=知る から です 。 | 自分[じぶん] の 顔[かお] が 嫌[きら]い だ から です 。 | 絵[え] が 下手[へた] だ から です 。
+? くまだ さん は 、 どうして 絵[え] を 見[み]せたくない=見せる です か 。 | 裏[うら] の 人[ひと] を 、 知[し]っている=知る から です 。 | 自分[じぶん] の 顔[かお] が 嫌[きら]い だ から です 。 | 絵[え] が 下手[へた] だ から です 。
 = back | A white shirt, a big window, a boxed lunch at noon. Kumada knows who that is, and he's a terrible liar. | Why does Kumada hide the drawing?
 ^ 大[おお]きい 窓[まど] 、 白[しろ]い シャツ 、 お弁当[べんとう] 。 タク さん は 、 まだ わかりません 。
 ~ 何も goes with a "not" sentence, so a short 何も on its own means "nothing". 静かに on its own, said softly, is an order.

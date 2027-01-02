@@ -22,6 +22,8 @@
 @ word 太田[おおた] | Ōta (a family name)
 @ word うれしい | happy
 @ word 小[ちい]さくて | small and...
+@ word お店[みせ] | a shop
+@ word カウンター | a shop counter
 [xn5cbakery mid] Mr. Ōta stands at his counter, smiling. Mei looks behind her, but there's nobody else in the shop.
 * noise cafe
 ota 244 happy wear=apron
@@ -86,6 +88,7 @@ ota shock
 * wait 1.2
 * sound sparkle
 ota love
+太田さん> … でも 、 正直[しょうじき] です ね 。 | ...{でも But} that's {正直 honest}.
 太田さん> … ありがとうございます ！ | ...{ありがとうございます Thank you}!
 mei shock
 太田さん> 二十二年[にじゅうにねん] 、 誰[だれ]も 言[い]いません=言う でした 。 誰[だれ]も ！ | For {二十二年 twenty-two years}, {誰も nobody's} said it. {誰も#2 Nobody}!
@@ -129,7 +132,7 @@ mei happy
 ota 238 happy wear=apron down,down
 mei 104 puzzled
 * wait .4
-太田さん> 小[ちい]さい お客[きゃく]さん です 。 毎日[まいにち] 、 カメラ と 来[き]ました=来る 。 | A {小さい small} {お客さん customer}. {来ました Came} in {と with} a {カメラ camera} {毎日 every day}.
+太田さん> 小[ちい]さい お客[きゃく]さん です 。 毎日[まいにち] 、 カメラ を 持[も]って=持つ 来[き]ました=来る 。 | A {小さい small} {お客さん customer}. They {来ました came} {毎日 every day}, {持って carrying} a {カメラ camera}.
 ota plain front,down
 * mark tall
 太田さん> 背[せ] は 、 この くらい です 。 | About {この this} {背 tall}.
@@ -165,7 +168,7 @@ mei plain
 * mark age
 * wait 1
 mei puzzled
-メイ> … パン を 、 食[た]べますか=食べる 。 | ...{食べますか Want} some {パン bread}?
+メイ> … パン を 、 食[た]べます=食べる か 。 | ...{食べます Want} some {パン bread}?
 yu love
 * wait .6
 yu puzzled
@@ -178,7 +181,7 @@ yu puzzled
 * noise none
 jii 234 plain hold,down hold=xn5cfilmcam,l feet=slippers
 mei 116 puzzled feet=slippers
-おじいさん> あと 一枚[いちまい] です 。 | There's {一枚 one photo} {あと left}.
+おじいさん> あと 一枚[いちまい] だ よ 。 | There's {一枚 one photo} {あと left}.
 * wait .4
 [xn5cbakery mid] A round man with a gray mustache smiles at Mei over his counter.
 * noise cafe
@@ -198,7 +201,7 @@ yu dizzy
 mei laugh
 * sound laugh
 * wait .8
-&= oops | パン と 電話[でんわ] | Bread by Telephone | 太田さんの子供 is "Mr. Ōta's child". He doesn't have one. He did have a lot of bread.
+&= oops for=2 | パン と 電話[でんわ] | Bread by Telephone | 太田さんの子供 is "Mr. Ōta's child". He doesn't have one. He did have a lot of bread.
 ^ 太田[おおた] さん に 子供[こども] は いません 。 でも 、 電話[でんわ] は うれしかった です 。
 [xn5cphotoshop wide] An hour later. There are three huge bags of bread on the floor of the photo shop. Mei and Yū look at them.
 * noise office
@@ -213,11 +216,14 @@ yu 288 shock
 * wait .8
 &= always
 % 今日[きょう] の 声[こえ] | Today's Voice
-[street wide time=evening] Evening, on the street of small shops. Mei carries a bag of bread, and meets Grandpa. He's pretending to read a book.
+[street wide time=evening] Evening, on the street of small shops. Mei carries a bag of bread, and meets Grandpa. He's pretending to read a book. The brown dog is there, too.
 * noise evening
++ xn5cdog 196 192 92
 mei 104 happy down,hold hold=xn5cbreadbag,r,58
 jii 250 sweat hold=book,both
 * wait .7
+メイ> こんにちは 。 | {こんにちは Hello}.
+* wait .4
 メイ> … おじいさん 。 | ...{おじいさん Grandpa}.
 jii shock hold=none
 * sound paper
@@ -226,7 +232,7 @@ jii shock hold=none
 jii eat
 * wait 1.2
 jii love
-おじいさん> ああ 、 この 塩[しお] ！ 昔[むかし] と 同[おな]じ です ！ | {ああ Ah}, all that {塩 salt}! {同じ Just like} the old days!
+おじいさん> ああ 、 この 塩[しお] ！ 昔[むかし] と 同[おな]じ だ ！ | {ああ Ah}, all that {塩 salt}! {同じ Just like} the old days!
 * camera in to=mei zoom=1.7 in=0
 mei puzzled
 * mark old
@@ -235,7 +241,7 @@ mei puzzled
 * camera in to=jii zoom=1.7 in=0
 jii shock
 * wait 1
-おじいさん> … 知[し]りません=知る 。 | ...{知りません No idea}.
+おじいさん> … 知[し]らない=知る 。 | ...{知らない No idea}.
 * camera home in=0
 jii offR by=run
 mei shock
@@ -257,10 +263,10 @@ mei puzzled
 * wait .8
 メイ> … この 自転車[じてんしゃ] 、 とても 小[ちい]さい です ね 。 | ...{この This} {自転車 bicycle} is {とても really} {小さい small}. | off
 * wait .6
-? みんな は 、 どうして 「 おいしい 」 と 言[い]いました=言う か 。 | 太田[おおた] さん に 、 正直[しょうじき]に 言[い]いません=言う でした 。 | 塩[しお] が 好[す]き でした=だ 。 | パン を 食[た]べません=食べる でした 。
+? みんな は 、 どうして 「 おいしい 」 と 言[い]いました=言う か 。 | みんな 、 優[やさ]しい から です 。 | 塩[しお] が 好[す]き だ から です 。 | パン を 食[た]べなかった=食べる から です 。
 = salt | Mei did the same at first. People are polite, and the bread stays salty for twenty-two years. | Why did everybody say the bread was good?
 ^ みんな は 優[やさ]しい です 。 だから 、 太田[おおた] さん に 「 塩[しお] が 多[おお]い 」 と 言[い]いません でした 。
-? 小[ちい]さい お客[きゃく]さん は 、 どのくらい の 背[せ] でした=だ か 。 | 太田[おおた] さん の 机[つくえ] と 同[おな]じ くらい です 。 | 太田[おおた] さん と 同[おな]じ くらい です 。 | メイ さん と 同[おな]じ くらい です 。
+? 小[ちい]さい お客[きゃく]さん は 、 どのくらい の 背[せ] でした=だ か 。 | 太田[おおた] さん の お店[みせ] の カウンター と 同[おな]じ くらい です 。 | 太田[おおた] さん と 同[おな]じ くらい です 。 | メイ さん と 同[おな]じ くらい です 。
 = tall | He held his hand out at the height of the counter. Mei thought of a short grown-up. What do you think of? | How tall was the small customer?
 ^ 太田[おおた] さん は 、 手[て] で 背[せ] を 見[み]せました 。 とても 低[ひく]い です 。
 ? おじいさん は 、 どうして パン の 味[あじ] を 知[し]っています=知る か 。 | 昔[むかし] 、 食[た]べました=食べる 。 | 自分[じぶん] で 作[つく]りました=作る 。 | メイ さん が 言[い]いました=言う 。

@@ -14,7 +14,7 @@
 @ word レオ | Leo (a name)
 @ word しーっ | shh
 @ word 何[なん]びき | how many (animals)
-@ word 六[むっ]つ | six
+@ word 六[むっ]つ目[め] | the sixth
 @ word 四[よん]ひき | four (animals)
 @ word 三[さん]びき | three (animals)
 @ word 鍵[かぎ] | a key
@@ -78,7 +78,7 @@ boss tired
 園長> … いません=いる 。 二年[にねん] 前[まえ] から 、 いません=いる 。 | ...Gone. He's been gone for {二年 two years}.
 haru shock
 * wait .9
-園長> ライオン が いない=いる どうぶつえん に 、 お客[きゃく]さん は 来[き]ません=来る 。 | {いない Nobody} comes to a {どうぶつえん zoo} without a {ライオン lion}.
+園長> ライオン が いません=いる 。 だから 、 お客[きゃく]さん も 来[き]ません=来る 。 | {いません There's no} {ライオン lion}. {だから So} the {お客さん visitors} {来ません don't come}, {も either}.
 園長> だから 、 「 今日[きょう] は お休[やす]み 」 と 言[い]いました=言う 。 毎日[まいにち] 、 言[い]いました=言う 。 | {だから So} I {言いました said} it was his {お休み day off}. I {言いました#2 said} it {毎日 every day}.
 * camera in to=haru zoom=1.8 in=0
 haru sad
@@ -116,7 +116,7 @@ haru 104 puzzled
 - near | 暑[あつ]い 国[くに] です か 。 | In a {暑い hot} {国 country}? | いいえ 、 日本[にほん] です 。 絵[え] を 、 よく 見[み]て=見る ください=くださる 。 | {いいえ No}, he's in {日本 Japan}. Take a good {見て look} at the {絵 picture}.
 - wrong | 台所[だいどころ] です か 。 | In a {台所 kitchen}? | 台所[だいどころ] ？ そこ で 、 誰[だれ] が 何[なに] を 作[つく]ります=作る か ！ | A {台所 kitchen}? And {誰 who's} cooking {何 what} in {そこ there}?!
 boss happy
-園長> そう です 。 レオ は 、 今[いま] 、 とても 元気[げんき] です 。 | {そう That's right}. And he's doing {とても very} {元気 well}.
+園長> 温泉[おんせん] です よ 。 レオ は 、 今[いま] 、 とても 元気[げんき] です 。 | It's a {温泉 hot spring}. {レオ Leo} is {とても very} {元気 well} {今 now}.
 * wait .5
 % ドア の 紙[かみ] | The Sign on the Door
 [xn5clionroom wide] The director has the mane on again. Taku looks at him from top to toe.
@@ -149,9 +149,9 @@ boss sweat
 boss 300 plain pose=sit face=-1
 haru 238 sad pose=sit face=-1
 * wait .6
-タク> … わたし の 仕事[しごと] は 、 今年[ことし] 、 六[むっ]つ です 。 いつも 、 すぐ 終[お]わります=終わる 。 | ...This is {わたし my} sixth {仕事 job} {今年 this year}. They never last.
+タク> … これ は 、 今年[ことし] 、 六[むっ]つ目[め] の 仕事[しごと] です 。 いつも 、 すぐ 終[お]わります=終わる 。 | ...{これ This} is my {六つ目 sixth} {仕事 job} {今年 this year}. They {いつも always} {終わります end} {すぐ soon}.
 * wait 1
-園長> … ここ の 仕事[しごと] は 、 終[お]わりません=終わる よ 。 | ...This one will.
+園長> … ここ の 仕事[しごと] は 、 終[お]わりません=終わる よ 。 | ...The {仕事 job} {ここ here} {終わりません won't end}.
 haru shock
 * wait .8
 haru love
@@ -161,7 +161,7 @@ haru love
 boss 182 plain down,hold hold=pen,r
 haru 90 happy down,out face=1
 * wait .6
-?> 園長 | ドア に 、 何[なん] と 書[か]きますか=書く 。 | {何 What} should I write on the {ドア door}? | タク
+?> 園長 | ドア に 、 何[なん] と 書[か]きます=書く か 。 | {何 What} should I write on the {ドア door}? | タク
 - right | 「 ライオン は 、 温泉[おんせん] に います=いる 。 」 | "The {ライオン lion} {います is} at a {温泉 hot spring}."
 - near | 「 ライオン は 、 いません=いる 。 」 | "There's {いません no} {ライオン lion}." | 子供[こども] は 、 心配[しんぱい] します=する よ 。 レオ は 、 どこ です か 。 | The {子供 children} will {心配 worry}. {どこ Where} is he?
 - wrong | 「 ライオン は 、 今[いま] 、 寝[ね]ています=寝る 。 」 | "The {ライオン lion} is {寝ています asleep} {今 right now}." | 二年[にねん] も ？ … でも 、 静[しず]か で 、 いい です ね 。 | For {二年 two years}? ...Still, that does sound peaceful.
@@ -171,7 +171,7 @@ haru 90 happy down,out face=1
 + xn5cdoorlight 262 126 100 id=light
 haru 90 puzzled
 * wait .6
-タク> … 誰[だれ] か いますか=いる ？ | ...Is somebody there?
+タク> … 誰[だれ] か います=いる か ？ | ...Is somebody there?
 * hide light
 * light night
 haru shock
@@ -191,7 +191,7 @@ boss 120 love
 * wait .9
 園長> … 手紙[てがみ] です ！ レオ に 、 手紙[てがみ] が 来[き]ました=来る ！ | ...A {手紙 letter}! Somebody wrote to {レオ Leo}!
 * wait .8
-&= oops | 静[しず]か な どうぶつえん | A Quiet Zoo | 寝ています is "is sleeping". So for a whole day, nobody at the zoo made a sound. Mimi said it was the best day of the year.
+&= oops for=2 | 静[しず]か な どうぶつえん | A Quiet Zoo | 寝ています is "is sleeping". So for a whole day, nobody at the zoo made a sound. Mimi said it was the best day of the year.
 ^ 「 寝[ね]ています 」 を 読[よ]んで 、 みんな は とても 静[しず]か でした 。 ミミ さん は 、 うれしかった です 。
 [xn5czoopath wide] The next day. There's a new sign on the lion's door. Two visitors stand in front of it, and nobody makes a sound. The director puts a finger to his lips.
 * noise none
@@ -263,8 +263,8 @@ haru 130 sad pose=sit wear=work
 ? レオ の 葉書[はがき] は 、 どうして 「 あつい 」 です か 。 | 温泉[おんせん] に いる から です 。 | 夏[なつ] だ から です 。 | 台所[だいどころ] に いる から です 。
 = card | Rocks, water, steam. He's sitting in it. He's been sitting in it for two years. | Why do Leo's postcards say "Hot"?
 ^ 絵[え] に は 、 水[みず] と 石[いし] が あります 。 レオ は 、 毎日[まいにち] 温泉[おんせん] に 入[はい]って います 。
-? タク さん は 、 何[なに] を まだ 知[し]りません=知る か 。 | 四[よん]ひき 目[め] の 動物[どうぶつ] です 。 | レオ が いる 所[ところ] です 。 | 園長[えんちょう] の 名前[なまえ] です 。
+? タク さん は 、 何[なに] を まだ 知[し]りません=知る か 。 | 四[よん]ひき 目[め] の 動物[どうぶつ] です 。 | レオ の 名前[なまえ] です 。 | くまだ さん の 家[いえ] です 。
 = four | Bear, rabbit, snail: three. The robot says four, and the robot hasn't been wrong yet. | What doesn't Taku know yet?
 ^ くま と 、 うさぎ と 、 かたつむり で 、 三[さん]びき です 。 ロボット は 、 「 四[よん]ひき 」 と 言[い]いました 。
-~ 人は、元気ですか is how you ask after somebody: 元気ですか with は after the person. Most people would use the person's name.
-^ 「 … は 元気[げんき] です か 」 は 、 人[ひと] の こと を 聞[き]く 時[とき] に 使[つか]います 。 いつも は 、 名前[なまえ] を 言[い]います 。
+~ あつい can be 暑い (hot weather) or 熱い (hot to the touch, like bath water). Leo wrote it in kana, so you have to look at the picture.
+^ 「 あつい 」 は 、 二[ふた]つ あります 。 「 暑[あつ]い 日[ひ] 」 と 「 熱[あつ]い お湯[ゆ] 」 です 。

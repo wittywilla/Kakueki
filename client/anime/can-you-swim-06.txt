@@ -238,7 +238,7 @@ noa 292 shock k=.82
 * wait 1
 ペンダ> … 壁[かべ] です か ？ これ 、 壁[かべ] です か ！ | ...Is it the {壁 wall}? Is {これ this} the {壁#2 wall}?! | off
 * wait 1.4
-&= oops | もう 一度[いちど] ？ | Once More? | 二十四メートル is how far Penda had come, not how far was left. Coach Kai wanted to start counting again. Penda's feet hit the wall just in time.
+&= oops for=3 | もう 一度[いちど] ？ | Once More? | 二十四メートル is how far Penda had come, not how far was left. Coach Kai wanted to start counting again. Penda's feet hit the wall just in time.
 ^ 「 二十四[にじゅうよん]メートル 」 は 、 もう 泳[およ]いだ=泳ぐ 所[ところ] です 。 あと は 、 一[いち]メートル だけ です 。
 [xn5cpoolin wide] Penda has hit the end of the pool, and stays there on their back, feet against the wall, looking puzzled.
 * noise crowd

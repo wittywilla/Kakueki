@@ -37,7 +37,7 @@
 [xn5cyardsummer wide] August. The sunflower is in bloom at last, taller than Mr. Kita, with its back to the garden. Mr. Kita waters it. Sora stares up.
 * noise cicadas
 + xn5csunback 96 196 108
-jii 284 happy hold=xn5ccan,l
+jii 284 happy hold=xn5ccan,l wear=summer
 kid 184 shock from=right by=run in=1
 * wait .5
 ソラ> 咲[さ]きました=咲く ！ | It {咲きました bloomed}!
@@ -59,7 +59,7 @@ jii laugh
 + xn5ctin 172 182 76
 kid 124 plain back,back from=left by=walk in=1.4
 * wait .5
-jii 288 plain hold=xn5cbrush,l from=right by=walk in=1.2
+jii 288 plain hold=xn5cbrush,l from=right by=walk in=1.2 wear=summer
 * wait .4
 kid shock
 * sound record-scratch
@@ -81,7 +81,7 @@ kid sweat
 * noise birds
 + xn5csunback 52 196 108
 kid 134 sad down,hold hold=xn5cletter,r
-jii 250 sad hold,down hold=xn5cbrush,l
+jii 250 sad hold,down hold=xn5cbrush,l wear=summer
 * sound paper
 * wait 1
 jii plain
@@ -121,7 +121,7 @@ jii puzzled hold=none cross,cross
 * noise cicadas
 + xn5cfridge 52 192 100 back
 gran 292 sweat cheek,down feet=slippers
-jii 206 puzzled cross,cross feet=slippers
+jii 206 puzzled cross,cross feet=slippers wear=summer
 kid 120 happy feet=slippers
 * wait .6
 林さん> 三十三度[さんじゅうさんど] です よ ！ 少[すこ]し じゃありません=だ ！ | It's {三十三度 thirty-three degrees}! That's {じゃありません not} {少し a little}!
@@ -154,18 +154,18 @@ kid 100 happy down,hold hold=xn5cyellowup,r
 + xn5csunback 50 196 108
 kid 230 happy up,up
 gran 300 proud
-jii 142 sweat pose=run hold=xn5ctinempty,both,80 from=right by=run in=1.6
+jii 142 sweat pose=run hold=xn5ctinempty,both,80 from=right by=run in=1.6 wear=summer
 * wait .5
 林さん> 遅[おそ]い です ！ もう 一回[いっかい] ！ | Too {遅い slow}! {もう+一回 Once more}!
 jii dizzy
 * wait 1.2
-&= oops | アイスクリーム の 一日[いちにち] | The Ice Cream's Day Out | 一日 is "all day". They tried it with an ice cream first. That was a good idea.
+&= oops for=2 | アイスクリーム の 一日[いちにち] | The Ice Cream's Day Out | 一日 is "all day". They tried it with an ice cream first. That was a good idea.
 ^ 一日[いちにち] は 、 とても 長[なが]い です 。 アイスクリーム は 、 五分[ごふん] で 水[みず] に なりました 。
 [xn5cyardsummer wide] Sora, Mr. Kita and Ms. Hayashi stand around the ice cream cups in the grass. There's nothing in them but something wet.
 * noise cicadas
 + xn5cemptycups 170 190 90
 kid 84 sad
-jii 226 plain
+jii 226 plain wear=summer
 gran 292 sad
 * wait .8
 ソラ> … 五分[ごふん] でした=だ 。 | ...That {でした was} {五分 five minutes}.
@@ -185,7 +185,7 @@ kid 176 sweat hold=xn5cdrip,both,90 from=right by=run in=1
 * wait .8
 kid puzzled
 ソラ> … うしろ を 見[み]て=見る います=いる 。 | ...It's {見て+います looking} the other way.
-jii 284 shock from=right by=run in=.8
+jii 284 shock from=right by=run in=.8 wear=summer
 北さん> 花[はな] は 、 東[ひがし] を 見[み]ます=見る ！ こっち です ！ | The {花 flower} {見ます looks} {東 east}! {こっち This way}!
 kid shock
 * mark east
@@ -193,7 +193,7 @@ kid shock
 [xn5cfromwindow wide] The other side of the sunflower, bright yellow in the sun. Sora holds up the plate. Ms. Hayashi has a black umbrella, and Mr. Kita is out of breath.
 * noise cicadas
 + xn5csunflower 128 196 108
-jii 52 sweat
+jii 52 sweat wear=summer
 kid 222 plain hold=xn5cdrip,both,90
 gran 296 plain hold,down hold=xn5cblackup,l,74
 * wait .8
@@ -227,7 +227,7 @@ kid plain pose=stand hold=xn5cdrip,both,90
 ソラ> また 、 来年[らいねん] ！ | See you {来年 next year}!
 kid offR by=run in=.9
 * wait .5
-jii 56 plain from=left by=walk in=1
+jii 56 plain from=left by=walk in=1 wear=summer
 gran 236 happy from=right by=walk in=1
 * wait .4
 林さん> … 二人[ふたり] は 、 嬉[うれ]しい です ね 。 | ...Those {二人 two} are {嬉しい happy}, {ね aren't they}?
@@ -241,7 +241,7 @@ jii cry
 + xn5clowtable 200 192 100
 + xn5cphotohana 204 130 60
 kid 96 plain pose=seiza feet=socks
-jii 288 plain feet=socks
+jii 288 plain feet=socks wear=summer
 * wait .8
 ソラ> … ハナ さん です か 。 | ...Is {ハナ Hana} her?
 北さん> はい 。 妻[つま] です 。 … 三年前[さんねんまえ] に 、 死[し]にました=死ぬ 。 | {はい Yes}. My {妻 wife}. ...She {死にました died} {三年前 three years ago}.

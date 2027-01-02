@@ -81,18 +81,18 @@ kid love pose=none hold=xn5cbrush,r,80
 kid 116 happy hold=xn5cbrush,r,80
 jii 268 sad hold,down hold=tea,l
 * wait 1
-北さん> … 雪[ゆき]だるま は 、 もう いません=いる ね 。 | ...The snowman's gone {もう now}, of course.
+北さん> … 雪[ゆき]だるま は 、 もう いません=いる ね 。 | ...The {雪だるま snowman} {いません isn't here} {もう anymore}.
 kid smug
 * wait .6
-ソラ> います=いる よ 。 | No, they're not.
+ソラ> います=いる よ 。 | Yes, they {います are}.
 * camera in to=jii zoom=1.8 in=0
 jii shock
 * wait 1.1
 jii puzzled
-?> 北さん | います=いる か 。 どこ に います=いる か 。 | They're not? Then {どこ where} {います are} they? | ソラ
+?> 北さん | います=いる か 。 どこ に います=いる か 。 | They {います are}? {どこ Where} {います#2 are} they? | ソラ
 - right | 寒[さむ]い 所[ところ] に います=いる 。 | Somewhere {寒い cold}.
 - near | はい 、 います=いる 。 | {はい Yes}, they're here. | 「 どこ に 」 です よ 。 | I asked you {どこ where}.
-- wrong | 北[きた]さん の 後[うし]ろ に います=いる 。 | Right {後ろ behind} you. | 後[うし]ろ ？ … 誰[だれ] も いません=いる 。 | {後ろ Behind} me? ...There's nobody there.
+- wrong | 寒[さむ]い 所[ところ] に あります=ある 。 | Somewhere {寒い cold}. | 「 あります=ある 」 ？ 友達[ともだち] は 、 「 います=いる 」 です よ 。 | "{あります Arimasu}"? For a {友達 friend}, it's "{います imasu}".
 * camera home in=0
 jii puzzled
 * wait .7
@@ -104,7 +104,7 @@ kid offL happy by=run
 jii shock
 * wait .8
 jii puzzled
-北さん> … そこ から 、 見[み]ています=見る か 。 | ...Can you see that {から from} up {そこ there}?
+北さん> … そこ から 、 見[み]ています=見る か 。 | ...Are you {見ています watching} {から from} up {そこ there}?
 * wait .7
 林さん> 見[み]ていません=見る 。 | I'm {見ていません not looking}. | off
 * wait .5
@@ -132,7 +132,7 @@ kid shock
 * sound running
 kid 150 cry from=left by=run hold=xn5cdrip,both,90
 * sound knock
-ソラ> 林[はやし]さん ！ 冷蔵庫[れいぞうこ] が ありますか=ある ！ | {林さん Ms. Hayashi}! {ありますか Do you have} a {冷蔵庫 fridge}?!
+ソラ> 林[はやし]さん ！ 冷蔵庫[れいぞうこ] が あります=ある か ！ | {林さん Ms. Hayashi}! {あります Do you have} a {冷蔵庫 fridge}?!
 * sound door-open
 gran 262 puzzled from=right by=walk in=.8
 林さん> あります=ある 。 でも 、 うち も 電気[でんき] が … 。 | I do. {でも But} my {電気 lights} are {も also}...
@@ -162,7 +162,7 @@ gran 240 sweat hold,down hold=xn5cicecups,l feet=slippers
 * wait .5
 ?> 林さん | アイスクリーム を 、 どう しましょう=する か 。 | What shall we do with the {アイスクリーム ice cream}? | ソラ
 - right | 雪[ゆき]だるま の 隣[となり] に 置[お]きましょう=置く 。 | {置きましょう Let's put} it {隣 next to} the {雪だるま snowman}.
-- near | アイスクリーム は 、 冷[つめ]たい です ね 。 | {アイスクリーム Ice cream} is {冷たい cold}, {ね isn't it}? | はい 。 冷[つめ]たい です 。 どこ に 置[お]きますか=置く 。 | {はい Yes}, it's {冷たい cold}. So {どこ where} do we put it?
+- near | アイスクリーム は 、 冷[つめ]たい です ね 。 | {アイスクリーム Ice cream} is {冷たい cold}, {ね isn't it}? | はい 。 冷[つめ]たい です 。 どこ に 置[お]きます=置く か 。 | {はい Yes}, it's {冷たい cold}. So {どこ where} do we put it?
 - wrong | 今[いま] 、 全部[ぜんぶ] 食[た]べましょう=食べる 。 | {食べましょう Let's eat} {全部 all of it} {今 now}. | 全部[ぜんぶ] です か 。 二人[ふたり] で ？ | {全部 All of it}? Just the {二人 two of us}?
 &= before
 [xn5cabove wide] The garden in winter, from above. Big footprints go from Mr. Kita's back step to the snowman, and back.
@@ -187,7 +187,7 @@ gran 264 happy feet=slippers
 gran proud
 林さん> いい 所[ところ] です ね 。 わたし も 、 そこ が いい です 。 | What a {いい nice} {所 place} to live. {わたし I'd} move in myself.
 * wait .6
-&= oops | 寒[さむ]い 、 寒[さむ]い | So, So Cold | 全部 is "all of it", and 二人で is "just the two of us". They did it. Nobody can feel their teeth.
+&= oops for=2 | 寒[さむ]い 、 寒[さむ]い | So, So Cold | 全部 is "all of it", and 二人で is "just the two of us". They did it. Nobody can feel their teeth.
 ^ 「 全部[ぜんぶ] 食[た]べましょう 」 と 言[い]いました から 、 二人[ふたり] で 三[みっ]つ 食[た]べました 。 とても 寒[さむ]く なりました 。
 [xn5cflowers wide time=night] Three empty ice cream cups on a low table, next to the snowman. Sora and Ms. Hayashi shiver on either side.
 * noise none
@@ -232,7 +232,7 @@ jii 226 plain
 gran 290 happy
 * wait 1
 jii puzzled
-林さん> 魚[さかな] は 、 誰[だれ] が 食[た]べますか=食べる 。 | {誰 Who's} going to {食べますか eat} the {魚 fish}?
+林さん> 魚[さかな] は 、 誰[だれ] が 食[た]べます=食べる か 。 | {誰 Who's} going to {食べます eat} the {魚 fish}?
 北さん> わたし です 。 | {わたし I} am.
 * wait .6
 北さん> … 雪[ゆき]だるま は 、 小[ちい]さく なりました=なる ね 。 | ...They've gotten {小さく smaller}.
@@ -250,7 +250,7 @@ kid puzzled
 * light day
 * sound already
 gran shock
-林さん> あ 、 電気[でんき] です ！ | {あ Oh}, the {電気 lights}!
+林さん> あ 、 電気[でんき] が ！ | {あ Oh}, the {電気 lights}!
 * react kid hop
 kid love
 * wait .8
@@ -273,7 +273,7 @@ jii laugh
 * wait 1.2
 jii plain
 * wait 1
-北さん> … いつ 起[お]きますか=起きる 。 | ...{いつ When} do I {起きますか wake up}?
+北さん> … いつ 起[お]きます=起きる か 。 | ...{いつ When} do I {起きます wake up}?
 * wait .6
 jii puzzled hold=xn5cseeds,r
 * sound paper
