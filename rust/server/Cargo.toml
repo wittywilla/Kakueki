@@ -20,8 +20,9 @@ hyper-util = { version = "0.1.23", features = ["tokio"] }
 if-addrs = "0.16.0"
 pbkdf2 = "0.13.0"
 percent-encoding = "2.3.2"
+regex = "1.13.2"
 regex-lite = "0.1.9"
-# The voice programs, and one look at this computer's own https address.
+# The voice programs, passing a problem report on, and one look at this computer's own https address.
 rustls = { version = "0.23.49", default-features = false, features = ["aws_lc_rs", "std", "tls12"] }
 rusqlite = { version = "0.44.0", features = ["bundled"] }
 scrypt = "0.12.0"

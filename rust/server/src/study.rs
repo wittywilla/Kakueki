@@ -7,7 +7,7 @@ use serde_json::{Map, Value, json};
 pub(crate) fn cell(n: f64) -> Cell { if n.fract() == 0.0 && n.abs() < 9e15 { Cell::Integer(n as i64) } else { Cell::Real(n) } }
 
 pub(crate) const CARDS: &str = "SELECT item, skill, s, d, last, due, reps, lapses, rating FROM cards WHERE user=?";
-const SETTINGS: [(&str, char); 17] = [("furigana", 's'), ("course", 'n'), ("courseAsked", 'n'), ("follow", 's'), ("typing", 's'), ("speaking", 's'), ("theme", 's'), ("romaji", 'b'), ("goal", 'n'), ("retention", 'n'), ("vox", 'n'), ("level", 's'), ("line", 's'), ("voice", 's'), ("rate", 'n'), ("kanjiKana", 'b'), ("tour", 'b')];
+const SETTINGS: [(&str, char); 18] = [("furigana", 's'), ("course", 'n'), ("courseAsked", 'n'), ("follow", 's'), ("typing", 's'), ("speaking", 's'), ("theme", 's'), ("serverLook", 's'), ("romaji", 'b'), ("goal", 'n'), ("retention", 'n'), ("vox", 'n'), ("level", 's'), ("line", 's'), ("voice", 's'), ("rate", 'n'), ("kanjiKana", 'b'), ("tour", 'b')];
 
 /// Midnight UTC on a day written as 2027-01-31, or None if there's no such day.
 fn midnight(day: &str) -> Option<i64> {

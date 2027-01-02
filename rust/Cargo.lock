@@ -2001,6 +2001,7 @@ dependencies = [
  "libc",
  "pbkdf2",
  "percent-encoding",
+ "regex",
  "regex-lite",
  "rusqlite",
  "rustix",

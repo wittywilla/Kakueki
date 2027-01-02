@@ -19,13 +19,13 @@ export const kids = new Set(), apps = new Set(); after(async () => { await Promi
 const voice = join(tmp, 'voice'), clips = join(tmp, 'clips'), lines = [[voiceKey('はい'), 'the usual voice'], [voiceKey('はい', 'B'), 'another voice'], [voiceKey('はし|ハ\'シ'), 'with its melody']];
 for (const [k, t] of lines) { mkdirSync(join(clips, k[0]), { recursive: true }); writeFileSync(join(clips, k[0], k + '.mp3'), t); } mkdirSync(voice); const packed = packVoice(clips, lines.map(l => l[0]), voice);
 
-export async function rust(data) {
-  const kid = spawn(exe, [root, data], { env: { ...process.env, KAKUEKI_VOICE: voice }, stdio: ['ignore', 'pipe', 'inherit'] }); kids.add(kid);
+export async function rust(data, env = {}) {
+  const kid = spawn(exe, [root, data], { env: { ...process.env, KAKUEKI_VOICE: voice, ...env }, stdio: ['ignore', 'pipe', 'inherit'] }); kids.add(kid);
   const url = await new Promise((ok, no) => { let t = ''; kid.stdout.on('data', d => { t += d; const m = /http:\/\/[\d.:]+/.exec(t); if (m) ok(m[0]); }); kid.on('exit', c => no(new Error('The Rust server stopped: ' + c))); });
   return { url, stop: () => new Promise(r => { kids.delete(kid); kid.removeAllListeners('exit'); kid.on('exit', r); kid.kill(); }) };
 }
-export async function node(data) {
-  mkdirSync(join(data, 'recordings'), { recursive: true }); cpSync(join(voice, packed.file), join(data, 'recordings', packed.file)); const app = createApp({ dataDir: data, voiceFile: packed }); apps.add(app); await new Promise(r => app.server.listen(0, '127.0.0.1', r));
+export async function node(data, more = {}) {
+  mkdirSync(join(data, 'recordings'), { recursive: true }); cpSync(join(voice, packed.file), join(data, 'recordings', packed.file)); const app = createApp({ dataDir: data, voiceFile: packed, ...more }); apps.add(app); await new Promise(r => app.server.listen(0, '127.0.0.1', r));
   return { url: `http://127.0.0.1:${app.server.address().port}`, stop: async () => { apps.delete(app); app.server.close(); app.server.closeAllConnections(); app.db.close(); } };
 }
 // Plain requests, so paths reach the server exactly as written.
