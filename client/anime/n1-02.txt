@@ -3,7 +3,7 @@
 @ series the-moonlit-timetable 2
 @ subtitles off
 @ about A train that never ran stood still for four minutes at a station that isn't there. Tsukishima goes to see what's there now, with the only man who remembers.
-@ stamp round dotted #2B3A67 #A33A6B | 四分間 | 11.4 km | signal 50 50 116; rails 50 82 90 ink=2
+@ stamp round dotted #2B3A67 #A33A6B | 四分間 | 11.4 km | signal 50 50 116; rails 80 34 40 ink=2
 @ cast 月島 mei T Tsukishima
 @ cast 源 jii C Gen
 @ cast 佐々木 boss U Sasaki

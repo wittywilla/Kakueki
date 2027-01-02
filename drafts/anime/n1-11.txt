@@ -3,7 +3,7 @@
 @ series the-moonlit-timetable 11
 @ subtitles off
 @ about The dam is being inspected, and the lake goes down. For three weeks, you can walk to the station.
-@ stamp ticket single #3F6F8A #7A4E30 | 水 が 引いた 日 | STILL STRAIGHT | rails 50 50 104; drop 78 30 36 ink=2
+@ stamp ticket single #3F6F8A #7A4E30 | 水 が 引いた 日 | STILL STRAIGHT | rails 50 50 104; sun 78 30 40 ink=2
 @ cast 月島 mei T Tsukishima
 @ cast 源 jii C Gen
 @ cast 佐々木 boss U Sasaki
@@ -161,7 +161,7 @@ boss 226 plain g=150 k=.82
 佐々木> … 父[ちち] が 、 閉[し]めた=閉める 駅[えき] だ 。 | ...This is the station my father closed.
 * mark father
 * wait 1.6
-[n1lowstation mid] Sasaki stands at the edge of the platform for a long time. Then he bows, low and long, to nobody.
+[n1lowstation mid] Sasaki stands in the middle of the platform for a long time. Then he bows, low and long, to nobody.
 * clock none
 * noise wind
 boss 190 sad
@@ -174,7 +174,7 @@ boss plain pose=stand
 佐々木> … 錆[さ]びて いる の に 、 まっすぐ だ な 。 | ...It's all rust, and it's still straight.
 月島> … はい 。 | ...Yes. | off
 * wait 1.4
-[n1lowstation mid] Tsukishima stands at the edge of the platform and looks up the hill. A pale path climbs to a few gray stones.
+[n1lowstation mid] Tsukishima stands on the platform and looks up the hill. A pale path climbs to a few gray stones.
 * noise wind
 mei 130 plain wear=overcoat down,hold hold=stopwatch,r
 * wait 1
