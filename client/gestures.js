@@ -62,7 +62,7 @@ function table(title, home = '#/gestures') {
   // Choices. A wrong one is explained and stays there, marked as tried, and the others are still open. Gives back whether the first try was right.
   const ask = (q, options, { mood = 'think', before = [], order = true, three = false } = {}) => new Promise(done => {
     const list = order ? shuffle(options) : options, off = new Set(); let missed = 0;
-    const draw = note => { show(head(note ? 'think' : mood, h('h2', t(q)), note), ...before, h('div.opts.gsopts' + (list[0].pic ? '.pics' : three ? '.three' : ''), list.map(o => h('button.opt' + (off.has(o) ? '.gstried' : ''), { type: 'button', disabled: off.has(o), onclick: () => { if (o.ok) { sfx('good'); return done({ first: !missed, o }); } missed++; off.add(o); sfx('tap'); draw(h('div.nearnote', { role: 'status' }, h('p', h('strong', t('near'))), h('p', t(o.note)))); } }, o.pic && picture(o.pic, { ja, t, say, J, still: true }), h('span', o.say ? [J(o.say[0], { tap: false }), !ja && h('span.tr', { hidden: !en }, o.say[1])] : t(o.t, { tap: false })), off.has(o) && h('small', t('tried')))))); fill(g.foot); g.foot.className = 'foot'; };
+    const draw = note => { show(head(note ? 'think' : mood, h('h2', t(q)), note), ...before, h('div.opts.gsopts' + (list[0].pic ? '.pics' : three ? '.three' : ''), list.map(o => h('button.opt' + (off.has(o) ? '.gstried' : ''), { type: 'button', disabled: off.has(o), onclick: () => { if (o.ok) { sfx(soundOf(o.pic)); return done({ first: !missed, o }); } missed++; off.add(o); sfx('nearly'); draw(h('div.nearnote', { role: 'status' }, h('p', h('strong', t('near'))), h('p', t(o.note)))); } }, o.pic && picture(o.pic, { ja, t, say, J, still: true }), h('span', o.say ? [J(o.say[0], { tap: false }), !ja && h('span.tr', { hidden: !en }, o.say[1])] : t(o.t, { tap: false })), off.has(o) && h('small', t('tried')))))); fill(g.foot); g.foot.className = 'foot'; };
     draw();
   }).then(live);
   // Say a line aloud, if there's a microphone and the person wants to. Skipping is always fine.
@@ -78,6 +78,8 @@ function japanese(...boxes) {
 
 // ---- Pictures. Every one has its description in words. ----
 const art = (code, words, cls = '') => { const d = h('div.gsart' + cls, { 'aria-hidden': 'true' }); d.innerHTML = code; return [d, words && h('p.vh', words)]; }; // only ever our own drawings
+// Sounds come from the library everyone shares (sound.js). A gesture that makes a sound of its own has that one, and the rest have the ordinary chime. They're never the only sign of anything.
+const SOUNDS = { peace: 'camera-shutter', pray: 'char-happy', bow: 'char-nod', quiet: 'char-nod' }, soundOf = p => SOUNDS[p?.person ? p.person[1] : p?.hand?.split(' ')[0]] || (p?.nod || p?.bow ? 'char-nod' : 'right');
 const DRAW = { mark: k => mark(k), care, map: mapMark, thing, person: k => person(...k), bow: d => bow(d, { kind: d === 30 ? 'shiba' : 'bear' }), nod: k => nod(k === true ? 'shiba' : k) }, WORDS = { mark: MARK_WORDS, care: CARE_WORDS, map: MAP_WORDS, thing: THING_WORDS };
 export const wordsFor = (kind, v) => (WORDS[kind] ? WORDS[kind][v] : LOOKS[kind === 'person' ? v[1] : kind === 'bow' ? 'bow' + v : 'nod']);
 // Somebody's hand keeps its skin tone for as long as the app is open. A picture of two people has two.
@@ -186,7 +188,7 @@ async function playForm(k) {
   };
   draw(); fill(k.pic, sheetEl);
   await new Promise(done => { let tries = 0; const main = note => { show(head(note ? 'think' : 'happy', h('h2', t('fill')), note), ...f.lines.map(l => line(who, l)));
-    fill(g.foot, h('button.btn.main.wide', { onclick: () => { const wrong = f.rows.map((r, i) => (marks[put[i]] === r.mark ? -1 : i)).filter(i => i >= 0); if (!wrong.length) { sfx('good'); return done(); } if (!tries) right = f.rows.length - wrong.length; tries++; f.rows.forEach((r, i) => wrong.includes(i) || fixed.add(i)); sfx('tap'); draw();
+    fill(g.foot, h('button.btn.main.wide', { onclick: () => { const wrong = f.rows.map((r, i) => (marks[put[i]] === r.mark ? -1 : i)).filter(i => i >= 0); if (!wrong.length) { sfx('right'); return done(); } if (!tries) right = f.rows.length - wrong.length; tries++; f.rows.forEach((r, i) => wrong.includes(i) || fixed.add(i)); sfx('nearly'); draw();
       main(h('div.nearnote', { role: 'status' }, h('p', h('strong', t('near'))), wrong.slice(0, 2).map(i => h('p', h('b', J(f.rows[i].ja, { tap: false })), ' ', t(f.rows[i].why))))); } }, t('check'))); if (!note && !tries) right = f.rows.length; }; main(); });
   await live(); sheetEl.querySelectorAll('button').forEach(b => (b.disabled = true)); show(head('cheer', h('h2', t('yes')), h('p', { role: 'status' }, t(f.why))), line(who, f.thanks)); aloud(who, f.thanks); await next();
   return { end: lv, right, of: f.rows.length };
@@ -195,7 +197,7 @@ async function playForm(k) {
 const PLAY = { 'g-signs': lesson('signs'), 'g-hands': lesson('hands'), 'g-ok': playOk, 'g-tell': playTell, 'g-count': playCount, 'g-answer': playAnswer, 'g-form': playForm };
 
 async function finish(k, q, r) {
-  const { g, ja, t } = k, end = q.endings[r.end], first = !S.data.scenes?.[q.id]?.[r.end]; g.quit(); sfx('win');
+  const { g, ja, t } = k, end = q.endings[r.end], first = !S.data.scenes?.[q.id]?.[r.end]; g.quit(); sfx('finished');
   S.data.scenes = { ...S.data.scenes, [q.id]: { ...S.data.scenes?.[q.id], [r.end]: (S.data.scenes?.[q.id]?.[r.end] || 0) + 1 } };
   try { const a = await api('scenes', { id: q.id, ending: r.end, day: dayId() }); S.data.scenes = a.scenes; S.data.wallet = a.wallet; } catch { unsaved(); }
   const count = { en: `You got ${r.right} of ${r.of} first time.`, ja: `${r.of}問[もん]の うち 、 ${r.right}問[もん] 、 一度[いちど]で わかりました 。` };
@@ -207,7 +209,7 @@ async function finish(k, q, r) {
 export async function playGestures(id) {
   const q = GESTURES.find(x => x.id === id); if (!q) return void (location.hash = '#/gestures');
   const k = table({ en: q.en, ja: q.title }), { t, show, next, head, look, J } = k; look(q.cover);
-  show(head('wave', h('h1.qtitle', J(q.title, { tap: false })), h('p', t(q.about))), silent() && h('p.gssoft', t({ en: 'The sound is off, so nothing will be read aloud.', ja: '音[おと]は 出[で]ない 設定[せってい]に なって います 。' })), picker()); await next('start');
+  sfx('char-hello'); show(head('wave', h('h1.qtitle', J(q.title, { tap: false })), h('p', t(q.about))), silent() && h('p.gssoft', t({ en: 'The sound is off, so nothing will be read aloud.', ja: '音[おと]は 出[で]ない 設定[せってい]に なって います 。' })), picker()); await next('start');
   // The level or language may have been changed on the first page, so it starts with its tools made afresh.
   k.g.quit(); const k2 = table({ en: q.en, ja: q.title }); finish(k2, q, await k2.live(await PLAY[id](k2)));
 }

@@ -8,7 +8,7 @@ import { h } from './core.js';
 
 // Skin, its shadow and lines, and nails. Every tone is used equally: toneFor() deals them out.
 export const TONES = [['#F8DCC6', '#DFA986', '#FDF1E9'], ['#EFC29B', '#CB8F63', '#FAE5D5'], ['#D29A6A', '#A66C42', '#EDCBAD'], ['#A06A46', '#74472A', '#D3A98B'], ['#70473A', '#4C2D22', '#B08672']];
-const SLEEVES = ['#6FA8C9', '#E39AAE', '#8DB580', '#E5B45A', '#9C8CC4'], INK = '#4A353B';
+const SLEEVES = ['#6FA8C9', '#E39AAE', '#8DB580', '#E5B45A', '#9C8CC4'], INK = '#4A353B', DEEP = '#1E1216'; // DEEP: for the lines on darker skin, where INK would be lost
 let dealt = Math.random() * 5 | 0; export const toneFor = () => dealt++ % TONES.length;
 export const HANDS = Object.keys(SHAPES), stepsOf = k => SHAPES[k].steps.length;
 
@@ -34,7 +34,7 @@ export const TELLS = {
   'no front': ['A hand held upright with its edge towards you, waving quickly from side to side.', '手[て]を 縦[たて]に して 、 顔[かお]の 前[まえ]で 左右[さゆう]に 振[ふ]る 。'],
   'cut side': ['A flat hand held out with the thumb side up, moving down and up in small chops.', '手[て]を 縦[たて]に して 前[まえ]に 出[だ]し 、 上下[じょうげ]に 小[ちい]さく 動[うご]かす 。'],
   'pray front': ['Two hands with the palms together and the fingers pointing up.', '両手[りょうて]の ひらを 合[あ]わせて 、 指[ゆび]を 上[うえ]に 向[む]けている 。'], 'sorry front': ['One hand held upright with its edge towards you.', '片手[かたて]を 縦[たて]に して 、 顔[かお]の 前[まえ]に 立[た]てている 。'],
-  'quiet side': ['A hand seen from the side with the index finger straight up, as if in front of the lips.', '人差[ひとさ]し指[ゆび]を 立[た]てた 手[て]。 口[くち]の 前[まえ]に 当[あ]てる 形[かたち]。'],
+  'quiet side': ['A hand with the index finger straight up, as if in front of the lips.', '人差[ひとさ]し指[ゆび]を 立[た]てた 手[て]。 口[くち]の 前[まえ]に 当[あ]てる 形[かたち]。'],
   'drink side': ['A hand curled as if holding a small cup, tipping back.', '小[ちい]さな 杯[さかずき]を 持[も]つ 形[かたち]の 手[て]を 、 口[くち]の ほうへ 傾[かたむ]ける 。'],
   'cross front': ['Two index fingers crossed to make an X.', '両手[りょうて]の 人差[ひとさ]し指[ゆび]を 交差[こうさ]させて 、 ばつの 形[かたち]を 作[つく]っている 。'],
   'promise front': ['Two people\'s right hands, with their little fingers hooked together.', '二人[ふたり]の 右手[みぎて]。 小指[こゆび]と 小指[こゆび]を からめている 。'],
@@ -43,13 +43,15 @@ export const TELLS = {
 };
 export const tell = (k, ja) => (TELLS[k] || TELLS[k.split(' ')[0]] || TELLS[k.replace(/ (own|back|front|turned)$/, ' front')] || TELLS[k.replace(/ (own|back|front|turned)$/, ' side')])[ja ? 1 : 0];
 
+// A thin light edge round every hand, like Mike's, so dark skin and dark lines stay clear of a dark background. On light pages it can't be seen.
+export const RIM = '#FFF8EC';
 const P = (d, more) => (d ? `<path d="${d}" ${more}/>` : '');
 // One picture as SVG text. tone and tone2 are numbers from TONES (two people need two tones), sleeve picks a colour, and things are what's held.
 export function hand(k, { step = 0, tone = 1, tone2 = tone, sleeve = 0, sleeve2 = k.startsWith('promise') ? sleeve + 1 : sleeve, held = '#FFFDF7', label = '', flip = false } = {}) {
-  const s = SHAPES[k], a = s.steps[step], [x, y, w, t] = s.box, A = TONES[tone % 5], B = TONES[tone2 % 5], two = tone2 !== tone;
-  const art = P(a.edge, `fill="${A[0]}"`) + (two ? P(a.skin2, `fill="${B[0]}"`) : '') + P(a.sleeve1, `fill="${SLEEVES[sleeve % 5]}"`) + P(a.sleeve2, `fill="${SLEEVES[sleeve2 % 5]}"`) + P(a.thing1, `fill="${held}"`)
-    + P(a.shade, two ? 'fill="#5A2C1E" opacity=".2"' : `fill="${A[1]}" opacity=".5"`) + P(a.dim, 'fill="#33242A" opacity=".16"') + P(a.nail, `fill="${two ? '#FFF1E8' : A[2]}" ${two ? 'fill-opacity=".6" ' : ''}stroke="${two ? '#5A2C1E' : A[1]}" stroke-width="1.3"`) + P(a.crease, `stroke="${two ? '#5A2C1E' : A[1]}" ${two ? 'opacity=".45" ' : ''}stroke-width="2"`) + P(a.line, `stroke="${INK}" stroke-width="3.6"`) + P(a.edge, `stroke="${INK}" stroke-width="4.6"`);
-  return `<svg class="hand" viewBox="${x} ${y} ${w} ${t}" fill="none" stroke-linecap="round" stroke-linejoin="round" ${label ? `role="img" aria-label="${label}"` : 'aria-hidden="true"'}>${flip ? `<g transform="matrix(-1 0 0 1 ${2 * x + w} 0)">${art}</g>` : art}</svg>`;
+  const s = SHAPES[k], a = s.steps[step], [x, y, w, t] = s.box, A = TONES[tone % 5], B = TONES[tone2 % 5], two = tone2 !== tone, ink = Math.max(tone % 5, tone2 % 5) > 2 ? DEEP : INK;
+  const art = P(a.edge, `stroke="${RIM}" stroke-width="11"`) + P(a.edge, `fill="${A[0]}"`) + (two ? P(a.skin2, `fill="${B[0]}"`) : '') + P(a.sleeve1, `fill="${SLEEVES[sleeve % 5]}"`) + P(a.sleeve2, `fill="${SLEEVES[sleeve2 % 5]}"`) + P(a.thing1, `fill="${held}"`)
+    + P(a.shade, two ? 'fill="#5A2C1E" opacity=".2"' : `fill="${A[1]}" opacity=".5"`) + P(a.dim, 'fill="#33242A" opacity=".16"') + P(a.nail, `fill="${two ? '#FFF1E8' : A[2]}" ${two ? 'fill-opacity=".6" ' : ''}stroke="${two ? '#5A2C1E' : A[1]}" stroke-width="1.3"`) + P(a.crease, `stroke="${two ? '#5A2C1E' : A[1]}" ${two ? 'opacity=".45" ' : ''}stroke-width="2"`) + P(a.line, `stroke="${ink}" stroke-width="3.6"`) + P(a.edge, `stroke="${ink}" stroke-width="4.6"`);
+  return `<svg class="hand" viewBox="${x - 3} ${y - 3} ${w + 6} ${t + 6}" fill="none" stroke-linecap="round" stroke-linejoin="round" ${label ? `role="img" aria-label="${label}"` : 'aria-hidden="true"'}>${flip ? `<g transform="matrix(-1 0 0 1 ${2 * x + w} 0)">${art}</g>` : art}</svg>`;
 }
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // A movement. Its steps are always there side by side, numbered, so it makes sense without moving. Playing it is up to the person, and it stops by itself.

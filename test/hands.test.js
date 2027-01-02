@@ -4,7 +4,10 @@ import assert from 'node:assert/strict';
 import { bend, place, clash, cross, dot, sub, unit, spin, LIMITS, FINGERS, BONES } from '../scripts/hands/model.js';
 import { pose, POSE_NAMES, SHOTS } from '../scripts/hands/poses.js';
 import { draw, look } from '../scripts/hands/draw.js';
+import { readFileSync } from 'node:fs';
 import { SHAPES } from '../client/hand-shapes.js';
+globalThis.document ??= { documentElement: { dataset: {} }, createElement: () => ({}), addEventListener() {}, getElementById: () => null }; globalThis.addEventListener ??= () => {}; globalThis.matchMedia ??= () => ({ matches: false, addEventListener() {} }); globalThis.localStorage ??= { getItem: () => null, setItem() {} }; globalThis.Audio ??= class { addEventListener() {} }; globalThis.location ??= { hash: '' };
+const { hand, HANDS, RIM } = await import('../client/hands.js');
 
 const scenes = Object.fromEntries(Object.keys(SHOTS).map(k => [k, SHOTS[k]()])), each = f => { for (const k in scenes) scenes[k].forEach((s, i) => s.hands.forEach((q, n) => f(q, `${k}, step ${i + 1}, hand ${n + 1}`, s))); };
 // Which hand it is, from the bones alone: with the palm towards you and the fingers up, a right thumb is on your right.
@@ -34,7 +37,7 @@ test('counting hands show the right fingers', () => {
   for (const k in want) assert.deepEqual(up(bend(pose(k))).sort(), [...want[k]].sort(), k);
 });
 test('the OK ring closes, and the promise fingers really cross', () => {
-  const r = bend(pose('ring')), gap = Math.hypot(...sub(r.joints.thumb[3], r.joints.index[3])) - BONES.thumb.r[3] - BONES.index.r[3]; assert.ok(Math.abs(gap) < .2, 'thumb and index fingertip touch: ' + gap); assert.ok(dot(r.frames.thumb[2].pad, r.frames.index[2].pad) < -.25, 'pad to pad, not nail to pad');
+  const r = bend(pose('ring')), gap = Math.hypot(...sub(r.joints.thumb[3], r.joints.index[3])) - BONES.thumb.r[3] - BONES.index.r[3]; assert.ok(Math.abs(gap) < .2, 'thumb and index fingertip touch: ' + gap); const way = unit(sub(r.joints.index[3], r.joints.thumb[3])), pads = [dot(way, r.frames.thumb[2].pad), -dot(way, r.frames.index[2].pad)]; assert.ok(Math.min(...pads) > .25, 'they meet on the pad side of both, never the nail side: ' + pads);
   const [a, b] = scenes['promise front'][0].hands; assert.equal(a.side + b.side, 'RR', 'two right hands, one from each person'); const A = a.joints.pinky, B = b.joints.pinky;
   assert.ok(A[0][0] < B[0][0] && A[1][0] > B[1][0], 'the fingers cross'); assert.ok(A[0][2] > B[0][2] && A[2][2] < B[1][2] + .2 && B[2][2] > A[1][2] - .2, 'and each bends over the other');
 });
@@ -48,4 +51,18 @@ test('the fingertips that should show do show', () => {
 test('the app has every drawing, and they match the model', () => {
   assert.deepEqual(Object.keys(SHAPES), Object.keys(SHOTS)); for (const k in SHOTS) assert.equal(SHAPES[k].steps.length, scenes[k].length, k);
   for (const k of ['peace front', 'in3 own']) { const { box, ...a } = draw(scenes[k][0]).art; assert.deepEqual(SHAPES[k].steps[0], a, k + ' is out of date: run node scripts/hands/build.mjs'); }
+});
+// The ring is the sign people ask about first, so the hole has to look round from where you see it. A full circle would be 1. The thumb and fingertip meet at a slight point, so a real one is about a half. The sharp triangle this replaced was a quarter.
+test('the OK and money rings are open and round', () => {
+  for (const k of ['ring front', 'ring own', 'money front']) {
+    const { W, w, h } = look(scenes[k][0]), out = new Uint8Array(W.length), go = []; for (let i = 0; i < w; i++) go.push(i, (h - 1) * w + i); for (let j = 0; j < h; j++) go.push(j * w, j * w + w - 1);
+    while (go.length) { const q = go.pop(); if (out[q] || W[q]) continue; out[q] = 1; const i = q % w; if (i) go.push(q - 1); if (i < w - 1) go.push(q + 1); if (q >= w) go.push(q - w); if (q < W.length - w) go.push(q + w); }
+    let hole = []; W.forEach((q, n) => { if (q || out[n]) return; const l = [], at = [n]; while (at.length) { const m = at.pop(); if (out[m] || W[m]) continue; out[m] = 1; l.push([m % w, Math.floor(m / w)]); at.push(m - 1, m + 1, m - w, m + w); } if (l.length > hole.length) hole = l; }); const c = [0, 1].map(a => hole.reduce((s, p) => s + p[a], 0) / hole.length), reach = Math.max(...hole.map(p => Math.hypot(p[0] - c[0], p[1] - c[1])));
+    const hand = W.filter(Boolean).length; assert.ok(hole.length / hand > .08, `${k}: the hole is big enough to see (${(hole.length / hand).toFixed(3)})`); assert.ok(hole.length / (Math.PI * reach * reach) > .45, `${k}: and round (${(hole.length / (Math.PI * reach * reach)).toFixed(2)})`);
+  }
+});
+test('every hand has a light edge that shows up on dark backgrounds', () => {
+  const lum = c => { const v = [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16) / 255).map(x => (x <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4)); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; }, than = (a, b) => (Math.max(lum(a), lum(b)) + .05) / (Math.min(lum(a), lum(b)) + .05);
+  const css = readFileSync(new URL('../client/style.css', import.meta.url), 'utf8'), dark = [...new Set(css.match(/--(?:bg|fill|panel): ?#[0-9a-f]{6}/gi).map(s => s.slice(-7)))].filter(c => lum(c) < .2); assert.ok(dark.length); for (const c of [...dark, '#4A353B']) assert.ok(than(RIM, c) > 7, c + ' ' + than(RIM, c));
+  for (const k of HANDS) assert.ok(hand(k).includes(`stroke="${RIM}"`), k);
 });
