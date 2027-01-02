@@ -80,7 +80,7 @@ mike love
 [platform wide weather=snow cut=wipe] The bench. The tea is next to the newspaper now. A child runs up to Mike with a mikan, a small orange.
 + bench 92 160 100 back
 + bench 234 160 100 back
-+ tea 190 143 70
++ tea 184 143 70
 + x0newssnow 96 84 100
 + x0scarfon 96 100 100
 kumada 88 sleepy hold,hold pose=sit wear=overcoat hat=flat
@@ -92,7 +92,7 @@ mike love
 ミケ> ありがとう ！ | Thank you!
 kid hold=none down,down
 * sound pop
-+ x0mikan 214 166 90
++ x0mikan 207 166 90
 mike happy
 ミケ> どうぞ ！ | Here you are!
 kid laugh
@@ -149,8 +149,8 @@ mike sad
 + bench 92 160 100 back
 + bench 234 160 100 back
 + x0quiltsnow 100 142 108 id=quilt
-+ tea 190 143 70
-+ x0mikan 214 166 90
++ tea 184 143 70
++ x0mikan 207 166 90
 haru 290 happy wear=overcoat from=right by=walk in=1.4
 ハル> おはよう ！ | Good morning!
 * wait .7
@@ -174,15 +174,15 @@ haru laugh
 + bench 92 160 100 back
 + bench 234 160 100 back
 + x0quilt 92 142 108
-+ tea 190 143 70
-+ x0mikan 214 166 90 id=orange
++ tea 184 143 70
++ x0mikan 207 166 90 id=orange
 * wait 1
 * move orange 150 110 in=.8 by=arc
 * hide orange
 * sound cloth
 * wait .8
 * sound munch
-+ x0peel 214 165 90
++ x0peel 209 165 90
 * mark orange
 クマ> … ありがとう … | ...Thank you... | off
 * wait 1.2

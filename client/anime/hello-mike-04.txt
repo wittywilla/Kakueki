@@ -152,8 +152,8 @@ haru laugh
 + bench 92 160 100 back
 + bench 234 160 100 back
 + x0quilt 100 142 108
-+ tea 190 143 70
-+ x0mikan 214 166 90
++ tea 184 143 70
++ x0mikan 207 166 90
 mike 282 happy hold=x0scarf,both,65
 ミケ> どうぞ ！ | Here you are!
 * wait .8
@@ -194,9 +194,9 @@ mike laugh
 * mark back
 * wait .6
 &= next | はい ！ いいえ ！ | Yes! No!
-[shop wide] A small shop with a counter. There's nobody behind it, or so it seems.
+[shop wide] A small shop with a long counter. There's nobody behind it, or so it seems.
 * clock none
-+ counter 170 168 170
++ x0counter 112 192 100
 box> はい ！ | Yes!
 ? 夜[よる] 、 家[いえ] に 帰[かえ]ります=帰る 。 何[なん] と 言[い]います=言う か 。 | おやすみ 、 また あした 。 | おはよう 。 | どうぞ 。
 = night | Mike said it every night, in snow, in rain and in petals: おやすみ, "good night", and また あした, "see you tomorrow". | You're going home for the night. What do you say? | Good night, see you tomorrow. | Good morning. | Here you are.

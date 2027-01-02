@@ -37,3 +37,8 @@
 @ theme hello-mike
 @ season 1 4 | 新聞[しんぶん] の うしろ | Behind the Newspaper
 @ about Mike the station cat says hello to everybody, every day. One person never answers.
+## yes-no | NEW | はい ！ いいえ ！ | Yes! No!
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme yes-no
+@ season 1 4 | ユウ の みせ | Yu's Shop
+@ about A very small shopkeeper, a very fussy customer, and two words. He says no to everything in the shop, except whatever the shopkeeper is standing on.

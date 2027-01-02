@@ -1,0 +1,175 @@
+# a-yes-no-4 | NEW | はい ！ | Yes!
+@ kind anime
+@ series yes-no 4
+@ subtitles on
+@ about The old man brings something to the shop. This time, it's Yu who gets to be fussy.
+@ stamp clover double #2F7D5B #A33A6B | はい | どうぞ | x0steps 50 78 74; x0mikan 42 44 74
+@ cast ユウ kid P Yu
+@ cast オオキ jii C Oki
+@ cast ハル haru B Haru
+@ cast ミケ mike n Mike
+@ word みせ | a shop
+@ word みかん | a small orange
+@ word なに | what
+@ word こんにち | the start of こんにちは
+@ word うれしい | happy, glad
+@ word ねこ | a cat
+@ word はこ | a box
+@ word いす | a chair, a stool
+@ word ください | please, when you'd like to have something
+@ word たかい | high
+@ word あぶない | dangerous, "look out!"
+@ word だいじょうぶ | all right, okay
+% これ 、 なに ？ | What's This?
+[shop wide] Morning. Something large is standing in the shop under a cloth. The old man waits beside it, very stiff. Yu walks in.
+* noise birds
++ x0undercloth 170 192 120
+jii 60 sweat
+kid 284 puzzled k=.85 from=right by=walk in=1.4
+ユウ> おはよう … | Good morning...
+オオキ> … おはよう 。 | ...Good morning.
+ユウ> これ 、 なに ？ | What's this?
+* wait .5
+* sound clock-tick
+* wait .5
+[shop wide] Little wooden steps are standing there, with a red rail. They lean to one side.
+* sound cloth
++ x0stepswonky 170 190 120
+jii 60 sweat
+kid 284 shock k=.85
+* sound sparkle
+* mark steps
+* wait .8
+オオキ> はこ … いす … はい 。 | The box... the chair... yes.
+* camera in to=kid zoom=1.6 in=.8
+kid love
+* wait .8
+* camera home in=.5
+?> オオキ | … どうぞ 。 | ...Here you are. | ユウ
+- right | ありがとう ！ | Thank you!
+- near | おはよう ！ | Good morning! | おはよう ？ … どうぞ 。 | Good morning? ...Here you are.
+- near | みかん です か ？ | Is it an orange? | いいえ 。 … どうぞ 。 | No. ...Here you are.
+jii happy
+* wait .5
+% いいえ 。 | No.
+[shop wide cut=wipe] Yu stands on the top step and folds both arms. The steps lean to one side.
++ x0stepswonky 200 190 120 back
+jii 70 sweat
+kid 212 angry cross,cross k=.85 g=132 tilt=-7
+* sound squeak
+ユウ> いいえ 。 | No.
+jii shock
+ユウ> あぶない 。 | It isn't safe.
+* wait .5
+jii sad
+オオキ> … はい … | ...Yes...
+* sound wood-tap
+* wait .4
+* sound wood-tap
+[shop wide cut=wipe] The steps stand straight now. Yu sits down on the top one, and frowns at the old man.
++ x0steps 200 192 120 back
+jii 70 happy down,hold hold=hammer,r
+kid 226 puzzled pose=sit k=.85 g=150
+オオキ> だいじょうぶ ？ | Is it all right?
+* wait .6
+kid angry
+ユウ> いいえ ！ | No!
+jii shock
+* wait .5
+[shop wide cut=wipe] There's a soft pink cushion on the top step. The old man is holding his breath. Yu stands on the step and looks around slowly.
++ x0stepsquilt 200 192 120 back
+jii 70 sweat down,down
+kid 226 plain down,down k=.85 g=125
+* sound clock-tick
+* wait 1
+* sound drum-roll
+* camera in to=jii zoom=1.6 in=1
+* wait .6
+?> オオキ | … はい ？ … いいえ ？ | ...Yes? ...No? | ユウ
+- right | はい ！ ありがとう ！ | Yes! Thank you!
+- near | これ 、 なに ？ | What's this? | えっ ？ … はい ？ いいえ ？ | Huh? ...Yes? No?
+- wrong | … いいえ 。 | ...No. | … いいえ … ？ | ...No...?
+&= before
+[shop wide] Two days ago. Yu is falling from a tower behind the counter. The old man runs.
++ x0counter 112 192 100
+kid 100 shock up,up k=.85 g=124 tilt=30
+jii 290 shock wear=overcoat hat=flat
+jii 190 shock front,front by=run in=.6
+オオキ> あぶない ！ ！ | LOOK OUT!! | shout
+* wait .4
+&= good | はい ！ ありがとう ！ | Yes! Thank you! | The box and the chair became steps, and every いいえ meant "not good enough yet". Now it's はい！
+^ はこ と いす で 、 階段[かいだん] を 作[つく]りました=作る 。 「 はい ！ 」
+[shop wide] Yu throws both arms up on the top step. The old man is crying a little.
++ x0stepsquilt 200 192 120 back
+jii 70 cry
+kid 226 laugh up,up k=.85 g=125
+ユウ> はい ！ はい ！ はい ！ | Yes! Yes! YES! | shout
+* sound applause
+* react kid cheer
+オオキ> … はい 。 | ...Yes.
+&= oops | いいえ 、 いいえ 、 いいえ | No, No, No | いいえ is "no", so he kept on building. はい would have been enough!
+^ 「 いいえ 」 と 聞[き]いて 、 オオキ さん は また 作[つく]りました 。
+[shop wide] Yu is so high up now that only their shoes can be seen. The steps go up and out of the picture.
++ x0stepstall 200 192 120 back
+jii 70 proud down,hold hold=hammer,r
+kid 226 shock k=.85 g=22
+* wait .8
+ユウ> … た 、 たかい … | ...I-it's high... | off
+オオキ> はい ？ | Yes?
+ユウ> はい ！ はい ！ はい ！ | Yes! Yes! Yes! | off
+&= always
+% みかん 、 ください 。 | An Orange, Please.
+[shop wide cut=iris] The next day. Yu stands behind the counter, tall enough to look Haru in the eye.
++ x0counter 112 192 100
+kid 92 proud k=.85 g=126
+haru 262 happy
+* sound doorbell
+ハル> こんにち … | Hel...
+haru shock
+ハル> たかい ！ | You're so high up!
+ユウ> はい ！ | Yes!
+haru laugh
+haru offR by=walk in=1.3
+* wait .4
+[shop wide cut=wipe] The old man stands at the counter with his hat in his hand. Yu looks at him, and waits.
++ x0counter 112 192 100
+kid 92 plain k=.85 g=126
+jii 256 plain front,front hold=x0cap,both wear=overcoat
+* sound clock-tick
+* wait .8
+オオキ> みかん 、 ください 。 | An orange, please.
+kid shock
+* wait .6
+kid love
+* sound sparkle
++ x0mikan 164 87 110
+ユウ> はい ！ どうぞ ！ | Yes! Here you are!
+* mark orange
+jii happy
+オオキ> ありがとう 。 オオキ です 。 | Thank you. I'm Oki.
+ユウ> ユウ です ！ | I'm Yu!
+* wait .6
+[nightroom wide time=night cut=iris] Night. Oki sits with the orange in front of him. He's crying, and he's very happy.
+* noise crickets
++ lowtable 200 176 90
++ x0mikan 200 156 110
+jii 96 cry pose=sit
+* wait .8
+オオキ> … おいしい 。 | ...It's good.
+* sound char-aww
+* wait .8
+&= next | いち 、 に 、 ねこ | One, Two, Cat
+[street wide] Mike stands in the street with one paw up, counting something very carefully.
+mike 120 proud
+ミケ> いち 、 に … | One, two...
+? オオキ さん は 、 何[なに] を 作[つく]りました=作る か 。 | 階段[かいだん] | みかん | みせ
+= steps | He sawed up the box and the chair, and made steps the right size for Yu. | What did the old man make? | Steps | An orange | A shop
+^ はこ と いす から 、 小[ちい]さい 階段[かいだん] を 作[つく]りました 。
+? 「 どうぞ 。 」 … うれしい です 。 何[なん] と 言[い]います=言う か 。 | はい 、 ありがとう ！ | いいえ 、 みせ です 。 | これ 、 なに ？
+= | はい is "yes" and ありがとう is "thank you". Together, they're just right for a present. | Somebody gives you a present, and you love it. What do you say? | Yes, thank you! | No, it's a shop. | What's this?
+^ 「 はい 、 ありがとう ！ 」 ユウ も そう 言[い]いました 。
+? オオキ さん は 、 何[なに] を 買[か]いました=買う か 。 | みかん | だるま | はこ
+= orange | The very first thing Yu ever showed him, back in episode 1. Then it was いいえ. Now it's ください. | What did Oki buy in the end? | An orange | A daruma doll | A box
+^ はじめ の 日[ひ] は 「 いいえ 」 でした 。 今日[きょう] は 「 ください 」 です 。
+~ はい, いいえ, これ, なに and ください. With five small words, you can go shopping anywhere in Japan.
+^ 「 はい 」 「 いいえ 」 「 これ 」 「 なに 」 「 ください 」 。 これ で 、 買[か]い物[もの] が できます 。

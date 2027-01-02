@@ -34,3 +34,67 @@ add('x0scarf', stripes('M-26-7h52v11h-52z', [-16, 0, 14], -6) + p('M12 4h12l2 20
 add('x0scarfon', stripes('M-54-7q54 9 108 0v11q-54 9-108 0z', [-40, -12, 32], -3) + p('M14 3h13l4 30h-14z', RED, 2.2) + flat(16.5, 18, 12, 5, '#FFF6E2') + L('M19 33v6M24 33v6M29 33v6', 1.8, RED) + b(12, -5, 16, 14, '#F0785F', 4, 2.2), [56, 24]);
 // The moon, for when it's late.
 add('x0moon', o(0, 0, 15, 15, '#FFF3C4', 2) + o(-4, -3, 3, 3, '#F2DFA0', 0) + o(5, 4, 2, 2, '#F2DFA0', 0), [16, 16]);
+
+// ---------- Yes! No! ----------
+// Floor at y=0. The counter is as high as a grown-up's waist, which is higher than Yu.
+const WOOD = '#D9A566', DARK = '#B98246', PALE = '#EBC48C', GREEN = '#6FB58F';
+const planks = (x, y, w, h, n, f) => b(x, y, w, h, f, 2, 2.4) + L(Array.from({ length: n - 1 }, (_, i) => `M${x + 2} ${y + h / n * (i + 1)}h${w - 4}`).join(''), 1.4);
+add('x0counter', b(-96, -98, 192, 98, WOOD, 2, 2.6) + b(-88, -84, 176, 76, PALE, 2, 1.8) + L('M-44-84v76M0-84v76M44-84v76', 1.6) + b(-103, -108, 206, 12, DARK, 3, 2.6) + b(-30, -66, 60, 34, GREEN, 4, 2) + say(0, -43, 17, 'みせ', W), [104, 109]);
+// The same counter from the shopkeeper's side: shelves, and the cash tin.
+add('x0counterback', b(-96, -98, 192, 98, DARK, 2, 2.6) + b(-88, -84, 84, 34, '#8E6234', 1, 1.8) + b(4, -84, 84, 34, '#8E6234', 1, 1.8) + b(-88, -44, 84, 36, '#8E6234', 1, 1.8) + b(4, -44, 84, 36, '#8E6234', 1, 1.8) + b(-80, -66, 22, 15, '#E8604C', 1, 1.6) + b(-54, -72, 16, 21, '#8FB3D9', 1, 1.6) + b(50, -64, 30, 13, '#F4F1EA', 1, 1.6) + b(-103, -108, 206, 12, WOOD, 3, 2.6), [104, 109]);
+// What Yu stands on, one thing after another.
+const crate = planks(-27, -44, 54, 44, 3, PALE) + L('M-20-44v44M20-44v44', 2.2) + o(-20, -37, 1.4, 1.4, K, 0) + o(20, -37, 1.4, 1.4, K, 0) + o(-20, -7, 1.4, 1.4, K, 0) + o(20, -7, 1.4, 1.4, K, 0);
+add('x0crate', crate, [28, 45], [0, -4, 100, 0]);
+add('x0cratebits', b(-46, -7, 52, 7, PALE, 1, 2.2) + at(20, -4, 1, b(-24, -7, 48, 8, PALE, 1, 2.2), -9) + at(-6, -12, 1, b(-22, -7, 44, 7, WOOD, 1, 2.2), 7) + at(30, -16, 1, b(-4, -16, 8, 34, WOOD, 1, 2.2), 52), [50, 32]);
+add('x0stool', b(-20, -44, 40, 8, WOOD, 3, 2.4) + p('M-15-36l-5 36h6l5-36zM15-36l5 36h-6l-5-36z', DARK, 2.2) + b(-15, -19, 30, 5, DARK, 1, 2), [22, 45], [0, -4, 100, 0]);
+add('x0stoolbits', b(-34, -8, 40, 8, WOOD, 3, 2.4) + at(24, -4, 1, b(-20, -3, 40, 6, DARK, 1, 2.2), -12) + at(8, -12, 1, b(-20, -3, 40, 6, DARK, 1, 2.2), 14), [44, 24]);
+// Little steps with a rail, made from both. The side is cut from the box, so the nails show.
+const step = (x, h) => b(x, -h, 22, h, PALE, 1, 2.2) + b(x - 2, -h - 5, 26, 6, WOOD, 2, 2.2) + o(x + 5, -h / 2, 1.3, 1.3, K, 0) + o(x + 17, -h / 2, 1.3, 1.3, K, 0);
+const rail = L('M-32-15v-31M33-46v-32M-32-46L33-78', 4.5, K) + L('M-32-15v-31M33-46v-32M-32-46L33-78', 2, '#E8604C');
+add('x0steps', rail + step(-34, 14) + step(-12, 30) + step(10, 46), [38, 80]);
+add('x0stepsquilt', rail + step(-34, 14) + step(-12, 30) + step(10, 46) + b(9, -56, 26, 6, '#F39CA6', 3, 2), [38, 80]);
+add('x0stepswonky', at(0, 0, 1, rail + step(-34, 14) + step(-12, 30) + step(10, 46), -7), [44, 84]);
+// A folding ruler, standing up as tall as Yu, and small enough to hold.
+const marks = n => L(Array.from({ length: n }, (_, i) => `M-4 ${-8 - i * 9}h${i % 5 === 4 ? 8 : 4}`).join(''), 1.2);
+add('x0rule', b(-4, -112, 8, 112, '#FFD968', 1, 2) + marks(12), [6, 113]);
+add('x0rulefold', [0, 1, 2].map(i => at(0, -i * 6, 1, b(-17, -5, 34, 5.5, '#FFD968', 1, 1.6) + L('M-11-5v3M-4-5v3M3-5v3M10-5v3', 1))).join(''), [18, 18], [0, -2, 80, 0]);
+add('x0saw', p('M-8-6L40-12l1 7L-8 8z', '#D7DDE3', 2) + L('M-4 8l3-3l3 2l3-3l3 2l3-3l3 2l3-3l3 2l3-3l3 2l3-3l3 2l3-4', 1.2) + p('M-26-12q16-6 20 3v15q-8 6-18 2q-8-6-2-20z', '#E8604C', 2.2) + o(-16, -2, 4, 4, W, 1.6), [42, 14], [-16, 0, 90, 0]);
+// Coins: a few, and far too many.
+const coin = (x, y) => o(x, y, 7, 3.4, '#FFD968', 1.8) + o(x, y - 1, 3, 1.2, '#E0AC35', 0);
+add('x0coins', coin(-9, -3) + coin(8, -3) + coin(0, -8), [17, 12]);
+add('x0coinhill', [[-42, 0, 7], [-31, -6, 6], [-20, -12, 5]].map(([a, y, n]) => many(n * 2, i => coin(a + i * ((-a * 2) / (n * 2 - 1)), y - 3 - (i % 2) * 4))).join('') + many(5, i => coin(-16 + i * 8, -24 - (i % 2) * 4)) + coin(-5, -33) + coin(5, -34) + coin(0, -40), [50, 45]);
+// A pile of everything in the shop.
+add('x0tower', b(-26, -14, 52, 14, '#5B8DBB', 2, 2.4) + b(-22, -25, 46, 11, '#E8604C', 2, 2.4) + L('M-26-4h52M-22-18h46', 1.2) + p('M-20-25q-4-18 20-18t20 18z', '#9AA3AD', 2.4) + b(-24, -29, 48, 5, '#7C858F', 2, 2) + o(0, -55, 14, 13, '#F6A23C', 2.4) + L('M-14-55q14 8 28 0M0-68v26', 1.6), [28, 69]);
+add('x0closed', L('M-16-40l16-12l16 12', 1.8) + b(-34, -40, 68, 26, PALE, 3, 2.4) + say(0, -21, 15, 'やすみ'), [36, 53]);
+add('x0cushions', [[-34, 0, '#F39CA6'], [0, 0, '#8FB3D9'], [34, 0, '#FFD968'], [-17, -14, GREEN], [17, -14, '#E8604C'], [0, -28, '#C9A3DB']].map(([x, y, f]) => p(`M${x - 21} ${y - 15}q21 4 42 0q-4 8 0 15q-21-3-42 0q4-8 0-15z`, f, 2.2)).join(''), [58, 45]);
+// Something large under a cloth, and steps that somebody couldn't stop building.
+add('x0undercloth', p('M-44 0q2-40 10-54q20-22 44-32q20-6 28 8q6 40 10 78q-14-6-22 0q-12-6-22 0q-12-6-22 0q-12-6-26 0z', '#F4F1EA', 2.6) + L('M-22-50q-4 24-8 42M6-66q2 30-2 56M26-62q6 26 6 48', 1.6, '#B9B4A8'), [48, 88]);
+add('x0stepstall', many(9, i => b(-34 + i * 7.3, -(i + 1) * 18, 11, (i + 1) * 18, PALE, 1, 2.2) + b(-36 + i * 7.3, -(i + 1) * 18 - 4, 15, 5, WOOD, 2, 2)) + L('M-34-24v-30M-34-54L28-196', 5, K) + L('M-34-24v-30M-34-54L28-196', 2.2, '#E8604C'), [40, 166]);
+
+// ---------- One, Two, Cat ----------
+// A small gray kitten who turns up in everything Mike counts. Floor at y=0. Much smaller than Mike, with no cap and no collar.
+const GRAY = '#AEB4C2', TABBY = '#7E8698', PINK = '#F39CA6';
+const kface = (eyes, mouth = 'M-3-25q1.500 2 3 0q1.500 2 3 0') => p('M-17-28q-3-12-2-20l9 6q10-3 20 0l9-6q1 8-2 20q0 14-17 14t-17-14z', GRAY, 2.4) + p('M-16-44l6 4l-5 4zM16-44l-6 4l5 4z', PINK, 0, 'none') + L('M-4-41v5M0-42v6M4-41v5', 2, TABBY) + eyes + p('M-1.800-27.500h3.600l-1.800 2z', PINK, 1) + L(mouth, 1.4) + L('M-15-26l-6-1M-15-23l-6 1M15-26l6-1M15-23l6 1', 1, TABBY);
+const open = o(-7, -31, 2.8, 3.6, K, 0) + o(7, -31, 2.8, 3.6, K, 0) + o(-6, -32.500, 1, 1.2, W, 0) + o(8, -32.500, 1, 1.2, W, 0), shut = L('M-10-30q3 2.500 6 0M4-30q3 2.500 6 0', 1.8), glad = L('M-10-29q3-4 6 0M4-29q3-4 6 0', 1.8);
+const kbody = p('M12-4q16 2 15-12q-1-7-6-5q-3 2 0 5q1 5-9 3z', GRAY, 2.2) + p('M-12 0q-4-12 3-20h18q7 8 3 20z', GRAY, 2.4) + o(-5, -1.500, 4.5, 3, W, 1.8) + o(5, -1.500, 4.5, 3, W, 1.8);
+add('x0kitten', kbody + kface(open), [28, 49]);
+add('x0kittenglad', kbody + kface(glad, 'M-4-25q4 6 8 0z'), [28, 49]);
+add('x0kittensad', kbody + kface(open + p('M-10-26q-3 5 0 6q3-1 0-6z', '#8ED3F0', 1), 'M-3-23q3-3 6 0'), [28, 49]);
+add('x0kittensleep', p('M-24-2q-4-16 12-20q22-5 32 8q5 10-4 14q-20 3-40-2z', GRAY, 2.4) + L('M4-21v6M10-20v6M16-17v5', 2, TABBY) + p('M20-3q-14 6-32 1q-2-5 4-5q14 4 26-2z', GRAY, 2) + `<g transform="translate(-14 15) scale(.9)">${kface(shut)}</g>`, [36, 30]);
+add('x0kittenpeek', `<g transform="translate(0 20)">${p('M-17-26q-3-14-2-22l9 6q10-3 20 0l9-6q1 8-2 22z', GRAY, 2.4) + p('M-16-44l6 4l-5 4zM16-44l-6 4l5 4z', PINK, 0, 'none') + L('M-4-41v5M0-42v6M4-41v5', 2, TABBY) + open}</g>`, [20, 29]);
+add('x0kittentail', p('M-3 0q-6-18 3-28q6-6 9 0q1 5-5 5q-5 6-1 23z', GRAY, 2.2) + L('M-3-12h6M-1-20h7', 2, TABBY), [10, 31]);
+// A fish with a surprised face, lying on its plate, and the empty plate.
+const plate = o(0, -3, 27, 5, W, 2.2) + o(0, -4, 18, 2.4, '#DCE6EE', 1.2);
+add('x0plate', plate, [28, 9]);
+add('x0fishplate', plate + p('M-21-10q10-10 26-7l12-6q-3 7 0 14l-12-5q-16 6-26 4z', '#7FB2D6', 2.2) + o(-13, -11.500, 1.8, 1.8, K, 0) + L('M-5-14q3 4 0 7', 1.5), [28, 21]);
+// Ducks, and somebody who isn't one.
+const duck = (f, more = '') => p('M-20-4q0-13 16-12q5-1 5-8q0-9 9-9q9 0 9 9q0 4-3 7q8 14-10 16q-20 3-26-3z', f, 2.4) + p('M18-26l9 3l-9 3z', '#F6A23C', 1.8) + o(12, -26, 1.8, 1.8, K, 0) + L('M-10-10q6 6 14 1', 1.8) + more;
+add('x0duck', duck('#FFF6E2'), [28, 34]);
+add('x0duckb', duck('#C98F5A'), [28, 34]);
+add('x0kittenduck', kface(open) + p('M-15-44q3-13 15-13t15 13q-15-6-30 0z', '#FFF6E2', 2.2) + p('M-7-26q7-6 14 0q-7 7-14 0z', '#F6A23C', 1.8) + p('M-14-14h28q6 12-4 14h-20q-10-2-4-14z', '#FFF6E2', 2.2), [22, 58]);
+// A big round bush to hide behind, and a pair of very small rubber boots.
+add('x0bush', p('M-46 0q-14-16 0-28q-2-22 20-22q10-18 30-10q22-6 26 14q20 6 14 26q6 14-8 20z', '#7CBB6C', 2.6) + L('M-26-22q8 8 16 0M8-36q8 8 16 0M14-12q8 6 14 0M-20-40q6 5 11 0', 1.8, '#4F8F47'), [58, 64]);
+// More for Yes! No!: the ball and what fell with it, and the old man's own cap, held in both hands.
+add('x0ball', o(0, -14, 14, 13.5, '#F6A23C', 2.4) + L('M-14-14q14 8 28 0M0-27v26', 1.6), [15, 28]);
+add('x0spill', b(-44, -9, 46, 9, '#5B8DBB', 2, 2.4) + L('M-44-3h46', 1.2) + at(-22, -9, 1, b(-20, -10, 40, 10, '#E8604C', 2, 2.4) + L('M-20-4h40', 1.2), -6) + at(30, -13, 1, p('M-8-12q-22 2-22 12t22 12z', '#9AA3AD', 2.4) + b(-10, -15, 5, 30, '#7C858F', 2, 2), 0), [48, 26]);
+add('x0cap', p('M-22 2q-2-16 14-19q20-3 28 9q4 6-2 10q-20 6-40 0z', '#8B7B52', 2.4) + p('M8 2q12-6 20 0q2 5-6 6q-10 1-14-6z', '#6E6140', 2.2) + L('M-4-16q8 6 8 18', 1.4), [29, 19], [0, -2, 90, 0]);
