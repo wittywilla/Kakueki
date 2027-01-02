@@ -1,5 +1,5 @@
 // Builds Kakueki Lite for the computer it runs on, and puts the files in rust/lite/out under the names people download: node rust/lite/tools/pack.mjs
-// Run "npm ci" in rust/ first. On Linux it only builds: the packages are made elsewhere.
+// Run "npm ci" in rust/ first. On Linux it makes the .deb. The other packages are made elsewhere.
 import { execFileSync } from 'node:child_process';
 import { copyFileSync, cpSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -17,5 +17,5 @@ if (system === 'mac') {
 } else if (system === 'windows') {
   tauri(['--bundles', 'nsis']); copyFileSync(only(join(made, 'bundle/nsis'), '-setup.exe'), join(out, name + '-setup.exe'));
   run('cargo', ['build', '--release', '--locked', '-p', 'kakueki-lite', '--features', 'portable,tauri/custom-protocol'], rust); copyFileSync(join(made, 'kakueki-lite.exe'), join(out, name + '-portable.exe'));
-} else tauri(['--no-bundle']);
+} else { tauri(['--bundles', 'deb']); copyFileSync(only(join(made, 'bundle/deb'), '.deb'), join(out, name + '.deb')); }
 for (const f of readdirSync(out)) console.log(`${(statSync(join(out, f)).size / 1e6).toFixed(1)} MB  ${f}`);

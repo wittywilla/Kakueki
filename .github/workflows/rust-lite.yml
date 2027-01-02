@@ -25,7 +25,7 @@ jobs:
           - { name: mac-intel, os: macos-15-intel }
           - { name: windows-x64, os: windows-latest }
           - { name: windows-arm64, os: windows-11-arm }
-          # Only tried here. The Linux packages have a workflow of their own.
+          # These make the .deb. The other Linux packages have a workflow of their own.
           - { name: linux-x64, os: ubuntu-22.04 }
           - { name: linux-arm64, os: ubuntu-22.04-arm }
     name: ${{ matrix.name }}
@@ -80,7 +80,6 @@ jobs:
       - name: Build the app
         run: node lite/tools/pack.mjs | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Keep the apps
-        if: runner.os != 'Linux'
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
           name: kakueki-lite-${{ matrix.name }}

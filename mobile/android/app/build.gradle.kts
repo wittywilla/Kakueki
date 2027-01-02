@@ -7,14 +7,16 @@ plugins { id("com.android.application") }
 val assetPack = providers.gradleProperty("assetPack").isPresent
 val big = listOf("voice.bin", "listening/**")
 
+val target = providers.gradleProperty("target").map(String::toInt).getOrElse(36)
+
 android {
     namespace = "app.kakueki.client"
     compileSdk { version = release(37) }
 
     defaultConfig {
         minSdk = 26
-        // 37 adds a permission for reaching the home network, so read docs/MOBILE.md before raising this.
-        targetSdk = 36
+        // From 37, Android asks people before an app can reach their home network. The app is ready for that (Permits.kt), and -Ptarget=37 builds one to try.
+        targetSdk = target
         versionCode = 3
         versionName = "0.2.0"
     }
@@ -64,6 +66,8 @@ abstract class CopyInside : DefaultTask() {
 }
 
 androidComponents {
+    // Google says that apps made for anything older shouldn't have this permission, because they don't need it.
+    if (target >= 37) onVariants { it.sources.manifests.addStaticManifestFile("src/home/AndroidManifest.xml") }
     beforeVariants { if (assetPack) it.enable = it.productFlavors.containsAll(listOf("edition" to "full", "store" to "google")) }
     onVariants(selector().withFlavor("edition" to "full")) { v ->
         val copy = tasks.register<CopyInside>("copyInside${v.name.replaceFirstChar(Char::uppercase)}") { from = file("../../build/inside"); if (assetPack) without = big }
@@ -79,6 +83,7 @@ dependencyLocking { lockAllConfigurations() }
 
 dependencies {
     implementation("androidx.activity:activity:1.13.1")
+    implementation("androidx.webkit:webkit:1.18.0")
     implementation("com.journeyapps:zxing-android-embedded:4.3.0")
     implementation("com.google.zxing:core:3.6.0")
     testImplementation("junit:junit:4.13.2")
