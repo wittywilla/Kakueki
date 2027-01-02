@@ -1,6 +1,6 @@
-# Colours with a history
+# Colors with a history
 @ 伝統色|でんとうしょく
-- 日本[にほん] の {伝統色[でんとうしょく]} に は 、 花[はな] や 鳥[とり] の 名前[なまえ] が 多[おお]い 。|Many traditional Japanese colours are named after flowers and birds.
+- 日本[にほん] の {伝統色[でんとうしょく]} に は 、 花[はな] や 鳥[とり] の 名前[なまえ] が 多[おお]い 。|Many traditional Japanese colors are named after flowers and birds.
 @ 抹茶色|まっちゃいろ
 - 母[はは] は {抹茶色[まっちゃいろ]} の 着物[きもの] を 選[えら]んだ 。|My mother chose a matcha-green kimono.
 @ 桜色|さくらいろ

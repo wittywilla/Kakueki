@@ -29,7 +29,7 @@ test('the longer readings go from N3 to N1, and every kanji has a reading', () =
   }
 });
 test('sources are dated, and every landmark that is drawn was checked', () => {
-  const d = file('docs/LIFE.md'); for (const x of ['IC cards', 'Roads and driving', 'Bicycles', 'Schools and universities', 'Home and neighbourhood', 'The year and gifts']) assert.match(d, new RegExp(`## ${x}, checked \\d+ \\w+ \\d{4}`));
+  const d = file('docs/LIFE.md'); for (const x of ['IC cards', 'Roads and driving', 'Bicycles', 'Schools and universities', 'Home and neighborhood', 'The year and gifts']) assert.match(d, new RegExp(`## ${x}, checked \\d+ \\w+ \\d{4}`));
   for (const x of ['Himeji', 'Tōdai-ji', 'Itsukushima', 'Fushimi Inari', 'Shirakawa-gō']) assert.match(d, new RegExp(`\\| ${x}.*Drawn`));
 });
 test('タトゥー can be typed and checked', () => { assert.equal(toKana('tatwu'), 'たとぅ'); assert.deepEqual(phones('たとぅー').sounds.map(x => x.p), ['t', 'a', 't', 'u', 'u']); });

@@ -65,6 +65,17 @@ mod tests {
         let late = Reminders::of(&json!({ "on": true, "time": "23:50", "days": [5] })).unwrap(); assert_eq!(late.due(at(1, 23, 0), at(2, 0, 10)), Some(20_819), "past midnight"); assert_eq!(Reminders { on: false, ..r }.due(at(1, 18, 29), at(1, 18, 30)), None); assert!(WORDS.iter().all(|(a, b)| !format!("{a}{b}").contains(['<', '>', '&'])));
         assert_eq!(step(100, 40), 100, "clocks went back"); assert_eq!(step(1000, 40), 40, "the clock was wrong"); assert_eq!(step(40, 100), 100);
     }
+    /// The clock itself, with a pretend computer. Nothing is shown.
+    #[cfg(feature = "pretend")] #[test] fn running() {
+        use std::sync::Mutex; struct Pretend(Mutex<Value>);
+        impl Host for Pretend {
+            fn id(&self) -> String { "test".into() } fn name(&self) -> &'static str { "Test" } fn ours(&self, _: &tauri::Url) -> bool { true } fn reminders(&self) -> Value { json!({ "on": true, "time": "18:30", "days": [5, 6] }) } fn keep_reminders(&self, _: Value) {}
+            fn studied(&self) -> Value { self.0.lock().unwrap().clone() } fn keep_studied(&self, day: Value) { *self.0.lock().unwrap() = day; } fn in_front(&self) -> bool { system::in_front() } fn show(&self) {}
+        }
+        let shown = || system::list().lines().filter(|l| l.starts_with("reminder Test")).count(); let clock = |d, h, m| { system::set(&format!("clock {}", minutes(2027, 1, d, h, m))); thread::sleep(Duration::from_millis(500)); };
+        clock(1, 18, 0); let h = Arc::new(Pretend(Mutex::new(Value::Null))); start(h.clone()); clock(1, 18, 29); assert_eq!(shown(), 0); clock(1, 18, 30); assert_eq!(shown(), 1); clock(1, 18, 31); assert_eq!(shown(), 1, "only once");
+        h.keep_studied("2027-01-02".into()); clock(2, 18, 30); assert_eq!(shown(), 1, "already studied that day"); clock(3, 18, 30); assert_eq!(shown(), 1, "not on Sunday"); clock(8, 18, 30); assert_eq!(shown(), 2, "a week later");
+    }
     #[test] fn days_studied() {
         for (s, d) in [("1970-01-01", Some(0)), ("2027-01-01", Some(20_819)), ("2028-02-29", Some(21_243)), ("2027-02-29", None), ("2027-13-01", None), ("2027-00-10", None), ("2027-01-00", None), ("2027-12-31", Some(21_183)), ("2027-1-1", None), ("2027/01/01", None), ("+027-01-01", None), ("２０", None), ("", None)] { assert_eq!(date(s), d, "{s}"); } assert_eq!(weekday(20_819), 5);
         let pick = |said: &str, kept: Value| pick(&json!(said), &kept, 20_819); assert_eq!(pick("2027-01-01", json!(null)).unwrap(), "2027-01-01"); assert_eq!(pick("2026-12-31", json!("2027-01-01")).unwrap(), "2027-01-01"); assert_eq!(pick("2027-01-01", json!("2030-01-01")).unwrap(), "2027-01-01", "the clock was wrong before"); for far in ["2027-01-03", "2026-12-30", "today"] { assert!(pick(far, json!(null)).is_err()); }

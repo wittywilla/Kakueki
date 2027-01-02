@@ -4,14 +4,14 @@ Kakueki's lessons include LGBTQ+ people because the people you'll meet in Japan 
 
 ## What we follow
 
-- **People come first.** Akari drives trains, oversleeps and worries about centimetres. She's also a trans woman. Being LGBTQ+ is never the joke, and never all there is to somebody.
+- **People come first.** Akari drives trains, oversleeps and worries about centimeters. She's also a trans woman. Being LGBTQ+ is never the joke, and never all there is to somebody.
 - **People tell their own story.** Characters say who they are in their own words, when they choose to.
 - **Use the name and gender people have now,** including when they talk about the past. We don't give former names, and we don't write "born a boy", "used to be a man" or 元男性.
 - **Don't out anyone.** Conversations show people keeping a friend's news to themselves.
 - **Transgender is an adjective.** In Japanese, トランスジェンダーの女性 or トランス女性.
 - **Use today's words:** 性的指向 (not 性的嗜好 or 性的志向), 性自認 (not 心の性) and 性別移行 (not 性転換).
 - **Slurs appear only in a note** that tells learners not to use them.
-- **Same-sex marriage isn't "legalised".** It was never a crime, so we say recognised, or 認める and 法制化.
+- **Same-sex marriage isn't "legalised".** It was never a crime, so we say recognized, or 認める and 法制化.
 - **Real facts carry a date,** because the law is changing.
 
 ## Where it comes from
@@ -26,7 +26,7 @@ None of these groups has reviewed or endorsed Kakueki.
 ## Someone to talk to in Japan
 
 - [TELL](https://telljp.com/): counselling and a free, anonymous lifeline in English. It's for anyone.
-- [Pride House Tokyo Legacy](https://pridehouse.jp/en/): an LGBTQ+ centre in Shinjuku that's open to everyone. Check the opening hours before you go.
+- [Pride House Tokyo Legacy](https://pridehouse.jp/en/): an LGBTQ+ center in Shinjuku that's open to everyone. Check the opening hours before you go.
 - [Nijizu](https://24zzz-lgbt.com/) (にじーず): places to meet for young LGBT people, and anyone who thinks they might be.
 - [ReBit](https://rebitlgbt.org/): support with school, work and welfare for LGBTQ people.
 
