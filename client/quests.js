@@ -8,6 +8,7 @@ import { DAILY } from './daily.js';
 import { STORIES } from './psa-sets.js';
 import { FOOD } from './food-list.js';
 import { GESTURES } from './gestures-list.js';
+import { RIDES } from './ride-quests.js'; import { MORE_RIDES } from './ride-trips.js';
 export const GOODS = {
   onigiri: ['お握[にぎ]り', 'rice ball', 160], sando: ['サンドイッチ', 'sandwich', 320], bento: ['お弁当[べんとう]', 'boxed lunch', 560], nikuman: ['肉[にく]まん', 'steamed pork bun', 180], melonpan: ['メロンパン', 'melon bread', 150],
   ocha: ['お茶[ちゃ]', 'green tea', 140], mizu: ['お水[みず]', 'water', 110], coffee: ['コーヒー', 'coffee', 130], purin: ['プリン', 'custard pudding', 180], ice: ['アイス', 'ice cream', 170], kasa: ['傘[かさ]', 'umbrella', 700],
@@ -355,7 +356,7 @@ export const QUESTS = [
       return kind ? 'kind' : lunch ? 'lunch' : to.v;
     },
   },
-  ...JOURNEYS, ...ERRANDS, ...PEOPLE, ...MANNERS, ...DAILY, ...STORIES, ...FOOD, ...GESTURES,
+  ...RIDES, ...MORE_RIDES, ...JOURNEYS, ...ERRANDS, ...PEOPLE, ...MANNERS, ...DAILY, ...STORIES, ...FOOD, ...GESTURES,
 ];
 // Lessons that lead straight into a trip, with the part that practises them.
 export const TRIPS = {

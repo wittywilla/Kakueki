@@ -7,6 +7,7 @@ import { KANA, toKata, normKana } from './kana.js';
 import { mike } from './mascot.js';
 import { sfx } from './sound.js';
 import { colourTrains } from './colour-game.js';
+import { RIDE_GAMES } from './ride-games.js';
 
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // "Take your time" turns every clock off. It is remembered on this device.
@@ -142,9 +143,10 @@ export const GAMES = [
   ['colours', 'Colour trains', '色', 'Catch the train in the colour you hear, from red to madder', colourTrains, 'Start here'], ['particles', 'Switch the track', 'は', 'Set the points to the right particle', particles, 'Start here'], ['couple', 'Couple the cars', '連', 'Link words into a sentence', couple, 'Start here'],
   ['rush', 'Kana rush', 'あ', 'As many kana as you can', kanaRush, 'Start here'], ['transfer', 'Transfer', '換', 'Match words to meanings', transfer, 'Words'], ['workshop', 'Verb workshop', '工', 'Build verb and adjective forms', workshop, 'Words'], ['brush', 'Writing practice', '筆', 'Kana and kanji, stroke by stroke', () => go('#/write'), 'Start here'],
   ['departures', 'Departures', '発', 'Catch times, platforms and prices', departures, 'Sound natural'], ['pitch', 'Pitch check', '高', 'Pick out the melody of Tokyo speech', pitch, 'Sound natural'], ['echo', 'Say this', '声', 'Speak, and hear how clear you were', () => talkGame(), 'Sound natural'], ['situations', 'Tokyo situations', '街', 'Pick what a local would say', situations, 'Sound natural'],
+  ...RIDE_GAMES,
 ];
 export function gamesPage(page) {
   const groups = [...new Set(GAMES.map(g => g[5]))];
   const slow = h('input', { type: 'checkbox', checked: easy(), onchange: e => { try { localStorage.setItem('kk-untimed', e.target.checked ? '1' : '0'); } catch {} } });
-  fill(page, h('header.phero', h('div', h('h1', 'Games'), h('p.muted', 'Short rounds. If you slip on a word you know, it comes back for review.')), mike('cheer', 104)), h('label.switch.panel', slow, h('span', h('strong', 'Take your time'), h('small', 'Turns the clocks off in Colour trains and Kana rush.'))), silent() && h('p.muted', 'There\'s no sound. Every game still works: the listening ones show their words instead.'), groups.map(t => h('section', h('h2', t), h('div.tiles', GAMES.filter(g => g[5] === t).map(g => h('button.tile', { onclick: () => g[4]() }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, g[2]), h('span', h('strong', g[1]), h('small', g[3]))))))));
+  fill(page, h('header.phero', h('div', h('h1', 'Games'), h('p.muted', 'Short rounds. If you slip on a word you know, it comes back for review.')), mike('cheer', 104)), h('label.switch.panel', slow, h('span', h('strong', 'Take your time'), h('small', 'Turns the clocks off in Colour trains, Kana rush and the Getting around games.'))), silent() && h('p.muted', 'There\'s no sound. Every game still works: the listening ones show their words instead.'), groups.map(t => h('section', h('h2', t), h('div.tiles', GAMES.filter(g => g[5] === t).map(g => h('button.tile', { onclick: () => g[4]() }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, g[2]), h('span', h('strong', g[1]), h('small', g[3]))))))));
 }
