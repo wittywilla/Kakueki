@@ -134,26 +134,28 @@ mei 180 shock cheek,cheek wear=overcoat
 [station wide time=dawn] Ken stands beside Mimi with a long yellow grabber. Mimi has the hat.
 * clock none
 mimi 52 plain hold,hold hold=hat,both,80
-ken 140 proud down,hold hold=n4grab,r,100 from=right by=walk wear=uniform hat=rail
+ken 140 proud down,out wear=uniform hat=rail
++ n4grab 200 98 100
 ケン> 線路[せんろ] に は 、 絶対[ぜったい] に 下[お]りて=下りる は いけません 。 | (You) {絶対 absolutely} {下りて+いけません must not go down} onto the {線路 tracks}.
 ケン> こういう とき は 、 これ です ！ | At {とき times} {こういう like this}, (it) {です is} {これ this}!
 * sound pop
 * wait .8
 [station wide time=dawn] Ken reaches toward the other platform with the hat on the end of the grabber. It's nowhere near.
 mimi 48 plain
-ken 125 angry down,hold hold=n4grabhat,r,100 wear=uniform hat=rail
+ken 125 angry down,out wear=uniform hat=rail
++ n4grabhat 185 98 100
 * sound slide-up
 ケン> んー … ！ | {んー Nnngh}...!
 * wait 1
 ! ぷるぷる
 * wait .8
-ken sweat
+ken sweat down,out
 ケン> … 届[とど]きません=届く ね 。 | ...(It) {届きません doesn't reach}, does it?
 * wait .5
 mimi puzzled
 ミミ> … 歩[ある]いて=歩く 行[い]ったら=行く 、 どう です か 。 | ...{どう+です+か How about} {行ったら going} {歩いて on foot}? | whisper
 * wait .8
-ken shock
+ken shock down,out
 * sound sparkle
 ケン> … なるほど ！ | ...{なるほど Of course}!
 [station mid time=dawn] Ken holds out a small piece of paper to Mimi.
@@ -164,16 +166,17 @@ ken 235 happy hold,down hold=memo,l,56 wear=uniform hat=rail
 - near | 困[こま]ったら=困る 、 いつでも 聞[き]こえる よ 。 | If (you) are {困ったら in trouble}, (I) {聞こえる can hear} {いつでも any time}. | 聞[き]こえる ？ あそこ から です か ？ … すごい 耳[みみ] です ね 。 | (You) {聞こえる can hear}? From {あそこ over there}? ...(Those) {です#2 are} {すごい amazing} {耳 ears}.
 - wrong | 困[こま]っても=困る 、 聞[き]かない=聞く よ 。 | Even if (you) are {困っても in trouble}, (I) {聞かない won't listen}. | … えっと 、 少[すこ]し 、 冷[つめ]たい です ね 。 「 いつでも 、 聞[き]く よ 」 に して=する おきます=おく 。 | ...{えっと Um}, (that) {です is} {少し a little} {冷たい cold}, isn't it? (I) will {して+おきます make} (it) "{いつでも Any time}, (I) will {聞く listen}."
 % お届[とど]け物[もの] | A Delivery
-[platform wide time=dawn] Ken walks up to Mei, very seriously. The hat is still on the end of the grabber.
+[platform wide time=dawn] Ken stands in front of Mei, looking very serious. The hat is still on the end of the grabber.
 * clock 8:11
 mei 284 puzzled wear=overcoat
-ken 70 proud down,hold hold=n4grabhat,r,100 from=left by=walk in=2 wear=uniform hat=rail
+ken 70 proud down,out wear=uniform hat=rail
++ n4grabhat 130 98 100
 ケン> お届[とど]け物[もの] です 。 | {お届け物 Delivery}.
 * wait .8
 mei laugh
 メイ> … 歩[ある]いて=歩く 来[き]た=来る のに 、 どうして それ を 使[つか]う の ？ | ...{のに Even though} (you) {歩いて+来た walked here}, {どうして why} do (you) {使う use} {それ that}?
 * react mei laugh
-ken shock
+ken shock down,out
 * wait .8
 ケン> … あ 。 | ...{あ Oh}.
 [platform mid time=dawn] Mei is wearing her hat again. She's reading a note.

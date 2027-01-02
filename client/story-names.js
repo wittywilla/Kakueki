@@ -60,7 +60,7 @@ export const HELD = w(`
   x0mikan x0scarf x0folded x0foldquilt
   n3redumbrella n3redheld n3sign n3mikan n3mikanbag n3number
   n5pad n5fishbook n5croquette n5half n5coins
-  n4resume n4radio n4paint n4canmikan n4jokes n4torn n4needle n4grab n4grabhat n4bookback n4curry n4mother n4closed n4yellow n4flaps n4hear n4creased n4ball n4heard n4cake n4cakelit n4cakeout n4cakecut n4lamp
+  n4resume n4radio n4paint n4canmikan n4jokes n4torn n4needle n4bookback n4curry n4mother n4closed n4yellow n4flaps n4hear n4creased n4ball n4heard n4cake n4cakelit n4cakeout n4cakecut n4lamp
   n1oldmap n1staffonly n1flask n1stone n1jar n1schoolphoto n1photoback n1flour n1nightshot n1crewlist n1loanform n1receiver n1lantern
   n2formview n2record n2jacket n2jacketok n2label n2shoebag n2umbrellas n2sticker4 n2newopen n2oldopen n2oldshut n2oldbox n2mochi n2mochi1 n2redpen n2eraser n2badge
 `);

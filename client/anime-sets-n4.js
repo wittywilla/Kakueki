@@ -41,8 +41,8 @@ add('n4lining', o(0, 0, 74, 52, '#F2D9A0', 3) + o(0, 0, 46, 32, '#3B3A55', 2.4) 
 add('n4needle', L('M0 12V-22', 3.4) + L('M0 11V-21', 1.4, '#DCE3EA') + L('M0-19q14-6 12 8t10 14', 1.8, '#D2485A'), [22, 24], [0, 6, 60, 0]);
 // The long grabber that station staff use to pick things up from the tracks, by itself and with a hat in it.
 const grab = b(-20, -4, 24, 8, '#3B4A54', 3, 2.2) + L('M-6 4q-2 10-10 9', 3) + b(4, -2.5, 78, 5, '#F4C24D', 1, 2) + L('M84 0l10-9l8 3M84 0l10 9l8-3', 3);
-add('n4grab', grab, [104, 14], [-8, 0, 100, 0]);
-add('n4grabhat', grab + `<g transform="translate(118 8) scale(.62)">${sun('')}</g>`, [144, 24], [-8, 0, 100, 0]);
+add('n4grab', grab, [104, 14]);
+add('n4grabhat', grab + `<g transform="translate(118 8) scale(.62)">${sun('')}</g>`, [144, 24]);
 // Mimi's sketchbook held the wrong way round: only its cover shows.
 add('n4bookback', b(-30, -22, 60, 44, '#8A6A4A', 2, 2.4) + b(-16, -8, 32, 16, CREAM, 1, 1.6) + L('M-9 0h18', 1.8, '#8C8B92') + many(7, i => L(`M${-24 + i * 8} -27v8`, 2)), [32, 28], [0, 18, 80, 0]);
 // Mei's answer.
@@ -119,3 +119,7 @@ SET_PLACES.n4bridge = wide => wide ? bridge() + floor('#CFC9BE') : near(bridge()
 // A school hallway: a wide window on the schoolyard, and the door to Mimi's old classroom.
 const hall = () => all('#F3EAD7') + b(20, 26, 168, 62, '#CFEAF5', 1, 2.4) + p('M20 70q50-16 90-6t78-4V88H20z', '#9CCB8B', 1.6) + L('M62 26V88M104 26V88M146 26V88M20 57H188', 2.4, '#F8F4EA') + L('M20 26H188V88H20z', 2.4) + b(-60, 104, 460, 46, '#D9C7A3', 0, 2) + b(226, 34, 66, 116, '#C98B52', 1, 2.6) + b(234, 44, 50, 42, '#E6F3F7', 1, 2) + L('M259 44V86', 2) + b(232, 98, 5, 14, '#5B4630', 1, 1.4) + b(236, 12, 46, 17, W, 1, 2) + say(259, 25, 11, '3年1組', INK);
 SET_PLACES.n4hall = wide => wide ? hall() + floor('#B98F63') : near(hall());
+
+// The yellow umbrella is an open one, and is held like that. (SET_HOLDS comes with the holding fix, so this also works without it.)
+import * as SETS from './anime-sets.js';
+if (SETS.SET_HOLDS) Object.assign(SETS.SET_HOLDS, { n4yellow: 'umbrella' });

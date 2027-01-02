@@ -173,7 +173,7 @@ mimi proud
 * wait .4
 [n4stairs1 wide time=dawn] Mimi climbs the footbridge stairs, breathing hard.
 * noise none
-mimi 170 tired g=188 k=1.05
+mimi 170 tired g=188 k=1.05 back=1
 * sound footsteps
 * wait .6
 mimi g=150 k=.91
@@ -184,7 +184,7 @@ mimi g=132 k=.78
 mimi g=112 k=.65
 ミミ> … 十二[じゅうに] 。 | ...{十二 Twelve}. | whisper
 * wait .6
-mimi sad
+mimi sad back=0
 ミミ> … あの 日[ひ] は 、 ここ で 、 止[と]まった=止まる 。 | ...{あの That} {日 day}, (I) {止まった stopped} {ここ here}. | think
 * sound heartbeat
 * wait 1
@@ -203,7 +203,7 @@ mimi proud g=106 k=.62
 * sound footsteps
 ミミ> … 十三[じゅうさん] 。 | ...{十三 Thirteen}. | whisper
 * wait .6
-mimi g=100 k=.59
+mimi g=100 k=.59 back=1
 * wait .5
 mimi g=94 k=.56
 * wait .8
@@ -229,7 +229,7 @@ mimi proud g=106 k=.62
 * sound footsteps
 ミミ> … もう 、 いい 。 行[い]く ！ | ...{もう+いい Never mind}. (I) am {行く going}!
 * wait .4
-mimi g=98 k=.58
+mimi g=98 k=.58 back=1
 * wait .8
 &= always
 % メイ の 紙[かみ] | Mei's Paper

@@ -168,7 +168,7 @@ kid plain down,down
 % 階段[かいだん] | The Stairs
 [n4stairs1 wide] Mimi climbs the footbridge stairs, one step at a time, holding the red umbrella.
 * noise rain
-mimi 170 sweat down,hold hold=n4closed,r,84 g=188 k=1.05
+mimi 170 sweat down,hold hold=n4closed,r,84 g=188 k=1.05 back=1
 * sound footsteps
 * wait .7
 mimi g=150 k=.91
@@ -178,7 +178,7 @@ mimi g=132 k=.78
 mimi g=112 k=.65
 ミミ> 十[じゅう] … 十一[じゅういち] … 十二[じゅうに] 。 | {十 Ten}... {十一 eleven}... {十二 twelve}. | whisper
 * wait .6
-mimi shock ears=up
+mimi shock ears=up back=0
 * noise none
 * sound footsteps
 * wait 1
