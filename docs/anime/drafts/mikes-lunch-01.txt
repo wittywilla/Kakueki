@@ -24,7 +24,7 @@
 * noise waves
 emi 170 happy under=1
 + xn5mcounter6 170 193 100 back
-mike 60 happy hold,down hold=xn5mcoin,l,130
+mike 60 happy down,hold hold=xn5mcoin,r,130
 * wait .6
 ミケ> すみません 。 | {すみません Excuse me}.
 emi puzzled
@@ -33,16 +33,16 @@ emi puzzled
 エミ> だれ です か 。 | {だれ Who} {です is} (it)?
 ミケ> ミケ です 。 | (I) {です am} {ミケ Mike}.
 エミ> どこ です か 。 | {どこ Where} {です are} (you)?
-mike down,up hold=none
+mike up,hold hold=xn5mcoin,r,130
 ミケ> ここ です 。 | (I) {です am} {ここ here}.
 emi happy
-エミ> ここ ？ はい 、 ここ は 、 魚[さかな]屋[や] です 。 | {ここ Here}? {はい Yes}, {ここ#2 this} {です is} a {魚屋 fish shop}.
+エミ> ここ ？ はい 、 ここ は 、 魚[さかな]屋[や] です 。 | {ここ Here}? {はい Yes}, {ここ#2 this place} {です is} a {魚屋 fish shop}.
 mike sad
 ミケ> いいえ 、 わたし は … 。 | {いいえ No}, {わたし I}...
 [xn5mshop wide] Mike jumps up and down in front of the tall counter. All Emi can see is ears.
 emi 170 happy under=1
 + xn5mcounter6 170 193 100 back
-mike 90 happy up,up
+mike 126 happy up,up hold=xn5mcoin,r,130 g=184
 * sound boing
 * react mike hop
 エミ> あ ！ 耳[みみ] です ！ | {あ Oh}! (They) {です are} {耳 ears}!
@@ -53,7 +53,7 @@ emi puzzled
 * react mike hop
 ミケ> わたし の 耳[みみ] です ！ | (They) {です are} {わたし+の my} {耳 ears}!
 * wait .6
-mike tired down,down
+mike tired down,hold hold=xn5mcoin,r,130
 エミ> … あれ ？ 耳[みみ] は 、 どこ です か 。 | ...{あれ Huh}? {どこ Where} {です are} the {耳 ears}?
 * mark ears
 * titles
@@ -61,7 +61,7 @@ mike tired down,down
 [xn5mshop wide] A man in glasses walks up to the counter. Mike looks at all the fish that are left.
 emi 170 happy under=1
 + xn5mcounter6 170 193 100 back id=six
-mike 60 plain
+mike 60 plain down,hold hold=xn5mcoin,r,130
 shigeru 290 happy from=right by=walk in=1
 しげる> こんにちは 。 魚[さかな] を 、 五匹[ごひき] ください 。 | {こんにちは Hello}. {五匹 Five} {魚 fish}, {ください please}.
 mike shock
@@ -73,7 +73,7 @@ mike shock
 しげる> ありがとう 。 | {ありがとう Thank you}.
 shigeru offR by=walk in=1
 * wait .6
-ミケ> … 一匹[いっぴき] です 。 | ...(It) {です is} {一匹 one}.
+ミケ> … 一匹[いっぴき] です 。 | ...(There) {です is} {一匹 one}.
 * mark one
 * sound cloth
 kuro 284 happy from=right by=hop in=.8
@@ -89,58 +89,60 @@ mike happy
 kuro angry
 クロ> いいえ ！ わたし の 魚[さかな] です ！ | {いいえ No}! (It) {です is} {わたし+の my} {魚 fish}!
 emi puzzled
-エミ> … だれ と 、 だれ です か 。 | ...{だれ Who} {と and} {だれ#2 who} {です is} (it)?
+エミ> … もう 一人[ひとり] は 、 だれ です か 。 | ...{だれ Who} {です is} the {もう+一人 other one}?
 * wait .5
 % 大[おお]きい 箱[はこ] | A Big Box
 [xn5mshop wide] Mike pushes an old wooden box up to the counter, and gets on top of it.
 emi 190 plain under=1
 + xn5mcounter1 190 193 100 back
 + xn5mcrate 76 192 100
-mike 76 proud g=166 from=left by=hop in=.9
+mike 76 proud down,hold hold=xn5mcoin,r,130 g=166 from=left by=hop in=.9
 kuro 306 puzzled
 * sound thump
 ミケ> すみません ！ | {すみません Excuse me}!
 emi shock
 * react emi surprised
-エミ> わあ ！ 猫[ねこ] です ！ | {わあ Oh}! (It) {です is} a {猫 cat}!
+エミ> わあ ！ 猫[ねこ] です ！ | {わあ Wow}! (It) {です is} a {猫 cat}!
 ミケ> はい 、 猫[ねこ] です 。 | {はい Yes}, (I) {です am} a {猫 cat}.
 [xn5mshop mid] Emi leans over and smiles at Mike. Now they can both see each other.
 emi 236 happy under=1
 + xn5mcounter1 236 261 130 back
-mike 110 proud g=176
+mike 110 proud down,hold hold=xn5mcoin,r,150 g=176
 ?> エミ | 何[なに] が いい です か 。 | {何 What} {です is} {いい good} (for you)? | ミケ
 - right | 魚[さかな] を ください 。 | A {魚 fish}, {ください please}.
-- near | 魚[さかな] です 。 | (I) {です am} a {魚 fish}. | 魚[さかな] ？ … 猫[ねこ] です よ 。 | A {魚 fish}? ...(You) {です are} a {猫 cat}.
+- near | 魚[さかな] を どうぞ 。 | A {魚 fish}, {どうぞ here you are}. | 魚[さかな] を ？ わたし に ？ … 魚[さかな] は 、 ここ に あります=ある よ 。 | A {魚 fish}? {に For} {わたし me}? ...The {魚#2 fish} {あります is} {ここ here}.
 - wrong | 猫[ねこ] を ください 。 | A {猫 cat}, {ください please}. | 猫[ねこ] は 、 魚[さかな]屋[や] に いません=いる 。 … あ 、 います=いる 。 | {猫 Cats} {いません aren't} in a {魚屋 fish shop}. ...{あ Oh}, (one) {います is}.
 * wait .5
-[xn5mshop mid] Emi holds up the last fish. Kuro is still looking around on the ground.
+[xn5mshop mid] Emi holds up the last fish.
 + xn5mcounter0 236 261 130 back
 emi 250 happy under=1 up,down hold=xn5mfish,l,90
-mike 110 happy g=176
+mike 110 happy down,hold hold=xn5mcoin,r,150 g=176
 ?> エミ | 何匹[なんびき] です か 。 | {何匹 How many} {です is} (it)? | ミケ
 - right | 一匹[いっぴき] です 。 | {一匹 One}.
 - near | 一人[ひとり] です 。 | {一人 One person}. | 一人[ひとり] ？ … 魚[さかな] は 、 人[ひと] じゃありません 。 | {一人 One person}? ...{魚 Fish} {じゃありません aren't} {人 people}.
-- wrong | 百匹[ひゃっぴき] です 。 | {百匹 A hundred}. | 百匹[ひゃっぴき] ？ ！ 一匹[いっぴき] です よ 、 ここ は ！ | {百匹 A hundred}?! (It) {です is} {一匹 one} {ここ here}!
+- near | 百匹[ひゃっぴき] です 。 | {百匹 A hundred}. | 百匹[ひゃっぴき] ？ ！ … 魚[さかな] は 、 一匹[いっぴき] です よ ！ | {百匹 A hundred}?! ...(There) {です is} {一匹 one} {魚 fish}!
 &= good | 小[ちい]さい お客[きゃく]さん | A Small Customer | を ください asks for something: 魚をください, "a fish, please". Fish and small animals are counted with 匹: 一匹.
 ^ 「 〜 を ください 」 で 、 買[か]います 。 魚[さかな] と 猫[ねこ] は 、 「 一匹[いっぴき] 」 です 。
 [xn5mshop wide] Mike holds the packet with the fish in it, high up on the box. Emi claps.
 emi 190 happy under=1
 + xn5mcounter0 190 193 100 back
 + xn5mcrate 76 192 100
++ xn5mcoin 226 88 80 back
 mike 76 love g=166 down,up hold=xn5mpack,r,120
 * sound char-happy
-エミ> はい 、 どうぞ ！ | {はい Yes}, {どうぞ here you are}!
+エミ> はい 、 どうぞ ！ | {はい+どうぞ Here you are}!
 ミケ> ありがとう ございます ！ | {ありがとう+ございます Thank you very much}!
 * react emi clap
 &= oops | 猫[ねこ] は 、 百円[ひゃくえん] | This Cat Is 100 Yen | を ください asks for something: 魚をください, "a fish, please". Fish and small animals are counted with 匹: 一匹.
-^ 「 〜 を ください 」 で 、 買[か]います 。 「 魚[さかな] です 」 は 、 名前[なまえ] です 。
+^ 「 〜 を ください 」 で 、 買[か]います 。 「 猫[ねこ] を ください 」 は 、 猫[ねこ] を 買[か]います 。
 [xn5mshop wide] Mike has the packet with the fish in it, and a price tag on one side.
 emi 190 happy under=1
 + xn5mcounter0 190 193 100 back
 + xn5mcrate 76 192 100
++ xn5mcoin 226 88 80 back
 mike 76 happy g=166 down,up hold=xn5mpack,r,120
 + xn5mtag 76 154 90
-エミ> はい 、 どうぞ ！ | {はい Yes}, {どうぞ here you are}!
+エミ> はい 、 どうぞ ！ | {はい+どうぞ Here you are}!
 mike puzzled
 ミケ> … わたし は 、 百円[ひゃくえん] です か 。 | ...{です Am} {わたし I} {百円 100 yen}?
 * sound char-giggle
@@ -148,8 +150,8 @@ mike puzzled
 % いただきます ？ | Time to Eat?
 [xn5mharbor wide cut=wipe] Mike walks along the sea wall with the packet. Kuro hops behind.
 * noise waves
-mike 150 happy down,hold hold=xn5mpack,r,120 from=left by=walk in=1.8
-kuro 60 puzzled from=left by=hop in=1.8
+mike 196 happy down,hold hold=xn5mpack,r,120 from=left by=walk in=1.8
+kuro 112 puzzled from=left by=hop in=1.8
 クロ> ミケ さん 。 それ は 、 昼[ひる]ごはん です か 。 | {ミケ Mike}. {です Is} {それ that} {昼ごはん lunch}?
 ミケ> … はい 。 昼[ひる]ごはん です 。 | ...{はい Yes}. (It) {です is} {昼ごはん lunch}.
 クロ> おいしい 魚[さかな] です か 。 | {です Is} (it) a {おいしい good} {魚 fish}?
@@ -172,8 +174,9 @@ kuro 80 puzzled
 ミケ> … はい 。 ぐう です 。 | ...{はい Yes}. (It) {です is} {ぐう growling}.
 * wait .6
 mike happy
-ミケ> じゃあ ！ | Bye!
+ミケ> じゃあ 、 また ！ | {じゃあ+また See you}!
 mike offR by=run in=1
+kuro plain
 クロ> ミケ さん は 、 食[た]べません=食べる 。 | {ミケ Mike} {食べません won't eat} (it).
 クロ> じゃあ … だれ の 昼[ひる]ごはん です か 。 | {じゃあ Then}... {だれ+の whose} {昼ごはん lunch} {です is} (it)?
 * mark whose
@@ -185,14 +188,14 @@ mike 200 sweat down,up hold=book,r,110
 kuro 130 smug
 クロ> それ は 、 何[なん] です か 。 | {何 What} {です is} {それ that}?
 ミケ> … 本[ほん] です 。 | ...(It) {です is} a {本 book}.
-? 魚[さかな] は 、 はじめ に 、 何匹[なんびき] です か 。 男[おとこ] の 人[ひと] の あと は ？ | 一匹[いっぴき] です 。 | 五匹[ごひき] です 。 | 百匹[ひゃっぴき] です 。
-= one | Six fish, and then somebody bought five. So 一匹, just one. | How many fish were left after the man went?
+? 男[おとこ] の 人[ひと] は 、 五匹[ごひき] 買[か]いました=買う 。 魚[さかな] は 、 あと 何匹[なんびき] です か 。 | 一匹[いっぴき] です 。 | 五匹[ごひき] です 。 | 百匹[ひゃっぴき] です 。
+= one | Six fish, and then somebody bought five. So 一匹, just one. | The man bought five. How many fish are left?
 ^ 男[おとこ] の 人[ひと] は 、 五匹[ごひき] 買[か]いました 。 魚[さかな] は 、 一匹[いっぴき] です 。
 ? ミケ は 、 魚[さかな] を 食[た]べます=食べる か 。 | いいえ 、 食[た]べません=食べる 。 | はい 、 食[た]べます=食べる 。 | いいえ 、 魚[さかな] が ありません=ある 。
 = noeat | Mike says 食べません, "I'm not eating it". But that stomach says something else. | Does Mike eat the fish?
 ^ ミケ は 、 「 食[た]べません 」 と 言[い]います 。 でも 、 お腹[なか] は 、 ぐう です 。
 ? クロ は 、 何[なに] が 分[わ]かりません=分かる か 。 | だれ の 昼[ひる]ごはん です か 。 | 魚[さかな] は 、 いくら です か 。 | ミケ は 、 猫[ねこ] です か 。
-= whose | Mike says it's lunch, but doesn't say whose. Neither does the crow's nose. | What doesn't Kuro know?
+= whose | Mike says it's lunch, but doesn't say whose. | What doesn't Kuro know?
 ^ 昼[ひる]ごはん です 。 でも 、 ミケ は 食[た]べません 。 だれ の 昼[ひる]ごはん です か 。
-~ を marks the thing you want: 魚をください. です says what something is: 魚です is "it's a fish", or "I'm a fish". Small animals and fish are counted with 匹.
-^ 「 魚[さかな] を ください 」 は 、 買[か]う 時[とき] です 。 「 魚[さかな] です 」 は 、 名前[なまえ] です 。
+~ を marks the thing you want: 魚をください. です says what something is: 魚です is "it's a fish". Small animals and fish are counted with 匹.
+^ 「 魚[さかな] を ください 」 で 、 魚[さかな] を 買[か]います 。 「 魚[さかな] です 」 は 、 「 これ は 魚[さかな] です 」 。

@@ -22,8 +22,8 @@ N5, step 20, the last one before N4. **This page gives away every ending.**
 
 **Shape of season 1 (8 episodes)**
 
-1. **We Missed the Sunrise** (7:50 to 8:10). The sun's already up here, but not in Bangkok, where Riku's sister lives.
-2. **Runaway Noodles** (10:00 to noon). A slide made of bottles, and water that's too strong. Yuzu overhears Akari on the phone.
+1. **The Sunrise Is Already Over** (7:50 to 8:10). The sun's already up here, but not in Bangkok, where Riku's sister lives.
+2. **The Noodle Slide** (10:00 to noon). A slide made of bottles, and water that's too strong. Yuzu overhears Akari on the phone.
 3. **Three Centimeters of Sea** (12:10 to 13:40). They can't afford the train. But they've walked past Sea View Slope all their lives. Leo finds a moving truck outside Akari's home.
 4. **The Watermelon and the Truck** (14:30 to 15:30). Akari's eyes are covered, so Leo tells the other two. They decide to wait.
 5. **Number Five Is Homework.** Four people, one evening's worth each, one table.
@@ -35,14 +35,16 @@ N5, step 20, the last one before N4. **This page gives away every ending.**
 
 - Sunrise at home on August 31 is about 5:12. In Bangkok it's about 6:05, which is 8:05 in Japan. Japan is two hours ahead.
 - They have 640 yen. The sea is 1,200 yen each and two hours by train. The watermelon was the last one in the shop, and they got it for 640 yen.
-- Sea View Slope has three hundred steps. You can see the sea between the two tall buildings, about three centimeters of it at arm's length.
+- Sea View Slope has three hundred steps. You can see the sea between the two tall buildings, about three centimeters of it at arm's length, and very far off.
+- There are twelve plastic bottles. Riku drank what was in them.
+- The truck stops outside Akari's home just as Leo comes past, last of the four. It **あった** there: a parked truck takes ある.
 - School starts on September 1. Some parts of Japan start earlier.
 - Akari told nobody. Yuzu heard "I haven't told them yet" at 11:30, and Leo saw the truck at 13:40.
 
 **Lines nobody has checked yet** (no native speaker has read these)
 
-- Ep. 1: 太陽は、早いね. 一つ、一時間. 太陽は、今、どこかで出ているよ for a sunrise somewhere else.
-- Ep. 2: 水が、強すぎる for water pressure, and 弱くしたほうがいい as the answer. りくは、二十食べた with no counter for noodles.
-- Ep. 3: 一人の、半分だけ行く as a joke. 海見坂 as a street's name, read うみみざか. …歩いて来る as the near answer.
+- Ep. 1: 太陽は、早いね. 一つ、一時間. どこかで、今、日の出だよ.
+- Ep. 2: 水が、強すぎる for water pressure, and 弱くしたほうがいい as the answer. りくは、二十回食べた, for twenty mouthfuls.
+- Ep. 3: 一人の、半分だけ行く as a joke. 海見坂 as a street's name, read うみみざか. …歩いて来る as the near answer. 半分だけ行ける as a joke.
 - Ep. 4: 右に、三歩. 聞かなかった as the near answer to 聞く？. 急がないほうがいいね.
 - All four children say わたし, which is rare for some children that age. It keeps them "they", and it's the word learners know.

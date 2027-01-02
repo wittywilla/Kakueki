@@ -7,11 +7,46 @@
 @ cast ココ mame F Koko
 @ cast だいち daichi K Daichi
 @ cast おばあちゃん yone Q Gran
+@ word 湯[ゆ]のみ | a Japanese teacup, with no handle
 @ word えっ | what?!
 @ word げん | Gen, a man's name
 @ word じゃあ | well then
 @ word じゃありません | isn't
 @ word お茶[ちゃ] | tea
+[xn5livingpre wide] The living room, in the afternoon. Gran is at the table. Koko points at things, one after another.
+* noise home
++ lowtable 120 176 90
+yone 50 happy feet=slippers
+mame 210 happy up,down
+ココ> あれ は 、 時計[とけい] です 。 | {あれ That} {です is} a {時計 clock}.
+おばあちゃん> はい 。 | {はい Yes}.
+ココ> あれ は 、 げん さん です 。 | {あれ That} {です is} {げん Gen}.
+おばあちゃん> はい 、 はい 。 | {はい Yes}, {はい#2 yes}.
+mame puzzled out,down
+ココ> それ は 、 何[なん] です か 。 | {何 What} {です is} {それ that}?
+おばあちゃん> これ は 、 テーブル です 。 | {これ This} {です is} a {テーブル table}.
+mame happy
+* react mame nod
+[xn5livingpre wide] Gran looks at the clock on the wall, and then she claps her hands.
++ lowtable 120 176 90
+yone 50 plain feet=slippers
+* clock 14:50
+* sound clock-tick
+* wait 1
+yone happy
+おばあちゃん> だいち ！ あれ ！ | {だいち Daichi}! {あれ That}!
+daichi 280 plain feet=slippers from=right by=walk in=1.2
+mame 210 plain from=right by=run in=1.4
+だいち> あれ ？ | {あれ That}?
+おばあちゃん> はい 、 あれ です 。 | {はい Yes}, (it) {です is} {あれ that}.
+daichi puzzled
+だいち> あれ は 、 何[なん] です か 。 | {何 What} {です is} "{あれ that}"?
+yone puzzled
+おばあちゃん> あれ は … あれ です ！ | "{あれ That}" {です is}... {あれ#2 that}!
+* wait .8
+daichi sweat
+* titles
+% これ です か ？ | Is It This?
 [xn5livingpre wide] Daichi comes running with a book. Gran shakes her head.
 * clock 14:52
 + lowtable 120 176 90
@@ -47,9 +82,10 @@ mame happy
 * clock 14:56
 + lowtable 120 176 90
 yone 50 tired feet=slippers
-daichi 250 tired feet=slippers hold=redpencil,l,90;classphoto,r,40
+daichi 250 tired feet=slippers hold=redpencil,l,70;classphoto,r,30
 だいち> これ です か 。 これ です か 。 | {です Is} (it) {これ this}? {です#2 Is} (it) {これ#2 this}?
-おばあちゃん> それ は 、 鉛筆[えんぴつ] です 。 それ は 、 写真[しゃしん] です 。 | {それ That} {です is} a {鉛筆 pencil}. {それ#2 That} {です#2 is} a {写真 photo}.
+おばあちゃん> それ は 、 鉛筆[えんぴつ] です 。 | {それ That} {です is} a {鉛筆 pencil}.
+おばあちゃん> それ は 、 写真[しゃしん] です 。 | {それ That} {です is} a {写真 photo}.
 daichi cry
 だいち> 「 あれ 」 は 、 何[なん] です か … ！ | {何 What} {です is} "{あれ that}"...!
 おばあちゃん> あれ です 。 | (It) {です is} {あれ that}.
@@ -92,14 +128,16 @@ mame 232 puzzled up,down
 - near | どれ です 。 | (It) {です is} {どれ which one}. | … どれ です か ？ | ...{どれ Which one} {です is} (it)?
 - wrong | これ です 。 | (It) {です is} {これ this}. | これ ？ はい 、 おばあちゃん です ！ | {これ This}? {はい Yes}, (it) {です is} {おばあちゃん Gran}!
 * wait .5
-[xn5livingtwo wide] Koko walks straight to the cupboard, all alone, and comes back with a blue teacup held up high. Nobody has said a word.
+[xn5livingtwo wide] Koko walks straight to the cupboard, all alone, and comes back with a blue teacup held up high. Nobody has said which thing.
 * clock 14:59
 * noise none
 yone 124 plain feet=slippers
 daichi 44 puzzled feet=slippers
 mame 290 plain back=1
++ xn5tag 290 166 74 id=tag
 * sound door-slide
 * wait 1
+* hide tag
 mame 290 happy back=0 hold=xn5bluecup,r,170 down,up
 * mark cup
 mame 196 happy by=walk in=2.4
@@ -113,43 +151,9 @@ daichi shock
 &= before
 [xn5livingnight wide time=night] A tiny robot came in a box. Nobody had told Koko the name of the man in the photo.
 mame 170 happy
-yone 58 shock feet=slippers
+yone 58 shock feet=slippers hold=xn5redcup,r
 daichi 280 shock feet=slippers
 ココ> げん さん です 。 | (It) {です is} {げん Gen}.
-[xn5livingpre wide] The living room, in the afternoon. Gran is at the table. Koko points at things, one after another.
-* noise home
-+ lowtable 120 176 90
-yone 50 happy feet=slippers
-mame 210 happy up,down
-ココ> あれ は 、 時計[とけい] です 。 | {あれ That} {です is} a {時計 clock}.
-おばあちゃん> はい 。 | {はい Yes}.
-ココ> あれ は 、 げん さん です 。 | {あれ That} {です is} {げん Gen}.
-おばあちゃん> はい 、 はい 。 | {はい Yes}, {はい#2 yes}.
-mame puzzled out,down
-ココ> それ は 、 何[なん] です か 。 | {何 What} {です is} {それ that}?
-おばあちゃん> これ は 、 テーブル です 。 | {これ This} {です is} a {テーブル table}.
-mame happy
-* react mame nod
-[xn5livingpre wide] Gran looks at the clock on the wall, and then she claps her hands.
-+ lowtable 120 176 90
-yone 50 plain feet=slippers
-* clock 14:50
-* sound clock-tick
-* wait 1
-yone happy
-おばあちゃん> だいち ！ あれ ！ | {だいち Daichi}! {あれ That}!
-daichi 280 plain feet=slippers from=right by=walk in=1.2
-mame 210 plain from=right by=run in=1.4
-だいち> あれ ？ | {あれ That}?
-おばあちゃん> はい 、 あれ です 。 | {はい Yes}, (it) {です is} {あれ that}.
-daichi puzzled
-だいち> あれ は 、 何[なん] です か 。 | {何 What} {です is} "{あれ that}"?
-yone puzzled
-おばあちゃん> あれ は … あれ です ！ | "{あれ That}" {です is}... {あれ#2 that}!
-* wait .8
-daichi sweat
-* titles
-% これ です か ？ | Is It This?
 &= good | 三時[さんじ] の お茶[ちゃ] | Tea at Three | You kept これ, それ and あれ apart. Koko put every single thing back where it came from.
 ^ 「 これ 」 、 「 それ 」 、 「 あれ 」 。 聞[き]く 時[とき] は 、 「 どれ です か 」 です 。
 [xn5living wide] Three o'clock. The room is tidy. Koko carries the last thing away: the umbrella.
@@ -168,32 +172,31 @@ daichi laugh
 [xn5living wide] Three o'clock. Gran is behind a mountain of things: an umbrella, a chair, a suitcase and a clock. Only her head and her feet show.
 * clock 15:00
 yone 120 shock feet=slippers
-+ suitcase 90 160 70
-+ chair 156 160 66
-+ book 122 124 90
-+ clock 150 112 40
-+ umbrella 84 112 50
++ suitcase 84 190 110
++ chair 162 190 90
++ book 122 138 130
++ clock 72 126 50
++ umbrella 184 112 60
 daichi 300 shock feet=slippers
 mame 226 proud
 ココ> これ ！ これ ！ これ ！ | {これ This}! {これ#2 This}! {これ#3 This}!
 * wait .6
 * sound thump
-おばあちゃん> … あれ です 。 | ...(It) {です is} {あれ that}. | off
+おばあちゃん> … いいえ 。 | ...{いいえ No}. | off
 だいち> おばあちゃん ！ どこ です か ！ | {おばあちゃん Gran}! {どこ Where} {です are} (you)?!
 &= always
 % お茶[ちゃ] | Tea
-[xn5living wide cut=fade] Gran is at the table with two teacups. One is red, and one is blue. She turns the blue one towards the photo on the wall.
+[xn5living wide cut=fade] Gran is at the table with two teacups. One is red, and one is blue. The blue one is still empty, and she turns it towards the photo on the wall.
 * clock 15:05
 * noise birds
 + lowtable 120 176 90
 + xn5redcup 92 158 80
 + xn5bluecup 148 158 80
 + xn5steam 92 138 80
-+ xn5steam 148 138 80
 yone 40 happy feet=slippers
 daichi 290 plain feet=slippers
 mame 212 plain
-おばあちゃん> げん さん 、 お茶[ちゃ] です 。 | {げん Gen}, (it) {です is} {お茶 tea}.
+おばあちゃん> げん さん 、 お茶[ちゃ] です よ 。 | {げん Gen}, (it) {です is} {お茶 tea}.
 * wait 1
 daichi sad
 だいち> … あれ は 、 お茶[ちゃ] です か 。 | ...{です Is} "{あれ that}" {お茶 tea}?
@@ -223,8 +226,8 @@ yone shock
 * sound keys
 * wait 1.2
 [xn5living mid] Gran looks at the key, and then up at the photo.
-yone 120 puzzled hold=xn5key,r
-mame 250 plain
+yone 120 puzzled hold,down hold=xn5keytag,r,70
+mame 250 plain hold,down hold=xn5bluecup,r,110
 おばあちゃん> げん さん … これ は 、 何[なん] です か 。 | {げん Gen}... {何 what} {です is} {これ this}?
 * wait 1.5
 &= next | それ は 、 だれ ？ | Who's That?
@@ -233,10 +236,10 @@ mame 250 plain
 + xn5mirrorkoko 250 188 100 back
 mame 160 shock face=1
 ココ> あなた は … だれ です か ！ | {あなた You}... {だれ who} {です are} (you)?!
-? おばあちゃん の 「 あれ 」 は 、 何[なん] です か 。 | げん さん の お茶[ちゃ] です 。 | だいち の かばん です 。 | ココ の 椅子[いす] です 。
-= cup | Koko brings the blue cup, and Gran says それです, "That's it". At three, she has tea with the photo of Gen. | What was Gran's "that"?
-^ 三時[さんじ] の お茶[ちゃ] です 。 青[あお]い コップ は 、 げん さん の コップ です 。
-? 傘[かさ] は 、 ココ の 近[ちか]く です 。 おばあちゃん は ？ | それ は 、 傘[かさ] です 。 | これ は 、 傘[かさ] です 。 | どれ は 、 傘[かさ] です 。
+? おばあちゃん の 「 あれ 」 は 、 何[なん] です か 。 | げん さん の 湯[ゆ]のみ です 。 | げん さん の 写真[しゃしん] です 。 | ココ の 椅子[いす] です 。
+= cup | Koko brings the blue cup, and Gran says それです, "That's it". It was Gen's, and it's been in the cupboard for a long time. | What was Gran's "that"?
+^ 青[あお]い 湯[ゆ]のみ です 。 げん さん の 湯[ゆ]のみ です 。
+? 傘[かさ] は 、 ココ の 近[ちか]く です 。 おばあちゃん は 、 「 これ 」 です か 。 「 それ 」 です か 。 | それ は 、 傘[かさ] です 。 | これ は 、 傘[かさ] です 。 | あれ は 、 傘[かさ] です 。
 = cup | The umbrella is near Koko, the one Gran is talking to, so it's それ. | The umbrella is near Koko. What does Gran say?
 ^ 傘[かさ] は 、 聞[き]く 人[ひと] の 近[ちか]く です から 、 「 それ 」 です 。
 ? いつも 「 あれ 」 の 人[ひと] は 、 だれ です か 。 | げん さん です 。 | だいち です 。 | ココ です 。

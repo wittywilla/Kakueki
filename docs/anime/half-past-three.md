@@ -15,7 +15,7 @@ A baker leaves for work at half past three in the morning, as a night guard come
 | **Natsumi**, baker, "she" | mei, O (changed from T on January 1, before anything was recorded) | Somebody to eat with | She bakes too much because she's lonely. At first even she doesn't know that she eats in her sleep | That the bread is the only reason people like her | Sits down at the table with nothing in her hands |
 | **Tsutomu**, night guard, "he" | clerk, U | To be told "welcome home" | He doesn't like bread, and didn't dare say so | Being a bother | Takes the uniform off at home |
 | **Aoi**, behind the third door, "they" | not seen until episode 8. Voice P | To say good morning out loud | They've drawn the other two every day for a year, through a gap in the door | Front doors. They haven't been out for three years | Goes out, and comes back to two people saying おかえり |
-| **Yamada**, who owns the bakery, "he" | jii, C | To know who all the bread is for | He used to carry bread up to this apartment, to a customer who stopped coming: Aoi | Asking | Asks |
+| **Yamada**, who owns the bakery, "he" | jii, C | To know who all the bread is for | He misses a customer who used to come for chocolate bread, and stopped: Aoi | Asking | Asks |
 
 **How Aoi is treated:** they aren't a joke, a ghost or a puzzle to be solved. They're shy and tired, and funny in writing. Nobody pulls the door open. Each step out is Aoi's own. The story gives no diagnosis and no cure.
 
@@ -38,6 +38,7 @@ A baker leaves for work at half past three in the morning, as a night guard come
 - Tsutomu leaves at 17:00 and is home at 3:30. He's off on Thursday night, Saturday and Sunday.
 - So the apartment is empty from 17:00 to 17:30. That half hour is Aoi's.
 - Natsumi has lived here for one year, Tsutomu for two and Aoi for three.
+- Natsumi brings home three pieces of bread a day. On the first two nights all of it vanished. On Friday Tsutomu watched, so only the one she eats in her sleep was gone by half past three.
 - Natsumi sleepwalks at 2:00, and eats one piece of bread. She's full every morning, so she doesn't eat breakfast.
 - Tsutomu likes rice. He said so at the end of episode 1.
 - Notes: Natsumi's are round and orange, Tsutomu's square and blue, Aoi's thin and violet.
@@ -55,7 +56,7 @@ A baker leaves for work at half past three in the morning, as a night guard come
 
 **Lines nobody has checked yet** (no native speaker has read these)
 
-- Ep. 1: なつみさんを食べました as the funny near miss. 二人です for "two people live there". いつも、おいしいです on the note.
+- Ep. 1: なつみさんを食べました as the funny near miss. 家は、何人ですか and 二人です for how many people live there. いつも、おいしいです on the note.
 - Ep. 2: お化けがいません as the funny near miss for お化けじゃありません. 三時を起きます as the near miss for 三時に. ここに、何年いますか for "how long have you lived here?" (kept to step 5 words; 住んでいます would be usual). どこにも、行きませんね.
 - Ep. 3: つくえですか, about a person who said あります. 明日も、見ますか on the note. あおいさんの時間です. 見ませんね？ as a stern "no peeking". きょうは、やすみですね on the note.
-- Ep. 4: 読みませんね, said about somebody asleep. 熱は、ありますか and とても、高いです. なつみさんが、帰ります for "she's on her way home". 小さい声. だめです！見ません！ for "don't look!" (見ないで isn't taught yet at this step).
+- Ep. 4: 読みませんね, said about somebody asleep. 熱は、ありますか and とても、高いです. なつみさんが、帰ります for "she's on her way home". 小さい声. だめです！見ないで！, with 見ないで explained, since 〜ないで isn't taught yet at this step. やまだパン as the shop's name.

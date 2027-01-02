@@ -38,12 +38,16 @@ Until episode 4, the script calls Hanae 掃除の人, "the cleaner", because tha
 - Kuroda was in second grade 35 years ago, Sakura in third grade 45 years ago, and Nishimura was there 20 years ago. Hanae cooked for all of them. The school closed 15 years ago, a company moved in, and she stayed on as the cleaner. That makes fifty years in one building, and she's about seventy.
 - The office has a green blackboard, a wooden wall and a round clock. The stairs are wooden, with a window.
 - Notes are in pencil, in a round and careful hand. Only あおき on the green box is in the same hand. The other names are in children's writing.
-- Kuroda likes sweet rolled egg. Nishimura gave his plums to the flowers. Aoki likes their grandma's sweet tofu rice.
+- Kuroda likes sweet rolled egg. Nishimura gave his plums to the flowers. Aoki likes their grandma's inari sushi.
 - Aoki had been there for two weeks in episode 1, and had never cooked before episode 3.
+
+- **Who heard about the inari sushi:** Aoki told it once, on the stairs in ep. 2. The cleaner asked, and Nishimura was sitting there too. He can't cook.
+- **Times:** ep. 4 is all in one lunch hour: the office at 12:00, and the stairs at 12:20.
+- The president is about 54, with gray hair. He has his own room, at the end of the corridor.
 
 **Lines nobody has checked yet** (no native speaker has read these)
 
-- Ep. 1: 二人で、一人ですね ("alone, together"). この字は、知っています for recognizing handwriting.
+- Ep. 1: 何でも、食べてくださいね, called after somebody who's leaving. お弁当を食べています as the joke answer.
 - Ep. 2: 梅干しを、花にあげないでください. 会ったことがありません as the joke answer. 会社で、踊らないでください.
 - Ep. 3: 中も、黒いですね. 一人のお昼より、おいしいです. ご両親ですか as the reply to わたしを作りました. Whether 佐倉 is heard as a first name by most people.
 - Ep. 4: 大きい子供 for grown-ups. お名前は？ to somebody older. だれも聞きませんでした, said with no object. 花江さんを食べたいです as the joke answer: is it only silly, and not rude?

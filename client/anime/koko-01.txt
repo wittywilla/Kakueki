@@ -11,7 +11,7 @@
 @ word いっぱい | full, lots
 @ word じゃありません | isn't
 @ word げん | Gen, a man's name
-[xn5living wide] The living room. There's a photo of an old man on the wall. Gran is at the table with a red teacup. Daichi comes in with a big box.
+[xn5livingam wide] The living room. There's a photo of an old man on the wall. Gran is at the table with a red teacup. Daichi comes in with a big box.
 * noise home
 + lowtable 120 176 90
 + xn5redcup 120 158 80
@@ -26,7 +26,7 @@ yone puzzled
 おばあちゃん> いいえ 。 だいち の 箱[はこ] です か 。 | {いいえ No}. {です Is} (it) {だいち Daichi's} {箱 box}?
 daichi puzzled
 だいち> いいえ 。 | {いいえ No}.
-[xn5living mid] The box sits on the floor between them. It moves.
+[xn5livingam mid] The box sits on the floor between them. It moves.
 yone 70 plain
 daichi 270 plain
 + xn5parcel 170 190 120 id=b
@@ -42,7 +42,7 @@ daichi shock
 * wait .8
 * titles
 % 箱[はこ] | Box
-[xn5living mid] The box is open. A tiny robot with a green leaf on its head looks out over the edge.
+[xn5livingam mid] The box is open. A tiny robot with a green leaf on its head looks out over the edge.
 yone 58 shock
 daichi 282 shock
 + xn5openbox 170 194 120
@@ -56,7 +56,7 @@ mame puzzled face=1
 mame happy
 ココ> 箱[はこ] ！ | {箱 Box}!
 * sound sparkle
-[xn5living wide] The tiny robot stands on the floor and points at the table, and then at Daichi. Gran tries not to laugh.
+[xn5livingam wide] The tiny robot stands on the floor and points at the table, and then at Daichi. Gran tries not to laugh.
 + lowtable 120 176 90
 yone 48 smug feet=slippers
 daichi 286 sweat feet=slippers
@@ -76,8 +76,7 @@ mame happy
 yone laugh
 daichi puzzled
 だいち> … いいえ 。 | ...{いいえ No}.
-[xn5living wide cut=wipe] The robot runs around the room. There's a clock on the wall, and an old telephone on the cupboard.
-+ xn5oldphone 306 74 90
+[xn5livingam wide cut=wipe] The robot runs around the room. There's a clock on the wall, and an old telephone on the cupboard.
 yone 60 happy feet=slippers
 mame 120 happy up,down face=1
 ココ> あれ は 、 何[なん] です か 。 | {何 What} {です is} {あれ that over there}?
@@ -91,7 +90,7 @@ mame plain down,down
 mame 250 happy by=run
 * camera in to=mame zoom=1.5 in=.6
 ココ> これ は ！ これ は ！ | {これ This}! {これ#2 This}!
-[xn5living mid] The tiny robot has pulled the old telephone down. It holds it out with both hands. Daichi is a few steps away.
+[xn5livingam mid] The tiny robot has pulled the old telephone down. It holds it out with both hands. Daichi is a few steps away.
 daichi 80 sweat
 mame 236 happy hold,hold
 + xn5oldphone 236 184 84
@@ -102,7 +101,7 @@ mame 236 happy hold,hold
 * wait .4
 mame proud
 * react mame hop
-[xn5living wide cut=wipe] A test. Gran holds up a book, and then an umbrella. Koko's hands are in the air.
+[xn5livingam wide cut=wipe] A test. Gran holds up a book, and then an umbrella. Koko's hands are in the air.
 + lowtable 120 176 90
 yone 56 happy feet=slippers hold=book,r,50 down,up
 mame 200 proud up,up
@@ -144,7 +143,7 @@ yone happy down,pat
 おばあちゃん> はい 。 ここ 。 | {はい Yes}. {ここ Here}.
 mame 176 happy by=run
 * wait .4
-ココ> ここ ！ | Koko!
+ココ> ここ ！ | {ここ Here}!
 * wait .6
 [xn5livingeve mid] The robot points at itself with both hands.
 * light evening
@@ -163,8 +162,8 @@ mame 236 happy
 - near | 名前[なまえ] です 。 | (I) {です am} a {名前 name}. | はい 、 名前[なまえ] です 。 … お名前[なまえ] は ？ | {はい Yes}, (it) {です is} a {名前 name}. ...{お名前 Your name}?
 - wrong | 箱[はこ] です 。 | (I) {です am} a {箱 box}. | 箱[はこ] ？ ！ … 箱[はこ] さん です か 。 | A {箱 box}?! ...{です Are} (you) Mr. {箱#2 Box}?
 &= good | 名前[なまえ] が いっぱい | Names Everywhere | You told Koko what things are. これ is near me, それ is near you, and あれ is far from us both.
-^ 「 これ 」 は 、 わたし の 近[ちか]く です 。 「 それ 」 は 、 あなた の 近[ちか]く です 。 「 あれ 」 は 、 遠[とお]い です 。
-[xn5livingam wide] The next morning. There are paper names all over the room: on the window, the clock, the photo and the table. Gran has written them, and Koko reads them out.
+^ 「 これ 」 は 、 わたし の 近[ちか]く の 物[もの] です 。 「 それ 」 は 、 あなた の 近[ちか]く の 物[もの] です 。 「 あれ 」 は 、 遠[とお]く の 物[もの] です 。
+[xn5livingam wide] The next morning. There are paper names all over the room: on the window, the clock, the photo and the table. Gran has written them, and Koko points at them.
 + lowtable 120 176 90
 + xn5lwindow 47 22 100 back
 + xn5lclock 236 68 90 back
@@ -186,13 +185,12 @@ yone laugh
 ^ 「 電話[でんわ] 」 は 、 箱[はこ] じゃありません 。 ココ も 、 箱[はこ] じゃありません 。
 [xn5livingam wide] The next morning. There are paper names all over the room, and every one of them says "box". Koko is very proud.
 + lowtable 120 176 90
-+ xn5oldphone 320 74 90 back
 + xn5lbox 47 22 100 back
 + xn5lbox 220 68 90 back
 + xn5lbox 170 84 90 back
 + xn5lbox 120 178 90
-yone 56 laugh feet=slippers
-mame 200 proud hold=pen,r
+yone 56 laugh feet=slippers hold=pen,r
+mame 200 proud up,down
 ココ> 箱[はこ] 、 箱[はこ] 、 箱[はこ] ！ | {箱 Box}, {箱#2 box}, {箱#3 box}!
 daichi 262 tired feet=slippers from=right by=walk in=1.2
 + xn5lbox 262 112 90 id=me
@@ -237,7 +235,7 @@ mame proud
 ココ> ココ です ！ | (I) {です am} {ココ Koko}!
 * wait 1
 &= next | あれ は 、 どれ ？ | Which One Is "That"?
-[xn5living wide] Gran points across the room. Daichi looks the wrong way, and Koko has an umbrella.
+[xn5livingpre wide] Gran points across the room. Daichi looks the wrong way, and Koko has an umbrella.
 * noise none
 yone 60 happy feet=slippers down,out
 daichi 288 puzzled feet=slippers face=1
@@ -250,8 +248,8 @@ mame 180 happy down,up hold=umbrella,r,60
 ? 写真[しゃしん] の 人[ひと] は 、 だれ です か 。 | げん さん です 。 | だいち です 。 | ココ です 。
 = gen | Koko says げんさんです, "That's Gen". Gran says はい. But nobody has told Koko his name. | Who's the man in the photo?
 ^ ココ は 、 「 げん さん です 」 と 言[い]いました 。 おばあちゃん は 、 「 はい 」 と 言[い]いました 。
-? 電話[でんわ] は 、 あなた の 近[ちか]く です 。 わたし の 近[ちか]く じゃありません 。 | それ は 、 電話[でんわ] です 。 | これ は 、 電話[でんわ] です 。 | あれ は 、 電話[でんわ] です 。
-= photo | それ is for something near the person you're talking to. これ is near you, and あれ is far from you both. | The telephone is near you, and not near me. What do I say?
+? 電話[でんわ] は 、 あなた の 近[ちか]く です 。 「 これ 」 です か 。 「 それ 」 です か 。 | それ は 、 電話[でんわ] です 。 | これ は 、 電話[でんわ] です 。 | あれ は 、 電話[でんわ] です 。
+= photo | それ is for something near the person you're talking to. これ is near you, and あれ is far from you both. | The telephone is near you. Do I say "this" or "that"?
 ^ 「 それ 」 は 、 話[はな]す 人[ひと] じゃなくて 、 聞[き]く 人[ひと] の 近[ちか]く の 物[もの] です 。
 ~ これ is this, here by me. それ is that, there by you. あれ is that, over there, far from us both. To ask, say 何ですか, "what is it?", or だれですか, "who is it?"
 ^ これ は 、 わたし の 近[ちか]く 。 それ は 、 あなた の 近[ちか]く 。 あれ は 、 遠[とお]い 所[ところ] です 。 物[もの] は 「 何[なん] です か 」 、 人[ひと] は 「 だれ です か 」 です 。

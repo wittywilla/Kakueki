@@ -13,13 +13,10 @@
 @ word 三十分[さんじゅっぷん] | thirty minutes
 @ word 五時[ごじ] | five o'clock
 @ word 五時半[ごじはん] | half past five
-@ word わっ | aah!
 @ word しー | shh
 @ word におい | a smell
-@ word グー | a stomach growling
 @ word えっ | what?!
 @ word いってきます | I'm off (when you go out)
-@ word いってらっしゃい | have a good day (to somebody going out)
 @ word カレー | curry
 @ word からい | spicy
 @ word 床[ゆか] | a floor
@@ -29,12 +26,11 @@
 @ word 見[み]ません | don't look, won't look
 @ word 三時半[さんじはん] | half past three
 @ word 三十八度五分[さんじゅうはちどごぶ] | 38.5 degrees Celsius (101.3°F)
-@ word 二人[ふたり] | two people
 @ word 三人[さんにん] | three people
 [xn5entry wide] Wednesday, half past three, by the clock. Natsumi bows to Tsutomu, and Tsutomu has no idea why.
 * noise crickets
 mei 240 happy wear=apron
-clerk 104 tired wear=uniform from=left by=walk in=1
+clerk 104 tired wear=station from=left by=walk in=1
 なつみ> つとむ さん 、 いつも 、 掃除[そうじ] を ありがとうございます 。 | {つとむ Tsutomu}, {ありがとうございます thank you} for {いつも always} {掃除 cleaning}.
 * react mei bow
 なつみ> 毎日[まいにち] 、 とても きれい です ね 。 | (It) {です is} {とても very} {きれい clean} {毎日 every day}, isn't it?
@@ -54,11 +50,11 @@ clerk shock
 + xn5laundry 170 134 90
 + xn5shine 40 176 100
 + xn5shine 200 178 90
-clerk 284 puzzled wear=uniform feet=slippers from=right by=walk in=1
+clerk 284 puzzled wear=station feet=slippers from=right by=walk in=1
 * wait .6
 * sound sparkle
 つとむ> 床[ゆか] は 、 とても きれい です 。 | The {床 floor} {です is} {とても very} {きれい clean}. | think
-つとむ> 洗濯[せんたく] も しました=する 。 … だれ が ？ | (Somebody) {しました did} the {洗濯 laundry}, {も too}. ...{だれ Who}? | think
+つとむ> 洗濯[せんたく] も … 。 だれ が しました=する か 。 | The {洗濯 laundry}, {も too}... {だれ Who} {しました did} (it)? | think
 clerk plain face=-1
 * wait .8
 つとむ> あおい さん … 。 でも 、 いつ ？ | {あおい Aoi}... {でも But} {いつ when}? | think
@@ -68,44 +64,45 @@ clerk plain face=-1
 つとむ> わたし は 、 五時[ごじ] に 出[で]ます=出る 。 | {わたし I} {出ます leave} at {五時 five}. | think
 つとむ> なつみ さん は 、 五時半[ごじはん] に 帰[かえ]ります=帰る 。 | {なつみ Natsumi} {帰ります comes home} at {五時半 half past five}. | think
 * mark gap
-つとむ> 三十分[さんじゅっぷん] 、 だれ も いません=いる ！ | For {三十分 thirty minutes}, {だれ+も nobody} {いません is} here! | think
+つとむ> 三十分[さんじゅっぷん] 、 だれ も いません=いる ！ | For {三十分 thirty minutes}, {だれ+も+いません nobody is} here! | think
 * titles
 % テーブル の 下[した] | Under the Table
 [xn5dining wide cut=fade] Thursday, just before five. Tsutomu talks very loudly to the door in the middle.
 * clock 16:58
 + xn5table 170 196 100
-clerk 262 happy wear=uniform feet=slippers
+clerk 262 happy wear=station feet=slippers
 つとむ> あおい さん ！ 仕事[しごと] に 行[い]きます=行く ！ | {あおい Aoi}! (I) am {行きます going} to {仕事 work}! | shout
 つとむ> いってきます ！ ！ | {いってきます I'm off}!! | shout
 clerk offR by=walk in=1.2
 * sound door-close
 * wait 1
 * sound squeak
-clerk 296 smug wear=uniform feet=slippers from=right by=slide in=1.6
+clerk 296 smug wear=station feet=slippers from=right by=slide in=1.6
 つとむ> … しー 。 | ...{しー Shh}. | whisper
 [xn5under mid cut=wipe] Under the table, with a flashlight. It's a tight fit for a grown man.
 * clock 17:00
-clerk 250 smug wear=uniform hold,hold hold=xn5torch,l,70
+clerk 250 smug wear=station hold,hold hold=xn5torch,l,70
 * sound clock-tick
 * wait 1
 * sound squeak
 clerk shock
 * wait .6
-[xn5dining wide] Natsumi has come home on tiptoe. Under the table, a flashlight is on.
-+ xn5torch 196 178 90 turn=176
+[xn5dining wide] Natsumi has come home on tiptoe. Somebody is under the table, with a flashlight.
++ xn5hiding 156 194 100
++ xn5torch 204 182 70
 + xn5table 170 196 100
-mei 56 smug wear=apron feet=slippers from=left by=slide in=1.4
+mei 292 smug wear=apron feet=slippers from=right by=slide in=1.4
 * wait .4
 mei shock
 なつみ> … だれ です か ？ | ...{だれ Who} {です is} (it)?
 つとむ> なつみ さん ？ ！ | {なつみ Natsumi}?! | off
-?> なつみ | つとむ さん ？ ！ どこ に います=いる か 。 | {つとむ Tsutomu}?! {どこ Where} {います are} you? | つとむ | off
+?> なつみ | つとむ さん ？ ！ どこ に います=いる か 。 | {つとむ Tsutomu}?! {どこ Where} {います are} (you)? | つとむ | off
 - right | テーブル の 下[した] に います=いる 。 | (I) {います am} {下 under} the {テーブル table}.
 - near | テーブル の 下[した] に あります=ある 。 | (A thing) {あります is} {下 under} the {テーブル table}. | あります=ある ？ つとむ さん は 、 つくえ です か 。 | {あります A thing}? {つとむ Tsutomu}, {です are} (you) a {つくえ desk}?
 - wrong | テーブル の 上[うえ] に います=いる 。 | (I) {います am} {上 on top} of the {テーブル table}. | 上[うえ] ？ はい 、 わたし も 上[うえ] に 行[い]きます=行く 。 | {上 On top}? {はい All right}, {わたし I} will {行きます go} {上#2 on top}, {も too}.
 * wait .4
 [xn5under mid] Under the table, there are two of them now. There isn't much room.
-clerk 250 sweat wear=uniform
+clerk 250 sweat wear=station
 * sound thump
 mei 96 sweat wear=apron from=left by=slide in=.7
 なつみ> … こんばんは 。 | ...{こんばんは Good evening}.
@@ -115,7 +112,7 @@ mei 96 sweat wear=apron from=left by=slide in=.7
 なつみ> はい 。 とても 。 | {はい Yes}. {とても Very}.
 [xn5under mid] They both stop breathing. Slow steps come closer. Two legs walk past the table, in one yellow sock and one blue one, behind a mop.
 mei 84 shock wear=apron face=1
-clerk 262 shock wear=uniform face=-1
+clerk 262 shock wear=station face=-1
 * sound door-open
 * wait .8
 + xn5legsmop -90 196 100 back id=aoi
@@ -140,7 +137,7 @@ mei sweat belly,belly
 mei shock down,down
 [xn5under mid] The legs come back, with nothing in front of them this time, and stop. A violet note comes down.
 mei 72 shock wear=apron face=1
-clerk 268 shock wear=uniform face=-1
+clerk 268 shock wear=station face=-1
 + xn5legs 430 196 100 back id=aoi
 * sound footsteps
 * move aoi 170 196 in=1.6
@@ -155,7 +152,7 @@ clerk 268 shock wear=uniform face=-1
 * wait .5
 [xn5under mid] Natsumi and Tsutomu look at each other. There's nobody else there now.
 mei 84 sweat wear=apron
-clerk 262 sweat wear=uniform
+clerk 262 sweat wear=station
 なつみ> … はい 。 ちょっと 、 寒[さむ]い です 。 | ...{はい Yes}. (It) {です is} {ちょっと a little} {寒い cold}.
 * wait .6
 * sound door-close
@@ -167,7 +164,7 @@ clerk 262 sweat wear=uniform
 + xn5curry 216 130 84
 + xn5slipc 170 129 110
 mei 46 shock wear=apron feet=slippers
-clerk 296 shock wear=uniform feet=slippers
+clerk 296 shock wear=station feet=slippers
 なつみ> わあ … カレー ！ | {わあ Wow}... {カレー curry}!
 つとむ> でも 、 どうして 二[ふた]つ です か 。 わたし は 、 仕事[しごと] … 。 | {でも But} {どうして why} {です is} (it) {二つ two}? {わたし I}... {仕事 work}...
 * wait .5
@@ -182,7 +179,7 @@ clerk 296 shock wear=uniform feet=slippers
 + xn5curry 124 130 84
 + xn5curry 216 130 84
 mei 46 laugh wear=apron feet=slippers
-clerk 296 sweat wear=uniform feet=slippers
+clerk 296 sweat wear=station feet=slippers
 * sound char-giggle
 つとむ> … 木曜日[もくようび] は 、 休[やす]み です 。 | ...(I) {です am} {休み off} on {木曜日 Thursdays}.
 * wait .5
@@ -191,14 +188,14 @@ mei plain hold=xn5slipc,r
 つとむ> あ 、 メモ です 。 | {あ Oh}, (it) {です is} a {メモ note}.
 ?> つとむ | 「 明日[あした] も 、 見[み]ます=見る か 。 」 … なつみ さん ？ | "Will (you) {見ます look} {明日 tomorrow}, {も too}?" ...{なつみ Natsumi}? | なつみ
 - right | いいえ 、 見[み]ません=見る 。 | {いいえ No}, (we) {見ません won't look}.
-- near | いいえ 、 見[み]ません でした=見る 。 | {いいえ No}, (we) {見ません+でした didn't look}. | 「 でした=です 」 は 、 昨日[きのう] です 。 明日[あした] は ？ | "{でした Did}" {です is} {昨日 yesterday}. And {明日 tomorrow}?
+- near | いいえ 、 見[み]ません=見る でした=です 。 | {いいえ No}, (we) {見ません+でした didn't look}. | 「 でした=です 」 は 、 昨日[きのう] です 。 明日[あした] は ？ | "{でした Did}" {です is} {昨日 yesterday}. And {明日 tomorrow}?
 - wrong | はい 、 見[み]ます=見る 。 | {はい Yes}, (we) will {見ます look}. | えっ ！ 明日[あした] も 、 テーブル の 下[した] です か 。 | {えっ What}?! {下 Under} the {テーブル table} {明日 tomorrow}, {も too}?
 &= good | あおい さん の 時間[じかん] | Aoi's Half Hour | You told Natsumi where Tsutomu was, and promised not to look. People and animals います, and things あります. 見ません is now and later, and 見ませんでした is the past.
 ^ 人[ひと] は 「 います 」 、 物[もの] は 「 あります 」 です 。 明日[あした] は 「 見[み]ません 」 、 昨日[きのう] は 「 見[み]ません でした 」 です 。
 [xn5dining wide] Friday, half past four. Tsutomu puts up a sign on the table, and is very proud of it.
 * clock 16:30
 + xn5table 170 196 100
-clerk 288 proud wear=uniform feet=slippers
+clerk 288 proud wear=station feet=slippers
 * sound put-down
 + xn5sign 170 120 84
 つとむ> 五時[ごじ] から 五時半[ごじはん] は 、 あおい さん の 時間[じかん] です 。 | {五時 Five} to {五時半 half past five} {です is} {あおい Aoi's} {時間 time}.
@@ -209,11 +206,13 @@ clerk 288 proud wear=uniform feet=slippers
 clerk happy
 &= oops | 掃除[そうじ] を する 毛布[もうふ] | The Cleaning Blanket | People and animals います, and things あります. 上 is "on top", and 下 is "under". 見ません is "won't look". Aoi has found a way to clean in peace.
 ^ 人[ひと] は 「 います 」 、 物[もの] は 「 あります 」 です 。 「 上[うえ] 」 と 「 下[した] 」 、 「 見[み]ます 」 と 「 見[み]ません 」 は 、 ちがいます 。
-[xn5dining wide missed=1] A little later. Natsumi has climbed up, and sits on top of the table to eat.
-* clock 17:25
+[xn5dining wide missed=1] A little later still. Natsumi has climbed up, and sits on top of the table to eat.
+* clock 17:40
 + xn5table 170 196 100
++ xn5curry 104 130 80
++ xn5curry 236 130 80
 mei 170 happy wear=apron feet=slippers pose=seiza g=136 k=.98 hold=spoon,r
-clerk 296 sweat wear=uniform feet=slippers
+clerk 296 sweat wear=station feet=slippers
 なつみ> つとむ さん 、 テーブル の 上[うえ] は 、 暖[あたた]かい です よ ！ | {つとむ Tsutomu}, (it) {です is} {暖かい warm} {上 on top} of the {テーブル table}!
 つとむ> なつみ さん … 下[した] です 。 | {なつみ Natsumi}... {下 under}.
 [xn5dining wide missed=2] Friday at five. A blanket in two odd socks is cleaning the room with a mop, in a bad mood.
@@ -230,7 +229,7 @@ clerk 296 sweat wear=uniform feet=slippers
 * wait .5
 &= always
 % いただきます | Let's Eat
-[xn5dining wide cut=wipe] Thursday evening again, while it's still hot. Natsumi and Tsutomu sit at the table with a plate of curry each. There's light under the door in the middle.
+[xn5dining wide cut=wipe] Thursday evening again, while it's still hot. Natsumi and Tsutomu sit at the table with a plate of curry each. There's light under the door in the middle, and a tray under the table.
 * clock 17:30
 + xn5stool 62 196 100 back
 + xn5stool 278 196 100 back
@@ -238,8 +237,9 @@ clerk 296 sweat wear=uniform feet=slippers
 + xn5table 170 196 100
 + xn5curry 128 130 84
 + xn5curry 212 130 84
++ xn5water 170 190 100
 mei 62 happy wear=apron feet=slippers pose=sit
-clerk 278 happy wear=uniform feet=slippers pose=sit
+clerk 278 happy wear=station feet=slippers pose=sit
 なつみ> あおい さん の カレー は ？ | And {あおい Aoi's} {カレー curry}?
 * wait .8
 * sound knock
@@ -286,7 +286,7 @@ clerk 268 dizzy wear=blanket feet=slippers
 + xn5table 330 192 100 back
 + xn5glow 170 152 100 back
 mei 86 happy wear=apron feet=slippers
-clerk 254 happy wear=uniform feet=slippers
+clerk 254 happy wear=station feet=slippers
 なつみ> 名前[なまえ] は 、 あおい さん です 。 | (Their) {名前 name} {です is} {あおい Aoi}.
 つとむ> 「 はい 」 は 、 コン です 。 | "{はい Yes}" {です is} (one) {コン knock}.
 * sound knock

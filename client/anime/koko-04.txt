@@ -8,6 +8,8 @@
 @ cast だいち daichi K Daichi
 @ cast おばあちゃん yone Q Gran
 @ cast げん - J Gen
+@ word おじいちゃん | Grandpa
+@ word 湯[ゆ]のみ | a Japanese teacup, with no handle
 @ word えっ | what?!
 @ word じゃあ | well then
 @ word じゃありません | isn't
@@ -40,16 +42,17 @@ yone puzzled
 * light evening
 daichi 292 puzzled out,down hold=xn5slip,l,110
 yone 90 shock
-?> だいち | 名前[なまえ] は 、 だれ の 名前[なまえ] です か 。 | {だれ+の Whose} {名前#2 name} {です is} the {名前 name}? | おばあちゃん
+mame 192 puzzled
+?> ココ | それ は 、 だれ の 名前[なまえ] です か 。 | {だれ+の Whose} {名前 name} {です is} {それ that}? | おばあちゃん
 - right | げん さん の 名前[なまえ] です 。 | (It) {です is} {げん Gen's} {名前 name}.
-- near | げん さん です 。 | (It) {です is} {げん Gen}. | げん さん ？ ！ … げん さん は 、 紙[かみ] です か 。 | {げん Gen}?! ...{です Is} {げん#2 Gen} {紙 paper}?
+- near | 名前[なまえ] の げん さん です 。 | (It) {です is} {名前+の the name's} {げん Gen}. | えっ ？ … げん さん の 名前[なまえ] です か 。 | {えっ Huh}? ...{です Is} (it) {げん Gen's} {名前 name}?
 - wrong | わたし の 名前[なまえ] です 。 | (It) {です is} {わたし+の my} {名前 name}. | えっ ？ おばあちゃん は 、 げん さん です か 。 | {えっ Huh}? {おばあちゃん Gran}, {です are} (you) {げん Gen}?
 * wait .6
 yone sad
 おばあちゃん> げん さん の … ロボット 。 | {げん Gen's}... {ロボット robot}.
 * wait 1
 daichi 292 puzzled down,down hold=none
-mame 170 happy from=right by=run in=.8
+mame happy
 ココ> はい ！ げん さん の ロボット です ！ | {はい Yes}! (I) {です am} {げん Gen's} {ロボット robot}!
 * wait .6
 daichi puzzled hold=none
@@ -73,24 +76,24 @@ yone puzzled
 + xn5heart 170 100 130
 * sound heartbeat
 * wait 1.4
-[xn5livingeve wide] Gran gets up so fast that she bumps into the table. She comes back with a small key in one hand.
+[xn5livingeve wide] Gran gets up so fast that she bumps into the table. She comes back with the small key in one hand.
 * light evening
 + lowtable 110 178 90
 yone 60 shock feet=slippers
 * sound thump
 yone plain
-yone 186 plain hold,down hold=xn5key,l,100 by=walk in=1.4
+yone 186 plain hold,down hold=xn5keytag,l,46 by=walk in=1.4
 daichi 300 shock feet=slippers
 mame 244 plain
 だいち> おばあちゃん 、 それ … ！ | {おばあちゃん Gran}, {それ that}...!
 おばあちゃん> はい 。 鍵[かぎ] です 。 | {はい Yes}. (It) {です is} a {鍵 key}.
 だいち> だれ の 鍵[かぎ] です か 。 | {だれ+の Whose} {鍵 key} {です is} (it)?
 おばあちゃん> げん さん の 鍵[かぎ] です 。 | (It) {です is} {げん Gen's} {鍵 key}.
-だいち> コップ の 鍵[かぎ] です か ！ | {です Is} (it) the {鍵 key} from the {コップ cup}?!
-おばあちゃん> はい 。 あれ です 。 | {はい Yes}. (It) {です is} {あれ that one}.
+だいち> あ ！ 湯[ゆ]のみ の 中[なか] の 鍵[かぎ] ！ | {あ Oh}! The {鍵 key} {中 in} the {湯のみ teacup}!
+おばあちゃん> はい 、 はい 。 | {はい Yes}, {はい#2 yes}.
 [xn5livingeve mid] Koko looks up at Gran. The key is in Gran's hand.
 * light evening
-yone 96 plain down,hold hold=xn5key,r,110
+yone 96 plain down,hold hold=xn5keytag,r,70
 mame 236 plain
 ?> ココ | 鍵[かぎ] は 、 どれ です か 。 | {どれ Which one} {です is} the {鍵 key}? | おばあちゃん
 - right | これ です 。 | (It) {です is} {これ this one}.
@@ -98,30 +101,42 @@ mame 236 plain
 - wrong | あれ です 。 | (It) {です is} {あれ that one over there}. | あれ ！ はい ！ | {あれ That one}! {はい Okay}!
 * wait .5
 &= before
-[xn5living mid] On Koko's back it says "To Yone". Yone is Gran.
+[xn5livingeve mid] On Koko's back it says "To Yone". Yone is Gran.
+* light evening
 yone 110 sad
 mame 250 puzzled
 おばあちゃん> わたし です 。 | (It) {です is} {わたし me}.
 &= good | しずか に | Quietly | You had the right name, and the right key. の joins two things: げんさんの名前 is "Gen's name".
-^ 「 の 」 の 前[まえ] は 、 だれ の 物[もの] か です 。 「 げん さん の 名前[なまえ] 」 、 「 わたし の 鍵[かぎ] 」 。
+^ 「 の 」 の 前[まえ] は 、 人[ひと] です 。 後[うし]ろ は 、 その 人[ひと] の 物[もの] です 。 「 げん さん の 名前[なまえ] 」 、 「 わたし の 箱[はこ] 」 。
 [xn5livingeve mid] Gran holds the key, and her hand shakes. Koko puts its own hand out to her.
 * light evening
-yone 100 sad down,hold hold=xn5key,r,110
+yone 100 sad down,hold hold=xn5keytag,r,70
 mame 236 plain out,down
 * wait 1
 ココ> おばあちゃん 。 どうぞ 。 | {おばあちゃん Gran}. {どうぞ Go ahead}.
 yone happy
 おばあちゃん> … はい 。 | ...{はい Okay}.
-&= oops | 鍵[かぎ] が いっぱい | So Many Keys | これ is the one in my own hand. あれ is far from us both. So Koko went to look for it, all over the house.
-^ 鍵[かぎ] は 、 おばあちゃん の 手[て] に あります 。 だから 、 「 これ です 」 。
-[xn5livingeve wide] Koko has come back with a whole box full of things: an alarm clock, an umbrella, a spoon and a shoe. Gran still has the key in her hand.
+&= oops | だれ ？ どれ ？ | Who? Which One? | の joins two things, and the owner comes first: げんさんの名前 is "Gen's name". これ is the one in my own hand, and あれ is far from us both.
+^ 「 の 」 の 前[まえ] は 、 人[ひと] です 。 わたし の 手[て] の 物[もの] は 、 「 これ 」 です 。
+[xn5livingeve wide missed=1] Daichi looks at Gran, then at the photo on the wall, and at Gran again.
+* light evening
+yone 90 plain feet=slippers
+daichi 250 puzzled feet=slippers
+* wait .6
+だいち> … おばあちゃん は 、 げん さん です か 。 | ...{おばあちゃん Gran}, {です are} (you) {げん Gen}?
+yone angry
+* react yone surprised
+おばあちゃん> いいえ ！ よね です ！ | {いいえ No}! (I) {です am} {よね Yone}!
+daichi sweat
+* wait .6
+[xn5livingeve wide missed=2] Koko has come back with a whole box full of things: an alarm clock, an umbrella, a spoon and a shoe. Gran still has the key in her hand.
 * light evening
 + alarm 216 150 46
 + umbrella 250 132 50
 + spoon 268 144 60
 + n2shoe 238 152 46
 + xn5openbox 240 190 100
-yone 108 puzzled feet=slippers down,hold hold=xn5key,r,100
+yone 108 puzzled feet=slippers down,hold hold=xn5keytag,r,46
 daichi 34 sweat feet=slippers
 mame 166 proud down,up face=1
 ココ> 鍵[かぎ] です か 。 これ です か 。 | {です Is} (it) the {鍵 key}? {です#2 Is} (it) {これ this}?
@@ -144,7 +159,7 @@ mame shock
 + xn5heartopen 170 100 110
 * sound music-box
 * wait 2
-[xn5livingnight wide time=night] The room is dark, and the light from Koko's heart is on Gran's face. Koko stands very still, with its eyes shut.
+[xn5livingeve wide time=night] The room is dark, and the light from Koko's heart is on Gran's face. Koko stands very still, with its eyes shut.
 yone 90 plain feet=slippers
 daichi 290 plain feet=slippers
 mame 180 sleepy
@@ -153,22 +168,22 @@ mame 180 sleepy
 げん> … よね 。 | ...{よね Yone}. | off
 yone shock
 * wait 1.4
-だいち> げん さん の … 声[こえ] ！ | {げん Gen's}... {声 voice}! | whisper
+だいち> おじいちゃん の … 声[こえ] ！ | {おじいちゃん+の Grandpa's}... {声 voice}! | whisper
 * wait .6
-げん> よね 。 あれ … 。 あれ です 。 | {よね Yone}. {あれ That}... (It) {です is} {あれ#2 that}. | off
+げん> よね 。 あれ … 。 あれ 。 | {よね Yone}. {あれ That}... {あれ#2 That}. | off
 * wait 1
-[xn5livingnight mid time=night] Gran has tears in her eyes.
+[xn5livingeve mid time=night] Gran has tears in her eyes.
 yone 170 cry
 おばあちゃん> げん さん … 「 あれ 」 は 、 何[なん] です か 。 | {げん Gen}... {何 what} {です is} "{あれ that}"?
 * wait 1.5
-[xn5livingnight mid time=night] The photo on the wall is between them. Koko's eyes are still shut.
+[xn5livingeve mid time=night] The photo on the wall is between them. Koko's eyes are still shut.
 yone 90 sad
 mame 250 sleepy
 + xn5heartglow 250 158 90
 げん> … ありがとう 。 | ...{ありがとう Thank you}. | off
 * mark thanks
 * wait 1.5
-げん> それ です 。 「 あれ 」 は 、 それ です 。 | (It) {です is} {それ that}. "{あれ That}" {です#2 is} {それ#2 that}. | off
+げん> それ 。 「 あれ 」 は 、 それ 。 | {それ That}. "{あれ That}" (is) {それ#2 that}. | off
 * wait 1
 げん> よね 、 ありがとう 。 | {ありがとう Thank you}, {よね Yone}. | off
 * wait 1.6
@@ -199,7 +214,7 @@ yone laugh
 mame puzzled
 ココ> 「 あれ 」 は 、 「 ありがとう 」 です か 。 | {です Is} "{あれ that}" "{ありがとう thank you}"?
 yone happy
-おばあちゃん> はい 。 げん さん の 「 あれ 」 は 、 それ です 。 | {はい Yes}. {げん Gen's} "{あれ that}" {です is} {それ that}.
+おばあちゃん> はい 。 「 あれ 」 は 、 それ です 。 | {はい Yes}. "{あれ That}" {です is} {それ that}.
 mame love
 * wait 1.2
 [xn5living wide] Koko runs around the room, and bows to everybody and everything.
@@ -210,6 +225,10 @@ mame love
 yone 40 happy feet=slippers
 daichi 292 happy feet=slippers
 mame 222 happy
+ココ> おばあちゃん 、 ありがとう ！ | {ありがとう Thank you}, {おばあちゃん Gran}!
+mame happy pose=bow
+* wait .5
+mame happy pose=none
 ココ> だいち さん 、 ありがとう ！ | {ありがとう Thank you}, {だいち Daichi}!
 mame happy pose=bow
 * wait .5
@@ -220,7 +239,7 @@ mame 236 happy by=run up,up
 daichi laugh
 だいち> 時計[とけい] ？ ！ | The {時計 clock}?!
 yone laugh
-おばあちゃん> はい 。 時計[とけい] さん も 。 | {はい Yes}. The {時計 clock}, {も too}.
+おばあちゃん> はい 。 時計[とけい] さん も 。 | {はい Yes}. Mr. {時計 Clock}, {も too}.
 [xn5living mid] Koko looks down at its own heart, and taps it.
 * clock none
 mame 170 puzzled belly,down
@@ -240,15 +259,15 @@ mame 170 puzzled belly,down
 + lowtable 170 186 100
 mame 170 angry cross,cross g=168
 yone 50 shock feet=slippers
-daichi 294 shock feet=slippers
+daichi 294 shock feet=slippers hold=book,l,50 out,down
 だいち> ココ 、 これ は 、 本[ほん] です よ 。 | {ココ Koko}, {これ this} {です is} a {本 book}.
 ココ> いいえ ！ | {いいえ No}!
 ? ロボット は 、 だれ の ロボット です か 。 | げん さん の ロボット です 。 | だいち の ロボット です 。 | ひな の ロボット です 。
 = slip | The paper in the box has Gen's name on it, and "robot". He'd sent Koko to be repaired, and it was for Yone. | Whose robot was it?
 ^ 紙[かみ] に 、 げん さん の 名前[なまえ] が あります 。 ロボット は 、 げん さん の ロボット です 。 よね さん へ の プレゼント です 。
-? げん さん の 「 あれ 」 は 、 何[なん] です か 。 | 「 ありがとう 」 です 。 | 「 お茶[ちゃ] です か 」 です 。 | 「 いいえ 」 です 。
+? げん さん の 「 あれ 」 は 、 何[なん] です か 。 | 「 ありがとう 」 です 。 | 「 お茶[ちゃ] 」 です 。 | 「 いいえ 」 です 。
 = thanks | Gran asks what "that" is, and Gen's voice says ありがとう, "thank you". He could never say it to her. | What did Gen mean by "that"?
-^ げん さん は 、 いつ も 「 あれ 」 と 言[い]いました 。 「 ありがとう 」 の こと でした 。
+^ げん さん は 、 いつも 「 あれ 」 と 言[い]いました 。 「 ありがとう 」 の こと でした 。
 ? 「 よね 、 ありがとう 」 。 だれ の 声[こえ] です か 。 | げん さん の 声[こえ] です 。 | ココ の 声[こえ] です 。 | だいち の 声[こえ] です 。
 = thanks | It comes from Koko, but it's Gen's voice. He recorded it before Koko went for repairs. | "Thank you, Yone." Whose voice is it?
 ^ 声[こえ] は 、 ココ の 中[なか] から 聞[き]こえます 。 でも 、 げん さん の 声[こえ] です 。

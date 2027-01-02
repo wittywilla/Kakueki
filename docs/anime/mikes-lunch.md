@@ -31,18 +31,20 @@ N5, step 2. **This page gives away every ending.**
 
 **Facts**
 
-- **Time:** ep. 1 is a Saturday, ep. 2 Sunday, ep. 3 Tuesday, and ep. 4 Wednesday. Mike also brought a fish on Monday. Each one starts around noon, except ep. 3, which starts in the morning. The shop is open until one.
-- **Numbers:** one fish is 100 yen. Six are left at noon, and Shigeru buys five. By ep. 4, four packets lie by the boat (Saturday, Sunday, Monday, Tuesday), and Mike brings a fifth fish. That's the one they share.
+- **Time:** ep. 1 is a Saturday, ep. 2 Sunday, ep. 3 Tuesday, and ep. 4 Wednesday. Mike also brought a fish on Monday. Each one starts around noon, ep. 3 a little before it. The shop is open until one.
+- **Numbers:** one fish is 100 yen. Six are left at noon, and Shigeru buys five. Haiiro hides each packet under the upside-down boat. By ep. 4, four packets lie there (Saturday, Sunday, Monday, Tuesday), and Mike brings a fifth fish. That's the one they share.
 - **The four old fish** have been out for days, so nobody eats them. Emi throws them away, and makes soup from fresh ones.
 - **Places:** the shop has one tall counter and a clock on the wall. The sea wall has the harbor behind it and an old boat upside down at the end.
-- **Haiiro** was the station cat before Mike, has an old blue cap, and can hear Mike say こんにちは from the sea wall. At noon it's a little lonely there.
+- **Haiiro** was the station cat before Mike, has an old blue cap (first seen in ep. 4), and can hear Mike say こんにちは from the sea wall. At noon it's a little lonely there.
 - **Who knows what:** Kuro sees Haiiro at the end of ep. 2. Kuro hears nothing of the uneaten fish until ep. 4. Mike learns in ep. 4 that Haiiro was the station cat.
 - Mike and Haiiro hear each other's もう食べました for what it is, because both are saying it.
+- **Money:** Mike has a coin for one fish on most days, and none on Tuesday (ep. 3). Nobody says where the coins come from.
+- Animals and fish are counted with 匹 all through. Nobody counts cats with 人.
 - A book is never a real book in ep. 2: it's there to hide the packet.
 
 **Lines nobody has checked yet** (no native speaker has read these)
 
-- Ep. 1: 何がいいですか from a shopkeeper to a cat. お腹が、ぐうですよ. 一匹ですよ、ここは！
+- Ep. 1: 何がいいですか from a shopkeeper to a cat. お腹が、ぐうですよ. もう一人は、だれですか, about a voice she can't see.
 - Ep. 2: 猫の、魚の本です. 本に、しっぽがあります. 本に行きます as a joke answer. おいしくないです about oneself.
 - Ep. 3: とても、魚です as a wild excuse. いらっしゃ…にゃ. 魚屋です for "I work here". わたしが、おいしいです as a joke answer.
-- Ep. 4: いいえ。もうです as the near answer. 半分は、二つですよ. ミケさんが！ハイイロさんが！ as an argument about who should eat.
+- Ep. 4: いいえ。もうです as the near answer. 半分ずつ. 半分は、二つですよ. ミケさんが！ハイイロさんが！ as an argument about who should eat.
