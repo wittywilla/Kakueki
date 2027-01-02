@@ -9,7 +9,7 @@ import { recentLog, scrub } from './log.js';
 const UNLOCK = 15 * 60000, ISSUES = 'https://github.com/wittywilla/Kakueki/issues/new', RESTART = 75, KINDS = ['problem', 'lesson', 'idea'];
 export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, stamps, refresh, course, voice, recordings, listening, extras, held = [], envSignup, github, secure = false, address = () => null }) {
   const backups = createBackups(db, dataDir), updates = createUpdates({ root, db, ...github }), file = join(dataDir, 'server.json'), started = Date.now(), unlocked = new Map(); let busy = false;
-  const conf = { channel: 'alpha', signup: false, autoBackup: true, home: false, ...(existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}) }, save = () => { writeFileSync(file + '.new', JSON.stringify(conf, null, 2)); renameSync(file + '.new', file); };
+  const conf = { channel: 'alpha', signup: false, autoBackup: true, home: false, name: '', original: false, ...(existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}) }, save = () => { writeFileSync(file + '.new', JSON.stringify(conf, null, 2)); renameSync(file + '.new', file); };
   const ownerId = () => sql('SELECT min(id) id FROM users').get().id, isOwner = u => !!u && u.id === ownerId();
   const canRestart = () => process.env.KAKUEKI_STARTER === '1' || process.env.KAKUEKI_RESTARTS === '1';
   const restart = () => { setTimeout(() => { try { db.close(); } catch {} process.exit(RESTART); }, 400); };
@@ -27,7 +27,7 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, s
       let free = null; try { const s = statfsSync(dataDir); free = s.bavail * s.bsize; } catch {}
       return {
         unlocked: (unlocked.get(token) || 0) > Date.now(), version: updates.version, commit: updates.commit?.slice(0, 7) || null, started, node: process.version, system: `${process.platform} ${process.arch}`, free, canRestart: canRestart(), net: whereabouts(),
-        channel: conf.channel, channels: CHANNELS, updateBlocked: updates.blocked(), canGoBack: updates.canGoBack(), signup: conf.signup || envSignup, envSignup, autoBackup: conf.autoBackup, home: conf.home, secure,
+        channel: conf.channel, channels: CHANNELS, updateBlocked: updates.blocked(), canGoBack: updates.canGoBack(), signup: conf.signup || envSignup, envSignup, autoBackup: conf.autoBackup, home: conf.home, name: conf.name, original: conf.original, secure,
         course: course(), lessons: lessons.list(), backups: backups.list(), log: recentLog(150), voices: null,
         reports: sql("SELECT count(*) n FROM reports WHERE status='open'").get().n,
         users: sql('SELECT u.id, u.name, u.created, (SELECT max(ts) FROM reviews WHERE user=u.id) last FROM users u ORDER BY u.id').all().map((u, i) => ({ ...u, owner: i === 0 })),
@@ -51,7 +51,7 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, s
   };
   const locked = {
     ...stamps.locked,
-    'POST /api/admin/settings': ({ body }) => { if (CHANNELS.includes(body.channel)) conf.channel = body.channel; for (const k of ['signup', 'autoBackup', 'home']) if (typeof body[k] === 'boolean') conf[k] = body[k]; save(); return { ok: true }; },
+    'POST /api/admin/settings': ({ body }) => { if (CHANNELS.includes(body.channel)) conf.channel = body.channel; if (typeof body.name === 'string') conf.name = body.name.replace(/[\p{C}\s]+/gu, ' ').trim().slice(0, 40); for (const k of ['signup', 'autoBackup', 'home', 'original']) if (typeof body[k] === 'boolean') conf[k] = body[k]; save(); return { ok: true }; },
     'POST /api/admin/lesson': ({ body }) => plain(() => { const r = body.do === 'undo' ? lessons.undo(body.file) : body.do === 'reset' ? lessons.reset(body.file) : lessons.save(body.file, String(body.text ?? ''), body.hash, body.keep === true); refresh(); return r; }),
     'POST /api/admin/install-update': async () => later(async () => { const u = await updates.prepare(conf.channel); backups.make('before-update'); restart(); return { version: u.version }; }),
     'POST /api/admin/go-back': () => { if (!updates.canGoBack()) throw new Fail(400, 'There\'s no earlier version to go back to.'); backups.make('before-update'); updates.goBack(); restart(); return { ok: true }; },
@@ -77,7 +77,7 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, s
   };
   const tick = () => { try { if (conf.autoBackup && ownerId()) backups.daily(); } catch (e) { console.error('The daily backup failed: ' + e.message); } };
   return {
-    isOwner, addReport,
+    isOwner, addReport, name: () => conf.name, original: () => conf.original,
     // The desktop app only ever answers on its own computer. Elsewhere, the owner can let the home network in from the server page. A trial run of an update never does.
     host: asked => (process.env.KAKUEKI_DESKTOP === '1' ? '127.0.0.1' : conf.home && !secure && process.env.KAKUEKI_STARTER !== '' && (!asked || loopback(asked)) ? '0.0.0.0' : asked || '127.0.0.1'),
     greet: async () => { if (process.env.KAKUEKI_DESKTOP === '1' || process.env.KAKUEKI_STARTER === '' || (loopback(address()?.address) && !secure)) return; known = await announce(); if (known) console.log(`Devices at home can use the name ${known.name}`); }, signup: () => envSignup || conf.signup, start: () => { tick(); setInterval(tick, 3600000).unref(); },

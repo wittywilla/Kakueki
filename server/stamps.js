@@ -3,8 +3,9 @@ import { randomBytes } from 'node:crypto';
 import { catalogue } from '../client/stamp-list.js';
 import { earned, stopKey } from '../client/stamp-rules.js';
 import { checkStamp, isOwnId, pictureId } from '../client/stamp-format.js';
-import { combineStamps, copyOf, readStamps } from '../client/stamp-sync.js';
+import { combineStamps, copyOf, readStamps, renamed } from '../client/stamp-sync.js';
 import { redraw } from './picture.js';
+import { markOf } from './carried.js';
 
 const MOST_DESIGNS = 300, LETTERS = 'abcdefghijklmnopqrstuvwxyz0123456789', code = n => Array.from(randomBytes(n * 2)).filter(b => b < 252).slice(0, n).map(b => LETTERS[b % 36]).join('').padEnd(n, 'x');
 export const TABLES = `
@@ -14,7 +15,7 @@ export const TABLES = `
   CREATE INDEX IF NOT EXISTS reviews_item ON reviews(user, item, ts);`;
 
 // content(): the course. name(): what the owner calls this server, or nothing.
-export function createStamps({ sql, tx, Fail, content, name = () => '' }) {
+export function createStamps({ sql, tx, Fail, content, name = () => '', marks = () => [] }) {
   const list = () => catalogue(content()), known = () => { const l = list(); if (memo.list !== l) { memo.list = l; memo.map = new Map(l.map(s => [s.id, s])); } return memo.map; }, memo = {};
   const number = () => { const had = sql("SELECT value FROM secrets WHERE name='stamp-server'").get()?.value; if (had) return had; const id = code(8); sql("INSERT OR IGNORE INTO secrets VALUES('stamp-server',?)").run(id); return number(); };
   const title = () => String(name() || '').trim().slice(0, 40) || 'This server';
@@ -24,8 +25,9 @@ export function createStamps({ sql, tx, Fail, content, name = () => '' }) {
   // Pictures nobody uses go after a day, so one that was sent but not saved yet is still there when it’s needed.
   const tidy = () => sql('DELETE FROM stamp_pictures WHERE ts<? AND NOT EXISTS(SELECT 1 FROM stamp_designs d WHERE instr(d.stamp, stamp_pictures.id)) AND NOT EXISTS(SELECT 1 FROM stamps s WHERE s.stamp IS NOT NULL AND instr(s.stamp, stamp_pictures.id))').run(Date.now() - 86400000);
 
-  const facts = u => ({
-    scenes: () => sql('SELECT id, ending, last FROM scenes WHERE user=?').all(u), journeys: () => sql('SELECT id, last FROM journeys WHERE user=?').all(u), days: () => sql("SELECT substr(key,5) d FROM wallet WHERE user=? AND key LIKE 'tap:%'").all(u).map(r => r.d), writing: () => sql('SELECT item, stage, ts FROM writing WHERE user=?').all(u),
+  // What came from a progress file earns nothing until it's done here. server/PROGRESS-FILE.md has the marks.
+  const facts = (u, from = new Set(marks(u)), own = (n, rows) => rows.filter(r => !from.has(markOf[n](r)))) => ({
+    scenes: () => own('scenes', sql('SELECT id, ending, last FROM scenes WHERE user=?').all(u)), journeys: () => own('journeys', sql('SELECT id, last FROM journeys WHERE user=?').all(u)), days: () => sql("SELECT substr(key,5) d FROM wallet WHERE user=? AND key LIKE 'tap:%'").all(u).map(r => r.d), writing: () => own('writing', sql('SELECT item, stage, ts FROM writing WHERE user=?').all(u)),
     exams: () => sql("SELECT level, ts, json_extract(result,'$.estimate.pass') pass, json_extract(result,'$.graded.stamp') stamp, json_type(result,'$.graded') graded FROM exams WHERE user=?").all(u).map(r => ({ level: r.level, ts: r.ts, result: { estimate: { pass: r.pass === 1 }, ...(r.graded === 'object' && { graded: { stamp: r.stamp } }) } })),
     met: () => new Map(sql('SELECT item, min(ts) ts FROM reviews WHERE user=? GROUP BY item').all(u).map(r => [r.item, r.ts])),
   });
@@ -43,10 +45,10 @@ export function createStamps({ sql, tx, Fail, content, name = () => '' }) {
   const picture = id => { const p = pictureId(id || '') && sql('SELECT png FROM stamp_pictures WHERE id=?').get(id); if (!p) throw new Fail(404, 'That picture is gone.'); return { id, png: Buffer.from(p.png).toString('base64') }; };
   const pictures = stamps => { const out = {}; for (const s of stamps) { const id = s?.design?.picture?.id; if (id && !out[id]) try { out[id] = picture(id).png; } catch {} } return out; };
   const carry = u => { const made = new Map(designs().map(d => [d.id, d.stamp])), stamps = rowsOf(u).map(({ id, ts, stamp }) => ({ id, ts, ...(!known().has(id) && (made.get(id) || stamp) && { stamp: made.get(id) || JSON.parse(stamp) }) })); return { stamps, stampPictures: pictures(stamps.map(r => r.stamp)) }; };
-  // file: what someone exported. Both books are put together, so nothing they have here can go missing.
-  function take(u, file) {
-    const got = readStamps(file, { known: known(), server: number(), redraw, fail: () => new Fail(400, 'The stamps in this file are damaged, so nothing has changed. Try another copy of it.') }), mine = rowsOf(u).map(r => ({ id: r.id, ts: r.ts })), had = new Map(mine.map(r => [r.id, r.ts]));
-    for (const [id, png] of got.pictures) keepPicture({ id, png }); for (const r of combineStamps(mine, got.stamps)) if (had.get(r.id) !== r.ts) add(u, { ...r, stamp: r.stamp || (known().has(r.id) ? copyOf(known().get(r.id)) : null) });
+  // file: what someone exported, or took along when they joined. moves: this course's renames. Both books are put together, so nothing they have here can go missing.
+  function take(u, file, { moves = new Map(), why = 'The stamps in this file are damaged, so nothing has changed. Try another copy of it.' } = {}) {
+    const got = readStamps(file, { known: known(), server: number(), redraw, fail: () => new Fail(400, why) }), mine = rowsOf(u).map(r => ({ id: r.id, ts: r.ts })), had = new Map(mine.map(r => [r.id, r.ts]));
+    for (const [id, png] of got.pictures) keepPicture({ id, png }); for (const r of combineStamps(mine, renamed(got.stamps, moves))) if (had.get(r.id) !== r.ts) add(u, { ...r, stamp: r.stamp || (known().has(r.id) ? copyOf(known().get(r.id)) : null) });
   }
 
   const place = e => { const c = content(), ok = e.when === 'stop' ? c.stations.some(s => stopKey(s) === e.id) : e.when === 'story' ? c.journeys.some(j => j.id === e.id) : e.when === 'scene' ? list().some(s => s.earn.when === 'scene' && s.earn.id === e.id && (e.ending === undefined || s.earn.ending === e.ending)) || c.spoken?.briefs?.some(b => b.id === e.id) || c.spoken?.news?.some(n => n.id === e.id) : true; if (!ok) throw new Fail(400, 'The lesson or story that earns this stamp isn’t on this server any more. Choose another.'); };

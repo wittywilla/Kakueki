@@ -154,6 +154,8 @@ The id is the first 32 letters of the SHA-256 of `<width>x<height>:` and the dot
 ## Moving between servers
 
 - An export has `stamps: [{ id, ts, stamp }]` and `stampPictures: { id: base64 }`. Both can be missing, as in older files. `stamp` is left out for Kakueki's own.
+- Joining a server, and bringing progress back to the app, take the stamps along. Neither ever removes one, even when one side's progress replaces the other's. `server/JOINING.md` has the rest.
+- Scenes, stories and writing with a mark in `brought` came from a progress file. They earn nothing until they're done here, which takes the mark away. `server/PROGRESS-FILE.md` has the marks. A progress file's own `stamps` are never read.
 - Two books become one with every id from both, and the earlier date.
 - A stamp from another server is checked again and its picture is drawn again. It keeps that server's name.
 - A server never takes its own stamps from a file, because it already knows who has them.

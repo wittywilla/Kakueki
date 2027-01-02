@@ -296,6 +296,14 @@ Export a copy now and then, in case you lose your device. The phone's backup can
 
 If your progress is on a server, it isn't in your phone's backup, and it doesn't need to be. Sign in on the new device and it's all there.
 
+**If you started in the demo on kakueki.app:**
+
+1. In the demo, open **Settings** and choose **Save my progress**.
+2. In Kakueki, choose **I've used the demo** while you set it up, or **Load progress** in **Settings** at any time. Pick the file.
+3. You see what it adds before anything changes. Nothing you already have is replaced, and **Undo** in **Settings** takes it out again.
+
+The file brings the words, characters, writing and stories you've learned. Your points, study days, stamps and test results stay in the demo, because anyone can edit a file. You can load it into the demo in another browser too, and nothing is uploaded there.
+
 ## Your account
 
 Kakueki on a phone or tablet doesn't have accounts, unless you connect it to a server. This part is for everyone else.
@@ -304,6 +312,7 @@ Kakueki on a phone or tablet doesn't have accounts, unless you connect it to a s
 - **Forgot your password:** on the sign-in page, choose **I forgot my password**. Enter your recovery code and a new password. You'll get a new recovery code, because each one works once.
 - **Lost your recovery code too:** ask the server's owner for a reset code. It works for 24 hours. The owner never sees your password. In the desktop app there's nobody to ask, so keep that code safe.
 - **New recovery code:** Settings > Account > **New recovery code**. The old one stops working.
+- **Progress from a file:** **Load progress** adds what you learned in the demo, or in another Kakueki.
 - **Your data:** **Export my data** saves your progress as a file.
 
 Your progress is kept through all of these. [Accounts and security](SECURITY.md) explains how it works.

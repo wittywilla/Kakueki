@@ -24,5 +24,7 @@ export function plainPng(base64) {
   if (typeof base64 !== 'string' || base64.length > PICTURE_BYTES * 1.4 || !/^iVBORw0KGgoAAAANSUhEUgAA[\w+/]+=*$/.test(base64)) throw new Error('Not a picture from Kakueki.'); const b = atob(base64.slice(0, 40)), at = i => b.charCodeAt(i), size = i => at(i) * 16777216 + at(i + 1) * 65536 + at(i + 2) * 256 + at(i + 3);
   if (![size(16), size(20)].every(n => n > 0 && n <= 200) || at(24) !== 8 || at(25) !== 2) throw new Error('Not a picture from Kakueki.'); return { id: null, png: base64 };
 }
+// Stories and things to play that the course has renamed since. moves: old id -> new id.
+export const renamed = (rows, moves) => (moves.size ? rows.map(r => { const at = r.id.indexOf(':', 2), a = at < 0 ? r.id : r.id.slice(0, at), b = /^[js]:/.test(r.id) && moves.get(a); return b && b !== '-' ? { ...r, id: b + r.id.slice(a.length) } : r; }) : rows);
 // Both books together. Nothing is ever lost, and the earlier date stays.
 export function combineStamps(mine, theirs) { const out = new Map(mine.map(r => [r.id, r])); for (const r of theirs) { const had = out.get(r.id); if (!had) out.set(r.id, r); else if (r.ts < had.ts) out.set(r.id, { ...had, ts: r.ts }); } return [...out.values()]; }
