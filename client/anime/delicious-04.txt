@@ -154,7 +154,7 @@ kumada 296 laugh
 &= oops | … まずい 。 | ...Awful. | Ponkotsu had only just learned the word, and wanted to use it. Everybody laughed so hard that it was delicious anyway.
 ^ 「 まずい 」 は 、 きのう おぼえた 言葉[ことば] です 。
 [street wide time=night] Inoue looks into the empty bowl, badly shaken. Mike laughs until the tears come.
-boss 210 shock front,front hold=x0emptybowl,both wear=apron
+boss 210 shock front,front hold=x0emptybowl,both,80 wear=apron
 ponkotsu 110 puzzled lcd=まずい
 mike 300 laugh
 * wait .5

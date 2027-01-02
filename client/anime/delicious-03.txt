@@ -155,7 +155,7 @@ mike 48 tired g=158
 % … なに ？ | ...What?
 [street wide time=night cut=iris] Inoue is back. Ponkotsu stands there with an empty screen. Inoue looks into the bowl, and tries a spoonful.
 * noise crickets
-boss 230 plain front,front hold=x0strangebowl,both wear=apron
+boss 230 plain front,front hold=x0strangebowl,both,70 wear=apron
 ponkotsu 80 sad lcd=…
 * wait .5
 boss eat

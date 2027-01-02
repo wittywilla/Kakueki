@@ -1,5 +1,5 @@
 // Props for the anime for people new to Japanese. They join the ones in anime-sets.js, in the same form and already in color. All original.
-import { SET_PROPS, SET_GRIPS, SET_DIMS } from './anime-sets.js';
+import { SET_HOLDS, SET_PROPS, SET_GRIPS, SET_DIMS } from './anime-sets.js';
 import { K, W, M, p, o, b } from './manga-props.js';
 import { bent } from './art.js';
 const L = (d, w = 2, s = K) => p(d, 'none', w, s), many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
@@ -182,13 +182,13 @@ const noodles = L('M-15-20q5-4 9 0t9 0M-9-18q5-4 9 0t9 0', 2, '#F3D68A') + o(12,
 add('x0noodles', bowl('#C98A4B', noodles + wisp), [25, 54], [0, -8, 90, 0]);
 add('x0emptybowl', bowl('#FFF6E2'), [25, 27], [0, -8, 90, 0]);
 add('x0hotnoodles', bowl('#E5322B', noodles + wisp + [[-4, -24, 20], [6, -25, -30]].map(([x, y, r]) => at(x, y, 1, p('M-6 0q6-5 12 1q-6 3-12-1z', '#FF5B3F', 1.3) + L('M6 1l3-2', 1.6, '#4F8F47'), r)).join('')), [25, 54], [0, -8, 90, 0]);
-add('x0strangebowl', bowl('#8F7BB5', noodles + p('M-12-22q-1-12 7-14q2-7 7-3q8 1 6 9q5 3 1 9q-10 5-21-1z', '#F6A5B8', 1.8) + p('M10-24l14-26l3 2l-12 26z', '#8FB3D9', 1.6) + o(-16, -26, 4, 4, '#E5483F', 1.5) + L('M-4-42q-4-6 2-10t0-10', 1.8, '#7A9A4E')), [28, 27], [0, -8, 90, 0]);
+add('x0strangebowl', bowl('#8F7BB5', noodles + p('M-12-22q-1-12 7-14q2-7 7-3q8 1 6 9q5 3 1 9q-10 5-21-1z', '#F6A5B8', 1.8) + p('M10-24l14-26l3 2l-12 26z', '#8FB3D9', 1.6) + o(-16, -26, 4, 4, '#E5483F', 1.5) + L('M-4-42q-4-6 2-10t0-10', 1.8, '#7A9A4E')), [28, 60], [0, -8, 90, 0]);
 // Shaved ice, in a glass dish.
 add('x0ice', p('M-16-20h32q-2 12-11 15v3h6v2h-22v-2h6v-3q-9-3-11-15z', '#DDF0F8', 2.2) + p('M-17-20q1-10 7-12q1-10 10-11q9 1 10 11q6 2 7 12z', W, 2.2) + p('M-12-29q3-13 12-14q9 1 12 14q-4 5-8 1q-4 5-8 0q-4 4-8-1z', '#E5483F', 1.6) + L('M12-34l12-12', 2.6) + o(25, -47, 3, 4, '#DCE6EE', 1.6), [29, 52], [-14, -2, 90, 0]);
 add('x0pepper', p('M-4-26q10-4 12 4q4 14-12 24q-3 1-2-2q6-10 0-18q-3-6 2-8z', '#E5322B', 2.2) + L('M1-26q-1-7 5-9', 3, '#4F8F47'), [14, 38]);
 add('x0drop', p('M0-15q9 9 0 15q-9-6 0-15z', '#F2C230', 1.8), [8, 17]);
 // Water in a clear pitcher.
-add('x0pitcher', p('M-13-38h26l-3 38h-20z', '#EAF5FA', 2.2) + p('M-12-26h24l-2.500 24h-19z', '#7CC0E8', 0) + p('M-13-38h26l-3 38h-20z', 'none', 2.2) + L('M13-32q12 2 9 13t-12 10', 2.8) + b(-7, -22, 8, 7, '#DDF0F8', 2, 1.2), [26, 40], [18, -19, 90, 0]);
+add('x0pitcher', p('M-13-38h26l-3 38h-20z', '#EAF5FA', 2.2) + p('M-12-26h24l-2.500 24h-19z', '#7CC0E8', 0) + p('M-13-38h26l-3 38h-20z', 'none', 2.2) + L('M-13-32q-12 2-9 13t12 10', 2.8) + b(-1, -22, 8, 7, '#DDF0F8', 2, 1.2), [26, 40], [-20, -19, 90, 0]);
 add('x0oilcan', p('M-15-20h22v20h-22z', '#5FAE6B', 2.2) + p('M-15-20q11-12 22 0z', '#5FAE6B', 2.2) + L('M-4-26l22-10', 3.4) + L('M-15-16q-9 2-8 8q2 5 8 4', 2.6) + p('M-4-15q6 7 0 10q-6-3 0-10z', '#FFD04A', 1.4), [24, 37], [-18, 2, 90, 0]);
 
 // ---------- Big Bench, Small Bench ----------
@@ -323,3 +323,5 @@ add('x0fallpark', parkIn({ sky: '#E9F1F4', far: '#D9A85C', ground: '#DCD3A6', pa
 add('x0winterpark', parkIn({ sky: '#DCE6EF', far: '#C5D2DC', ground: '#F7FAFC', path: '#E6EDF3', tree: p('M-9 0q5-24 3-60h13q-2 36 4 60z', BARK, 2.6) + L('M-2-58q-6-24-32-38M-14-82l-6-22M4-58q4-28 28-44M16-84q10 0 22-6M1-60q2-26-2-58', 4.5, '#7B5636') + L('M-6-76q-8-12-26-22M8-78q6-14 22-26M19-89q8 0 17-4', 3, W) }), [330, 320]);
 // The mouse with both arms up and its eyes wide open.
 add('x0mousealarm', mouse({ arms: 'up' }), [26, 46]);
+// Food and drinks stay upright in the hand.
+for (const n of ['x0pitcher', 'x0noodles', 'x0emptybowl', 'x0hotnoodles', 'x0strangebowl', 'x0ice', 'x0teacup', 'x0slices']) SET_HOLDS[n] = 'level';
