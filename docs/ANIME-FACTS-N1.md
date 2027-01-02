@@ -32,10 +32,11 @@ What's been fixed so far, so that nothing later contradicts it. The plan is in [
 - Sunset should go from about 17:25 (2) to 16:50 (9) to 16:30 (11 and 12).
 
 **Day by day**
-- 1, day one: twelve hours before 0:12. 1:117. Gen leaves 18:20. 1:258. Measuring at 23:40. 1:308. Mike at 0:12, train at 0:13, gone at 0:14. 1:340, 1:352, 1:389
+- The cold open, 0:12 in an empty room, is the 617th full moon, a month before the rest of 1. 1:82, 1:117
+- 1, day one: daytime, a month later. 1:117. Gen leaves 18:20. 1:258. Measuring at 23:40. 1:308. Mike at 0:12, train at 0:13, gone at 0:14. 1:340, 1:352, 1:389
 - 1, day two: 7:58, and a knock at 8:00. 1:425, 1:461
-- 2, same day: 8:01, 8:04, 8:10, office 9:00, window 11:20, lake 15:40, call 17:02 to 17:06. 2:79, 2:98, 2:132, 2:151, 2:199, 2:269, 2:360 to 2:389
-- 2 endings: good 16:50 at the lake (2:323); oops 18:30 at the office (2:338)
+- 2, same day: 8:01, 8:04, 8:10, office 9:00, window 11:20, lake 16:05, call 17:02 to 17:06. 2:79, 2:98, 2:132, 2:151, 2:199, 2:269, 2:360 to 2:389
+- 2 endings: good 16:50 at the lake (2:324); oops 17:40 the next evening, at the office (2:337), then back to the lake with a caption
 - 3, first evening: Gen's 18:30 and 18:40, asleep 20:30, office 23:10. 3:89, 3:118, 3:260, 3:290
 - 3, next day: 9:40, Gen's 18:10, ruler 20:45, street 21:20. 3:328, 3:371, 3:465, 3:484
 - 4, the morning after that: 9:05, 13:20, 14:10, 15:00, 19:40, 20:30, shed 22:10. 4:106, 4:176, 4:212, 4:225, 4:299, 4:440, 4:473
@@ -79,9 +80,9 @@ What's been fixed so far, so that nothing later contradicts it. The plan is in [
 
 ## Numbers
 - Red line: no number, the numbers each side skip one. 1:166
-- 0:13 is the time at the village station. 11:414, 13:234. (1:318 says it passes "under this window" at 0:13. Reported to the main chat.) It stops 11.4 km after Narasawa. 1:319
+- 0:13 is the time at the village station. 11:414, 13:234. Beside the line in the timetable it says 0:13. 1:318. The light also goes by the office window at 0:13: nobody explains it. 1:352 It stops 11.4 km after Narasawa. 1:319
 - The red train is at the village station at 0:13. 13:234; and the note says 0:13, station. 11:414, 12:151
-- Gen's bag in 1 has three cakes besides the one he's eating. 1:129 (sum: four; 8 says three. Reported to the main chat.)
+- In 1 Gen is eating one cake and has two more in his bag. 1:129 (sum: three, right)
 - Eleven children and one teacher in the photo. 1:191, 5:326, 5:333; same day, 5:331. The drawing has eleven (right).
 - Gen can name ten straight off. 5:356
 - Eleven boxes. 4:479, 5:106, 5:341. The drawing has eleven (right).
