@@ -38,6 +38,11 @@ test('every episode is part of a serial: chapters, a cliffhanger after both endi
   const { ANIME_STAMPS } = await import('../client/stamp-anime.js'), { stampsFrom } = await import('../scripts/anime-stamps.js'); assert.deepEqual(ANIME_STAMPS, stampsFrom(), 'run: node scripts/anime-stamps.js');
   for (const a of ANIME) { const [m] = load(a).stories; assert.ok(scenes(m).filter(x => x.chapter).length >= 3, a.id); assert.ok(m.always && m.next && m.stamp, a.id); if (a.n > 1) assert.ok(m.before, `${a.id} needs a recap`); }
 });
+test('staff in the manga look the way they sound', async () => {
+  const { MANGA } = await import('../client/manga-data.js'), { WHO } = await import('../client/story-names.js'); let n = 0;
+  for (const m of MANGA) for (const q of [...m.panels, ...(m.pick?.options.flatMap(o => o.panels) || [])]) { const there = (q.who || []).map(v => v[0]).filter(f => f === 'clerk' || f === 'attendant'); for (const [, who] of q.say) if (there.length && ['clerk', 'attendant'].includes(WHO[who])) { n++; assert.ok(there.includes(WHO[who]), `${m.id}: ${who} should be drawn as ${WHO[who]}`); } }
+  assert.ok(n > 15);
+});
 test('a character has the same voice everywhere, and one that suits how they look', async () => {
   const { ALWAYS, ROLE, SUITS } = await import('../client/cast.js'), { WHO } = await import('../client/story-names.js');
   for (const a of ANIME) for (const [name, c] of Object.entries(load(a).stories[0].cast)) { const v = c.voice === '-' ? 'n' : c.voice, en = c.en ?? c.english ?? c.name; assert.ok(en, `${a.id}: ${name} has no English name`); if (ALWAYS[en]) assert.equal(v, ALWAYS[en], `${a.id}: ${en}`); if (SUITS[c.figure]) assert.ok(SUITS[c.figure].includes(v), `${a.id}: ${name} is drawn as ${c.figure} but has voice ${v}`); }

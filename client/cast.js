@@ -6,4 +6,4 @@ export const CREDITS = Object.values(CAST).map(([, name]) => 'VOICEVOX:' + name)
 export const ALWAYS = { Mike: 'n', Haru: 'B', Mei: 'T', Ken: 'U', Grandma: 'G', Mimi: 'G', Maimai: 'T', Kumada: 'C', Penda: 'C', 'Ponkotsu No. 3': 'P' };
 // The voices that suit each figure, by how it looks. A figure that isn't here can have any.
 const HIGH = ['n', 'T', 'G', 'P'], LOW = ['B', 'U', 'C'];
-export const SUITS = { mei: HIGH, gran: HIGH, mimi: HIGH, haru: LOW, ken: LOW, jii: LOW, boss: LOW, kumada: LOW, penda: LOW };
+export const SUITS = { mei: HIGH, gran: HIGH, mimi: HIGH, attendant: HIGH, clerk: LOW, haru: LOW, ken: LOW, jii: LOW, boss: LOW, kumada: LOW, penda: LOW };
