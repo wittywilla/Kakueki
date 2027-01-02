@@ -43,15 +43,15 @@ aoki 96 happy
 goro 40 love
 kuroda 264 plain
 * sound school-bell
-青木> 今日[きょう] も 、 わたし の 机[つくえ] に ありました=ある 。 | It was on my desk again today.
-西村> 今日[きょう] は 、 「 さくら 」 さん です ！ | Today it's for "Sakura"!
-青木> かわいい 名前[なまえ] です ね 。 | That's a cute name.
+青木> 今日[きょう] も 、 わたし の 机[つくえ] に ありました=ある 。 | It {ありました was} on {わたし+の my} {机 desk} {も again} {今日 today}.
+西村> 今日[きょう] は 、 「 さくら 」 さん です ！ | {今日 Today} {です it's} for "{さくら Sakura}"!
+青木> かわいい 名前[なまえ] です ね 。 | {です That's} a {かわいい cute} {名前 name}.
 * hide box
 aoki plain hold,hold hold=xn5obsakura,both
 * sound box
 * wait .6
 aoki shock
-青木> … えっ 。 何[なに] も ありません=ある 。 | ...What? There's nothing in it.
+青木> … えっ 。 何[なに] も ありません=ある 。 | ...{えっ What}? There's {何+も nothing} in it.
 [tabletop close] The pink lunchbox, open. It's perfectly clean.
 + xn5lunchempty 170 100 190
 * sound sad-sting
@@ -59,19 +59,19 @@ aoki shock
 [tabletop close] Today's note is a different one.
 + xn5obnotemake 170 98 160
 * sound paper
-青木> 「 今日[きょう] は 、 作[つく]って=作る ください 。 」 | "Today, please make it yourself." | off
+青木> 「 今日[きょう] は 、 作[つく]って=作る ください 。 」 | "{今日 Today}, {ください please} {作って make} it yourself." | off
 * mark make
 * wait .8
 [xn5office mid] Aoki puts a hand on their chest. Nishimura and Kuroda nod.
 aoki 170 shock belly,down
 goro 56 happy
 kuroda 288 plain
-青木> わたし が ？ ！ | Me?!
+青木> わたし が ？ ！ | {わたし Me}?!
 * react goro nod
 * react kuroda nod
 aoki sweat down,down
-西村> わたし も 手伝[てつだ]います=手伝う ！ | I'll help, too!
-青木> でも 、 料理[りょうり] は 、 した=する こと が ありません=ある … 。 | I've never cooked before...
+西村> わたし も 手伝[てつだ]います=手伝う ！ | {手伝います I'll help}, {も too}!
+青木> でも 、 料理[りょうり] は 、 した=する こと が ありません=ある … 。 | I've never {料理 cooked} before...
 * titles
 % 作[つく]りましょう=作る | Let's Cook
 [kitchen wide cut=wipe] The small kitchen in the office. Aoki has an egg in one hand. Nishimura and Kuroda have come to help.
@@ -80,21 +80,21 @@ aoki sweat down,down
 aoki 110 sweat wear=apron down,hold hold=egg,r,110
 goro 190 happy
 kuroda 272 plain
-西村> 黒田[くろだ] さん 、 料理[りょうり] は 上手[じょうず] です か 。 | Kuroda, are you good at cooking?
+西村> 黒田[くろだ] さん 、 料理[りょうり] は 上手[じょうず] です か 。 | {黒田 Kuroda}, {です are} you {上手 good} at {料理 cooking}?
 kuroda sweat
-黒田> … いいえ 。 | ...No.
+黒田> … いいえ 。 | ...{いいえ No}.
 goro laugh
-西村> わたし も です ！ | Me neither!
+西村> わたし も です ！ | {わたし Me} {も neither}!
 aoki dizzy
-青木> … だいじょうぶ です か 。 | ...Is this going to be all right?
+青木> … だいじょうぶ です か 。 | ...{です Is} this going to be {だいじょうぶ all right}?
 * wait .5
 [kitchen mid] Kuroda looks at Aoki over her glasses.
 kuroda 236 plain
 aoki 90 puzzled wear=apron
-?> 黒田 | 何[なに] を 作[つく]ります=作る か 。 | What are we making? | 青木
-- right | 卵焼[たまごや]き を 作[つく]りましょう=作る 。 | Let's make rolled egg.
-- near | 卵焼[たまごや]き を 作[つく]りました=作る 。 | I made rolled egg. | もう ？ ！ … どこ に あります=ある か 。 | Already?! ...Where is it?
-- wrong | 卵[たまご] を 作[つく]りましょう=作る 。 | Let's make an egg. | … それ は 、 鳥[とり] の 仕事[しごと] です 。 | ...That's a bird's job.
+?> 黒田 | 何[なに] を 作[つく]ります=作る か 。 | {何 What are} we making? | 青木
+- right | 卵焼[たまごや]き を 作[つく]りましょう=作る 。 | {作りましょう Let's make} {卵焼き rolled egg}.
+- near | 卵焼[たまごや]き を 作[つく]りました=作る 。 | I {作りました made} {卵焼き rolled egg}. | もう ？ ！ … どこ に あります=ある か 。 | {もう Already}?! ...{どこ Where} {あります is} it?
+- wrong | 卵[たまご] を 作[つく]りましょう=作る 。 | {作りましょう Let's make} an {卵 egg}. | … それ は 、 鳥[とり] の 仕事[しごと] です 。 | ...{です That's} a bird's {仕事 job}.
 * wait .5
 [kitchen wide] Aoki stands over the pan. Nishimura shouts advice from both sides.
 + counter 120 168 70
@@ -102,26 +102,26 @@ aoki 90 puzzled wear=apron
 aoki 84 sweat wear=apron hold,hold hold=chopsticks,r
 goro 210 happy
 kuroda 306 plain
-青木> 卵[たまご] は 、 いくつ です か 。 | How many eggs?
-西村> 三[みっ]つ です ！ | Three!
-黒田> 一[ひと]つ です 。 | One.
+青木> 卵[たまご] は 、 いくつ です か 。 | {いくつ How many} {卵 eggs}?
+西村> 三[みっ]つ です ！ | {三つ Three}!
+黒田> 一[ひと]つ です 。 | {一つ One}.
 * sound fry
-西村> 砂糖[さとう] ！ 砂糖[さとう] を 入[い]れて=入れる ください ！ | Sugar! Put some sugar in!
+西村> 砂糖[さとう] ！ 砂糖[さとう] を 入[い]れて=入れる ください ！ | {砂糖 Sugar}! Put some {砂糖#2 sugar} in!
 goro 250 happy by=run in=.5
-西村> 塩[しお] ！ 塩[しお] も ！ | Salt! Salt, too!
+西村> 塩[しお] ！ 塩[しお] も ！ | {塩 Salt}! {塩#2 Salt}, {も too}!
 aoki dizzy
-青木> あ 、 あ … ！ | Ah, ah...!
+青木> あ 、 あ … ！ | {あ Ah}, {あ#2 ah}...!
 * sound fry
 ! ジュー
 * wait .8
 * sound steam
 aoki sad
 * wait .5
-青木> … 黒[くろ]い です 。 | ...It's black.
-西村> だいじょうぶ です ！ 中[なか] は 、 黄色[きいろ]い です よ ！ | It's fine! It'll be yellow inside!
+青木> … 黒[くろ]い です 。 | ...{です It's} {黒い black}.
+西村> だいじょうぶ です ！ 中[なか] は 、 黄色[きいろ]い です よ ！ | {です It's} {だいじょうぶ fine}! It'll be {黄色い yellow} {中 inside}!
 * wait .8
 goro sweat
-西村> … 中[なか] も 、 黒[くろ]い です ね 。 | ...It's black inside, too.
+西村> … 中[なか] も 、 黒[くろ]い です ね 。 | ...{です It's} {黒い black} {中 inside}, {も too}.
 % さくら さん | Sakura
 [xn5office wide cut=wipe] Aoki is back in the office with the pink lunchbox, and Nishimura calls out.
 * clock 12:40
@@ -129,16 +129,16 @@ goro sweat
 aoki 100 tired hold,hold hold=xn5obsakura,both
 goro 200 happy up,down
 kuroda 290 plain
-西村> さくら さん ！ さくら さん は 、 どこ です か ！ | Sakura! Where's Sakura?!
+西村> さくら さん ！ さくら さん は 、 どこ です か ！ | {さくら Sakura}! {どこ Where's} {さくら#2 Sakura}?!
 * wait .8
 aoki puzzled
-青木> さくら さん は 、 いません=いる ね 。 | There isn't a Sakura here.
+青木> さくら さん は 、 いません=いる ね 。 | There {いません isn't} a {さくら Sakura} here.
 * wait .5
 goro puzzled down,down
-西村> 女[おんな] の 子[こ] の 名前[なまえ] です か 。 | Is it a little girl's name?
+西村> 女[おんな] の 子[こ] の 名前[なまえ] です か 。 | {です Is} it a little girl's {名前 name}?
 kuroda shock
 * react kuroda surprised
-黒田> … 名前[なまえ] じゃありません 。 | ...It isn't a first name.
+黒田> … 名前[なまえ] じゃありません 。 | ...It {じゃありません isn't} a first {名前 name}.
 * mark family
 [corridor wide] A long corridor. At the end there's a door, with a sign that says "President: Sakura". All three of them stand in front of it.
 * noise none
@@ -147,12 +147,12 @@ kuroda shock
 aoki 176 shock hold,hold hold=xn5obsakura,both
 goro 110 shock
 kuroda 44 sweat
-黒田> 社長[しゃちょう] の 名前[なまえ] は … 佐倉[さくら] です 。 | The president's name... is Sakura.
-西村> 社長[しゃちょう] ？ ！ | The president?! | whisper
+黒田> 社長[しゃちょう] の 名前[なまえ] は … 佐倉[さくら] です 。 | The {社長 president's} {名前 name}... {です is} {佐倉 Sakura}.
+西村> 社長[しゃちょう] ？ ！ | The {社長 president}?! | whisper
 aoki dizzy
-青木> この 卵焼[たまごや]き を … 社長[しゃちょう] に ？ | This egg... for the president? | whisper
-西村> 青木[あおき] さん 、 がんばって=がんばる ください ！ | Good luck, Aoki! | whisper
-青木> 一緒[いっしょ] に 行[い]きません=行く か ？ ！ | Aren't you coming with me?! | whisper
+青木> この 卵焼[たまごや]き を … 社長[しゃちょう] に ？ | {この This} {卵焼き egg}... for the {社長 president}? | whisper
+西村> 青木[あおき] さん 、 がんばって=がんばる ください ！ | {がんばって+ください Good luck}, {青木 Aoki}! | whisper
+青木> 一緒[いっしょ] に 行[い]きません=行く か ？ ！ | {行きません+か Aren't you coming} {一緒+に with me}?! | whisper
 * wait .8
 * sound knock
 * wait 1
@@ -164,18 +164,18 @@ aoki dizzy
 sakura 236 plain hold,hold hold=xn5obsakura,both
 aoki 90 sweat
 * wait 1.2
-社長> 黒[くろ]い です ね 。 | It's black.
+社長> 黒[くろ]い です ね 。 | {です It's} {黒い black}.
 aoki sad
-青木> … はい 。 すみません 。 | ...Yes. I'm sorry.
-?> 社長 | だれ が 作[つく]りました=作る か 。 | Who made this? | 青木
-- right | わたし が 作[つく]りました=作る 。 | I made it.
-- near | わたし を 作[つく]りました=作る 。 | Somebody made me. | 青木[あおき] さん を ？ … ご両親[りょうしん] です か 。 | You? ...Your parents, I suppose?
-- wrong | 社長[しゃちょう] が 作[つく]りました=作る 。 | You made it, sir. | わたし が ？ … いつ です か 。 | I did? ...When?
+青木> … はい 。 すみません 。 | ...{はい Yes}. {すみません I'm sorry}.
+?> 社長 | だれ が 作[つく]りました=作る か 。 | {だれ Who} {作りました made} this? | 青木
+- right | わたし が 作[つく]りました=作る 。 | {わたし I} {作りました made} it.
+- near | わたし を 作[つく]りました=作る 。 | Somebody {作りました made} {わたし me}. | 青木[あおき] さん を ？ … ご両親[りょうしん] です か 。 | You? ...{ご両親 Your parents}, I suppose?
+- wrong | 社長[しゃちょう] が 作[つく]りました=作る 。 | You {作りました made} it, sir. | わたし が ？ … いつ です か 。 | {わたし I} did? ...{いつ When}?
 &= before
 [xn5office wide] Somebody leaves old lunchboxes on Aoki's desk. Somebody who knows a lot about everybody.
 aoki 100 plain
 goro 240 sweat
-青木> 一人[ひとり] 、 知[し]って=知る います=いる ね 。 | One person knows.
+青木> 一人[ひとり] 、 知[し]って=知る います=いる ね 。 | {一人 One person} knows.
 &= good | 四人[よにん] の お昼[ひる] | Lunch for Four | が marks the one who did it: わたしが作りました. It takes courage to say that about a black egg.
 ^ 「 だれ が 」 と 聞[き]きます 。 「 わたし が 」 と 答[こた]えます 。 「 を 」 は 、 作[つく]った 物[もの] です 。
 [xn5officepm wide] The president sits at a desk between Aoki and Nishimura, and eats. Everybody watches him.
@@ -188,10 +188,10 @@ goro 296 sweat
 * sound munch
 * wait 1.2
 sakura plain
-社長> … 苦[にが]い です 。 | ...It's bitter.
+社長> … 苦[にが]い です 。 | ...{です It's} {苦い bitter}.
 * wait .8
 sakura happy
-社長> でも 、 一人[ひとり] の お昼[ひる] より 、 おいしい です 。 | But it's better than lunch on my own.
+社長> でも 、 一人[ひとり] の お昼[ひる] より 、 おいしい です 。 | {でも But} {です it's} better {より than} {お昼 lunch} {一人 on my own}.
 aoki love
 goro love
 * react goro cheer
@@ -206,9 +206,9 @@ goro 110 sad
 kuroda 44 sad
 * sound munch
 * wait 1.4
-西村> … 食[た]べて=食べる います=いる ね 。 | ...He's eating it. | whisper
+西村> … 食[た]べて=食べる います=いる ね 。 | ...{食べて+います He's eating} it. | whisper
 * wait .8
-社長> … もう 一[ひと]つ 、 あります=ある か 。 | ...Is there any more? | off
+社長> … もう 一[ひと]つ 、 あります=ある か 。 | ...{あります Is} there any more? | off
 aoki shock
 &= always
 % 花江[はなえ] さん | Hanae
@@ -216,22 +216,22 @@ aoki shock
 * noise none
 sakura 220 plain hold,hold hold=xn5obsakura,both
 aoki 76 plain
-社長> わたし も 、 ここ の 子供[こども] でした=です 。 四十五年前[よんじゅうごねんまえ] 、 三年生[さんねんせい] でした=です 。 | I was a child here, too. Forty-five years ago, in third grade.
-青木> 社長[しゃちょう] も です か ！ | You, too?!
+社長> わたし も 、 ここ の 子供[こども] でした=です 。 四十五年前[よんじゅうごねんまえ] 、 三年生[さんねんせい] でした=です 。 | {わたし I} {でした was} a {子供 child} {ここ here}, {も too}. {四十五年前 Forty-five years ago}, in {三年生 third grade}.
+青木> 社長[しゃちょう] も です か ！ | You, {も too}?!
 sakura happy
-社長> 給食[きゅうしょく] の 花江[はなえ] さん の 卵焼[たまごや]き は 、 甘[あま]かった=甘い です 。 | Hanae made our school lunches. Her rolled egg was sweet.
+社長> 給食[きゅうしょく] の 花江[はなえ] さん の 卵焼[たまごや]き は 、 甘[あま]かった=甘い です 。 | {花江 Hanae} made our {給食 school lunches}. Her {卵焼き rolled egg} {甘かった was sweet}.
 aoki shock
-青木> … 花江[はなえ] さん ？ | ...Hanae?
+青木> … 花江[はなえ] さん ？ | ...{花江 Hanae}?
 * mark hanae
 aoki 76 plain down,hold hold=xn5obslip,r,150
-青木> あの … この メモ の 字[じ] は 、 だれ の 字[じ] です か 。 | Um... whose handwriting is this?
+青木> あの … この メモ の 字[じ] は 、 だれ の 字[じ] です か 。 | {あの Um}... {だれ+の#2 whose} {字 handwriting} {です is} {この this}?
 * sound paper
 sakura shock
-社長> … 花江[はなえ] さん の 字[じ] です ！ | ...That's Hanae's handwriting!
+社長> … 花江[はなえ] さん の 字[じ] です ！ | ...{です That's} {花江 Hanae's} {字 handwriting}!
 * wait .8
-社長> 花江[はなえ] さん は 、 どこ に います=いる か 。 | Where is she?
+社長> 花江[はなえ] さん は 、 どこ に います=いる か 。 | {どこ Where} {います is} she?
 aoki sad
-青木> … 分[わ]かりません=分かる 。 | ...I don't know.
+青木> … 分[わ]かりません=分かる 。 | ...I {分かりません don't know}.
 * wait 1.2
 [xn5stairs wide time=evening] The stairs, in the evening. There's a blue bucket on a step. Nobody's there.
 * noise crickets
@@ -244,7 +244,7 @@ aoki sad
 * noise none
 + xn5desk 250 196 90
 aoki 130 shock hold,hold hold=xn5obaoki,both
-青木> 「 あおき 」 … わたし ？ ！ | "Aoki"... me?!
+青木> 「 あおき 」 … わたし ？ ！ | "{あおき Aoki}"... {わたし me}?!
 ? 「 さくら 」 は 、 だれ です か 。 | 社長[しゃちょう] です 。 | 女[おんな] の 子[こ] です 。 | 花江[はなえ] さん です 。
 = family | さくら can be a girl's first name, but it's also a family name, 佐倉. It was the president's lunchbox. | Who's "Sakura"?
 ^ 社長[しゃちょう] の 名字[みょうじ] は 、 佐倉[さくら] です 。 子供[こども] の 時[とき] の お弁当箱[べんとうばこ] です 。

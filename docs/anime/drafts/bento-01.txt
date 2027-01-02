@@ -49,39 +49,39 @@ aoki 172 plain hold=bag,r,60
 * sound school-bell
 * wait .8
 goro love up,up
-西村> お昼[ひる] です ！ お昼[ひる] です よ ！ | It's noon! It's lunchtime! | shout
+西村> お昼[ひる] です ！ お昼[ひる] です よ ！ | {お昼 It's noon}! {お昼#2 It's lunchtime}! | shout
 kuroda angry
-黒田> 西村[にしむら] さん 、 大[おお]きい 声[こえ] で 話[はな]さない=話す で ください 。 | Nishimura, please don't talk so loudly.
+黒田> 西村[にしむら] さん 、 大[おお]きい 声[こえ] で 話[はな]さない=話す で ください 。 | {西村 Nishimura}, {話さない+で#2+ください please don't talk} so {声 loudly}.
 goro sweat down,down
 西村> … はい 。 | ...Sorry.
 * camera in to=aoki zoom=1.7 in=.8
-青木> 青木[あおき] です 。 二週間前[にしゅうかんまえ] に 、 この 会社[かいしゃ] に 来[き]ました=来る 。 | I'm Aoki. I started here two weeks ago. | think
+青木> 青木[あおき] です 。 二週間前[にしゅうかんまえ] に 、 この 会社[かいしゃ] に 来[き]ました=来る 。 | {です I'm} {青木 Aoki}. I {来ました started} here {二週間前 two weeks ago}. | think
 * camera home in=.5
 goro happy down,out
-西村> 青木[あおき] さん ！ 一緒[いっしょ] に 食[た]べません=食べる か 。 | Aoki! Do you want to eat with us?
+西村> 青木[あおき] さん ！ 一緒[いっしょ] に 食[た]べません=食べる か 。 | {青木 Aoki}! {食べません+か Do you want to eat} {一緒+に with us}?
 aoki sweat
-青木> あ … いいえ 。 大丈夫[だいじょうぶ] です 。 | Oh... no. I'm fine.
+青木> あ … いいえ 。 大丈夫[だいじょうぶ] です 。 | {あ Oh}... {いいえ no}. {です I'm} {大丈夫 fine}.
 aoki offR by=walk in=1.4
 goro sad
 [xn5stairs wide] Aoki sits alone on the old wooden stairs, and takes out one rice ball.
 * noise none
 aoki 150 tired pose=sit g=186 hold,hold hold=onigiri,r
-青木> 会社[かいしゃ] の 人[ひと] と 、 まだ 話[はな]して=話す いません=いる 。 | I haven't really talked to anybody at work yet. | think
+青木> 会社[かいしゃ] の 人[ひと] と 、 まだ 話[はな]して=話す いません=いる 。 | I {話して+いません haven't really talked} to anybody at {会社 work} {まだ yet}. | think
 * wait .6
-青木> 何[なに] を 話[はな]します=話す か … 。 | What would I say...? | think
+青木> 何[なに] を 話[はな]します=話す か … 。 | {何 What} would I {話します say}...? | think
 * wait .8
-青木> … いただきます 。 | ...Time to eat.
+青木> … いただきます 。 | ...{いただきます Time to eat}.
 aoki eat hold,bite hold=onigiri,r
 * sound munch
 * wait .8
 hanae 292 happy gloves=1 hold=xn5bucket,l from=right by=walk in=1.6
 aoki plain hold,hold hold=onigiri,r
-掃除の人> こんにちは 。 | Hello.
-青木> こんにちは 。 | Hello.
+掃除の人> こんにちは 。 | {こんにちは Hello}.
+青木> こんにちは 。 | {こんにちは Hello}.
 hanae puzzled
-掃除の人> … お昼[ひる] ご飯[はん] は 、 それ だけ です か 。 | ...Is that all you're having for lunch?
+掃除の人> … お昼[ひる] ご飯[はん] は 、 それ だけ です か 。 | ...{です Is} {それ that} all you're having for {お昼 lunch}?
 aoki sweat
-青木> はい 。 これ だけ です 。 | Yes. Just this.
+青木> はい 。 これ だけ です 。 | {はい Yes}. {だけ Just} {これ this}.
 * wait .8
 hanae sad
 掃除の人> … そう です か 。 | ...I see.
@@ -98,15 +98,15 @@ hanae offR by=walk in=1.4
 aoki 142 shock
 goro 222 plain
 * sound school-bell
-青木> えっ … 。 | What...?
-西村> 青木[あおき] さん の お弁当[べんとう] です か 。 小[ちい]さい です ね ！ | Is that your lunch, Aoki? It's tiny!
+青木> えっ … 。 | {えっ What}...?
+西村> 青木[あおき] さん の お弁当[べんとう] です か 。 小[ちい]さい です ね ！ | {です Is} that your {お弁当 lunch}, {青木 Aoki}? {です#2 It's} {小さい tiny}!
 aoki puzzled
-青木> いいえ 。 わたし の じゃありません 。 | No. It isn't mine.
+青木> いいえ 。 わたし の じゃありません 。 | {いいえ No}. It {じゃありません isn't} {わたし+の mine}.
 [tabletop close] A note, close up, in a careful, round hand.
 + xn5obnote 170 98 160
 * sound paper
 * wait .6
-青木> 「 一人[ひとり] で 食[た]べない=食べる で ください 。 」 | "Please don't eat alone." | off
+青木> 「 一人[ひとり] で 食[た]べない=食べる で ください 。 」 | "{食べない+で#2+ください Please don't eat} {一人+で alone}." | off
 * mark note
 * wait 1
 [tabletop close] The lid of the yellow lunchbox, close up. There's a name on it, in a child's big letters.
@@ -116,9 +116,9 @@ aoki puzzled
 [xn5office mid] Aoki and Nishimura look at each other in horror.
 aoki 100 shock
 goro 240 shock
-西村> 黒田[くろだ] さん ？ ！ | Kuroda?! | whisper
-青木> 黒田[くろだ] さん の お弁当[べんとう] … ？ | This is Kuroda's lunch...? | whisper
-西村> 食[た]べて=食べる は いけません=いける よ ！ 怖[こわ]い です から ！ | You mustn't eat it! She's scary! | whisper
+西村> 黒田[くろだ] さん ？ ！ | {黒田 Kuroda}?! | whisper
+青木> 黒田[くろだ] さん の お弁当[べんとう] … ？ | This is {黒田 Kuroda's} {お弁当 lunch}...? | whisper
+西村> 食[た]べて=食べる は いけません=いける よ ！ 怖[こわ]い です から ！ | You {食べて+は+いけません mustn't eat} it! {です She's} {怖い scary}! | whisper
 aoki sweat
 青木> 食[た]べて=食べる いません=いる ！ | I haven't! | whisper
 * wait .5
@@ -129,10 +129,10 @@ aoki 80 shock
 goro 30 shock
 kuroda 250 angry cross,cross
 * sound sad-sting
-?> 黒田 | 青木[あおき] さん 。 何[なに] を して=する います=いる か 。 | Aoki. What are you doing? | 青木
-- right | お弁当[べんとう] を 見[み]て=見る います=いる 。 | I'm looking at a lunchbox.
-- near | お弁当[べんとう] を 見[み]て=見る ください 。 | Please look at the lunchbox. | … はい 。 見[み]ました=見る 。 何[なに] を して います=いる か 。 | ...All right, I've looked. So what are you doing?
-- wrong | お弁当[べんとう] を 食[た]べて=食べる います=いる 。 | I'm eating a lunchbox. | 今[いま] ？ ！ 口[くち] に 何[なに] も ありません=ある よ ！ | Right now?! There's nothing in your mouth!
+?> 黒田 | 青木[あおき] さん 。 何[なに] を して=する います=いる か 。 | {青木 Aoki}. {何 What are} you doing? | 青木
+- right | お弁当[べんとう] を 見[み]て=見る います=いる 。 | {見て+います I'm looking at} a {お弁当 lunchbox}.
+- near | お弁当[べんとう] を 見[み]て=見る ください 。 | {見て+ください Please look at} the {お弁当 lunchbox}. | … はい 。 見[み]ました=見る 。 何[なに] を して います=いる か 。 | ...{はい All right}, I've looked. So {何 what are} you doing?
+- wrong | お弁当[べんとう] を 食[た]べて=食べる います=いる 。 | {食べて+います I'm eating} a {お弁当 lunchbox}. | 今[いま] ？ ！ 口[くち] に 何[なに] も ありません=ある よ ！ | {今 Right now}?! There's {何+も nothing} in your {口 mouth}!
 * wait .6
 % くろだ | Kuroda
 [xn5office mid] Kuroda has picked up the tiny yellow lunchbox. She holds it in both hands, and doesn't move.
@@ -141,44 +141,44 @@ kuroda 250 angry cross,cross
 kuroda 200 shock hold,hold hold=xn5obkuroda,both
 aoki 70 sweat
 * wait 1.4
-黒田> … これ は 、 わたし の お弁当箱[べんとうばこ] です 。 | ...This is my lunchbox.
+黒田> … これ は 、 わたし の お弁当箱[べんとうばこ] です 。 | ...{です This is} {わたし+の my} {お弁当箱 lunchbox}.
 aoki puzzled
-青木> でも 、 とても 小[ちい]さい です 。 | But it's very small.
+青木> でも 、 とても 小[ちい]さい です 。 | {でも But} {です it's} {とても very} {小さい small}.
 kuroda sad
-黒田> はい 。 三十五年前[さんじゅうごねんまえ] の わたし の です 。 | Yes. I had it thirty-five years ago.
+黒田> はい 。 三十五年前[さんじゅうごねんまえ] の わたし の です 。 | {はい Yes}. {わたし I} had it {三十五年前 thirty-five years ago}.
 * wait .8
-黒田> わたし は 、 ここ の 二年生[にねんせい] でした=です 。 | I was in second grade here.
-青木> ここ の ？ | Here?
+黒田> わたし は 、 ここ の 二年生[にねんせい] でした=です 。 | {わたし I} {でした was} in {二年生 second grade} {ここ here}.
+青木> ここ の ？ | {ここ Here}?
 [xn5office wide] Kuroda points at the big green blackboard on the wall.
 + xn5desk 110 196 90
 kuroda 290 plain up,down hold=xn5obkuroda,r
 aoki 110 puzzled
-黒田> ここ は 、 学校[がっこう] でした=です 。 | This used to be a school.
+黒田> ここ は 、 学校[がっこう] でした=です 。 | This used to be a {学校 school}.
 * wait .6
 aoki shock
 * react aoki surprised
-青木> ああ ！ だから 、 黒板[こくばん] が あります=ある ね ！ | Oh! So that's why there's a blackboard!
+青木> ああ ！ だから 、 黒板[こくばん] が あります=ある ね ！ | {ああ Oh}! So {だから that's why} {あります there's} a {黒板 blackboard}!
 [tabletop close] The lunchbox is open. There's rice in it, with rolled egg and a tiny sausage cut like an octopus.
 + xn5lunchegg 170 100 190
 * sound box
 * wait 1
-黒田> … 卵焼[たまごや]き 。 | ...Rolled egg. | off
+黒田> … 卵焼[たまごや]き 。 | ...{卵焼き Rolled egg}. | off
 * wait .8
 [xn5office mid] Aoki gives Kuroda the note. She reads it slowly.
 aoki 90 plain
 kuroda 246 plain hold=xn5obslip,l
-黒田> 「 一人[ひとり] で 食[た]べない=食べる で ください 。 」 | "Please don't eat alone."
+黒田> 「 一人[ひとり] で 食[た]べない=食べる で ください 。 」 | "{食べない+で#2+ください Please don't eat} {一人+で alone}."
 * wait 1
 aoki sweat
-青木> わたし は 、 いつ も 一人[ひとり] です 。 | I always eat alone.
+青木> わたし は 、 いつ も 一人[ひとり] です 。 | {わたし I} {いつ+も always} eat {一人 alone}.
 kuroda sad
-黒田> … わたし も です 。 | ...So do I.
+黒田> … わたし も です 。 | ...So do {わたし I}.
 * wait .8
 kuroda puzzled
-?> 黒田 | … 青木[あおき] さん 、 どう します=する か 。 | ...What shall we do, Aoki? | 青木
-- right | 一緒[いっしょ] に 食[た]べません=食べる か 。 | Would you like to eat together?
-- near | 一緒[いっしょ] に 食[た]べました=食べる か 。 | Did we eat together? | 食[た]べました=食べる ？ … いつ です か 。 まだ です よ 。 | Did we...? When? We haven't yet.
-- wrong | 一人[ひとり] で 食[た]べて=食べる ください 。 | Please eat by yourself. | … はい 。 分[わ]かりました=分かる 。 | ...Yes. I see.
+?> 黒田 | … 青木[あおき] さん 、 どう します=する か 。 | ...What shall we {します do}, {青木 Aoki}? | 青木
+- right | 一緒[いっしょ] に 食[た]べません=食べる か 。 | {食べません+か Would you like to eat} {一緒+に together}?
+- near | 一緒[いっしょ] に 食[た]べました=食べる か 。 | Did we eat {一緒+に together}? | 食[た]べました=食べる ？ … いつ です か 。 まだ です よ 。 | Did we...? {いつ When}? We haven't {まだ yet}.
+- wrong | 一人[ひとり] で 食[た]べて=食べる ください 。 | {食べて+ください Please eat} by yourself. | … はい 。 分[わ]かりました=分かる 。 | ...{はい Yes}. {分かりました I see}.
 &= good | 一緒[いっしょ] に | Together | You said what you were doing, and asked her to join you. 食べませんか is a kind way to invite somebody.
 ^ 「 一緒[いっしょ] に 食[た]べませんか 」 は 、 やさしい 聞[き]き方[かた] です 。 「 食[た]べました=食べる か 」 は 、 もう 終[お]わった こと です 。
 [xn5office wide] Aoki and Kuroda sit side by side at one desk, with the yellow lunchbox between them. Kuroda takes a bite of rolled egg, and stops.
@@ -191,18 +191,18 @@ kuroda 230 eat pose=sit hold,bite hold=chopsticks,r
 * sound munch
 * wait 1.2
 kuroda shock
-黒田> … 甘[あま]い 。 | ...It's sweet.
+黒田> … 甘[あま]い 。 | ...It's {甘い sweet}.
 * wait .8
 kuroda cry
-黒田> わたし は 、 甘[あま]い 卵焼[たまごや]き が 、 一番[いちばん] 好[す]き でした=です 。 | I liked sweet rolled egg best of all.
+黒田> わたし は 、 甘[あま]い 卵焼[たまごや]き が 、 一番[いちばん] 好[す]き でした=です 。 | {わたし I} liked {甘い sweet} {卵焼き rolled egg} {一番 best} of all.
 aoki happy
 * wait .6
 goro 300 love from=right by=walk in=1
-西村> わたし も 食[た]べたい=食べる です ！ | I want some, too!
+西村> わたし も 食[た]べたい=食べる です ！ | {わたし I} {食べたい want some}, {も too}!
 kuroda angry
-黒田> だめ です 。 | No.
+黒田> だめ です 。 | {だめ No}.
 aoki happy
-青木> 一[ひと]つ 、 どうぞ 。 | Here, have one.
+青木> 一[ひと]つ 、 どうぞ 。 | {どうぞ Here}, have {一つ one}.
 aoki laugh
 * sound char-giggle
 &= oops | 二人[ふたり] で 一人[ひとり] | Alone, Side by Side | 食べませんか invites somebody. 食べてください tells them to do it. So Kuroda did, by herself, and very politely.
@@ -215,11 +215,11 @@ aoki laugh
 aoki 56 sad pose=sit face=-1 hold,hold hold=onigiri,l
 kuroda 284 sad pose=sit face=1 hold,hold hold=xn5obkuroda,r
 goro 170 puzzled
-西村> … 二人[ふたり] で 、 一人[ひとり] です ね 。 | ...You're both alone, together.
+西村> … 二人[ふたり] で 、 一人[ひとり] です ね 。 | ...{です You're} both {一人 alone}, {二人+で together}.
 * wait 1
 kuroda sweat face=-1
 * wait .6
-黒田> … 青木[あおき] さん 。 卵焼[たまごや]き を 食[た]べて=食べる も いい です よ 。 | ...Aoki. You may have some rolled egg.
+黒田> … 青木[あおき] さん 。 卵焼[たまごや]き を 食[た]べて=食べる も いい です よ 。 | ...{青木 Aoki}. You may {食べて have} some {卵焼き rolled egg}.
 aoki happy face=1
 青木> はい ！ | Thank you!
 &= always
@@ -228,15 +228,15 @@ aoki happy face=1
 * noise none
 kuroda 220 plain hold,hold hold=xn5obkuroda,both
 aoki 84 plain
-黒田> この 味[あじ] は … 学校[がっこう] の 給食[きゅうしょく] の 味[あじ] です 。 | This taste... it's the taste of our school lunches.
+黒田> この 味[あじ] は … 学校[がっこう] の 給食[きゅうしょく] の 味[あじ] です 。 | {この This} {味 taste}... {です it's} the {味#2 taste} of our {学校+の+給食 school lunches}.
 aoki puzzled
-青木> だれ が 作[つく]りました=作る か 。 | Who made it?
+青木> だれ が 作[つく]りました=作る か 。 | {だれ Who} {作りました made} it?
 kuroda sad
-黒田> 分[わ]かりません=分かる 。 給食[きゅうしょく] は 、 もう ありません=ある から 。 | I don't know. There aren't any school lunches now.
+黒田> 分[わ]かりません=分かる 。 給食[きゅうしょく] は 、 もう ありません=ある から 。 | I {分かりません don't know}. {ありません There aren't} any {給食 school lunches} now.
 * mark taste
 * wait .8
-青木> メモ は ？ | And the note?
-黒田> この 字[じ] は 、 知[し]って=知る います=いる 。 でも … だれ の 字[じ] です か 。 | I know this handwriting. But... whose is it?
+青木> メモ は ？ | And the {メモ note}?
+黒田> この 字[じ] は 、 知[し]って=知る います=いる 。 でも … だれ の 字[じ] です か 。 | {知って+います I know} {この this} {字 handwriting}. {でも But}... {だれ+の whose} {です is} it?
 * wait 1
 [xn5officenight wide time=night] Night. The office is dark, and nobody's there. There's one desk in the moonlight.
 * noise crickets
@@ -259,7 +259,7 @@ kuroda sad
 goro 170 love up,up hold=xn5obgoro,r
 aoki 60 shock
 kuroda 280 shock
-西村> わたし の です ！ わたし の 名前[なまえ] です ！ | It's mine! That's my name!
+西村> わたし の です ！ わたし の 名前[なまえ] です ！ | {です It's} {わたし#2+の#2 mine}! {です#2 That's} {わたし+の my} {名前 name}!
 ? 黄色[きいろ]い お弁当箱[べんとうばこ] は 、 だれ の です か 。 | 黒田[くろだ] さん の です 。 | 青木[あおき] さん の です 。 | 西村[にしむら] さん の です 。
 = note | The lid says くろだ in a child's letters. Kuroda had it in second grade, in this very building. | Whose is the yellow lunchbox?
 ^ 黒田[くろだ] さん は 、 三十五年前[さんじゅうごねんまえ] 、 この 学校[がっこう] の 二年生[にねんせい] でした 。

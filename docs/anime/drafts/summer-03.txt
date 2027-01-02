@@ -35,65 +35,65 @@ akari 50 puzzled
 yuzu 220 plain
 leo 290 tired
 * sound coin-drop
-りく> 全部[ぜんぶ] で 、 六百四十円[ろっぴゃくよんじゅうえん] 。 | That's 640 yen altogether.
+りく> 全部[ぜんぶ] で 、 六百四十円[ろっぴゃくよんじゅうえん] 。 | That's {六百四十円 640 yen} {全部 altogether}.
 akari sad
-あかり> 海[うみ] まで 、 いくら ？ | How much is it to the sea?
+あかり> 海[うみ] まで 、 いくら ？ | {いくら How much} is it {まで to} {海 the sea}?
 yuzu plain
-ゆず> 一人[ひとり] 、 千二百円[せんにひゃくえん] 。 | 1,200 yen each.
+ゆず> 一人[ひとり] 、 千二百円[せんにひゃくえん] 。 | {千二百円 1,200 yen} {一人 each}.
 * sound sad-sting
 leo happy
-レオ> じゃあ 、 一人[ひとり] の 、 半分[はんぶん] だけ 行[い]く ！ | Then half of one of us can go!
+レオ> じゃあ 、 一人[ひとり] の 、 半分[はんぶん] だけ 行[い]く ！ | {じゃあ Then} {半分 half} of {だけ one} of us can {行く go}!
 riku puzzled
-りく> … どっち の 半分[はんぶん] ？ | ...Which half?
+りく> … どっち の 半分[はんぶん] ？ | ...{どっち Which} {半分 half}?
 yuzu plain
-ゆず> 歩[ある]いて=歩く 、 八時間[はちじかん] 。 | It's eight hours on foot.
+ゆず> 歩[ある]いて=歩く 、 八時間[はちじかん] 。 | It's {八時間 eight hours} {歩いて on foot}.
 akari sad
-あかり> … 海[うみ] は 、 遠[とお]い ね 。 | ...The sea's so far away.
+あかり> … 海[うみ] は 、 遠[とお]い ね 。 | ...The sea's so {遠い far away}.
 * wait .8
 [xn5ssteps wide cut=wipe] A flight of stone steps goes up between the trees. At the bottom there's an old blue sign. Yuzu stands in front of it, and doesn't move.
 yuzu 60 plain
 akari 190 tired from=right by=walk in=1.2
 riku 262 tired from=right by=walk in=1.4
 * wait .5
-ゆず> … ねえ 。 この 道[みち] の 名前[なまえ] 、 見[み]て=見る 。 | ...Hey. Look at the name of this street.
+ゆず> … ねえ 。 この 道[みち] の 名前[なまえ] 、 見[み]て=見る 。 | ...{ねえ Hey}. {見て Look at} the {名前 name} of {この this} {道 street}.
 * camera in to=60 zoom=1.8 in=.8
-ゆず> 「 海見坂[うみみざか] 」 。 | "Sea View Slope."
+ゆず> 「 海見坂[うみみざか] 」 。 | "{海見坂 Sea View Slope}."
 * mark sign
 * wait .8
 * camera home in=.5
 akari love
 * react akari surprised
-あかり> 海[うみ] が 見[み]える ？ ！ | You can see the sea?!
+あかり> 海[うみ] が 見[み]える ？ ！ | You {見える can see} {海 the sea}?!
 riku shock
-りく> 毎日[まいにち] 、 ここ を 通[とお]って=通る いる けど … 。 | But we walk past here every day...
-ゆず> だれ も 、 上[うえ] に 行[い]かない=行く 。 | Nobody ever goes up.
-りく> どうして ？ | Why not?
-ゆず> 三百段[さんびゃくだん] 、 ある から 。 | Because there are three hundred steps.
+りく> 毎日[まいにち] 、 ここ を 通[とお]って=通る いる けど … 。 | {けど But} we {通って+いる walk past} {ここ here} {毎日 every day}...
+ゆず> だれ も 、 上[うえ] に 行[い]かない=行く 。 | {だれ+も Nobody} {行かない ever goes} {上 up}.
+りく> どうして ？ | {どうして Why not}?
+ゆず> 三百段[さんびゃくだん] 、 ある から 。 | {から Because} {ある there are} {三百段 three hundred steps}.
 riku dizzy
 * titles
 % 三百段[さんびゃくだん] | Three Hundred Steps
 [xn5ssteps mid] Akari is already on the first step. Riku looks up at all the others.
 akari 90 happy
 riku 250 sweat
-?> あかり | りく 、 海[うみ] まで 、 どう やって=やる 行[い]く ？ | Riku, how are we getting to the sea? | りく
-- right | … 歩[ある]いて=歩く 行[い]く 。 | ...We're walking.
-- near | … 歩[ある]いて=歩く 来[く]る 。 | ...It's coming here on foot. | 海[うみ] が ？ ！ … 足[あし] 、 ない よ ！ | The sea is?! ...It doesn't have any feet!
-- wrong | … 海[うみ] で 行[い]く 。 | ...We're going by sea. | 船[ふね] ？ … ここ は 、 坂[さか] だ よ 。 | By boat? ...This is a hill.
+?> あかり | りく 、 海[うみ] まで 、 どう やって=やる 行[い]く ？ | {りく Riku}, {どう+やって how} are we {行く getting} {まで to} {海 the sea}? | りく
+- right | … 歩[ある]いて=歩く 行[い]く 。 | ...We're {歩いて walking}.
+- near | … 歩[ある]いて=歩く 来[く]る 。 | ...It's {来る coming} here {歩いて on foot}. | 海[うみ] が ？ ！ … 足[あし] 、 ない よ ！ | {海 The sea} is?! ...It doesn't have any {足 feet}!
+- wrong | … 海[うみ] で 行[い]く 。 | ...We're {行く going} by {海 sea}. | 船[ふね] ？ … ここ は 、 坂[さか] だ よ 。 | By {船 boat}? ...This {だ is} a {坂 hill}.
 akari proud up,down
-あかり> 行[い]こう=行く ！ | Let's go!
+あかり> 行[い]こう=行く ！ | {行こう Let's go}!
 [xn5ssteps wide] They climb. Leo counts out loud.
 * noise wind
 akari 250 happy
 yuzu 200 tired
 leo 130 tired
 riku 50 dizzy
-レオ> 百一[ひゃくいち] 、 百二[ひゃくに] 、 百三[ひゃくさん] … 。 | A hundred and one, a hundred and two, a hundred and three...
-りく> レオ … 今[いま] 、 何時[なんじ] ？ | Leo... what time is it?
+レオ> 百一[ひゃくいち] 、 百二[ひゃくに] 、 百三[ひゃくさん] … 。 | {百一 A hundred and one}, {百二 a hundred and two}, {百三 a hundred and three}...
+りく> レオ … 今[いま] 、 何時[なんじ] ？ | {レオ Leo}... {何時 what time} is it?
 leo puzzled
-レオ> 十二時[じゅうにじ] 四十分[よんじゅっぷん] 。 … あ 。 いくつ だった=だ ？ | Twelve forty. ...Oh. What was I on?
+レオ> 十二時[じゅうにじ] 四十分[よんじゅっぷん] 。 … あ 。 いくつ だった=だ ？ | {十二時 Twelve} {四十分 forty}. ...{あ Oh}. What {だった was} I on?
 * wait .6
 leo sweat
-レオ> … 一[いち] 、 二[に] 、 三[さん] … 。 | ...One, two, three...
+レオ> … 一[いち] 、 二[に] 、 三[さん] … 。 | ...{一 One}, {二 two}, {三 three}...
 riku cry
 * react riku worried
 % 海[うみ] は 、 どこ ？ | Where's the Sea?
@@ -104,16 +104,16 @@ akari 60 love from=left by=run in=.8
 leo 130 tired from=left by=walk in=1
 yuzu 262 tired from=left by=walk in=1.2
 riku 316 dizzy from=left by=walk in=1.4
-あかり> 着[つ]いた=着く ！ 海[うみ] は ？ | We made it! Where's the sea?
-りく> … 水[みず] … 水[みず] … 。 | ...Water... water...
+あかり> 着[つ]いた=着く ！ 海[うみ] は ？ | We {着いた made it}! Where's {海 the sea}?
+りく> … 水[みず] … 水[みず] … 。 | ...{水 Water}... {水#2 water}...
 * wait 1
 akari puzzled
 あかり> … 海[うみ] は ？ | ...Where is it?
 * wait .8
 leo sad
-レオ> ビル しか 、 ない 。 | There's nothing but buildings.
-りく> この 道[みち] の 名前[なまえ] は 、 古[ふる]い から … 。 | Well, it's an old name...
-りく> 昔[むかし] は 、 ビル が なかった=ない 。 | There weren't any buildings back then.
+レオ> ビル しか 、 ない 。 | There's {しか nothing but} {ビル buildings}.
+りく> この 道[みち] の 名前[なまえ] は 、 古[ふる]い から … 。 | Well, it's an {古い old} {名前 name}...
+りく> 昔[むかし] は 、 ビル が なかった=ない 。 | There {なかった weren't} any {ビル buildings} {昔 back then}.
 akari sad
 * sound char-aww
 * wait 1
@@ -121,25 +121,25 @@ akari sad
 yuzu 240 plain
 riku 90 tired
 * wait .6
-ゆず> … 見[み]えた=見える 。 | ...I see it.
+ゆず> … 見[み]えた=見える 。 | ...{見えた I see} it.
 riku shock
-?> りく | えっ ？ ！ 海[うみ] は 、 どこ ？ | What?! Where's the sea? | ゆず
-- right | ビル と ビル の 間[あいだ] 。 | Between the two buildings.
-- near | ビル と ビル の 上[うえ] 。 | Above the two buildings. | 上[うえ] ？ … それ は 、 空[そら] だ よ 。 | Above them? ...That's the sky.
-- wrong | ビル の 中[なか] 。 | Inside the building. | 中[なか] ？ ！ … みんな 、 泳[およ]いで=泳ぐ いる の ？ | Inside?! ...So is everybody swimming?
+?> りく | えっ ？ ！ 海[うみ] は 、 どこ ？ | {えっ What}?! {どこ Where's} {海 the sea}? | ゆず
+- right | ビル と ビル の 間[あいだ] 。 | {間 Between} the two {ビル buildings}.
+- near | ビル と ビル の 上[うえ] 。 | {上 Above} the two {ビル buildings}. | 上[うえ] ？ … それ は 、 空[そら] だ よ 。 | {上 Above} them? ...{だ That's} the {空 sky}.
+- wrong | ビル の 中[なか] 。 | {中 Inside} the {ビル building}. | 中[なか] ？ ！ … みんな 、 泳[およ]いで=泳ぐ いる の ？ | {中 Inside}?! ...So is {みんな everybody} {泳いで+いる swimming}?
 &= before
 [park mid] Akari said something into the phone that the others weren't supposed to hear. Yuzu heard it.
 akari 200 sad ear,down hold=phone,l,90
-あかり> … まだ 、 言[い]って=言う いない=いる 。 | ...I haven't told them yet. | whisper
+あかり> … まだ 、 言[い]って=言う いない=いる 。 | ...I {言って+いない haven't told} them {まだ yet}. | whisper
 &= good | ビル と ビル の 間[あいだ] | Between Two Buildings | AとBの間 is "between A and B". Three centimeters of sea is still the sea.
 ^ 「 ビル と ビル の 間[あいだ] 」 に 、 海[うみ] が あります 。 小[ちい]さい です が 、 海[うみ] です 。
 [xn5ssea close] Between two tall buildings there's a bright blue strip of sea, with one tiny sail on it.
 * sound sparkle
 * noise waves
 * wait 1.6
-あかり> 青[あお]い … ！ | It's so blue...! | off
-レオ> 三[さん]センチ ！ | Three centimeters! | off
-りく> … 海[うみ] だ 。 | ...It's the sea. | off
+あかり> 青[あお]い … ！ | It's so {青い blue}...! | off
+レオ> 三[さん]センチ ！ | {三センチ Three centimeters}! | off
+りく> … 海[うみ] だ 。 | ...{だ It's} {海 the sea}. | off
 * wait 1
 &= oops | 青[あお]い 屋根[やね] | The Blue Roof | AとBの間 is "between A and B". Above them is only the sky, so it took the others a while to find it.
 ^ 「 間[あいだ] 」 は 、 二[ふた]つ の 物[もの] の 中[なか] です 。 「 上[うえ] 」 は 、 空[そら] です 。
@@ -148,12 +148,12 @@ akari 50 love up,up
 riku 120 love up,up
 leo 190 love up,up
 yuzu 290 plain
-あかり> 海[うみ] ！ 青[あお]い ！ | The sea! It's so blue!
+あかり> 海[うみ] ！ 青[あお]い ！ | {海 The sea}! It's so {青い blue}!
 * wait .8
-ゆず> … それ は 、 屋根[やね] 。 | ...That's a roof.
+ゆず> … それ は 、 屋根[やね] 。 | ...That's a {屋根 roof}.
 * wait .6
 riku sweat
-ゆず> こっち 。 | Over here.
+ゆず> こっち 。 | {こっち Over here}.
 &= always
 % 来年[らいねん] も | Next Year, Too
 [xn5stop wide cut=fade] A little later. They all lean on the railing, and nobody wants to leave.
@@ -162,37 +162,37 @@ akari 60 plain
 riku 130 happy
 yuzu 250 happy
 leo 310 happy
-あかり> … ここ 、 好[す]き 。 | ...I like it here.
-りく> うん 。 来年[らいねん] も 、 来[こ]よう=来る 。 | Yeah. Let's come again next year.
-レオ> 来年[らいねん] は 、 お弁当[べんとう] も ！ | And next year, we'll bring lunch!
+あかり> … ここ 、 好[す]き 。 | ...I {好き like} it {ここ here}.
+りく> うん 。 来年[らいねん] も 、 来[こ]よう=来る 。 | {うん Yeah}. {来よう Let's come} {も again} {来年 next year}.
+レオ> 来年[らいねん] は 、 お弁当[べんとう] も ！ | And {来年 next year}, we'll bring {お弁当 lunch}!
 * wait .8
 akari sad
 * wait .6
 akari happy
-あかり> … うん 。 来年[らいねん] も 。 | ...Yeah. Next year, too.
+あかり> … うん 。 来年[らいねん] も 。 | ...{うん Yeah}. {来年 Next year}, {も too}.
 * mark nextyear
 yuzu sad
 * wait 1.2
-ゆず> … あかり 。 | ...Akari.
+ゆず> … あかり 。 | ...{あかり Akari}.
 akari puzzled
-あかり> 何[なに] ？ | What?
+あかり> 何[なに] ？ | {何 What}?
 * wait .8
 yuzu happy
-ゆず> … 何[なん] でも ない 。 きれい だ ね 。 | ...Nothing. It's pretty, isn't it?
+ゆず> … 何[なん] でも ない 。 きれい だ ね 。 | ...{何+でも+ない Nothing}. {だ It's} {きれい pretty}, isn't it?
 [street wide cut=wipe] On the way down, Leo has fallen behind. There's a truck in front of one of the houses, and Leo stops to look at it.
 * clock 13:40
 * noise cicadas
 + xn5struck 236 192 110
 leo 60 puzzled from=left by=walk in=1.4
 * wait .8
-レオ> … 引[ひ]っ越[こ]し の トラック ？ | ...A moving truck?
-レオ> だれ が 、 引[ひ]っ越[こ]す ？ | Who's moving?
+レオ> … 引[ひ]っ越[こ]し の トラック ？ | ...A {引っ越し moving} {トラック truck}?
+レオ> だれ が 、 引[ひ]っ越[こ]す ？ | {だれ Who's} {引っ越す moving}?
 * wait .8
 leo shock
 * noise none
 * react leo surprised
 * wait .6
-レオ> … ここ … あかり の 家[いえ] だ 。 | ...This is... Akari's house.
+レオ> … ここ … あかり の 家[いえ] だ 。 | ...This {だ is}... {あかり Akari's} {家 house}.
 * mark truck
 * sound heartbeat
 * wait 1.6
@@ -202,7 +202,7 @@ leo shock
 + xn5smelon 250 190 100
 akari 120 happy hold,hold hold=xn5sstick,both
 + xn5sblind 122 72 76
-あかり> … みんな ？ … どこ ？ | ...Everybody? ...Where are you?
+あかり> … みんな ？ … どこ ？ | ...{みんな Everybody}? ...{どこ Where} are you?
 ? どうして 、 電車[でんしゃ] で 海[うみ] に 行[い]きません=行く か 。 | お金[かね] が ない から 。 | 電車[でんしゃ] が ない から 。 | 海[うみ] が 嫌[きら]い だ から 。
 = sign | They've got 640 yen, and it's 1,200 yen each. But this street was named for the view. | Why don't they take the train to the sea?
 ^ 一人[ひとり] 、 千二百円[せんにひゃくえん] です 。 でも 、 全部[ぜんぶ] で 六百四十円[ろっぴゃくよんじゅうえん] しか ありません 。

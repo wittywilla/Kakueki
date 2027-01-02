@@ -26,46 +26,46 @@ daichi 226 puzzled feet=slippers out,down hold=xn5slip,l,110
 mame 150 plain
 yone 60 plain feet=slippers
 * sound paper
-だいち> おばあちゃん 。 これ … 。 | Gran. This...
+だいち> おばあちゃん 。 これ … 。 | {おばあちゃん Gran}. {これ This}...
 yone puzzled
-おばあちゃん> それ は 、 何[なん] です か 。 | What's that?
+おばあちゃん> それ は 、 何[なん] です か 。 | {何 What's} {それ that}?
 [tabletop close] The piece of paper, close up. It's from a repair shop. There's a line for a name, and a line for a thing.
 + xn5repair 170 100 150
-だいち> 「 修理[しゅうり] 」 です 。 | It says "Repair". | off
+だいち> 「 修理[しゅうり] 」 です 。 | It says "{修理 Repair}". | off
 * wait .8
-だいち> 「 もの ： ロボット 」 。 | "Item: robot." | off
+だいち> 「 もの ： ロボット 」 。 | "Item: {ロボット robot}." | off
 * mark slip
-だいち> 「 名前[なまえ] ： … 」 。 | "Name:..." | off
+だいち> 「 名前[なまえ] ： … 」 。 | "{名前 Name}:..." | off
 [xn5livingeve mid] Daichi holds the piece of paper out to Gran.
 * light evening
 daichi 250 puzzled out,down hold=xn5slip,l,110
 yone 90 shock
-?> だいち | 名前[なまえ] は 、 だれ の 名前[なまえ] です か 。 | The name here... whose is it? | おばあちゃん
-- right | げん さん の 名前[なまえ] です 。 | It's Gen's name.
-- near | げん さん です 。 | It's Gen. | げん さん ？ ！ … げん さん は 、 紙[かみ] です か 。 | It's Gen?! ...Gen is a piece of paper?
-- wrong | わたし の 名前[なまえ] です 。 | It's my name. | えっ ？ おばあちゃん は 、 げん さん です か 。 | Huh? Gran, you're Gen?
+?> だいち | 名前[なまえ] は 、 だれ の 名前[なまえ] です か 。 | The {名前 name} here... {だれ+の whose} {です is} it? | おばあちゃん
+- right | げん さん の 名前[なまえ] です 。 | {です It's} {げん Gen's} {名前 name}.
+- near | げん さん です 。 | {です It's} {げん Gen}. | げん さん ？ ！ … げん さん は 、 紙[かみ] です か 。 | {です It's} {げん Gen}?! ...{げん#2 Gen} is a piece of {紙 paper}?
+- wrong | わたし の 名前[なまえ] です 。 | {です It's} {わたし+の my} {名前 name}. | えっ ？ おばあちゃん は 、 げん さん です か 。 | {えっ Huh}? {おばあちゃん Gran}, {です you're} {げん Gen}?
 * wait .6
 yone sad
-おばあちゃん> げん さん の … ロボット 。 | Gen's... robot.
+おばあちゃん> げん さん の … ロボット 。 | {げん Gen's}... {ロボット robot}.
 * wait 1
 mame 170 happy from=right by=run in=.8
-ココ> はい ！ げん さん の ロボット です ！ | Yes! I'm Gen's robot!
+ココ> はい ！ げん さん の ロボット です ！ | {はい Yes}! {です I'm} {げん Gen's} {ロボット robot}!
 * wait .6
 daichi puzzled hold=none
-だいち> じゃあ … これ は 、 だれ の 箱[はこ] です か 。 | Then... whose box is this?
+だいち> じゃあ … これ は 、 だれ の 箱[はこ] です か 。 | {じゃあ Then}... {だれ+の whose} {箱 box} {です is} {これ this}?
 * wait 1.2
 yone happy
-おばあちゃん> … わたし の 箱[はこ] です 。 | ...It's my box.
+おばあちゃん> … わたし の 箱[はこ] です 。 | ...{です It's} {わたし+の my} {箱 box}.
 * titles
 % 鍵[かぎ] | The Key
 [xn5livingeve mid] Koko stands up straight, and points at the pink heart on its chest.
 * light evening
 yone 90 plain
 mame 240 proud belly,down
-ココ> おばあちゃん 。 これ 。 | Gran. This.
+ココ> おばあちゃん 。 これ 。 | {おばあちゃん Gran}. {これ This}.
 yone puzzled
-おばあちゃん> それ は 、 何[なん] です か 。 | What's that?
-ココ> これ は … わたし です 。 | This is... me.
+おばあちゃん> それ は 、 何[なん] です か 。 | {何 What's} {それ that}?
+ココ> これ は … わたし です 。 | {です This is}... {わたし me}.
 * camera in to=mame zoom=1.8 in=1
 * wait .8
 [xn5kokoskin close] The heart, very close up. In the middle of it there's a tiny keyhole.
@@ -81,26 +81,26 @@ yone plain
 yone 186 plain hold,down hold=xn5key,l,100 by=walk in=1.4
 daichi 300 shock feet=slippers
 mame 244 plain
-だいち> おばあちゃん 、 それ … ！ | Gran, is that...!
-おばあちゃん> はい 。 鍵[かぎ] です 。 | Yes. It's the key.
-だいち> だれ の 鍵[かぎ] です か 。 | Whose key?
-おばあちゃん> げん さん の 鍵[かぎ] です 。 | Gen's key.
-だいち> コップ の 鍵[かぎ] です か ！ | The key from the cup!
-おばあちゃん> はい 。 あれ です 。 | Yes. That one.
+だいち> おばあちゃん 、 それ … ！ | {おばあちゃん Gran}, is {それ that}...!
+おばあちゃん> はい 。 鍵[かぎ] です 。 | {はい Yes}. {です It's} the {鍵 key}.
+だいち> だれ の 鍵[かぎ] です か 。 | {だれ+の Whose} {鍵 key}?
+おばあちゃん> げん さん の 鍵[かぎ] です 。 | {げん Gen's} {鍵 key}.
+だいち> コップ の 鍵[かぎ] です か ！ | The {鍵 key} from the {コップ cup}!
+おばあちゃん> はい 。 あれ です 。 | {はい Yes}. {あれ That one}.
 [xn5livingeve mid] Koko looks up at Gran. The key is in Gran's hand.
 * light evening
 yone 96 plain down,hold hold=xn5key,r,110
 mame 236 plain
-?> ココ | 鍵[かぎ] は 、 どれ です か 。 | Which one is the key? | おばあちゃん
-- right | これ です 。 | This one, here.
-- near | それ です 。 | That one, there by you. | これ ？ … これ は 、 わたし です 。 | This? ...This is me.
-- wrong | あれ です 。 | That one, over there. | あれ ！ はい ！ | Over there! Okay!
+?> ココ | 鍵[かぎ] は 、 どれ です か 。 | {どれ Which one} {です is} the {鍵 key}? | おばあちゃん
+- right | これ です 。 | {これ This one}, here.
+- near | それ です 。 | {それ That one}, there by you. | これ ？ … これ は 、 わたし です 。 | {これ This}? ...{です This is} {わたし me}.
+- wrong | あれ です 。 | {あれ That one}, over there. | あれ ！ はい ！ | Over there! {はい Okay}!
 * wait .5
 &= before
 [xn5living mid] On Koko's back it says "To Yone". Yone is Gran.
 yone 110 sad
 mame 250 puzzled
-おばあちゃん> わたし です 。 | That's me.
+おばあちゃん> わたし です 。 | {です That's} {わたし me}.
 &= good | しずか に | Quietly | You had the right name, and the right key. の joins two things: げんさんの名前 is "Gen's name".
 ^ 「 の 」 の 前[まえ] は 、 だれ の 物[もの] か です 。 「 げん さん の 名前[なまえ] 」 、 「 わたし の 鍵[かぎ] 」 。
 [xn5livingeve mid] Gran holds the key, and her hand shakes. Koko puts its own hand out to her.
@@ -108,9 +108,9 @@ mame 250 puzzled
 yone 100 sad down,hold hold=xn5key,r,110
 mame 236 plain out,down
 * wait 1
-ココ> おばあちゃん 。 どうぞ 。 | Gran. Go ahead.
+ココ> おばあちゃん 。 どうぞ 。 | {おばあちゃん Gran}. {どうぞ Go ahead}.
 yone happy
-おばあちゃん> … はい 。 | ...Okay.
+おばあちゃん> … はい 。 | ...{はい Okay}.
 &= oops | 鍵[かぎ] が いっぱい | So Many Keys | これ is the one in my own hand. あれ is far from us both. So Koko went to look for it, all over the house.
 ^ 鍵[かぎ] は 、 おばあちゃん の 手[て] に あります 。 だから 、 「 これ です 」 。
 [xn5livingeve wide] Koko has come back with a whole box full of things: an alarm clock, an umbrella, a spoon and a shoe. Gran still has the key in her hand.
@@ -123,11 +123,11 @@ yone happy
 yone 108 puzzled feet=slippers down,hold hold=xn5key,r,100
 daichi 34 sweat feet=slippers
 mame 166 proud down,up face=1
-ココ> 鍵[かぎ] です か 。 これ です か 。 | Is it the key? Is it this?
+ココ> 鍵[かぎ] です か 。 これ です か 。 | {です Is} it the {鍵 key}? {です#2 Is} it {これ this}?
 * wait .8
-おばあちゃん> いいえ 。 … ココ 。 これ です よ 。 | No. ...Koko. It's this one.
+おばあちゃん> いいえ 。 … ココ 。 これ です よ 。 | {いいえ No}. ...{ココ Koko}. {です It's} {これ this one}.
 mame shock
-ココ> あ 。 | Oh.
+ココ> あ 。 | {あ Oh}.
 &= always
 % げん さん の 「 あれ 」 | What Gen Meant
 [xn5kokoskin close cut=fade] The heart, close up. The key turns in the lock, and light comes out.
@@ -149,35 +149,35 @@ daichi 290 plain feet=slippers
 mame 180 sleepy
 + xn5heartglow 180 158 70
 * wait 1
-げん> … よね 。 | ...Yone. | off
+げん> … よね 。 | ...{よね Yone}. | off
 yone shock
 * wait 1.4
-だいち> げん さん の … 声[こえ] ！ | That's... Gen's voice! | whisper
+だいち> げん さん の … 声[こえ] ！ | That's... {げん Gen's} {声 voice}! | whisper
 * wait .6
-げん> よね 。 あれ … 。 あれ です 。 | Yone. That... You know. That. | off
+げん> よね 。 あれ … 。 あれ です 。 | {よね Yone}. {あれ That}... You know. {あれ#2 That}. | off
 * wait 1
 [xn5livingnight mid time=night] Gran has tears in her eyes.
 yone 170 cry
-おばあちゃん> げん さん … 「 あれ 」 は 、 何[なん] です か 。 | Gen... what's "that"?
+おばあちゃん> げん さん … 「 あれ 」 は 、 何[なん] です か 。 | {げん Gen}... {何 what's} "{あれ that}"?
 * wait 1.5
 [xn5livingnight mid time=night] The photo on the wall is between them. Koko's eyes are still shut.
 yone 90 sad
 mame 250 sleepy
 + xn5heartglow 250 158 90
-げん> … ありがとう 。 | ...Thank you. | off
+げん> … ありがとう 。 | ...{ありがとう Thank you}. | off
 * mark thanks
 * wait 1.5
-げん> それ です 。 「 あれ 」 は 、 それ です 。 | That's it. That's what "that" was. | off
+げん> それ です 。 「 あれ 」 は 、 それ です 。 | {です That's} {それ#2 it}. {です#2 That's} what "{それ that}" was. | off
 * wait 1
-げん> よね 、 ありがとう 。 | Thank you, Yone. | off
+げん> よね 、 ありがとう 。 | {ありがとう Thank you}, {よね Yone}. | off
 * wait 1.6
 yone cry
-おばあちゃん> … はい 。 げん さん 。 | ...Yes. Gen.
+おばあちゃん> … はい 。 げん さん 。 | ...{はい Yes}. {げん Gen}.
 * wait 1.4
 mame plain
-ココ> … おばあちゃん ？ | ...Gran?
+ココ> … おばあちゃん ？ | ...{おばあちゃん Gran}?
 yone happy
-おばあちゃん> はい 。 よね です 。 | Yes. I'm Yone.
+おばあちゃん> はい 。 よね です 。 | {はい Yes}. {です I'm} {よね Yone}.
 * wait 1
 [xn5living wide cut=fade] The next day, three o'clock. There are two teacups on the table, a red one and a blue one. Gran looks at the photo on the wall.
 * noise birds
@@ -190,15 +190,15 @@ yone happy
 yone 40 happy feet=slippers
 daichi 292 happy feet=slippers
 mame 222 happy
-おばあちゃん> げん さん 。 あれ です 。 | Gen. Here's "that".
+おばあちゃん> げん さん 。 あれ です 。 | {げん Gen}. Here{です 's} "{あれ that}".
 daichi puzzled
-だいち> お茶[ちゃ] です か 。 | The tea?
+だいち> お茶[ちゃ] です か 。 | The {お茶 tea}?
 yone laugh
-おばあちゃん> いいえ 。 「 ありがとう 」 です 。 | No. I mean "thank you".
+おばあちゃん> いいえ 。 「 ありがとう 」 です 。 | {いいえ No}. I mean "{ありがとう thank you}".
 mame puzzled
-ココ> 「 あれ 」 は 、 「 ありがとう 」 です か 。 | So "that" is "thank you"?
+ココ> 「 あれ 」 は 、 「 ありがとう 」 です か 。 | So "{あれ that}" {です is} "{ありがとう thank you}"?
 yone happy
-おばあちゃん> はい 。 げん さん の 「 あれ 」 は 、 それ です 。 | Yes. That's what Gen's "that" was.
+おばあちゃん> はい 。 げん さん の 「 あれ 」 は 、 それ です 。 | {はい Yes}. {です That's} what {げん Gen's} "{それ that}" was.
 mame love
 * wait 1.2
 [xn5living wide] Koko runs around the room, and bows to everybody and everything.
@@ -209,28 +209,28 @@ mame love
 yone 40 happy feet=slippers
 daichi 292 happy feet=slippers
 mame 222 happy
-ココ> だいち さん 、 ありがとう ！ | Thank you, Daichi!
+ココ> だいち さん 、 ありがとう ！ | {ありがとう Thank you}, {だいち Daichi}!
 mame happy pose=bow
 * wait .5
 mame 196 happy pose=none by=run
-ココ> げん さん 、 ありがとう ！ | Thank you, Gen!
+ココ> げん さん 、 ありがとう ！ | {ありがとう Thank you}, {げん Gen}!
 mame 236 happy by=run up,up
-ココ> 時計[とけい] さん 、 ありがとう ！ | Thank you, Mr. Clock!
+ココ> 時計[とけい] さん 、 ありがとう ！ | {ありがとう Thank you}, Mr. {時計 Clock}!
 daichi laugh
-だいち> 時計[とけい] ？ ！ | The clock?!
+だいち> 時計[とけい] ？ ！ | The {時計 clock}?!
 yone laugh
-おばあちゃん> はい 。 時計[とけい] さん も 。 | Yes. The clock, too.
+おばあちゃん> はい 。 時計[とけい] さん も 。 | {はい Yes}. The {時計 clock}, {も too}.
 [xn5living mid] Koko looks down at its own heart, and taps it.
 * clock none
 mame 170 puzzled belly,down
 * sound wood-tap
-ココ> 一[いち] … 。 | One...
+ココ> 一[いち] … 。 | {一 One}...
 * wait .8
 [xn5kokoskin close] The heart, very close up. Under the keyhole there are three small lights. One is on. Two are dark.
 + xn5heartlights 170 100 130
 * sound ding
 * wait 1
-ココ> … 二[に] 、 三[さん] ？ | ...Two, three? | off
+ココ> … 二[に] 、 三[さん] ？ | ...{二 Two}, {三 three}? | off
 * mark three
 * wait 1.6
 &= next | いいえ ！ | No!
@@ -240,8 +240,8 @@ mame 170 puzzled belly,down
 mame 170 angry cross,cross g=168
 yone 50 shock feet=slippers
 daichi 294 shock feet=slippers
-だいち> ココ 、 これ は 、 本[ほん] です よ 。 | Koko, this is a book.
-ココ> いいえ ！ | No!
+だいち> ココ 、 これ は 、 本[ほん] です よ 。 | {ココ Koko}, {です this is} a {本 book}.
+ココ> いいえ ！ | {いいえ No}!
 ? ロボット は 、 だれ の ロボット です か 。 | げん さん の ロボット です 。 | だいち の ロボット です 。 | ひな の ロボット です 。
 = slip | The paper in the box has Gen's name on it, and "robot". He'd sent Koko to be repaired, and it was for Yone. | Whose robot was it?
 ^ 紙[かみ] に 、 げん さん の 名前[なまえ] が あります 。 ロボット は 、 げん さん の ロボット です 。 よね さん へ の プレゼント です 。

@@ -19,13 +19,13 @@ yone 48 plain feet=slippers
 * sound doorbell
 * wait .6
 daichi 250 plain feet=slippers hold,hold hold=xn5parcel,both from=right by=walk in=1.4
-だいち> おばあちゃん 、 箱[はこ] です 。 | Gran, a box.
+だいち> おばあちゃん 、 箱[はこ] です 。 | {おばあちゃん Gran}, a {箱 box}.
 yone puzzled
-おばあちゃん> 箱[はこ] ？ | A box?
-だいち> おばあちゃん の 箱[はこ] です か 。 | Is it yours, Gran?
-おばあちゃん> いいえ 。 だいち の 箱[はこ] です か 。 | No. Is it yours, Daichi?
+おばあちゃん> 箱[はこ] ？ | A {箱 box}?
+だいち> おばあちゃん の 箱[はこ] です か 。 | {です Is} it yours, {おばあちゃん Gran}?
+おばあちゃん> いいえ 。 だいち の 箱[はこ] です か 。 | {いいえ No}. {です Is} it yours, {だいち Daichi}?
 daichi puzzled
-だいち> いいえ 。 | No.
+だいち> いいえ 。 | {いいえ No}.
 [xn5living mid] The box sits on the floor between them. It moves.
 yone 70 plain
 daichi 270 plain
@@ -50,55 +50,55 @@ mame 170 plain g=176 from=here
 * sound pop
 * wait 1
 mame puzzled face=1
-ココ> これ は 、 何[なん] です か 。 | What's this?
+ココ> これ は 、 何[なん] です か 。 | {何 What's} {これ this}?
 * wait .6
-だいち> えっ ？ … 箱[はこ] です 。 | Huh? ...It's a box.
+だいち> えっ ？ … 箱[はこ] です 。 | {えっ Huh}? ...{です It's} a {箱 box}.
 mame happy
-ココ> 箱[はこ] ！ | Box!
+ココ> 箱[はこ] ！ | {箱 Box}!
 * sound sparkle
 [xn5living wide] The tiny robot stands on the floor and points at the table, and then at Daichi. Gran tries not to laugh.
 + lowtable 120 176 90
 yone 48 smug feet=slippers
 daichi 286 sweat feet=slippers
 mame 196 happy out,down
-ココ> 箱[はこ] ！ | Box!
+ココ> 箱[はこ] ！ | {箱 Box}!
 * wait .5
-おばあちゃん> いいえ 。 | No.
+おばあちゃん> いいえ 。 | {いいえ No}.
 mame happy down,out
-ココ> 箱[はこ] ！ ！ | Box!!
+ココ> 箱[はこ] ！ ！ | {箱 Box}!!
 * wait .5
 daichi shock
-だいち> いいえ ！ わたし は 、 人[ひと] です ！ | No! I'm a person!
+だいち> いいえ ！ わたし は 、 人[ひと] です ！ | {いいえ No}! {わたし I'm} a {人 person}!
 mame puzzled down,down
-ココ> 人[ひと] … 。 | Person...
+ココ> 人[ひと] … 。 | {人 Person}...
 mame happy
-ココ> わたし は 、 人[ひと] です ！ | I'm a person!
+ココ> わたし は 、 人[ひと] です ！ | {わたし I'm} a {人 person}!
 yone laugh
 daichi puzzled
-だいち> … いいえ 。 | ...No.
+だいち> … いいえ 。 | ...{いいえ No}.
 [xn5living wide cut=wipe] The robot runs around the room. There's a clock on the wall, and an old telephone on the cupboard.
 + xn5oldphone 306 74 90
 yone 60 happy feet=slippers
 mame 120 happy up,down face=1
-ココ> あれ は 、 何[なん] です か 。 | What's that up there?
-おばあちゃん> あれ は 、 時計[とけい] です 。 | That's a clock.
+ココ> あれ は 、 何[なん] です か 。 | {何 What's} {あれ that} up there?
+おばあちゃん> あれ は 、 時計[とけい] です 。 | {です That's} a {時計 clock}.
 mame 190 happy by=run
-ココ> あれ は ？ | And that?
-おばあちゃん> あれ は 、 写真[しゃしん] です 。 | That's a photo.
+ココ> あれ は ？ | And {あれ that}?
+おばあちゃん> あれ は 、 写真[しゃしん] です 。 | {です That's} a {写真 photo}.
 * mark photo
 mame plain down,down
 * wait .8
 mame 250 happy by=run
 * camera in to=mame zoom=1.5 in=.6
-ココ> これ は ！ これ は ！ | What's this! What's this!
+ココ> これ は ！ これ は ！ | What's {これ this}! What's {これ#2 this}!
 [xn5living mid] The tiny robot has pulled the old telephone down. It holds it out with both hands. Daichi is a few steps away.
 daichi 80 sweat
 mame 236 happy hold,hold
 + xn5oldphone 236 184 84
-?> ココ | これ は 、 何[なん] です か 。 | What's this? | だいち
-- right | それ は 、 電話[でんわ] です 。 | That's a telephone.
-- near | これ は 、 電話[でんわ] です 。 | This here is a telephone. | これ ？ … あなた の 電話[でんわ] は 、 どれ です か 。 | This? ...Which one is your telephone?
-- wrong | それ は 、 箱[はこ] です 。 | That's a box. | 箱[はこ] ！ これ は 、 箱[はこ] です ！ | Box! This is a box!
+?> ココ | これ は 、 何[なん] です か 。 | {何 What's} {これ this}? | だいち
+- right | それ は 、 電話[でんわ] です 。 | {です That's} a telephone.
+- near | これ は 、 電話[でんわ] です 。 | {これ This} here {です is} a telephone. | これ ？ … あなた の 電話[でんわ] は 、 どれ です か 。 | {これ This}? ...{どれ Which one} {です is} {あなた+の your} telephone?
+- wrong | それ は 、 箱[はこ] です 。 | {です That's} a {箱 box}. | 箱[はこ] ！ これ は 、 箱[はこ] です ！ | {箱 Box}! {です This is} a {箱#2 box}!
 * wait .4
 mame proud
 * react mame hop
@@ -106,29 +106,29 @@ mame proud
 + lowtable 120 176 90
 yone 56 happy feet=slippers hold=book,r,50 down,up
 mame 200 proud up,up
-おばあちゃん> これ は 、 何[なん] です か 。 | What's this?
-ココ> それ は … 本[ほん] です ！ | That's... a book!
+おばあちゃん> これ は 、 何[なん] です か 。 | {何 What's} {これ this}?
+ココ> それ は … 本[ほん] です ！ | {です That's}... a {本 book}!
 * sound ding
 yone happy hold=umbrella,r,40
-おばあちゃん> はい ！ じゃあ 、 これ は ？ | Yes! Then what's this?
+おばあちゃん> はい ！ じゃあ 、 これ は ？ | {はい Yes}! {じゃあ Then} what's {これ this}?
 mame puzzled down,down
 * wait .8
-ココ> それ は … 人[ひと] です ？ | That's... a person?
+ココ> それ は … 人[ひと] です ？ | {です That's}... a {人 person}?
 yone laugh
-おばあちゃん> いいえ 。 傘[かさ] です 。 | No. It's an umbrella.
+おばあちゃん> いいえ 。 傘[かさ] です 。 | {いいえ No}. {です It's} an {傘 umbrella}.
 mame shock
-ココ> 傘[かさ] ！ | Umbrella!
+ココ> 傘[かさ] ！ | {傘 Umbrella}!
 yone happy hold=none down,down
 mame plain belly,down
 * wait .5
-ココ> … わたし は 、 何[なん] です か 。 | ...What am I?
+ココ> … わたし は 、 何[なん] です か 。 | ...{何 What} am {わたし I}?
 * mark what
 yone plain
 * wait 1
-おばあちゃん> … 何[なん] です か 。 だいち ！ | ...What is it, Daichi?!
-だいち> ロボット です ！ | It's a robot! | off
+おばあちゃん> … 何[なん] です か 。 だいち ！ | ...{何 What} {です is} it, {だいち Daichi}?!
+だいち> ロボット です ！ | {です It's} a {ロボット robot}! | off
 mame love
-ココ> ロボット ！ | Robot!
+ココ> ロボット ！ | {ロボット Robot}!
 % 名前[なまえ] | A Name
 [xn5livingeve wide cut=fade] Evening. Gran sits at the low table, and pats the cushion next to her.
 * light evening
@@ -137,11 +137,11 @@ mame love
 + xn5redcup 100 158 80
 yone 40 happy pose=seiza feet=slippers
 mame 262 plain
-おばあちゃん> ここ 、 ここ 。 | Here, here.
+おばあちゃん> ここ 、 ここ 。 | {ここ Here}, {ここ#2 here}.
 mame puzzled
-ココ> … ここ ？ | ...Here?
+ココ> … ここ ？ | ...{ここ Here}?
 yone happy down,pat
-おばあちゃん> はい 。 ここ 。 | Yes. Here.
+おばあちゃん> はい 。 ここ 。 | {はい Yes}. {ここ Here}.
 mame 176 happy by=run
 * wait .4
 ココ> ここ ！ | Koko!
@@ -150,18 +150,18 @@ mame 176 happy by=run
 * light evening
 yone 90 puzzled
 mame 236 proud belly,belly
-ココ> わたし は 、 ココ です ！ | I'm Koko!
+ココ> わたし は 、 ココ です ！ | {わたし I'm} {ココ Koko}!
 * sound ding
 yone laugh
-おばあちゃん> ココ ！ | Koko!
+おばあちゃん> ココ ！ | {ココ Koko}!
 [xn5livingeve mid] Daichi is back. He crouches down in front of the tiny robot.
 * light evening
 daichi 96 plain pose=crouch
 mame 236 happy
-?> だいち | お名前[なまえ] は ？ | What's your name? | ココ
-- right | ココ です 。 | I'm Koko.
-- near | 名前[なまえ] です 。 | I'm a name. | はい 、 名前[なまえ] です 。 … お名前[なまえ] は ？ | Yes, a name. ...What is it?
-- wrong | 箱[はこ] です 。 | I'm a box. | 箱[はこ] ？ ！ … 箱[はこ] さん です か 。 | A box?! ...Mr. Box, is it?
+?> だいち | お名前[なまえ] は ？ | What's {お名前 your name}? | ココ
+- right | ココ です 。 | {です I'm} {ココ Koko}.
+- near | 名前[なまえ] です 。 | {です I'm} a {名前 name}. | はい 、 名前[なまえ] です 。 … お名前[なまえ] は ？ | {はい Yes}, a {名前 name}. ...What {です is} it?
+- wrong | 箱[はこ] です 。 | {です I'm} a {箱 box}. | 箱[はこ] ？ ！ … 箱[はこ] さん です か 。 | A {箱 box}?! ...Mr. {箱#2 Box}, {です is} it?
 &= good | 名前[なまえ] が いっぱい | Names Everywhere | You told Koko what things are. これ is near me, それ is near you, and あれ is far from us both.
 ^ 「 これ 」 は 、 わたし の 近[ちか]く です 。 「 それ 」 は 、 あなた の 近[ちか]く です 。 「 あれ 」 は 、 遠[とお]い です 。
 [xn5livingam wide] The next morning. There are paper names all over the room: on the window, the clock, the photo and the table. Gran has written them, and Koko reads them out.
@@ -172,16 +172,16 @@ mame 236 happy
 + xn5ltable 120 178 90
 yone 56 happy feet=slippers hold=pen,r
 mame 214 happy up,down
-ココ> 窓[まど] ！ 時計[とけい] ！ 写真[しゃしん] ！ | Window! Clock! Photo!
-おばあちゃん> はい ！ | Yes!
+ココ> 窓[まど] ！ 時計[とけい] ！ 写真[しゃしん] ！ | {窓 Window}! {時計 Clock}! {写真 Photo}!
+おばあちゃん> はい ！ | {はい Yes}!
 daichi 300 tired feet=slippers from=right by=walk in=1.2
 * wait .6
 * sound label-peel
 + xn5lperson 300 112 90
 daichi shock
-ココ> 人[ひと] ！ | Person!
+ココ> 人[ひと] ！ | {人 Person}!
 yone laugh
-だいち> … はい 。 人[ひと] です 。 | ...Yes. I'm a person.
+だいち> … はい 。 人[ひと] です 。 | ...{はい Yes}. {です I'm} a {人 person}.
 &= oops | 箱[はこ] 、 箱[はこ] 、 箱[はこ] | Box, Box, Box | 電話 is a telephone, 箱 is a box, and ココ is a name. Koko believed every word. So did the paper and pen.
 ^ 「 電話[でんわ] 」 は 、 箱[はこ] じゃありません 。 ココ も 、 箱[はこ] じゃありません 。
 [xn5livingam wide] The next morning. There are paper names all over the room, and every one of them says "box". Koko is very proud.
@@ -193,48 +193,48 @@ yone laugh
 + xn5lbox 120 178 90
 yone 56 laugh feet=slippers
 mame 200 proud hold=pen,r
-ココ> 箱[はこ] 、 箱[はこ] 、 箱[はこ] ！ | Box, box, box!
+ココ> 箱[はこ] 、 箱[はこ] 、 箱[はこ] ！ | {箱 Box}, {箱#2 box}, {箱#3 box}!
 daichi 262 tired feet=slippers from=right by=walk in=1.2
 + xn5lbox 262 112 90 id=me
 * sound phone-ring
 * wait .8
 daichi sweat
-だいち> あ 、 箱[はこ] … いいえ 、 電話[でんわ] ！ | Oh, the box... no, the telephone!
+だいち> あ 、 箱[はこ] … いいえ 、 電話[でんわ] ！ | {あ Oh}, the {箱 box}... {いいえ no}, the telephone!
 daichi plain down,ear
 * wait .5
-だいち> はい 、 箱[はこ] です 。 … いいえ ！ だいち です ！ | Hello, this is Box. ...No! It's Daichi!
+だいち> はい 、 箱[はこ] です 。 … いいえ ！ だいち です ！ | {はい Hello}, {です this is} {箱 Box}. ...{いいえ No}! {です#2 It's} {だいち Daichi}!
 &= always
 % 写真[しゃしん] の 人[ひと] | The Man in the Photo
 [xn5livingnight wide time=night cut=fade] Night. Koko stands alone under the photo of the old man, and looks up.
 mame 170 plain face=-1
 * wait 1.5
 daichi 280 plain feet=slippers from=right by=walk in=1.4
-だいち> ココ 。 あれ は 、 写真[しゃしん] です よ 。 | Koko. That's a photo.
+だいち> ココ 。 あれ は 、 写真[しゃしん] です よ 。 | {ココ Koko}. {です That's} a {写真 photo}.
 mame puzzled
-ココ> いいえ 。 | No.
+ココ> いいえ 。 | {いいえ No}.
 daichi puzzled
 yone 58 plain feet=slippers hold=xn5redcup,r from=left by=walk in=1.4
 [xn5livingnight mid time=night] Koko points up at the photo on the wall.
 mame 96 plain down,up
 daichi 268 puzzled
 * wait .5
-ココ> げん さん です 。 | That's Gen.
+ココ> げん さん です 。 | {です That's} {げん Gen}.
 * mark gen
 * wait 1.2
 [xn5livingnight mid time=night] Gran has gone very still.
 * noise none
 yone 170 shock hold=xn5redcup,r
 * wait 1.4
-おばあちゃん> … はい 。 げん さん です 。 | ...Yes. That's Gen.
+おばあちゃん> … はい 。 げん さん です 。 | ...{はい Yes}. {です That's} {げん Gen}.
 * wait 1
 [xn5livingnight wide time=night] Koko smiles up at the photo. Gran and Daichi look at each other. Nobody has told Koko that name.
 yone 58 shock feet=slippers hold=xn5redcup,r
 daichi 280 shock feet=slippers
 mame 170 happy
-だいち> ココ … あなた は 、 だれ です か 。 | Koko... who are you?
+だいち> ココ … あなた は 、 だれ です か 。 | {ココ Koko}... {だれ who are} {あなた you}?
 * wait 1
 mame proud
-ココ> ココ です ！ | I'm Koko!
+ココ> ココ です ！ | {です I'm} {ココ Koko}!
 * wait 1
 &= next | あれ は 、 どれ ？ | Which One Is "That"?
 [xn5living wide] Gran points across the room. Daichi looks the wrong way, and Koko has an umbrella.
@@ -242,8 +242,8 @@ mame proud
 yone 60 happy feet=slippers down,out
 daichi 288 puzzled feet=slippers face=1
 mame 180 happy hold=umbrella,r,60
-おばあちゃん> あれ ！ あれ です ！ | That! That one!
-だいち> … どれ ？ | ...Which one?
+おばあちゃん> あれ ！ あれ です ！ | {あれ#2 That}! {あれ That one}!
+だいち> … どれ ？ | ...{どれ Which one}?
 ? 箱[はこ] の 中[なか] は 、 だれ です か 。 | ココ です 。 | げん さん です 。 | 時計[とけい] です 。
 = photo | The robot in the box has no name at first. Gran says ここ, "here", and it says わたしは、ココです, "I'm Koko". | Who was in the box?
 ^ ココ は 、 箱[はこ] の ロボット です 。 「 わたし は 、 ココ です 」 。
