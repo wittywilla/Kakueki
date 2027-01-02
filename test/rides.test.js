@@ -38,3 +38,25 @@ test('a story card that runs low can always be topped up, in words you can look 
   const fares = [...Object.values(BUSES), ...Object.values(TRAMS)].flatMap(b => (b.yen ? [b.yen] : Array.from({ length: 9 }, (_, i) => fareTo(1, i + 2)))); assert.ok(Math.max(...fares) <= 1120); assert.ok(LOW.replies.some(o => o.tone === 'good'));
 });
 test('journeys use the story card, never the learner\'s own', () => { for (const f of ['play', 'quests', 'trips', 'games', 'rounds']) assert.doesNotMatch(readFileSync(new URL(`../client/ride-${f}.js`, import.meta.url), 'utf8'), /icCard/, f); const sw = readFileSync(new URL('../client/sw.js', import.meta.url), 'utf8'); assert.ok(sw.includes("'/story-card.js'") && sw.includes("'/story-card.css'")); });
+
+// Each question needs one answer that can be worked out from the screen. These once had two, or hid what was needed.
+test('a card, a bill or a bag never has two right answers', async () => {
+  const { EITHER } = await import('../client/ride-rules.js'); let note = 0, packed = 0;
+  every((q, at, id) => {
+    if (id === 'bag' && q.thing && ++packed) assert.ok(!EITHER.includes(q.thing) || q.cue.ja.includes('お勧[すす]め'), `${at}: ${q.thing} can go either way`);
+    if (id === 'tap') for (const o of q.options) if (o.v === 'note') { note++; assert.ok(!q.options.some(x => x.v === 'cash'), `${at}: paying in coins is right too`); }
+  });
+  assert.ok(note && packed, 'both kinds are asked');
+  for (const b of Object.values(BUSES)) if (b.tap && b.ticket) assert.match(b.sign, /IC/, 'the sign says what to do with a card');
+  assert.ok(BUSES.city.change && !BUSES.temple.change, 'the city bus gives change, and the temple bus does not');
+});
+const TRAIN = async lv => {
+  globalThis.window ??= globalThis; globalThis.addEventListener ??= () => {}; globalThis.Audio ??= class {}; globalThis.document ??= { addEventListener() {}, documentElement: { dataset: {} } }; globalThis.localStorage ??= { getItem: () => null, setItem() {} };
+  const { QUESTS } = await import('../client/quests.js'), q = QUESTS.find(x => x.id === 'a-train'), said = [], scenes = [];
+  const rest = { lv, say: async (w, t) => { said.push([w, plain(t)]); }, scene: async (n, o) => { scenes.push([n, o]); }, pick: a => a[0], shuffle: a => a, chance: () => false, vary: (k, l) => l[0], choose: async (p, os) => os.find(o => o.tone === 'good').v, tap: async () => true, blank: async () => true, notice: async () => true, stopcall: async () => true, coins: async n => n };
+  const end = await q.play(new Proxy(rest, { get: (o, n) => (n in o ? o[n] : async () => undefined) })); return { q, said, scenes, end };
+};
+test('the train that did not stop: every level says where the train stops, and ends well', async () => {
+  const texts = new Set(); for (const lv of LEVELS) { const { q, said, scenes, end } = await TRAIN(lv); assert.ok(q.endings[end], `${lv}: ${end}`); assert.ok(said.some(([w, t]) => w === 'アナウンス' && /止まります|停車|通過|次は/.test(t)), `${lv}: an announcement about the stops`); assert.ok(scenes.every(([n]) => FRAMES[n]), lv); assert.ok(scenes.some(([n]) => n === 'go-railin') && scenes.some(([n]) => n.startsWith('go-rail') && n !== 'go-railin'), `${lv}: on the train and on a platform`); texts.add(said.map(x => x[1]).join()); }
+  assert.equal(texts.size, 6, 'a different story at each level');
+});
